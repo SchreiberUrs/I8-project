@@ -1,0 +1,36 @@
+\section{The trust base and the independent checks}\label{sec:trust}
+The theorem is about the rational numbers \(X_{s,o}\) defined by the package's specification. The proof takes three things on trust \st{reported: \ev{work/proof-over-Q/PROOF-S3.md} \S3}.
+
+\paragraph{T1: the frozen modular code computes the sums it claims.} There is one implementation of the full placement sum. The following each test a part of it.
+\begin{enumerate}
+\item \emph{Blind integral formula}: on one labelled graph of each shape, B and the \(\pi_0\) agent computed integral, Jacobian, both signs and weight independently and agree exactly modulo \(p_1\); shared conventions limit this test \st{checked, controller and auditor: \ev{work/twisted/shared/theta-tests/COMPARISON.md}}.
+\item \emph{Kernel and driver}: 160/160 numerators against direct evaluation; the driver against an independent symbolic program on 160 + 60 configurations; presentation independence 22/22 \st{checked, B; rerun in every production self-test: \ev{work/strategy/agent-B/stages/package-v1.1/VALIDATION.txt}, \ev{work/s3-run-p2/results/SELFTEST.txt}}.
+\item \emph{Goldens}: five placements on all rows at each prime, against references made by the same code on a trusted machine. They test build and runtime, not the formulas \st{checked, self-test part 2}.
+\item \emph{Consistency across primes}: 2,820 values at eight primes, including the four of the proof; fractions reconstructed from seven primes have the right residue at the eighth, 2,820 of 2,820, largest height 56 of at most 90 bits. So the code computes reductions of fixed rationals \st{checked, self-test part 6: \ev{work/s3-run-p2/results/SELFTEST.txt}}.
+\item \emph{Structural identities}: the skeleton identity, which compares the five shapes (14/14 by B; 12/12 by an auditor, every control failing), and the Ward identity, which is local and tests within a shape only \st{checked}.
+\item \emph{Proofs about the specification}: L1 and L7 are proofs about the frozen formulas. The vanishing of the even sums at \(p_1\) checks the code against L7; a coding error that broke the charge-exchange symmetry would very likely have shown there \st{proved / checked}.
+\item \emph{A second implementation on a sample} (placement-check): an exact rational evaluator written from the specification, blind to the package's function bodies, with conventions sealed before the first comparison (\hash{2909a0b1}). It agrees with the package on all 202 random placements (211,696 entries at 67,108,837 and at the non-package prime 60,000,011) and with production on 5 random second-prime work units, three nonempty (960 placements) and two empty (all 1,310 stored orientation-2 entries). Mutation tests catch four planted common-mode errors. In its own words this is a finite sample, not an exhaustive verification of T1 \st{checked, placement-check: \ev{work/placement-check/outbox/REPORT-placement-check.md} (\hash{c0c82ecb}); \ev{work/placement-check/outbox/CONVENTIONS-placement-check.md}}.
+\end{enumerate}
+\emph{Not covered}: an error common to all placements that preserves the identities in items 4--6, for example a wrong measure in one integration variable; the skeleton test does not detect such an error \st{open}. Item~7 would detect it only on its sample and only if the specification it was written from is right \st{heuristic}. A reader who does not accept the package's arithmetic must rerun it or write a second implementation of the full placement sum \st{reported}.
+
+\paragraph{T2: provenance of the collections.} Each collection is a \fn{collect} of 6,720 unit files written by workers under a \fn{RUN-INFO.json} (prime, orientations, version); workers refuse to mix runs \st{reported: package README}. Integrity rests on the run manifests, unit coverage, the self-tests and goldens, the frozen readouts and, at \(p_1\), units recomputed on a second machine: seven units, plus three fresh nonempty and two empty ones, all agreeing; the collected results of B6 and of the runner are byte-identical \st{checked, B6: \ev{work/strategy/agent-B/outbox/RESPONSE-055.md}, \ev{work/strategy/agent-B/stages/readout-B6/}; controller's completion record \ev{work/s3-run/S3-COMPLETE-controller.md}, reported}. At \(p_3\) and \(p_4\) the controller verified the manifests (6/6 each), the unit coverage (6,720 of 6,720) and the run info \st{checked, controller: \ev{work/proof-over-Q/run-p1-p4/STEP-3.txt}}. Placement-check's five units at \(p_2\) (item~7; three of them nonempty) also recompute production units \st{checked}.
+
+\paragraph{T3: static inputs.} \fn{released_tests.npy}, \fn{fixture-detector.json}, \fn{morning-affine-tests.json.gz} and \fn{d9-mixed-result.json}, with the hashes of \S\ref{sec:objects} and Appendix~\ref{app:seals}. All were fixed before S3, and both consumers check the hashes \st{checked, every consumer run}.
+
+\paragraph{T4: the final step} is not taken on trust: two implementations of recovery and projection, one written blind to the other, agree on the 262 integers and on \(c\) \st{checked}. Its cost is seconds \st{checked: the eight scripted steps ran from 01:43:24Z to 01:43:34Z on 30 November; step~4 stopped at \(p_4\) for lack of a detector file, and step~4b (rebuild, 40\,s) followed at 01:47Z: \ev{work/proof-over-Q/run-p1-p4/RUN-LOG.txt}, \ev{work/proof-over-Q/run-p1-p4/STEP-4.txt}, \ev{work/proof-over-Q/run-p1-p4/STEP-4b.txt}}.
+
+\paragraph{What a sceptical reader reruns.}
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.35\textwidth}p{0.58\textwidth}@{}}
+\toprule
+Item & Cost\\
+\midrule
+(a) seals, the L1 certificate, both final-step implementations & minutes on one core \st{forecast; the consumer about 20 s, checked}\\
+(b) audit-parent's independent bound and classical replay & not recorded \st{open; not needed for the proof}\\
+(c) the package self-test at each prime & about 4 min (223 s elapsed at \(p_2\), \fn{SELFTEST.txt}; the printed times are cumulative) \st{checked: read}\\
+(d) recomputing sampled work units against the collected unit files & 0.53--0.72 s per placement for both orientations on all rows (package README benchmark), so about 1.3--1.7 min for a unit of average size (144 placements) and up to about 4--6 min for a full unit of 480 \st{forecast}\\
+(e) a fresh collection at one prime, orientation 2 & 177.7 and 176.9 CPU-hours at \(p_3\) and \(p_4\), about 35 wall hours each with five workers \st{reported by the runs}; four primes about four times that \st{forecast}. This is the only way to remove T2 without trusting the runs\\
+\bottomrule
+\end{tabular}
+\end{center}

@@ -1,0 +1,244 @@
+\section{Q5 \textperiodcentered{} The heat model: finite-loop theorem and two-loop evaluation}\label{sec:heat}
+
+\subsection{Model and domain}
+The split Euclidean heat model $\sH$ is that of \src{R26 contact/CHART, HEAT}. It uses the metric $2\sum(dx_i^2+dy_i^2)+ds^2$, the symbols $h,n,k$ for the five holomorphic, five antiholomorphic and one real derivative (with the Fourier $i$), and
+\[
+ \ell=-2h\cdot n-k^2,\qquad B=-2h\cdot\partial_{\theta_{1:5}}-k\,\partial_{\theta_6},\qquad K_L=e^{-L\ell}K,\qquad P_{\epsilon,L}=-\int_\epsilon^LBK_v\,dv,
+\]
+with the positive Wick exponential and half-contractions.
+
+The domain $\Dhe$ consists of the four superfields with their BV partners and integrated inputs of arity $\ge3$. Inputs are polynomial in \emph{holomorphic} jets only and are formed by exterior multiplication in the six normal letters followed by the top trace; constant exterior coefficients are allowed. Switches enter only as polynomial coefficients in independent switch loads, with normal derivatives moved onto the switch and the switch derivatives kept controlled. The complementary summand is free and decoupled. All statements are coefficientwise at fixed loads.
+
+\begin{defn}[Native tensor]\label{de:theta}
+On the two-hub theta with paths $a=0,1,2$ of $m_a+1$ edges, use the raw cubic vertices
+\[
+ C(X,Y,a_p)=-p(X)a(Y)+p(Y)a(X),\qquad C(a,b,c)=-\Omega(a,F_b,F_c),
+\]
+and the odd edge tensor $K=\sum_i(X_i\otimes a_i+a_i\otimes X_i)$. Edge tensors come first in path and edge order, then the external waves; $N$ is the Koszul-signed contraction. On path $a$ use edges $e=0,\ldots,m_a$ and interior positions $j=1,\ldots,m_a$, edge fractions $f_{ae}=v_{ae}/T_a$ with $T_a=\sum_ev_{ae}$, and cumulative weights $u_{aj}=\sum_{e\ge j}f_{ae}$ on each ordinary path simplex; the triangular change of variables has unit absolute determinant. Let $h_{aj}$ be the external holomorphic load at interior position $j$ of path $a$. With $W_a=(\zeta_0-\delta_{0a},\zeta_1-\delta_{1a})$ and $M_\zeta=[W_a\otimes h_{aj}]$, the ten-by-ten native determinant matrix, put
+\[
+ \Theta(\zeta)=\frac{3^5}{48}\sum_{\sum m_a=10}(-1)^{m_1}\int\det M_\zeta\,N\,du,\qquad
+ \Theta_0=\mathbb E_{\zeta\sim{\rm Dir}(1/2,1/2,1/2)}\Theta(\zeta),
+\]
+the sum running over ordered triples $(m_0,m_1,m_2)$ \emph{and} all external label assignments, with the graded signs.
+Here $\tfrac1{48}=\tfrac14\cdot\tfrac1{12}$: the native quarter times the average over the twelve ordered presentations (\src{R17 physical/THETA (1)}). This is the same tensor as E's (5), defined here without reference to E.
+\end{defn} Agreement with the analytic endpoint operation is asserted only on the \emph{trace-tangent restriction}: inputs in $\Dhe$ and variations tangent to it.
+
+\subsection{The unmarked estimate}
+\begin{prop}[Unmarked convergence]\label{pr:unmarked}
+In $\sH$ on $\Dhe$, every connected unmarked graph converges at each fixed $L>0$ without loop subtractions. Every nontrivial unmarked graph tends to zero as $L\downarrow0$ at fixed loads, so $W_{L,0}\to I$ and $W_{L,b>0}\to0$. Through two loops one may use a common analytic weight with $\Re\eta>-1/14$.
+\end{prop}
+\begin{proof}
+\emph{Exterior count.} Each propagator shortens one of the six edge differences, and a heat line shortens none. Consider an edge subset with $m$ edges, cycle rank $l$ (components included), $a\in\{0,1\}$ heat lines and $r$ real numerators. In each direction the factors carried must be independent odd linear forms. The incidence rank is $m-l$, so each direction is omitted at least $l$ times, and
+\[
+ m-a\ge6l,\qquad l\le r\le m-a-5l .
+\]
+
+\emph{Borderline zero.} A saturated unmarked subset ($m=6l$, $l>0$) gives an integrand that vanishes identically after conditional Gaussian averaging over its internal cycles, at fixed outer loop variables and any induced loads. There are two proofs. In the first, replace one column of the residual determinant, with columns $Z^S_e\otimes(-2h_e,-k_e)$, by the time-weighted sum of all columns. This multiplies the determinant by a positive time. The new column has zero holomorphic entries and zero real mean, and each Wick pair makes two real columns proportional. In the second, use horizontality of the Euler form (Proposition~\ref{pr:euler}(a)). The complete determinant must be kept: taking absolute values first would lose the zero.
+
+\emph{Margins.} Order the integrated times increasingly and take a greedy spanning forest. The product of rejected times is a unit monomial of $\Psi$. Each real covariance satisfies $|(-ZD^{-1}Z^t/2)_{ef}|\le1/\max(t_e,t_f)$ by the unit-flow cut, so it is charged to the later edge. A prefix of $n$ unmarked edges of rank $l$ then has log-measure margin at least
+\[
+ d(n,l)=n-\tfrac{11}2l-\Big\lfloor\tfrac{n-5l}2\Big\rfloor=\tfrac12\big(n-6l+((n-5l)\bmod2)\big).
+\]
+After the borderline zeros every nonempty surviving prefix has $n>6l$, so $d\ge\tfrac12$. Minimizing $d(n,l)/n$ over ranks $0,1,2$ gives $1/14$. The holomorphic means are bounded by the loads; holomorphic--holomorphic and holomorphic--real covariances vanish; and every holomorphic vertex factor is evaluated on the means, also after conditioning. \src{PROOF §2; REPORT §1}.
+\end{proof}
+
+\subsection{The finite-loop theorem}
+\begin{thm}[Q5$'$: local Ward field at every finite loop order]\label{th:H}
+In $\sH$ on $\Dhe$, coefficientwise at fixed external loads,
+\[
+ \Phi=\fr+\sum_{b\ge1}\hf^bA_b,\qquad A_b=\lim_{L\downarrow0}\Delta_LW_{L,b-1},\qquad F_L(W_L)=DW_L[\Phi],\qquad D\Phi[\Phi]=0 .
+\]
+$A_b=0$ for odd $b$. For even $b>0$, $A_b$ is a multiplication trace supported on bridgeless graphs with exactly $6b+1$ edges and $5b+2$ vertices. It is homogeneous of degree $5b+2$ in $I$ and has at least $3b+4$ inputs. At $b=4$ consistency reads $D\fr[\Lambda]+D\Lambda[\fr]+D\Gamma[\Gamma]=0$.
+\end{thm}
+\begin{proof}
+\emph{The limit defining $A_b$.} $\Delta_L$ closes two flags of a connected $(b-1)$-loop graph by a heat edge at time $L$, and the other times lie in $(0,L)$. The heat edge is last in every ordering, so every integration prefix is unmarked and Proposition~\ref{pr:unmarked} applies. With $n$ integrated propagators, $n\ge6b$ by the exterior count, and a Wick term with $j$ real pairs scales as
+\[
+ L^{\,n-11b/2-j},\qquad j\le\lfloor(n-5b)/2\rfloor .
+\]
+Writing $n=6b+q$, the exponent is at least $\tfrac12[q+((b+q)\bmod2)]$. A constant term therefore requires $n=6b$, $b$ even and $j=b/2$; this enumeration was checked for $b\le12$. In that case every real numerator is paired and the exterior product is saturated. Dominated convergence replaces the attenuation by one, and the coefficients are polynomials in the holomorphic loads. There are exactly $5n+6=6(V-1)$ relative letters, so substituting root letters gives a single multiplication trace. We get $V=5b+2$ and at least $3V-2E=3b+4$ inputs. A bridge other than the mark would leave too few propagators at rank $b$ when deleted.
+
+\emph{Recovery.} Subtract $DW_L[\fr+\sum_{j<b}\hf^jA_j]$ from $F_L(W_L)$. The first remaining coefficient is transported by the tree derivative. At fixed loads, positive-loop contributions of $Q$, of the upper brackets and of the derivatives of $W_L$ on the already constructed local inputs all tend to zero. So the limit at loop $b$ is $A_b$. Transport the remaining difference to any fixed $L_*$; finitely many trees act, with finite connectors. Then $F_L(W_L)=DW_L[\Phi]$ through order $b$. Consistency follows from $DF_L[F_L]=0$ at positive $L$, the vanishing of $D^2W_L$ on the repeated odd field, and injectivity.
+
+\emph{Limit warning.} $\Delta_L$ is not commuted with $\lim W_{L,1}=0$. It integrates a pair of loads on the scale $L^{-1/2}$, and the definition of $A_b$ retains exactly this finite term. \src{PROOF §3; REPORT §2}.
+\end{proof}
+This is a support statement: a surviving list of graphs may still sum to zero. No ordinary all-loop prescription or nonvanishing follows. Through two loops, on the trace-tangent restriction, $\Phi$ agrees with the analytic endpoint operation of Section~\ref{sec:chain}: the unmarked actions and their trace-tangent derivatives agree, and the tree derivative on the difference of the two fields is injective. The six-cycle countertest of \src{r01/transport §5} excludes transverse variations.
+
+\subsection{Two loops at the undeformed master}
+\begin{lem}[Projection; Koszul form]\label{le:koszul}
+Let $m=v+f\ge3$ ordinary slots carry independent five-component holomorphic momenta, $v$ of them vector slots and $f$ strength slots, and let $H_i$ denote Koszul homology for the five sums of momenta.
+\begin{enumerate}[label=(\roman*)]
+\item All positive Koszul homology of the tensor product of the slot modules vanishes.
+\item After conservation is imposed, the product embeds injectively in free polynomials on the conserved momenta; in particular there is no exceptional-momentum torsion, even for three slots.
+\item On the small algebra $\cB$, resolving the divergence by the columns $\nu\mapsto p\cdot Y$ identifies free cohomology with the conserved product, compatibly with the scalar-count filtration. Hence the projection $\rho$ is a quasi-isomorphism in arity $\ge3$, and the bracket statement holds on $\cB$.
+\end{enumerate}
+\end{lem}
+\begin{proof}
+(i) A tensor product over the ground field with one free polynomial slot has $H_{i>0}=0$, because its five variables can be replaced by the five sums. Over a slot ring $S$, the vector quotient $V={\rm coker}(S\xrightarrow{p}S^5)$ and the strength module $F=\ker(S^5\xrightarrow{p^t}S)$ are the fourth and second syzygies of the origin module $S/(p)$, by exactness of the Koszul complex \cite{Eis95}. In a short exact sequence $0\to N_{k+1}\to S^{b_k}\to N_k\to0$ with free middle term, positive Koszul homology of $N_{k+1}$ in index $i$ equals that of $N_k$ in index $i+1$. Replacing each of the $m$ slots by the origin module thus raises the index of any positive homology class to
+\[
+ i+4v+2f>5\qquad(m\ge3),
+\]
+beyond the length five of the Koszul complex. Hence all positive homology vanishes.
+
+(ii) After conservation, the kernel of the first embedding into a free predecessor is an image of $H_1$ of its cokernel, which by (i) sits in index $4v+2f>5$ and vanishes. Each later embedding is injective because a free slot is already present. If a free slot is present initially, embed the other slots first. Graded symmetry and invariant summands preserve exactness.
+
+(iii) Computing the divergence columns and the Koszul sums in either order identifies free cohomology with the conserved product. In the full trace calculation the strength cycles include into the potential row and induce the same ordinary summand. Kernel primitives raise the scalar count, and higher terms are repaired by increasing arity. A removed divergence sews as a gradient against an identically conserved potential variation. In geometric units the target uses $(G/W)\delta$ and $W^{-1}[-,-]$. \src{P05/referee, first section; P02/projection §4; P04/dictionary §3; R27 review/SEW §§1--3}.
+\end{proof}
+
+At the heat endpoint, constant switch jets are specialized on local operations first. Each surviving cubic has at most one external potential; conservation moves the bare Chern--Simons slot inside; internal potential slots kill their own momentum. Hence ambient sewing agrees with quotient sewing generically and therefore polynomially everywhere. For a direct genericity proof one may allow independent generic cycle offsets in the conserved routing before taking Gaussian means: a bridgeless edge has a nonzero cycle row, so all internal momenta can be taken nonzero simultaneously; ambient and quotient sewing then agree on a dense open set, and the polynomial identity specializes to the means. This is a proof device and does not modify the routing. The same argument applies to extra inputs given by conserved \emph{polynomial strength lifts}, with higher repairs that carry a $\nu$ or are killed by the divergence quotient: no scalar edge has a partner, each cubic Chern--Simons vertex in a surviving graph has at least two internal flags, internal divergence terms pair with a potential end that annihilates its own momentum, and external ones die in the quotient. No soft-zero hypothesis is needed. These are the trace-domain hypotheses used for heat saturation and for the comparison of quotient and ambient sewing.
+
+\begin{thm}[Q5: two-loop heat coefficient]\label{th:Q5}
+Let $I_0$ be the projected undeformed model master: the cubic $J$ plus the $YY\partial A$ series with coefficients in $\nu$.
+\begin{enumerate}[label=(\roman*)]
+\item $A_2(I_0)$ is local, lies in the small algebra $\cB$, and is closed.
+\item Only thirteen-edge thetas with path lengths $m_a+1$, $\sum m_a=10$ and $m_a\le5$ contribute, in the five sorted shapes $(1,6,6)$, $(2,5,6)$, $(3,4,6)$, $(3,5,5)$ and $(4,4,5)$.
+\item After the projection $\rho$ ($\nu=0$, modulo vector divergences), exactly in arity,
+\[
+ \rho A_2(I_0)=L_*\Theta_0,\qquad L_*=\frac{G^{12}}{W^{13}}\cdot\frac1{2^{10}3^5\pi^{10}}=-\frac1{2^{27}3^5\pi^{10}},
+\]
+with $\Theta_0$ of Definition~\ref{de:theta}.
+\item On the trace-tangent restriction, $\mathcal A=A_2(I_0)$ for the analytic endpoint operation of Corollaries~\ref{co:simple} and~\ref{co:endpoint}.
+\end{enumerate}
+\end{thm}
+\begin{proof}
+\emph{Graphs.} At $b=2$ we have $E=13$ and $V=12$. Cutting the marked edge leaves a unique connected one-loop graph, so each mark has weight one, and the $\tfrac12$ of the Laplacian removes the order of the two flags. Self-edges vanish. A cycle of at most six edges fails either the exterior count or the borderline zero, so the figure eight is excluded. What remains are the thetas listed.
+
+\emph{Flows and minors.} Orient the paths left to right, with path order $0,1,2$ and cycle rows $Z_0=(1,0)$, $Z_1=(0,1)$, $Z_2=(-1,-1)$. Let $H_{aj}$ be the sum of the external holomorphic loads at that interior position, equal to $h_{aj}$ for a cubic, and $P_1$ the external load at the left hub, zero for a cubic. For a marked vertex use the total load also in $M_\zeta$. With $T_a=\sum_{e\in a}v_e$, $f_{ae}=v_{ae}/T_a$ and projective coordinates $x_a=T_a^{-1}/\sum_iT_i^{-1}$, identified with the $\zeta_a$ of Definition~\ref{de:theta} (and unrelated to the first-order coupling $x$ of Section~\ref{sec:apps}), put
+\[
+ S_{ae}=\sum_{j\le e}H_{aj},\qquad b_a=\sum_ef_{ae}S_{ae},\qquad \bar h_{ae}=S_{ae}-b_a+x_a\Big(P_1+\sum_ib_i\Big).
+\]
+This solves the incidence and cycle equations with hub loads. The vertex polynomial uses all of these means.
+
+Put $D_Z=\det[Z_a\otimes H_{aj}]$ in the same order as $M_\zeta$. Let $A$ be the two-by-two matrix with rows $x_0W_0$ and $x_1W_1$. Then $Z_aA=x_aW_a$ and $\det A=x_0x_1x_2$, so for $m_a\le5$, polynomially up to the faces,
+\[
+ \det M_\zeta=\prod_ax_a^{5-m_a}\,D_Z,\qquad \det[V_a\otimes H_{aj}]=3^5D_Z ,
+\]
+where $V_0=(-2,1)$, $V_1=(1,-2)$, $V_2=(1,1)=-V_0-V_1$ and the first two rows have determinant $3$. If some $m_a>5$ the interior columns of that path are dependent and the term is zero.
+
+Define the thirteen-by-twelve time matrix and its signed mean cofactors by
+\[
+ \mathsf R_{e,\cdot}=Z_{a(e)}\otimes(-2\bar h_e,\,-k_e),\qquad F_r=(-1)^r\,\mathbf E\det\mathsf R_{\widehat r},
+\]
+with rows ordered by path and edge from zero and row $r$ deleted in the cofactor. At the surviving degree use the centered component $k$ in the real direction. Then the two centered cycle coordinates have covariance $-[Z^t\operatorname{diag}(v)Z]^{-1}/2$, with the edge repetition of $Z$ understood. Then, \emph{before} the volume conversion,
+\[
+ F_r=(-1)^{m_1+1}\,2^9\,D_Z\,v_r/\Psi,\qquad \Psi=T_0T_1+T_1T_2+T_2T_0 .
+\tag{\ref{sec:heat}.1}
+\]
+\emph{Proof of the sign.} The real wedge is the contraction of $dT_0\wedge dT_1\wedge dT_2$ by the radial field, divided by $2\Psi$; the holomorphic rows annihilate the radial field by stationarity. Taking the two real coordinates to the front costs $5+10$ crossings. Difference successive columns within paths from the right, with the transposed convention, and take the three initial columns first, at cost $2m_0+m_1$; the common hub shift drops out of the differences. This gives (\ref{sec:heat}.1), which also yields $v_kF_j=v_jF_k$, the identity the sharp route needs. \src{QC-inserted-heat PROOF §4; joint review HEAT §1, check.py}.
+
+\emph{One ledger.} The sign and normalization factors, in order:
+\begin{enumerate}
+\item The centered paired real part (\ref{sec:heat}.1) has sign $(-1)^{m_1+1}$ and factor $2^9D_Zv_r/\Psi$.
+\item Eleven integrated vertices and thirteen inverse-density kernels give $(-i)^{-2}=-1$. This leaves $(-1)^{m_1}$ in the oriented chart, which is the sign of the native rule. In the Euler form proof the same cancellation appears as the row transposition $(-1)^{b/2}$ against $(-i)^{-b}$.
+\item Put $d_e=v_e/\sum_iv_i$. Mark $r$ on the upper sheet sets $v_e=Ld_e/d_r$ on the region $d_r=\max_ed_e$, with absolute Jacobian $L^{12}/d_r^{13}$. By homogeneity $-12$ of $F_r\Psi^{-11/2}$ the pullback is $F_r(d)\Psi(d)^{-11/2}/d_r$, the same on every sheet, and the maximum regions tile the simplex off ties. The single projective sum is taken once.
+\item With $T_2$ radial and $T_i=T_2x_2/x_i$, the measure is $\prod x_a^{5-m_a-1/2}dx_0dx_1\prod df_a$, and the path simplices have mass $1/m_a!$.
+\item Masses: the unnormalized base $\prod x_a^{-1/2}dx_0dx_1$ has mass $2\pi$, the Dirichlet probability has mass one, and the Euler form has mass $\tfrac14$. The native quarter is counted once.
+\item The native rows $(-2,1)$, $(1,-2)$, $(1,1)$ multiply $D_Z$ by $3^5$.
+\item The real Fourier volume gives $(4\pi)^{-11}$.
+\end{enumerate}
+Hence the raw ratio is
+\[
+ (4\pi)^{-11}\cdot2^9\cdot2\pi\cdot4/3^5=\frac1{2^{10}3^5\pi^{10}} .
+\]
+The field-vector multiplication trace collects exterior masks to the front with the bottom-parity crossing signs, with the same signed conversion as E. The pairing chain gives $W_0=G_0=-i\lambda_sr^2/8=-\tfrac14$ (spin bilinear $\lambda_s=i$, $r^2=-2$ at the pure point $r\,1$) and, with $a=-\tfrac14$ and $b=-\tfrac18$ on the vector and potential pairs,
+\[
+ W=abW_0=-\tfrac1{128},\qquad G=a^2bG_0=\tfrac1{512},\qquad U_J=b^3=-\tfrac1{512},
+\]
+so that on the raw fields
+\[
+ \frac GW=-\frac14,\qquad \frac{G^2}W=-\frac1{2048},\qquad \frac{G^{12}}{W^{13}}=\Big(\frac GW\Big)^{12}\frac1W=-2^{-17}.
+\]
+The last is the loop prefactor: twelve cubic vertices and thirteen inverse pairings, the heat line included. The two raw cubic blocks are negative with the same sign on both mixed placements. The native Euler quarter, the projected trace sign and the projective sheet sum are each applied once. No sign is taken from the classical class ratio. \src{P04/dictionary §1; P02/projection §5; R23 binary/UNITS}.
+
+\emph{Projection.} In $\cB$, bridgelessness gives every vertex internal degree $\ge2$, so $J$ has at most one external potential. No scalar line can occur, since it would need an absent $\beta_0$ endpoint, so every $\nu$ survives externally. Hence the complete loop output lies in $\cB$ before any arity is selected. After $\rho$, every $\nu$ flag dies and only the cubics remain, so the projected operation is exactly ten-slot. The divergence and strength conditions require conserved loads and zero switch momentum at the vertices. The projection is a quasi-isomorphism in arity $\ge3$ by Lemma~\ref{le:koszul}.
+
+\emph{(iv).} This follows from Theorem~\ref{th:H} on the trace-tangent restriction.
+\end{proof}
+
+\paragraph{Cross-check: the sharp lower route.} The sharp lower computation integrates the same density over the minimum regions (\src{III §§1--4; r02/heat-review §§2--5}). It is an independent check, not the proof. \src{r02/heat-review §4} proves the joint lower-regulator limit for the \emph{sum} of the thirteen marks. A general markwise interchange is false at density level. On a given ray, $\epsilon=L\exp(-c/\eta)$ gives the surviving density the weight
+\[
+ \mathbf 1_{r\ \rm minimal}\,e^{-13c}+(1-e^{-13c})/13 .
+\]
+Separate sharp sheets can still have limits, and this does not exclude cancellation after angular integration. The six-cycle example concerns transverse variations and is a different counterexample.
+
+\subsection{The Euler form}
+\begin{prop}[Q5$''$]\label{pr:euler}
+Let $D=Z^t\operatorname{diag}(t)Z$ for a rank-$b$ cycle basis, $\Psi=\det D$, and $\mathcal E=\sum t_e\partial_{t_e}$. The connection $\nabla=d+\tfrac12D^{-1}dD$ is metric, with curvature $F=-\tfrac14(D^{-1}dD)^{\wedge2}$. The real-row two-form
+\[
+ c=-\tfrac12\,dD\,D^{-1}\wedge dD=2DF
+\]
+satisfies $\iota_{\mathcal E}c=0$. The holomorphic rows equal $2D\,du_\mu$, by stationarity at fixed loads.
+\begin{enumerate}[label=(\alph*)]
+\item Every averaged unmarked saturated $6b$-form on $6b$ times is horizontal, hence zero.
+\item For even $b$, with $e(D)=(2\pi)^{-b/2}\Pf(DF)/\sqrt\Psi$,
+\[
+ (-i)^{-b}(4\pi)^{-11b/2}\Psi^{-11/2}\Omega_{\rm pair}=(2\pi)^{-5b}\,d^{5b}u\wedge e(D).
+\tag{G}
+\]
+\item On the theta, $e(D)=\tfrac14\,d\mathbb P_{\mathrm{Dir}(1/2,1/2,1/2)}$, which is where the native quarter comes from.
+\end{enumerate}
+\end{prop}
+\begin{proof}
+$\iota_{\mathcal E}dD=D$ gives $\iota_{\mathcal E}c=0$, and the mean rows are horizontal by stationarity. Wick expansion of paired real rows gives $\Pf(c)=2^{b/2}\Pf(DF)$. The $5b$ holomorphic rows give $2^{5b}\Psi^5d^{5b}u$. The row transposition sign $(-1)^{15\binom b2}=(-1)^{b/2}$ cancels against $(-i)^{-b}$. The constants satisfy
+\[
+ (4\pi)^{-11b/2}2^{5b+b/2}=(2\pi)^{-11b/2},
+\]
+which was checked symbolically. For (c), on a fixed $r$-section $(DF)_{12}=r\,dp\wedge dq/(4\Psi)$, and the Jacobian of $(p,q)=(rx_2/x_0,rx_2/x_1)$ is $r^2x_2/(x_0^2x_1^2)$. Hence $e=dx_0dx_1/(8\pi\sqrt{x_0x_1x_2})$, and $\Gamma(\tfrac12)^3/\Gamma(\tfrac32)=2\pi$; both checked symbolically. \src{GEOMETRY §§1--3; REPORT §4}.
+\end{proof}
+The domain of (G) is the spatial form, before field contraction, vertex normalization, symmetrization and the graph sum. Its integral is not identified with an Euler characteristic.
+
+\subsection{Load minors, site counts and the normal gain}
+\begin{cor}[Load minors; attribution: the fourth-order team's rank-plane observation]\label{co:minors}
+Let $P$ be the matrix of holomorphic load columns and $\mathfrak d_5(P)$ the ideal of its $5\times5$ minors, modulo conservation. Every local positive-loop heat coefficient of rank $b$ given by (G) lies componentwise in the ordinary power $\mathfrak d_5(P)^b$. Consequently it vanishes to order at least $b(5-r)$ on regular one-parameter families about configurations whose loads span dimension $r$.
+\end{cor}
+\begin{proof}
+Route the loads by a fixed tree. Stationarity is one linear system for all five directions, so
+\[
+ u_{a\mu}=\sum_iq_{ai}(t)P_{\mu i}
+\]
+with $\mu$-independent coefficients. Then
+\[
+ \bigwedge_{\mu=1}^5du_{a\mu}=\sum_{|J|=5}\det(P_J)\bigwedge_{j\in J}dq_{aj}
+\]
+by multilinearity, and regrouping by cycles costs $(-1)^{10\binom b2}=1$. The Euler form is independent of the loads, and products by polynomial vertex symbols preserve the ideal. At fixed labels, jets and arity the coefficient space is finite-dimensional. The integrand has zero image modulo the ideal pointwise in $t$, and so does the coefficientwise convergent integral. For the second statement, a maximal minor of a family $M(\epsilon)$ whose value $M(0)$ has rank $\le r$ is $O(\epsilon^{5-r})$. \src{FOUR §1}.
+\end{proof}
+\emph{Check.} At $b=2$, $D_Z\in\mathfrak d_5(H)^2$ by generalized Laplace expansion. This was verified exactly on four theta shapes, together with the fact that $D_Z$ vanishes to order exactly $2$ about a random four-plane (\src{notes/checks/load-minor-check.py}). Singular polarizations, division by a minor, contact terms and momentum differentiation need a new check.
+
+\begin{rem}[Site count]
+Let $m$ be the number of internally bivalent sites. Internal degrees are $\ge2$, and the total excess is $2E-2V=2b-2$, so $m\ge3b+4$. The fraction directions enter only through the $5b$ holomorphic rows, since the Euler form is pulled back from chain totals; hence $m\le5b$. At $b=2$ this forces $m=10$ and a theta up to subdivision, with fraction degree zero in the spatial part. A sharper per-chain bound, $\min(5b-m,b-2)$, is proposed in \src{FOURTH.md}, with an exact sharpness example at four loops whose replay matches its log. It concerns the spatial integrand only and is supplementary.
+\end{rem}
+
+\begin{defn}[Normal order]\label{de:Fa}
+Let $\mathcal T_b(S)$ be the projected local heat operation at positive loop order $b$, on the projected cubic input plus conserved polynomial strength-lifted inputs, with the representatives and sewing of this section; directions are derivatives in interaction space. At each arity consider formal momenta $p_i(\epsilon)\in\mathbb C^5[[\epsilon]]$ with $\sum_ip_i=0$ identically, which at $\epsilon=0$ are generic nonzero momenta, within the conserving data of that arity, contained in a common four-plane (no rank-four span is required at small valence). Use all regular polarizations: $p_i(X_i)=0$ for vector slots, regular representatives modulo $p_i$ for potential slots, and regular coefficient jets. $F^a$ is the space of local operations vanishing modulo $\epsilon^a$ on all these families. Singular rescalings, division by a vanishing minor and momentum differentiation are not allowed.
+\end{defn}
+At nonzero momentum the transverse and quotient spaces have regular local frames, so polynomial identities of jets extend from generic plane tuples to the constrained ones on this locus.
+
+\begin{cor}[Normal gain]\label{co:gain}
+In the projected small heat model at constant switch jets, for directions $B_i\in F^{a_i}$,
+\[
+ D^j\mathcal T_b(S)[B_1,\ldots,B_j]\in F^{\,b+\sum_ia_i},
+\]
+including $j=0$.
+\end{cor}
+\begin{proof}
+If all loads lie in a four-plane, so do all internal means, and by Corollary~\ref{co:minors} the spatial load minors contribute $b$ orders. Suppose one internal mean vanishes identically for generic times and generic four-plane loads. The direction-independent scalar routing formula, applied along a single line by varying the conserved scalar coefficients along one fixed nonzero covector in the plane, shows that it vanishes for all loads. Then $Z_e\,du=0$ as a time differential with a nonzero cycle row, which forces the spatial top wedge $d^{5b}u$ to vanish. Otherwise a single dense open set makes every internal flow nonzero, and there each marked vertex has regular conserving data in the plane, with the orders $a_i$ claimed. Project to the finite-dimensional quotient at the fixed degrees before integrating the convergent coefficients. \src{joint review HEAT §3; soft/REPORT §7}.
+\end{proof}
+The estimate is for this definition and domain. It gives no bound on an independently chosen primitive or contact.
+
+\subsection{Ordered canonical flow in the heat model}\label{ssec:flow}
+\begin{cor}[Q5$'''$]\label{co:flow}
+On the affine domain $I_0+\cB$, take fixed odd trace generators $J_s\in\cB$ of arity $\ge3$ on a piecewise smooth path with uniform jet bounds, held fixed under input variations. Integrate
+\[
+ \dot T_s=X_s\circ T_s,\qquad X_s=D\Phi[J_s].
+\]
+For each fixed $s$, $[X_s,\Phi]=0$, and the time-ordered flow satisfies $DT_s\Phi=\Phi\circ T_s$. Different generators need not commute; for example $J=Y^2F_{13}F_{12}$ and $K=Y^2F_{12}^2$ fail at tree level. With the affine tree flow $\varrho_s$ and $M_s=\varrho_s^{-1}\circ T_s$,
+\[
+ \delta_{\fr}C_2=\Gamma_i-\Gamma_o,\qquad \delta_{\fr}\big(C_4-\tfrac12DC_2[C_2]\big)=\Lambda_i-\Lambda_o+DC_2[\bar\Gamma]-D\bar\Gamma[C_2],\qquad \bar\Gamma=\tfrac12(\Gamma_i+\Gamma_o).
+\]
+\end{cor}
+\begin{proof}
+With left labels, the odd-label coefficient of consistency along a fixed $J_s$ gives $DX_s[\Phi]=D\Phi[X_s]$. The valence bounds make every recursion triangular, the inverse included. Expanding $DM\,\Phi_i=\Phi_o\circ M$ to order $\lambda^4$ gives the two primitives. The symmetrized form uses
+\[
+ \delta(DC[C])=D(\delta C)[C]+DC[\delta C]-D^2\fr[C,C].
+\]
+All three identities were verified symbolically on polynomial vector fields. \src{PROOF §8; REPORT §3}.
+\end{proof}

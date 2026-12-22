@@ -1,0 +1,99 @@
+\section{Q4(ii) \textperiodcentered{} The comparison chain for \texorpdfstring{$\sC$}{C}}\label{sec:chain}
+
+The first arrow points in the direction of pullback. The arrow labelled $\cR$ is the continuation of local Ward coefficients; it is never an identity on compact test functions.
+\[
+\begin{tikzcd}[column sep=30pt,font=\small]
+\sC & \sC_*\ (P_*) \ar[l,"\su^*"'] \ar[r,"1+\hf^2g_c"] & \mathcal T_c\ (g_2) \ar[r,"\cR"] & \mathcal T^E_c\ (g_2,P_*)
+\end{tikzcd}
+\]
+\[
+\begin{tikzcd}[column sep=34pt,font=\small]
+\mathcal T^E_c\ (g_2,P_*) \ar[r,"1-\hf^2H_{\rm prof}"] & \Pfr\ (g_1,P_0) \ar[r,"\sigma"] & \bullet \ar[r,"{K_1,\,K_2,\,K_3}"] & \sH
+\end{tikzcd}
+\]
+Here $\Pfr$, the \emph{full-minimal simple instance}, has profile $g_1$ and contraction $P_0=-\mathfrak h_0K_f$ on the full minimal complex, with the free algebraic pair retained, where $\mathfrak h_0=\tfrac12(h_0\otimes1+1\otimes h_0)$.
+
+\paragraph{Leg 0: same gauge.} This leg consists of Lemma~\ref{le:shear}, Theorem~\ref{th:same} and Theorem~\ref{th:Q2}.
+
+\paragraph{Profile leg at fixed free data.} Take
+\[
+ P_{s,L}=(1-s)g_2(L\ell)P_*+sg_1(L\ell)P_0,\qquad X_L=g_3(L\ell)\,\mathfrak h_0(P_0-P_*).
+\]
+The rational difference is closed, $\DD(P_0-P_*)=0$, so $\DD X_\infty=P_0-P_*$. With $v=L\ell$, the parameter kernel is
+\[
+ -\partial_sP_{s,L}+\DD X_L=(g_3-g_1)P_0-(g_3-g_2)P_*=e^{-v}\Big[-\big(v+\tfrac{v^2}2\big)P_0+\tfrac{v^2}2P_*\Big].
+\]
+It is smooth at $\ell=0$, since the denominators are at most $\ell^2$, and rapidly decreasing. The upper kernel along the path is
+\[
+ \big[(1-s)(1+L\ell)+s\big]e^{-L\ell}K .
+\]
+On this leg $V=1$, $J=0$ and $r=0$, and $H_{\rm prof}=\int_0^1B_s\,ds$ is target minus start (\src{r05/controller/direct §4; r03/unmarked §7}). The same proof, at fixed free data on the interval with left form $e=ds$, total field $Q+e\partial_s$ and extended propagator $P_{s,L}+eX_L$, applies to the scale variation of the subtracted form family, whose profiles have denominator powers at most three and uniform coefficient bounds. On the constant classical master its $e$-component reads
+\[
+ \partial_s\mathcal B_{\log,s}(I_*)=s_*\,\mathcal B^{ds}_{\log,s}(I_*),
+\]
+so the scale class is carried unchanged to the full simple endpoint (\src{P03/source §5}). Passing on to a reduced chart uses the separate retained comparison of Section~\ref{sec:reduced}.
+
+\paragraph{Translation at the old kernel.} Insert labelled constant ghost legs with Taylor factorials. Every connected graph and its subtraction have smooth symbols at zero load. No edge, bridge status or residue changes, and the free differential kills the constant ghost. By Lemma~\ref{le:ghost} the starting local value is literally $\sigma_u\Gamma$, bivalent translated vertices included. Polynomial dependence on $u$ alone would not prove this.
+
+\paragraph{Leg 1: the shifted split.} Put $S^f_t=(\sigma_{tu}S_0)_2$ and $D_t=D_0+\alpha_t$. A term of background degree $k\ge1$ in $\alpha_t$ raises the bare vector ghost by $k-1$, and $h_0$ raises it by one. On the ghost range $[-4,3]$, a nonzero word therefore contains at most seven $h_0$'s, and
+\[
+ h_t=h_0(1+\alpha_th_0)^{-1}
+\]
+contracts $D_t$, by $D_t(1+\alpha_th_0)=(1+\alpha_th_0)D_0$. Denominators divide $\ell^7$ for $P_\infty$, $\ell^{14}$ for the rational defect, and $\ell^{21}$ for $X_\infty=-\mathfrak h_tZ$. Use the profile match
+\[
+ P_{t,L}=P_{0,L}+g_7(L\ell)\big(P_{t,\infty}-P_{0,\infty}\big),\qquad X_{t,L}=g_{21}(L\ell)X_{t,\infty}.
+\]
+Then the horizontal kernel is
+\[
+ K+\DD_tP_{t,L}=e^{-v}K_f+(g_1-g_7)(v)\,\alpha_t^{(2)}P_0 .
+\]
+It is regular at zero because $g_1-g_7=e^{-v}\sum_{a=1}^6v^a/a!$. Rational parts of the second-order connection cancel in each dilation degree. At background degree $k$ the slots of $P$ and $X$ have ghost sums $k$ and $k+1$, while $r_t$ has strictly negative slot sum. Hence $p_Lr_t=0$, the trace check of (A1). Output degrees in $u$ are bounded by $1+4m$ for the horizontal insertion and $4m$ for its primitive at arity $m$. Numerical evaluation at $u=1$ is made only on these bounded components (\src{QC I §5, (19); r06/transport §2}).
+
+\paragraph{Leg 2: the heat gauge.} At fixed shifted $Q$, interpolate $(1-t)P^-_L+tP^+_L$ from the output of leg 1 to
+\[
+ P^+_L=g_1(L\ell)\big[(i\otimes i)(-bK_{\rm mod}/\ell)+P^\perp_\infty\big],
+\]
+with the polynomial complement written with the same $n=1$ density. Both ends solve the same contraction identity, and the parameter kernel is $-\dot p_{t,L}+g_M(L\ell)\dot p_{t,\infty}$, with no new small-momentum denominators.
+
+\begin{hyp}[Ncan: classical normalization path]\label{hyp:Ncan}
+Fix the following classical data, independently of any quantum coefficient and of any graph ratio.
+\begin{enumerate}[label=(N\arabic*)]
+\item The calibrated pure point $r\,1$ of the supersymmetry ghost, with $r^2=-2$ and spin bilinear $\lambda_s=i$; the coframe $ds=i\,dT$ with Clifford orientation $+1$; and the six exterior labels of the heat model.
+\item A fixed linear cyclic splitting of the shifted free complex into the model and a polynomially contractible complement, with its inclusion $i$ and projection $\pi$ ($\pi i=1$).
+\item A fixed local canonical path, after that splitting, with generators $J_t$ starting in arity three and with uniform coefficientwise jet bounds, which takes the shifted master $\sigma S_0$ to the decoupled model master: the model differential plus the literal interaction $\pi^*I_{\rm mod}$ on the model, plus the free complement, in the declared normalization of the pairing.
+\end{enumerate}
+\end{hyp}
+\emph{Status.} (N1) is a calibration choice. (N2) and (N3) are proved in the research record: \src{QC-PW P02/projection §2} (existence theorem), \src{QC r03/chart §§3--6}, and \src{R26 contact/CHART §§1--3} with \src{audit/BV §§1--4}, which uses \src{R22 shift/LINEAR}; the replays are \src{QC-PW P02/projection/audit.py}, \src{QC r03/chart/source.py} and \src{R26 audit/bv.py}. The construction is the classical normal-form argument (see also \src{QC-PW P04/dictionary §1}): the averaged polynomial cone contraction terminates by positive momentum weight, the inverse square root fixes the pairing, after the cubic tests every remaining trace defect contains a divergence scalar, and scaling the successive generators gives a fixed normalization path. Hypothesis~\ref{hyp:Ncan} contains no numerical graph ratio, and its content can be checked from the classical master alone.
+
+\paragraph{Leg 3: canonical normalization.} This is the fixed classical path of Hypothesis~\ref{hyp:Ncan}, with generators of arity $\ge3$, $B_t=0$, and the term $-D\Gamma^{[t]}[J_t]$ counted once. The affine canonical path acts on the local identities \emph{after} specialization to constant switch jets: a generator acting on the free action generally leaves the compact domain. The path is held fixed under every variation and transported chronologically. Each coefficient involves a finite sum.
+
+\paragraph{Projected endpoint.} After the local switch quotient, choose the literal projected interaction $\pi^*I_{\rm mod}$ as the endpoint representative. The relations $\pi(1-i\pi)=0$ and $\pi i=1$ remove every complementary line at each time, polar parts included. The projected upper kernel is the model heat kernel. So the positive-scale identities restrict to the model on conserved zero-switch-load symbols. Only here is the unswitched master used, to kill $DW_L[\fr]$. $i^*$ is a chain map for the decoupled endpoint differential only (\src{r06/transport §3}).
+
+\begin{cor}[Euclidean endpoint from the simple start]\label{co:simple}
+Assume Hypothesis~MFS for each leg, Lemma~\ref{le:ghost} and Hypothesis~\ref{hyp:Ncan}. Let $\mathcal A$ be the analytic endpoint operation at the model master and $\mathcal M=i^*V\sigma$. Then
+\[
+ \mathcal A-\mathcal M\,\Gamma_{\Pfr,*}=s_{\rm mod}H_{\rm mod},\qquad H_{\rm mod}=i^*\big(V(K_1+K_2)+K_3\big).
+\]
+This uses neither the compact source law nor Theorem~\ref{th:same}. It is a statement about the analytic endpoint. The evaluation of its signed coefficient is Section~\ref{sec:heat}.
+\end{cor}
+
+\begin{cor}[Endpoint from the Lorentzian start]\label{co:endpoint}
+Under Q1, Theorems~\ref{th:same}, \ref{th:Q2} and \ref{th:Q4}, and Corollary~\ref{co:simple}, in the common coframe,
+\[
+ \mathcal A-\mathcal M\,\widehat\Gamma_*=s_{\rm mod}\Big[H_{\rm mod}+\mathcal M\big(H_{\rm prof}-g_c\big)\Big].
+\]
+No inverse of $\sigma$ acts on primitives, and the full $g_c$ is kept.
+\end{cor}
+\begin{proof}
+For Corollary~\ref{co:simple}: translation commutes with residues, regulated subtractions and the constant bracket. Legs 1--3 give $K_1,K_2,K_3$ by the target form of Theorem~\ref{th:Q4}, and the first two classical transports are identities.
+
+For Corollary~\ref{co:endpoint}: the same-gauge leg is the map $1+\hf^2g_c$ from $\Phi_\sC$ to $\Phi_c$, so $\widehat\Gamma_*-\Gamma_{c}=s\,g_c$ at the master after continuation. The profile leg gives $\Gamma_{\Pfr,*}-\Gamma_{c,*}=s\,H_{\rm prof}$. Hence $\Gamma_{\Pfr,*}-\widehat\Gamma_*=s(H_{\rm prof}-g_c)$. Apply the chain map $\mathcal M$ and add Corollary~\ref{co:simple}.
+\end{proof}
+
+\begin{rem}[Class form, trace domain and target]\label{re:classform}
+Corollary~\ref{co:endpoint} is a cochain identity for the specified path. Its class form, in the full target cohomology of the model and before any ten-input scalar reading, is
+\[
+ [\mathcal A]=\mathcal M[\widehat\Gamma_*] .
+\]
+This is the class form of the full-frame comparison for the continued compact prescription, E's (c), as used in E's OR3. The reduced P2 of E, Hyp.~6.1, concerns a matched analytic product E's (a); it follows from the reduced comparison of Section~\ref{sec:reduced} (Corollary~\ref{co:P2}) once the induced class map of $\mathcal ML$ agrees with the calibrated M6 map. If a chosen closed lift changes by $s_{\rm fr}B$, one may take the new primitive to be $H-\mathcal MB$; any two such choices differ by a cycle, and the compact law fixes its own representative. The identity holds on the trace-tangent restriction of Section~\ref{sec:heat}: inputs in $\Dhe$, and, for variations, directions tangent to it. Transport of the ordinary family (Theorem~\ref{th:Q4}) is a statement about the family; evaluating its endpoint on the trace model is a separate step, which for a variation requires a trace-tangent direction. Replacing a transported ordinary direction by a normalized small representative also requires carrying the lower history and its choices, which the two-loop master comparison alone does not do. The target class is the calibrated one, because $\mathcal M$ transports the coframe calibration (Lemma~\ref{le:coframe}) and, by Proposition~\ref{pr:Q1}(c), every closed lift of the same reduced class has the same image. Differentiating the identity requires the path itself, not only the class; this is retained for Section~\ref{sec:variation}.
+\end{rem}

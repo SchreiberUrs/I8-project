@@ -1,0 +1,152 @@
+\section{Q1 \textperiodcentered{} The classical master in Michishita's conventions}\label{sec:master}
+
+This section fixes the classical input of the whole article. The physical action and its BV completion are those of Michishita \cite{Mi16}, version~2 of arXiv:1606.08171 (5 July 2016). We write M for that paper. Equation numbers refer to the published PDF; the private verification also used the unmodified \TeX{} source, whose line numbers are recorded in Table~\ref{tab:M}. Quotations are kept apart from deductions: Table~\ref{tab:M} quotes, and everything after it is our deduction or an explicitly imported result.
+
+\subsection{What is quoted}
+M works with generators $C^{A_n}$ of reducibility level $n\ge-1$ and their antifields $C^*_{A_n}$. The physical fields are $C^{A_{-1}}$, the ghosts are $(C^{A_0})=(c_{\mu\nu},c^{ab},c^\mu,c^\alpha)$, and the tower continues with $C^{A_1}=C_\mu$ and $C^{A_2}=C$. The statistical parity is fixed by (M\,3.10) and (M\,4.3):
+\[
+ {\rm st}[C^{A_n}]=A_n+n+1,\qquad {\rm st}[C^*_{A_n}]=A_n+n,
+\]
+where the \emph{index parity} $A_n$ is $1$ if the index contains a spinor index and $0$ otherwise. In particular the gravitino $\psi_\mu{}^\alpha$ is odd, the supersymmetry ghost $u=c^\alpha$ is even, the Lorentz ghost $c^{ab}$ is odd, and both $\psi^*$ and $c^*_{ab}$ are even. This index-parity convention is the source of every sign below.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{p{3.2cm}p{1.3cm}p{1.4cm}p{7.6cm}}
+\hline
+Item & M eq. & \TeX\ lines & Content checked\\
+\hline
+antibracket & (4.6) & 632--634 & $(X,Y)=\partial X/\partial C^A\cdot(\partial/\partial C^*_A)Y-\partial X/\partial C^*_A\cdot(\partial/\partial C^A)Y$ \\
+Lorentz part of $T$ & (3.15), (3.17) & 461--465 & contraction $T^{A_0}=(-1)^{B_0}T^{A_0}{}_{B_0C_0}C^{C_0}C^{B_0}$; coefficients $i/4$ on $\bar c\Gamma^\mu c\,\hat\omega_\mu{}^{ab}$ and $i/576$ on the flux term \\
+$EE$ term & (3.20), (4.16) & 484, 714 & $E^{B_{-1}A_{-1}}=(-1)^{B_0}E^{B_{-1}A_{-1}}{}_{B_0C_0}C^{C_0}C^{B_0}$; coefficient $\tfrac14(-1)^{1+A_{-1}+B_0}$\\
+mixed term & (4.20) & 770--771 & coefficient $\tfrac12(-1)^{1+A_0+C_0}$ on $C^*_{A_0}C^*_{B_{-1}}D^{B_{-1}A_0}{}_{B_0C_0D_0}C^{D_0}C^{C_0}C^{B_0}$ \\
+$VV$ term & (4.27), (4.32) & 836--838, 871--873 & $V^{B_0A_0}=(-1)^{C_0+E_0}V^{B_0A_0}{}_{C_0D_0E_0F_0}C^{F_0}\cdots C^{C_0}$; coefficient $\tfrac14(-1)^{1+C_0+E_0}$\\
+contraction of cubic tensors & (B.1), (B.2) & 1170--1172 & $A^{A_0}=(-1)^{C_0}A^{A_0}{}_{B_0C_0D_0}C^{D_0}C^{C_0}C^{B_0}$, likewise for $B$\\
+stripping rule & after (B.8) & 1235--1244 & ``$D^{(\mu\alpha)[ab]}{}_{(\beta)(\gamma)(\delta)}$ is given just by removing $c^\epsilon$ in (B.8)'' \\
+contracted $D$ & (B.9)--(B.11) & 1245--1264 & indexed (B.9), contracted reduced (B.10) with prefactor $-\tfrac{i}{288}e^{-1}$, indexed (B.11) with explicit symmetrization\\
+$U^{[ab][cd]}$ & (D.5), (D.6) & 1636--1660 & (D.5) has unit coefficients on $\partial T^{[cd]}/\partial\psi_\mu^\alpha\,D^{(\mu\alpha)[ab]}$ and its exchange; (D.6) has $i/8$ and $i/1152$ \\
+commuting bar & after (3.15) & 453 & $\bar c_\alpha:=-(c^T\mathcal C^{-1})_\alpha$\\
+total action & (5.1) & 924--927 & $2\kappa^2\mathcal S$ is the sum of the eight listed pieces\\
+\hline
+\end{tabular}
+\caption{Locations in M used in this section. The \TeX\ lines are one-based in the unmodified \texttt{11dalg.tex} of version~2 (SHA-256 \texttt{5fe66903\ldots}); the PDF page with index $k$ shows printed page $k-1$.}\label{tab:M}
+\end{table}
+
+Two typographical points in M are recorded without consequence: the indexed metric at \TeX{} line~491 must be read as $g_{\mu\nu}$, and the braces at lines 1656 and 1659 close after $e^{d\mu_2}$ and $e^{b\mu_2}$.
+
+\subsection{Deduction 1: the contracted action coefficients}
+Write $E,D,V$ for the contracted polynomials of M (3.20), (B.8)--(B.10) and (4.27), all with both output labels upper. Here $D$ is a polynomial in the commuting ghost $u$ of degree three with values in $\Lambda^2\otimes$(gravitino) and shape $55\times352$.
+
+\begin{prop}[Contracted source coefficients]\label{pr:M1}
+In M's Lorentz variable, with the contraction conventions of (3.20), (B.1)--(B.2) and (4.27) applied uniformly, the part of $2\kappa^2\mathcal S$ quadratic in $(\psi^*,c^*_{ab})$ is
+\[
+ +\tfrac14\,\psi^{*t}E\,\psi^*\;-\;\tfrac12\,c^{*t}_{ab}\,D\,\psi^*\;-\;\tfrac14\,c^{*t}_{ab}\,V\,c^*_{cd},
+\]
+that is, the three contracted coefficients are $(+\tfrac14,-\tfrac12,-\tfrac14)$.
+\end{prop}
+\begin{proof}
+For the $E$ term, (4.16) carries $\tfrac14(-1)^{1+A_{-1}+B_0}$ and (3.20) absorbs $(-1)^{B_0}$; with $A_{-1}=1$ for the gravitino the coefficient is $\tfrac14(-1)^{2}=+\tfrac14$. For the $V$ term, (4.32) carries $\tfrac14(-1)^{1+C_0+E_0}$ and (4.27) absorbs $(-1)^{C_0+E_0}$, leaving $-\tfrac14$. For the mixed term, (4.20) has $A_0=L$ (index parity $0$) and $C_0=S$ (index parity $1$), so its indexed coefficient is
+\[
+ \tfrac12(-1)^{1+0+1}=+\tfrac12 .
+\]
+The contraction convention (B.1)--(B.2), applied to the cubic tensor $D_{\rm ind}$ in three supersymmetry indices, gives
+\[
+ D=(-1)^{C_0}D_{{\rm ind},B_0C_0D_0}u^{D_0}u^{C_0}u^{B_0}=-D_{\rm ind}(u,u,u),
+\]
+because each supersymmetry \emph{index} is odd although its ghost is even. Substituting, the mixed term is $+\tfrac12\,c^*\psi^*D_{\rm ind}(u,u,u)=-\tfrac12\,c^*\psi^*D$.
+\end{proof}
+
+The stripping rule after (B.8), read literally, identifies $D_{\rm ind}$ with the coefficient tensor of the contracted (B.8) \emph{without} the sign $(-1)^{C_0}$. The two bar signs then cancel, and one obtains the unsigned coefficient $+\tfrac12$. This reading is not merely a convention choice; it fails the classical master equation already in the coframe square:
+
+\begin{prop}[Coframe square; two independent checks]\label{pr:M2}
+Let the mixed coefficient be $\epsilon/2$ and put $L\chi=i\bar u\Gamma^ae^{b\mu}\chi_\mu/4$. In tangent coordinates the $\psi^*$ and $c^*$ parts of $2s^2e$ are
+\[
+ -\epsilon D+LE,\qquad V+\epsilon LD^t .
+\]
+\begin{enumerate}[label=(\alph*)]
+\item M's own closure relations require $D=-LE$ and $V=LD^t$; hence $\epsilon=-1$.
+\item Independently, the inverse cotangent map of the stationary split (hold $g,\theta,\widehat u,x,A,v$ fixed and vary $\widehat\psi$ by $\chi$) changes the old Lorentz ghost by ${\rm skew}(L\chi)$, so $\widehat\psi^*=\psi^*+({\rm skew}L)^tc^*$. In the reduced quadratic term this produces mixed coefficient $LE/2$, which equals $-D/2$.
+\end{enumerate}
+At the explicit commuting spinor $z=e_0+e_{17}$ of a real Majorana Clifford model, the component $(a,b,\mu,\alpha)=(0,1,8,1)$ gives $D=i/24$ from (B.10) and $LE=-i/24$ from the $E$ polynomial; thus $(s^2e)^0{}_\mu e^{1\mu}$ vanishes with $\epsilon=-1$ and equals $-i/24$ with the unsigned coefficient.
+\end{prop}
+\begin{proof}
+The displayed parts of $2s^2e$ follow from $se_\mu{}^a=(\mathcal L_xe^a)_\mu-\Lambda^a{}_be_\mu{}^b+i\bar u\Gamma^a\psi_\mu/4$ and the three quadratic source terms. The sign of the supersymmetry term is the one obtained from M (2.3) after moving the odd parameter $\xi$ through the odd gravitino and replacing it by the commuting ghost; the right derivative of the odd coframe dual reverses it once more. Part (b) uses that both old variables being varied are odd and that their even duals pull back in the cotangent one-form with the same sign. The numerical witness and the full-tensor checks of $LE=-D$ and $LD^t=V$ on all $11\cdot352^2$ entries are those of \src{P02/master §§1--3}; their replays (\texttt{lor.py}, \texttt{residual.py}) match the logs. They use a Clifford realization independent of the code that produced the coefficients.
+\end{proof}
+
+\subsection{Deduction 2: the halves in (D.5)}
+In the sector with only the supersymmetry ghost present, the $\Lambda^*\Lambda^*$ part of $s^2c^{ab}$ at $x=\Lambda=0$ is the residual
+\[
+ -qV+\tfrac12(\partial^R_\psi T^L)D^t+\tfrac12D(\partial^R_\psi T^L)^t=0,
+\tag{\ref{sec:master}.1}
+\]
+where $T^L$ is the contracted polynomial of (3.17). The expansion (D.6) carries $i/8$ and $i/1152$, exactly half of the $i/4$ and $i/576$ of (3.17), in agreement with (\ref{sec:master}.1). The unit coefficients of (D.5) are therefore correct only if $T^L$ there denotes twice the contracted polynomial. With the contracted $T$ of (3.17) the two terms need halves. A nonzero witness is the component $(i_0,j_0)=((0,1),(1,10))$ at $\psi_{0,0}=\theta$: (\ref{sec:master}.1) gives zero, while unit coefficients give $-i\theta/384$ (\src{P02/master §4}, replayed). This is a discrepancy between two intermediate displays of M under a stated contraction. It does not affect the action (5.1) or Proposition~\ref{pr:M1}.
+
+\subsection{Deduction 3: Darboux coordinates, pairing and cotangent shear}
+This article uses left derivatives and Darboux coordinates $(y,K_y)$ with
+\[
+ V^y_S=(-1)^{|y|}\partial^L_{K_y}S,\qquad \Delta=\sum_y(-1)^{|y|}\partial^L_y\partial^L_{K_y} .
+\]
+\begin{lem}[Dual sign]\label{le:Ky}
+With the same primal signs as M, the identification
+\[
+ K_y=-y^*_{\rm M}
+\]
+for every species makes $V^y_S=sy$ and $sK_y=+\partial^R_yS$, where $s=-(\mathcal S,-)_{\rm M}$ is M's differential with the gravitational factor removed. The inverse pairing, all external source derivatives and every gauge shear must be transformed together with the coordinates.
+\end{lem}
+\begin{proof}
+For even $S$ and a variable $x$ of parity $|x|$, $\partial^R_xS=(-1)^{|x|}\partial^L_xS$. By (4.6), $sy=-(\mathcal S,y)=\partial^R_{y^*}\mathcal S$ and $sy^*=-\partial^R_y\mathcal S$. Since $|K_y|=|y|+1$,
+\[
+ V^y_S=(-1)^{|y|}(-1)^{|y|+1}\partial^R_{K_y}S=-\partial^R_{K_y}S=\partial^R_{y^*_{\rm M}}S=sy,
+\]
+and $sK_y=-sy^*=\partial^R_yS$. A sign flip of a single coordinate with the bracket held fixed would fail both equations; so would reversing the mixed coefficient of Proposition~\ref{pr:M1}. In these coordinates both dual signs in each quadratic source term cancel, so Proposition~\ref{pr:M1} holds verbatim with $K$ in place of $y^*_{\rm M}$.
+\end{proof}
+
+\paragraph{Cotangent shear.} In the world-first lower coframe the free skew part $a$ satisfies $s_fa=\lambda:=\Lambda+D_{\rm sk}x$, with $D_{\rm sk}x=\partial_{[\mu}x_{a]}$. The linear Lorentz ghost shift $\Lambda\mapsto\lambda$ is extended to the cotangent bundle:
+\[
+ K'_x=K_x-D_{\rm sk}^\dagger K_\Lambda,\qquad K_\lambda=K_\Lambda,
+\]
+with the variational adjoint at opposite momentum, including integration by parts on switches, and increasing-pair normalizations. The resulting cross term is $+K_a\lambda$ in our units, so $Q_fa=\lambda$ and $Q_fK_\lambda=K_a$; in M's units it is $-a^*_{\rm M}\lambda$. The same choice gives the source term $L_K$ of Proposition~\ref{pr:R4} and its BV divergence. A reversal of the dual sign with a fixed numerical inverse kernel would change the free equation.
+
+\subsection{The master, the stationary reduction and the induced chart}
+\begin{prop}[Q1]\label{pr:Q1}
+Let $S_0^{\rm fr}=S^f+I_0$ be the full minimal master of M, (5.1), written in the coordinates of Lemma~\ref{le:Ky} with the coefficients of Proposition~\ref{pr:M1} and the cotangent shear above.
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Master equation} \st{proved in the research record}. $S_0^{\rm fr}$ is a real proper formal solution of the classical master equation on the full minimal frame, in the completed arity category at the flat zero-flux vacuum. Uniqueness up to canonical equivalence is not claimed in the family of terms with one ghost and several sources.
+\item \emph{Stationary reduction} \st{proved here}. Put $w=(a,K_\lambda)$ and $u=(K_a,\lambda)$. Setting $w=0$ and solving the stationary equations for $u$ at every retained source defines a unique formal local map $\varrho$, because the free cross Hessian is algebraic and invertible. $\varrho$ intertwines the curvatures, $D\varrho[\fr_f]=\fr_r\circ\varrho$, and at the master $I_*$ its derivative $\varpi=D\varrho_{I_*}$ is a chain map. There are a chain section $L$ and homotopy $k$ with
+\[
+ \varpi L=1,\qquad 1-L\varpi=s_fk+ks_f,\qquad \varpi k=0 .
+\]
+\item \emph{Lift independence} \st{proved here}. For the chain map $\mathcal M=i^*V\sigma$ in the calibrated chart of Hypothesis~\ref{hyp:Ncan} and every closed $Z$ in its domain,
+\[
+ \mathcal MZ-\mathcal ML\varpi Z=s_{\rm mod}\,\mathcal MkZ ;
+\]
+if $\varpi Z-Z_r=s_rB$ then $\mathcal MZ-\mathcal MLZ_r=s_{\rm mod}\mathcal M(kZ+LB)$. Hence every closed lift of a reduced class gives the same class.
+\item \emph{Second order} \st{proved here}. On a lower pair,
+\[
+ \varpi\{A,B\}=\{\varpi A,\varpi B+\tfrac12\varrho''[A,A]\}+s_r\big(\varrho''[A,B]+\tfrac16\varrho'''[A,A,A]\big).
+\]
+\item \emph{Reality of the printed terms} \st{finite check}. Under the involution of Section~\ref{sec:real}, a monomial with coefficient $i^a$ times a real tensor, $b$ minimal spinor fields or ghosts and $c$ spinor sources is fixed exactly when $b-c-2a\equiv0\bmod4$. Every printed term of M used in (5.1) passes this test, including the mixed term.
+\item \emph{Reality of the stationary reduction} \st{proved here}. Let $J$ be the involution of Section~\ref{sec:real}, and assume, as in (a), that $S_0^{\rm fr}$ is $J$-real. Then $J\varrho(I)=\varrho(JI)$ for every interaction $I$. Hence at the master every derivative is real, $J\varrho^{(k)}_{I_*}[A_1,\dots,A_k]=\varrho^{(k)}_{I_*}[JA_1,\dots,JA_k]$ for all $k$; in particular $\varpi$ commutes with $J$, and for a real lower pair $(A,B)$ the reduced pair $\varpi A$, $\varpi B+\tfrac12\varrho''[A,A]$ and the term $\varrho''[A,B]+\tfrac16\varrho'''[A,A,A]$ of (d) are real. The same holds for $\kappa\circ\varrho$ whenever the classical identification $\kappa$ composed with $\varrho$ is $J$-equivariant. In the solution lift of Proposition~\ref{pr:lift} the order-three offset $Z_r=\varrho''[A,B]+\tfrac16\varrho'''[A,A,A]+h^2C_*$ is therefore real whenever $C_*$ is real, in particular for the projected representative, where $Z_r=\varrho''[A,B]+\tfrac16\varrho'''[A,A,A]$.
+\end{enumerate}
+\end{prop}
+\begin{proof}
+(a) is proved in the research record. It rests on the following results, all as recorded in \src{QC-PW P02/master §5}:
+\begin{itemize}
+\item \emph{Noether input}: local supersymmetry of the physical action (M\,2.1) off shell with M's laws, as proved for an arbitrary parameter in \src{QC r06/noether} and \src{QC r07/fermions}. In the imported one-gravitino identity, vary all three occurrences of the potential in $c\int C\wedge F\wedge F$ before fixing $F=dx^{1234}+dx^{5678}$. The coefficient of $i\bar\xi\Gamma_{9\,10}\psi_0$ is $\sigma_{\rm or}/4-3c/2$, so $c=\sigma_{\rm or}/6=+1/6$ in our orientation (\src{QC r06/noether §1, noether-review}). The higher-fermion cancellation is a finite exhaustive computation with a written coverage argument; \src{QC r06/noether/higher} and, independently, \src{QC r07/fermions} recompute the higher tensors, with all residuals zero.
+\item \emph{Resolution input} (in the sense of \cite{BBH95}): positive-antifield exactness of the free resolution on cochain symbols (kinetic kernels are gauge images, with an injective gradient at nonzero null momentum, and the form sector is resolved by wedge with the momentum through degree three), after eliminating the momentum of one unrestricted positive ghost (\src{QC r05/classical §§2--7}, \src{r05/ct-review §§2--6}).
+\item \emph{Properness and restrictions}: the induction on the least antifield number, the persistence of at least two spinor ghosts and of $B$ only through $dB$, the eight admissible types, and the exclusion of $u^*$-contacts by tests on arbitrary source jets.
+\end{itemize}
+\emph{Reality}: the construction admits a real representative, choosing real primitives at each step (\src{QC-PW P01/real/REALITY §2}, last paragraph; \src{QC-PW P02/master §5}); (e) checks the printed terms.
+The identification of the constructed master with (5.1) is by uniqueness of the $E$ block (non-null kinetic images are transverse dual spaces, two of which span) together with Proposition~\ref{pr:M2}; the direct nonlinear residual test (\ref{sec:master}.1) is independent corroboration.
+
+(b) The fibre $w$ and $u$ form free doublets with an algebraic invertible cross Hessian, so the stationary solution exists and is unique order by order in arity. The graph $\{w=0,\ s_fw=0\}$ is invariant by the master equation, and the canonical translation of the conjugate variables straightens it without moving the retained coordinates at $w=0$. The remaining fibre interactions start with two fibre factors; the free doublet contraction removes them by Hamiltonians with at least two fibre factors. Iterating gives $\varpi=\pi U$, $L=U^{-1}\se$, $k=U^{-1}k_{\rm fib}U$, where $\pi,\se$ are the free restriction and extension, and the three identities follow from those of the free doublet contraction. Moreover $L$ preserves the bracket (\src{P04/dictionary §1}).
+
+(c) Apply $\mathcal M$ to $Z-L\varpi Z=s_fkZ+ks_fZ$ with $s_fZ=0$, and use that $\mathcal M$ is a chain map on ordinary homogeneous canonical changes with fixed pure value. The latter holds because a constant of ghost and density $(m,-m/2)$ with $m\ge2$ is absent, and Lemma~\ref{le:ghost} bounds the inserted constants.
+
+(d) Expand $D\varrho_I[\fr_f(I)]=\fr_r(\varrho(I))$ on $I=I_*+z^2A+z^4B$ to order $z^6$.
+
+(e) This is the phase-type check of \src{QC-PW P01/real/REALITY §2} against the source lines of M listed there. Its script was rerun unchanged on 22 December 2026, with output identical to the archived log (\src{beta3/reruns, RUNS.tsv}). It checks phases only. It does not check exact coefficients or the master equation.
+
+(f) The generators of $w=(a,K_\lambda)$ and $u=(K_a,\lambda)$ have multiplier $1$ in the table of Section~\ref{sec:real}, and $J$ commutes with the cotangent shear, so $J$ preserves the split. Since $J$ is an antilinear order-preserving algebra map commuting with spacetime derivatives and integration, it commutes with variational derivatives in, and restriction of, the generators it fixes. As $S^f$ is real, the stationary system $E(I,u)=\delta(S^f+I)/\delta w|_{w=0}$ satisfies $JE(I,u)=E(JI,Ju)$. By (b) its solution $u_*(I)$ is unique order by order in arity; $Ju_*(I)$ solves the system for $JI$, hence equals $u_*(JI)$, and substitution into the real functional gives $J\varrho(I)=\varrho(JI)$. Expanding $\varrho(I_*+\sum_i\epsilon_iA_i)$ in real formal parameters $\epsilon_i$, which $J$ fixes together with $I_*$, gives the statement on derivatives. Composites of $J$-equivariant maps are $J$-equivariant, and $h^2$ is real. This writes out the stronger lift sketched in \src{QC-PW P01/real/REALITY §5}.
+\end{proof}
+
+\paragraph{Scope.} The conclusions are limited to the conventions actually checked: M's Lorentz variable, the right-derivative antibracket (4.6), the index-parity contractions of Table~\ref{tab:M}, the stripped gravitational factor, orientation $\sigma_{\rm or}=+1$, and the averaged spin connection acting on spinor indices with a torsion-free symmetric connection on the world form index. A different source chart or a separately chosen higher-source representative needs its own real canonical matching (\src{QC r05/ct-review §4}). Throughout, Q1 is used only through Proposition~\ref{pr:Q1}.

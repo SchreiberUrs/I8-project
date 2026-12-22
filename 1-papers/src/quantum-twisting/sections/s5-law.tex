@@ -1,0 +1,71 @@
+\section{Q2(b) \textperiodcentered{} The continuum fixed-source law}\label{sec:law}
+
+\begin{thm}[Fixed-source law for $\sC$]\label{th:Q2}
+Let $\sC$ be the prescription of Definition~\ref{de:C}, carried to the full minimal frame by $\su^*$, and assume Q1. Let $\Phi^E$ be the field of Proposition~\ref{pr:recovery} for the Euclidean auxiliary doubled product, and $\Phi_c$ its continuation to Lorentzian local coefficients. Put
+\[
+ \Phi_\sC(I)=DZ_I^{-1}\,\Phi_c\big(Z(I)\big),\qquad Z=1+\hf^2g_c .
+\]
+\begin{enumerate}[label=(\roman*)]
+\item The compact law holds:
+\[
+ Q\mathcal T_x=D\mathcal T_x[\Phi_\sC],\qquad \Phi_\sC=\fr+\hf^2\big(\Gamma_c+\delta_{\fr}g_c\big)+O(\hf^3).
+\]
+\item The physical Ward sum of Proposition~\ref{pr:R4}, renormalized, is
+\[
+ \mathscr J_{\rm ren}=(QW)(I)\big(\su(m,\sK)\big)=D_I\mathscr F_{\rm ren}(I;\sj,\sK)\big[\Phi_\sC(I)\big],\qquad m=P_0(\ell_\sj+L_K).
+\]
+\item The map $Y\mapsto D_I\mathscr F_{\rm ren}(I;\sj,\sK)[Y]$, as a function of $(\sj,\sK)$ on the displaced-source tests, is injective on local $Y$ of both parities. Hence $\Phi_\sC$ is the unique local field satisfying (ii).
+\item $\Phi_{\sC,1}\equiv0$ and $D\Phi_\sC[\Phi_\sC]=0$ mod $\hf^3$. $\Gamma_\sC(I_0)$ is local, polynomial per arity and translation invariant, has ghost number $1$ and density $20$, and is closed. Since $\delta_{\fr}\mathcal B_{\log}=0$, the term $\delta_{\fr}g_c$ equals $\tfrac57\delta_{\fr}\mathcal B_{(2)}$. The input map $Z$ keeps the full $g_c$.
+\item For $S(z)=S_0+z^2A+z^4B+z^6X$ with $\hf=z^3h$, modulo $z^7$,
+\[
+ \Phi_\sC(S-S_f)=z^2sA+z^4\big(sB+\tfrac12\{A,A\}\big)+z^6\big(sX+\{A,B\}+h^2\Gamma_\sC(I_0)\big).
+\]
+\end{enumerate}
+\end{thm}
+\begin{proof}
+(i) Proposition~\ref{pr:recovery} gives the positive-scale law of the Euclidean auxiliary product at every $L_E>0$. The continuation of Section~\ref{sec:analytic} continues it exactly to the rotated short product at $L_E=iL$, including the one upper contraction. The zero-exponent smooth tail $R_L$ satisfies
+\[
+ [Q,\partial_{R_L}]=\partial_{K^{(2)}_L},
+\]
+where $K^{(2)}_L=(1+L\ell)e^{-L\ell}K$, continued, is the upper kernel of the double profile. This follows from the full inverse identity minus the finite-scale one. Apply $e^{\hf\partial_{R_L}}$ to $e^{W_L/\hf}$: it intertwines the upper Ward operator with $Q$. Taking the connected logarithm afterwards gives
+\[
+ Q\mathcal T_c=D\mathcal T_c\big[\fr+\hf^2\Gamma_c\big].
+\]
+Differentiate Theorem~\ref{th:same}. With $\mathcal T_x=\mathcal T_c\circ Z$,
+\[
+ Q\mathcal T_x=\big(D\mathcal T_c[\Phi_c]\big)\circ Z=D\mathcal T_c|_Z\big[DZ\,\Phi_\sC\big]=D\mathcal T_x[\Phi_\sC].
+\]
+
+(ii) The first equality is Proposition~\ref{pr:R5}. For the second, the free part $\tfrac12\Lambda(P\Lambda)$ of $\mathscr F$ does not depend on $I$, so $D_I\mathscr F=DW(I)(\su(m,\sK))$, and (i) applies at that argument.
+
+(iii) Choose $\ell_\sj=-d_{\rm field}S_f(a,\sK)$ \emph{after} differentiation, for any compact external $a$ and $\sK$. The other inverse identity gives $m=a$, which recovers every compact external argument; surjectivity of $\su$ recovers the minimal family. Thus $D_I\mathscr F[Y]=0$ for all tests forces $DW(I)[Y]=0$ on all compact arguments. At the least loop and label order of $Y$, and at the least surviving arity, $DW(I)[Y]$ is the tree singleton $Y$ plus terms that raise arity through cubic or higher unfiltered vertices, so $Y=0$. Odd $Y$ are handled by a left odd label, and labelled constants are included. The choice $\sj=0$ alone gives no injectivity; nor does knowledge of the connected value without the derivative of its own family.
+
+(iv) The one-loop and consistency statements transport by $Z$ from Proposition~\ref{pr:recovery}. For the degrees: a propagator has degree $d_i+d_j-2$, a vertex derivative degree $2-\sum d_i$, and a loop eleven. So at the constant power the external degree is $2+9b-\sum_{\rm ext}d_i$, which is density $20$ at $b=2$. Upper pairings have ghost sum $-1$ and ordinary propagators zero, which gives ghost $1$ (\src{QC I §7.2}). Translation invariance and background covariance survive the residues. Closedness is consistency at the master.
+
+(v) Expand at $I_0$. One loop is absent, and three loops begin at $z^9$.
+\end{proof}
+The local coefficient $\widehat\Gamma_*=\cR_f\Gamma_\sC(I_*)$ is the one compared in the common Euclidean coframe (Lemma~\ref{le:coframe}).
+
+\begin{cor}[Marked comparisons and the scale law]\label{co:marked}
+Let two products on the same free data, both satisfying the compact law with local fields $\Phi_a,\Phi_b$ and the injectivity of Theorem~\ref{th:Q2}(iii), be related on the complete switched family, with all variations, by
+\[
+ W_a=W_b\circ Z,\qquad Z=1+\hf^2K+O(\hf^3) .
+\]
+Then $DZ\,\Phi_a=\Phi_b\circ Z$, that is,
+\[
+ \Omega:=\Gamma_a-\Gamma_b=D\fr[K]-DK[\fr],\qquad \Omega(I_*)=s\,K(I_*)\ \ \text{at a master}.
+\]
+Applied to the rows of Section~\ref{ssec:scales}:
+\begin{enumerate}[label=(\roman*)]
+\item $\Gamma_\sC=\Gamma_c+D\fr[g_c]-Dg_c[\fr]$;
+\item the scale row gives $D\fr[\mathcal B_{\log}]-D\mathcal B_{\log}[\fr]=0$ on the entire admissible family, and $s\,\mathcal B_{\log}(I_*)=0$ at a master;
+\item the unrotated product has the same Ward field as the co-rotated one, although its action differs by the closed, generally nonreal, input $-\log\gamma\,\mathcal B_{\log}$.
+\end{enumerate}
+\end{cor}
+\begin{proof}
+Differentiate $W_a=W_b\circ Z$ on the complete family: $DW_a=DW_{b,Z}\,DZ$, with the derivative of the counterterms and of every moving argument included at each mark. The compact laws give $DW_{b,Z}[DZ\,\Phi_a]=QW_a=DW_{b,Z}[\Phi_b\circ Z]$, and injectivity of $DW_{b,Z}$ gives the first identity. Its $\hf^2$ coefficient is the displayed formula. For (ii), $\Gamma_{\rm pos}$ is independent of $m$ by Proposition~\ref{pr:recovery} and continuation, so $\Omega=0$ for the scale row. The identity says nothing about $D\fr[\mathcal B_{\log}]$ alone, nor corewise. The second statement of the first display leaves every closed addition to $K(I_*)$ undetermined. \src{P03/source §5; P01/real/SCALES §1}.
+\end{proof}
+
+\begin{rem}[Sharp lower cutoff]
+If a sharp unit $\tau_{\rm sh}$ is used instead, the comparison from the sharp product to the position product at $m=1/\tau_{\rm sh}$ differs from its co-rotated-unit version at $1/(\gamma\tau_{\rm sh})$ by $-\log\gamma\,\mathcal B_{\log}$, by the input scale law. Its existence needs the separate lower-cutoff comparison and is not used here.
+\end{rem}

@@ -1,0 +1,490 @@
+\section{The graph identity on the positive line}\label{sec:graph}
+
+This section proves Theorem~\ref{th:graph}. The native graph \(\Theta_0\) is first replaced by a fixed corner \(\Kc\) modulo a boundary of \(\Cp\) (Lemma~\ref{le:corner}). One integer row \(\lambda\), composed with the signed trace \(r\), is then shown to vanish on \emph{all} boundaries \(\delta\Cp^9\) (Proposition~\ref{pr:span}, Computation~\ref{cm:vanish}). Next \(O\) and \(\Kc\) are read with \(\lambda r\). The dimension bound in G1 then finishes the argument. We list G1--G6 in \S\ref{ssec:G} to make the dependencies explicit. Appendix~\ref{app:structure} gives the stronger structural conclusions and the scope of the independent checks.
+
+\subsection{The complex, the trace and the detector row}\label{ssec:graph-defs}
+
+Let \(L\) be a five-dimensional complex space of covectors with volume \(\Omega\), and define \(\star\) by \(\alpha(\star Z)=\Omega(\alpha,Z)\). A \emph{wave} at a momentum \(p\ne0\) is either an odd \emph{vector} \(X\in L^*\) with \(X(p)=0\), or an even \emph{potential} \(a\in L\) modulo \(p\), with field strength \(F=p\wedge a\).
+
+\begin{definition}[The positive joint complex]\label{de:Cp}
+An \(n\)-slot cochain is a graded-symmetric function of \(n\) waves at momenta \(p_1,\dots,p_n\) with \(\sum p_i=0\). It is polynomial in the momenta, multilinear in the states, and depends on potentials only through their field strengths. Working on conserved momenta builds in the quotient by total derivatives.
+
+A cochain of momentum degree \(d\) with \(v\) vector and \(f\) potential slots has \emph{weight} \(2d-2v-3f\). It is \emph{positive} if every slot carries momentum degree at least two, a potential being counted through its field strength. In slot-module language: the coefficients lie in \(\mathfrak m^2\mathcal H\oplus\mathfrak m\mathcal E\), where \(\mathcal H=(R\otimes L)/Rp\), \(\mathcal E=\ker(\inlinetikzcd{R\otimes L^*\ar[r,"p"]\& R})\), \(R=\operatorname{Sym}L^*\) and \(\mathfrak m=(p)\).
+
+For \(b\in\Lambda^2L\) the \emph{charges} act on waves by
+\[
+ Q_bX=-\iota_Xb\ \text{(as a potential)},\qquad Q_bF=\star(b\wedge F)\ \text{(as a vector)},
+\]
+as odd derivations on tuples, and dually on cochains. A cochain is \emph{joint} if all ten charges kill it.
+
+\(\Cp\) is the complex of \(SL(L)\)-invariant, positive, joint cochains of weight \(25\). Its \(n\)-slot part is \(\Cp^n\).
+\end{definition}
+
+On one wave \(\{Q_b,Q_c\}=\Omega(p,b,c)\). So on conserved tuples the total charges anticommute and square to zero, and the ordered product \(\Pi\) of the ten charges is killed by each charge. Each charge raises weight by one. Hence \(\Pi\) maps positive weight-15 cochains into \(\Cp\).
+\st{proved} \ev{R208 history/AFFINE \S1; R16 upper/PROOF}
+
+The differential is the raw binary. The \emph{mergers} at momentum \(p+k\) are
+\[
+ \mu(X_p,Y_k)=X(k)Y-Y(p)X,\qquad \mu(X_p,a_k)=X(k)a-a(X)k,\qquad \mu(a,b)=-\star(F_a\wedge F_b).
+\]
+The value \((\delta c)(w_0,\dots,w_n)\) is the sum over pairs \(i<j\) of \(\pm c(\mu(w_i,w_j),\dots)\), with the merged wave first and the graded pair-unshuffle sign. This is \(\delta=[c_3,-]\) in the raw suspended convention. Every computation below uses these mergers. A global sign of \(\delta\) does not matter for images.
+\st{imported: raw convention} \ev{R11 source/SOURCE \S1; R16 upper/PROOF; R17 physical/THETA \S1; R221 review/PATH \S2}
+
+\begin{definition}\label{de:D}
+\(D^9\subset\Cp^9\) is the span of the elements \(\Pi z\), where \(z\) runs over the invariant positive nine-slot cochains of weight 15. Put
+\[
+S_9=\Cp^9/D^9.
+\]
+\end{definition}
+
+\paragraph{The trace.}
+All 262 probe labels share one momentum configuration in \(L=\C^5\),
+\[
+ (p_0,\dots,p_7)=(e_0,e_0,e_1,e_1,e_2,e_3,\,e_0{+}e_1{+}e_2{+}e_3,\,e_0{-}e_1{+}e_3),\quad p_8=e_4,\quad p_9=-\textstyle\sum_{i<9}p_i .
+\]
+They differ only in the horizontal potentials \(A_0,\dots,A_7\). Write \(w@k\) for the wave \(w\) placed at momentum \(k\); here \(e_j\) is a potential and \(e^j\) a vector. For a ten-slot cochain \(c\) put
+\[
+ X_2(c)=\sum_{j<4}c\big(A_\bullet,\,e_j@p_8,\,(e^j{+}(p_9)_je^4)@p_9\big),\qquad
+ X_1(c)=\sum_{j<4}c\big(A_\bullet,\,e^j@p_8,\,e_j@p_9\big).
+\]
+The vector at \(p_9\) is transverse because \((p_9)_4=-1\). The signed trace is the \(\Q^{262}\)-valued linear functional
+\[
+ r=\tfrac18(X_2-X_1).
+\]
+Two colours repeat (\(p_0=p_1\), \(p_2=p_3\)). Evaluation and the binary at coincident momenta are therefore defined by polynomial continuation. Mergers of equal-colour potentials vanish identically, since \(p\wedge p=0\).
+\st{proved} \ev{R20 sign/SIGN, sign/probe.gz (last 262 records); R221 structure/CORNER \S2; R222 structure/DETECTOR \S2}
+
+\paragraph{The detector row.}
+\(\lambda\in\Z^{262}\) is an explicit primitive integer row, listed in R221 \texttt{structure/short.txt}. It has 78-bit entries, with \(\max|\lambda_i|=286386358405622215512984\) and \(\|\lambda\|_1=6008624625971726434763568\). It was found by lattice reduction in the span of 32 historical detector rows. Neither the search nor that membership is used below. \ev{R221 structure/SHORT \S1, short.txt}
+
+\subsection{The distribution complex and the graph inputs}\label{ssec:G}
+
+Let \(U_h\) be the transverse distribution row: invariant positive weight-15 seeds on \(h\) slots, modulo summed translations and charge images. Let \(d_1\) be its induced positive bracket. The filtered comparison of the polynomial, projective and quotient complexes gives, at fixed \(h\), an exact sequence
+\begin{equation}\label{eq:les}
+\begin{tikzcd}[column sep=20pt]
+ 0 \ar[r] & \mathsf K_h \ar[r] & U_h \ar[r,"c_h"] & \Cp^h \ar[r] & \mathsf S_h \ar[r] & 0 .
+\end{tikzcd}
+\end{equation}
+Here \(\mathsf K_h=H^{h+4}(\mathsf P_h)\) and \(\mathsf S_h=H^{h+5}(\mathsf P_h)\), where \(\mathsf P_h\) is the projective Dolbeault complex on \(\mathbf P(\Lambda^2L)\). The arrows intertwine \(d_1\) and \(\delta\) up to sign.
+\st{imported} \ev{R207 review/DIRECT \S\S2, 4 (5)}
+
+Put \(D'_h=\operatorname{im}c_h\). Theorem~\ref{th:strict-comparison} shows that passage to \(D'\) and then to \(\Cp\) preserves the degree-ten cohomology of \(U\). In particular \(\dim\delta D^9=353\) and \(\dim\delta\Cp^9=355\) are known before choosing test words. The graph argument below only needs the following weaker inputs.
+
+\begin{hypothesis}[G: graph inputs]\label{hyp:Glist}
+\begin{itemize}\itemsep2pt
+\item[G1] \emph{Line.} \(\dim H^{10}(\Cp)_{25}\le1\), and the map to the unrestricted integrated cohomology of the unextended algebra, \(\inlinetikzcd{H^{10}(\Cp)_{25}\ar[r]\& H^{10}(C)_{25}}\), is injective.
+\st{imported: exact ranks \(r_9=355\), \(r_{10}=699\) on \(U_9,U_{10}\) of dimensions \(431,1055\), each a modular lower bound meeting the bound from \(d_1^2=0\); identification with the relative group at grade 15; translation splitting} \ev{R205 structure/RANKS \S4, verify/ROWS \S\S2--4 with R203 ham/GF (Hamiltonian weight six); R204 verify/TRANSVERSE; R207 review/DIRECT \S5. The correction in R225 source/ORBIT \S2 concerns \(J=10\), not \(J=15\).}
+\item[G2] \emph{Strict image.} \(\operatorname{im}c_9=D^9\), \(\dim U_9/d_1U_8\le355\), and \(\mathsf K_9\) has two directions independent modulo \(d_1U_8\).
+\st{imported: a minor of rank 16363 on 16718 rows (modular lower bound on a rank); acyclicity of the total projective complex with \(\dim\mathsf K_{10}=4\) and an outgoing target of dimension 2} \ev{R205 structure/RANKS \S4; R207 review/DIRECT \S\S4, 6}
+\item[G3] \emph{Affine bound.} \(\dim\mathsf S_9\le2\). The marked defect \(\Def\) of \S\ref{ssec:span} has rank at most 1383. A marked combination with zero defect gives, after the ten charges and the sum over the nine placements of the mark, an element of \(\Cp^9\).
+\st{imported} \ev{R207 review/DIRECT table (4) at \((9,14)\); R207 history/ADJOINT; R208 history/AFFINE \S1}
+\item[G4] \emph{Measurements.} The archived modular boundary readings of Proposition~\ref{pr:strict} are reductions of rational linear functionals of the boundaries \(\delta\Pi Z_g\), for the same cochains \(\Pi Z_g\) that are evaluated in Computation~\ref{cm:vanish}. We separate four parts of this assertion.
+\begin{itemize}\itemsep1pt
+\item the input digest of Remark~\ref{re:hash}, \st{computed: provenance check};
+\item the identification of the evaluated cochains, Lemma~\ref{le:ident}, \st{proved from the code};
+\item the specialization from \(\mathbb F_{1009}\) to \(\Z_{(1009)}\), Lemma~\ref{le:special}, \st{proved};
+\item the archived panels themselves, which enter only as rank lower-bound certificates, \st{computed: modular readings by the historical evaluators; regenerated for this article from the original inputs (first, old, fresh, olddual and freshdual passes), reproducing the archived log byte for byte}.
+\end{itemize}
+\emph{Independent checks.} A second implementation of the charge action from the written rules reproduces the full set of modular readings used here and the exact cubic table (\S\ref{ssec:checks}). Remark~\ref{re:regress} gives a separate check with some shared code. \ev{R207 structure/BOUND, R208 transfer/READINGS \S\S2--6, R16 upper/PROOF}
+\item[G5] \emph{Cocycles.} \(O=[c_5,c_7]\) and \(\Theta_0\) lie in \(Z^{10}(\Cp)_{25}\), and \(r(O)=-P\), with first entry \(r(O)_0=12873/5\).
+\st{imported} \ev{R17 physical/THETA; R207 source/SEVEN; R218 transfer/CURVATURE; R20 sign/SIGN; R220 structure/RATIO \S2 (rebuild)}
+\item[G6] \emph{Corner homotopy.} \(\Theta_0-\Kc=\delta\bar H\) with \(\bar H\in\Cp^9\).
+\st{proved: Lemma~\ref{le:corner}}
+\end{itemize}
+\end{hypothesis}
+
+\begin{lemma}\label{le:strict}
+Under G2,
+\[
+\dim\delta D^9\le353 .
+\]
+\end{lemma}
+\begin{proof}
+By \eqref{eq:les} we have \(\delta c_9=\pm c_{10}d_1\). So \(\delta D^9\) is a quotient of \(U_9/(d_1U_8+\mathsf K_9)\). The dimension of \(U_9/d_1U_8\) is at most 355, and G2 gives two independent directions of \(\mathsf K_9\) in that quotient. This gives the bound. The proof of Theorem~\ref{th:strict-comparison} excludes the competing higher differentials explicitly and establishes equality without measuring any of the chosen words.
+\st{proved from G2} \ev{R207 review/DIRECT \S4; R222 review/TEST \S1}
+\end{proof}
+
+\begin{remark}[A direct recount for G3]\label{re:G3}
+The bound in G3 is the entry at \((h,j)=(9,14)\) of a finite enumeration in the dual projective (Serre, Bott) calculation.
+
+\emph{Constraint.} Here \(s=h+4-j=-1\). The sheaf index is \(k=v+2N\), with \(v\ge2\) plane factors and excess \(N\), and the Bott degree is \(q\le6\). They must satisfy
+\[
+ v+2N=7+q .
+\]
+
+\emph{Enumeration.} For each partition \(i\ge l\ge t\ge0\) of \(9-v\) (middle) or of \(8-v\) (target), put \(Q=(2-t,1-l,-i)\). Require \(Q+(8-v-N)\subset(4,3,Q)\). The two missing entries \(x>y\) give the weight \(\tau=(x+8-N,y+9-N)\). The degree \(q\) counts cross inversions, plus one on the target side when \(v+N\ne8\).
+
+\emph{Candidates with \(v+N\ne8\).} Exactly four pass the weight test, namely \((v,N)=(2,4)\), \((3,2)\), \((3,3)\) and \((5,1)\). Their required degrees \(3,0,2,0\) differ from their actual degrees \(4,2,3,3\), so none contributes.
+
+\emph{Candidates with \(v+N=8\).} Here \(q=6=N+1\) forces \(N=5\), so the unique contribution is
+\[
+ (v,N,q,\tau)=(3,5,6,(7,7)) .
+\]
+It has 7 middle and 5 target partitions. Its Koszul-corrected binary weight counts are \(69-43-43+26=9\) and \(65-43-39+25=8\), so the multiplicity is one.
+
+\emph{Conclusion.} Right exactness at the top degree gives \(\dim\mathsf S_9\le(7-5)(9-8)=2\). No dual differential touches \((9,14)\). With \(\operatorname{im}c_9=D^9\) (G2) this gives \(\dim S_9\le2\).
+
+This enumeration was reproduced twice, independently of the record's own script, by separately written code. This checks the enumeration only. The fixed-count proof cited in Appendix~\ref{app:structure} treats the low indices by a filtration and gives equality independently of the probes. The bound is matched from below by Lemma~\ref{le:probes}.
+\st{computed: exact enumeration, rational dimension upper bound} \ev{R207 review/DIRECT \S\S3--4, dual207.log}
+\end{remark}
+
+\subsection{The corner homotopy}\label{ssec:corner}
+
+The native graph has two cubic hubs joined by three ordered paths \(a=0,1,2\). Path \(a\) has \(m_a+1\) edges and \(m_a\) interior cubic vertices, each carrying one external wave with load \(h_{aj}\). In raw convention the vertices are
+\[
+C(X,Y,a_p)=-p(X)a(Y)+p(Y)a(X),\qquad C(a,b,c)=-\Omega(a,F_b,F_c),
+\]
+so that \(C(u,v,t)=\langle\mu(u,v),t\rangle\) for the pairing \(\langle X,a\rangle=a(X)=-\langle a,X\rangle\).
+
+Each edge carries the odd tensor \(K=\sum_i(X_i\otimes a_i+a_i\otimes X_i)\). Edge tensors come first, in path and edge order, then the external waves in label order. The numerator \(N\) is the Koszul-signed contraction. A cubic kills a longitudinal potential even against non-transverse vectors, so all five ambient indices may be used. Thus \(N\) is polynomial in the flows, including zero flows.
+
+Take edge fractions \(f_{ae}\ge0\) with \(\sum_ef_{ae}=1\), carrying ordinary simplex measure, and put \(u_{aj}=\sum_{e\ge j}f_{ae}\). Set
+\[
+ S_{ae}=\sum_{j\le e}h_{aj},\quad b_a=\sum_ju_{aj}h_{aj},\quad T=\sum_ab_a,\quad y_a=\zeta_aT-b_a,\quad q_{ae}=S_{ae}+y_a .
+\]
+Here \(\zeta\) lies in the closed two-simplex, and \(q_{ae}\) is the flow on edge \(e\) of path \(a\). Let \(W_a=(\zeta_0-\delta_{0a},\,\zeta_1-\delta_{1a})\), and let \(M=[W_a\otimes h_{aj}]\) have its columns in path and interior order. Summing over ordered count triples and label assignments,
+\begin{equation}\label{eq:Theta}
+\begin{gathered}
+ \Theta(\zeta)=\frac{3^5}{48}\sum_{\sum m_a=10}(-1)^{m_1}\!\int\!\det M\,N\,du,\\
+ H(\zeta^0,\zeta^1)=\frac{3^5}{48}\sum_{\sum m_a=9}(-1)^{m_1}\!\int_0^1\!\!\int\!\det[M|Z]\,N\,du\,dt ,
+\end{gathered}
+\end{equation}
+where \(\zeta (t)=\zeta^0+t(\zeta^1-\zeta^0)\) and \(Z=(\dot \zeta_0,\dot \zeta_1)\otimes T\).
+
+\paragraph{Normalization.}
+One has \(\det(W_0,W_1)=\zeta_2\), and cyclically. For \(V_0=(-2,1)\), \(V_1=(1,-2)\), \(V_2=(1,1)\) all cyclic minors equal 3. In the Laplace expansion along the five axes, path \(a\) is missing from \(5-m_a\) axes, so
+\[
+ \det M=3^{-5}\prod_ax_a^{5-m_a}\,D,\qquad D=\det[V_a\otimes h_{aj}].
+\]
+The prefactor in \eqref{eq:Theta} is thus \(\tfrac1{48}=\tfrac14\cdot\tfrac1{12}\) on \(D\): the native \(\tfrac14\) times the average over the twelve ordered presentations. Hence
+\[
+\Theta_0=\mathbb E_{\zeta\sim\mathrm{Dir}(1/2,1/2,1/2)}\Theta(\zeta)
+\]
+is the native graph, and its corner is \(\Kc:=\Theta(1,0,0)\).
+\st{proved} \ev{R17 physical/THETA (1); R221 review/PATH \S3}
+
+\begin{lemma}[Corner homotopy; G6]\label{le:corner}
+For all \(\zeta\) one has \(\Theta(\zeta)\in Z^{10}(\Cp)\) and \(H(\zeta^0,\zeta^1)\in\Cp^9\), and
+\[
+\Theta(\zeta^1)-\Theta(\zeta^0)=\delta H(\zeta^0,\zeta^1).
+\]
+Averaging over \(\zeta^1\sim\mathrm{Dir}(1/2,1/2,1/2)\) with \(\zeta^0=(1,0,0)\) gives \(\bar H\in\Cp^9\) with
+\[
+\Theta_0-\Kc=\delta\bar H.
+\]
+\end{lemma}
+\begin{proof}
+\emph{Integrands.} With the loads and states fixed, \(N\) depends on the fractions only through the offsets \((y_0,y_1)\in L^2\). So \(N\,d^5y_0\wedge d^5y_1\) is a closed form of top degree. Since \(\partial y_a/\partial u_{bj}=(\zeta_a-\delta_{ab})h_{bj}\) and \(\partial_ty=(\dot \zeta_0,\dot \zeta_1)\otimes T\), its pullbacks are \(\det M\,N\,du\) and \(\det[M|Z]\,N\,du\,dt\).
+
+Apply Stokes's theorem on the eleven-dimensional \((u,t)\)-domain of the ten-load family, with the common factor \(3^5(-1)^{m_1}/48\).
+
+\emph{Endpoints.} The faces \(t=1\) and \(t=0\) give \(\Theta(\zeta^1)-\Theta(\zeta^0)\). Here \(t\) follows the ten \(u\)'s, so \(t=1\) has sign \(+\).
+
+\emph{Path faces.} These are of three kinds: \(u_{a1}=1\) (the first load moves into the first hub), \(u_{a,m_a}=0\) (the last load moves into the second hub) and \(u_{ai}=u_{a,i+1}\) (two loads collide). On each face the remaining variables carry exactly the contracted ordinary measure, and the flows are those of the contracted graph. On the first face, define \(T\) to include the hub load. Then \(T\) is unchanged, the offset of path \(a\) grows by that load, and the prefixes shrink by it.
+
+Use zero-based indices: \(r\) for the contracted edge and \(i\) for the relevant \(u\)-coordinate (the left one at an equality). The first face has \(r=i+a\) and outward orientation \((-1)^i\). The last face and the equality faces have \(r=i+a+1\) and orientation \((-1)^{i+1}\). For an equality face, use the outward direction \(-\partial_{u_i}\) followed by the common coordinate with tangent \(\partial_{u_i}+\partial_{u_{i+1}}\). In every case the face sign is \((-1)^{r+a}\). The chart change removes \((-1)^a\), since the middle count drops exactly on path 1. The remaining \((-1)^r\) moves the odd contracted edge to the front.
+
+\emph{Four-flag identity.} The sum over the three resolutions of a four-flag vertex into two cubics joined by a new edge placed first is zero. Ordering the groups \(I,J\) costs \((-1)^{|I|}\). Contraction against the first cubic then yields the rooted vector with sign \(+\), or the rooted potential with sign \(-\). So each resolution is the insertion \(C(\mu(I),J)\). The three cancel by the Jacobi identity of the suspended bracket: vector-field bracket, Lie derivative of potentials modulo gradients, and \(\iota_{\star(F\wedge F)}F=0\) in dimension five.
+
+At a hub (three path edges, one label) all three resolutions occur as faces and cancel. At an interior collision (two path edges, two labels) exactly two occur. They sum to minus the \emph{missing branch}, a cubic receiving the two labels whose rooted output \(\mu\) feeds the graph with one load fewer. This branch is one term of the binary unshuffle of the smaller graph. Its joining edge crosses all surviving edges first, and rooting gives \(+\). The branch sum is therefore
+\[
++\delta H\ \text{(twelve surviving edges)},\qquad -\delta\Theta\ \text{(thirteen, on the eleven-load family at fixed \(\zeta\))}.
+\]
+
+\emph{Stokes.} Endpoints minus branch sum vanish. On the ten-load family this gives \(\Theta(\zeta^1)-\Theta(\zeta^0)=\delta H\). On the eleven-load family there are no endpoints, so \(\delta\Theta(\zeta)=0\). All of this is first proved at interior \(\zeta\) and generic flows, where each load varies the offset of path \(a\) by the nonzero factor \(\zeta_a-\delta_{ab}\). It then extends polynomially.
+
+\emph{Weight and Ward identities.} With \(n\) slots and \(v\) vectors, the degree including the ten determinant columns is \(d=10+2(n+2)-(n+3+v)/2\). This gives \(2d-2v-3(n-v)=25\) both for \(n=10\) and for \(n=9\), where the time column of \(H\) is one of the ten columns. All operations are \(SL(L)\)-invariant.
+
+The charges kill each edge tensor. One block is skew and reversal-invariant; the other is skew and reversal-odd, the oddness cancelled by the graded sign. They kill each cubic: on one vector and two potentials by \(\iota_X(b\wedge F\wedge F')=0\), and on three vectors by conservation and transversality. So every contraction is joint.
+
+\emph{Positivity of \(H\) itself.} Soften one external momentum to \(s\,w\), with a regular hard recoil. Its load column gives a factor \(s\). For a potential, its cubic gives a second factor \(s\) by conservation. For a vector \(X\), only the derivative of the load column contributes at first order.
+
+Delete the soft cubic. The parent has \(E=11\) edges for \(H\) (12 for \(\Theta\)) and \(E-3\) load columns. Each colouring extends uniquely, and the soft cubic gives \(-p(X)\alpha(U)\) with \(p=\pm q\), the parent flow. The contraction \(\alpha(U)\) restores the parent edge.
+
+Let \(r\) be the zero-based index of the parent edge on path \(a\), \(k\) the position of the soft vector among the external vectors, and \(r'\) the edge of the new internal vector. Writing the soft cubic last in the odd word, sorting its two odd letters costs \((-1)^{E+1-k-r'}\). For the potential on the left, \(r'=r+1\) and \(p=q\); for the potential on the right, \(r'=r\) and \(p=-q\). With the local minus, both cases give \((-1)^{E+1-k-r}q(X)\). Moving the new load column, at position \(r-a\), behind the old load columns (and before \(Z\) if present) costs \((-1)^{E-3-r+a}\), and the chart change gives \((-1)^a\). In total
+\[
+(E+1-k-r)+(E-3-r+a)+a\equiv k\pmod 2,
+\]
+so the sign is \((-1)^k\), independently of the edge.
+
+Splitting \(f_{ae}\) integrates over a length \(f_{ae}\). Let \(D_a(w)\) be the determinant with new column \(W_a\otimes w\). Using \(\sum_ef_{ae}q_{ae}=b_a+y_a=\zeta_aT\), the first-order coefficient is proportional to
+\[
+\sum_aD_a(w)\sum_ef_{ae}q_{ae}(X)=T(X)\,\textstyle\sum_ax_aD_a(w)=0,
+\]
+because
+\[
+\sum_ax_aW_a=0 .
+\]
+
+\emph{From generic frames to polynomials.} Both slot modules, and their positive parts, embed in free modules (vectors by wedging with \(p\)). Imposing the five conservation sums by their Koszul complex has no positive homology when five other slots embed. To see this, enlarge one slot to a free module, eliminate the sums, and repeat. So slot injections survive conservation. Generic vanishing of the soft jets then gives positivity one slot at a time, by right exactness with seven slots to spare. The Ward equations lift by the same injections, and reductive projection restores symmetry and invariance.
+
+These are linear conditions in fixed degree. So they persist at the endpoint \((1,0,0)\) and under the coefficientwise Dirichlet average defining \(\bar H\).
+\st{proved} \ev{R221 review/PATH \S\S2--5; closedness also R17 physical/THETA \S2}
+\end{proof}
+
+\paragraph{The corner.}
+At \(\zeta =(1,0,0)\) we have \(W_0=0\), \(W_1=(1,-1)\), \(W_2=(1,0)\), so only the counts \((0,5,5)\) survive. Since \(\det(W_1,W_2)=1\), the determinant is \(\det P\det Q\) on the two load lists. Per ordered presentation the factor is \(-3^5/48=-\tfrac14\cdot\tfrac1{12}\cdot3^5\).
+
+Exchanging the two long paths preserves the value: the edge blocks commute, and the signs \((-1)^{25}\) from the loads and \((-1)^5\) from the directions cancel. So fixing which list lies on path 1 gives the presentation weight
+\[
+(-1)^5\cdot\tfrac14\cdot\tfrac{2}{12}\cdot D,\qquad D=3^5\det P\det Q .
+\]
+Only one of the three positions of the direct edge survives. A count retaining only hub reversal would give three times the answer. Each long path must contain one of the special slots 8 and 9. The flows are \(q_{00}=b_1+b_2\) and \(q_{ae}=S_{ae}-b_a\).
+
+Both orientations are computed, and \(X_1(\Kc)=-X_2(\Kc)\). Indeed the involution fixing the horizontal plane with \(e_4\mapsto p_9\) exchanges the two orientations, and its sign is \(-1\): there are seven two-vector and five all-potential vertices. Hence
+\[
+r(\Kc)=X_2(\Kc)/4,\qquad r(\Kc)_0=\tfrac{19527}{5120}.
+\]
+Two implementations compute these values: simplex-moment tables sewn at the hubs (all 262 labels) and a direct generating-function calculation over all four hub-bit patterns (five labels). They agree exactly on those five labels, including signs.
+\st{computed: exact rational evaluation; two implementations agree on 5 of 262 labels} \ev{R221 structure/CORNER \S\S2--5; history/DIRECT \S\S1--4}
+
+These corner numbers test signs, weights and the trace. They do \emph{not} test Lemma~\ref{le:corner}, which rests on its proof alone; the synthetic checks in the record test only local conventions. \ev{R221 review/PATH \S7}
+
+\subsection{Spanning the boundaries}\label{ssec:span}
+
+Write
+\[
+R_i(p)=X_i(p),\quad M_{ij}(p)=\Omega(F_i,F_j,p),\quad S_i(p,q,w)=\Omega(F_i,p,q,w),\quad U_{ijl}=F_l(X_i,X_j),
+\]
+where \(p,q,w\) are momenta of other slots. The positive words are invariant nine-slot seeds of weight 15, of three kinds. A \emph{raw word} of length \(15-d\) has \(R\) on \(6-2d\) vectors, \(M\) on \(d\) successive potential pairs and \(S\) on three potentials. A \emph{dyad} (\(d=16-\)length) has two pure momentum determinants, \(U_{1+2d,2+2d,0}\), \(M\) on the pairs from 1 to \(2d\) and \(R\) on the remaining \(6-2d\) roles. A \emph{cubic word} has three pure momentum determinants and \(U_{3+2i,4+2i,i}\), \(i=0,1,2\).
+\(Z_g\) denotes the unnormalized graded sum over all role assignments, with the inversion sign on vectors. We use 121 raw words, 229 dyads and the 3 cubic words, numbered \(g<353\). \ev{R208 transfer/READINGS \S2; R16 upper/PROOF; R221 structure/SHORT \S2; R222 structure/DETECTOR \S4}
+
+The archived readings used below are values of the boundaries \(\delta\Pi Z_g\) up to a sign per measurement block. This is the content of the next lemma, which is proved from the code of the five evaluators in Appendix~\ref{app:ident}; that appendix also records a digest of the evaluated inputs (Remark~\ref{re:hash}) and a common evaluation of all 353 words (Remark~\ref{re:regress}).
+
+\begin{lemma}[Identification of the evaluated cochains]\label{le:ident}
+Let \(\mathsf B\) be one of the four measurement blocks: first test on raw words, projected second test on raw words, second test on dyads, or the cubic test. Then for every record \(g\) among the columns of \(\mathsf B\) and every test \(T\) of \(\mathsf B\), the archived entry satisfies
+\[
+ \text{entry}_{\mathsf B}(g,T)\equiv\varepsilon_{\mathsf B}\,\rho_T(\delta\Pi Z_g)\pmod{1009},\qquad \varepsilon_{\mathsf B}\in\{\pm1\},
+\]
+where the \emph{block sign} \(\varepsilon_{\mathsf B}\) depends on the block only, not on \(g\) or \(T\). The detector evaluator computes \(v_g=\lambda(X_2-X_1)(\delta\Pi Z_g)\) for the same seed \(Z_g\). A raw word has first and projected readings in two different blocks, so the rows of one column may carry different block signs. This is harmless for spanning, since a block sign rescales whole rows.
+\end{lemma}
+
+\begin{lemma}[Specialization]\label{le:special}
+Let \(\bar T\) be a test configuration over \(\mathbb F_{1009}\) whose pattern of repeated momentum colours includes a colour of multiplicity one, whose horizontal vectors each have a horizontal pivot with unit momentum component, and with arbitrary potentials and normal parameters. Then \(\bar T\) lifts to a conserved configuration \(T\) over \(\Z_{(1009)}\) with the same colour pattern. For every cochain \(c\) given by an integral polynomial rule, such as \(\Pi Z_g\), the merged reading \(\rho_T(\delta c)\) lies in \(\Z_{(1009)}\) and reduces to \(\bar\rho_{\bar T}(\delta c)\). The same holds for linear combinations of readings whose modular weights are lifted to integers.
+\end{lemma}
+\begin{proof}
+Lift the repeated colours to integers, and fix the singleton colour by conservation. Lift each vector except its pivot coordinate, then solve \(X(k)=0\) for the pivot; this divides by a unit. Lift everything else arbitrarily.
+
+Charges, mergers, pairings, determinants and coefficient extraction are integral polynomials in these data. So reduction commutes with evaluation. Lifted weights define rational functionals with the prescribed reductions. The lower-left block of a stacked matrix is kept as computed, not set to zero.
+\st{proved} \ev{R208 transfer/READINGS \S2; R222 review/TEST \S2}
+\end{proof}
+
+\begin{proposition}[Strict boundaries]\label{pr:strict}
+Under G2 and G4, the 353 boundaries \(\delta\Pi Z_g\) are independent, and
+\[
+\delta D^9=\operatorname{span}_\Q\{\delta\Pi Z_g\}_{g<353}.
+\]
+\end{proposition}
+\begin{proof}
+\emph{The readings.} Stack merged-test readings, each pulling a ten-slot test back through the binary and extracting a normal coefficient: the 111 first measurements, the old and eighteen new projected second measurements, and the second measurements on 248 labels. \emph{Raw and dyad columns.} The first and projected measurements vanish on dyads modulo 1009, because the two pure determinants of a dyad use both normal powers. On raw rows \(0,\dots,120\) and on 229 of the 248 dyad rows, the two square blocks have residues 376 and 602. So the 350-square minor is block triangular modulo 1009, and whatever its lower-left block,
+\[
+\det\equiv376\cdot602\equiv336\pmod{1009}.
+\]
+By Lemmas~\ref{le:ident} and~\ref{le:special} this is the reduction of a rational minor of readings of the 350 boundaries, up to the block signs \(\varepsilon_{\mathsf B}\) of the rows.
+
+\emph{Cubic columns.} The three cubic words keep three pure determinants, hence three normal powers, under charges and mergers. So their columns vanish \emph{exactly} on those 350 rows. Three further integer tests at cubic order give an exact \(3\times3\) determinant \(52672757760\). A second frame gives \(-19110297600\).
+
+Hence the 353 boundaries are independent. They lie in \(\delta D^9\), which has dimension at most 353 by Lemma~\ref{le:strict}, so they span it.
+
+\emph{Recomputed values.} The replay of the probe-and-minor script recomputes from its input arrays (the archived modular panels) the residues 376 and 602 and their product 336. It also recomputes the probe values 1728 and \(-864\) of Lemma~\ref{le:probes}. In the present run this replay reproduced its log exactly. Regenerating the input panels themselves from the original inputs is a distinct claim. It was carried out for this article: the regeneration passes of the panel script (first, old, fresh, olddual, freshdual) rebuild the input panels from the original inputs, and their output reproduces the archived log byte for byte (1275 s). The replay of the cubic script recompiles the cubic evaluator and regenerates its signed entries, with the same code. It recomputes both cubic determinants \(52672757760\) and \(-19110297600\), and passes all twelve signed reference checks against the independent earlier prediction. The replay of the selection script recomputes from the arrays the alternative pivot residues 19 and 950, whose product is \(897\bmod1009\) in the specified pivot orders. Both replays matched their logs in the present run. No value in this proof is quoted from a log without recomputation.
+\st{computed: nonzero minor mod 1009 \(\Rightarrow\) rational lower bound 350; exact integer minor; rational upper bound of Lemma~\ref{le:strict}; all recomputed by replay} \ev{R222 review/TEST \S2, strict222.log; R208 transfer/READINGS \S\S4--5; R16 upper/PROOF, replay.py --compare, replay.log; alternative minors: R221 structure/SHORT \S2, short221.py, short221.log}
+\end{proof}
+
+\paragraph{Marked words and completed currents.}
+The marked family has 1394 nine-slot words of input grade 15: 1009 of length 15, 383 of length 14, and the two length-14 words
+\[
+(1,7,2,3,0,2,4,5,1,3,8,2,3,6)\ \text{(no.~1392)},\qquad (4,5,1,2,0,1,3,7,1,2,8,2,3,6)\ \text{(no.~1393)}.
+\]
+Slot 0 is an affine vector, linear in the momentum of another slot. The seeds are
+\[
+\textstyle\prod_{i=0}^5R(i,g_i)\prod_{r=0}^2S(6{+}r;g_{6+3r},g_{7+3r},g_{8+3r})\quad\text{(length 15)},
+\]
+\[
+R(0,g_0)R(3,g_1)U(1,2,4)\textstyle\prod_{r=0}^3S(5{+}r;g_{2+3r},g_{3+3r},g_{4+3r})\quad\text{(length 14)}.
+\]
+The hard slots are positive, and slot 0 has degree one.
+
+After the ten charges, which act trivially on the affine jet \(\mathfrak j=\operatorname{End}(L)/\C\), the projection of the marked slot to \(\mathfrak j\) is the defect
+\[
+\inlinetikzcd{\Q^{1394}\ar[r,"\Def"]\&(\mathfrak j\otimes D^8_{\rm full})^{SL(L)}}.
+\]
+
+\(\Ev\) is the \(1383\times1394\) integer matrix of evaluations of \(\Def\) on two integral hard profiles, with seven and eight distinct momenta. Its rows are selected from 1856 candidates and divided by their contents, and its entries are at most 472632845.
+
+\(\Lambda\) is an explicit integer \(1394\times11\) matrix. On the free coordinates \((1382,\dots,1391,1393)\) it is a positive diagonal block \(\Delta\), whose entries have 4253 to 4261 bits.
+
+\begin{lemma}[Completed directions]\label{le:kernel}
+Under G3,
+\[
+\ker_\Q\Def=\ker_\Q\Ev=\operatorname{im}\Lambda\cong\Q^{11},
+\]
+and each column of \(\Lambda\) yields, after the ten charges and the nine placements of the mark, an element of \(\Cp^9\).
+\end{lemma}
+\begin{proof}
+The square \(\Ev_J\) on \(J=(0,\dots,1381,1392)\) has determinant a unit modulo \(1009\) (the record states only this; a reproduction made for this article gives \(337\), Appendix~\ref{app:evidence}), so \(\operatorname{rank}_\Q\Ev=1383\). The rows of \(\Ev\) are functionals of \(\Def\), and \(\operatorname{rank}\Def\le1383\) by G3. So \(\ker\Def\subseteq\ker\Ev\), and both have dimension 11; hence they are equal.
+
+\(\Ev\Lambda=0\) holds exactly over \(\Z\) (15213 entries), and \(\operatorname{rank}\Lambda=11\) because \(\Delta\) is invertible. The last claim is G3.
+\st{computed: unit minor mod 1009 \(\Rightarrow\) rational lower bound 1383, meeting the upper bound of G3; exact integer identity \(\Ev\Lambda=0\); reproduced from the archived panel and kernel by an independent decoder} \ev{R222 history/EVALUATION \S\S1, 5; source/LIFT \S1; R207 history/ADJOINT; R208 history/AFFINE \S1}
+\end{proof}
+
+Let \(b^{(1)}\) carry the ten archived residues at positions \(1382,\dots,1391\) and \(0\) in the last place, and let \(b^{(2)}=(0,\dots,0,1)\). Put \(c^{(j)}=\Lambda\Delta^{-1}b^{(j)}\), and let \(\ell_j\in\Cp^9\) be the corresponding completed currents. Then
+\[
+(c^{(1)}_{1103},c^{(1)}_{1393})\equiv(909,0),\qquad (c^{(2)}_{1103},c^{(2)}_{1393})\equiv(309,1)\pmod{1009}.
+\]
+\ev{residues: R221 verify/DUAL \S2; R222 source/lift222.log}
+\st{computed: exact rational solve; residues reproduced} The choice of \(b^{(1)}\) only selects a direction.
+
+\begin{lemma}[Two elementary probes]\label{le:probes}
+For \(c\in\{2,3\}\), let \(\pi_c\) take the coefficient of \(\prod_{i<6}t_i^2\) on the nine waves \(e^1@e_0\), \(-e^0@e_1\), the potential \(e_1@(-e_0-e_1-\sum t_iu_i)\), and the soft potentials at \(p_i=t_iu_i\) with \(u_i=e_{2+(i\bmod c)}\) and \(F_i=t_i\,\iota_{e^{2+((i+1)\bmod c)}}(e_2\wedge e_3\wedge e_4)\). Both \(\pi_c\) are linear functionals on conserved polynomial cochains, and both vanish on \(D^9\). On the charged, placement-summed marked words the only nonzero values are
+\[
+\pi_2(1103)=1728,\qquad\pi_3(1393)=-864 .
+\]
+Hence, with G2 and G3,
+\[
+\Cp^9=D^9\oplus\langle\ell_1,\ell_2\rangle .
+\]
+\end{lemma}
+\begin{proof}
+\emph{Well-defined.} Each \(F_i\) contains its own momentum, because consecutive colours differ. So the probe is an honest conserved test, and no factorial division is needed.
+
+\emph{Vanishing on \(D^9\).} Let \(d=\Pi z\) with \(z\) positive. Move \(Q_{e_0\wedge e_1}\) to act first on the inputs, at sign \((-1)^9\). It kills the hard waves: they go to the potentials \(e_0\equiv0\) and \(e_1\equiv0\) modulo their momenta, and \(\star(e_0\wedge e_1\wedge k\wedge e_1)=0\). On a soft leg it creates a vector with an explicit factor \(t_i\). The positive seed needs \(t_i^2\) more on that leg, and later charges never lower this order. So the order is at least \(t_i^3\), and the coefficient vanishes.
+
+\emph{Values.} The values come from a direct integer computation. The nine remaining charges on the hard triple project to the positive alternating tensor on \(\langle e_2,e_3,e_4\rangle\). Products of four single-form determinants are then summed over the \(6!\) soft assignments.
+
+\emph{Independence.} The \(2\times2\) matrix of \((\pi_2,\pi_3)\) on \((\ell_1,\ell_2)\) is triangular, with determinant
+\[
+1728\,c^{(1)}_{1103}\cdot(-864)\,c^{(2)}_{1393}\equiv497\pmod{1009}.
+\]
+A 1009-integral rational with nonzero residue is nonzero. So \(\ell_1,\ell_2\) are independent modulo \(D^9\), and G2 and G3 give the decomposition.
+\st{proved (vanishing); computed: exact integer probe values, recomputed by the replay in the present run; nonzero residue \(\Rightarrow\) nonzero rational} \ev{R222 review/TEST \S3, strict222.log. A second pair of diagonal-trace probes, which needs a linear-extension prescription, gives 274: R221 verify/DUAL \S2, R222 source/LIFT \S2}
+\end{proof}
+
+\begin{proposition}[Spanning of boundaries]\label{pr:span}
+Under G2--G4,
+\[
+\delta\Cp^9=\operatorname{span}_\Q\{\delta\Pi Z_g\}_{g<353}+\langle\delta\ell_1,\delta\ell_2\rangle .
+\]
+\end{proposition}
+\begin{proof}
+This follows from Lemma~\ref{le:probes} and Proposition~\ref{pr:strict}. \st{proved}
+\end{proof}
+
+In fact the two displayed summands intersect trivially. Under the structural hypotheses of Theorem~\ref{th:strict-comparison}, \(\mathsf S_9\to\mathsf S_{10}\) is an isomorphism, so the images of \(\delta\ell_1,\delta\ell_2\) stay independent modulo \(D'_{10}\). Thus every degree-ten class has a strict representative, yet two extra boundaries are essential to test a functional on the full positive complex.
+
+The words do not span \(\Cp^9\). A marked word is not even an element of \(\Cp^9\), since its slot 0 is not positive. The spanning statement concerns boundaries only; \(\delta\) has rank 353 on \(D^9\) and rank 355 on \(\Cp^9\). \ev{R207 review/DIRECT \S6}
+
+\subsection{Exact vanishing of the detector on boundaries}\label{ssec:vanish}
+
+For each of the 1747 words (353 positive, 1394 bare marked) put
+\[
+v_g=\sum_{\ell=1}^{262}\lambda_\ell(X_2-X_1)_\ell(\delta\Pi Z_g)=8\lambda r(\delta\Pi Z_g)\in\Z .
+\]
+For a marked word this is the binary reading of the charged, fully symmetrized expression on conserved merged inputs. Write \(v=(v_+,v_m)\).
+
+\begin{lemma}[Trace reduction]\label{le:double}
+For every homogeneous covariant nine-slot word,
+\[
+X_2-X_1=2\Big(\sum_{\text{neutral pairs}}X_2+\sum_i(X_2-X_1)_{i,8}\Big),
+\]
+where the first sum runs over mergers of two horizontal potentials and the second over mergers of slot \(i\) with slot 8.
+\end{lemma}
+\begin{proof}
+Each labelled merger term of the one-vector test has determinant character 7: it has 27 momentum powers, nine covariant potential labels and one contravariant vector. Consider the map of determinant \(-1\) fixing the horizontal plane, with \(e_4\mapsto p_9\). It exchanges the distinguished slots together with the transverse correction, and the exchanged states have opposite parity. So \(X_1=-X_2\) on each neutral pair. Likewise the attachment at 8 in \(X_1\) is minus the attachment at 9 in \(X_2\), and conversely.
+
+The merger of the two distinguished slots vanishes by determinant degree, and equal colours give zero. This leaves 21 unordered colour pairs. Jointness is not used, so the identity holds on individual marked words. The seven-neutral Ward formula gives the same relation independently.
+\st{proved} \ev{R222 review/TEST \S4; R221 horizontal/WARD; R222 verify/REDUCED \S1}
+\end{proof}
+
+\begin{computation}[Exact vanishing]\label{cm:vanish}
+Over \(\Z\),
+\[
+v_+=0\ \ (353\text{ entries}),\qquad v_m\Lambda=0\ \ (11\text{ entries}),
+\]
+while 1392 of the 1394 entries of \(v_m\) are nonzero, with up to 100 bits (e.g.\ \(v_{m,0}=-1910803834233578630888722944\)).
+\end{computation}
+\noindent\textit{Certificate.} The 21 merger groups were contracted in a single C\(++\) implementation, using signed 128-bit arithmetic with overflow trapping, checked final additions and unit-determinant integral frames. It produced 161,989,025,962 terminal monomials. Cross-group sums and the products with \(\Lambda\) use unbounded integers. An independent implementation through the seven-neutral Ward reduction agrees modulo 1009 on 9 words (four positive, one cubic, four marked) in all 21 groups. These 189 comparisons are corroboration, not proof. From the archived per-group totals, \(v_+=0\), the count 1392 and \(v_m\Lambda=0\) were reproduced with an independently written decoder. For this article the affine integer panel and the eleven kernel solves were regenerated from the original inputs and reproduce the archived logs byte for byte; all 21 per-group contractions were regenerated from the original inputs, about 161 billion terminal monomials, and reproduce the archived totals exactly, so that the comparison run reproduces the archived log byte for byte. This is a rerun of the same implementation, not a second one.
+\st{computed: exact integer identity, full calculation in one implementation} \ev{R222 structure/DETECTOR \S\S2--6, direct222.log; verify/REDUCED}
+
+The test is robust to word normalizations. The positive part and Proposition~\ref{pr:strict} are insensitive to a scalar per word. A per-word scalar common to \(\Ev\) and \(v_m\) rescales \(\Lambda\) inversely and leaves \(v_m\Lambda\) unchanged. The probe matrix is triangular. A genuine mismatch between the conventions of \(\Ev\) and \(v_m\), by contrast, would generically make \(v_m\Lambda\ne0\). Exact vanishing of eleven combinations of 1392 nonzero entries with 4266-bit coefficients is therefore strong evidence that both codes evaluate the same cochains.
+
+\begin{corollary}\label{co:descends}
+Under G2--G4,
+\[
+\lambda r(\delta\Cp^9)=0,
+\]
+so \(\lambda r\) induces a functional \(\inlinetikzcd{H^{10}(\Cp)_{25}\ar[r,"\lambda r"]\&\Q}\).
+\end{corollary}
+\begin{proof}
+By Proposition~\ref{pr:span}, \(v_+=0\) covers \(\delta D^9\). The \(\ell_j\) are combinations of columns of \(\Lambda\), so \(v_m\Lambda=0\) covers \(\delta\ell_j\). \st{proved}
+\end{proof}
+
+\subsection{Proof of the graph identity}\label{ssec:graph-proof}
+
+\begin{computation}[Readings]\label{cm:readings}
+\[
+\lambda r(O)=-\frac{545146102434538042914176}{5},\qquad \lambda r(\Kc)=\frac{38330585327428456142403}{20},
+\]
+and exactly
+\[
+\frac{\lambda r(\Kc)}{\lambda r(O)}=-\frac9{512}.
+\]
+\end{computation}
+\noindent These use \(r(O)\) from G5 and \(r(\Kc)\) from \S\ref{ssec:corner}. All 262 entries of \(r(\Kc)+\tfrac9{512}r(O)\) are nonzero, so this is not a proportionality of vectors.
+\st{computed: exact rational arithmetic, reproduced independently} \ev{R221 structure/SHORT \S1, short221.log; R20 sign/trace.log; R221 corner221.log}
+
+\begin{proof}[Proof of Theorem~\ref{th:graph}]
+By Corollary~\ref{co:descends}, \(\lambda r\) is defined on \(H^{10}(\Cp)_{25}\), and by Computation~\ref{cm:readings} it is nonzero on \([O]\). With G1 this gives
+\[
+H^{10}(\Cp)_{25}=\Q[O].
+\]
+By G5 and Lemma~\ref{le:corner}, \([\Theta_0]=[\Kc]\). Writing \([\Theta_0]=t[O]\) and applying \(\lambda r\) gives \(t=\lambda r(\Kc)/\lambda r(O)\). Thus
+\[
+[\Theta_0]=-\frac9{512}[O]\quad\text{in } H^{10}(\Cp)_{25}.
+\]
+By the injection in G1 the identity holds in \(H^{10}(C)_{25}\) as well. The steps up to \(\lambda r(O)\ne0\), which use neither \(\Theta_0\) nor the corner, are also the proof of Proposition~\ref{pr:Osurvives} that \([O]\) survives unrestricted boundaries.
+\st{proved under G1--G5 and Lemma~\ref{le:corner}}
+\end{proof}
+
+\begin{remark}[One row]
+The proof uses the single row \(\lambda\). It does not assert that the 32 historical rows descend to cohomology. Those rows kill \(r(\Kc)+\tfrac9{512}r(O)\), and \(\lambda\) lies in their span. So the value \(-9/512\) is not evidence beyond the corner calculation; what this section adds is the descent of \(\lambda r\). \ev{R221 structure/CORNER \S1}
+\end{remark}
+
+\subsection{Scope, conventions and assumptions}\label{ssec:graph-scope}
+
+\begin{remark}[Scope of independence]
+The proof uses the measured modular panels as rank lower bounds, the classical column \(r(O)\) and G1--G3. It computes \(r(\Kc)\) from the probe data. It requires neither archived graph worker sums, completeness of the historical 430-column attachment table, an order-9214 minor nor a graph derivative as a basis column.
+\ev{R208 transfer/READINGS \S6; R220 structure/RATIO \S2}
+\end{remark}
+
+\begin{remark}[Quantities of size \(9/512\)]
+They are related through \(r(O)=-P\). None of them is a physical coupling, and none should be identified with another by magnitude alone.
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{5.4cm}>{\raggedright\arraybackslash}p{2.3cm}@{}}
+\toprule
+Quantity & Value & Meaning & Source \\ \midrule\endhead
+\(r(O)\) & \(-P\); \(r(O)_0=12873/5\) & signed trace of \(O\) & R20 SIGN \\
+\(\phi P\), \(\phi r(O)\) & \(+1\), \(-1\) & historical row \(\phi\) & R220 RATIO \\
+\(\phi r(\Theta_0)\) & \(+9/512\) & archived worker sums & R220 RATIO \S2 \\
+\(\phi r(\Kc)\) & \(+9/512\) & new corner & R221 CORNER \\
+\(\lambda r(O)\) & \(-\tfrac{545146102434538042914176}{5}\) & detector on \(O\) & R221 SHORT \\
+\(\lambda r(\Kc)\) & \(+\tfrac{38330585327428456142403}{20}\) & detector on the corner & R221 SHORT \\
+\([\Theta_0]/[O]\) & \(-9/512\) & class ratio & this section \\
+S3 \(c\) & \(+9/512\) & \(N\!\cdot\!A=c\,N\!\cdot\!P\), with \(A=(X_2-X_1)/8\) the twisted package sums, measured against \(P=-r(O)\) & S3 Thm.~5.1, Cor.~5.2 \\
+S3 \(b_3^{\rm pkg}\) & \(-9/512\) & coefficient in \(A+b_3P\in D(J)\), i.e.\ \(r(\Theta_0)\equiv b_3r(O)\); same meaning as the class ratio; the 1 December 2026 correction only renamed it & S3 \S3 \\
+S3 \(c_*\) & \(+9/512\) & \(-C/L\) with \(C=-1/55296\), \(L=1/972\) in package units; not a class ratio & S3 \S3 \\
+\bottomrule
+\end{longtable}}
+\noindent The S3 read \(A\) is identified with \(r(\Theta_0)\) only through the historical link identification. The present proof never uses \(A\).
+\end{remark}
+
+\begin{remark}[What is assumed here]\label{re:graph-assumed}
+\begin{itemize}\itemsep1pt
+\item \emph{G1.} Theorem~\ref{th:strict-comparison} proves equality from the structural inputs of Appendix~\ref{app:structure}. The injection uses the separate argument with rotations and five translations.
+\item \emph{G2 and G3.} The same comparison identifies the strict image and gives the two-dimensional quotient. Proposition~\ref{pr:adjoint} identifies the target of the defect and proves surjectivity using the unit minor. The proof also gives the completion step for zero defect, following \ev{R208 history/AFFINE \S1}.
+\item \emph{G4.} The input digest records provenance. Lemmas~\ref{le:ident} and~\ref{le:special} identify the cochains and justify specialization. The independent panel calculation in \S\ref{ssec:checks} exercises the projected second test as well. It shares the definitions and the prescribed inputs.
+\item \emph{G5.} Proposition~\ref{pr:seven-current} and its proof give the current, the signed column and the native cocycle, using the detailed arguments in the accompanying proof notes.
+\item \emph{G6} is proved in Lemma~\ref{le:corner}. The face signs and the soft-vector sign are written out; the four-flag Jacobi identity and the slot-injection step are given in outline.
+\item \emph{Exact computations.} The affine panel, kernel solves and all 21 per-group contractions were regenerated from the original inputs with the original implementations. Section~\ref{ssec:checks} distinguishes exact checks on those arrays from independent reconstruction of selected entries.
+\end{itemize}
+The identification of \(\Theta_0\) with the analytic two-loop Ward term belongs to Section~\ref{sec:transport}.
+\end{remark}

@@ -1,0 +1,428 @@
+\section{The ordinary group, the classical reading and detection}\label{sec:line}
+
+This section proves the reading part of Theorem~\ref{th:classical} and Theorem~\ref{th:line}, in the order of \S\ref{ssec:order}. The proof of Theorem~\ref{th:group} is summarized in \S\ref{ssec:group-summary} and given in Appendix~\ref{app:group}. It also discharges Hypothesis~\ref{hyp:ref} from two imported results (Lemma~\ref{le:refpair}). The arity statement in Theorem~\ref{th:classical} is not proved here.
+
+The logic of the converse is short. The reading \(\e\) is a linear functional on a subspace \(\mathcal D\) of a space of dimension at most one. The classical calculation shows that the translate of the ordinary mixed curvature of one compatible pair with \(\Kd\ne0\) lies in \(\mathcal D\) with nonzero reading. Hence \(\mathcal D\) is the whole line and \(\e\) is injective. Vanishing of the reading of an ordinary closed source then makes the source exact in the ordinary complex itself, at all arities. At no point is a shifted primitive pulled back to an ordinary one. The work lies in the inputs:
+\begin{itemize}\itemsep1pt
+\item the comparisons that bound \(\dim H^1(\I_{20})\) (\S\ref{ssec:route});
+\item the survival of \([O]\), which takes the boundary calculation of Section~\ref{sec:graph} (\S\ref{ssec:Osurvives});
+\item the chart in which the reading is taken (\S\ref{ssec:classical});
+\item the existence of a reference pair (\S\ref{ssec:refpair}).
+\end{itemize}
+The converse is independent of the graph cocycle \(\Theta_0\), the corner homotopy and Theorem~\ref{th:graph}, but it uses the boundary calculation of Section~\ref{sec:graph}.
+
+\paragraph{Notation for this section.}
+The letters \(A,B\) are reserved for the deformation coefficients. \(\mathsf N\) is the Spin-basic polynomial normal complex at point density nine, graded by \(t\) (ordinary point ghost number minus eleven), with all wave counts \(n\ge0\) and differential \(\mathbb D\). \(\mathsf G\) is the complex of compact-invariant Dolbeault currents on \(\mathbf P(S_{32})\cong\mathbf P^{31}\) with the curvature-corrected differential, and \(\mathsf T=\mathsf G/\mathsf N\) is the \emph{top quotient}. \(\mathcal E\) is the relative distribution complex of \(E(5|10)\) at input grade fifteen, graded by \(t=h-s-9\) (\(h\) positive letters, \(s\) distribution orders). \(H^j_{\rm rel}(E)_N\) and \(E^j_N\) are the relative (to \(\mathfrak{sl}_5\)) and absolute continuous cohomology of the unextended \(E(5|10)\) in length \(j\) and input grade \(N\). \(C\) is its unrestricted integrated polynomial complex on vector and potential slots, and \(U_h,\mathsf K_h,\mathsf S_h,c_h\) are as in~\eqref{eq:les}.
+
+\subsection{The comparison route}\label{ssec:route}
+
+Hypothesis M3 is used in the following form. For C2 the primary route is listed first and the alternative named.
+
+\begin{hypothesis}[M3 in detail: comparisons]\label{hyp:M3}
+\begin{description}\itemsep2pt
+\item[C1] \emph{Descent.} Horizontal descent, projection to the Euler shell, passage to the strength subalgebra and normal coordinates induce isomorphisms
+\[
+   H^g(\I_{20})\cong H^g(\mathsf N)\qquad(g=0,1).
+\]
+(The form-ghost tower leaves one odd last scalar of ghost number three; the rotation Casimir kills invariant coefficients of horizontal degree \(1\le p\le10\).) \st{imported: argument} \ev{R203 structure/DESCENT \S\S2--5 (1); review/SHELL \S\S2--3 (2); inputs R140 critic/END (2), R201 review/LAWS}
+\item[C2] \emph{Currents to the exceptional rows.} For \(-1\le t\le2\),
+\[
+   H^t(\mathsf G)\cong H^t(\mathcal E)_{15}\cong H^{14+t}_{\rm rel}(E)_{15}.
+\]
+The first isomorphism is localization on the pure orbit with the formal adjoint and rigidity, the open complement being acyclic because the relative binary Hamiltonian complex of weight six is acyclic in every length. The second interpolates on projective bivectors, again at weight six. \st{imported: argument; weight six by exact ranks} \ev{R203 structure/TOTAL \S\S2--4, R219 structure/GLOBAL \S1, R205 verify/ROWS (1), R203 ham/GF; inputs R198 structure/FORMAL, CONE, bracket/PAIR, BRACKET, physical/ADJOINT; R199 physical/PAIR-AUDIT, arity/WEIGHT; R200 arity/RIGIDITY, ANCHOR. Alternative: primal incidence, R219 review/EULER (6), R207 verify/GEOMETRY \S\S2--5, R208 review/GEOMETRY \S2}
+\item[C3] \emph{The distribution row.} Filtering \(\mathcal E\) by \(h\) gives first-page groups \(C_{h,s}\), and a differential of page \(j\) changes \((h,s)\) by \((j,j-1)\). The row \(s=0\) is \(C_{h,0}=U_h\), with the positive bracket \(d_1\) and dimensions
+\[
+   (\dim U_h)_{h=7}^{15}=(7,83,431,1055,1442,1185,579,157,20),\qquad U_h=0\ (h\le6).
+\]
+Off this row, only the following is used: \(C_{h,s}=0\) for \(h\ge11\) and \(s>0\); \(C_{10,1}\cong\C\); \(C_{10,s}=0\) for \(s>1\). (There are other terms with \(s>0\) at \(h\le9\), in negative total degrees.)
+The rank \(r_{h-1}\) of \(d_1\) out of \(U_{h-1}\) equals \(\operatorname{rank}_\Q[L_h,D_{h-1}]-\dim R_h+\dim U_h\), with \(R_h\) the raw row and \(L_h\) the odd action. \st{imported: exact characters; argument} \ev{R203 pure/EDGE \S\S1, 5, 6; R204 verify/TRANSVERSE \S\S2--5; R205 structure/RANKS \S1 (1)}
+\item[C4] \emph{The positive row.} In lengths \(j\le15\), filtering \(H^\bullet_{\rm rel}(E)_{15}\) by the number \(h\) of positive arguments leaves only the row \(j=h+5\), namely \(\Cp^h\) with \(\delta\), compared with \(U_h\) by~\eqref{eq:les}. In particular
+\[
+   H^{15}_{\rm rel}(E)_{15}\cong H^{10}(\Cp)_{25},\qquad
+   H^{14-i}_{\rm rel}(E)_{15}\cong\ker\big(\inlinetikzcd{\Cp^{9-i}\ar[r,"\delta"]\&\Cp^{10-i}}\big)/\delta\Cp^{8-i}\quad(i=0,1),
+\]
+and inserting five translations embeds \(H^{10}(\Cp)_{25}\) in \(H^{10}(C)_{25}\). For \(h=7,\dots,10\), \(\dim\mathsf K_h=0,1,3,4\) and \(\dim\mathsf S_h=0,0,2,2\). \st{imported: argument with exact enumeration} \ev{R207 review/DIRECT \S\S2--6, table (4), (5); R219 structure/GLOBAL (3)--(4)}
+\item[C5] \emph{The incoming row.} \(\dim H^{-1}(\mathsf T)\le\sum_{n\le4}\dim D_n\). Here \(D_n\) is the cokernel of the free supersymmetry and translation images in the Spin-invariant \(n\)-wave products of density four. \st{imported: argument} \ev{R219 horizontal/INCOMING \S1 (1)--(2)}
+\item[C6] \emph{Four lifts.} The undifferentiated strength invariants \(\mathcal I_4=(\operatorname{Sym}^4\Lambda^4V_{11})^{\rm Spin}\) span \(D_4\). Their connecting images are polynomial cocycles beginning at four waves and lift to full integrated classes. The total charge product on \(\mathcal I_4\) has a two-dimensional kernel, on which the five-wave reading is an isomorphism onto a two-dimensional space of regular quintics. \st{imported: argument and exact kernel vectors} \ev{R200 structure/FOUR (1)--(2); R202 quintic/QUARTIC \S\S2--3 (1)--(3); R201 structure/PRODUCT, review/DIRECT; R203 review/SHELL \S\S3--4}
+\end{description}
+\end{hypothesis}
+
+For the part of C3 and C4 concerning the positive line, Appendix~\ref{app:structure} gives a direct comparison, using the fixed-count geometry and independently constructed matrices. It does not use C1, the comparison from ordinary currents in C2, or C5--C6.
+
+The weight-six acyclicity in C2 was recomputed independently for this article. In the relative Chevalley--Eilenberg complex of formal Hamiltonians in two variables modulo constants, relative to the quadratics, the coinvariant chain dimensions at total input grade six are \(1,2,4,8,6,1\) in lengths \(2,\dots,7\), and the boundary ranks exhaust them. The same code gives acyclicity at grades \(2,4,10\) and exactly one class, in length seven, at grade eight, matching the record. \st{computed: modular ranks used only as rational lower bounds; homology upper bound zero} \ev{Appendix~\ref{app:evidence}, checks made for this article; R203 ham/GF; R225 source/ORBIT \S2}
+
+\subsection{The ordinary group}\label{ssec:group-summary}
+
+Theorem~\ref{th:group} is proved in Appendix~\ref{app:group}. The route is the following.
+\begin{itemize}\itemsep1pt
+\item \emph{Ghost one.} C1, the top-quotient lemma (Lemma~\ref{le:topquotient}: the quotient of currents by polynomials has no cohomology in degrees \(\ge0\)) and C2 identify \(H^1(\I_{20})\) with \(H^1(\mathcal E)_{15}\). By C3 this is \(1055-r_9-r_{10}\). Modular minors give the rational lower bounds \(r_9\ge355\) and \(r_{10}\ge699\), hence
+\[
+   \dim H^1(\I_{20})\le1 ,
+\]
+which is all that detection uses. With the neighbouring bounds \(r_8\ge76\) and \(r_{11}\ge743\), square-zero closes them to equality, so the dimension is exactly one (Proposition~\ref{pr:ghostone}).
+\item \emph{Ghost zero.} \(H^0\) of the currents vanishes by a rank squeeze on \(\Cp^h\) (C4). The top quotient contributes at most the four strength invariants (C5), and the four lifts are independent (C6). So \(\dim H^0(\I_{20})=4\) (Proposition~\ref{pr:ghostzero}). An Euler-characteristic count, \(\chi(\mathsf T)=-4\), \(\chi(\mathsf G)=-1\), \(\chi(\mathsf N)=3\), checks this independently of the positive-row ranks, the low-wave minors and the lifts (Computation~\ref{cm:euler}).
+\item \emph{Other degrees.} Negative degrees and ghost two vanish (Proposition~\ref{pr:outside}).
+\end{itemize}
+The top quotient leaves ghost degree one untouched but carries all of ghost degree zero (Remark~\ref{re:spin-top}).
+
+\subsection{Survival of \texorpdfstring{\([O]\)}{[O]} under unrestricted boundaries}\label{ssec:Osurvives}
+
+\begin{proposition}\label{pr:Osurvives}
+\([O]\ne0\) in \(H^{10}(\Cp)_{25}\), which is the line \(\Q[O]\). The inclusion of positive into unrestricted cochains induces an injection \(\inlinetikzcd{H^{10}(\Cp)_{25}\ar[r,hook,"i"]\&H^{10}(C)_{25}}\), so
+\[
+   i[O]\ne0 .
+\]
+\st{proved from the boundary calculation of Section~\ref{sec:graph}: G2--G4, the completed directions (Lemma~\ref{le:kernel}), the two probes (Lemma~\ref{le:probes}) and the exact integer computation (Computation~\ref{cm:vanish}), together with the classical part of G5 and C4. No graph transgression, no \(\Theta_0\), no corner and no Theorem~\ref{th:graph} is used.} \ev{R222 review/TEST \S1, structure/DETECTOR; R221 structure/SHORT \S1; R207 review/DIRECT \S5}
+\end{proposition}
+
+\begin{proof}
+By Corollary~\ref{co:descends}, the detector row annihilates all boundaries:
+\[
+   \lambda r(\delta\Cp^9)=0 .
+\]
+The classical part of G5 gives \(O\in Z^{10}(\Cp)_{25}\) and \(r(O)=-P\). The first value of Computation~\ref{cm:readings} is
+\[
+   \lambda r(O)=-\frac{545146102434538042914176}{5}\ne0 .
+\]
+So \(O\notin\delta\Cp^9\), that is, \([O]\ne0\). By C4, \(H^{10}(\Cp)_{25}\cong H^{15}_{\rm rel}(E)_{15}\), which has dimension at most one by Proposition~\ref{pr:ghostone}. Alternatively, Theorem~\ref{th:strict-comparison} computes the dimension directly on the positive side. Hence
+\[
+   H^{10}(\Cp)_{25}=\Q[O].
+\]
+The injection \(i\) of C4 (translation splitting) gives \(i[O]\ne0\). Only this direction, from positive to unrestricted cohomology, is used below; no inverse of \(i\) on \(H^{10}(C)_{25}\) is needed.
+\end{proof}
+
+The inputs from Section~\ref{sec:graph} enter this section only here. Through this proposition they reach Lemma~\ref{le:domain}, Theorem~\ref{th:classical}, Theorem~\ref{th:line} and every later result that uses \(i[O]\ne0\). They are not used in Theorem~\ref{th:group}. The row \(\lambda\) was found by a search involving the corner, but that origin plays no role: only the identities of Corollary~\ref{co:descends} and Computation~\ref{cm:readings} are used.
+
+\begin{remark}[The bordered-minor route]\label{re:O-bordered}
+The record contains an earlier proof of \(O\notin\delta\Cp^9\) by a bordered minor.
+\begin{itemize}\itemsep1pt
+\item \emph{Upper bound.} Let \(\mathsf M\) be the historical measurement map: 111 first and 19 weighted second measurements, with the 248 second tests as bottom block. \(\delta\Cp^9\) has dimension at most \(355\) (proof of Proposition~\ref{pr:ghostzero}(a)) and contains three independent cubic boundaries killed by \(\mathsf M\). So \(\operatorname{rank}_\Q\mathsf M(\delta\Cp^9)\le352\).
+\item \emph{Lower bound.} The record supplies 352 elements of \(\delta\Cp^9\): raw words, dyads, the differentiated graph transgression, and the binary of a rationally reconstructed affine primitive. With \(\mathsf M(O)\) adjoined they have a \(353\)-minor that factors as a top determinant times a bottom determinant, \(640\cdot602\equiv851\pmod{1009}\), so \(\operatorname{rank}_\Q\mathsf M(\delta\Cp^9+\Q O)\ge353\). Before adjoining \(O\) the product is \(786\cdot602\equiv960\).
+\item \emph{Conditional input.} The membership of the graph transgression in \(\delta\Cp^9\) is the record's graph identity applied to the polynomial cubic. Without it, the remaining elements together with \(O\) give only rank \(\ge352\). This graph transgression is a different statement from the ratio theorem, Theorem~\ref{th:graph}.
+\end{itemize}
+Replays for this article recomputed the factors. The bound script gives the top determinants \(786\) and \(640\), and the bottom \(913\) of the original dyad selection, so that \(640\cdot913\equiv109\). The regeneration of the measurement panels gives the reselected bottom \(602\). Both runs matched their logs. The residues \(851\) and \(960\) are products of these replayed factors. The lifts behind the affine primitive and the graph identity are imported. The route is kept as a cross-check of Proposition~\ref{pr:Osurvives}. \st{conditional on the graph identity of the record; computed: rational upper bound \(352\); nonzero modular minor \(\Rightarrow\) rational lower bound \(353\)} \ev{R17 physical/PATH; R208 Round208 \S\S2--3, history/AFFINE, structure/LIFT, source/UPPER, transfer/readings208.log; R207 structure/BOUND, structure/bound207.log; R16 upper/PROOF}
+\end{remark}
+
+\subsection{The classical reading}\label{ssec:classical}
+
+\paragraph{The chart.}
+Hypothesis M6 supplies the following. After the shift \(\sigma\) of Lemma~\ref{le:shift} the theory is presented in the polynomial cyclic chart at the critical background: the free part is the cyclic model of odd vector and even potential superfields with their scalar partners, the classical differential has no constant term, and the interactions are in normal form. Six exterior labels occur, five antiholomorphic and one real, and cochains are traced to the top exterior component. The traces with arbitrary exterior coefficient form a differential Lie subalgebra \(\mathcal T_{\rm tr}\) whose inclusion is a quasi-isomorphism: for the free differential at every arity by contraction of independent complementary pairs, then for the full differential by arity correction. On \(\mathcal T_{\rm tr}\) the interactions are scalar in the exterior variables and coefficients multiply, so the exterior-degree-zero projection \(\pi_0\) is a strict morphism of differential graded Lie algebras. Passage to \(\mathcal T_{\rm tr}\) followed by \(\pi_0\) is therefore well defined and linear on classes. The trace subalgebra \(\mathcal T_{\rm tr}\) is not the small algebra \(\mathcal T_{\rm sm}\) of Section~\ref{sec:arity}, which consists of scalar-trace polynomials of arity at least three in the vector superfield, its scalar partner and the field strength. \st{imported: M6} \ev{R26 contact/CHART, audit/BV (1) \S\S1--4; R218 transfer/CURVATURE \S3; R224 review/FAMILY \S5}
+
+\paragraph{The free and binary pages.}
+Recall the bidegree \((T,j)\) of Lemma~\ref{le:shift}. A trace sector is labelled by the input mask \((n_1,n_2)\), with \(n_1\le5\) antiholomorphic and \(n_2\le1\) real input bits. The scalar sector is \((5,1)\): all six labels come from the inputs. Put
+\[
+   w=\frac{T-4n_1-5n_2}{3},\qquad k=j-n_1-n_2-w .
+\]
+In each sector the free cohomology has an ordinary entry \(C^k_w\) at arity \(k\), and a single-scalar entry \(b_0\,C^{k-2}_{w+5}\) at arity \(k-1\). Here \(b_0\) is the odd scalar at zero momentum. On ordinary free classes, the classical binary acts as \((G/W)\,\delta\), and the bracket of two ordinary representatives is \(1/W\) times the raw sewing \([-,-]\). Here \(W=-1/128\) and \(G=1/512\). The positive bracket used throughout is the negative of the bracket printed in~\cite{Michishita}, and the inverse odd--even pairing gives \(1/W\) on both placements. \st{imported: free calculation, sewing and units} \ev{R26 contact/DEGREE \S\S1--2; R27 review/SEW \S\S1--3 (small model), \S4 (factor \(1/W\)); R29 check/PACKET \S5 (sign and \(1/W\) for either orientation); R23 binary/UNITS}
+
+The three relevant bidegrees in the scalar sector are:
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+& \(A\) (density 8, ghost 0) & \(B\) (density 14, ghost 0) & \(\{A,B\}\) (density 20, ghost 1)\\ \midrule
+\((T,j)\) & \((40,16)\) & \((70,28)\) & \((100,41)\)\\
+\((w,k)\) at mask \((5,1)\) & \((5,5)\) & \((15,7)\) & \((25,10)\)\\
+leading free class & \(C^5_5\ni c_5\) & \(C^7_{15}\ni c_7\) & \(C^{10}_{25}\ni O\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The reading of Definition~\ref{de:reading} only involves the scalar sector, since \(T\xi\) is a class of the scalar complex \(\pi_0\mathcal T_{\rm tr}\). There the free page is very short. At \(j=41\) it has the ordinary entry \(C^{10}_{25}\) at arity ten and the scalar entry \(b_0C^8_{30}\) at arity nine. At \(j=40\) it has \(C^9_{25}\) at arity nine and \(b_0C^7_{30}\) at arity eight. At \(j=39\) it has \(C^8_{25}\) at arity eight and \(b_0C^6_{30}\) at arity seven. The scalar \(b_0\) is central and the cubic has no scalar partner, so on \(b_0\)-entries the binary is \(b_0\otimes(G/W)\delta\). \st{imported} \ev{R26 contact/DEGREE \S2; R219 structure/SHIFT \S1}
+
+For a closed representative \(R\) of a class at \(j=41\) that starts at arity ten, the next component of \(sR=0\) makes the free class of \(R_{10}\) binary-closed. Its binary class in \(H^{10}(C)_{25}\) is called the \emph{ten-class} of \(R\).
+
+\begin{lemma}[The domain of the reading]\label{le:domain}
+\(\mathcal D\) is a linear subspace of \(H^1(\I_{20})\). For \(\xi\in\mathcal D\), any two representatives of \(T\xi\) that start at arity ten have the same ten-class. Hence the coefficient \(\e[\xi]\) of \(i[O]\) is unique, and \(\inlinetikzcd{\mathcal D\ar[r,"\e"]\&\C}\) is linear. The only predecessor vanishing used is
+\[
+   H^7(C)_{30}\cong E^7_{30}\oplus E^{12}_{20}\otimes\Lambda^5\langle\xi\rangle=0 ,
+\]
+whose two summands are the entries of the \(b_0\) predecessor in the scalar row; extracting the coefficient uses separately \(i[O]\ne0\).
+\st{proved from the free page, \(H^7(C)_{30}=0\) and Proposition~\ref{pr:Osurvives}} \ev{R207 transfer/SCALAR (1), \S\S2, 6; R219 structure/SHIFT \S1; R218 transfer/CURVATURE \S6}
+\end{lemma}
+
+\begin{proof}
+\emph{Uniqueness.} Let \(R,R'\) be two representatives of \(T\xi\) that start at arity ten. Then \(R-R'=sP\) with \(P\) in the scalar complex at \(j=40\). Let \(P_m\) be the lowest component of \(P\).
+\begin{itemize}\itemsep1pt
+\item If \(m\le7\): the free page at \(j=40\) is zero there, and \((sP)_m=dP_m=0\). So \(P_m=dQ_m\), and \(P\) may be replaced by \(P-sQ_m\), which raises \(m\).
+\item If \(m=8\): \(P_8\) is free-closed, and \((sP)_9=0\) makes its free class in \(b_0C^7_{30}\) binary-closed. Since \(H^7(C)_{30}=0\), that class is the binary of a free class at arity seven and \(j=39\). Subtracting \(s\) of a lift makes \(P_8\) free-exact, and it is then removed as before.
+\item So \(P\) may be taken to start at arity nine. Then \((sP)_{10}=dP_{10}+b(P_9)\), where \(b\) is the binary. The free class of \(P_9\) is ordinary, in \(C^9_{25}\), so the ten-classes of \(R\) and \(R'\) differ by a binary boundary, which is zero in \(H^{10}(C)_{25}\).
+\end{itemize}
+
+\emph{Subspace and linearity.} If \(\xi_1,\xi_2\in\mathcal D\) have representatives \(R_1,R_2\) of \(T\xi_1,T\xi_2\) starting at arity ten, with ten-classes \(c_1\,i[O]\) and \(c_2\,i[O]\), then \(\lambda_1R_1+\lambda_2R_2\) represents \(T(\lambda_1\xi_1+\lambda_2\xi_2)\), starts at ten, and has ten-class \((\lambda_1c_1+\lambda_2c_2)\,i[O]\). Since \(i[O]\ne0\) (Proposition~\ref{pr:Osurvives}), the coefficient is determined by the ten-class.
+\end{proof}
+
+The argument normalizes only a \emph{primitive} relating two representatives that already vanish below arity ten. It does not require vanishing of \(H^8(C)_{30}\), which could enter the normalization of an arbitrary, previously unnormalized shifted cocycle; the record distinguishes the two questions. \ev{R207 transfer/SCALAR \S6}
+
+No assertion is made about a general class at \(j=41\). A representative of an arbitrary scalar class might have a nonzero entry \(b_0H^8(C)_{30}\) at arity nine, and its ten-class need not lie in \(\C\,i[O]\). Theorem~\ref{th:line} shows that neither happens on \(H^1(\I_{20})\).
+
+\begin{lemma}[Conjugation identity]\label{le:conj}
+Let \((A,B)\) be a full lower pair and \(U,V\) odd cochains of ghost number \(-1\), of densities \(8\) and \(14\). Conjugate \(S_0+\varepsilon A+\varepsilon^2B\) by \(\exp(\varepsilon\{-,U\})\) and then by \(\exp(\varepsilon^2\{-,V\})\). The new coefficients are
+\[
+   A'=A+sU,\qquad B'=B+\{A,U\}+\tfrac12\{sU,U\}+sV,
+\]
+with some third coefficient \(\Xi\), and
+\[
+   \{A',B'\}+s\Xi=\{A,B\} .
+\]
+The same holds in the shifted algebra with \(\sigma S_0\) in place of \(S_0\). \st{proved}
+\end{lemma}
+
+\begin{proof}
+Put \(S=S_0+\varepsilon A+\varepsilon^2B\). Using \(sA=0\) and \(sB=-\tfrac12\{A,A\}\),
+\[
+   \tfrac12\{S,S\}=\varepsilon^3\{A,B\}+O(\varepsilon^4).
+\]
+There is no factor two in the mixed term. The conjugation \(\Phi\) preserves the bracket, so \(\tfrac12\{\Phi S,\Phi S\}=\Phi(\tfrac12\{S,S\})\). Since \(\Phi=\mathrm{id}+O(\varepsilon)\), its \(\varepsilon^3\) coefficient is still \(\{A,B\}\). On the other hand \(\Phi S=S_0+\varepsilon A'+\varepsilon^2B'+\varepsilon^3\Xi+\cdots\) with \(A',B'\) as displayed. The \(\varepsilon\) and \(\varepsilon^2\) coefficients of \(\tfrac12\{\Phi S,\Phi S\}\) vanish, and its \(\varepsilon^3\) coefficient is \(\{A',B'\}+s\Xi\).
+
+At each order only finitely many generators are composed, so positive-arity triangular changes converge in the arity completion. By Lemma~\ref{le:shift}, \(\sigma\) is a bracket morphism, so the identity transports.
+\end{proof}
+
+A change of \(A\) by a boundary therefore always carries its induced change of \(B\), and the class \([\{A,B\}]\) is unchanged. Two compatible second coefficients for the same \(A\) differ by a closed \(V'\in\I^0_{14}\). This \(V'\) is exact because \(H^0(\I_{14})=0\) (Lemma~\ref{le:refpair}(ii)), say \(V'=sV\). Then
+\[
+   \{A,B+sV\}-\{A,B\}=\{A,sV\}=-s\{A,V\},
+\]
+since \(sA=0\) and \(s\) is a derivation of degree one. So \([\{A,B\}]\) depends only on the class of \(A\).
+
+\begin{proof}[Proof of the reading part of Theorem~\ref{th:classical}]
+Let \((A,B)\) be a full lower pair. The calculation is carried out in units of \(\Kd\), the coefficient of the positive determinant \(D_5=-c_5\) in the leading shifted free class of \(A\) (Step~1). Put
+\[
+   u:=-\frac{\Kd}{G}=-512\,\Kd=-4x,\qquad x=128\,\Kd .
+\]
+
+\emph{Step 0 (presentation and shift).} If the Lorentz pair has been removed, lift \(A\), then \(B\), to the doublet presentation used by the chart, with doublet \(\theta,v=s\theta\). There the action is the doublet term plus a functional independent of the two doublet partners \(\theta^*,v^*\). The functionals independent of \(\theta^*,v^*\) form a differential Lie subalgebra whose bracket involves only the remaining variables. On it, evaluation at \(\theta=v=0\) is a strict and surjective morphism of differential graded Lie algebras onto the reduced theory. Only then is the contractible kernel used: it contracts in positive doublet count by replacing \(v\) by \(\theta\) on jets, divided by that count, with corrections raising the count. So \(A\) lifts, then \(B\), with the curvature error corrected in the kernel, and the lifted mixed bracket evaluates to the ordinary one. \st{imported} \ev{R206 review/FORWARD \S2; R218 transfer/CURVATURE \S2; R58 link/TRANSFER \S2} Apply \(\sigma\). By Lemma~\ref{le:shift}, \((\sigma A,\sigma B)\) is a compatible pair for \(\sigma S_0\), and
+\[
+   \sigma\{A,B\}=\{\sigma A,\sigma B\}.
+\]
+All further changes are conjugations as in Lemma~\ref{le:conj} inside the shifted algebra. They change the source only by shifted boundaries, and no lift to the ordinary theory is required.
+
+\emph{Step 1 (first coefficient).} At \((40,16)\) the free entries are those of the masks
+\[
+   (n_1,n_2;w,k)=(1,0;12,3),\ (4,0;8,4),\ (2,1;9,4),\ (5,1;5,5).
+\]
+Only the last admits an invariant: a volume count with momentum conservation excludes the others, the borderline \((4,0)\) case having momentum span of rank at most three. \st{imported} \ev{R218 transfer/CURVATURE \S3; R28 physical/QUINTIC \S2}
+
+So shifted boundaries remove all terms below arity five. The leading arity-five class is closed for the binary and lies on the unrestricted invariant line spanned by \(c_5\). Its coefficient on positive \(D_5\) is by definition \(\Kd\). It does not depend on the normalizing boundaries, since the free page at \((40,16)\) has nothing below arity five. So
+\[
+   \text{leading class of the first coefficient}=-\Kd\,c_5=G u\,c_5 .
+\]
+\st{imported: the invariant line} \ev{R29 check/ORBIT; R28 physical/QUINTIC \S2; R218 transfer/CURVATURE \S3}
+
+Use an ordinary strength-and-vector representative of this leading term, for instance a lift in the small algebra \(\mathcal T_{\rm sm}\) of Section~\ref{sec:arity}. The quotient of the full complex by \(\mathcal T_{\rm tr}\) is acyclic, so the remainder of the first coefficient moves into \(\mathcal T_{\rm tr}\) by full shifted boundaries. Nonscalar exterior components are then separately closed with zero free entries, and are removed by arity induction. Call the resulting scalar first coefficient \(T_1\). By Lemma~\ref{le:conj} the induced second coefficient is carried along.
+
+\emph{Step 2 (second coefficient).} Its curvature already lies in \(\mathcal T_{\rm tr}\), so its coset modulo \(\mathcal T_{\rm tr}\) is closed and it moves into \(\mathcal T_{\rm tr}\) by a full boundary. Let \(T_2\) be its scalar part. Since \(\pi_0\) is a morphism of differential graded Lie algebras,
+\[
+   sT_2=-\tfrac12\{T_1,T_1\},
+\]
+with right side beginning at arity eight. At \((70,28)\) in mask \((5,1)\), \(w=15\) and \(k=7\). The scalar entry \(b_0C^5_{20}\) at arity six has no invariant. With \(f\) potential slots, \((4+f)/2\) volumes are needed and each requires a potential, so \(f=4\). The four momentum wedges then coincide up to sign by conservation. The remaining momentum paired with the vector vanishes after symmetrizing potentials, by conservation and transversality. So \(T_2\) may be taken to begin at arity seven, with leading free class \(Z\).
+
+The arity-eight equation on free classes reads
+\[
+   \frac GW\,\delta Z=-\frac{(Gu)^2}{2W}\,[c_5,c_5].
+\]
+With \(\delta c_7=-\tfrac12[c_5,c_5]\), this makes \(Z-Gu^2c_7\) binary-closed. Here \(c_7\in\Cp^7\) is the unique positive solution. \st{imported} \ev{R207 source/SEVEN (1)}
+
+Since \(H^7(C)_{15}=0\), \(Z-Gu^2c_7=\delta L\). \st{imported} \ev{R206 review/FORWARD \S5} Subtract \(s\) of a six-input free lift of \((W/G)L\) and then the remaining free boundary at seven. This is again a conjugation, so by Lemma~\ref{le:conj} it changes the source only by a boundary. Now
+\[
+   \text{leading class of the second coefficient}=G u^2\,c_7 .
+\]
+
+\emph{Step 3 (the mixed source).} The scalar part of \(\{\sigma A,\sigma B\}\) is now \(\{T_1,T_2\}\) up to shifted boundaries. It begins at arity \(5+7-2=10\), with free class
+\[
+   \frac1W\big[Gu\,c_5,\ Gu^2\,c_7\big]=\frac{G^2u^3}{W}\,O .
+\]
+Numerically, with \(Gu=-\Kd\),
+\[
+   \frac{G^2u^3}{W}=-\frac{\Kd^3}{GW}=\frac{\Kd^3}{2^{-9}\cdot2^{-7}}=2^{16}\,\Kd^3 .
+\]
+With \(x=128\Kd\) this is \(2^{16}x^3/2^{21}=x^3/32\). Keeping \(\delta L\) in Step 2 instead would change the source by a binary boundary, by the Jacobi identity. So the arity-ten signs require no off-shell match of \(B\) with any archived vertex.
+
+\emph{Step 4 (the class).} The scalar class \(T[\{A,B\}]\) therefore has a representative starting at arity ten. Its ten-class is \(2^{16}\Kd^3\,i[O]\), because \(O\in Z^{10}(\Cp)_{25}\) is also an unrestricted cocycle and its binary class is \(i[O]\). So \([\{A,B\}]\in\mathcal D\), and by Lemma~\ref{le:domain}
+\[
+   \e[\{A,B\}]=2^{16}\,\Kd^3=\frac{x^3}{32}.
+\]
+The first coefficient has no scalar entry at arity four, and the second none at arity six (Step~2). So \(\{T_1,T_2\}\) has no entry below arity ten, in particular no scalar entry \(b_0C^8_{30}\) at arity nine. No normalization of \(A\) beyond the chart is used.
+\st{proved from M6 and the imported inputs named in Steps 0--3} \ev{R218 transfer/CURVATURE \S\S3--4, \S6 (3)}
+\end{proof}
+
+\subsection{The reference pair}\label{ssec:refpair}
+
+\begin{lemma}[Existence of a reference pair]\label{le:refpair}
+\begin{enumerate}\itemsep1pt
+\item[(i)] \(H^0(\I_8)\) is a line. For every \(\alpha\in\C\) it contains a class \(A_\alpha\) with a full ordinary BV representative whose purely bosonic part linear in the three-form is
+\[
+   2\alpha\int C\wedge P_8(\mathscr R),\qquad P_8(\mathscr R)=\Tr\mathscr R^4-\tfrac14\big(\Tr\mathscr R^2\big)^2 .
+\]
+Its shifted positive determinant coefficient in the fixed chart, read directly from this representative and without any quartic calculation, is
+\[
+   \Kd(A_\alpha)=\frac{\alpha}{128}.
+\]
+This value is computed in the record from the tensorial representative; it is the determinant value to which the normalization hypothesis N2 refers, and it involves no physical identification of \(\alpha\).
+\st{imported: construction under the classical local component system with covariant field strengths, the proper minimal BV complex, the bosonic specialization and the rotation, restriction and area inputs; determinant read under the hypotheses listed below; computed: exact coefficient \(-8\det Z\) of the one-\(C\) packet} \ev{R223 structure/CHARACTERISTIC \S\S1--5 (representative), \S6 (\(\Kd=\alpha/128\)), structure/frame223.py; review/AUDIT \S2; R28 physical/QUINTIC \S\S1--4}
+\item[(ii)] \(H^g(\I_{14})=0\) for \(g\le2\). In particular, for every closed \(A\in\I^0_8\), \(H^1(\I_{14})=0\) gives a \(B\in\I^0_{14}\), with all arities, solving
+\[
+   sB=-\tfrac12\{A,A\},
+\]
+and \(H^0(\I_{14})=0\) makes it unique modulo \(s\I^{-1}_{14}\). \st{imported: argument, under the density-fourteen versions of C1--C2} \ev{R222 structure/FOURTEEN (1), \S\S2--6; second route R222 review/LOWER \S\S2--4}
+\item[(iii)] Consequently, for \(\alpha\ne0\), the completed compatible pair \((A_{\rm ref},B_{\rm ref})=(A_\alpha,B_\alpha)\), with \(B_\alpha\) from (ii), satisfies Hypothesis~\ref{hyp:ref}, since \(K_{5,\rm ref}=\alpha/128\ne0\). Its mixed source \(\xi_*=[\{A_{\rm ref},B_{\rm ref}\}]\) lies in \(\mathcal D\), with
+\[
+   \e[\xi_*]=2^{16}K_{5,\rm ref}^3=-\frac{K_{5,\rm ref}^3}{GW}=\frac{\alpha^3}{32}\ne0 .
+\]
+\end{enumerate}
+\st{proved from (i), (ii) and the reading part of Theorem~\ref{th:classical}}
+\end{lemma}
+
+The determinant read in (i) uses the following hypotheses: the flat classical component BV master action at the fixed nonzero pure supersymmetry ghost; Clifford sign \(+1\), bilinear scalar \(i\), vacuum \(r\,1\) with \(r^2=-2\); the formal polynomial, translation-invariant, arity-completed shifted category with all sources and the cyclic chart of M6; a common gravitational factor stripped from action and pairing; and a representative whose bosonic one-\(C\) sector is tensorial, which (i) supplies.
+
+\begin{proof}
+(iii): \(\{A_\alpha,A_\alpha\}\) is closed by the Jacobi identity, so (ii) provides \(B_\alpha\). The reading part of Theorem~\ref{th:classical}, which is stated and proved in units of \(\Kd\), gives \(\xi_*\in\mathcal D\) and
+\[
+   \e[\xi_*]=2^{16}\Big(\frac{\alpha}{128}\Big)^3=\frac{2^{16}\alpha^3}{2^{21}}=\frac{\alpha^3}{32}.
+\]
+With \(G=2^{-9}\) and \(W=-2^{-7}\), \(-1/(GW)=2^{16}\), which is the middle expression.
+
+Neither the quartic normalization nor the identification of \(2\alpha\) with a physical coefficient (the content of N2 and N4) is used.
+\end{proof}
+
+\begin{lemma}[Quartic-normalized pairs]\label{le:quartic}
+\begin{enumerate}\itemsep1pt
+\item[(a)] Every closed \(A\in\I^0_8\) becomes quartic-normalized after a full canonical change carrying \(B\) along. Its first multiplier \(a\) may be zero.
+\item[(b)] For a quartic-normalized pair,
+\[
+   \Kd=\frac{ac}{128\,\nu},\qquad\text{so}\qquad x=\frac{ac}{\nu}.
+\]
+\item[(c)] In particular the reference pair of Lemma~\ref{le:refpair} becomes quartic-normalized with \(ac/\nu=\alpha\ne0\). It therefore supplies a nonzero first multiplier \(a\).
+\end{enumerate}
+\st{imported: (a) argument; (b) exact rational packet computation; proved: (c) from (a), (b) and Lemma~\ref{le:refpair}(i)} \ev{R58 physical/PHYSICAL \S\S1--2, 4--5; R218 transfer/PACKET \S1, (2), transfer/packet218.py; R223 structure/CHARACTERISTIC \S6}
+\end{lemma}
+
+\begin{proof}
+(a) Remove the terms of arity at most three by full boundaries; the low-slot groups vanish at density eight. The leading quartic free class is rigid by the Wess--Zumino consistency of the next equation. The rigid four-wave kernel is a line, detected by \(\langle12\rangle^4[34]^4\) on two plus two pure gravitons, so the quartic is a multiple \(a\) of the full-channel seed. Subtracting \(a\) times the full seed solution and then a remaining free-exact leading term by a full boundary leaves a series whose quartic and quintic classes vanish. That series is a boundary, by uniqueness above arity five. All these changes are canonical, and by Lemma~\ref{le:conj} \(B\) is carried along.
+
+(b) On a deformed double-transposition Walker packet, the quartic-normalized first coefficient has one-\(C\) contact \(-8M/\nu\) times the product of the scales, with \(M=2ac\). Attachments from lower primitives vanish. The cyclic unary projection and the geometric vector and potential scales \((-\tfrac14)^4(-\tfrac18)\) give \(\Kd=M/(256\nu)\).
+
+(c) \(\Kd\) is a linear functional on \(H^0(\I_8)\), since the shifted first-order class in the chart is determined by it \ev{R28 physical/QUINTIC \S1}. By (a) the class of \(A_\alpha\) has a quartic-normalized representative with some multiplier \(a\). Equating the two readings of the same \(\Kd\), \(ac/(128\nu)\) from (b) and \(\alpha/128\) from Lemma~\ref{le:refpair}(i), gives \(ac/\nu=\alpha\).
+\end{proof}
+
+Neither the reading nor the arity statement of Theorem~\ref{th:classical} uses Lemma~\ref{le:quartic}: both are stated with \(x=128\Kd\). The lemma serves only Appendix~\ref{app:tree}. There, to use this pair as the witness required by T5, two further inputs are needed to reach the multipliers \((1,\tfrac1{10})\):
+\begin{itemize}\itemsep1pt
+\item the necessary condition \(10b=a^2\) on the second four-wave multiplier, in full squared channels, which holds for a second coefficient solving its equation through arity seven, under the four-wave and lowest-slot comparisons of that calculation \st{imported} \ev{R59 link/PENCIL \S1 (2), RESULTS.md; R222 structure/FOURTEEN \S6};
+\item the rescaling of the formal parameter \(z'^2=a z^2\), i.e.\ \((A,B)\mapsto(A/a,B/a^2)\), which sends the multipliers \((a,b)\) to \((1,b/a^2)=(1,\tfrac1{10})\) \ev{R219 transfer/TREE \S1}.
+\end{itemize}
+
+\begin{remark}[Routes to injectivity without a reference pair]\label{re:witnessfree}
+Two further routes appear in the record. Neither has been assembled into a written argument at density twenty.
+\begin{itemize}\itemsep1pt
+\item \emph{Incidence route.} Translated descent of an ordinary class factors through pure Taylor substitution. On the line the composite is the relative-to-absolute inclusion followed by five translation insertions, which is injective (C4). The incidence argument identifies the actual Taylor map on \(H^1(\mathsf N)\) with an isomorphism onto the basic pure point group. Together these would give injectivity of \(\sigma_*\) on \(H^1(\I_{20})\) without a reference pair; the identification of this composite with \(\e\), including the scalar trace, is not written out. \st{open as a written argument} \ev{R206 verify/DETECT \S\S5--7; R208 review/GEOMETRY \S1}
+\item \emph{Product route.} At density twenty-six the kernel of the unrestricted shift is \(c_2H^{13}_{\rm rel}(E)_{25}+\omega H^{14}_{\rm rel}(E)_{30}\), with \(c_2\) the Levi Chern--Weil class and \(\omega\) the constant two-form class. The formal analogue at density twenty, \(c_2H^{11}_{\rm rel}(E)_{15}+\omega H^{12}_{\rm rel}(E)_{20}\), is zero: the first factor vanishes outside length fifteen at grade fifteen, the second by \(H^{12}_{\rm rel}(E)_{20}=0\). The exclusion of higher horizontal remainders, which at twenty-six used a separate rank computation, has not been redone at twenty. \st{open} \ev{R225 horizontal/SHIFT \S\S1--4; R219 structure/CLASS (2); R207 transfer/SCALAR (2)}
+\end{itemize}
+\end{remark}
+
+\subsection{Proof of Theorem~\ref{th:line}}\label{ssec:line-proof}
+
+\emph{Step 1 (the reading is defined on the whole line).} The map \(T\) of Definition~\ref{de:reading} is linear: it is the composite of \(\sigma_*\) (Lemma~\ref{le:shift}), the inverse of the cohomology isomorphism induced by the inclusion of \(\mathcal T_{\rm tr}\), and the map induced by the strict projection \(\pi_0\). By Lemma~\ref{le:domain}, \(\mathcal D\) is a subspace and \(\e\) is linear on it.
+
+Let \((A_{\rm ref},B_{\rm ref})\) be a reference pair (Hypothesis~\ref{hyp:ref}, discharged by Lemma~\ref{le:refpair}), and \(\xi_*=[\{A_{\rm ref},B_{\rm ref}\}]\). By the reading part of Theorem~\ref{th:classical},
+\[
+   \xi_*\in\mathcal D,\qquad \e[\xi_*]=2^{16}K_{5,\rm ref}^3\ne0 .
+\]
+So \(\xi_*\ne0\): otherwise \(T\xi_*=0\) would have the zero representative and, by uniqueness in Lemma~\ref{le:domain}, reading zero. Since \(\dim H^1(\I_{20})\le1\) (Theorem~\ref{th:group}) and \(\mathcal D\) is a subspace containing \(\xi_*\),
+\[
+   \mathcal D=H^1(\I_{20})=\C\,\xi_* .
+\]
+
+\emph{Step 2 (injectivity).} Write \([Y]=\lambda\,\xi_*\). Linearity of \(T\) and of \(\e\) gives \(\e[Y]=\lambda\,\e[\xi_*]\), hence
+\[
+   T[Y]=\frac{\e[Y]}{\e[\xi_*]}\,T\xi_* .
+\]
+Equivalently, \(T[Y]\) has a representative starting at arity ten whose ten-class is \(\e[Y]\,i[O]\). So \(\e[Y]=0\) forces \(\lambda=0\): \(\e\) is injective on the line. In words: the shifted scalar reading detects the ordinary line through the translate of the ordinary mixed curvature of a compatible pair with \(\Kd\ne0\).
+
+The argument needs only the upper bound \(\dim H^1(\I_{20})\le1\), one nonzero value, and the injection \(i\) from positive to unrestricted cohomology. It inverts no shift on representatives. It needs neither an inverse to \(i\) on \(H^{10}(C)_{25}\), nor any statement about a general scalar class at \(j=41\), nor an upper bound on the shifted target. The tested pair \((A,B)\) may have \(\Kd=0\); the reference pair is a different pair in the same model. The converse is independent of \(\Theta_0\), the corner homotopy and Theorem~\ref{th:graph}. It uses the boundary calculation of Section~\ref{sec:graph} through Proposition~\ref{pr:Osurvives}. \st{proved under M, Hypothesis~\ref{hyp:ref}, and G2--G4 with the classical part of G5 through Proposition~\ref{pr:Osurvives}}
+
+\begin{remark}[An alternative through the shifted endpoint]\label{re:endpoint}
+One could instead import the additional endpoint vanishings of the shifted calculation, including \(E^{13}_{20}=0\), which removes the scalar entry \(b_0H^8(C)_{30}\) at arity nine. Together with the injection \(i\), these would identify the whole shifted group \(H^{41}_{100,\rm sh}\) with \(H^{10}(C)_{25}\) and define the reading on every class from the outset. The subspace argument above makes these inputs unnecessary. \ev{R26 contact/DEGREE \S\S3--4; R219 structure/SHIFT \S2}
+\end{remark}
+
+\emph{Step 3 (the passage back to ordinary cohomology).} Let \(Y\in\I^1_{20}\) be closed.
+\begin{itemize}\itemsep1pt
+\item If \(Y=-sX\), then \(\sigma Y=-\{\sigma S_0,\sigma X\}\) is a shifted boundary, and \(\e[Y]=0\).
+\item Conversely, if \(\e[Y]=0\), then \([Y]=0\) in \(H^1(\I_{20})\) by Step 2.
+\end{itemize}
+Since \(H^1(\I_{20})\) is the cohomology of the complex of Definition~\ref{de:complex}, which is completed in arity, this means:
+\[
+   \e[Y]=0\ \Longrightarrow\ \exists\,X\in\I^0_{20}\ \text{(all arities)}:\quad sX+Y=0 .
+\]
+The primitive \(X\) is an ordinary local functional, produced by ordinary cohomology. No shifted primitive of \(\sigma Y\) is ever inverted or descended.
+
+Indeed, \(\sigma X\) is one shifted primitive of \(\sigma Y\). Any other shifted primitive differs from it by a shifted cocycle in bidegree \((100,40)\), which is exact by Step~5 below. So all shifted primitives agree as classes, yet a given shifted primitive need not be the translate of an ordinary cochain. Neither the argument nor its conclusion provides an explicit construction of \(X\). \st{proved}
+
+The converse applies only to sources that are \emph{ordinary}: Spin-invariant, translation-invariant, polynomial and local, closed in \(\I\) at all arities. For the two-loop term this is Lemma~\ref{le:closed}. That the measured heat-endpoint class is the reading of this \(\Gamma_0\) is Proposition~\ref{pr:bridge} (hypotheses P2 and P4); it is not part of Theorem~\ref{th:line}.
+
+\emph{Step 4 (the affine space).} Fix the lower coefficients \(A,B\) and suppose \(sX_0+Y=0\). A full order-three canonical change, generated by \(z^6V\) with \(V\in\I^{-1}_{20}\), replaces \(X\) by \(X+sV\). Solutions differ by closed elements of \(\I^0_{20}\). Hence
+\[
+   \{X:\ sX+Y=0\}\big/\big(X\sim X+s\I^{-1}_{20}\big)\ =\ X_0+H^0(\I_{20})\ \cong\ X_0+\C^4 .
+\]
+Lemma~\ref{le:lowergen} shows that lower-order generators preserving \(A\) and \(B\) act trivially on this affine space. Homogeneous changes at the ghost-zero densities \(16,18,19\) of the ordinary table cannot enter. In \(S(z)\) the coefficient of \(z^\kappa\) has density \(2+3\kappa\), and these densities would need \(\kappa=14/3,16/3,17/3\). Only densities \(d\equiv2\pmod3\) occur (\(5,8,11,14,17,20\)). \st{proved} \ev{R222 structure/TOP}
+
+\emph{Step 5 (four directions; shifted exactness).} By Proposition~\ref{pr:ghostzero}(d) and C6, the restriction of \(H^0(\I_{20})\) to leading four-wave classes has rank two, and its kernel has two independent leading five-wave readings. Under the integrated lift the field lift begins at the wave count of the polynomial cocycle and the antifield corrections raise arity, so these are leading BV arities four and five. Quintic coordinates of a general class are read after subtracting chosen full quartic lifts. They depend on that choice, which fixes coordinates on \(\C^4\). \ev{R219 structure/CLASS \S1; R203 review/SHELL \S2}
+
+Ordinary ghost-zero density-twenty cochains go to bidegree \((100,40)\). There
+\[
+   H^{j}_{100,\rm sh}=0\qquad(j\le40),
+\]
+by the free and binary pages at \(j=40\) and the vanishing of the absolute groups listed there. At grade fifteen the positive row has dimensions \(7,82,430\) with consecutive ranks \(7,75,355\). The rank \(7\) follows from \(H^{-1}(\mathsf G)=0\) (Proposition~\ref{pr:ghostzero}): by C2 and C4 with \(i=1\), \(\ker(\delta|_{\Cp^8})=\delta\Cp^7\), and this kernel has dimension \(82-75=7=\dim\Cp^7\). Independently, a determinant \(831\bmod1009\) on the positive arrow gives it as a rational lower bound. \st{imported: argument with these inputs} \ev{R219 structure/SHIFT \S1 (1); R219 structure/CLASS \S2; R18 endpoint/ENDPOINT \S5}
+
+So \(\sigma_*\) kills all four directions:
+\[
+   \sigma_*\big(H^0(\I_{20})\big)=0 .
+\]
+Shifted exactness thus loses exactly the four distinctions that parametrize the ordinary solutions, and it supplies no lift of a specified shifted representative. This is why the converse works for obstructions while a chosen shifted primitive need not descend. \st{proved under M6 and the imported vanishing}
+
+\begin{lemma}[Lower-order generators act trivially]\label{le:lowergen}
+Let \(\Phi=\exp\{-,\zeta\}\) with \(\zeta=z^2U_2+z^4U_4+z^6U_6\), \(U_{2i}\in\I^{-1}_{2+6i}\), act on \(S=S_0+z^2A+z^4B+z^6X\) modulo \(z^8\). If \(\Phi\) fixes \(S_0,A,B\), it changes \(X\) by an element of \(s\I^{-1}_{20}\). \st{proved, given \(H^{-1}(\I_8)=H^{-1}(\I_{14})=0\)} \ev{R223 horizontal/DESCENT (2), review/AUDIT \S2; R222 structure/FOURTEEN (1)}
+\end{lemma}
+
+\begin{proof}
+Use the sign rules
+\[
+   s\{F,G\}=\{sF,G\}+(-1)^{|F|+1}\{F,sG\},\qquad \{A,\{A,H\}\}=\tfrac12\{\{A,A\},H\}\quad(|A|=0).
+\]
+Expanding \(\Phi S=S+\{S,\zeta\}+\tfrac12\{\{S,\zeta\},\zeta\}+\cdots\), the coefficients of \(z^2,z^4\) are \(A+sU_2\) and \(B+sU_4+\{A,U_2\}+\tfrac12\{sU_2,U_2\}\). Fixing \(A\) means \(sU_2=0\), and then the \(z^6\) coefficient is \(X+\Delta X\) with
+\[
+   \Delta X=sU_6+\{A,U_4\}+\{B,U_2\}+\tfrac12\{sU_4,U_2\}+\tfrac12\{\{A,U_2\},U_2\}.
+\]
+Fixing \(B\) then means \(sU_4=-\{A,U_2\}\), so the last two terms of \(\Delta X\) cancel.
+
+By \(H^{-1}(\I_8)=0\), \(U_2=sW_2\), and then \(\{A,U_2\}=-s\{A,W_2\}\). By \(H^{-1}(\I_{14})=0\), \(U_4=\{A,W_2\}+sW_4\). Using \(\{A,sW_4\}=-s\{A,W_4\}\) and \(\{B,sW_2\}=\{sB,W_2\}-s\{B,W_2\}=-\tfrac12\{\{A,A\},W_2\}-s\{B,W_2\}\),
+\[
+   \Delta X=s\big(U_6-\{A,W_4\}-\{B,W_2\}\big)+\{A,\{A,W_2\}\}-\tfrac12\{\{A,A\},W_2\}=s\big(U_6-\{A,W_4\}-\{B,W_2\}\big).
+\]
+Any composite of such exponentials is again one exponential of this form, by the Baker--Campbell--Hausdorff formula in the pronilpotent Lie algebra \(z\,\I^{-1}[[z]]\).
+\end{proof}
+
+Generators at odd powers of \(z\), which belong to the coupled problem with \(\hf=z^3h\), are treated with the compensated inputs of Proposition~\ref{pr:transport}. They are not part of Theorem~\ref{th:line}.
+
+\begin{proof}[Proof of Theorem~\ref{th:line}]
+Steps 1--5, with Lemma~\ref{le:lowergen}.
+\end{proof}
+
+\subsection{What is assumed here}\label{ssec:line-assumed}
+
+\begin{remark}[What is assumed here]\label{re:line-assumed}
+The proofs above are complete arguments from the following inputs. None concerns the analytic product or the physical normalization.
+\begin{enumerate}\itemsep1pt
+\item \emph{Comparisons C1--C6} (Hypothesis~\ref{hyp:M3}), and the all-degree comparison behind the Euler check of Computation~\ref{cm:euler}. Each is a written argument of the record. Several rest on rounds not reproduced here: the free resolution, the operator reduction on the pure orbit, the formal adjoint, rigidity and the anchors. Detection uses only \(\dim H^1(\I_{20})\le1\), through one route: C1, Lemma~\ref{le:topquotient}, C2, C3 and the two rank lower bounds \(r_9\ge355\), \(r_{10}\ge699\). The record's corrections to a projective dimension and to the incidence fiber change no input on this route; the open-orbit acyclicity survives because the weight-six Hamiltonian factor is acyclic in every length. The corrected example at grade ten concerns Hamiltonian weight four, not six.
+\item \emph{Survival of \([O]\)} (Proposition~\ref{pr:Osurvives}). This uses the boundary calculation of Section~\ref{sec:graph}: G2--G4, the completed directions, the two probes and the full exact contraction (independent checks in Appendix~\ref{app:structure}), together with the classical part of G5. It does not use \(\Theta_0\), the corner homotopy or Theorem~\ref{th:graph}. The bordered-minor route (Remark~\ref{re:O-bordered}) is a cross-check, conditional on the record's graph identity.
+\item \emph{Certificates.}
+\begin{itemize}\itemsep1pt
+\item The rank minors of Proposition~\ref{pr:ghostone} were replayed for this article from the archived inputs, and the run matched the archived log \ev{R205 structure/ranks205.py, 737 s}.
+\item Reviewer's same-code checks, each matching its log: the characteristic frame computation, the quartic packet, the density-fourteen lower check, the Euler characters and the two low-wave checks for \(D_3\) giving \(-10\,321\,920\) and \(900\) \ev{R223 structure/frame223.py; R218 transfer/packet218.py; R222 structure/lower222.py; R219 review/euler219.py, history/low219.py, verify/low219.py}.
+\item The three-wave contraction giving the minor \(1\,290\,240\) was replayed for this article and matched its log \ev{R219 source/three219.py, source/three219.log}.
+\item Recomputed independently here: the weight-six acyclicity, \(\dim\mathcal I_4=4\), and the arithmetic of this section \ev{Appendix~\ref{app:evidence}, checks made for this article}.
+\item The bordered minor of Remark~\ref{re:O-bordered}, now only a cross-check: its factors were replayed (top determinants \(786\), \(640\) and bottom \(913\) by the bound script; reselected bottom \(602\) by the panel regeneration), and the residues \(851\), \(960\) are their products \ev{R207 structure/bound207.py, structure/bound207.log; R208 transfer/readings208.py, transfer/readings208.log}.
+\end{itemize}
+\item \emph{The chart M6}: the cyclic chart, the trace subalgebra and its strict projection, the free page, the units \(W,G\) and the bracket convention. For representatives vanishing below arity ten, the only predecessor vanishing used is \(H^7(C)_{30}=0\), with absolute summands \(E^7_{30}\) and \(E^{12}_{20}\otimes\Lambda^5\langle\xi\rangle\) (Lemma~\ref{le:domain}). The full degree-forty calculation for all exterior coefficients, as in Definition~\ref{de:reading}, is stronger than needed. The nonvanishing \(i[O]\ne0\) is a separate requirement. No endpoint vanishing such as \(E^{13}_{20}=0\) is used (Remark~\ref{re:endpoint}).
+\item \emph{Inputs to the reading}: the strict doublet evaluation and its contractible kernel; the invariant line at arity five; the seven-current \(c_7\) and \(H^7(C)_{15}=0\). The reading is computed in units of \(\Kd\). The identification \(x=ac/\nu\) for quartic-normalized pairs (Lemma~\ref{le:quartic}) is needed only for Appendix~\ref{app:tree} (T5), together with the full squared-channel condition and the coupling rescaling; the arity statement of Theorem~\ref{th:classical} uses \(x=128\Kd\).
+\item \emph{Reference pair}: the characteristic representative with its determinant read, and the density-fourteen vanishing of Lemma~\ref{le:refpair}, each with its own hypotheses. The source-independent routes of Remark~\ref{re:witnessfree} are open as written arguments.
+\item \emph{Four directions and shifted exactness}: the kernel vectors of the charge product and the quintic isomorphism (C6); the vanishing of \(H^{j}_{100,\rm sh}\) for \(j\le40\) with its absolute inputs and the rank \(7\) at count seven.
+\item \emph{Use of the converse.} It applies to ordinary closed sources only. Its application to \(\Gamma_0\) rests on Lemma~\ref{le:closed} and Proposition~\ref{pr:bridge}, under hypotheses P of Section~\ref{sec:transport}.
+\end{enumerate}
+\end{remark}

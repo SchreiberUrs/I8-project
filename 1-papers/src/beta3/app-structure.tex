@@ -1,0 +1,172 @@
+\section{The positive obstruction line before graph evaluation}\label{app:structure}
+
+The graph calculation has two distinct uses of linear algebra. One determines the cohomology and the space of boundaries. The other exhibits a basis of that space on which we can test the detector. We give the first argument independently of the second, then explain which parts of the second have been checked with new implementations.
+
+The proof notes in \texttt{appendix-F.zip} alongside the sources are cited here by letter. Note A treats fixed positive count and adjoint multiplicity, B the projective comparison and translations, C the augmented ranks, D the two cocycles, and E the marked evaluations. The supplement identifies the versions, the finite certificates and the further checks. Its notes are extracts from AI-assisted structural reviews, without human expert review, and it does not bundle the witness files and programs that the notes describe. The arguments below follow the notes; the finite certificates on which they rest are cited from the research record at each status line, where they can be replayed, and the computations of the notes serve as second implementations. We work in characteristic zero with the conventions of \S\ref{ssec:graph-defs}. All statements concern the unextended algebra.
+
+\subsection{Comparison through the strict image}\label{ssec:strict-comparison}
+
+Write \(D'_h=\operatorname{im}c_h\) in~\eqref{eq:les}. We absorb the connecting sign in successive columns, so \(c\) is a map of complexes. In the degrees used below the strict image consists of ordered ten-charge images of conserved positive seeds of weight 15. In particular \(D'_9=D^9\). The cohomological index on \(U,D',\mathsf K,\mathsf S\) is the slot count \(h\).
+
+\begin{theorem}[Strict representatives]\label{th:strict-comparison}
+\st{proved here, from the geometric and finite inputs below: the geometric inputs proved in the research record, the ranks certified by modular rank bounds} \ev{R207 review/DIRECT \S\S2--6, (4), (5), review/dual207.py, dual207.log; R205 verify/ROWS \S\S2--4, structure/RANKS \S4, structure/ranks205.py, ranks205.log; R203 pure/EDGE, plane203.py, plane203.log; R204 verify/TRANSVERSE, transverse204.py, transverse204.log}
+For the grade-15 distribution row and the weight-25 joint complex the natural maps
+\[
+ H^{10}(U,d_1)\ \xrightarrow[\sim]{\,c_*\,}\ H^{10}(D',\delta)\
+       \xrightarrow[\sim]{\,\mathrm{incl}_*\,}\ H^{10}(\Cp)_{25}
+\]
+are isomorphisms of lines. In degree nine all three groups vanish. Every cochain in \(D'_{10}\) which is a boundary in \(\Cp\) has a primitive in \(D^9\). More precisely,
+\[
+ D'_{10}\cap\delta\Cp^9=\delta D^9,\qquad
+ \dim\delta D^9=353,\qquad \dim\delta\Cp^9=355 .
+\]
+The natural map \(i\) from this positive line into \(H^{10}(C)_{25}\) is injective.
+\end{theorem}
+
+\paragraph{Geometric inputs.}
+The fixed-count calculation (A, \S\S2--10) gives the following complete nonzero invariant support of \(H^j(\mathsf P_h)\) for \(h+4\le j\le16\).
+\[
+\begin{array}{c|rrrrrrr}
+(h,j)&(8,12)&(9,13)&(9,14)&(10,14)&(10,15)&(10,16)&(11,15)\\ \hline
+\dim&1&3&2&4&2&1&2
+\end{array}
+\]
+For \(h\ge11\) there is no support below \(h+4\) in the required window through length 16. The same calculation gives \(U_h=0\) for \(h\le6\) and
+\[
+ (\dim U_8,\dim U_9,\dim U_{10},\dim U_{11})=(83,431,1055,1442).
+\]
+The low-index argument uses the filtration in A, \S6. A splitting of the associated Levi pieces as parabolic modules would in general be false.
+
+The total projective complex at grade 15 is acyclic (B, \S\S2--6). This is a statement after summing over \(h\). Filtering by \(h\) gives arrows
+\((h,j)\mapsto(h+r,j+1)\) on page \(r\). The residue and polynomial edges give~\eqref{eq:les} compatibly with the first differential (B, \S\S7--8). For clarity about the image, in the relevant arities reduction by total momenta is exact in positive Koszul degrees. On conserved symbols the charges anticommute. Test the connecting map on the free exterior module on ten charges with twists from \(-10\) to \(0\). Wedge by the coordinate vector is locally contractible on projective space, and the intervening twists have no line-bundle cohomology. The connecting map therefore joins the two one-dimensional endpoints by a nonzero scalar. Mapping the free generator to any seed and using naturality identifies the image with the charge product. Taking rotation invariants is exact.
+
+\paragraph{Finite inputs.}
+In the notation of \In{C3} let \(l_h=\operatorname{rank}L_h\), \(a_h=\operatorname{rank}[L_h,D_{h-1}]\) on the raw invariant space \(R_h\), with \(D_{h-1}\) the binary differential into \(R_h\). Thus \(U_h=\operatorname{coker}L_h\), \(r_{h-1}=a_h-l_h\). Note C, \S\S2--6 constructs prime-integral coordinates and gives the following minors of compressions. Each compression is a linear combination of columns of the original matrix. The witness files of Note C are not bundled; minors of the same orders, on the common right compression of Proposition~\ref{pr:ghostone}, are certified with replayable code and log in the research record, and Note C is a second, separately written implementation \ev{R205 structure/RANKS \S4, ranks205.py, ranks205.log}.
+\[
+\begin{array}{c|rrrr}
+ h&9&10&11&12\\ \hline
+ \dim R_h &16718&17131&11634&5198\\
+ \text{minor order}&16363&16431&10891&4756\\
+ \det\bmod1009&373&659&305&26
+\end{array}
+\]
+The nonzero residues give rational lower bounds. For the upper bounds, \(d_1^2=0\) implies
+\[
+ a_h+a_{h+1}\le\dim R_h+l_{h+1}.
+\]
+At \(h=9\), \(l_{10}=17131-1055=16076\) from the geometric count. At \(h=11\), the 1793 independent relations on the 5806 columns of \(L_{12}\) give \(l_{12}\le4013\) (C, \S6). Their membership in the kernel follows from the negative algebra relations in characteristic zero. In both inequalities the two lower bounds add to the upper bound. Hence all four augmented ranks are the stated minor orders. Since \(l_{11}=11634-1442=10192\), we have
+\[
+ \begin{gathered}
+ r_8=76,\qquad r_9=355,\qquad r_{10}=699,\\
+ \dim H^{10}(U)=1055-355-699=1,\qquad \dim H^9(U)=431-76-355=0 .
+ \end{gathered}
+\]
+The fixed-count input at ten matters. The relation witnesses alone would leave \(16076\le l_{10}\le16077\) (C, \S\S6--7).
+
+\begin{proof}[Proof of Theorem~\ref{th:strict-comparison}]
+The first differentials on the kernel and cokernel in~\eqref{eq:les} give the following three ranks (B, \S10, with the window of A).
+\begin{enumerate}\itemsep1pt
+\item At \(\mathsf S_{10}=(10,15)\) a higher incoming arrow would come from \(h\le8,\ j=14\). All outgoing targets have \(h\ge11,\ j=16\). All these groups vanish. Acyclicity therefore makes \(\mathsf S_9\to\mathsf S_{10}\) onto, hence an isomorphism of two-dimensional spaces.
+\item At \(\mathsf K_{11}=(11,15)\) the only possible higher source is \(\mathsf S_9\) on page two, already zero. There is no outgoing target. Thus \(\mathsf K_{10}\to\mathsf K_{11}\) has rank two and is onto.
+\item At \(\mathsf K_{10}=(10,14)\) there is neither a higher source with \(h\le8,\ j=13\) nor a higher target with \(h\ge12,\ j=15\). The outgoing rank is two, so the incoming rank from \(\mathsf K_9\) is \(4-2=2\).
+\end{enumerate}
+Thus the groups flanking each comparison map vanish,
+\[
+ H^{10}(\mathsf K)=H^{11}(\mathsf K)=0,\qquad
+ H^9(\mathsf S)=H^{10}(\mathsf S)=0 .
+\]
+Indeed the two sequences obtained by cutting~\eqref{eq:les} at \(D'\) give
+\[
+\begin{gathered}
+ H^{10}(\mathsf K)\longrightarrow H^{10}(U)\longrightarrow H^{10}(D')\longrightarrow H^{11}(\mathsf K),\\
+ H^9(\mathsf S)\longrightarrow H^{10}(D')\longrightarrow H^{10}(\Cp)_{25}\longrightarrow H^{10}(\mathsf S).
+\end{gathered}
+\]
+The two middle arrows are therefore isomorphisms. The same sequences give \(H^9(D')=H^9(\Cp)_{25}=0\) from \(H^9(U)=0\). Concretely, if \(\delta a\in D'_{10}\) with \(a\in\Cp^9\), the image of \(a\) lies in the kernel of \(\mathsf S_9\to\mathsf S_{10}\), so \(a\in D^9\).
+
+Since \(d_1\mathsf K_9\subseteq d_1U_9\cap\mathsf K_{10}\subseteq Z^{10}(\mathsf K)\), exactness makes the intersection two-dimensional. Applying \(c_{10}\) gives \mbox{\(355-2=353\)} strict boundaries. The isomorphism on \(\mathsf S\) adds two more. The cochain dimensions and outgoing ranks are
+\[
+\begin{array}{c|rr|rr}
+ &\dim D'_h &\dim\Cp^h &\operatorname{rank}(\delta|_{D'_h})&
+       \operatorname{rank}(\delta|_{\Cp^h})\\ \hline
+ 9&428&430&353&355\\
+ 10&1051&1053&697&697
+\end{array}
+\]
+where the second row uses the one-dimensional cohomology just proved.
+
+For the last assertion use B, \S\S8--10. In the relative complex through length 15 only the edge \(j=h+5\) can contribute. At length 15 the term with \(h=10\) has no higher incoming or outgoing differential. The relative cohomology at that length is therefore the positive group above, and the relative groups through length eleven vanish since \(U_h=0\) for \(h\le6\) and the corresponding \(\mathsf S_h\) vanish. In the spectral sequence for rotations a nonzero higher source into bidegree \((15,0)\) would have total degree 14 and rotation degree at least three by the Whitehead lemmas. Its relative degree would be at most eleven. Thus relative inclusion into absolute cohomology is injective here. Inserting the five translations gives the split injection of B, \S9 on absolute cohomology. On a relative lift with at least ten positive inputs this picks out the original conserved ten-input coefficient up to orientation. The composite is \(i\) up to sign.
+\end{proof}
+
+We make no claim of surjectivity for \(i\). The theorem determines the positive line. Identifying \(O\) as a generator and computing the class ratio still require the representative and detector calculations.
+
+\subsection{The marked defect and the classical current}
+
+\begin{proposition}[The whole adjoint target]\label{pr:adjoint}
+\st{proved here, following notes A and E; the dimension 1383 proved in the research record; the rank certified by modular rank bounds, through the minor of Lemma~\ref{le:kernel}} \ev{R207 history/ADJOINT, adjoint207.py, adjoint207.log; R222 history/EVALUATION, defect222.py, defect222.log; R222 source/LIFT, lift222.py, lift222.log; R222 verify/reduced222.log (residue 337)}
+The target \((\mathfrak j\otimes D^8_{\rm full})^{SL(L)}\) of \(\Def\) has dimension 1383. The quotient of the full joint eight-slot space by \(D^8_{\rm full}\) has no adjoint summand. The marked defect maps onto its target, with kernel of dimension eleven. A zero defect gives a positive joint current after summing placements.
+\end{proposition}
+\begin{proof}
+Use the full spaces before taking invariants. Since \(\mathfrak j=\operatorname{End}(L)/\C\) is self-dual as an \(SL(L)\)-module, the target dimension equals the adjoint multiplicity. Write \(p_s\) for its multiplicity in \(H^{12-s}(\mathsf P_8)\) before taking invariants. The trace resolution and the dual sheaf computation in A, \S\S5--7 give
+\[
+ p_{-1}=0,\qquad \sum_{s\ge0}(-1)^s p_s=12-38+29-2=1 .
+\]
+The four numbers here are counts before all differentials. The gap at \(s=-1\) ensures that no differential crosses into \(s\ge0\), so the partial Euler sum is preserved. The residue Euler multiplicity is 1384 (A, \S10). At \(s>0\) the projective terms agree with the residue terms, and at zero one subtracts exactly the kernel of \(c_8\). The strict multiplicity is therefore \(1384-1=1383\), and the quotient multiplicity is \(p_{-1}=0\).
+
+For the completion step (E, \S2), let \(P_+\) be the one-slot positive symbol module and \(M_+\) its enlargement allowing the degree-one vector symbol. The quotient is \(\mathfrak j\), killed by momentum. Write brackets for imposing the five momentum sums. With independent momenta before quotienting we have
+\[
+ 0\longrightarrow [P_+^{\boxtimes9}]
+ \longrightarrow[M_+\boxtimes P_+^{\boxtimes8}]
+ \xrightarrow{\pi}\mathfrak j\otimes[P_+^{\boxtimes8}]\longrightarrow0 .
+\]
+Indeed each positive factor embeds in a free module, using \(a\mapsto p\wedge a\) for potentials modulo \(p\) and inclusion for transverse vectors. Replacing one such factor by the free module makes the total momenta polynomial coordinates. The Koszul long exact sequence thus shifts a positive homology degree up by one on replacing that factor by the cokernel. Five distinct factors suffice to exceed the Koszul length, even with \(\mathfrak j\) as spectator. This proves exactness after conservation.
+
+A charge on the marked slot induces zero in the quotient. Moving all ten past the odd marked symbol gives positive sign. Consequently \(\pi\Pi z=(1\otimes\Pi_8)\pi z\), with \(\Pi_8\) acting on the eight ordinary slots. This proves the claimed factorization. A zero defect has a unique positive conserved lift before placement summation. Its Ward derivatives vanish by injectivity of the first map and charge anticommutation on conserved symbols. Graded permutation summation preserves jointness and positivity.
+
+Finally the evaluated rows are linear functionals on this target. With the panel interpretation of \S\ref{ssec:span}, the determinant \(337\bmod1009\) of the stated minor forces \(\operatorname{rank}\Def\ge1383\). Equality gives surjectivity and nullity \(1394-1383=11\). This last step depends on the panel. No injectivity of the placement sum is needed.
+\end{proof}
+
+\begin{proposition}[The seven-current and the native cocycle]\label{pr:seven-current}
+\st{proved here, following note D, \S\S2--8; the separation ranks certified by modular rank bounds and the readings computed exactly (replayable) in the research record} \ev{R207 source/SEVEN \S\S1--4, seven207.py, seven207.log (the blocks of orders \(67,585,497,31\), modulo 1009); R20 sign/SIGN \S1, sign/trace.log; R17 physical/THETA}
+Write \(A^h_W\) for the invariant positive joint conserved space of weight \(W\). At input grade five,
+\[
+ \delta\colon A^7_{15}\longrightarrow A^8_{15}
+ \quad\text{is an isomorphism of lines.}
+\]
+The reduced quintic determines a unique \(c_7\) with \(\delta c_7=-[c_5,c_5]/2\). At weight 25, \(O=[c_5,c_7]\) and \(\Theta_0\) are positive joint cocycles and \(r(O)=-P\) in the prescribed ordering.
+\end{proposition}
+\begin{proof}
+The fixed-count computation of D, \S4 gives \(\dim A^7_{15}\ge1\) and \(\dim A^8_{15}\le1\). In its sheaf calculation the seven-slot term at sheaf index five and geometric degree six survives. There is no source at shifted degree \(-2\) and no higher geometric target. At eight slots there is at most one term at shifted degree \(-1\). These inequalities do not require total projective acyclicity.
+
+Before imposing the charges, the seven-slot blocks with \(1,3,5,7\) potential slots have dimensions \(67,585,497,31\). For a joint element in the kernel of \(\delta\), the binary test followed by the successive Ward tests is block triangular. The diagonal minors in D, \S5 have these four orders and are invertible modulo \(65537\). Hence the homogeneous kernel is zero in characteristic zero. Injectivity and the two dimension inequalities force both dimensions to be one. By D, \S\S2--3 the sewn right side belongs to the target. Existence thus precedes reconstruction from selected inputs.
+
+The mixed sewing is positive and joint (D, \S6). The binary derivation law and Jacobi give \(\delta O=[c_5,[c_5,c_5]]/2=0\). Reconstruction in the rational bases gives all 1180 coefficients. On each of the 262 ordered rows one obtains \(X_1(O)/4=P\) and \(X_2(O)/4=-P\), hence \(r(O)=-P\), beginning with \(12873/5\) (D, \S7).
+
+For the native graph one can check closure at fixed \(\zeta\) before averaging. We recall the argument of D, \S8, which supplies the Ward, positivity and face signs. The first soft vector coefficient after deleting that vertex is proportional to
+\(T(X)\sum_a\zeta_a D_a(u)\), where \(D_a(u)\) appends \(W_a\otimes u\) to the parent determinant. It vanishes by \(\sum_a\zeta_a W_a=0\). A soft potential supplies the second momentum power at its cubic. For closure, take the auxiliary eleven-load configurations, including paths of length six in interior vertices. If \(b\) is the vector of signed maximal cofactors of their ten-by-eleven offset derivative \(M\), then \(Mb=0\). The numerator depends on the simplex coordinates only through the offsets, so \(\operatorname{div}(bN)=0\). Integrating gives the endpoint and collision faces. The three resolutions at each hub cancel by Jacobi. At an interior collision the omitted branch resolution is the binary merger, with sign from crossing thirteen surviving odd edges. The omitted sum is \(-\delta\Theta(\zeta)\), hence zero. Averaging proves the assertion for \(\Theta_0\).
+\end{proof}
+
+This proves the reduced statements of \In{G5} from the inputs indicated. Showing that the classical cocycle survives all boundaries still uses Proposition~\ref{pr:Osurvives}. Identifying the native class with the analytic Ward term still uses Section~\ref{sec:transport}.
+
+\clearpage
+\subsection{What was checked independently}\label{ssec:checks}
+
+\paragraph{Charge measurements.}
+A separate implementation based on the written rules used the same prescribed words and test data as the historical evaluators. Across the 350 raw and dyad columns, the 111 first rows, 19 projected second rows and 248 unprojected support rows give
+\[
+ (111+19+248)\cdot350=132300
+\]
+modular positions, including prescribed zeros. All agreed modulo 1009 without row-sign adjustment. This includes the \(72\cdot121=8712\) raw entries on fresh labels, recovered individually from the stored class contributions after the initial comparison of projections. On these fresh labels the independent comparison is therefore of the aggregate projections; the individual entries come from the stored contributions, not from a separate computation of each entry. The selected determinants give \(376\cdot602\equiv336\). All 24 cubic integers agreed, including the zero control. The log of this comparison is in the supplement; its program is not bundled \ev{appendix-F charge-comparison.log}. This check covers the stated tables. An error in a shared definition or prescribed input could persist.
+
+\paragraph{Exact checks on supplied arrays.}
+An independent decoder (E) checked the ordered determinant residue \(337\), all \(1383\cdot11=15213\) integer entries of \(\Ev\Lambda=0\), positivity of the diagonal free block, all 353 zeros of \(v_+\) and all eleven entries of \(v_m\Lambda=0\). The residue \(337\) is printed by the check of this article that decodes these arrays, and by the research record \ev{checks made for this article, detector/indep\_check.py, indep\_check.log; R222 verify/reduced222.log}. These identities test the supplied certificates. The complete regeneration of the marked panel and all 21 detector groups in Appendix~\ref{app:evidence} used the original implementations.
+
+\paragraph{Reconstruction from wave data.}
+A separate implementation evaluated 71 detector group--word pairs, including three words across every group. A further comparison covered 283 pairs, with 16 in common. Each entry is one colour-pair contribution to \(v_g/2\) after the reduction in Lemma~\ref{le:double}. Thus \(71+283-16=338\) distinct entries out of \(21\cdot1747=36687\) were compared with the recorded half-values. No discrepancy was reported. For group 02 the external comparison at word 1456 is of the signed sum with weights \(1,2^{32},2^{64}\). At words 0, 353 and 1746 there are also comparisons of the three signed summands with earlier calculations using the same implementation. Compensating changes in the three summands at 1456 would escape the sum test.
+
+For the marked panel, a six-column calculation over all 1856 candidate rows agreed at all \(1383\cdot6=8298\) stored positions after restoring row contents. There are also elementary vanishing certificates. Zero inputs or proportional odd inputs kill 220 entire rows. A nonzero witness in word 354 on every other row checks the converse. Repeated momenta, transversality and odd swaps force 227 columns to vanish on the 320-row seven-colour band at direction zero (supplement E, B1, \S\S3--5). This column claim is restricted to that band.
+
+In a further 512-entry test, 208 entries had historical comparisons and 384 had six-column comparisons, with overlap 156. Of 136 structural zero checks, 24 added new entries. Thus \(208+384-156+24=460\) entries had a comparison or proof. The 52 nonzero witnesses in this test were already counted. The 52 entries left uncovered by these criteria are the two words 1280 and 1407 on each of 26 rows. No discrepancy was reported on the tested entries.
+
+These tests were selected for their mathematical roles. They give no statistical error rate. Independent implementation here means separately written code. Several of the structural checks had known target values. Details of the comparisons and their provenance are given in the supplement. The graph argument relies on the full certificates. Theorem~\ref{th:strict-comparison} is independent of the marked and detector evaluations. The inputs on ordinary supergravity, analytic transport and physical normalization are not affected by these checks.
+

@@ -1,0 +1,171 @@
+\section{Q3 \textperiodcentered{} Analytic estimates, free shear and the same-gauge product}\label{sec:analytic}
+
+Throughout, $d_0=11/2$ and $\mu>0$.
+
+\subsection{Single lines on a common strip}
+Put $\gamma=\sigma i$, $\log\gamma=\sigma i\pi/2$ and $\rho=|\mathbf x|^2-T^2$. The Lorentzian Schwinger line $D^t_{n,\eta}$ has measure $\gamma^nt^{n-1}(mt)^\eta\,dt/\Gamma(n)$ and multiplier $e^{-\gamma t\ell}$; its position heat factor is $(4\pi t)^{-d_0}e^{-9\sigma i\pi/4}e^{\gamma\rho/(4t)}$. Smeared on Schwartz tests the line converges for $0<\Re(n+\eta)<d_0$, by Fourier bounds near $t=0$ and the position kernel near infinity. On the substrip $0<\Re(d_0-n-\eta)<1$ the substitution $u=1/(4t)$ with damping $e^{-\delta u}$ gives a locally integrable boundary power, by transverse coordinates off the apex and polar coordinates at it. Hence, linewise and then meromorphically,
+\[
+ D^x_{n,\eta}=\frac{\gamma\,\Gamma(d_0-n)}{4^n\pi^{d_0}\Gamma(n)}\,m^\eta(\rho+\sigma i0)^{n-d_0+\eta},\qquad
+ D^t_{n,\eta}=\gamma^{-\eta}4^{-\eta}\frac{\Gamma(d_0-n-\eta)}{\Gamma(d_0-n)}\,D^x_{n,\eta}.
+\]
+At $\eta=0$, $\ell D_1=1$ and $\ell D_2=D_1$; near zero $\ell D^t_{2,\eta}=(1+\eta)D^t_{1,\eta}$ by integration by parts on smeared lines. These are single-line identities. Derivatives of numerators or of incident flags act on the combined scalar family, and no free equation is cancelled inside a singular product.
+
+The auxiliary \emph{co-rotated double} line carries the measure $\gamma^2t\,(\gamma mt)^\eta\,dt$, multiplier $e^{-\gamma t\ell}$ and an extra numerator $\ell^{2-n}$ on a term of position power $n$. The conversion from it to the position line is
+\[
+ B_nD^x_{n,\eta}=w_n(\eta)\,\ell^{2-n}B_n\,D^{c}_{\eta},\qquad
+ w_n(\eta)=\frac{4^\eta\,\Gamma(d_0-n)}{(1+\eta)^{2-n}\,\Gamma(d_0-n-\eta)} ,
+\]
+a real germ for both boundaries at the same positive $m$, with
+\[
+ w_n(0)=1,\qquad w_1'(0)=\log4+\psi(\tfrac92)-1,\qquad w_2'(0)-w_1'(0)=\tfrac57 .
+\]
+The last value uses $\psi(9/2)-\psi(7/2)=2/7$. The \emph{unrotated} double line, with weight $(mt)^\eta$, differs from the co-rotated one by the factor $\gamma^{-\eta}$ on every line. \src{P03/source §3; P01/real/REALITY §3; QC r03/unmarked §3}.
+
+\subsection{Short times and continued tails}
+Split every line at proper time $L$. The tail from $L$ to $\infty$ is bounded by $O(t_{\rm prop}^{-9/2+\Re\eta})$ for the double line on compact sets, also after fixed position derivatives, and is smooth there. A finite Taylor subtraction at $1/t_{\rm prop}=0$ continues it meromorphically, with possible poles only at
+\[
+ \eta=d_0-n+j,\qquad j\ge0,
+\]
+all away from $\eta=0$. The short double integral behaves as $u^{5/2-\eta}$ at large inverse time, so it has any prescribed finite differentiability for sufficiently large real exponent. After continuing the tail, short and tail kernels may therefore be multiplied as functions on a genuine open region of arbitrary finite differentiability, the cone included. For every colouring of the edges into short and tail parts, take the product of the short connected distributions in disjoint vertex variables and multiply by the tail kernels. The finite sum over colourings agrees with the position product at large real exponent and so determines its meromorphic extension. The uncut long-time integral need not converge there. A full single self-edge and all its prescribed derivatives vanish at coincidence, hence by continuation; a \emph{short} self-edge cannot be discarded before gluing.
+
+\subsection{Short graphs}
+For a short graph let $Z$ be a primitive chord cycle matrix and $A=Z^t\operatorname{diag}(t_e)Z$; independent chord momenta have Jacobian one. At positive times damp the edge momenta in the Euclidean norm. Each one-coordinate loop matrix is then $B\pm iA$ with $B\ge0$, and its inverse has norm at most the reciprocal shortest time, because the chord rows include the identity. The real part of the reduced exponent is nonpositive: augment the real external vector by its complex stationary loop vector; its Hermitian pairing with the full damped matrix equals the reduced quadratic form, since the loop rows vanish, and has nonnegative real part. Determinants, moments and finite derivatives are therefore bounded by fixed powers of the inverse shortest time and by polynomials in the real loads. This identifies the positive-time Abel limit with Fourier inversion of the compact position product and removes the lower endpoint in the large-exponent domain. The Abel limit is taken before meromorphic continuation.
+
+For ordered times $t_i=L\prod_{j\ge i}u_j$ with prefix ranks $b_j$, the complementary-tree formula with the greedy tree gives
+\[
+ \det A=L^b\prod_ju_j^{b_j}\,U(u),\qquad U\ge1 .
+\]
+The edge means are averages of tree routings with weights $\prod_{e\notin T}t_e/\det A$ (weighted least squares and Cauchy--Binet). They are smooth on the closed cube after removing the same monomial and are bounded by a constant times the total absolute load. Each cofactor of $A$ is divisible by $u_j^{\max(0,b_j-1)}$, simultaneously in $j$, so loop covariance moments introduce only integer powers and no negative power on a forest prefix. The undamped phase on real loads has modulus one, with polynomially bounded derivatives on the cube, switch loads included. At each numerator term the exponent of the $j$-th ratio is
+\[
+ \sum_{e\le j}n_e-1-\tfrac{11}2b_j+p_j+\sum_{e\le j}z_e,\qquad p_j\in\mathbb Z,\quad p_j\ge0\ \text{if }b_j=0,
+\]
+with independent exponents $z_e$ (all equal to $\eta$ in the common regularization). Taylor subtraction to sufficient finite order in each ratio, meromorphic integration of the monomials, and integral remainders give locally uniform polynomial bounds on real loads and on fixed derivatives after the poles are cleared. A forest prefix cannot give a pole through the origin, and a rank-one prefix misses by half an integer. In a bridgeless rank-two component every proper subset has rank at most one, so only the full radial corner gives a divisor, the simple divisor $\sum z_e=0$. Its numerator on the divisor is local, by Taylor expansion of the mean exponential at radial zero: at covariance count $k$ the radial monomial is $R^{\sum n_e-1-11-k+\sum z_e}$ and the relevant Taylor index is $11+k-\sum n_e$. The residue is a polynomial in all loads, switch loads included, independent of $L$ and $m$. If the two cycles lie in distinct components or meet only at a vertex, the moments factor into rank-one pieces and there is no pole. \src{P03/source §3; QC I §3.1; r03/unmarked §3}.
+
+\subsection{Subtraction on regulated attaching trees}
+Delete bridges; their momenta are fixed by conservation. Use independent relative coordinates, taking each tree coordinate from its attaching vertex to the next. This triangular change of variables has unit Jacobian, so collapsing a core also differentiates its regulated attachments. Write a core term as $C_q/\eta+F_q+O(\eta)$ with weight $w_q=\prod_{e\in q}w_{n_e}$, and let $T_\eta$ be the attached regulated trees with switches and spectators. Then
+\[
+ \big[w_q(\eta)(C_q/\eta+F_q+O(\eta))-C_q/\eta\big]T_\eta\longrightarrow(F_q+w_q'(0)C_q)\,T_0 .
+\]
+The derivative $T_0'$ cancels. Subtracting against an unregulated tree instead leaves $c\,T_1$, or its variation. In the example of \src{QC I §3.2}, with $q=0$, $b_t=1$, $n=1$ and $\mu^2L=1$, this is $-Lc(k)$; the value belongs to that example. Freezing a moving external profile only in the pole graph leaves a nonlocal finite term (\src{r03/unmarked §4}).
+
+\subsection{Separated clusters}
+Leave test factors and field jets outside the numerical internal distributions, which depend only on relative variables. On a neighbourhood where the cluster centres $X_i$ are distinct, let $U$ be the sum of the cross inverse times. The vector field $\sum_i(gX_i)\cdot\partial_{X_i}$, with $g$ the Lorentz matrix, differentiates the real cross phase to $2\sum u_e|X_i-X_j|^2_{\rm Eucl}$ at zero relative coordinates, and stays bounded below by a positive multiple of $U$ on a smaller neighbourhood, uniformly on the closed simplex of normalized weights and also at null separation. Each integration by parts in the centres gains $U^{-1}$, while the fixed internal distribution order costs a fixed power of $1+U$ independent of the number of integrations. This proves the \emph{common cross-kernel rule}: after internal subtraction, a separated product of clusters is the product of the subtracted clusters joined by the full unsubtracted cross lines, all with the same boundary sign. Disconnected factors are restored before the logarithm is taken, and a single mark selects its internal block by differentiation of the same construction. In the comparisons below, products compared on separated configurations share these cross kernels; the same rule applies to a cluster carrying a mark. \src{P03/source §3}.
+
+\subsection{Moving profiles and the compact source law}
+At each coefficient only finitely many graphs occur, since
+\[
+ \sum_v({\rm val}_v-2)=m_{\rm ext}+2b-2,
+\]
+low-valence inputs carry positive order and counterterms carry loop cost. For a second variation of the exponential both the connected product of first derivatives and the same-counterterm second derivative are kept. Derivatives on switched local representatives include derivatives of the switches; terms with a positive switch derivative form a differential ideal stable under composition, and constant switch jets are taken only at the end on local identities.
+
+\begin{lem}[Seminorm bound]\label{le:seminorm}
+After whole-family subtraction there are, on any compact set of vertex positions and any finite list of coefficients, a disk around $\eta=0$, an integer $N$ and a constant $C$ with
+\[
+ |\langle U_\eta,\varphi\rangle|\le C\max_{|\alpha|\le N}\|\partial^\alpha\varphi\|_\infty .
+\]
+Consequently holomorphic families of compact tests may be inserted in the subtracted distributions and evaluated at $\eta=0$.
+\end{lem}
+\begin{proof}
+Combine the pole-cleared sector bounds for the short pieces with the smooth tail seminorms, and use Cauchy's formula on a pole-free circle. Polarization in independent profiles, graded variations and finite switch derivatives commute with the Laurent construction.
+\end{proof}
+
+\begin{prop}[Compact source law]\label{pr:R5}
+Assume the free hypotheses below (Lemma~\ref{le:shear}) and fix one graded-symmetric presentation. Then the renormalized limit of (\ref{sec:finite}.2) is
+\[
+ \mathscr J_{\rm ren}=D_z\mathcal T_x(I)(z)[D'z]=Q_z\mathcal T_x(I)(z).
+\]
+In probe form, with $m=P_0\Lambda$ and $D(m,\sK)=(Rm,-\sj)$ in the signed convention,
+\[
+ \mathscr J_{\rm ren}=(QW)(I)\big(\su(m,\sK)\big).
+\]
+\end{prop}
+\begin{proof}
+On the full field block, $P_0H=-1$ gives $-P_\eta Hv=v+O(\eta)$ in compact seminorms. So $m_\eta\to a_f$ and $A_\eta t\to t$, and the free term, tested against compact $t$, tends to zero. The second term of (\ref{sec:finite}.2) is a finite sum of subtracted distributions with moving smooth tests, with counterterms at the same moving argument; Lemma~\ref{le:seminorm} gives its limit. Then $\su D=D_f\su$ gives $D'z$.
+
+In probe form, the field block of the inverse identity gives $P_0L_b=Rm$. Contracting both ends gives $2L_b(m)=0$ without integrating two noncompact solutions by parts. Finally $Hm=-\Lambda$ gives $D(m,\sK)=(Rm,-\sj)$. \src{r02/ward-review §§2--3; r03/controller/stability §1; r06/source §1}.
+\end{proof}
+Noncompact duals in the free source are excluded: a de Donder plane-wave dual gives a linearly growing shell term, even in a tree Ward sum (\src{r06/source §2}).
+
+\subsection{Free shear and the minimal frame}
+\begin{lem}\label{le:shear}
+On the full gauge-fixed coordinates, assume the following:
+\begin{itemize}
+\item the field Hessian $H$ is invertible off the cone;
+\item the free gauge invariance gives graded skew-adjointness of the field differential against $H$;
+\item $P=-H_F^{-1}$ has at most double scalar poles.
+\end{itemize}
+Then
+\[
+ \DD P=-K
+\]
+before projection: the field--field block vanishes, and each mixed block is minus the inverse pairing, with no dual--dual term. Moreover, if \inlinetikzcd{\mathcal F_{\rm gauge}\ar[r,"\su"]\&\mathcal F_{\rm min}} is as in Section~\ref{sec:conv}, then
+\[
+ \su D=D_f\su,\qquad \su^{\otimes2}K=K_f,\qquad P_*=(\su\otimes\su)P,\qquad D_f^{(2)}P_*=-K_f,
+\]
+with the graded transpose at reversed momentum. For inputs pulled back from the full minimal complex, through two loops,
+\[
+ W_{\rm gauge}(\su^*I)=\su^*W_*(I).
+\]
+\end{lem}
+\begin{proof}
+Graded skew-adjointness makes the free tensor differential at both ends of $P$ vanish on the field--field block. The inverse-Hessian equations give the two mixed blocks. For example, for an odd pair $y_1,y_2$ with action $y_1y_2$, the covariance ordered as $(y_1,y_2)$ is $+1$ and $Qy_1^*=-y_2$, so the commutator on $y_1y_1^*$ is $-1$, the odd-pair Laplacian sign. For the pole bounds, complete the de Donder square, use $d\delta+\delta d=\ell$ on the form tower, and use $H_p=K_p(1-\gamma\gamma^t/9)$ for the gravitino (\src{r03/unmarked §2}).
+
+The shear is a canonical linear map and the nonminimal pairs form a free direct summand, so $\su$ is a chain map that transports the inverse pairing. The identity would fail if sheared dual components were deleted. Contractions, pole vertices and contacts of pulled-back inputs pull back term by term. A minimal source can carry contractions after pullback, so every induced minimal source line is kept.
+\end{proof}
+
+\subsection{The same-gauge product}
+For the auxiliary \emph{co-rotated} product $\mathcal T_c$, use on every short line the common double-pole density
+\[
+ P^c_{L,\eta}=\gamma^2\sum_n\ell^{2-n}B_n\int_0^L(\gamma m t)^\eta\,t\,e^{-\gamma t\ell}\,dt,
+\]
+completed by the smooth tail. Let $C_q$ be the simple residue of a bridgeless core numerator term $q$ with $d_q$ edges, of which $m_2(q)$ have position power two. Put
+\[
+ \mathcal B_{\log}=\sum_qd_qC_q,\qquad \mathcal B_{(2)}=\sum_qm_2(q)C_q,\qquad g_c=(\log4+\psi(\tfrac92)-1)\mathcal B_{\log}+\tfrac57\mathcal B_{(2)} .
+\]
+
+\begin{thm}[Same gauge, unmarked]\label{th:same}
+Through two loops, on arbitrary admissible inputs and every finite variation,
+\[
+ \mathcal T_x(I)=\mathcal T_c\big(I+\hf^2g_c(I)\big).
+\]
+All trees and one-loop values agree, contact terms included, and there is no finite one-loop change.
+\end{thm}
+\begin{proof}
+Graphs of rank below two convert with weight one. A rank-two core contributes $(F_q+w_q'(0)C_q)T_0$ against $F_qT_0$, and the weights $w'_q(0)$ sum to $g_c$. At two loops this finite insertion is transported only by trees. Compression and re-expansion on labelled flags are inverse operations, so the residue vertex has the right insertion weight. \src{r03/unmarked §§1, 4}.
+\end{proof}
+
+\subsection{Scale and boundary maps}\label{ssec:scales}
+Write $W_c$ for the co-rotated double product, $W_u$ for the unrotated one (weight $(mt)^\eta$), and $W_{\rm pos}$ for the position product, all with the same free data, compact switches, probe rule, regulated subtraction and zero-exponent tail. Each row of the following table is an identity $W_{\rm left}=W_{\rm right}\circ(1+\hf^2K)$ modulo $\hf^3$ on the whole switched family.
+\begin{center}\small
+\begin{tabular}{llll}
+\hline
+left & right & $K$ & reality of $K$\\
+\hline
+$W_{\rm pos}(m)$ & $W_c(m)$ & $g_c$ & real\\
+$W_u(m)$ & $W_c(m)$ & $-\log\gamma\,\mathcal B_{\log}$ & pure imaginary\\
+$W_{\rm pos}(m)$ & $W_u(m)$ & $g_c+\log\gamma\,\mathcal B_{\log}$ & generally complex\\
+$W_{\rm pos}(e^tm)$ & $W_{\rm pos}(m)$ & $t\,\mathcal B_{\log}$ & real for real $t$\\
+\hline
+\end{tabular}
+\end{center}
+Indeed, removing the co-rotation multiplies every line by $\gamma^{-\eta}$; on a rank-two core with $d_q$ edges and pole $C_q/\eta$ this gives the finite change $-d_q\log\gamma\,C_q$, while the derivative of the weights on the regulated tree attachments cancels against the same change of the subtraction. Scaling $m$ up gives $+d_qtC_q$ by the same calculation. A derivative in $\log\mu$ carries an extra factor two, and the input that keeps the connected value fixed under a scale increase has the opposite sign. The first row is Theorem~\ref{th:same}. These are identities of full action substitutions; an imaginary shift of a single species has no such cancellation. \src{P01/real/SCALES §1; P03/source §4}.
+
+\paragraph{Continuation of short symbols.} The Euclidean auxiliary family with scale $L_E$ continues to $L_E=\gamma L$ and $k_E=(\mathbf p,-ip_0)$, in the coframe $ds=i\,dT$, $\tau=-i\,dV_E$, with fields, duals, inverse pairing and volume transported together. Uniform sector bounds on compact complex loads and nonzero common scale give analytic continuation of the integrated short symbols before the real boundary is smeared. Relative to the continued Euclidean loop factor including $\tau$, the Lorentzian Fresnel factor of each loop is
+\[
+ \frac{e^{-9\sigma i\pi/4}}{i\,\gamma^{-11/2}}=\sigma ,
+\]
+so at two loops the factor is $\sigma^2=1$; for $\sigma=+1$ the bare phase is $e^{-9i\pi/4}=i\cdot i^{-11/2}$. The covariance is the continued inverse metric over $2\gamma$ times the inverse cycle matrix, and the regulator rotation sits in $(\gamma mt)^\eta$. Hence every short graph, residue and regulated subtraction tree continues exactly. No compact test is evaluated at a complex momentum.
+
+\emph{Upper contraction.} An upper joining contraction adds no loop; an upper self-contraction adds one and uses the same ratio $\sigma$. For one upper contraction in the Ward formula, the rescaled subvertices stay under the integral, and the extra loop is kept inside the regulated integral, or in the pole-cleared upper contraction, before any Taylor coefficient is taken. The doubled upper polynomial $1+\gamma L\ell$ only raises the required moment order. Sector Taylor remainders are finite integrals of polynomials times phases, with positive semidefinite spatial and opposite temporal quadratic forms. The new upper heat line contributes at least $L$, in absolute value, to the quadratic coefficient of its loop variable in either block. So the Fresnel inverse and the moment bounds are uniform, and damping that line gives smooth convergence on compact position sets. \src{r03/unmarked §7}.
+
+\subsection{Coframe compatibility}\label{ssec:coframe}
+\begin{lem}\label{le:coframe}
+Transform the free master, the interacting master, the derivatives and the pairing simultaneously by $\cR_j$ ($j=f,r$) in matched split coordinates. Then on local coefficients
+\[
+ s_j^E\,\cR_j=\cR_j\,s_j^{\rm Lor},\qquad \cR_r\,\varrho_{\rm Lor}=\varrho_E\,\cR_f,\qquad \cR_r\,\varpi_{\rm Lor}=\varpi_E\,\cR_f .
+\]
+\end{lem}
+\begin{proof}
+Simultaneous transformation transports the bracket and the differential. In the matched split, transforming the fibre stationary equations gives the transformed stationary equations. Their solution is unique by the invertible algebraic leading Hessian, so the stationary maps correspond on local inputs. Differentiating at the master gives the square for $\varpi=D\varrho_*$.
+\end{proof}
+This uses matched coordinates and corresponding data. In the induced calibrated chart the comparison \emph{constructs} the reading, which carries the transported calibration ($K_5$ on $+D_5$ and $i[O]$). \textbf{MH} denotes the additional hypothesis, invoked only when it is requested, that an independently specified chart agrees with the induced one on the relevant classes. No core proof uses MH. Only actual map identities are differentiated, with the path held fixed.

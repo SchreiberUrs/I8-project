@@ -1,0 +1,122 @@
+\section{Q6 \textperiodcentered{} First variation, solution lift and the fourth deformation order}\label{sec:variation}
+
+\paragraph{Domains.} All maps in this section act on integrated local cochains of the specified category, at a fixed lower history, in one transported chart. $V(t)$ is the classical transport of the fixed path of Theorem~\ref{th:Q4} (fixed generators, chronological order); $H$ is its off-shell primitive, a map on the admissible input family; $s=D\fr(I_0)$ and $s'$ are the linearized differentials at the start and target masters. The family identity (\ref{sec:transport}.1) is used as a map identity before evaluation at $I_0$; its class at $I_0$ alone would not allow differentiation. Lower histories $(A,B,X)$ are carried together with the representative they solve for.
+
+Throughout, $t=z^2$, $\lambda=\hf=hz^3$, and $\{-,-\}$ is the positive bracket.
+
+\begin{thm}[Transported first variation, fixed path]\label{th:Q6}
+Let two consistent local operations in common pulled-back coordinates both have vanishing one-loop coefficient. Suppose they satisfy the off-shell identity of Theorem~\ref{th:Q4}, $\fD=D\fr[H]-DH[\fr]$, on one fixed path with fixed generators. Let the history satisfy
+\[
+ sA=0,\qquad sB=-\tfrac12\{A,A\},\qquad sX=-\{A,B\}-h^2\Gamma_0,
+\]
+and put
+\[
+ \mathcal O_4=\{A,X\}+\tfrac12\{B,B\}+h^2D\Gamma_{I_0}[A] .
+\]
+Then $s\,D\Gamma[A]=-\{A,\Gamma_0\}$ and $s\,\mathcal O_4=0$. With $H_0=H(I_0)$, $H_1=DH_{I_0}[A]$ and $X'=X-h^2H_0$,
+\[
+ \mathcal O_4'-\mathcal O_4=h^2\,sH_1,\qquad Y'=Y-h^2H_1 .
+\]
+\end{thm}
+\begin{proof}
+Order $\hf^2$ of $D\Phi[\Phi]=0$ is $D\fr[\Gamma]+D\Gamma[\fr]=0$. Differentiate along $A$ at $I_0$ and use $sA=0$. The derivation law gives
+\[
+ s\big(\{A,X\}+\tfrac12\{B,B\}\big)=\{A,\{A,B\}\}+h^2\{A,\Gamma_0\}-\tfrac12\{\{A,A\},B\},
+\]
+and the Jacobi identity cancels the outer terms. By (\ref{sec:transport}.1) and its variation, $\fD(I_0)=sH_0$ and $D\fD[A]=\{A,H_0\}+sH_1$. The two terms $\pm h^2\{A,H_0\}$ cancel. The statement is two-way on a common space, with no division by $h$. A forward map to the twist has no converse without detection. An isolated derivative $D\Gamma[A]$ need not be closed; only the combination in $\mathcal O_4$ is. The statement is for one fixed path; independence of the path would need an admissible two-parameter filling as a separate premise. The theorem proves compatibility of the comparison at this order and decides nothing about fourth-order existence.
+\end{proof}
+
+\paragraph{Moving transport.} If the transport $V(t)$ and the induced classical change depend on $t$, transport the \emph{whole} history first. Let $Y_{\rm ind}$ be the coefficient of $t^4$ of the transported history started with $Y=0$. It includes the derivative of the moving linear map $V(t)$ acting on the lower coefficients. Under the dual-number identity
+\[
+ \Gamma_{\rm end}(t)-V(t)\big(\Gamma_0+tD\Gamma[A]\big)=(s'+t\{A',-\})(H_0+tH_1)\pmod{t^2},
+\]
+with $H_1$ the full linear coefficient of the moving primitive,
+\[
+ V(0)\,\mathcal O_4=\mathcal O_{4,\rm end}+s'\big(Y_{\rm ind}-h^2H_1\big).
+\]
+A fresh path at each input combined with the fixed-path derivative would omit terms.
+
+\paragraph{Stationary maps.} For $T=\varrho+\hf^2C$ as in Theorem~\ref{th:reduced}, differentiating (ii) requires the full family equation. For closed $A$,
+\[
+ \varpi\,D\Gamma_{{\rm in},*}[A]+\varrho''[A,\Gamma_{{\rm in},*}]-D\Gamma_{rP,J_*}[\varpi A]=\{\varpi A,C_*\}_r+s_rDC_*[A].
+\]
+The term $\varrho''[A,\Gamma_{{\rm in},*}]$ cannot be discarded. For a non-closed even $A$, subtract $DC_*[s_fA]$ on the right.
+
+\begin{prop}[Solution lift with a prescribed history]\label{pr:lift}
+Let $\varpi$ be a filtered chain surjection with chain section $L$ and homotopy $k$ such that
+\[
+ \varpi L=1,\qquad 1-L\varpi=s_fk+ks_f,\qquad \varpi k=0 .
+\]
+The canonical choice of Theorem~\ref{th:reduced}, Step 5, satisfies this. For a general $k$, replace it by $(1-L\varpi)k$. At the first unsolved order, let the closed residual $Y_f$ and the induced offset $Z_r$ satisfy $\varpi Y_f=Y_r+s_rZ_r$. Then
+\[
+ U_r=\varpi U_f+Z_r,\qquad \boxed{U_f=L(U_r-Z_r)-kY_f}
+\]
+map solutions of $Y_r+s_rU_r=0$ to solutions of $Y_f+s_fU_f=0$ and back. The composite on a full solution is $U_f-s_fkU_f$, and on differences the map is $H^0(\varpi)$.
+
+The data are as follows.
+\begin{itemize}
+\item At order three: $Y_f=\{A,B\}_f+h^2\widehat\Gamma_*$, and $Z_r=J_6+h^2C_*$ for a separately specified reduced product, or $Z_r=J_6$ for the projected representative.
+\item At order four: $Y_f=\{A,X\}_f+\tfrac12\{B,B\}_f+h^2D\Gamma_{{\rm in},*}[A]$ and
+\[
+ Z_r=\varrho''[A,X]+\tfrac12\varrho''[B,B]+\tfrac12\varrho'''[A,A,B]+\tfrac1{24}\varrho''''[A,A,A,A]+h^2DC_*[A],
+\]
+with the actual transported $X_r$.
+\end{itemize}
+Under the canonical change recorded in \src{QC-RC} \src{COMPARISON (14)}, both $Z_r$ and $U_r$ change by $D=h^2(\{\varpi A,K_0\}+s_rK_1)$, and the lift is literally unchanged.
+\end{prop}
+\begin{proof}
+First, $s_fU_f=L(-Y_r-s_rZ_r)-s_fkY_f=-L\varpi Y_f-(1-L\varpi)Y_f=-Y_f$, using $s_fY_f=0$. Second, $\varpi U_f+Z_r=U_r$ by $\varpi L=1$ and $\varpi k=0$. For the composite, $L\varpi U_f=U_f-s_fkU_f+kY_f$. For the replacement, $(1-L\varpi)$ is an idempotent chain map, and $\varpi(1-L\varpi)=0$. The order-four formulas come from the first remaining coefficient of $DT\,\Phi_f=\Phi_r\circ T$. \src{QC-RT RETRACTION §4}; the order-four lift and its invariance were supplied by the fourth-order agent.
+\end{proof}
+Nothing here gives a positive primitive after projection to the unextended trace complex. The contraction counts ordinary Lorentz doublets, not positive trace degrees.
+
+\begin{prop}[Conditional all-order recursion]\label{pr:allorder}
+Suppose odd Ward fields $\Phi_f$ and $\Phi_r$ on the same local family have classical parts $R_f$ and $R_r$, satisfy $D\Phi_i[\Phi_i]=0$, and obey the strict identity $\Phi_f\circ\se=\se\circ\Phi_r$ through loop order $N$. Assume a split free contraction, locality, finite jets and the arity bounds through $N$. Then a normalized comparison
+\[
+ T=\varrho+\sum_{j=1}^N\lambda^jC_j,\qquad T\circ\se=1,\qquad DT[\Phi_f]=\Phi_r\circ T\pmod{\lambda^{N+1}}
+\]
+exists, and any normalized partial solution extends, by its own recursion. At each order, with lower choices fixed, the ambiguity is a relative $\partial_\varrho$-boundary. For $N\ge4$, when both one-loop fields vanish, one has $\partial_\varrho C_1=0$, so a normalized $C_1$ is relatively exact and one may \emph{choose} $C_1=0$ in building the solution; then
+\[
+ \partial_\varrho C_4=D\varrho[\Lambda_f]-\Lambda_r\circ\varrho+DC_2[\Gamma_f]-D\Gamma_r|_\varrho[C_2]-\tfrac12\{C_2,C_2\}_r .
+\tag{F}
+\]
+\end{prop}
+\begin{proof}
+For a partial solution put $B_T=DT[\Phi_f]-\Phi_r\circ T$. The chain rule and both consistency identities give
+\[
+ DB_T[\Phi_f]+D\Phi_r|_T[B_T]=0,
+\]
+since $D^2T$ vanishes on the repeated odd field. $B_T\circ\se=0$ by strictness and $T\circ\se=1$. The first nonzero coefficient is therefore a relative cycle, and adding $\lambda^nC_n$ changes it by $-\partial_\varrho C_n$. Relative acyclicity at loop cost $n$ uses the output valence $2+\sum(a_i-2)-2n$. (F) is the $\lambda^4$ coefficient, including the quadratic Taylor term of $R_r$. Cost-three terms do not enter it because $C_1=0$ was chosen and $\Phi_1=0$. A prescribed relative primitive need not be literally zero at cost one; only the choice is made here. \src{QC-RT RETRACTION §5}. (F) was checked by expansion, and the replay \src{QC-RT checks/higher.py} matches its log.
+\end{proof}
+This is a conditional algebraic statement. It requires actual higher-order fields with the listed properties. The ordinary construction supplies them only through two loops, and within $\sH$ only in the restricted sense of Theorem~\ref{th:H}. In the coupled convention $t=z^2$, $\hf=hz^3$, loop cost four first occurs at $z^{12}=t^6$. This is distinct from the ordinary fourth-order question at $z^8=t^4$.
+
+\paragraph{Q6(b): the exceptional quintic insertion.} We work in the scalar small trace algebra $\cB$ of the restricted heat model, at constant switch jets.
+
+\begin{prop}[Q6(b)]\label{pr:Q6b}
+Let $I=I_0+tA'\pmod{t^2}$ with $s'A'=0$, and assume that
+\[
+ \rho A'=G\,u\,c_5
+\]
+\emph{as a full projected cochain}, where $c_5$ is the exceptional quintic given by a conserved polynomial strength lift; higher repairs carrying a $\nu$ or killed by the divergence quotient are allowed. To read the identity for $\delta\Theta_1$ at $u=0$, assume a closed normalized direction with projected coefficient $G c_5$ is available independently. Then, modulo $t^2$,
+\[
+ \rho A_2(I_0+tA')=L_*\big(\Theta_0+tu\,\Theta_1\big),\qquad \delta\Theta_0=0,\qquad \delta\Theta_1=-[c_5,\Theta_0].
+\]
+Here $\Theta_1$ is obtained by placing one quintic among the twelve vertices in the native rule of Definition~\ref{de:theta}:
+\begin{itemize}
+\item both hubs, each carrying two external flags when marked, and all ten interior vertices, each carrying three when marked, are included;
+\item at the left hub the total load $P_1$ is kept in the vertex polynomial, although differences removed it from the determinant;
+\item at each vertex the graded polarization on sets of labels is used, and ordered hub and path presentations are divided by $2\cdot3!$;
+\item all eleven signed negative cubic blocks keep their native convention.
+\end{itemize}
+No additional placement factor and no extra heat sheet enters. If only the \emph{leading} projected term of $A'$ is a quintic, the same formula holds through twelve inputs.
+\end{prop}
+\begin{proof}
+The small-algebra projection argument of Lemma~\ref{le:koszul} and the sewing paragraph after it extend to polynomial strength-lifted insertions, without soft-zero hypotheses. The two-loop local term has twelve vertices and thirteen edges, so one marked vertex of valence $v$ among eleven cubics yields $v+7$ external inputs. Under the full hypothesis only $v=5$ occurs, which gives the exact projected coefficient; for a leading quintic, higher projected vertices may contribute beyond twelve inputs. The explicit placement sum already accounts for differentiation. For the last two identities, differentiate consistency along the closed direction: the projected bracket is $W^{-1}[-,-]$ and the projected differential $(G/W)\delta$, which gives $\delta\Theta_0=0$ and $\delta\Theta_1=-[c_5,\Theta_0]$. \src{QC-JR HEAT §2; QC-IH PROOF §§4--5; R226 review/MARK §§4--5}.
+\end{proof}
+If the physical $u$ is zero, the coefficient is read with an independent normalized quintic direction. Arriving at this normalized direction from a specific ordinary history requires separate hypotheses. When the proposition is used outside this article, each of the following enters only at its own step:
+\begin{enumerate}
+\item the matched value $u=-4x$, which uses the external calibration of $x$;
+\item invariance of the primitive under the constant last ghost from the invariant history onwards (\src{QC-IH PROOF §6}, \src{QC-RC COMPARISON §6});
+\item compatible positive primitives;
+\item detection in the unextended positive complex.
+\end{enumerate}
+Individual double soft zeros are not needed here; they belong to a stronger positivity result, which this article does not use. No statement about the order-four obstruction is made.

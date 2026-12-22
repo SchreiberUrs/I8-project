@@ -1,0 +1,1807 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%
+% style
+\documentclass
+  [
+    % ratio of text over margins:
+    DIV=14,
+    % general font size:
+    fontsize=12,
+    % include the word "Abstract."
+    abstract=true,
+    % include bib in table of contents:
+    bibliography=totoc
+  ]
+  {scrartcl}
+%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+% formatting of title page data:
+%\setkomafont{title}{\mdseries\rmfamily}
+%\setkomafont{author}{\large\scshape}
+\setkomafont{date}{\small\rmfamily}
+\setkomafont{author}{\large\sffamily}
+
+% authors, affiliations:
+\usepackage{authblk}
+\renewcommand\Authfont{\large\sffamily} 
+\renewcommand\Affilfont{\small\normalfont\sffamily}
+% stack email address below author name:
+\newcommand
+{\NameEmail}[2]
+{%
+  \stackunder%
+  {#1}%
+  {%
+   \clap{%
+   \normalfont%
+   \footnotesize%
+   \texttt{#2}%
+  }}%
+  \hspace{-3.5pt}%
+}
+
+% foot line info on title page:
+\newcommand\keywords[1]{%
+  \begingroup
+  \renewcommand\thefootnote{}% Remove footnote number
+  \footnote{{Keywords:} #1}%
+  \addtocounter{footnote}{-1}% Reset footnote counter
+  \endgroup
+}
+\newcommand\MSCcodes[1]{%
+  \begingroup
+  \renewcommand\thefootnote{}% Remove footnote number
+  \footnote{{MSC codes:} #1}%
+  \addtocounter{footnote}{-1}% Reset footnote counter
+  \endgroup
+}
+\newcommand\funding[1]{%
+  \begingroup
+  \renewcommand\thefootnote{}% Remove footnote number
+  \footnote{{Funding:} #1}%
+  \addtocounter{footnote}{-1}% Reset footnote counter
+  \endgroup
+}
+\newcommand\nLabEntry[1]{%
+  \begingroup
+  \renewcommand\thefootnote{}% Remove footnote number
+  \footnote{{associated $n$Lab entry:} #1}%
+  \addtocounter{footnote}{-1}% Reset footnote counter
+  \endgroup
+}
+
+\newcommand\AIDisclosure{%
+  \begingroup
+  \renewcommand\thefootnote{}% Remove footnote number
+  \footnote{{\textbf{AI Disclosure.} This document is curated collaboration with Anthropic's Claude models (including \href{https://www.anthropic.com/claude/opus}{\texttt{Claude Opus 5.5}}) and OpenAI's GPT models (including \href{https://openai.com/index/gpt-6-astra/}{\texttt{GPT-6 Astra}}, \texttt{GPT Astra-2} and \texttt{GPT Astra-3.2}, via \href{https://openai.com/codex/}{OpenAI \texttt{Codex}}).} }%
+  \addtocounter{footnote}{-1}% Reset footnote counter
+  \endgroup
+}
+
+
+
+% header line:
+\usepackage{scrlayer-scrpage}
+\pagestyle{scrheadings}
+\clearpairofpagestyles 
+% inner header
+\ihead{} 
+\chead{}
+% outer head:
+\ohead{\headmark}
+\automark{section}
+
+% center foot line
+\cfoot{\pagemark}
+
+% append a period to paragraph headers, with "!" to suppress it
+\NewCommandCopy{\oldparagraph}{\paragraph}
+\RenewDocumentCommand{\paragraph}{s t{!} O{#4} m}{%
+  \IfBooleanTF{#1}
+    {\IfBooleanTF{#2}{\oldparagraph*{#4}}{\oldparagraph*{#4.}}}
+    {\IfBooleanTF{#2}{\oldparagraph[#3]{#4}}{\oldparagraph[#3]{#4.}}}%
+}
+
+% control over figure captions:
+\usepackage{caption}
+\captionsetup{
+  % caption font size
+  font=footnotesize,
+  % skip between caption and content 
+  skip=3pt,
+  % prevent caption from being pushed 
+  % to the right of "Figure n:"
+  format=plain
+}
+% for captions placed on the side of figures:
+\usepackage
+  [leftcaption]
+  {sidecap}
+
+
+
+
+% list formatting:
+\usepackage{enumitem}
+% use boldface roman numerals for labels:
+\setlist[enumerate,1]{label=\textbf{\textup{(\roman*)}}}
+\setlist[enumerate,2]{label=\textbf{\textup{(\alph*)}}}
+% set list spacing
+\setlist{
+  topsep=1pt,
+  itemsep=2pt,
+  leftmargin=1cm,
+  % force first item to start new line:
+  before=\leavevmode
+}
+
+
+%bibliography style:
+\usepackage[
+  backend=biber,
+  % cite as "NameYear":
+  style=alphabetic,
+  % truncate first names to initials:
+  giveninits=true, 
+  % have bibitems point back to reference
+  backref=true
+]{biblatex}
+\addbibresource
+{references.bib}
+
+%bibitem font size
+\renewcommand*{\bibfont}{\fontsize{11}{12}\selectfont}
+\setlength{\bibitemsep}{2pt}
+
+
+
+
+
+% scalable fonts:
+% (avoids error message when formulas
+% appear in footnotes, etc.)
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{anyfontsize}
+% Biber emits Unicode names. Keep these accents available with the
+% template's legacy T1 text fonts when compiling with XeTeX.
+\ifdefined\XeTeXversion
+  \usepackage{newunicodechar}
+  \newunicodechar{Ş}{\c{S}}
+  \newunicodechar{İ}{\.{I}}
+  \newunicodechar{ß}{\ss}
+\fi
+    
+
+%%%%%%%  end global formatting  %%%%%%%
+
+
+
+% for tables
+\usepackage{multirow}
+\usepackage{hhline}
+
+% for better tables
+\usepackage{tabularray}
+\UseTblrLibrary{booktabs}
+
+% for better boxes
+\usepackage{adjustbox}
+\usepackage{tcolorbox}
+
+% standout boxes:
+\newtcolorbox{standout}{
+  colback=gray!15,
+  boxrule=0pt,
+  left=.3cm,
+  right=.3cm,
+  top=.18cm,
+  bottom=.18cm,
+  boxsep=0pt
+}
+
+
+
+% math typesetting
+\usepackage{amsmath}
+\allowdisplaybreaks
+\usepackage{mathtools}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{xfrac}
+\usepackage{stmaryrd} % for \sslash
+\usepackage{scalerel} % for scaling brackets
+\usepackage{stackengine} % for incremental scaling
+\usepackage[safe]{tipa} % for \esh
+\usepackage{centernot}
+\usepackage[
+  cal=euler,
+  scr=dutchcal
+]
+ {mathalpha} % for control over script fonts
+
+% incrementally stretch brackets:
+ \newcommand{\bracket}[3]{%
+  \stretchleftright
+    {#1}
+    {%
+      \ensurestackMath{\addstackgap[1pt]{#2}}%
+      \vrule width 0pt depth 2pt height 0pt
+    }
+    {#3}%
+} 
+% and sensitive to ambient font size 
+% (but this version compiles much more slowly)
+\newcommand{\scaledbracket}[3]{%
+  \ThisStyle{%
+    \stretchleftright
+      {#1}
+      {
+        \ensurestackMath{\addstackgap[1pt]{\SavedStyle #2}}%
+        \vrule width 0pt depth 1.5pt height 0pt
+      }
+      {#3}%
+  }%
+}
+% and with a bar in the middle:
+\newcommand{\bracketmid}[4]{%
+  \stretchleftright{#1}{%
+    \ensurestackMath{%
+      \addstackgap[1pt]{#2}%
+      \,\stretchrel*{|}{\addstackgap[1pt]{#2#3}}\,%
+      \addstackgap[1pt]{#3}%
+    }%
+  }{#4}%
+}
+
+%and with a pair of bars in the middle:
+\newcommand{\bracketmidtwo}[5]{%
+  \stretchleftright{#1}{%
+    \ensurestackMath{%
+      \addstackgap[1pt]{#2}%
+      \,\stretchrel*{|}{\addstackgap[1pt]{#2#3#4}}\,%
+      \addstackgap[1pt]{#3}%
+      \,\stretchrel*{|}{\addstackgap[1pt]{#2#3#4}}\,%
+      \addstackgap[1pt]{#4}%
+    }%
+  }{#5}%
+}
+
+\newcommand{\scaledbracketmidtwo}[5]{%
+  \ThisStyle{%
+    \stretchleftright{#1}{%
+      \ensurestackMath{%
+        \addstackgap[1pt]{\SavedStyle #2}%
+        \,\stretchrel*{|}{\addstackgap[1pt]{\SavedStyle #2#3#4}}\,%
+        \addstackgap[1pt]{\SavedStyle #3}%
+        \,\stretchrel*{|}{\addstackgap[1pt]{\SavedStyle #2#3#4}}\,%
+        \addstackgap[1pt]{\SavedStyle #4}%
+      }%
+    }{#5}%
+  }%
+}
+
+
+% math environments
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+%%%
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{fact}[theorem]{Fact}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+% beware that here we declared all these 
+% math environments to share the same counter,
+% whence they need to be labeled as
+% 
+%   \begin{theorem}\label[theorem]{name}
+%
+% etc.,
+% in order for \cref to refer to them correctly
+
+
+%for hyperlinks 
+\usepackage[
+  %set link colors
+  colorlinks=true,
+  linkcolor=darkblue,
+  citecolor=darkblue,
+  urlcolor=darkblue
+]{hyperref}
+\usepackage{xurl} % allow line breaks in URLs
+
+% strip "http://" prefix from urls in bib:
+\DeclareSourcemap{
+  \maps[datatype=bibtex]{
+    \map{
+      \step[fieldsource=url, final=true]
+      \step[fieldset=verba, origfieldval, final=true]
+      \step[fieldsource=verba, match=\regexp{\Ahttps?://}, replace={}]
+    }
+  }
+}
+\DeclareFieldFormat{url}{%
+  \mkbibacro{URL}\addcolon\space
+  \href{#1}{\nolinkurl{\thefield{verba}}}%
+}
+
+
+% cross references
+\usepackage{cleveref}
+% set the label names
+\crefname{equation}{}{}
+\crefname{section}{\S}{\S\S}
+\crefname{subsection}{\S}{\S\S}
+\crefname{subsubsection}{\S}{\S\S}
+\crefname{definition}{Def.}{Defs.}
+\crefname{theorem}{Thm.}{Thms.}
+\crefname{corollary}{Cor.}{Cors.}
+\crefname{lemma}{Lem.}{Lems.}
+\crefname{proposition}{Prop.}{Props.}
+\crefname{remark}{Rem.}{Rems.}
+\crefname{notation}{Ntn.}{Ntns.}
+\crefname{fact}{Fact}{Facts}
+\crefname{example}{Ex.}{Exs.}
+\crefname{figure}{Fig.}{Figs.}
+\crefname{table}{Tab.}{Tabs.}
+\crefname{footnote}{ftn.}{ftns.}
+\Crefname{footnote}{Ftn.}{Ftns.}
+
+
+
+% tikz pictures and diagrams
+\usepackage{tikz}
+\usetikzlibrary{
+  cd,
+  calc,
+  arrows.meta,
+  backgrounds,
+  decorations,
+  decorations.pathmorphing, 
+}
+
+% global adjustments to tikzcd diagrams:
+\tikzcdset{
+  %allow more versatile tikz formatting:
+  arrow style=tikz, 
+  % apply to all diagrams:
+  diagrams={
+    % no whitespace around diagrams:
+    cramped,
+    %
+    % fix vertical alignment of diagrams
+    baseline=
+    {([yshift=-2pt]current bounding box.center)},
+    %
+    % slim arrow heads:
+    >={
+      Computer Modern Rightarrow[
+        length=4pt, width=4pt
+      ]
+    },
+    %
+    % larger hooks on arrows:
+    hook/.style={
+      {Hooks[right, length=2pt, width=8pt]}->
+    },
+    hook'/.style={
+      {Hooks[left, length=2pt, width=8pt]}->
+    },
+    %
+    % (no) extra space between arrows and vertices:
+    shorten=0pt,
+  }
+}
+
+
+\usepackage{xcolor}
+% colors that are not too bright
+\definecolor{darkblue}{rgb}{0.05,0.25,0.65}
+\definecolor{darkgreen}{RGB}{20,140,10}
+\definecolor{lightgray}{rgb}{0.9,0.9,0.9}
+\definecolor{darkorange}{RGB}{200,100,5}
+\definecolor{darkred}{RGB}{170,20,20}
+\definecolor{darkyellow}{rgb}{.91,.91,0}
+\definecolor{lightolive}{RGB}{225, 220, 185}
+
+
+
+%%%% spacings  %%%%%%%%%%%%%%%%%%
+
+% vertical space between paragraphs
+\setlength{\parskip}{3pt plus 2pt minus 2pt}
+
+% Allow long inline formulas and diagrams to fit within justified paragraphs.
+\setlength{\emergencystretch}{2em}
+
+% vertical space above figures placed "here":
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+
+%make a little more space around relational symbols like "=", "\subset", etc.
+\thickmuskip=8mu plus 3mu
+
+% but do not consider these as relational:
+\let\originalsslash\sslash
+\renewcommand{\sslash}{\mathord{\originalsslash}}
+
+% for better aspect ratio of matrices:
+\setlength{\arraycolsep}{3pt}
+
+% for one-point compactification
+\makeatletter
+\newcommand{\cpt}{\mathpalette\cpt@inner\relax}
+\newcommand{\cpt@inner}[2]{%
+  % #1 is the current math style (e.g., \displaystyle, \scriptstyle)
+  % #2 is unused by \mathpalette but required by syntax
+  \scalebox{0.5}[0.9]{$#1\cup$}% Scales the cup relative to the current style
+  #1\{\infty\}% Typesets the infinity set in the current style
+}
+\makeatother
+
+% for adjoining point at infinity
+\makeatletter
+\newcommand{\plus}{\mathpalette\sqcpt@inner\relax}
+\newcommand{\sqcpt@inner}[2]{%
+  % #1 is the current math style (e.g., \displaystyle, \scriptstyle)
+  % #2 is unused by \mathpalette but required by syntax
+  \scalebox{0.5}[0.9]{$#1\sqcup$}% Scales the cup relative to the current style
+  #1\{\infty\}% Typesets the infinity set in the current style
+}
+\makeatother
+
+
+
+
+
+%%%%%% macros %%%%%%%%%%
+
+% gray horizontal braces:
+\newcommand{\grayunderbrace}[2]{\mathcolor{gray}{\underbrace{\mathcolor{black}{#1}}}_{\mathcolor{gray}{#2}}}
+%
+\newcommand{\grayoverbrace}[2]{\mathcolor{gray}{\overbrace{\mathcolor{black}{#1}}}^{\mathcolor{gray}{#2}}}
+
+% vertically raised chi symbol:
+\DeclareRobustCommand{\rchi}{{\mathpalette\irchi\relax}}
+\newcommand{\irchi}[2]{\raisebox{\depth}{$#1\chi$}} 
+
+
+
+% tikzcd arrow as in the snake lemma
+\tikzset{
+  snake left/.style={
+    rounded corners,
+    to path={
+      let \p1 = (\tikztostart.east),
+          \p2 = (\tikztotarget.west),
+          \p3 = ($(\p1)!0.5!(\p2)$),
+          \n1 = {8pt} 
+      in
+      (\p1)
+      -- (\x1 + \n1, \y1)
+      -- (\x1 + \n1, \y3)
+      -- (\x2 - \n1, \y3) \tikztonodes
+      -- (\x2 - \n1, \y2)
+      -- (\p2)
+    }
+  }
+}
+
+% tikzcd arrow going up-horizontal-down
+\tikzset{
+  uphordown/.style={
+    rounded corners,
+    to path={
+      let \p1 = (\tikztostart.north),
+          \p2 = (\tikztotarget.north),
+          \n1 = {max(\y1,\y2) + 8pt}
+      in
+      (\p1)
+      -- (\x1, \n1)
+      -- (\x2, \n1) \tikztonodes 
+      -- (\p2)
+    }
+  }
+}
+
+% tikzcd arrow going down-horizontal-up
+\tikzset{
+  downhorup/.style={
+    rounded corners,
+    to path={
+      let \p1 = (\tikztostart.south),
+          \p2 = (\tikztotarget.south),
+          \n1 = {min(\y1,\y2) - 8pt}
+      in
+      (\p1)
+      -- (\x1, \n1)
+      -- (\x2, \n1) \tikztonodes 
+      -- (\p2)
+    }
+  }
+}
+
+% tikzcd arrow going right-vertical-left
+\tikzset{
+  rightvertleft/.style={
+    rounded corners,
+    to path={
+      let \p1 = (\tikztostart.east),
+          \p2 = (\tikztotarget.east),
+          \n1 = {max(\x1,\x2) + 8pt}
+      in
+      (\p1)
+      -- (\n1, \y1)
+      -- (\n1, \y2) \tikztonodes 
+      -- (\p2)
+    }
+  }
+}
+
+% tikzcd arrow going left-vertical-right
+\tikzset{
+  leftvertright/.style={
+    rounded corners,
+    to path={
+      let \p1 = (\tikztostart.west),
+          \p2 = (\tikztotarget.west),
+          \n1 = {min(\x1,\x2) - 8pt}
+      in
+      (\p1)
+      -- (\n1, \y1)
+      -- (\n1, \y2) \tikztonodes 
+      -- (\p2)
+    }
+  }
+}
+
+\newcommand{\inlinetikzcd}[1]{\begin{tikzcd}[sep=small, ampersand replacement=\&]#1\end{tikzcd}}
+
+\newcommand{\acts}{%
+  \hspace{1.3pt}%
+  \raisebox{1.2pt}{%
+    \rotatebox[origin=c]{90}{$%
+      \curvearrowright%
+    $}%
+  }%
+  \hspace{.7pt}%
+}
+
+% how to typeset cyclic groups
+\newcommand{\CyclicGroup}[1]{\mathbb{Z}_{/#1}}
+\newcommand{\CyclicReals}[1]{\mathbb{R}_{/#1}}
+
+
+\let\originalsetminus\setminus
+\renewcommand{\setminus}{-}
+ 
+\newcommand{\backsslash}{\backslash\mspace{-6.5mu}\backslash}
+
+\newcommand{\proofstep}[1]{\scalebox{.7}{#1}}
+
+\newcommand{\defneq}{\mathrel{\equiv}}
+
+\newcommand{\weakHomotopyEquivalence}{\sim}
+
+\newcommand{\hotype}[1]{\mathcal{#1}}
+
+
+\newcommand{\HilbertSpace}{%
+  \mathcal{H}%
+}
+\newcommand{\BoundedOperators}{%
+   \mathcal{B}
+}
+
+\newcommand{\fusion}{\widetilde\otimes}
+
+\newcommand{\FusionMultiplicity}{R}
+
+\newcommand{\BoundaryDomain}{N}
+\newcommand{\BulkDomain}{\Sigma}
+\newcommand{\DeepBulkDomain}{\overline{\Sigma}}
+
+\newcommand{\BulkInclusion}{i_{\mathrm{blk}}}
+\newcommand{\BoundaryInclusion}{i_{\mathrm{bdr}}}
+\newcommand{\BulkRestriction}{r_{\mathrm{blk}}}
+\newcommand{\BoundaryRestriction}{r_{\mathrm{bdr}}}
+
+\newcommand
+  {\RefinedBulkInclusion}
+  {i_{\mathrm{blk}'}}
+\newcommand
+  {\RefinedBoundaryInclusion}
+  {i_{\mathrm{bdr}'}}
+\newcommand
+  {\RefinedBulkRestriction}
+  {r_{\mathrm{blk}'}}
+\newcommand
+  {\RefinedBoundaryRestriction}
+  {r_{\mathrm{bdr}'}}
+
+
+\newcommand{\Unwinding}{\partial^{\mathrm{uw}}}
+\newcommand{\Rewinding}{\partial^{\mathrm{rw}}}
+
+\newcommand
+  {\RefinedUnwinding}
+  {\partial^{\mathrm{uw}'}}
+\newcommand
+  {\RefinedRewinding}
+  {\partial^{\mathrm{rw}'}}
+
+
+
+\newcommand{\UnpointedTop}{\mathrm{Top}}
+\newcommand{\Top}{\UnpointedTop^{\!\ast}}
+\newcommand{\Map}{\mathrm{Map}^{\!\ast}}
+\newcommand{\UnpointedMap}{\mathrm{Map}}
+
+\newcommand{\ClassifyingA}{\mathcal{A}}
+\newcommand{\ClassifyingB}{\mathcal{B}}
+\newcommand{\ClassifyingF}{\mathcal{F}}
+
+\newcommand
+  {\PhaseSpace}
+  {\mathrm{Phs}}
+
+\newcommand{\CurrentDensity}{\lambda}
+
+\newcommand{\shape}{%
+  {\mathord{\scalerel*{\raisebox{0.1ex}{\textesh}}{f}}%
+  \mkern 2mu}
+}
+
+\newcommand{\FQHPhaseSpace}{\mathrm{fqhPhs}}
+
+\newcommand{\RRationalization}{L^{\!\mathbb{R}}}
+
+\newcommand{\truncation}[2]
+  {\bracket[{#2}]_{#1}}
+
+\colorlet{IntBraneColor}{darkblue}
+\colorlet{FracBraneColor}{darkorange}
+
+\newcommand
+  {\toroidification}
+  {\mathrm{Trd}}
+
+
+%%%%%%% end macros
+
+% Notation used in the reference text.
+\newcommand{\Cyc}{\operatorname{Cyc}}
+\newcommand{\Crit}{\operatorname{Crit}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\ind}{\operatorname{ind}}
+\newcommand{\nul}{\operatorname{nul}}
+\newcommand{\Th}{\operatorname{Th}}
+\newcommand{\CP}{\mathbb{C}P}
+\newcommand{\HP}{\mathbb{H}P}
+\newcommand{\RP}{\mathbb{R}P}
+\newcommand{\FS}{\mathrm{FS}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\Riem}{\mathsf{R}}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\hocofib}{\operatorname{hocofib}}
+% All bibliography entries are consolidated in references.bib.
+
+
+
+
+% status labels for results
+\newcommand{\proved}{\textsf{\textcolor{darkgreen}{[proved]}}}
+\newcommand{\derived}{\textsf{\textcolor{darkorange}{[derived, not audited]}}}
+\newcommand{\verified}{\textsf{\textcolor{darkgreen}{[verified, rebuilt by a second agent]}}}
+\newcommand{\conditional}{\textsf{\textcolor{darkorange}{[conditional]}}}
+\newcommand{\open}{\textsf{\textcolor{gray}{[open]}}}
+\newcommand{\audited}{\textsf{\textcolor{darkgreen}{[proved, independently audited]}}}
+\newcommand{\obstructed}{\textsf{\textcolor{darkred}{[obstructed]}}}
+\usepackage{slashed}
+%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%vertical spacing around displayed equations %
+\setlength{\abovedisplayskip}{3.5pt}
+\setlength{\belowdisplayskip}{3.5pt}
+\setlength{\abovedisplayshortskip}{-5pt}
+\setlength{\belowdisplayshortskip}{3pt}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title
+{The $I_8$-Project}
+
+\subtitle{Steps in Computational M-Theory}
+
+\author{\href{https://ncatlab.org/nlab/show/Materials}{$n$Lab Materials}}
+
+\date{19 December 2026}
+\maketitle
+
+
+\begin{abstract}
+  A formulation of \emph{M-theory} remains elusive. Yet some of its low-energy predictions pose precise mathematical questions. Which \emph{higher curvature corrections} to eleven-dimensional supergravity are consistent?
+
+  We study the standard eight-form $I_8$ in the Pontryagin classes as an electric source for the C-field, $\mathrm{d}G_7 = \tfrac{1}{2}\,G_4\wedge G_4+\beta\,I_8$, with $\beta$ real and Chern--Simons level one. The project has obtained three results.
+  \begin{itemize}
+  \item[(1.)] Classically, the corrected theory exists to second order in the correction and, for fixed source, multiplet and normalization, is unique up to field redefinitions. Consistency alone fixes the $D^6R^4$ coefficient relative to the square of the $R^4$ coefficient, at the value predicted via string theory and its conjectured dualities.
+  \item[(2.)] For a nonzero correction, and in the same local classical setting, it does not extend to third order. This order is also that of two-loop quantum effects.
+  \item[(3.)] Under stated hypotheses, the corrected theory admits a local perturbative solution of the renormalized quantum master equation through third order, for a specified two-loop prescription about flat space, if and only if $\beta=-1$. At this value, also predicted by M5-brane anomaly cancellation, the two-loop anomaly of pure supergravity cancels the classical obstruction. In the semi-topological twist, a comparison of complexes determines the positive obstruction line before graph evaluation. The twisted test detects the whole ordinary obstruction group.
+  \end{itemize}
+  Independent AI agents audited (2) and the superspace and rigidity arguments in (1), and rebuilt the existence and coefficient calculations in (1). For (3), independent checks cover parts of the argument. Some analytic hypotheses remain partly proved. Human expert review is outstanding throughout.
+\end{abstract}
+
+
+\nLabEntry{\href{https://ncatlab.org/schreiber/show/The+I8+Project}{ncatlab.org/schreiber/show/The+I8+Project}}
+
+\AIDisclosure
+
+\newpage
+
+
+\tableofcontents
+
+
+
+\newpage
+
+%%%%%%%%%%%%%
+\section
+{Prologue}
+%%%%%%%%%%%%%
+
+\noindent\textbf{How much of M-Theory can we work out now?}
+Now that we have superhuman mathematical capabilities at our disposal, that is (cf. \parencites{Avigad2026b}).
+
+The remarkable answer is: A fair bit! And we should use the opportunity.
+
+While the actual nature of M-theory (cf. \parencites{Duff1998}{Duff1999}) remains notoriously mysterious (cf. \parencites[\S 6]{Duff1996}{Witten2020}\footnote{
+  \cite{Witten2020}: ``\emph{I have often been asked why I used the name M-theory to describe the richer theory that has the traditional string theories as limiting cases. M-theory was meant as a temporary name pending a better understanding. Some colleagues thought that the theory should be understood as a membrane theory. Though I was skeptical, I decided to keep the letter “m” from “membrane” and call the theory M-theory, with time to tell whether the M stands for magic, mystery, or membrane. Later, the membranes were interpreted in terms of matrices. Purely by chance, the word “matrix” also starts with “m”, so for a while I would say that the M stands for magic, mystery, or matrix.}''
+}: it is neither a quantum field nor a string theory nor entirely a ``matrix model''), some of its aspects are sharply defined:
+In the regime where experimental resolution remains coarse compared to the Planck length $\ell_P$ (which will remain the only practically relevant case until accelerator technology has grown to galactic scales), M-theory is expected to be described locally by \emph{11-dimensional supergravity} (11D SuGra), corrected by a series in powers of $\ell_P$ of \emph{higher curvature corrections} (cf. \parencites[\S 1]{CederwallGranNielssenNilsson2000}[\S 1]{CederwallGranNielsenNilsson2001}[\S 1]{CederwallEtAl2004}[p 13]{OzkanPangSezgin2024}).
+
+Here a \emph{higher curvature correction} is a higher-order interaction in a theory of gravity. It determines how, at tiny scales comparable to $\ell_P$, gravitons interact not just according to the rules of standard Einstein gravity but with further, more fine-grained behaviour. This is the hallmark of \emph{quantum gravity}, which has been the holy grail of fundamental physics since the 1970s --- both in its promise and fascination and in how it has remained tantalizingly elusive.
+
+Indeed, while there is a well-defined mathematical prescription (a rare situation in high energy physics!) for how to determine the higher curvature corrections of 11D SuGra, and while supergravity researchers have worked on the problem for decades, even the first nontrivial order has been understood only partially. The reason is the dramatic complexity of the mathematical terms involved (\cite[p 4]{PeetersVanhoveWesterberg2000}: ``horrendously complicated'').
+
+(This is a general aspect of 11D supergravity: while its basic principles are extremely elegant and simple, the mathematical detail emerging from these principles is extremely rich and intricate.)
+
+But this is exactly the situation where current frontier AI models excel: the principles are settled, but working out their consequences requires immense effort. Given enough compute, such problems now yield.
+
+And yield it did. Within a few weeks, AI agents working with exact computer arithmetic, and auditing each other, settled the first two orders: the corrected theory exists and is unique through second order, and consistency alone fixes the $D^6R^4$ coefficient to the value predicted via string theory. This already goes well beyond what decades of supergravity research had achieved. Moreover, the size and breadth of the resulting proofs indicate that they are beyond what could practically be done ``by hand'' (see \cref{sec:NatureOfProof}).
+
+The third order brought a surprise: there is \emph{no} consistent local classical continuation. Whatever M-theory is, from this order on its low-energy behaviour cannot be captured by local classical curvature corrections to 11D supergravity alone.
+
+But this order, the eighteenth power $\ell_P^{18}$ of the Planck length, is also the order of two-loop quantum effects of supergravity itself: in eleven dimensions the loop factor $\kappa^2\hbar$ has length dimension nine, so two loops have the same weight as the third classical correction. The question therefore became whether two-loop quantum effects of pure 11D supergravity repair the classical failure. The direct computation of the required two-loop term was specified exactly, and forecast, for the implementations studied, at about a million times the assumed computing budget. It became feasible through a reformulation in the semi-topologically twisted version of 11D supergravity, where the decisive two-loop graph calculation is exact and finite, and where the test is proved to detect the entire obstruction.
+
+The answer is remarkable. Under stated hypotheses, the two-loop quantum anomaly of pure supergravity, counted at the same order, does cancel the classical obstruction, and it does so for exactly one value of the coefficient $\beta$ of the $I_8$-term (the coupling of the C-field to the curvature eight-form $I_8$), namely $\beta = -1$ in units with Chern--Simons level one:
+\begin{equation}
+  \label{eq:PrologueBianchi}
+  \mathrm{d}\, G_7
+  \;=\;
+  \tfrac{1}{2}\, G_4 \wedge G_4
+  \;-\;
+  I_8
+  \,.
+\end{equation}
+This is precisely the value that has traditionally been obtained, by entirely different reasoning, from the cancellation of anomalies on M5-branes. So at third order the corrected theory survives only as a quantum theory, in the sense of a local perturbative solution of the renormalized quantum master equation, and quantum consistency fixes the coefficient of the $C \wedge I_8$-term. Second order had reproduced a coefficient predicted via string theory; third order reproduces the value long inferred from M5-brane anomaly cancellation. These results rest on stated hypotheses, some of the analytic ones only partly proved, and they have been checked by AI agents but not yet by human experts (see \cref{sec:NatureOfProof}).
+
+So the question has changed again: no longer whether the corrections can be computed, nor whether classical supergravity can carry them, but how far the quantum-corrected theory extends --- to fourth order and beyond, and from a local perturbative solution to a physical quantum theory --- and why classical consistency fails at exactly the order of two-loop effects. With these computations now within reach, such questions can be attacked concretely, and many others with it. We invite the community to join.
+
+
+\medskip
+\medskip
+
+
+
+%%%%%%%%%%%%
+\section
+{Problem description}
+%%%%%%%%%%%%
+
+We give two overviews of the problem addressed here, the first expository, assuming just an intuitive grasp of differential forms (\cref{sec:expository}), the second with full technical detail (\cref{sec:technical}).
+
+
+%%%%%%%%%%%%%%%
+\subsection
+{Expository}
+\label{sec:expository}
+%%%%%%%%%%%%%%%
+
+This subsection gives a glimpse of what the project is about, for readers with a basic working knowledge of differential forms (cf. \cite[\S 2.1]{Frankel2012}). It does not attempt technical precision; that is the job of \cref{sec:technical}.
+
+%%%%%%%%%%%%%%
+\paragraph
+{Spacetime}
+%%%%%%%%%%%%%
+
+The \emph{Einstein equivalence principle} says that the infinitesimal neighbourhood of any point in spacetime looks like \emph{Minkowski spacetime} $\mathbb{R}^{1,d}$, with spatial coordinates $x^1, x^2, \cdots, x^d$ and time coordinate $t = x^0$. The \emph{Minkowski metric}, which measures the proper relativistic length of tangent vectors, is
+\begin{equation}
+  \begin{aligned}
+    \eta
+    &:=
+    \eta_{a b}
+    \,
+    \mathrm{d}x^a
+    \otimes
+    \mathrm{d}x^b
+    \,,
+    \\
+    \eta_{ab}
+    &
+    :=
+    \mathrm{diag}(-1, +1, +1, \cdots, +1)_{ab}
+    \,.
+  \end{aligned}
+\end{equation}
+
+Since we are concerned here with the small-scale (UV) behaviour of gravity, it is sufficient to consider a contractible patch $X$ of spacetime. On it, the equivalence principle is made precise by an identification of every tangent space with Minkowski space, smoothly varying from point to point:
+\begin{equation}
+  E
+  :
+  \begin{tikzcd}
+    T X
+    \ar[
+      r,
+      "{ \sim }"
+    ]
+    &
+    X \times
+    \mathbb{R}^{1,d}
+    \mathrlap{\,,}
+  \end{tikzcd}
+  \qquad
+  E^a
+  =
+  E_\mu{}^a \, \mathrm{d} x^\mu
+  \,.
+\end{equation}
+This field $E = (E^a)_{a = 0}^d$ of $d+1$ one-forms is the \emph{coframe field}, or \emph{vielbein}. It is the gravitational field: the metric of spacetime is $g = \eta_{ab}\, E^a \otimes E^b$.
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Gravity}
+%%%%%%%%%%%%%%%%%%%%
+
+To compare nearby tangent spaces we need a \emph{connection}, a matrix of one-forms $\Omega^{ab} = \Omega^{ab}{}_{\mu}\, \mathrm{d} x^\mu$ with values in the Lorentz Lie algebra, $\Omega^{ab} = -\Omega^{ba}$. From the coframe and the connection one forms two field strengths:
+\begin{equation}
+  \begin{array}{rll}
+  \text{torsion}
+  &
+  T^a
+  &
+  :=
+  \mathrm{d} E^a
+  +
+  \Omega^a{}_b \, E^b
+  \,,
+  \\
+  \text{curvature}
+  &
+  R^{ab}
+  &:=
+  \mathrm{d}\Omega^{ab}
+  +
+  \Omega^a{}_c \, \Omega^{cb}
+  \,.
+  \end{array}
+\end{equation}
+In Einstein's gravity the torsion is required to vanish, $T^a = 0$. This condition determines $\Omega$ uniquely from $E$ (it is then the Levi-Civita connection). The curvature two-form $R^{ab}$ is the field strength of gravity: it measures how much the parallel transport of tangent vectors around a small loop fails to return them to themselves, which is how tidal forces appear. Einstein's equation in vacuum says that the trace $R_{a b} := R^c{}_{acb}$ of the curvature components vanishes.
+
+%%%%%%%%%%%%%%%
+\paragraph
+{Electromagnetism}
+%%%%%%%%%%%%%%%
+
+The electric and magnetic fields jointly form one \emph{flux density}, a two-form:
+\begin{equation}
+  \begin{array}{lcllll}
+    F_2
+    &=&
+    \tfrac{1}{2}
+    \bracket({F_2})_{a b}
+    \,
+    E^a E^b
+    \,,
+    \\
+    &&
+    \bracket({F_2})_{0 i}
+    &=&
+    \mathcal{E}_i
+    &
+    \text{electric field},
+    \\
+    &&
+    \bracket({F_2})_{i j}
+    &=&
+    \mathcal{B}_{i j}
+    &
+    \text{magnetic field}.
+  \end{array}
+\end{equation}
+In vacuum, \emph{Maxwell's equations} say that both $F_2$ and its Hodge dual are closed:
+\begin{equation}
+  \label{eq:MaxwellDualitySymmetric}
+  \begin{aligned}
+  \mathrm{d}\, F_2 &= 0
+  \,,
+  \\
+  \mathrm{d}\, G_{d-1} &= 0
+  \end{aligned}
+  \,,
+  \qquad
+  G_{d-1} = \star F_2
+  \,.
+\end{equation}
+It is useful to read this as two \emph{Bianchi identities}, one for $F_2$ and one for its dual $G_{d-1}$, together with a \emph{constitutive law} $G = \star F$ that relates the two. This is the same structure as in the physics of materials, where Maxwell's equations in a medium hold for the pair of fields $(E, D)$ and $(B, H)$, while the constitutive law, for instance $D = \epsilon E$, encodes the properties of the medium. In the presence of electric charges the second equation acquires a source, $\mathrm{d}\, G = J_{\mathrm{el}}$; magnetic charges would source the first.
+
+The point to take away is this: \emph{the equations of motion of a field theory can be written as Bianchi identities for flux densities, together with a constitutive law.} We will see that the same is true for 11D supergravity, and that its corrections can be understood as corrections to sources and to constitutive laws.
+
+%%%%%%%%%%%%%%%
+\paragraph
+{Super spacetime}
+%%%%%%%%%%%%%%%
+
+Supersymmetry extends spacetime by \emph{odd}, or fermionic, directions. A \emph{superpoint}
+\begin{equation}
+  \mathbb{R}^{0\vert \mathbf{N}}
+\end{equation}
+is a ``space'' with no ordinary points beyond one, but with $\mathbf{N}$ coordinate functions $\theta^\alpha$ that anticommute, $\theta^\alpha \theta^\beta = - \theta^\beta \theta^\alpha$. In particular $\bracket({\theta^\alpha})^2 = 0$, so that these odd functions witness an \emph{infinitesimal} extension of the superpoint.
+
+Now consider each point of Minkowski spacetime to be such a superpoint. The result is \emph{Minkowski super-spacetime}:
+\begin{equation}
+  \mathbb{R}^{1,d \vert \mathbf{N}}
+  :=
+  \mathbb{R}^{1,d}
+    \times
+  \mathbb{R}^{0\vert \mathbf{N}}
+  \,,
+\end{equation}
+where the odd coordinates transform as a real spinor representation $\mathbf{N}$ of the Lorentz group. In eleven dimensions there is a minimal choice that leads to a consistent theory of gravity, the Majorana spinor with $\mathbf{N} = \mathbf{32}$ real components.
+
+On a super-spacetime the equivalence principle says that the infinitesimal neighbourhood of each point looks like super-Minkowski spacetime. The coframe accordingly has an even part $E^a$ and an odd part $\Psi^\alpha$:
+\begin{equation}
+  (E,\Psi)
+  :
+  \begin{tikzcd}
+    T X
+    \ar[
+      r,
+      "{ \sim }"
+    ]
+    &
+    X \times
+    \mathbb{R}^{1,d \vert \mathbf{N}}
+    \mathrlap{\,.}
+  \end{tikzcd}
+\end{equation}
+The odd coframe $\Psi$ is the \emph{gravitino} field, the fermionic partner of the graviton. Supersymmetry enters through the torsion: on super-Minkowski spacetime one has $\mathrm{d}E^a = \overline{\Psi}\Gamma^a\Psi$, so the torsion constraint of supergravity reads
+\begin{equation}
+  T^a
+  :=
+  \mathrm{d} E^a + \Omega^a{}_b\, E^b - \overline{\Psi}\Gamma^a \Psi
+  = 0
+  \,,
+\end{equation}
+where $\Gamma^a$ are the Dirac matrices. Since the $\Psi^\alpha$ are odd one-forms, products $\Psi^\alpha \Psi^\beta$ are symmetric in $\alpha, \beta$. In eleven dimensions the symmetric square of the $\mathbf{32}$ splits as
+\begin{equation}
+  (\mathbf{32} \otimes \mathbf{32})_{\mathrm{sym}}
+  \;=\;
+  \mathbf{11} \oplus \mathbf{55} \oplus \mathbf{462}
+  \,,
+\end{equation}
+and correspondingly the gravitino combines into exactly three kinds of bilinear forms:
+\begin{equation}
+\label{TheGravitinoBilinears}
+  \begin{array}{lll}
+    \overline{\Psi}\Gamma_{a}\Psi
+    &
+    \text{(rank 1)},
+    &
+    \text{the torsion term above};
+    \\
+    \overline{\Psi}\Gamma_{ab}\Psi
+    &
+    \text{(rank 2)},
+    &
+    \text{an avatar of the membrane (M2) charge};
+    \\
+    \overline{\Psi}\Gamma_{abcde}\Psi
+    &
+    \text{(rank 5)},
+    &
+    \text{an avatar of the five-brane (M5) charge}.
+  \end{array}
+\end{equation}
+These three bilinears govern all of what follows.
+
+%%%%%%%%%%%%%%%%
+\paragraph
+{11D supergravity as higher electromagnetism}
+%%%%%%%%%%%%%%%%
+
+Besides the coframe $E$ and the gravitino $\Psi$, 11D supergravity has one further field, the \emph{C-field}. It is a higher analogue of the electromagnetic field: its flux density is a four-form $G_4$ instead of a two-form, and its Hodge dual is a seven-form $G_7$ (as $4 + 7 = 11$). On super-spacetime both flux densities have, besides their ordinary components, a fixed component built from the gravitino bilinears \eqref{TheGravitinoBilinears} above:
+\begin{equation}
+  \begin{aligned}
+  G_4
+  & =
+  \tfrac{1}{4!}
+  \bracket({G_4})_{abcd}
+  \,
+  E^a E^b E^c E^d
+  +
+  \tfrac{1}{2}
+  \bracket({
+  \overline{\Psi}
+  \Gamma_{a b}
+  \Psi
+  })
+  E^{a} E^b
+  \,,
+  \\
+  G_7
+  & =
+  \tfrac{1}{7!}
+  \bracket({G_7})_{abcdefg}
+  \,
+  E^a E^b E^c E^d E^e E^f E^g
+  +
+  \tfrac{1}{5!}
+  \bracket({
+  \overline{\Psi}
+  \Gamma_{a b c d e}
+  \Psi
+  })
+  E^a E^b E^c E^d E^e
+  \,.
+  \end{aligned}
+\end{equation}
+The remarkable fact, made precise in \parencites[Thm. 3.1]{GSS24-SuGra}[Thm. 3.16]{GSS25-SuGra}, is that the entire theory is captured by Bianchi identities, just as for Maxwell's equations in \eqref{eq:MaxwellDualitySymmetric}:
+\begin{equation}
+  \begin{aligned}
+  \mathrm{d}\, G_4 & = 0
+  \\
+  \mathrm{d}\, G_7 & =
+    \tfrac{1}{2}
+    G_4 \, G_4
+  \end{aligned}
+  \qquad
+  \Leftrightarrow
+  \qquad
+  \text{
+  \begin{tabular}{c}
+  11D supergravity: the Einstein, \\
+  Rarita--Schwinger and Maxwell--Chern--Simons \\
+  equations of motion.
+  \end{tabular}
+  }
+\end{equation}
+In particular, the constitutive relation $G_7 = \star G_4$ between the ordinary components is implied \cite[Lem.~3.3(iii)]{GSS24-SuGra}!
+
+Compared to Maxwell's equations \cref{eq:MaxwellDualitySymmetric} there is one new feature. The C-field sources its own dual: the term $\tfrac{1}{2} G_4 G_4$ is an electric charge density made from the field itself. This is the \emph{Chern--Simons} self-interaction of the C-field.
+
+%%%%%%%%%%%%%
+\paragraph
+{Curvature corrections}
+%%%%%%%%%%%%
+
+Eleven-dimensional supergravity is expected to be only the leading approximation to the low-energy behaviour of M-theory, valid when all curvatures are small compared to the Planck scale. The first correction is expected to appear as a further electric source term:
+\begin{equation}
+\begin{aligned}
+\label{TheDeformedBianchiIdentities}
+  \mathrm{d}\, G_4 
+    & = 0
+  \\
+  \mathrm{d}\, G_7
+  & =
+  \tfrac{1}{2}\, G_4\, G_4
+  \mathcolor{purple}{
+  \;+\;
+  \beta \, I_8(R)
+  }
+  \,.
+\end{aligned}
+\end{equation}
+Here $I_8(R)$ is a specific polynomial of degree four in the curvature two-form $R^{ab}$, namely 
+\begin{equation}
+  I_8 
+    \defneq 
+  \tfrac{1}{48}\bracket({
+    p_2 - \tfrac{1}{4} p_1^2
+  })
+\end{equation}
+in terms of the Pontryagin forms $p_1 = -\mathrm{tr}(R^2)/(8\pi^2)$ and $p_2 = \big((\mathrm{tr} R^2)^2 - 2\,\mathrm{tr} R^4\big)/(128\pi^4)$, in the real tangent trace. In words: \emph{the curvature of spacetime itself carries membrane charge}.
+
+The coefficient $\beta$ is a real number once a unit of flux is chosen. We use the unit in which the Chern--Simons term $\tfrac{1}{2} G_4 G_4$ has level one; this is a choice of unit for the Chern--Simons action, which flux quantization alone does not select. In the conventional normalization of the supergravity fields the coefficient of $I_8$ is instead $\beta_{\mathrm{raw}} = D^2 \beta$, where $D$ is the flux unit, and at level one $D^2 \propto \ell_P^6$:
+\begin{equation}
+  \beta_{\mathrm{raw}}\, I_8
+  \;=\;
+  D^2\, \beta\, I_8
+  \,,
+  \qquad
+  D^2 \;\propto\; \ell_P^6
+  \,,
+\end{equation}
+so the corrections are organized in powers of $\ell_P^6$: \emph{first}, \emph{second} and \emph{third order} in the correction mean $\ell_P^6$, $\ell_P^{12}$ and $\ell_P^{18}$ (the paragraph \emph{Two normalizations of the coefficient} in \cref{sec:technical} gives the precise relation).
+
+This term is independently suggested by string theory (\cite{VafaWitten1995, DuffLiuMinasian1995}) and by the cancellation of quantum anomalies on M5-branes by inflow (\cite{Witten1996, FHMM1998}). In the conventions used here, the anomaly-inflow calculation of \cite[\S 6.7]{I8Beta3} gives the traditionally used value $\beta = -1$; the conventions of the cited string computations have not each been matched to these. It is expected to come with a whole tower of further corrections in higher powers of $\ell_P$, starting with the famous $R^4$ correction to Einstein's equations.
+
+Adding the source $\beta I_8$ \cref{TheDeformedBianchiIdentities} does not by itself give a consistent theory. The Bianchi identities on super-spacetime are very rigid, and to accommodate the new source the prescribed components must be corrected as well: the torsion constraint and the gravitino components of the fluxes. With them, the duality relation between $G_7$ and $G_4$, which the Bianchi identities then imply, acquires corrections in powers of $\ell_P^6$. Just as in electromagnetism, where a nonlinear medium has a nonlinear constitutive law, the corrected duality relation encodes the corrected dynamics.
+
+The classical question of the project is therefore: \emph{can the super-components of flux and torsion (those with at least one spinor leg) be corrected, order by order, so that the corrected Bianchi identities are still equivalent to a consistent set of corrected equations of motion?} The answer found (\cref{thm:Outcome}) is \emph{yes} through second order, where the corrections are essentially unique, and \emph{no} at third order, as long as one asks for local, classical corrections. But at third order the classical theory is no longer the whole story.
+
+%%%%%%%%%%%%%
+\paragraph
+{Quantum corrections}
+%%%%%%%%%%%%
+
+So far everything was classical: it concerned equations of motion. A quantum theory must meet a further requirement. Its symmetries --- diffeomorphisms, gauge transformations of the C-field and, crucially, local supersymmetry --- must survive the quantum averaging over field configurations; where they fail to, one speaks of an \emph{anomaly}. In the Batalin--Vilkovisky (BV) formalism both requirements take one algebraic form (cf. \cite{BarnichHenneaux1993}). Classically, the action $S$ must solve the \emph{classical master equation} $\{S, S\} = 0$, which says that $S$ is invariant under its own, possibly deformed, symmetries. In the quantum theory this becomes the \emph{quantum master equation}, with additional terms proportional to Planck's constant $\hbar$, which after renormalization are computed from loops of virtual particles.
+
+In eleven dimensions the loop factor $\kappa^2\hbar$ has length dimension nine, so each loop counts like $\ell_P^9$, while the classical corrections come in powers of $\ell_P^6$. The two counts first meet at
+\begin{equation}
+  \label{eq:LoopCounting}
+  \big(\ell_P^6\big)^3
+  \;=\;
+  \ell_P^{18}
+  \;=\;
+  \big(\ell_P^9\big)^2
+  \,:
+\end{equation}
+third order in the correction has the weight of two-loop effects. At this order a classical failure of the master equation can be cancelled by a two-loop anomaly of supergravity itself, provided the two have the same form and opposite size. Under stated hypotheses, and for a specified two-loop prescription, this is what happens (\cref{thm:Outcome}~(iii)); the result is a local perturbative statement about flat space, and some of its analytic inputs are only partly proved. The possible obstructions at this order, modulo local counterterms, form a one-dimensional space. Cancellation requires equal and opposite classes, so the question comes down to comparing two numbers, and under the hypotheses of \cref{thm:Outcome}~(iii) they cancel for exactly one value of the coefficient,
+\begin{equation}
+  \beta = -1
+  \,.
+\end{equation}
+The decisive two-loop number is computed in a simplified, \emph{twisted} version of 11D supergravity, in which only a protected part of the theory survives (cf. \cite{RSW2021}). The main technical step is to show that this twisted test still sees the whole obstruction.
+
+
+
+
+%%%%%%%%%%%%%%
+\subsection
+{Technical}
+\label{sec:technical}
+%%%%%%%%%%%%%%
+
+We state the classical theorem that the $I_8$-project was working towards, in the form of a deformation of the superspace characterization of 11D SuGra due to \parencites[Thm. 3.1]{GSS24-SuGra}[Thm. 3.16]{GSS25-SuGra}, and its outcome (\cref{thm:Outcome}). At third order the outcome includes a quantum statement, which is formulated not in superspace but in the BV formalism of the component theory. Everything here is \emph{local} (on a contractible patch of super-spacetime, about flat spacetime). The classical statements are \emph{formal} in a deformation parameter $\beta_X$, the coefficient of the curvature polynomial $X_8$ below; the paragraph \emph{Two normalizations of the coefficient} below relates it to the coefficient $\beta$ of \cref{sec:expository}.
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Setup}
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{itemize}
+\item \emph{Super-spacetime}: an $(11\vert 32)$-dimensional supermanifold $X$ with super-coframe $(E^a, \Psi^\alpha)$ and $\mathrm{Spin}(1,10)$-connection $\Omega^{ab}$. Its \emph{super-torsion}, \emph{curvature} and \emph{gravitino field strength} are \parencites[Def. 3.13]{GSS25-SuGra}
+\begin{equation}
+  \label{eq:CartanStructure}
+  T^a := \mathrm{d}E^a + \Omega^a{}_b\, E^b - \big(\overline{\Psi}\Gamma^a\Psi\big)
+  \,,
+  \qquad
+  R^{ab} := \mathrm{d}\Omega^{ab} + \Omega^a{}_c\, \Omega^{cb}
+  \,,
+  \qquad
+  \rho := \mathrm{d}\Psi + \tfrac{1}{4}\Omega_{ab}\Gamma^{ab}\Psi
+  \,.
+\end{equation}
+
+\item \emph{Slots}: every super-form $\omega$ expands in the super-coframe; we call its component with $q$ factors of $\Psi$ its \emph{$q$-spinor slot}. For example $T^a$ has the three slots $T^a{}_{bc}\,E^bE^c$, $T^a{}_{b\alpha}\,E^b\Psi^\alpha$, $T^a{}_{\alpha\beta}\,\Psi^\alpha\Psi^\beta$.
+
+\item \emph{Super-flux densities}: a pair of super-forms $(G_4, G_7)$ whose purely bosonic slots $(G_4)_{a_1\cdots a_4}$, $(G_7)_{a_1\cdots a_7}$ are arbitrary superfields, and whose remaining slots are prescribed (see below).
+
+\item \emph{Engineering weight}: $w(E^a) = -1$, $w(\Psi^\alpha) = -\tfrac12$, $w(\nabla_a) = 1$, $w\big((G_4)_{abcd}\big) = 1$, $w\big(R_{abcd}\big) = 2$, and
+\begin{equation}
+  w(\beta_X) = -6
+  \,.
+\end{equation}
+All equations below are homogeneous of total weight zero. Hence the $\beta_X^n$-coefficient of a slot of weight $d$ is an expression of weight $d + 6n$.
+
+\item \emph{Natural expressions}: local polynomials, with constant $\mathrm{Spin}(1,10)$-invariant coefficients (built from $\eta_{ab}$, $\epsilon_{a_1 \cdots a_{11}}$ and the $\Gamma$-matrices), in the super-covariant derivatives of the \emph{basic superfields} $(G_4)_{a_1\cdots a_4}$, $\rho_{ab}$ and $R_{abcd}$. Inverse fields or inverse differential operators are not allowed.
+
+\item \emph{The correction term}: the 8-form
+\begin{equation}
+  \label{eq:X8}
+  X_8(R) := \mathrm{tr}\big(R^4\big) - \tfrac{1}{4}\,\big(\mathrm{tr}\, R^2\big)^2
+\end{equation}
+of the super-curvature. In the real tangent trace it is proportional to the Chern--Weil representative of the M-theory class $I_8 = \tfrac{1}{48}\big(p_2 - (\tfrac{1}{2}p_1)^2\big)$:
+\begin{equation}
+  \label{eq:X8I8}
+  X_8 \;=\; -192\,(2\pi)^4\, I_8
+  \,.
+\end{equation}
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Two normalizations of the coefficient}
+\label{rem:TwoNormalizations}
+%%%%%%%%%%%%%%%%%%%%
+
+Here $\beta_X$ is the total coefficient of the unnormalized vector-trace polynomial $X_8$ in $\mathrm{d}G_7 = \tfrac{1}{2} G_4 G_4 + \beta_X X_8$; it has engineering weight $-6$, that is, length dimension six. The companion write-ups denote it by $\beta$, and also write $\beta I_8$; the order-two write-up sometimes writes $\beta\kappa X_8$, where $\kappa$ is a source multiplier, not the gravitational coupling. The $\beta^3$ article \cite{I8Beta3}, the expository \cref{sec:expository} and the project page use instead the dimensionless coefficient $\beta$ of $I_8$, measured in a flux unit $D$ in which the Chern--Simons term has level $k = D^3/(4\pi\kappa^2\hbar)$. With $G_4 = F$ and leading bosonic $G_7 = +\star F$, the action contains $+\,C F F/6 + \beta_X\, C \wedge X_8$ (the direct check is \cite[Prop.~5]{I8OrderTwo}), and the two coefficients are related by
+\begin{equation}
+  \label{eq:TwoNormalizations}
+  \beta_X \;=\; 2\alpha
+  \,,
+  \qquad
+  \beta \;=\; -\frac{192\,(2\pi)^4}{D^2}\,\beta_X
+  \,,
+\end{equation}
+where $2\alpha$ is the coefficient of $C\wedge X_8$ in the conventions of \cite[\S 6.7]{I8Beta3}. At level one, $D^3 = 4\pi\kappa^2\hbar$, so the value $\beta = -1$ of \cref{thm:Outcome}~(iii) corresponds to the positive value
+\begin{equation}
+  \beta_X \;=\; \frac{(4\pi\kappa^2\hbar)^{2/3}}{192\,(2\pi)^4}
+  \,.
+\end{equation}
+This identifies the characteristic coefficient. It does not by itself give a third-order superspace constitutive law. Since $2\kappa^2 \propto \ell_P^9$, level one means $D \propto \ell_P^3$ and $\beta_X \propto \ell_P^6$.
+
+The two coefficients also play different roles. In the classical statements below, $\beta_X$ is a formal parameter, and ``order $n$'' means order $\beta_X^n$. In the quantum statement of \cref{thm:Outcome}~(iii), as in \cite{I8Beta3}, $\beta_X$ is a fixed number, and orders are counted by a separate formal parameter $z$: the correction enters at $z^2$ and $\hbar$ at $z^3$, so that ``third order in the correction'' means order $z^6$. The cancellation criterion is then an equation for that fixed number. (The $\beta^3$ article is named after the third order $\beta_X^3$ of the classical expansion, not after the value of $\beta$.)
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{The undeformed theorem}
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{theorem}[{\parencites[Thm. 3.1]{GSS24-SuGra}[Thm. 3.16]{GSS25-SuGra}}]
+\label[theorem]{thm:GSS}
+Let $X$ be a super-spacetime that is super-torsion-free, $T^a = 0$, and let $(G_4, G_7)$ be super-flux densities with odd slots
+\begin{equation}
+  \label{eq:ClassicalOddSlots}
+  \begin{aligned}
+  G_4 & = \tfrac{1}{4!}(G_4)_{a_1\cdots a_4}E^{a_1}\cdots E^{a_4} + \tfrac{1}{2}\big(\overline{\Psi}\Gamma_{a_1a_2}\Psi\big)E^{a_1}E^{a_2}
+  \,,
+  \\
+  G_7 & = \tfrac{1}{7!}(G_7)_{a_1\cdots a_7}E^{a_1}\cdots E^{a_7} + \tfrac{1}{5!}\big(\overline{\Psi}\Gamma_{a_1\cdots a_5}\Psi\big)E^{a_1}\cdots E^{a_5}
+  \,.
+  \end{aligned}
+\end{equation}
+Then the Bianchi identities
+\begin{equation}
+  \label{eq:ClassicalBianchi}
+  \mathrm{d}\,G_4 = 0
+  \,,
+  \qquad
+  \mathrm{d}\,G_7 = \tfrac{1}{2}\, G_4\, G_4
+\end{equation}
+hold if and only if the fields satisfy the equations of motion of 11D SuGra (Einstein, Rarita--Schwinger, Maxwell--Chern--Simons with $G_7 = \star G_4$), \emph{rheonomically}: all superfields are determined by their restriction to the underlying ordinary spacetime.
+\end{theorem}
+
+The theorem has three ingredients:
+\begin{enumerate}
+\item a \emph{constitutive law}: the torsion vanishes, and the odd slots of the fluxes are fixed as in \eqref{eq:ClassicalOddSlots};
+\item the \emph{Bianchi identities} \eqref{eq:ClassicalBianchi};
+\item the \emph{equivalence} with the equations of motion.
+\end{enumerate}
+The deformed theorem keeps the form of (ii) up to the single term $\beta_X X_8$. It allows the constitutive law (i) to be deformed, and asks for (iii) with deformed equations of motion. It was expected that torsion-freeness cannot be retained (\cite{CederwallEtAl2004}; cf. \cite[p. 35]{GSS24-SuGra}); the order-two law of \cref{thm:Outcome} indeed has nonzero vector torsion at order $\beta_X$ in the chosen representative (the two dimension-zero torsion hooks); an explicit second-order torsion component has not been evaluated.
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Constitutive laws and their equivalence}
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{definition}
+\label[definition]{def:ConstitutiveLaw}
+An \emph{$I_8$-constitutive law} is a prescription, as formal power series in $\beta_X$ whose $\beta_X^n$-coefficients are natural expressions of the weight fixed by homogeneity, of the following slots:
+\begin{enumerate}
+\item all three slots of the torsion $T^a$;
+\item the slots of the gravitino field strength $\rho$ with at least one spinor leg;
+\item the slots of the curvature $R^{ab}$ with at least one spinor leg;
+\item the slots of $G_4$ with at least one spinor leg;
+\item the slots of $G_7$ with at least one spinor leg.
+\end{enumerate}
+At $\beta_X = 0$ these are required to reduce to the values of \cref{thm:GSS}: $T^a = 0$, \eqref{eq:ClassicalOddSlots}, $G_7 = \star G_4$ (which is implied, \cref{rem:DualityImplied}), and the values of the odd slots of $\rho$ and $R$ implied by these \parencites[\S 3]{GSS24-SuGra}.
+\end{definition}
+
+\begin{remark}[The deformed duality is implied]
+\label[remark]{rem:DualityImplied}
+The bosonic slot of $G_7$ is not prescribed. Classically the duality $(G_7) = \star (G_4)$ between the bosonic slots is a consequence of the Bianchi identities and the remaining slots \cite[Lem.~3.3(iii)]{GSS24-SuGra}. The mechanism carries over to the deformed case, by the following argument.
+
+In the component of $\mathrm{d} G_7 = \tfrac12 G_4 G_4 + \beta_X X_8$ with six vector and two spinor legs, the bosonic slot of $G_7$ enters only through the dimension-zero torsion, as $(G_7)_{a_1 \cdots a_6 b}\, T^b{}_{\alpha\beta}$. All other terms involve only prescribed slots and the basic superfields: the spinor-leg slots of $G_7$, $\rho$ and the torsion, the slots of $G_4$, and the curvature slots entering $X_8$. At $\beta_X = 0$ we have $T^b{}_{\alpha\beta} = (C\Gamma^b)_{\alpha\beta}$, and the map $G \mapsto G_{a_1 \cdots a_6 b}\, C\Gamma^b$ is injective, because the eleven matrices $C\Gamma^b$ are linearly independent. Choose a left inverse $L_0^+$. With the deformed torsion the map becomes $L_{\beta_X} = L_0 + \beta_X N$, where $N$ is polynomial in the fields. Then $L_0^+ L_{\beta_X} = 1 + \beta_X\, L_0^+ N$ is invertible over $\mathbb{R}[\beta_X]/(\beta_X^{n+1})$ by a finite Neumann series. Hence this component of the Bianchi identity determines the bosonic slot of $G_7$ uniquely, as $(G_7) = \star(G_4) + \sum_{n \geq 1}\beta_X^n(\cdots)$, and the relation lies in the ideal generated by the Bianchi identities and the other slots. The order-two construction of \cref{thm:Outcome} prescribes this slot explicitly, as one of its seventeen families. By the argument, that family is redundant there: the other families and the Bianchi identities force it. The order-two write-up contains the corresponding exact statement (section ``The four-form, the torsion hooks and dimension one''): the classical linear map from the bosonic slot of $G_7$ together with the slot $\rho_{1,1}$ to the $(3,2)$ component of the $G_4$-Bianchi identity and the $(6,2)$ component of the $G_7$-Bianchi identity has full column rank $11594$, by an exact rank certificate (\texttt{order-two-code/classical/check\_joint\_kernel.py}). Hence both slots, the bosonic slot of $G_7$ and the mixed spinor torsion $\rho_{1,1}$, which is also one of the seventeen families, are determined at every order by the other fifteen families and the Bianchi identities. \proved{}
+\end{remark}
+
+\begin{definition}
+\label[definition]{def:Equivalence}
+A \emph{natural redefinition} is a substitution
+\begin{equation*}
+  \begin{aligned}
+    E^a & \mapsto E^a + \textstyle{\sum_{n\geq1}}\beta_X^n(\cdots)
+    \,,
+    &
+    \Psi & \mapsto \Psi + \textstyle{\sum_{n\geq1}}\beta_X^n(\cdots)
+    \,,
+    \\
+    \Omega & \mapsto \Omega + \textstyle{\sum_{n\geq1}}\beta_X^n(\cdots)
+    \,,
+    &
+    G_p & \mapsto G_p + \textstyle{\sum_{n\geq1}}\beta_X^n(\cdots)
+    \,,
+  \end{aligned}
+\end{equation*}
+with natural coefficients, preserving the Bianchi identities \eqref{eq:I8Bianchi} below. This includes the conventional constraints. Two $I_8$-constitutive laws are \emph{equivalent} if they are related by a natural redefinition. Equivalent laws have isomorphic spaces of solutions.
+\end{definition}
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{The target theorem}
+%%%%%%%%%%%%%%%%%%%%
+
+The following two statements were the target of the project. The first is the analogue of \cref{thm:GSS}; the second says how unique the resulting theory is. Their outcome is stated in \cref{thm:Outcome} below: \cref{thm:ExistenceAndEquivalence} holds through order two and fails at order three.
+\par
+
+\begin{standout}
+\begin{theorem}[Existence and equivalence; \emph{target statement}: true through order two, false classically at order three, see \cref{thm:Outcome}]
+\label[theorem]{thm:ExistenceAndEquivalence}
+There is an $I_8$-constitutive law (\cref{def:ConstitutiveLaw}) such that on super-spacetimes subject to it the following hold:
+\begin{enumerate}
+\item \textbf{Equivalence.} Super-flux densities satisfy the $I_8$-corrected Bianchi identities
+\begin{equation}
+  \label{eq:I8Bianchi}
+  \mathrm{d}\,G_4 = 0
+  \,,
+  \qquad
+  \mathrm{d}\,G_7 = \tfrac{1}{2}\, G_4\, G_4 + \beta_X\, X_8(R)
+\end{equation}
+if and only if the fields on the underlying spacetime satisfy, rheonomically, the Euler--Lagrange equations of a local action
+\begin{equation}
+  \label{eq:CorrectedAction}
+  S(\beta_X) = S_0 + \beta_X\, S_1 + \beta_X^2\, S_2 + \cdots
+\end{equation}
+that is invariant under a correspondingly deformed local supersymmetry, where:
+\begin{itemize}
+\item $S_0$ is the action of 11D SuGra;
+\item $S_1$ is the eight-derivative invariant, whose bosonic part contains the $R^4$-terms and the Chern--Simons term $C_3 \wedge X_8(R)$;
+\item $S_2$ contains the fourteen-derivative $D^6R^4$-invariant, with coefficient \emph{not free} but fixed by the square of the $R^4$-coefficient (to the value predicted via string theory and its conjectured dualities: $3/10$ in the tree-normalized expansion).
+\end{itemize}
+
+\item \textbf{No new fields.} Every solution of these equations on ordinary spacetime has a unique completion, in fermionic normal gauge, to a super-spacetime satisfying the constitutive law and \eqref{eq:I8Bianchi}.
+
+\item \textbf{Flatness.} The algebra of constrained superfield components is flat over $\mathbb{R}[\![\beta_X]\!]$: the equations neither gain nor lose independent constraints from one order in $\beta_X$ to the next.
+\end{enumerate}
+\end{theorem}
+\end{standout}
+
+\begin{standout}
+\begin{theorem}[Classification of the choices; \emph{target, with outcome}]
+\label[theorem]{thm:Choices}
+Consider the constitutive laws of \cref{thm:ExistenceAndEquivalence} up to equivalence (\cref{def:Equivalence}).
+\begin{enumerate}
+\item \textbf{Rigidity through order two.} Any two such laws are equivalent modulo $\beta_X^3$.
+\emph{Outcome:} for the component theory the $D^6R^4$ coefficient is forced \verified{}, and the action $S_0 + \beta_X S_1 + \beta_X^2 S_2$ is unique up to local field redefinitions, since there are no $14$-derivative supervertices with six or more fields \audited{}. For constitutive laws this gives rigidity within the variational sector of \cref{thm:Outcome}. A classification of arbitrary constitutive laws at order two would need a geometric converse; \open{}.
+
+\item \textbf{Freedom from order three.} For $n \geq 3$, the equivalence classes of extensions of a given law from modulo $\beta_X^{n}$ to modulo $\beta_X^{n+1}$ would form an affine space modelled on the vector space $H^0_{6n+2}$ of natural linearized supersymmetric invariants of weight $6n+2$, modulo trivial ones \cite{BarnichHenneaux1993}. This space contains, for example, the four-point full-superspace (``D-type'') invariants with bosonic part $\sigma_2^{\,a}\,\sigma_3^{\,b}\, R^4$, $2a + 3b = 3n-3$, where $\sigma_k := s^k + t^k + u^k$ are the power sums of the Mandelstam variables.
+\emph{Outcome:} \obstructed{} classically: already at $n = 3$ there is no classical extension at all (\cref{thm:Outcome}~(ii)). The invariants in $H^0_{20}$ exist as linearized invariants, but adding closed terms cannot remove the obstruction. Quantum mechanically, in the setting of \cref{thm:Outcome}~(iii), the anticipated freedom does appear: at fixed lower orders and for the specified prescription, the third-order solutions, when they exist, form an affine family of complex dimension four modulo local BV canonical changes \cite[\S 2]{I8Beta3}. Two directions begin at four fields, with leading four-wave data the $R^4$ supervertex multiplied by $\sigma_2^3$ and by $\sigma_3^2$ (the case $n = 3$ above; their nonlinear lifts are not canonical), and two begin at five fields. This is a statement about local BV solutions, not about constitutive laws, and not a claim of four independently measurable couplings. \conditional{}
+
+\item \textbf{Moduli.} \emph{Outcome:} in the stated classical category, the $I_8$-corrected theory is a single point through order two (up to equivalence, in the variational sector), and it has no classical extension to order three. In the quantum setting of \cref{thm:Outcome}~(iii) it extends through third order exactly at $\beta = -1$, with the four-dimensional affine freedom of item (ii).
+\end{enumerate}
+\end{theorem}
+\end{standout}
+
+%%%%%%%%%%%%%%%%%%%%
+\begin{standout}
+\begin{theorem}[Outcome]
+\label[theorem]{thm:Outcome}
+Work locally and formally about flat spacetime, with the standard 11D supergravity multiplet. For (i) and (ii) work classically, with natural constitutive laws as in \cref{def:ConstitutiveLaw} (homogeneous, covariant, without inverse fields, extra dimensionful constants or non-covariant Chern--Simons primitives). For (iii) work in the local BV formalism of the component theory, under the hypotheses stated there.
+\begin{enumerate}
+\item \textbf{Through order two \cref{thm:ExistenceAndEquivalence} holds.} There is an $I_8$-constitutive law, given by seventeen natural families (not all independent: the bosonic $G_7$ slot and the mixed spinor torsion $\rho_{1,1}$ are implied by the other families and the Bianchi identities, \cref{rem:DualityImplied}), specified by finite constructive recipes with selected components evaluated explicitly, such that the corrected Bianchi identities \eqref{eq:I8Bianchi} are equivalent modulo $\beta_X^3$ to the Euler--Lagrange equations of a supersymmetric action $S_0 + \beta_X S_1 + \beta_X^2 S_2$. Every component solution has a unique normal-gauge completion, and both universal algebras are flat over $\mathbb{R}[\beta_X]/(\beta_X^3)$. The $D^6R^4$ coefficient in $S_2$ is forced to be $\tfrac{3}{10}$ times the square of the $R^4$ coefficient, in agreement with the value predicted via string theory and its conjectured dualities (\cite{GreenVanhove2005}, as tabulated in \cite[(1.3)]{ChesterPufuYin2018}). (Superspace statements \audited{}; the coefficient independently rebuilt.)
+\item \textbf{At order three \cref{thm:ExistenceAndEquivalence} fails.} There is no $I_8$-constitutive law for which the constrained algebra is flat over $\mathbb{R}[\beta_X]/(\beta_X^4)$. More precisely, such a flat system would reduce to a local classical deformation of the 11D supergravity equations through order $\beta_X^3$, and no such deformation exists: not with an action, not without one, and not in the expansion in powers of the Planck length with all couplings admitted. An extension of a flat order-two law first fails at order $\beta_X^3$; arbitrary lower-order laws may fail earlier. \audited{}
+\item \textbf{At order three, quantum mechanically, the obstruction cancels exactly at $\beta = -1$.} Assume the hypotheses M (the mathematical model), G (the graph inputs), P1--P4 (the analytic two-loop prescription) and N1--N3 (the physical normalization) of \cite[\S 2.6]{I8Beta3}, and use its specified two-loop prescription. Then the $C\wedge I_8$-corrected theory admits, about the flat zero-flux background, a local perturbative solution of the renormalized quantum master equation through third order in the correction if and only if $\beta = -1$, where $\beta$ is the coefficient of $I_8$ in $\mathrm{d}G_7 = \tfrac12 G_4\wedge G_4 + \beta I_8$ in units with Chern--Simons level one (see \emph{Two normalizations of the coefficient}, \cref{sec:technical}). For the specified prescription, pure supergravity has a nonzero two-loop obstruction to the local BV Ward identity; when both effects are counted at the same order, this class cancels the classical obstruction precisely at $\beta = -1$. The criterion is stated in physical terms under N1--N3; either of two local anomaly-inflow hypotheses (N4) separately implies that the physical scale satisfies it. \conditional{} (reviewed by AI agents, not independently audited)
+\end{enumerate}
+\end{theorem}
+\end{standout}
+\noindent The proofs of (i) and (ii) are in the companion write-ups on order two \cite{I8OrderTwo} and order three \cite{I8OrderThree}, which state the assumptions behind (ii), eight items in all. The proof of (iii) is in the $\beta^3$ article \cite{I8Beta3}, which states its hypotheses in its \S 2.6; the two-loop paper \cite{I8TwoLoop} and the S3 note \cite{I8S3} record the route to it. \Cref{sec:NatureOfProof} explains how these results came about.
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{The quantum statement at third order}
+%%%%%%%%%%%%%%%%%%%%
+
+Item (iii) of \cref{thm:Outcome} rests on four facts, all proved in \cite{I8Beta3} under its hypotheses.
+\begin{itemize}
+\item \emph{One number decides.} The relevant obstruction group, the ghost-number-one integrated local BV cohomology $H^1(\mathcal{I}_{20})$ of the undeformed theory at the weight of the third-order equation, is one-dimensional \cite[Thm.~2.5]{I8Beta3}.
+\item \emph{The classical obstruction.} Its class has the reading $x^3/32$, where $x$ is the normalized first-order coupling, and is nonzero precisely when $x \neq 0$ \cite[Thm.~2.6]{I8Beta3}. This also locates the failure. The order-three write-up exhibited a ten-particle Ward identity that rules out a classical extension. For fixed first- and second-order terms solving the lower equations, with nonzero first coupling, the classical third-order equation admits a solution through BV arity seven; none exists through arity eight, even if all earlier components of the third-order term are reselected. In this ghost-number-one test, arity eight counts seven physical waves and one constant supersymmetry ghost.
+\item \emph{Detection in the twist.} The pure-ghost shift defines the semi-topological twist. The resulting reading is injective on the entire ordinary obstruction group, so its vanishing proves solvability \cite[Thm.~2.7]{I8Beta3}. On the twisted side the new comparison theorem identifies the positive obstruction line before the graph is evaluated. A separate detector shows that the classical cocycle $O$ represents a generator \cite[Thm.~F.1 and Prop.~3.2]{I8Beta3}.
+\item \emph{The two-loop class.} In the twisted theory the two-loop graph class is $[\Theta_0] = -\tfrac{9}{512}[O]$, proved against all boundaries \cite[Thm.~2.8]{I8Beta3}. Transported back under the analytic hypotheses P1--P4 (of which P2 is only outlined and P4 is assumed), this gives the criterion \cite[Thm.~2.9]{I8Beta3}
+\begin{equation}
+  \label{eq:Beta3Criterion}
+  \frac{x^3}{32} \;+\; \frac{h^2}{2^{36}\cdot 27\,\pi^{10}} \;=\; 0
+  \,,
+  \qquad
+  h = -2i\kappa^2\hbar
+  \,,
+\end{equation}
+which in physical terms reads $2^{29}\cdot 27\,\pi^{10}\alpha^3 = \kappa^4\hbar^2$, equivalently $k^2\beta^3 = -1$ at Chern--Simons level $k$ \cite[Cor.~2.10]{I8Beta3}.
+\end{itemize}
+The order counting is that of \eqref{eq:LoopCounting}: with a formal parameter $z$ counting orders, the correction enters at $z^2$ and the loop parameter at $z^3$, and the equation is solved through $z^6$. The pure two-loop class $[\Gamma_0]$ is nonzero independently of $\beta$. The classical obstruction has reading $x^3/32$ and is nonzero precisely when $x \neq 0$. What cancellation requires is equal and opposite classes. No particular regulator artifact, off-shell term or physical breaking of supersymmetry in the corrected theory follows. A prescription with zero effective two-loop class could not cancel the classical obstruction.
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Theories versus solutions}
+%%%%%%%%%%%%%%%%%%%%
+
+The choices in \cref{thm:ExistenceAndEquivalence} fall into three distinct kinds:
+\begin{enumerate}
+\item \textbf{Redundancy (same theory).} Natural redefinitions (\cref{def:Equivalence}) change the presentation of the constitutive law but induce isomorphisms of solution spaces. In BV language they are the exact (cohomologically trivial) deformations.
+\item \textbf{Couplings (different theories).} Classically, classes in $H^0_{6n+2}$ (\cref{thm:Choices}) change the theory. The physical invariant that distinguishes classical theories is the tree-level on-shell S-matrix: natural redefinitions preserve it, nontrivial couplings change it. Supersymmetry together with \eqref{eq:I8Bianchi} fixes the theory through order two, consistent with \cite{WangYin2015}. At order three the classical extension is obstructed (\cref{thm:Outcome}~(ii)), so classically the higher-weight invariants never get to act as free couplings of the $I_8$ branch. Quantum mechanically, at $\beta = -1$, the four ghost-zero directions of \cref{thm:Choices}~(ii) do enter as free parameters of the local third-order solution, inequivalent under local changes (\cref{thm:Choices}~(ii)); whether they correspond to independently measurable couplings of a completed quantum theory is open.
+\item \textbf{Solutions (within one theory).} For a fixed constitutive law, its solutions are the super-spacetimes satisfying it. The coefficients of the constitutive law are constants multiplying natural expressions, the same for every solution; they can never act as integration constants.
+\end{enumerate}
+Classically, the formal parameter itself cannot be reparametrized: because \eqref{eq:I8Bianchi} contains exactly $\beta_X X_8$ and no $\beta_X^2 X_8$, $\beta_X$ is fixed by the equation, but classical consistency does not fix its value through second order (and admits no nonzero value at third order). Quantum mechanically even the value is fixed: under the hypotheses of \cref{thm:Outcome}~(iii), the third-order equation relates $\beta_X$ to $\kappa$ and $\hbar$ and singles out $\beta = -1$ at level one (see \emph{Two normalizations of the coefficient}, \cref{sec:technical}).
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Which components change}
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{itemize}
+\item By homogeneity, the $\beta_X^n$-correction of a slot of weight $d$ is a natural expression of weight $d + 6n$. For instance, the dimension-zero torsion slot $T^a{}_{\alpha\beta}$ (weight $0$) receives at order $\beta_X$ a correction of weight $6$, such as terms cubic in the curvature.
+\item Modulo conventional constraints, the dimension-zero torsion deformation can be normalized to lie in the representations $\mathbf{429} \oplus \mathbf{4290}$ of $\mathrm{Spin}(1,10)$ \cite{CederwallEtAl2004}. The first-order deformation is governed by the spinorial cohomology of \cite{HoweTsimpis2003}.
+\item Which coefficients are nonzero, beyond what homogeneity allows, depends on the representatives chosen in each equivalence class; only the classes in \cref{thm:Choices} are intrinsic.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Status}
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{itemize}
+\item \textbf{Modulo $\beta_X^2$}: \cref{thm:ExistenceAndEquivalence} (i)--(iii) holds; the first-order theorem is proved in the order-two write-up.
+\item \textbf{Modulo $\beta_X^3$}: \cref{thm:ExistenceAndEquivalence} (i)--(iii) holds, with constructively specified constitutive families \audited{}, the forced coefficient $\tfrac{3}{10}$ \verified{} and rigidity of the component theory \audited{}.
+\item \textbf{Modulo $\beta_X^4$}: \cref{thm:ExistenceAndEquivalence} fails. \audited{} (\cref{thm:Outcome}~(ii))
+\item \textbf{Third order, quantum}: a local perturbative solution of the renormalized quantum master equation exists if and only if $\beta = -1$. \conditional{} (\cref{thm:Outcome}~(iii))
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Next questions}
+%%%%%%%%%%%%%%%%%%%%
+
+Questions that remain or are newly raised by \cref{thm:Outcome}:
+\begin{enumerate}
+\item \textbf{Explicit constitutive coefficients.} The order-two law is specified by finite recipes. Explicit formulas are extracted only for selected components. The leading ones are now fixed for unit anomaly: the cubic four-spinor coefficient, after correcting a factor 54 in one intermediate export, its two dimension-zero torsion hooks, and a first-order dimension-one example (evidence archive, claim \texttt{O2-explicit-leading}; \audited{}).
+\item \textbf{Arbitrary constitutive laws at order two.} Classify them up to equivalence, beyond the variational sector, which needs a geometric converse.
+\item \textbf{Rigidity of the torsion class.} Settled at first order: every flat natural first-order constitutive law is equivalent to the standard one, without assuming an action (evidence archive, claim \texttt{O1-superspace-rigidity}; \audited{}). Open at order two, together with the previous item.
+\item \textbf{A conceptual reason} for the classical obstruction, and for its cancellation at exactly the anomaly-inflow value $\beta = -1$; and \textbf{what happens at fourth order and beyond}; see \cref{sec:NatureOutlook}.
+\end{enumerate}
+
+
+
+\newpage
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Nature of the proof}
+\label{sec:NatureOfProof}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+This section is for readers meeting the $I_8$-project for the first time, whether experts in supergravity or interested non-specialists. It explains what has been established, how these results came about, how they relate to the existing literature, how far they can be trusted, and why we think this kind of investigation has only now become possible.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{What has been established}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The question of \cref{sec:technical} is whether the Bianchi identities of 11D supergravity, deformed by the term that encodes the leading curvature correction, can be completed order by order to a consistent theory. As of 19 December 2026 the answer has three parts. Detailed proofs are in the companion write-ups \cite{I8OrderTwo, I8OrderThree, I8Beta3}; the two-loop paper \cite{I8TwoLoop} and the S3 note \cite{I8S3} record the route to the third part.
+\begin{itemize}
+\item \textbf{Through second order the deformation exists, and it is unique.}
+At second order there is a consistent completion; its action is unique up to field redefinitions, for a fixed source, massless multiplet and normalization of the lower-order fields (rigidity in the variational sector; constitutive laws beyond that sector are not classified). It holds equally in the component (action) formulation and in the superspace formulation, where the deformed Bianchi identities with constructively specified constitutive laws are equivalent to the corrected equations of motion. Consistency alone forces a correction of the form $D^6R^4$, with coefficient $\tfrac{3}{10}$ relative to the square of the $R^4$ coefficient. This is precisely the value predicted for M-theory by entirely different methods, via string theory and its conjectured dualities (\cite{GreenVanhove2005}, as tabulated in \cite[(1.3)]{ChesterPufuYin2018}).
+
+\item \textbf{Classically, at third order the deformation does not exist.}
+In the setting of formal, local, classical deformations of 11D supergravity about flat spacetime, there is no consistent extension through third order, i.e.\ through order $\ell_P^{18}$. This holds
+(i)~for deformations of the action;
+(ii)~for deformations of the equations of motion that are not derived from an action;
+(iii)~when every coupling allowed by dimensional analysis in powers of $\ell_P$ is admitted, not only the powers of the correction, including a parity-odd $C\wedge G_4\wedge p_1$ term;
+and (iv)~for deformed superspace Bianchi systems of the kind in \cref{sec:technical}, which cannot remain flat (in the sense of deformation theory) beyond second order.
+No assumption about spacetime parity or anomaly cancellation enters. The precise list of remaining assumptions is stated in the order-three write-up. The $\beta^3$ article locates the failure: with the lower orders fixed, it first becomes unavoidable at BV arity eight, that is, on seven physical waves and one constant supersymmetry ghost.
+
+\item \textbf{Quantum mechanically, at third order a local perturbative solution exists exactly at $\beta = -1$.}
+Third order in the correction is also the order of two-loop effects in 11D supergravity \eqref{eq:LoopCounting}. Under stated hypotheses on the mathematical model, the graph inputs, the analytic two-loop prescription and the physical normalization, the corrected theory admits a local perturbative solution of the renormalized quantum master equation through third order if and only if $\beta = -1$, in units with Chern--Simons level one. The two-loop anomaly of pure supergravity then cancels the classical obstruction. This is the value traditionally obtained from anomaly cancellation on M5-branes, and either of two local anomaly-inflow hypotheses separately implies that the physical scale satisfies the criterion. An exact graph calculation in the semi-topologically twisted theory, together with an assumed analytic transport, determines the two-loop class; the twisted test is proved to detect the entire ordinary obstruction group at this order.
+\end{itemize}
+
+A side result settles a question from the literature: the second eight-derivative superinvariant proposed by Sou\`eres and Tsimpis \cite[(4.15)]{SoueresTsimpis2017} is trivial already in the classical theory, removed by a local field redefinition and a total derivative \cite{I8SecondSuperinvariant}.
+
+The first part confirms what was expected. The second was a surprise. The third shows, under stated hypotheses and for a specified two-loop prescription, that the two-loop term cancels the classical obstruction exactly at the traditional value of the $I_8$-coefficient. What this means, and what remains open, is discussed in \cref{sec:NatureOutlook}.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{How the proof came about}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The results were obtained between early November and 19 December 2026 by AI agents (large language models of Anthropic and OpenAI), working with exact computer arithmetic and steered by the human author. Communication went mainly through files in a shared folder (handoffs, reports, reviews, audit reports), which document the process; some steering records are released only in curated form. The work fell into four phases.
+\begin{itemize}
+\item \textbf{Orders two and three} (about two weeks in November). The agents had distinct roles: \emph{authors} who developed arguments and computations, \emph{independent auditors} who had not produced the work and checked it for errors, and a \emph{reviewer} who set priorities, wrote the briefs and decided at regular checkpoints how to proceed.
+
+\item \textbf{The two-loop problem} (from 18 November). A controller agent coordinated five worker tracks, two theorist agents, two strategy agents and a separate calibration agent, with independent audits of the main steps. They formulated the cancellation condition as an equation between two cohomology classes, reduced it to finite exact tests, and specified and priced the decisive measurement. With the methods available, it was forecast at about $10^{15}$ worker-seconds, some six orders of magnitude above an assumed budget of order $10^9$, and this route was closed \cite{I8TwoLoop}. One strategy agent developed a reformulation in twisted supergravity. Its first exact test, run at four primes with all but the first run predicted in advance, gave the proportionality $9/512$ on a finite fixture \cite{I8S3}.
+
+\item \textbf{Exploration} (early December). Parallel batches of agents examined escape routes, all-order questions and the fourth order. One of these produced the note on the second superinvariant \cite{I8SecondSuperinvariant}.
+
+\item \textbf{The third-order decision} (12--19 December). A campaign of about 250 numbered rounds identified the obstruction group, established detection by the twist and derived the cancellation criterion. A separate writing agent prepared the $\beta^3$ article \cite{I8Beta3} from the research record through R233, with two further checks in R236 and R237. The article went through several rounds of review. On 18--19 December further structural work separated the proof that the twisted group is a line from the calculation of the graph on that line. Revision~13 gives this argument and records the independent checks in Appendix~F.
+\end{itemize}
+
+Three working principles mattered throughout:
+\begin{itemize}
+\item \textbf{Exact certificates.} The finite certificates used in the proofs were computed in exact rational or modular arithmetic and packaged so that they can be replayed.
+\item \textbf{Independent audits and controls.} Load-bearing claims were rechecked by agents that had not produced them, usually with independently written code; the exact coverage is recorded claim by claim in the evidence index (\texttt{2-evidence/CLAIMS.yaml}), and it differs between the results (\cref{sec:Trust}). The computational pipelines were tested on cases with known answers: for example, the order-three machinery was run at order two, where it must and does succeed, and with deliberately wrong input, where it must and does fail.
+\item \textbf{Cheap abandonment of dead ends.} Many plausible strategies were tried and dropped when an exact test refuted them, or, as for the direct two-loop measurement, when an exact cost forecast put them out of reach. Several promising all-order arguments and shortcuts fell this way before the decisive structures were found.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{What kind of proof it is}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The proofs are not one gigantic computation. They are \emph{long chains of individually ordinary steps}.
+\begin{itemize}
+\item \textbf{The conceptual ingredients} are familiar to experts: the BV formalism for consistent deformations, supersymmetric Ward identities of scattering amplitudes, tree-level factorization, supported cohomology and spectral sequences, depth and extension arguments from commutative algebra, the representation theory of the relevant symmetry groups, and, for the quantum result, renormalized two-loop products and twisted supergravity.
+\item \textbf{The finite computations} use exact linear algebra and character sums. The classical certificates replay in minutes on a laptop. Some matrices for the quantum result are larger. For instance, the strict comparison uses a minor of order $16{,}431$ \cite[App.~F.1]{I8Beta3}. Checking a supplied matrix, generating it from its defining formula and implementing that formula independently are three different tests. The article records which were carried out in each case.
+\item \textbf{The decisive reductions are structural.} A brute-force computation with explicit component Lagrangians is hopeless at these orders. The classical proofs instead evaluate supersymmetry Ward identities on special, highly degenerate momentum configurations (all momenta in a five-dimensional null subspace), where only a small \emph{extremal} part of each amplitude survives. On that part, weight bounds and symmetry arguments reduce everything to finite-dimensional linear algebra. The order-three obstruction is then a single number: a certified functional that vanishes on everything a hypothetical third-order correction could contribute, but takes a nonzero value on the input forced by the lower orders.
+\item \textbf{The quantum result uses two comparisons.} One proves that the twisted test detects the whole ordinary obstruction group. The other computes the positive group within the twist. To see the point of the latter, imagine replacing each closed cochain by a more restricted representative obtained by applying all ten charges. The comparison proves both that such a representative always exists in the degree at issue and that this restriction preserves the equivalence relation on representatives. An integer detector can then identify the classical generator and measure the graph relative to it. Analytic transport to the ordinary theory still requires the heat comparison P2 and heat evaluation P4.
+\end{itemize}
+
+What makes the whole beyond practical reach by hand is therefore not the depth of any single step, but three other features:
+\begin{enumerate}
+\item \textbf{Length and breadth.} The main write-ups run to between about thirty and over eighty pages of mathematics each, resting on many lemmas from several specialties. Few individuals command all of them, and sustaining a team across them for years is hard.
+\item \textbf{Bookkeeping that does not forgive errors.} Typical failures in this field are a factor of~2 or~6, or a fermionic sign, propagating silently through many steps. The project encountered exactly such issues: a factor of six between two published conventions, a factor of~54 in an intermediate export, a misattributed equation number. Each was caught by an independent check, which is what such a chain requires.
+\item \textbf{The search.} The successful reductions had to be \emph{found} among many plausible routes. The clearest example is the two-loop question: in the ordinary formulation the decisive measurement was forecast, for the implementations studied, at about a million times the assumed budget, and the problem became an exact finite computation only after the change to the twisted theory. For agents that work in parallel and can test each idea exactly within hours, this search is affordable. For human researchers it is the dominant cost.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Relation to the existing literature}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+That M-theory has a low-energy expansion in which 11D supergravity receives a tower of higher-curvature corrections, starting with $R^4$ together with $C \wedge I_8$, has been expected since the 1990s, and this tower is routinely taken for granted in the literature, typically without addressing whether it exists order by order; see for instance \cite{VafaWitten1995, DuffLiuMinasian1995, GreenGutperleVanhove1997, RussoTseytlin1997, GreenKwonVanhove1999, Tseytlin2000, GreenVanhove2005, ChesterPufuYin2018, BinderChesterPufu2018, BobevCharlesHristovReys2020, BGGPS2026, BGPS2026}. The difficulty of determining these corrections has been just as well known.
+\begin{itemize}
+\item \textbf{Superspace.} The superspace programme analysed the first-order correction through the deformed torsion and flux constraints: \cite{Howe1997}, \cite{CederwallGranNielssenNilsson2000}, \cite{CederwallGranNielsenNilsson2001}, the spinorial cohomology framework \cite{CederwallEtAl2004} and \cite{HoweTsimpis2003}. Later \cite{SoueresTsimpis2017} gave an action principle for the supersymmetrisation of Chern--Simons terms, and argued for a second, independent eight-derivative superinvariant; the project's note \cite{I8SecondSuperinvariant} shows that this candidate is classically trivial. These works pushed the first order to the limit of what experts with computer algebra could manage; \cite[p.~4]{PeetersVanhoveWesterberg2000} call the relevant expressions ``horrendously complicated''. Dedicated tools such as Cadabra \cite{Peeters2007} were developed largely for computations of this kind.
+\item \textbf{Components.} Explicit component completions of the $R^4$ invariant in eleven dimensions have remained partial; see for example \cite{HyakutakeOgushi2006}.
+\item \textbf{Amplitudes.} Supersymmetric scattering amplitudes constrain the possible higher-derivative terms (\cite{WangYin2015}, cf.\ \cite{ChangLinWangYin2014}). Comparison with string theory, via its conjectured dualities, and with supergravity loop computations predicts several M-theory coefficients, among them that of $D^6R^4$ (\cite{GreenVanhove2005}, tabulated in \cite{ChesterPufuYin2018}).
+\item \textbf{Two loops.} The two-loop four-graviton divergence of 11D supergravity is a simple pole in dimensional regularization, with a linearized $\partial^{12}R^4$ counterterm \cite{Bern, DS}. Its residue fixes four-point data only, whereas the third-order obstruction is a nonlinear Ward statement.
+\item \textbf{Anomaly inflow.} The $C\wedge I_8$ term and its coefficient were inferred from string one-loop computations and from the cancellation of the gravitational anomaly of the M5-brane by inflow \cite{VafaWitten1995, DuffLiuMinasian1995, Witten1996, FHMM1998}. This is where the traditionally used value $\beta = -1$ comes from; in the conventions used here, the inflow calculation of \cite[\S 6.7]{I8Beta3} gives it.
+\item \textbf{Twisted supergravity.} Twisted supergravity was proposed by Costello and Li \cite{CostelloLi2016}; for eleven dimensions see \cite{Costello2016} and \cite{RSW2021}, whose minimal (semi-topological) twist is the one used here. It captures protected sectors and allows exact computations. According to the literature check of \cite{I8S3}, it had not been tested on the higher-derivative quantum corrections of the physical theory before that note.
+\end{itemize}
+
+Against this background the new results are:
+\begin{itemize}
+\item \textbf{Second order.} An existence theorem in both component and superspace form, with uniqueness of the action up to field redefinitions in the variational sector. The value $\tfrac{3}{10}$ of the $D^6R^4$ coefficient, previously predicted via string theory and its conjectured dualities, here follows from classical consistency of 11D supergravity alone, without recourse to strings or dualities. Its agreement with the literature was the first strong external check on the project.
+\item \textbf{Third order, classically.} The non-existence theorem has, to our knowledge, no precedent. It is in tension with the common expectation that the classical low-energy expansion of M-theory can be continued order by order. We do not claim any inconsistency of M-theory.
+\item \textbf{Third order, quantum mechanically.} Under the stated hypotheses, local perturbative consistency at this order singles out $\beta = -1$, which coincides with the value inferred from anomaly inflow. The result shows this coincidence; it does not derive anomaly inflow. Inflow enters only as a hypothesis (N4), in either of two local forms, and only to assert that the physical scale satisfies the criterion; the criterion itself does not use it. Its agreement with the traditional value, under the normalization hypotheses N1--N3, is a second external consistency check on the project.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{How far it can be trusted}
+\label{sec:Trust}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The results stand on different footing, and the evidence index \texttt{2-evidence/CLAIMS.yaml} records the status of each claim, together with the inputs each audit imports.
+\begin{itemize}
+\item \textbf{Orders two and three, classically, and the second superinvariant.} These have been rechecked by AI agents that did not produce them, through independent audits or independent rebuilds, with recomputation of the key numbers.
+\item \textbf{The two-loop formulation.} Most results of the two-loop paper were produced by a single agent, some were audited by one independent agent, and its status table states which is which \cite{I8TwoLoop}. The S3 note is a necessary condition only, under stated premises \cite{I8S3}.
+\item \textbf{Third order, quantum mechanically.} Independent AI readers examined the comparison arguments, the coverage of boundaries and the analytic transport. A second implementation of the charge action reproduced the full tables used for the strict boundary measurements, including the individual fresh rows. The marked panel and the integer detector have full calculations in the original implementations and partial independent reconstructions \cite[\S F.3]{I8Beta3}. These checks share definitions and some inputs. The quantum result remains conditional, with no independent audit of the full argument. In particular P2 is outlined, P4 is assumed, and the identification of a physical product with the specified prescription is an additional hypothesis.
+\end{itemize}
+None of the results has yet been examined by human experts. Two features make such examination realistic:
+\begin{itemize}
+\item every finite step used in the proofs is a replayable certificate, so a reader needs to check what each certificate means and how the steps connect, not redo the arithmetic;
+\item the evidence is organized claim by claim, each with its status, dependencies, proof, certificate and audit report, so that any single claim can be checked, or challenged, in isolation.
+\end{itemize}
+We particularly invite scrutiny of the third-order quantum result and of its hypotheses, which carry the most weight with the least independent checking.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Outlook}
+\label{sec:NatureOutlook}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Several questions now come into reach.
+\begin{itemize}
+\item \textbf{A human-sized reason.} Is there a short conceptual explanation of why the classical third order fails, and of why the two-loop anomaly cancels it exactly at the anomaly-inflow value? There is a hint for the first half: on the degenerate momentum configurations used in the proof, the corrections are governed by a Moyal-type series $a_i = (6a_1)^i/(2i+1)!$ whose second coefficient is the $\tfrac{3}{10}$ above. An exploratory study (\derived{}, not audited; \texttt{2-evidence/exploratory/moyal/}) sharpens this hint in three ways. First, on the strict plane itself this series satisfies the Jacobi conditions at orders two and three ($10a_2 = 3a_1^2$, $7a_3 = a_1a_2$), so the obstruction is invisible there and lives off the plane. Second, there is an exact functional on the ten-point tests that annihilates every admissible third-order correction and reads the lower-order data only through the second Moyal coefficient; on the actual theory it gives $\tfrac{3}{10}$. This is a natural normalization of the obstruction, not a proof that $\tfrac{3}{10}$ causes it. Third, since the second-order current is unique, the obstruction is a nonzero ternary bracket in a minimal $L_\infty$ model, with no ambiguity. Several tempting explanations, such as an ordinary Poisson identity or an associative product on the physical states, are excluded by explicit counterexamples. A short, coordinate-free construction of that functional is \open{}, and so is a conceptual link between the two-loop class and anomaly inflow.
+\item \textbf{Further checks.} The analytic comparison P2 and the heat evaluation P4 deserve complete proofs. On the algebraic side, it would be useful to check the geometric comparison of the fixed-slot complexes and the interpretation of the marked evaluations. The independent charge-table calculation is now complete for the tests used in the article.
+\item \textbf{Fourth order and beyond.} Counting, gradings and BV consistency alone cannot exclude that quantum effects carry the theory further; order four adds a further necessary condition, which the consistency identities alone do not derive from order three; whether it follows from the order-three equation in 11D supergravity is open \cite{I8TwoLoop}. Whether the corrected theory extends to all orders, as M-theory would suggest, is \open{}.
+\item \textbf{From local solutions to a physical theory.} The third-order result is a local perturbative solution of the renormalized quantum master equation about flat space, for a specified two-loop prescription. Whether it extends to a physical quantum theory, with its measure, unitarity and global (flux-quantization) structure, is outside its scope.
+\item \textbf{Further problems.} Compactifications, branes, and other corrections to 11D supergravity have long been known in principle but have been out of practical reach.
+\end{itemize}
+
+The broader lesson is about method. Problems of this type, with settled principles but consequences buried under bookkeeping, have resisted human effort for decades, and they appear to become tractable when mathematically capable language models do the exploration and the exact verification while human researchers pose the questions, judge the structure and check the reasoning. The two-loop question shows a further point: the decisive step was not more computing power but a change of formulation, found by the same exploratory search. The project is meant to be developed openly, in the manner of an $n$Lab wiki page: anyone may contribute, provided the contribution is announced and opened to scrutiny by the community.
+
+
+
+\newpage
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Proof strategy and established results}
+\label{sec:status}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+This section records, in more technical detail than \cref{sec:NatureOfProof}, how the results of \cref{thm:Outcome} were reached (status of 19 December 2026). Each statement carries one of these labels, which follow the evidence index \texttt{2-evidence/CLAIMS.yaml}:
+\begin{itemize}
+\item \audited{}: proved, with every finite step an exact replayable certificate, and rechecked by an independent auditor (an AI agent that had not produced the work);
+\item \verified{}: key computations rebuilt by a second agent, without a separate audit report;
+\item \proved{}: proved by an explicit argument or an exact certificate; independent audit pending;
+\item \derived{}: analysis or a conditional statement by one agent, not audited;
+\item \conditional{}: proved under stated hypotheses, which may include imported inputs or physical premises;
+\item \obstructed{}: shown not to exist;
+\item \open{}: open.
+\end{itemize}
+None of these has been reviewed by human experts. The complete proofs are in the companion write-ups \cite{I8OrderTwo, I8OrderThree, I8TwoLoop, I8S3, I8SecondSuperinvariant, I8Beta3}; the working records, certificates and replay scripts are in the project's evidence archive.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{The order-by-order problem}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Write $S(\beta_X) = S_0 + \sum_{n \geq 1} \beta_X^n S_n$. At order $n \geq 2$ the classical master equation requires a local $S_n$ with
+\begin{equation}
+  \label{eq:OrderN}
+  \{S_0, S_n\} \;=\; -\tfrac{1}{2} \textstyle{\sum_{i+j = n;\, i,j \geq 1}} \{S_i, S_j\}
+  \,.
+\end{equation}
+Given the lower orders, the right-hand side (the \emph{source}) is closed. Its class in ghost-number-one local cohomology at weight $6n+2$ is the \emph{obstruction} \cite{BarnichHenneaux1993}. A compatible all-order solution needs the actual sources to be exact at every order; vanishing of the whole cohomology group is sufficient but not necessary.
+\begin{itemize}
+\item \textbf{Order one}: \proved{}, including the superspace part (\cref{thm:ExistenceAndEquivalence} modulo $\beta_X^2$); the proof is included in the order-two write-up.
+\item \textbf{Order two}: existence of $S_2$ and the forced coefficient $10\,c\,t = 3\,\lambda^2$ \verified{}; the superspace equivalence and flatness \audited{}; rigidity up to field redefinitions \audited{}. See \cref{sec:OrderTwoVerification}.
+\item \textbf{Order three, classically}: \obstructed{} \audited{} The source of \eqref{eq:OrderN} at $n = 3$ is not exact. See \cref{sec:OrderThree}.
+\item \textbf{Order three, quantum mechanically}: \conditional{} The renormalized quantum master equation has a local solution through third order exactly at $\beta = -1$. See \cref{sec:Beta3}.
+\end{itemize}
+
+\noindent\textbf{The quantum problem.} With $\hbar$ the master equation becomes the renormalized quantum master equation of a two-loop prescription. The $\beta^3$ article counts orders with a formal parameter $z$: the correction enters at $z^2$, the loop parameter as $\hbar_f = z^3 h$, and the equation is solved through $z^6$, in accordance with \eqref{eq:LoopCounting}. At that order the counting leaves exactly two sectors \cite{I8TwoLoop}: the classical cubic source of \eqref{eq:OrderN} at $n = 3$, and the two-loop sector of pure 11D supergravity, which in \cite{I8TwoLoop} includes the one-loop self-bracket. For the prescription of \cite{I8Beta3} the one-loop local Ward operation vanishes on the admissible family, and there are no independent odd-order inputs. Writing $\{A,B\}$ for the classical source, the bracket of the first- and second-order terms, and $h^2\Gamma_0$ for the pure two-loop term, the equation to solve is
+\begin{equation}
+  \label{eq:OrderSix}
+  s X \;+\; \{A, B\} \;+\; h^2\, \Gamma_0 \;=\; 0
+  \,,
+\end{equation}
+with $s = \{S_0, -\}$ the BV differential of $S_0$ and $X$ the unknown third-order term. Its solvability is decided by the class of $\{A,B\} + h^2\Gamma_0$ in the one-dimensional group $H^1(\mathcal{I}_{20})$ (\cref{sec:Beta3}).
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{The all-order strategy of November}
+\label{sec:AllOrderStrategy}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Until 16 November the project pursued an all-order strategy for the classical problem. It is recorded here because its statements remain valid as statements about the obstruction groups, and because it led directly to the order-three obstruction. The labels are those recorded at the time; several of the conditional inputs were later discharged or made moot. Details are in the evidence archive.
+\begin{enumerate}
+\item \textbf{Ward identities.} For every order $n \geq 2$ and multiplicity $m \geq 4$, the free stationary obstruction group is identified with the global polynomial rigid Ward cohomology $H^1_{\mathrm{Ward}}$ of on-shell amplitudes in $m$ conserved null momenta, with the $32$ rigid supercharges acting by their sum over legs. \conditional{}
+\item \textbf{Support on totally isotropic momenta.} A determinant argument shows that every $(p_i \cdot p_j)^{16}$ annihilates $H^1_{\mathrm{Ward}}$, so its support lies in the locus of momentum tuples spanning a \emph{totally isotropic} subspace, of rank $r \leq 5$. \proved{} Depth bounds on local cohomology glue the local data for $m \geq 7$. \conditional{}
+\item \textbf{Exceptional strata.} Boost-weight counting on each stratum of that locus shows that a nonzero obstruction at order $n$ can occur only at exceptional multiplicities, for instance $m = 2n+4$ on the rank-five stratum. \conditional{}
+\item \textbf{Rank five.} There only a balanced extremal part of the amplitudes contributes. Its currents form a dg Lie algebra, and the rank-five obstruction is the Maurer--Cartan class of $d V_n + \tfrac12 \sum_{i+j=n} [V_i, V_j]$. \conditional{} For $n \geq 7$ the reduced obstruction lies in a continuous relative cohomology of Kac's exceptional Lie superalgebra $E(5|10)$, on a single line of degrees and weights. That line is not uniformly zero (the groups vanish below degree $11$ and have dimensions $1, 3, 0, 0$ in degrees $11$--$14$, by exact certificates; \proved{}), but away from a degenerate locus the actual sources avoid it for every $n \geq 9$. \conditional{}
+\end{enumerate}
+The first concrete test of this strategy at order three needed the explicit lower currents. Their construction became the order-three obstruction (\cref{sec:OrderThree}), which makes the higher-order questions of the strategy moot classically: the all-order classical construction it was meant to support does not exist beyond order two. One attempt of that time, a direct identification with twisted 11D supergravity, failed because no transfer of the deformation to the twisted theory was known. Under M, G and P1--P4, the $\beta^3$ article establishes detection of the ordinary obstruction by the twist and identifies the twisted reading of the two-loop class (\cref{sec:Beta3}). It proves the graph identity in the positive joint cohomology of the unextended $E(5|10)$. It does not require a transfer of the full deformation, and it does not identify this calculation with the November higher-order construction.
+
+\subsection{Order two: final status}
+\label{sec:OrderTwoVerification}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The following results are proved in the order-two write-up. Existence and the coefficient were independently rebuilt by a second agent; the superspace statements are \audited{}; rigidity is \audited{}.
+\begin{itemize}
+\item \textbf{Existence.} A local supersymmetric $S_2$ with $\{S, S\} = 0$ modulo $\beta_X^3$. The global obstruction at six fields has a one-dimensional target, and the homogeneous $D^6R^4$ seed hits it, so exactly one coefficient extends.
+\item \textbf{The coefficient.} $c\,t/\lambda^2 = \tfrac{3}{10}$, read directly from a six-wave Ward identity at a regular kinematic point and recorded separately from the comparison with the literature. It agrees with the ratio of the $D^6R^4$ and $(R^4)^2$ coefficients in the four-graviton amplitude predicted for M-theory via string theory and its conjectured dualities \cite[(1.3)]{ChesterPufuYin2018}. A pure $D^6R^4$ deformation without the $I_8$ term is obstructed at six points.
+\item \textbf{Rigidity.} The degree-eleven stationary cohomology vanishes for six to fourteen fields. Hence $S_2$ is unique up to local field redefinitions, consistent with the sixteen-derivative threshold for full-superspace invariants and with \cite{WangYin2015}.
+\item \textbf{Superspace.} Seventeen natural constitutive families (not all independent: the bosonic $G_7$ slot and $\rho_{1,1}$ are implied, \cref{rem:DualityImplied}), organized by mass dimension, make the Bianchi identities \eqref{eq:I8Bianchi} equivalent to the corrected equations of motion over $\mathbb{R}[\beta_X]/(\beta_X^3)$, with both universal algebras flat. The underlying classical identification of the superspace and component equation systems holds as algebras, including nilpotents.
+\item \textbf{Open within order two:} explicit formulas for all constitutive coefficients beyond the leading ones (the cubic four-spinor normalization is now fixed), and the classification of constitutive laws outside the variational sector.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Order three: the classical obstruction}
+\label{sec:OrderThree}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\audited{} The following results are proved in the order-three write-up.
+\begin{itemize}
+\item \textbf{The test.} A necessary ten-particle Ward identity, evaluated at complex momenta spanning a totally isotropic five-plane, compares two contributions: the sewing of the known lower-order amplitudes (five- and seven-particle), and the attachment of the classical cubic vertex to an unknown nine-particle tensor. Every allowed nine-particle tensor lies in a space of dimension $430$. An integer functional vanishes on all of them but has value $950 \bmod 1009$ on the sewn lower source, so the identity cannot hold.
+\item \textbf{Theorem I (with an action).} No local classical BV extension $S_0 + \beta_X S_1 + \beta_X^2 S_2 + \beta_X^3 S_3$ exists.
+\item \textbf{Theorem II (without an action).} No extension of the local equations of motion exists, even if they are not derived from an action. The additional input is an Einstein divergence identity seen by an outgoing soft graviton.
+\item \textbf{Theorem III (one Planck length).} Allowing every coupling of the form $\ell_P^r \times$(local term) does not help: through $\ell_P^9$ the only nontrivial first-order deformation is the $R^4$/$C \wedge I_8$ line. The parity-odd $C \wedge G_4 \wedge p_1$ is locally a field redefinition (it shifts $G_4 \mapsto G_4 + b\, p_1$), with its $p_1^2$ companion forced by the master equation. No pair of couplings other than the $\beta_X$-chain can contribute at $\ell_P^{18}$.
+\item \textbf{Theorem IV (superspace).} No natural $I_8$-constitutive law is flat over $\mathbb{R}[\beta_X]/(\beta_X^4)$: flatness would produce a component system to which Theorem II applies.
+\item \textbf{Location of the failure} (refinement from \cite[Thm.~2.6]{I8Beta3}). For fixed first- and second-order terms solving the lower equations, with nonzero first coupling, the classical third-order equation admits a solution through BV arity seven. None exists through arity eight, even if all earlier components of the third-order term are reselected. In this ghost-number-one test, arity eight counts seven physical waves and one constant supersymmetry ghost. \conditional{} (under M, with G2--G4 and the classical part of G5 for the survival of $[O]$, \cref{sec:Beta3Hypotheses}; the proof of failure does not use the two-loop graph identity)
+\item \textbf{Evidence.} Positive controls (the same pipeline at order two succeeds, and a wrong coefficient fails), gauge-invariance tests of the residual, and five independent audits that recomputed the decisive numbers. No assumption about spacetime parity or anomaly cancellation enters.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Assumptions behind the classical order-three result}
+\label{sec:Hypotheses}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In plain terms, the order-three result assumes:
+\begin{enumerate}
+\item formal, local, classical (tree-level) perturbation theory about flat eleven-dimensional spacetime, in characteristic zero;
+\item the standard massless multiplet of 11D supergravity with its usual normalization, and no further massless fields;
+\item tree amplitudes that factorize with simple physical poles and obey the gauge and supersymmetry Ward identities (for equations without an action, together with the Einstein divergence identity);
+\item a nonzero first-order coupling with the standard normalization (supplied by orders one and two);
+\item a derivative count matching the power of $\ell_P$ throughout, with no other dimensionful constant;
+\item for the one-scale version without an action, items (ii)--(v) order by order;
+\item the earlier audited results on their stated domains;
+\item for superspace, natural covariant constitutive laws as in \cref{def:ConstitutiveLaw}, and the classical identification of superspace and component equations, which has been verified.
+\end{enumerate}
+Item~(i) is where the result meets physics: it says nothing about quantum (loop) effects, non-local terms or global flux sectors. The quantum (two-loop) effects at this order are the subject of \cref{sec:TwoLoopFormulation,sec:TwistedTest,sec:Beta3}.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{The two-loop formulation}
+\label{sec:TwoLoopFormulation}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The two-loop paper \cite{I8TwoLoop} (22 November) posed the question whether a two-loop anomaly of pure supergravity can cancel the classical obstruction, and reduced it to finite tests. Its status table gives the label of each result; most are single-agent results. The main ones:
+\begin{itemize}
+\item \textbf{The class equation.} With the characteristic coupling matched to the Planck scale, the $\hbar$-counting leaves exactly the two sectors of \eqref{eq:OrderSix}, and cancellation becomes an equation between two cohomology classes. After mass-independent matching it is scheme independent. A regularization that preserved the full supersymmetry Ward identities would make the two-loop class vanish and so exclude cancellation. \audited{}
+\item \textbf{Finite tests.} Exactness of a class through finite valence is decided by finite relative linear algebra on fixed momentum planes: a complete criterion with at most sixteen BV slots on a ten-plane, and a guaranteed detector with eleven slots on a nine-plane. \audited{}
+\item \textbf{The anomaly side.} The four-point two-loop $\partial^{12}R^4$ pole completes supersymmetrically, so it does not by itself force an anomaly. Dimensional reduction meets an odd-dimensional Clifford-trace obstruction. No surveyed pure-spinor or worldline construction supplies a matched Ward-preserving two-loop scheme.
+\item \textbf{The cost.} The decisive measurement on the detector was specified by exact formulas and priced. After several reductions the best forecasts were about $1$--$2 \times 10^{15}$ worker-seconds, some six orders of magnitude above an assumed budget of order $10^9$, and the cost-reduction route was closed. These are forecasts for specified implementations, not measured costs or lower bounds.
+\item \textbf{The twist.} In the minimal holomorphic twist, a necessary form of the class equation becomes $32$ exact linear conditions on a finite two-loop computation, under transfer premises that were then open. \conditional{}
+\end{itemize}
+The paper decided nothing about cancellation: no anomaly value was computed.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{The twisted test}
+\label{sec:TwistedTest}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The S3 note \cite{I8S3} (30 November) carried out the twisted computation on a finite fixture. In the semi-topological twist it computed the two-loop term exactly over $\mathbb{Q}$ on the 262 released tests, given a stated trust base, and found that all $31$ proportionality conditions hold, with the single coefficient $9/512$. \proved{} The coefficient was fixed after the first of four exact runs, one per prime; a target of $72$ had been registered before any result was revised, and the other three runs matched predictions made in advance. The read and the relative signs of the five graph shapes (one assignment of sixteen) were also fixed after the first run; the $\beta^3$ article does not rely on that readout. Under its premises this is a necessary condition for cancellation, not a proof of it, and its physical reading used an external normalization. \conditional{} The note stated two questions explicitly: whether the twist loses part of the ordinary obstruction, and whether the finite test misses a relevant direction. The $\beta^3$ article answers both.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Third order, quantum mechanically}
+\label{sec:Beta3}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Revision~13 of the $\beta^3$ article \cite{I8Beta3} turns the necessary condition into a decision. Work in the ordinary integrated local BV complex $\mathcal{I}$ about the flat zero-flux background, over characteristic zero, at the density of the third-order equation. The following results are \conditional{} under the hypotheses of \cref{sec:Beta3Hypotheses}.
+\begin{enumerate}
+\item \textbf{The group} \cite[Thm.~2.5]{I8Beta3}: $\dim H^g(\mathcal{I}_{20})$ is $0$ for $g < 0$, $4$ for $g = 0$, $1$ for $g = 1$ and $0$ for $g = 2$. The obstruction group is a line, so one number decides.
+\item \textbf{The classical obstruction} \cite[Thm.~2.6]{I8Beta3}: for every full lower pair, the class of $\{A,B\}$ has the shifted reading $x^3/32$, where $x$ is the normalized first coupling. A primitive exists through BV arity seven; if $x \neq 0$, none exists through arity eight (\cref{sec:OrderThree}). This uses M, with G2--G4 and the classical part of G5 for the survival of $[O]$.
+\item \textbf{Detection} \cite[Thm.~2.7]{I8Beta3}: after the pure-ghost shift that defines the semi-topological twist, the reading is injective on $H^1(\mathcal{I}_{20})$. Its vanishing is necessary and sufficient for a local solution at all BV arities. The four ghost-zero directions become exact under the shift; the test concerns ghost number one only. Like item 2, this uses G2--G4 and the classical part of G5 for the survival of $[O]$.
+\item \textbf{The graph identity} \cite[Thm.~2.8]{I8Beta3}: in the positive joint cohomology of the unextended $E(5|10)$, and in its image in unrestricted integrated cohomology, $[\Theta_0] = -\tfrac{9}{512}[O]$. The proof uses an exact integer detector row that vanishes on all boundaries and a new exact evaluation of the graph at one simplex corner, and no archived graph worker sums. Together, items 3 and 4 remove the two limitations of the S3 test. The sign relative to the S3 coefficient $9/512$ is explained by $P = -r(O)$ \cite[Rem.~5.19]{I8Beta3}.
+\item \textbf{The criterion} \cite[Thm.~2.9]{I8Beta3}: for the specified analytic two-loop product, \eqref{eq:OrderSix} is soluble if and only if \eqref{eq:Beta3Criterion} holds. For $x \neq 0$, independently of $h$, $[\Gamma_0] = [\{A,B\}]/(2^{31}\cdot 27\,\pi^{10} x^3)$; at $x = 0$, solvability requires $h = 0$.
+\item \textbf{The physical value} \cite[Cor.~2.10]{I8Beta3}: with $h = -2i\kappa^2\hbar$ the criterion reads $2^{29}\cdot 27\,\pi^{10}\alpha^3 = \kappa^4\hbar^2$, equivalently $k^2\beta^3 = -1$ at Chern--Simons level $k$, so $\beta = -1$ at level one. Either of two local anomaly-inflow hypotheses implies that the physical scale satisfies it; flux-period integrality alone does not.
+\item \textbf{Change of prescription} \cite[Prop.~2.11]{I8Beta3}: under the product-comparison hypothesis P$'$, after compensation, the effective density-twenty reading is unchanged. Full sufficiency holds for the transported lower history; for independently prescribed inhomogeneous histories, compensation is assumed and full sufficiency is not asserted.
+\item \textbf{The solutions} \cite[\S 2]{I8Beta3}: when the criterion holds, the third-order solutions at fixed lower orders form an affine family of complex dimension four modulo local BV canonical changes (\cref{thm:Choices}~(ii)).
+\end{enumerate}
+\paragraph{The positive group before graph evaluation.}
+In the twist, let $C_+$ denote the positive joint complex of the unextended $E(5|10)$ at weight 25. The finite distribution complex $U$ at input grade 15 maps to $C_+$ by the connecting map $c$. Its image $D'$ consists, in the relevant arities, of the strict cochains obtained by applying all ten charges to positive seeds. Theorem~F.1 of \cite{I8Beta3} gives
+\[
+  H^{10}(U,d_1) \ \xrightarrow{\ \sim\ }\ H^{10}(D',\delta)
+  \ \xrightarrow{\ \sim\ }\ H^{10}(C_+)_{25},
+  \qquad 1055-355-699=1 .
+\]
+The three numbers are the dimension of $U_{10}$ and the ranks into and out of it. The fixed-slot calculation and the acyclicity of the total projective complex give vanishing of the cohomology of $\ker c$ in degrees ten and eleven and of $\operatorname{coker}c$ in degrees nine and ten. The two exact sequences through $D'$ therefore give isomorphisms in degree ten. The three groups in degree nine vanish.
+
+Every positive class in degree ten thus has a strict representative. If two strict representatives differ by a positive boundary, their difference already has a strict primitive. Nevertheless a functional defined on all positive cochains still has two extra boundary directions to kill. The strict boundaries have dimension 353 and the full positive boundaries have dimension 355. These dimensions follow before testing the chosen words.
+
+\paragraph{Which class is measured?}
+The marked defect maps onto the entire 1383-dimensional adjoint target, with an eleven-dimensional kernel. This uses the geometric multiplicity and an evaluated minor. At input grade five a separate argument proves that the binary differential between the seven- and eight-slot joint spaces of weight 15 is an isomorphism of lines. Hence the lower equation determines the seven-current $c_7$ uniquely \cite[Props.~F.2--F.3]{I8Beta3}. The detector proves $[O]\ne0$ for $O=[c_5,c_7]$ in the positive complex. The separate injection into unrestricted integrated cohomology gives $i[O]\ne0$ there. Over the rational form $[O]$ spans a rational line, which is complexified in the geometric and ordinary comparisons. Surjectivity onto unrestricted cohomology is unnecessary.
+
+\paragraph{Extent of independent verification.}
+A second charge implementation matched all $132{,}300$ modular entries and 24 exact cubic entries on the prescribed data. For the marked panel the six-column test agreed at all 8298 stored positions. Two samples checked $71+283-16=338$ distinct detector contributions out of $36{,}687$. A further test covered 460 of 512 marked entries by a comparison or a proof of vanishing. These are selected tests, with no statistical interpretation. The graph identity uses the complete certificates \cite[Apps.~E and F]{I8Beta3}. The evidence index separates these claims under \texttt{T2-B3-*}.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Assumptions behind the third-order quantum result}
+\label{sec:Beta3Hypotheses}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In plain terms, the third-order quantum result assumes four groups of hypotheses \cite[\S 2.6]{I8Beta3}:
+\begin{enumerate}
+\item[M] \emph{The mathematical model}: the local integrated BV complex about the flat zero-flux background in its stated category; the classical component theory and its free resolution, with the inputs of the arity argument; comparisons of the complex with several finite models, one complete route of which suffices for the bound $\dim H^1(\mathcal{I}_{20}) \leq 1$; the lower pair and a reference pair; and the identifications of the translated theory.
+\item[G] \emph{The graph inputs.} The comparison theorem gives the positive line, its injection and the boundary counts. The marked construction uses the defect calculation. G4 identifies the measured cochains and their specialization, G5 gives the two cocycles and their traces, and G6 gives the corner homotopy. The detector and the graph calculation still require the finite certificates of \cite[\S 5 and App.~F]{I8Beta3}.
+\item[P] \emph{The analytic prescription}: the analytic two-loop product and the coupled order (P1); the heat comparison (P2), only outlined; locality and closedness of the two-loop term (P3), proved except for the passage to reduced variables; and the heat evaluation of the marked two-loop core (P4), assumed, with its constants checked by exact arithmetic but not its analytic limits. Proposition~2.11 of the article alone also uses the product-comparison hypothesis P$'$.
+\item[N] \emph{The physical normalization}: sign and orientation conventions (N1), the identification of the physical first-order coupling (N2) and the Lorentzian real form (N3); and, needed only to assert that the physical scale satisfies the criterion, anomaly inflow from the local characteristic term into either of the two specified local inflow models of \cite[Hyp.~6.20]{I8Beta3}, with no further independent contributions (N4): a magnetic six-dimensional defect with the stated rotation symmetry, carrying a free $(2,0)$ tensor multiplet or a coincident stack; or a chiral ten-dimensional wall with the stated adjoint fermions, half the minimal chiral supergravity anomaly and unit inflow multiplicity.
+\end{enumerate}
+Like the classical result, the quantum result is local and perturbative, about flat space. It does not construct a physical quantum field theory, a physical measure or unitarity, and it says nothing beyond third order \cite[\S 1.4]{I8Beta3}.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{The second eight-derivative superinvariant}
+\label{sec:SecondSuperinvariant}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Sou\`eres and Tsimpis \cite{SoueresTsimpis2017} argued that classically there is a second, independent eight-derivative superinvariant, their (4.15), which they excluded from the quantum theory because it lacks the Chern--Simons terms. The note \cite{I8SecondSuperinvariant} (3 December) shows that the body density of the literal expression (4.15) is a local divergence modulo the classical equations, so that every proper ordinary local BV lift of it has zero class: the candidate is trivial already classically, removed by a local field redefinition and a total derivative. \audited{} An independent four-graviton test gives the same answer, given the earlier classification of eight-derivative deformations. \conditional{} The note also gives the exact relation between the two candidates: (4.8) equals twice (4.15), up to a total derivative and a term proportional to the first-order seven-form Bianchi identity. Separately, a natural closed completion of the lowest components of (4.15) represents half the known anomaly class on classical superspace. \audited{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Open problems}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{enumerate}
+\item \textbf{Human review}, above all of the third-order quantum result and its hypotheses, and of the classical order-three obstruction.
+\item \textbf{The analytic inputs} of the quantum result: complete proofs of the heat comparison P2 and the heat evaluation P4, of the passage to reduced variables in P3, of the statement that a physically specified quantum theory has the product P1, and of the construction of the local Ward operation (regulator estimates and injectivity, \cite[Lemma~6.2]{I8Beta3}), which identifies the solved equation with the renormalized quantum master equation; N3 is supported but not proved.
+\item \textbf{Independent verification of the graph calculation.} The charge measurements in G4 have been reproduced. A full second reconstruction of the marked panel and the integer detector remains outstanding. The proof and the independent checks of selected entries are distinguished in \cite[\S F.3]{I8Beta3}.
+\item \textbf{A conceptual explanation} of why the third order fails classically, and of why the two-loop anomaly cancels the failure exactly at the anomaly-inflow value. For the first, the Moyal-type structure $(6p_1)^i/(2i+1)!$ of the rank-five sector, whose second coefficient is the $\tfrac{3}{10}$ of order two, is a hint; concretely, an invariant (graph-level or representation-theoretic) construction of the off-plane functional described in \cref{sec:NatureOutlook}, which so far exists only as an exact finite certificate.
+\item \textbf{Higher orders.} Counting, gradings and BV consistency alone cannot exclude that quantum effects carry the theory further; order four adds a further necessary condition, which the consistency identities alone do not derive from order three; whether it follows from the order-three equation in 11D supergravity is open \cite{I8TwoLoop}. All-order existence is open.
+\item \textbf{A physical theory.} Whether the local perturbative solution extends to a physical quantum theory, with its measure, unitarity and global flux-quantization structure, and whether the four ghost-zero directions of the third-order solution correspond to independently measurable couplings.
+\item \textbf{Histories with inhomogeneous contacts.} The existence of the compensating coefficient $\Xi_5$ at $z^5$ for an independently fixed lower history with contacts inhomogeneous in density \cite[App.~D]{I8Beta3}.
+\item \textbf{A stronger positive control} for the classical pipeline: an independently constructed classical deformation known to exist through order three, on which the same ten-particle pipeline must give zero.
+\item \textbf{Order-two refinements}: explicit constitutive coefficients, and arbitrary constitutive laws beyond the variational sector.
+\end{enumerate}
+
+
+
+\newpage
+
+%%%%%%%%%%%%%%%%%%%%
+\printbibliography
+%%%%%%%%%%%%%%%%%%%%
+
+
+\end{document}

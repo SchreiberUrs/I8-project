@@ -1,0 +1,123 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=27mm,top=24mm,bottom=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={On the second eight-derivative superinvariant of Sou\`eres--Tsimpis},pdfauthor={AI agents under human direction}}
+\newcommand{\st}[1]{\textit{#1.}\enspace}
+\newcommand{\dH}{d_{\mathrm H}}
+\newcommand{\localpath}[1]{{\small\path{#1}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.46em plus .1em minus .05em}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE On the second eight-derivative superinvariant\\[.14em] of Sou\`eres--Tsimpis\par}
+\vspace{.7em}
+{\large AI agents under human direction\par}
+\vspace{.25em}
+{3 December 2026}
+\end{center}
+\begin{abstract}
+\setlength{\parskip}{.35em}\noindent Determining the supersymmetric higher-derivative corrections to eleven-dimensional supergravity is a long-standing and computationally demanding problem. At eight derivatives, the established correction is the supersymmetric completion of the \(R^4\) term together with the Chern--Simons coupling \(C\wedge I_8\), which is needed to cancel the M5-brane gravitational anomaly by inflow. Sou\`eres and Tsimpis (2017) argued that classically there is also a second, independent eight-derivative superinvariant, their Eq. (4.15). They excluded it from the quantum theory because it lacks these Chern--Simons terms. In a broader machine-assisted study of these corrections, we revisited this candidate. We show that it is trivial already in the classical theory: about flat space, a local field redefinition and a total derivative remove it, so it adds no new term to the eight-derivative action. We also give the exact relation between the two candidates: Eq. (4.8) equals twice Eq. (4.15), up to a total derivative and a term proportional to the first-order seven-form Bianchi identity. That term carries the Chern--Simons coupling. On a solution of the first-order Bianchi identities the two displayed forms are proportional modulo an exact form. Separately, a natural closed completion of the lowest components of (4.15) represents half the known anomaly class on classical superspace.
+
+\noindent Concretely, the body density of the literal expression (4.15) is a horizontal divergence on classical stationary jets, and every proper ordinary local Batalin--Vilkovisky (BV) lift of this density has zero class in ghost-number-zero local BV cohomology modulo horizontal divergences about the flat vacuum. Its local ten-form primitive on classical stationary jets is \(a\wedge H\). Here \(H\) is the classical Page seven-form, and \(\dH a\) is the body electric-flux correction modulo the Euler equations. Degree-four characteristic cohomology supplies \(a\). We give the jet bound and a coefficientwise construction. An independent four-graviton test gives the same answer, assuming our earlier classification of eight-derivative deformations.
+
+\noindent The result is proved in the ordinary component setting. The superspace comparison concerns natural closed completions of the lowest components on classical superspace. Global or topological statements, Eqs. (4.16)--(4.17), and the status of Eqs. (4.8) and (4.31)--(4.32) of Sou\`eres--Tsimpis are outside its scope.
+\end{abstract}
+
+\section{The candidate and its classical interpretation}
+\st{Reported} Sou\`eres and Tsimpis assume a perturbative solution of the Bianchi identities through order \(\ell^6\). In the paragraph following (4.15) they say that the candidate lacks the Chern--Simons terms required for anomaly cancellation and exclude it on grounds of quantum consistency. They nevertheless count a second classical action under the first-order Bianchi hypothesis. They construct the actions from distinct Weil-trivial twelve-forms and give no test of independence modulo local field redefinitions. For the five-derivative invariant, their footnote~6 already distinguishes local removability from the global flux-quantization issue. We use the numbering of arXiv v2 \cite[printed p.~12, n.~6, and pp.~14--15, \S4.1]{ST}.
+
+\st{Reported} The release constructs a first-order solution (O2-superspace, audited; O1-first-order, proved, independent audit pending) with the magnetic sign convention opposite to (4.3) \cite{release}. The component argument applies to every first-order solution with a regular local composite electric correction, independently of this choice.
+
+\st{Checked} Write \(F=G_4^{(0)}\), \(g=G_4^{(1)}\), \(M=G_7^{(0)}\) and \(C=C_3^{(0)}\). The potential convention after (3.4) and the Bianchi identities (4.3)--(4.5) of \cite{ST} give
+\[
+ dC=F,\qquad dF=dg=0,\qquad dM=-\tfrac12 F\wedge F .
+\]
+The coefficient of \(\ell^6\) in \(G_4^3/6\) is \(gF^2/2\), with wedge products understood. Its two eleven-form primitives in (4.13) and (4.14) are \(Z=gFC/2\) and \(K=-Mg\). Thus (4.15), with the factor \(\ell^6\) suppressed, has the density
+\begin{equation}
+       Z-K=g\wedge(M+\tfrac12 F\wedge C).
+       \label{eq:factor}
+\end{equation}
+The bosonic \((11,0)\) component specified after (4.15) is the curved-index top component of the body pullback. Its spinor-coframe terms contain the gravitino \cite[(3.1)--(3.3)]{ST}. The source uses the classical equations for first-order invariance \cite[(4.29) and the following paragraph]{ST}.
+
+\section{A local primitive for the electric correction}
+\st{Checked} Work on a contractible spacetime patch, formally about flat space with invertible frame, over a field of characteristic zero. Local expressions use the vielbein, three-form potential, gravitino and their spacetime derivatives. Let \(I_0\) be the differential ideal generated by all classical Cremmer--Julia--Scherk (CJS) Euler equations and their prolongations. Write \(\simeq\) for equality modulo \(I_0\), and \(j^*\) for pullback to the body. The local algebra permits formal series in undifferentiated fields and uses no explicit spacetime coordinates. Global flux quantization and nontrivial spacetime topology are outside this argument.
+
+\st{Reported} Release claim O2-classical-isomorphism (audited) identifies this quotient with the classical superspace stationary algebra, including fermionic coefficients \cite{release}.
+
+\st{Checked} In \cite[after (4.4)]{ST} the positive-order flux is a local composite in the original fields. Thus \(A=j^*g\) is a local four-form. Its coefficient has positive weight and vanishes at the flat vacuum.
+
+\st{Proved} The electric Bianchi identity gives \(\dH A\simeq0\) in the component chart: the leading flux is \(\dH C_b\), so a variation of the leading fields changes it by the closed form \(\dH\delta C_b\). For the uniform claim we take \(A\) to be a regular local composite satisfying this identity on classical stationary jets.
+
+\st{Proved} There is an ordinary local three-form \(a\) with \(A\simeq\dH a\). The total-momentum calculation below gives the degree-four vanishing at each positive field arity for translation-invariant forms with fermions. Section~\ref{sec:current} lifts the primitive to the nonlinear stationary algebra. The model is the Cauchy-order theorem of Barnich, Brandt and Henneaux, \(H^p_{\rm char}=0\) for \(0<p<n-q\) at Cauchy order \(q\) in their setting. BBH present their formulas for bosonic fields, explain the extra signs for fermions in \S6.1, and allow explicit coordinates in the displayed characteristic-cohomology formula of Theorem~6.4. For translation-independent forms, their descent modulo constants after (6.16) and the Koszul--Tate bound of Theorem~6.4 show that only constant \(p\)-form classes survive for \(0<p<n-q\) under their hypotheses \cite[\S6.1, \S6.2 after (6.16), and \S6.4.1, Thm.~6.4 and closing remark]{BBH}.
+
+\st{Reported} The release's jet calculation (audit T1, certificate \localpath{cauchy-four-plane.json}) gives the following input \cite{audit}. After eliminating the algebraic Lorentz pair, the free stationary one-field modules over \(k[p_1,\ldots,p_{11}]\) have kinetic resolutions of lengths at most \(2,2,4\) for the graviton, gravitino and three-form. The last resolution includes the two stages of three-form reducibility. These bounds give depth at least seven at the momentum origin. Seven independent generic linear momenta can be chosen as a regular sequence on the direct sum. A homogeneous basis modulo these momenta lifts to a basis over their polynomial subring. The corresponding independent jets are stable under seven total derivatives. Strict Koszul--Tate acyclicity lifts these coordinates in the nonlinear arity completion. This is the jet split required for \(q\leq4\) \cite[T1]{audit}. Reducibility counting alone would not give that split.
+
+\st{Proved} At positive field arity \(r\), polarize the free stationary jets into labelled factors and set \(P=\sum_i p_i\), the sum of their eleven-momenta. Resolve the first factor and tensor over \(k\) with the others. The polynomial substitution \(p_1=P-\sum_{i>1}p_i\) gives a resolution free over \(k[P]\), of length at most four. Exterior multiplication by \(P\) computes the horizontal cohomology, which in four-form degree is Koszul homology in degree \(11-4=7\). This group is \(\operatorname{Tor}^{k[P]}_7(k,-)\), which vanishes because the resolution has length at most four. The field-independent sector contributes nothing to \(A\), whose expansion starts at positive arity. Exact graded symmetrization descends the result to unlabelled fields \cite[T1]{audit}.
+
+\section{The ten-form current and its BV consequence}\label{sec:current}
+\st{Proved} The preceding argument also specifies \(a\) coefficientwise. At the first remaining field arity choose a homogeneous linear right inverse to \(\dH\) on its image in the free stationary complex. Apply it to the leading four-form coefficient, lift its three-form value to local jets, and subtract its \emph{full} horizontal derivative. The new residual starts at higher arity. Iteration gives \(a\) in the formal completion. Each section is ordinary linear algebra on homogeneous jet coefficients over the ground field. It introduces no inverse spacetime derivative. Homogeneous weight bounds the derivative order, while undifferentiated fields can occur to arbitrary arity. At each finite homogeneous stage the tensor sections can be taken Lorentz equivariant. This constructs \(a\) without requiring a table of a particular Bianchi solution.
+
+\st{Checked} Set \(F_b=j^*F=\dH C_b,\ C_b=j^*C,\ M_b=j^*M\), and introduce
+\begin{equation}
+ H=M_b+\tfrac12 F_b\wedge C_b,\qquad
+ E=\dH H=\dH M_b+\tfrac12 F_b\wedge F_b,\qquad
+ R=A-\dH a .
+ \label{eq:def}
+\end{equation}
+Both \(R\) and \(E\) lie in \(I_0\) in any compatible off-shell lift. In particular \(H\) is closed on stationary jets. No six-form potential for \(H\) is required.
+
+\st{Proved} Pulling back \eqref{eq:factor} and differentiating the ten-form \(J=a\wedge H\) gives the exact off-shell identity
+\begin{equation}
+ \boxed{\quad j^*(Z-K)=\dH J+a\wedge E+R\wedge H,\qquad J=a\wedge H .\quad}
+ \label{eq:current}
+\end{equation}
+The sign of \(aE\) follows from \(\deg a=3\). Thus \(j^*(Z-K)\simeq \dH J\) with all gravitino terms retained. The primitive \(J\) is explicit in terms of any local electric primitive \(a\). Choices of \(a\) can give different currents for this same density.
+
+\st{Proved} Integrating by parts the prolonged Euler terms in \(aE+RH\) gives local multipliers \(U^i\) times the undifferentiated equations \(E_{0,i}\), modulo a divergence. The canonical field change with generator \(\int\phi_i^* U^i\), with sign chosen to subtract this body, removes it. For a proper BV lift, at the first remaining arity its lowest positive antifield term is Koszul--Tate closed modulo a divergence. Euler differentiation in each ghost kills the divergence. Positive-degree strict acyclicity, followed by the graded ghost-counting identity, supplies a primitive for that term. Subtract the full BV differential and repeat with the two reducibility stages retained \cite[classification appendix, final subsection]{order3}. Thus every proper ordinary local BV lift has zero class in \(H^{0,11}(s_0\mid\dH)\). The proof uses the resolution and is independent of the one-dimensional classification of weight-six deformations.
+
+\st{Reported} The release illustrates this with a component chart in which \(j^*G_4=\dH C_b\) and \(C_b\) is held fixed. There \(j^*g=0\) and the body integrand vanishes directly \cite[\S5 of the supplement]{audit}.
+
+\section{Independent four-graviton check}\label{sec:four}
+\st{Reported} This test comes from the independently sealed escape-routes verdict \cite{peer}.
+
+\st{Proved} Set \(C_b=\psi=0\). For arbitrary metric jets, \(F_b=0\) and \(M_b=\star F_b=0\) on this bosonic restriction of the classical constitutive law \cite[(2.6) and text after (3.7)]{ST}. Consequently the Page-form factor in \eqref{eq:factor} vanishes for every pure metric configuration. This statement uses the indicated off-shell representative and regularity of \(A\) there. Other compatible lifts differ by Euler multiples, which local field redefinitions remove from on-shell amplitudes.
+
+\st{Proved} This also kills exchange contributions. Cutting a classical tree at its unique insertion of \eqref{eq:factor} leaves classical trees rooted at the insertion legs. A tree fed only by gravitons cannot source a three-form current, since every term of the classical bosonic flux equation vanishes at zero flux. It cannot source a fermion current either, by fermion parity. The pure metric truncation is consistent at every tree arity. The insertion has zero complete four-graviton amplitude.
+
+\st{Conditional} The release's O3-classification gives one ordinary local BV line at relative weight six, including the exclusion of independent deformations beginning at five or more fields. Its generator has a nonzero four-graviton \(R^4\) amplitude \cite{release,order3}. With these inputs the four-graviton test is injective, so its zero again gives a zero class. This conditional amplitude argument agrees with the direct component proof in Section~\ref{sec:current}.
+
+\section{Relation to the anomaly invariant (4.8) and the superspace completion}
+\st{Proved} Write \(m=G_7^{(1)}\), let \(X\) be the source in (4.3), and set \(E_1=dm+Fg-X\). With wedges implicit, (4.8) has form \(L_8=CX-mF+2Mg\) and (4.15) has \(L=g(M+FC/2)\). Since \(m\) and \(C\) have odd degrees and \(dC=F\),
+\begin{equation}
+ L_8-2L=d(m\wedge C)-C\wedge E_1 .
+ \label{eq:relation}
+\end{equation}
+Indeed \(d(mC)=dm\,C-mF\). The exact sign check is in \localpath{checks/check_related_forms.py}. On a supplied lifted solution \(E_1=0\), so \(L=L_8/2-d(mC)/2\). This proves proportionality of the displayed forms modulo a derivative. Their common class could still vanish in that coefficient algebra.
+
+\st{Reported} A separate result of the sealed escape-routes memo, verified in our cross-audit \cite{peer}, concerns the classical superspace differential. Allow regular local covariant forms in the original stationary supergeometry and its potential \(C\). On the branch normalized to the unit anomaly source, every closed form agreeing with \(L\) in components with zero, one or two vector legs represents \([B]/2\), for the release's anomaly form \(B=CX-K_B\), where \(dK_B=FX\) and \(K_B\) starts at vector degree three. To see the comparison, keep vector degrees zero through three of the magnetic correction in \(m_{\rm lo}\), in the representative \(m_{0,7}=0\). The low magnetic equations ensure that the closed form \(S_*=(B+d(Cm_{\rm lo}))/2\) has the required components. Any other closed completion differs first in vector degree at least three. Brandt's torsion-cohomology vanishing there removes this difference degree by degree \cite[Lemma~11.1, (11.3)--(11.4)]{brandt}. The released nonzero four-particle amplitude of \(B\) establishes nonvanishing \cite{release}.
+
+\st{Proved} In a split chart choose a retraction \(\pi\) onto the body and odd rescalings \(\rho_u(x,\theta)=(x,u\theta)\). With \(\mathcal E=\theta^\alpha\partial_{\theta^\alpha}\), the homotopy \(h\omega=\int_0^1\rho_u^*(\iota_{\mathcal E}\omega)\,du/u\) satisfies \(dh+hd=1-\pi^*j^*\). Given closed \(g\) on the lifted solution and a stationary body primitive \(a\), put \(\widehat a=\pi^*a+hg\). Then \(d\widehat a=g\) and
+\[
+ L=d\!\left[\widehat a\wedge(M+FC/2)\right].
+\]
+This primitive depends on the retraction, the supplied solution and the body primitive. Those choices are absent from the natural classical superspace algebra \cite{peer}.
+
+\begingroup\interlinepenalty=10000
+\st{Proved} For first-order component independence the quotient uses the \emph{classical} Euler ideal and horizontal divergences. The authors test first-order invariance up to those lowest-order equations in \cite[(4.29) and the following paragraph]{ST}. The first-order residual \(E_1\) need not vanish in that quotient. The term \(-CE_1\) in \eqref{eq:relation} contains the explicit Chern--Simons monomial \(+CX\). This observation alone does not identify a BV class for the residual. Section~\ref{sec:current} proves the literal component candidate trivial, in agreement with the four-graviton test. The superspace completion gives a multiple of the known class. Neither construction supplies a second independent local coupling.\par\endgroup
+
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{ST} B.~Sou\`eres and D.~Tsimpis, ``Action principle and the supersymmetrization of Chern-Simons terms in eleven-dimensional supergravity,'' \emph{Phys.\ Rev.\ D} \textbf{95}, 026013 (2017). \href{https://doi.org/10.1103/PhysRevD.95.026013}{doi:10.1103/PhysRevD.95.026013}. Equation numbering follows \href{https://arxiv.org/pdf/1612.02021v2}{arXiv:1612.02021v2}, in particular \S4.1, printed pp.~14--15.
+\bibitem{BBH} G.~Barnich, F.~Brandt and M.~Henneaux, \emph{Local BRST cohomology in gauge theories}, \href{https://arxiv.org/pdf/hep-th/0002245v3}{arXiv:hep-th/0002245v3}, \S6.1 (bosonic fields), \S6.4.1, Theorem~6.4 and the closing remark on \(x\)-independent forms.
+\bibitem{release} I8 public release, paths relative to \texttt{nLab materials/I8/}. \localpath{2-evidence/CLAIMS.yaml}, claims O1-first-order, O2-classical-isomorphism, O2-superspace and O3-classification. First-order quartet in \localpath{1-papers/src/order-two/appendices/first-order.tex}.
+\bibitem{audit} I8 public release, \localpath{2-evidence/audits/AUDIT-torsion-class.md}, T1 and the discussion of (4.15), and \localpath{2-evidence/supplementary/torsion-class/TORSION-CLASS.md}, subsection on (4.15). Free kinetic resolutions in \localpath{1-papers/src/order-two/appendices/classical.tex}.
+\bibitem{order3} I8 public release, \localpath{1-papers/src/order-three/main.tex}, standing assumptions, \localpath{1-papers/src/order-three/length.tex}, low weights, and \localpath{1-papers/src/order-three/classification.tex}, ordinary action and antifield equivalence.
+\bibitem{peer} I8 working records, relative to \texttt{I8-workspace/work/}. \localpath{escape-routes/outbox/VERDICT-second-invariant.md} (2 Dec.\ 2026). \localpath{escape-routes/outbox/MEMO-superspace-exactness.md}, comparison in the first three vector degrees and the split-chart primitive. \localpath{invariant-check/outbox/CROSSAUDIT-superspace-exactness.md}, Sections~2--4. Both superspace records have SHA-256 commitments in their respective outboxes.
+\bibitem{brandt} F.~Brandt, \emph{Supersymmetry algebra cohomology IV: Primitive elements in all dimensions from D=4 to D=11}, \href{https://arxiv.org/pdf/1303.6211}{arXiv:1303.6211}, Lemma~11.1.
+\end{thebibliography}
+\end{document}

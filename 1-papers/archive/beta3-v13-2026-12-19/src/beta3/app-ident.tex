@@ -1,0 +1,142 @@
+\section{Identification of the evaluated cochains}\label{app:ident}
+
+This appendix proves Lemma~\ref{le:ident}, which identifies the archived readings with values of the boundaries \(\delta\Pi Z_g\), and records two provenance checks: a digest of the evaluated inputs and a common evaluation of all 353 words.
+
+\paragraph{The evaluators.}
+Five programs evaluate the positive words. The \emph{detector evaluator} computes \(v_g\) in Computation~\ref{cm:vanish}. The four \emph{historical evaluators} produced the archived readings used in Proposition~\ref{pr:strict}:
+\begin{itemize}\itemsep1pt
+\item the first-test evaluator, for raw words;
+\item the projected second-test evaluator, for raw words;
+\item the dyad second-test evaluator;
+\item the exact cubic evaluator.
+\end{itemize}
+Each evaluator applies the ten charges to the (merged) test, which is the dual of \(\Pi\) acting on the seed. The four \emph{grouping} evaluators (first-test, second-test raw, dyad and detector) then pair the charged test array with the seed, expanded into monomials in a local letter basis on the waves grouped by momentum colour. The cubic evaluator does not group: it assigns subsets of the ten charges to labelled triples of legs. \ev{historical: R13 fast/fast.cpp with base.hpp, fock.hpp; R15 dual/run.cpp; R14 dyad/run.cpp with R12 primitive and current headers; R16 upper/check.cpp. Detector: R222 structure/direct222.cpp, direct222.py}
+
+
+\begin{proof}[Proof of Lemma~\ref{le:ident}]
+\emph{(a) Decoding of the records.} At the identity assignment of roles to slots the evaluators attach factors to roles \(0,\dots,8\) and tags \(t_0,t_1,\dots\) as follows.
+\begin{itemize}\itemsep1pt
+\item \emph{Raw words} of length \(15-d\), with \(v=6-2d\): \(R_i(t_i)\) for \(i<v\); \(M_{v+2j,v+2j+1}(t_{v+j})\) for \(j<d\); \(S_{6+j}(t_{v+d+3j},t_{v+d+3j+1},t_{v+d+3j+2})\) for \(j<3\).
+\item \emph{Dyads} with type \(h\): \(\Omega(t_0,\dots,t_4)\,\Omega(t_5,\dots,t_9)\); \(U_{2h+1,2h+2,0}\); \(M_{2j+1,2j+2}(t_{10+j})\) for \(j<h\); \(R_{2h+3+j}(t_{10+h+j})\) for \(j<6-2h\).
+\item \emph{Cubic words}: \(\Omega(t_0,\dots,t_4)\,\Omega(t_5,\dots,t_9)\,\Omega(t_{10},\dots,t_{14})\) and \(U_{3+2j,4+2j,j}\) for \(j<3\).
+\end{itemize}
+The index arithmetic of each historical evaluator was transcribed and compared with that of the detector evaluator for all 353 records. The two give identical factor lists and identical sets of odd roles.
+
+\emph{The dyad type field.} An archived dyad record is \((h;t_0,\dots,t_{15-h})\). The detector evaluator drops \(h\) and recomputes it as \(16-\text{length}\). All 285 archived dyad records satisfy \(\text{length}=16-h\), so nothing is lost.
+\st{computed: exhaustive comparison of the transcribed index maps} \ev{transcription check made for this article, Appendix~\ref{app:evidence}; record format as in R236 structure/ARTICLE (input identification)}
+
+\emph{(b) Order inside \(F(X,Y)\).} For cubic words both evaluators contract the form of role \(j\) with the vectors of roles \((3+2j,4+2j)\) in this order. For dyads both contract the form of role \(0\) with roles \((2h+1,2h+2)\). The dyad evaluator stores this pair sorted by colour. That is legitimate: exchanging the two vector roles changes the sign of \(F(X,Y)\) and the inversion sign of (c) together.
+
+\emph{(c) Odd slots.} The four evaluators that group equal momenta (first-test, second-test raw, dyad and detector) each multiply a term by the inversion sign of the vector roles in slot order. Within a repeated colour they store the two letters as a sorted pair \((\min,\max)\), with sign \(-1\) when the first letter exceeds the second and both are odd. This convention is literally the same in these four codes. The cubic evaluator does not group: it sums all \(9!\) labelled assignments directly in ambient coordinates, with the coproduct signs of (g).
+
+\emph{(d) Repeated colours and the labelled sum.} Let two input waves \(w,w'\) share a colour, and let a term of the seed assign the roles \(\rho<\rho'\) to that colour. Among the \(9!\) labelled assignments, the two that differ by exchanging \(w\) and \(w'\) contribute
+\[
+\textstyle\sum_{x,y}m_\rho(x)\,m_{\rho'}(y)\,\big(w_xw'_y\pm w_yw'_x\big)
+\]
+in a letter basis, with the graded sign. The four grouping evaluators store this symmetrized input on sorted pairs. For equal even letters it equals \(2w_xw'_x\); this factor 2 is applied once, at the input pairing. For equal odd letters it vanishes. They then sum the seed over distinct arrangements of roles over the colour multiset, looking the monomial up at the sorted pair with the sign of (c). Hence grouping equal momenta reproduces the unaveraged labelled sum exactly, with no division by a factorial:
+\[
+ \sum_{\sigma\in S_9}\pm Z(w_{\sigma(1)},\dots,w_{\sigma(9)})=\sum_{\text{arrangements}}\big\langle\text{seed monomial},\ \text{symmetrized input}\big\rangle .
+\]
+In the second-test raw evaluator a test carries a single vacuum, so the factor 2 never occurs there (the code asserts this).
+
+\emph{(e) Order of the ten charges.} On conserved tuples the ten total charges anticommute. Any two orders therefore differ by a global sign. All evaluators use descending lexicographic order. The first-test and dyad evaluators first apply the four charges \(e_i\wedge e_4\) analytically, turning four horizontal vectors into vacua with their horizontal determinant. This reordering has four inversions, so sign \(+\). The resulting signs are constants of the block.
+
+\emph{(f) Frames.} The detector and cubic evaluators use integral frames of determinant one, or ambient coordinates. The three other historical evaluators work in Cramer coordinates relative to a basis \(M\) of covectors: four child colours together with \(e_4\) for the first-test and dyad evaluators, five child colours for the second-test raw evaluator. Put \(d_M=\det M\). In these coordinates three things happen.
+\begin{itemize}\itemsep1pt
+\item Every five-determinant, and hence the coordinate \(\star\), is divided by \(d_M\).
+\item The coordinate charges are those of the basis \(M_a\wedge M_b\). Since the ten charges anticommute, their product is alternating multilinear in the ten two-forms, so it equals \(\det(\Lambda^2M)=d_M^4\) times the standard product.
+\item Pairings \(X(k)\) and contractions \(F(X,Y)\) are unchanged.
+\end{itemize}
+A nonzero term with \(v_t\) vectors in the merged test and \(v_s\) vector slots in the seed contains \(n_{fv}=(10-v_t+v_s)/2\) potential-to-vector steps, each of which uses \(\star\) once. The seed contributes \(n_{\det}\) volumes. So the coordinate result is \(d_M^{4-n_{fv}-n_{\det}}\) times the invariant one, and each evaluator multiplies it by \(d_M^{s}\):
+\begin{center}\small
+\begin{tabular}{lccccc}
+\toprule
+evaluator & \(v_t\) & \(n_{fv}\) & \(n_{\det}\) & \(s\) & \(4-n_{fv}-n_{\det}+s\)\\ \midrule
+first test, raw (\(d\) pairs) & 6 & \(5-d\) & \(d+3\) & 4 & 0\\
+second test, raw & 8 & \(4-d\) & \(d+3\) & 3 & 0\\
+second test, dyad (type \(h\)) & 8 & \(5-h\) & \(h+2\) & 3 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Hence there is no factor depending on the child, the test or the word. Every single-charge transition table is in addition verified in each code by exact reconstruction of the transformed state.
+
+\emph{(g) Degree cuts and cubic signs.} The first-test and dyad evaluators discard local degrees, and these cuts are exact. Work in the horizontal-pivot letter basis at each colour, with degrees
+\begin{itemize}\itemsep1pt
+\item \(0\) for the vacuum \(e_4\);
+\item \(1\) for the three horizontal vectors;
+\item \(2\) for the three other potentials;
+\item \(3\) for the remaining transverse vector.
+\end{itemize}
+Degrees add on a repeated colour. Each of the six charges not involving \(e_4\) changes the total degree by exactly \(\pm1\). This is the single-letter action, checked for every transition in the code.
+
+The four preliminary charges involving \(e_4\) turn four horizontal vectors into vacua, with the sign \(+\) explained in (e). After them, a first-test child consists of two horizontal vectors and seven vacua, of degree two. A raw seed of length \(15-d\) needs degree at least
+\[
+(6-2d)+2d=6,
+\]
+because two vacuum potentials kill a paired volume. After \(j\) of the six remaining charges with \(l\) lowerings the degree is \(2+j-2l\). It must reach at least 6 after six charges, so at most one lowering occurs, and after \(j\) charges only the degrees \(j\) and \(j+2\) can contribute. These are exactly the degrees retained by the first-test evaluator, which pairs the final degrees 6 and 8 with the seed.
+
+A dyad child starts from four horizontal vectors and five vacua, of degree four. A dyad seed of type \(h\) needs degree at least
+\[
+(6-2h)+2h+4=10,
+\]
+because \(F(X,Y)\) vanishes for a vacuum form and two horizontal vectors. Hence the dyad factor costs at least 4. Since \(4+6=10\), all six steps must raise the degree, and the dyad factor and the remaining factors must sit at their minimal degrees. This is exactly the cut of the dyad evaluator: it propagates only raising steps, and it keeps only the dyad factor of degree four and the leading letters of the other factors. So the former hypothesis on the degree cuts is discharged. \ev{R208 transfer/READINGS \S3; R13 fast/fock.hpp (Local::init, degree table), fast/fast.cpp (act, group); R14 dyad/run.cpp (prep, lift, dyadSetup, doGroup)}
+
+The cubic evaluator first permutes each labelled child into its three ordered triples (form, vector, vector) with the Koszul sign. This is legitimate because signed permutations intertwine the total charges. On each leg it applies every subset of the ten charges, larger indices first. Take a triple with initial parities \(d_a,d_b,d_c\) receiving disjoint charge subsets \(A,B,C\). A charge acting on the second leg passes the first leg, whose parity is \(d_a\) flipped once for every larger index of \(A\) already applied; similarly for the third leg. So the sign exponent is
+\[
+ \operatorname{inv}(A,B)+\operatorname{inv}(A,C)+\operatorname{inv}(B,C)+d_a|B|+(d_a+d_b)|C|,
+\]
+where \(\operatorname{inv}(A,B)=\#\{(i,j)\in A\times B:i>j\}\). The code applies this rule within each triple (\(|B|\equiv1-d_b\) and \(|C|\equiv1-d_c\), since both outputs are vectors). It applies the same rule to the three unions, which must cover all ten charges. A child has eight vectors and one form, so exactly two triples start odd, and every output triple (form, vector, vector) is even. Each odd triple therefore receives an odd number of charges and the even one an even number. In all three positions of the even triple, the initial-parity term \(d_a|B|+(d_a+d_b)|C|\) of the final combination is then odd. This is the single minus sign set in the code. Moving the outputs to the order (form, vector, vector) costs nothing, since forms are even.
+
+The three pure volumes take all three normal powers of the cubic coefficient. That is why the evaluator may use horizontal momenta everywhere else. Thus the former hypothesis on these signs is discharged. What remains is only that the code implements the stated rule, which was checked by reading it (subset tables, the triple sign, inversion counts, the constant minus) and is controlled by the exact integer agreement in Remark~\ref{re:regress}.
+
+Together, (a)--(g) show that each archived entry is \(\varepsilon_{\mathsf B}\,\rho_T(\delta\Pi Z_g)\), reduced modulo 1009.
+\st{proved from the code; (a) by exhaustive comparison} \ev{R13 fast/fast.cpp (collect, addtest, act), fock.hpp (monomial); R15 dual/run.cpp (aggregate, append); R14 dyad/run.cpp (group, input, lift); R16 upper/check.cpp (child); R222 structure/direct222.cpp (probe, addtest, act, Half); R208 transfer/READINGS \S\S2--3}
+\end{proof}
+
+\begin{remark}[Input check]\label{re:hash}
+The 353 ordered input records of the detector computation (family, length, tags) have SHA-256
+\[
+\texttt{8761e0c1f78216cfb1a440a21e28b693072f2489e02c1656330c68ef40b14229}.
+\]
+This hash was obtained twice, independently, by rebuilding the records from the archived word lists and selections with separately written code. It agrees with the digest recorded in R236, which also fixes the record format and identifies the records with input lines 263--615 of the data constructed by R222 \texttt{structure/direct222.py}.
+
+This is a provenance check of the \emph{inputs} only. That the evaluated cochains are the measured ones is Lemma~\ref{le:ident}, and Remark~\ref{re:regress} records a common evaluation. The final annihilating row cannot serve as this check: it kills every positive column, so it cannot detect a permutation or a rescaling of columns.
+\st{computed: input hash} \ev{R222 structure/direct222.py; R221 short221.log; R236 structure/ARTICLE (input identification)}
+\end{remark}
+
+\begin{remark}[Regression test]\label{re:regress}
+Lemma~\ref{le:ident} rests on reading the code. As an empirical control, every one of the 353 columns was evaluated by the historical routine of its family and by the detector's ten-charge routine. The evaluation is on a fresh conserved nine-input test, after the ten charges and before any merger, panel weight or detector row. The arithmetic differs by routine. The historical first-test and dyad routines work modulo 1009. The cubic evaluator uses signed 64-bit integers with checked multiplication and addition. The detector routine uses signed 64-bit seed factors with 128-bit charged values and checked 128-bit accumulation. All were compiled with signed-overflow traps. The results:
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{6.6cm}@{}}
+\toprule
+family & historical routine & result\\ \midrule
+raw (\(d=0,1,2,3\)) & first-test evaluator, mod 1009 & 121/121 agree, all nonzero\\
+dyad (\(h=1,2,3\)) & dyad evaluator, mod 1009 & 229/229 agree, all nonzero\\
+cubic & exact cubic evaluator, over \(\Z\) & \((47424,-45888,-65536)\) in both, in the word order of the cubic list\\ \midrule
+\multicolumn{3}{@{}p{14.4cm}@{}}{Sign control: interchange the vectors of the two slots of momentum \(e_0\); residues before \(\to\) after, the same in both routines.}\\
+raw IDs \(0,24,39,188\) & both & \(209,81,304,980\ \to\ 800,928,705,29\)\\
+dyad IDs \(0,1,6\) & both & \(835,23,145\ \to\ 174,986,864\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each sign-control pair sums to \(1009\), so the interchange reverses the sign as predicted; the detector routine negates exactly over \(\Z\). The seven sign controls cover all seven contraction types and exercise the repeated-colour code.
+The historical degree cuts of Lemma~\ref{le:ident}(g) were active in these runs, while the detector routine has none. The agreement therefore also checks the cuts on these inputs.
+
+\emph{Input prescription.} The momenta are
+\[
+(e_0,e_1,e_2,e_3,A,e_0,e_1,e_2,(-3,-4,-1,-2,-1)),\qquad A=(1,2,-1,1,1).
+\]
+The vectors are the first 6 (raw) or 8 (dyad, cubic) of the rows
+\[
+\begin{gathered}
+(0,0,2,1),\ (-1,0,-2,-1),\ (-2,0,0,-1),\ (0,-2,1,0),\\
+(2,0,0,-2),\ (0,1,-2,2),\ (1,0,2,2),\ (-2,2,0,0),
+\end{gathered}
+\]
+each with fifth component zero; they are transverse. The remaining slots are potentials, equal to \(e_4\) for raw words and dyads and to \(e_1\) for the cubics. Ordered assignments are used with no averaging. The historical first-test and dyad routines run at width 112 and 1 respectively, reading the first lane, with a single child of scalar one and no external frame change. The detector routine runs in the identity frame, with its accepted vector count widened to 6 and 8; no charge, sign or contraction code is changed. The cubic evaluator runs its child routine with scalar one, using full momenta in the pure volumes and horizontal momenta elsewhere. This agrees with the detector's treatment because the reading scales exactly as \(t^3\) in a normal parameter \(t\).
+
+\emph{What this does not exercise.} It does not run the projected second-test raw evaluator. It does not test the external mergers, the archived minors or the marked kernel. The historical and detector routines also share some ancestry, including the local charge rule.
+\st{computed: common evaluation, mod 1009 and exact integers; replayed} \ev{R237 structure/WORDS \S\S1--3, common237.py, common237.log}
+
+The final detector sum is a poor diagnostic for this purpose. It vanishes on every positive column, so a permutation or rescaling of columns would leave it unchanged.
+\end{remark}

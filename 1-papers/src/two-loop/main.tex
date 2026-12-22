@@ -1,0 +1,78 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,array,calc,xcolor}
+\usepackage[margin=26mm]{geometry}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks,unicode,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={The order-three obstruction of the C wedge I8 deformation as a two-loop anomaly problem},pdfauthor={The I8 project (nLab Materials)},pdfsubject={Two-loop supersymmetry anomalies of eleven-dimensional supergravity; preprint, most results unaudited}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\setcounter{tocdepth}{2}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{prediction}[theorem]{Conditional prediction}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{hypothesis}[theorem]{Hypotheses}
+\newtheorem{computation}[theorem]{Computation}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% ---------- status tags ----------
+\newcommand{\stR}{\textsf{\small[released, audited]}}
+\newcommand{\stAud}[1]{\textsf{\small[independently audited: #1]}}
+\newcommand{\stLA}[1]{\textsf{\small[loop result, checked by the other track: #1]}}
+\newcommand{\stL}{\textsf{\small[single agent, unaudited]}}
+\newcommand{\stC}{\textsf{\small[conditional on stated physical premises]}}
+\newcommand{\stD}{\textsf{\small[released as derived, unaudited]}}
+\newcommand{\stOpen}{\textsf{\small[open]}}
+\newcommand{\ev}[1]{{\small\nolinkurl{#1}}}
+
+% ---------- notation ----------
+\newcommand{\A}{\widehat{\mathcal A}_2}
+\newcommand{\Gh}{\widehat\Gamma}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Dcal}{\mathcal D}
+\newcommand{\lP}{\ell_P}
+\newcommand{\amb}{\mathrm{amb}}
+
+\title{The order-three obstruction of the \(C\wedge I_8\) deformation\\ as a two-loop anomaly problem\\[4pt]\large Preprint. Most results are unaudited; see Provenance and status.}
+\author{The I8 project (nLab Materials)}
+\date{22 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The \(C\wedge I_8/R^4\) deformation of eleven-dimensional supergravity exists through second order and is classically obstructed at third order, at relative weight \(\lP^{18}\). This is exactly the weight of two-loop effects in pure supergravity. We formulate the condition under which a two-loop supersymmetry anomaly of pure supergravity could cancel the obstruction as a class equation \([\A]=-b^3[O]\) in local BV cohomology, after matching the lower orders in an admissible renormalization scheme. We reduce the condition to finite relative tests on fixed momentum planes: a complete criterion with at most sixteen total BV slots on a ten-plane, and a guaranteed detector with eleven slots on a nine-plane. We determine part of the structure on both sides. The four-point two-loop \(\partial^{12}R^4\) pole completes supersymmetrically, so it does not by itself force an anomaly. Dimensional reduction meets an odd-dimensional Clifford-trace obstruction. In an admissible scheme the breaking reduces to two-loop vacuum residues. A supersymmetry-ghost detector needs at least seven physical fields. On the nine minimal seven-field reads, which impose four independent linear conditions, the obstruction lies in the image of a single rational change of the lower-order data. These reads are not a complete set of seven-field tests. A complete measurement on the guaranteed detector was specified by finite exact formulas and priced: with the specified methods it is out of reach by many orders of magnitude, also after a bounded search for structural shortcuts. An affordable four-particle test was identified; it checks consistency and cannot decide cancellation. A later calibration through a compatible plane primitive reduces the detector's support to at most about 6.2 million complete physical readings, but the matched two-loop cost of each reading keeps the best forecasts, after further reductions, at about \(1\)--\(2\times10^{15}\) worker-seconds, some six orders of magnitude above an assumed budget of order \(10^9\); the cost-reduction route was then closed. The premises of the plane prescription on which this measurement rests were proved conditionally and pass exact two-loop Ward tests in partial sectors. No surveyed pure-spinor or worldline construction supplies a Ward-preserving two-loop scheme. Tests of the Cederwall--Karlsson pure-spinor prescription found that its own smoothing is not BRST-covariant after the auxiliary integration; the remaining analytic-continuation scheme is fully specified, but whether it is admissible is open. A reformulation in the minimal holomorphic twist, in which a necessary form of the condition becomes 32 exact linear conditions on a finite two-loop computation, is in progress; the transfer of the anomaly class to the twist is an open premise. No anomaly value was obtained. Full cancellation is neither established nor excluded. We also record what M-theory consistency and compactification arguments would predict. These are conditional, falsifiable statements, not evidence. All results were obtained by AI agents under human direction; most are unaudited or audited only by one independent AI agent, none has been reviewed by human experts, and the status of each is stated with it.
+\end{abstract}
+
+\tableofcontents
+\clearpage
+
+\input{sec-intro}
+\input{sec-setting}
+\input{sec-equation}
+\input{sec-classical}
+\input{sec-anomaly}
+\input{sec-seven}
+\input{sec-tests}
+\input{sec-conditional}
+\input{sec-state}
+\input{sec-remains}
+\clearpage
+\appendix
+\input{app-evidence}
+\input{app-conventions}
+\input{app-calibrations}
+\input{app-audits}
+\input{sec-provenance}
+\clearpage
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

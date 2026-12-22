@@ -1,0 +1,317 @@
+\section{The location of the classical failure}\label{sec:arity}
+
+This section proves the arity statement of Theorem~\ref{th:classical}. Let \((A,B)\) be a full lower pair as in \S\ref{ssec:lower}, with \(x=128\Kd\). The mixed source \(\{A,B\}\in\I^1_{20}\) is closed: by the Jacobi identity, \(sA=0\) and \(sB=-\tfrac12\{A,A\}\), \(s\{A,B\}\) is a multiple of \(\{A,\{A,A\}\}\), which vanishes by Jacobi again. For every full lower pair some \(X\in\I^0_{20}\) solves the equation through arity seven, possibly after changing its sixth component. If \(x\ne0\), no \(X\) solves it through arity eight, whatever its components of arity at most eight:
+\begin{equation}\label{eq:arity-main}
+ \exists X:\ \big(sX+\{A,B\}\big)_{\le7}=0,
+ \qquad\qquad
+ x\ne0\ \Longrightarrow\ \nexists X:\ \big(sX+\{A,B\}\big)_{\le8}=0 .
+\end{equation}
+The second half quantifies over all \(X\), so all earlier components may be reselected. The first half does not say that an arbitrary partial solution extends: a given solution through arity six can be kept through arity five, but its sixth component may have to change (Proposition~\ref{pr:seven}). The value \(\e[\{A,B\}]=x^3/32\) of Theorem~\ref{th:classical} is proved in Section~\ref{sec:line}. Here it enters only through the nonvanishing of the scalar class of the shifted source, with coefficient \(2^{16}\Kd^3\) (Proposition~\ref{pr:source}).
+
+Neither half uses the first multiplier \(a\) or the quartic normalization. The record states the result for pairs whose first coefficient admits the full-channel quartic normalization with \(a\ne0\), and reads the curvature in the units \(x=ac/\nu\). \ev{R218 Round218 \S1, structure/TRACE \S5, transfer/PACKET} Doing the reading in \(\Kd\) units removes that restriction, so the statement here strengthens the formulation in the record; for quartic-normalized pairs the two agree, \(x=ac/\nu\) (Lemma~\ref{le:quartic}(b)). The proof does not use Theorem~\ref{th:group} as a statement, but shares the rank certificates of Propositions~\ref{pr:ghostone} and~\ref{pr:ghostzero} (the line \(\mathcal L\) from the same row ranks, and \(\operatorname{rank}\delta|_{\Cp^9}=355\)). For \(x=0\) the reading vanishes, and Theorem~\ref{th:line} gives a solution at all arities; that case is not part of the argument below.
+
+The existence half holds for every closed source (\S\ref{ssec:seven}). The failure half has three steps. A line \(\mathcal L\) of relative \(E(5|10)\) cohomology injects into polynomial cohomology at one pure point, truncated at seven waves (\S\ref{ssec:point}); the injection rests on a rank separation \(319<320\) on the earlier choices of a primitive (\S\ref{ssec:ranks}). Every ordinary class with a primitive through arity eight has zero image in \(\mathcal L\). The classical source has nonzero image in \(\mathcal L\) (\S\ref{ssec:trace}). Section~\ref{ssec:routes} explains why this pure-point route is primary.
+
+\subsection{Arity, waves and the finite-window comparison}\label{ssec:arity-window}
+
+Write \(s=s_1+s_2+\cdots\), where \(s_j\) raises BV arity by \(j-1\), so \(s_1\) is the free differential. Let \(F^n\I\) consist of the terms of arity at least \(n\) and put \(\I_{\le n}=\I/F^{n+1}\I\), a quotient complex since \(s\) preserves \(F^n\I\). A closed \(Y\in\I^1_{20}\) has a primitive through arity \(n\) exactly when its class dies in the truncation:
+\begin{equation}\label{eq:trunc}
+ \exists X:\ (sX+Y)_{\le n}=0
+ \quad\Longleftrightarrow\quad
+ [Y]\in\ker\big(\inlinetikzcd{H^1(\I_{20})\ar[r]\& H^1(\I_{20,\le n})}\big).
+\end{equation}
+\st{proved here} We then say that \(Y\) is \emph{exact through arity \(n\)}. The right side is a linear subspace of \(H^1(\I_{20})\).
+
+\paragraph{The normal complex and its wave count.}
+Let \(\mathcal N\) be the polynomial Spin-basic normal complex at point density nine, the bottom of horizontal descent of \(\I_{20}\) with all ghosts retained. Its degree \(t\) is the point ghost number minus eleven, so that \(t\) equals the ghost number of the corresponding class of \(\I_{20}\), and it is graded by the \emph{wave count}, the number of physical wave generators; ghosts and antifields are not counted. \(\mathcal N_{\le m}\) retains wave counts at most \(m\). There is a filtered chain map
+\inlinetikzcd{\mathcal N \ar[r,"\mathcal J"] \& \I_{20}},
+inverse on cohomology to descent, built from an arity-preserving section of the Euler-shell projection and the translation insertions. A cochain of degree \(t\) starting at \(n\) waves goes to one starting at BV arity at least \(n+t\), whose leading term carries \(t\) undifferentiated supersymmetry ghosts (constant spinors) on free physical waves. \st{proved in the research record} \ev{R206 transfer/ARITY \S2 (3); R203 structure/DESCENT, review/SHELL}
+
+\begin{lemma}[Finite-window comparison]\label{le:window}
+Under \In{M2}, for \(t=0,1\) and every \(m\),
+\[
+ H^t(\mathcal N_{\le m})\ \cong\ \operatorname{im}\big(\inlinetikzcd{H^t(\I_{20,\le m+t+1})\ar[r]\& H^t(\I_{20,\le m+t})}\big),
+\]
+compatibly with restriction. For full classes,
+\[
+ \begin{tikzcd}[column sep=36pt]
+ \ker\rho^{\mathcal N}_m \ar[r,"\mathcal J","\sim"'] & \ker\rho^{\I}_{m+1} ,
+ \end{tikzcd}
+\]
+where \(\rho^{\mathcal N}_m\) and \(\rho^{\I}_{m+1}\) are the restrictions to \(H^1(\mathcal N_{\le m})\) and to \(H^1(\I_{20,\le m+1})\).
+\st{proved in the research record: the finite-window theorem; the kernel statement uses only the free scalar comparison on at least four waves and constant-spinor reads, no classification of ghost-two anomalies} \ev{R206 transfer/ARITY (1), (6), \S\S3--5}
+\end{lemma}
+
+With \eqref{eq:trunc} this converts BV arity into wave count, shifted by one in ghost degree one. For closed \(Y\in\I^1_{20}\):
+\begin{equation}\label{eq:wave-arity}
+ \text{\(Y\) is exact through BV arity \(m+1\)}
+ \quad\Longleftrightarrow\quad
+ \mathcal J^{-1}[Y]\mapsto0\ \text{in}\ H^1(\mathcal N_{\le m}).
+\end{equation}
+
+\begin{remark}[Waves and BV slots]\label{re:waves}
+BV arity counts every field, ghost and antifield factor. Wave count counts physical waves only. In ghost degree one, the leading term of a normal cocycle on \(n\) waves is a functional of arity \(n+1\), whose extra slot is a constant supersymmetry ghost. So ``first failure at BV arity eight'' is ``first failure on seven waves'' of the normal complex, and existence through BV arity seven is the vanishing of the six-wave window (Corollary~\ref{co:window6}). The tree identities of Appendix~\ref{app:tree} have the same shift: an \(m\)-wave tree is tested by one inserted ghost, at BV arity \(m+1\).
+\end{remark}
+
+\subsection{Existence through arity seven}\label{ssec:seven}
+
+The argument uses five of \In{M2}. Each is proved in the research record and is not re-derived here:
+\begin{itemize}\itemsep1pt
+\item[(F)] \emph{free resolution}: the independent-leg resolution and free negative-degree bounds on at most seven legs, with the steps through four, five and six \ev{R138 critic/FOUR \S\S2--3; R139 critic/FIVE, critic/SIX; R140 critic/END \S\S2--3};
+\item[(R)] \emph{rigid action}: the field-independent bracket and wave action of constant spinors and Killing vectors, with the compensated frame \ev{R139 critic/FIVE \S3; R134 contact/WARD \S\S3--4};
+\item[(Fr)] \emph{regular frame}: the physical frame and transport laws on conserved four- and five-planes \ev{R60 fiber/FIBER, link/FLAGS; R61 jet/JET};
+\item[(E)] \emph{extension}: the determinant extension from a five-plane to eleven dimensions \ev{R60 link/FLAGS \S4; R65 lift/LIFT \S\S2--5};
+\item[(Ang)] \emph{angular rank}: the flag kernel counts and soft and angular ranks \ev{R64 link/JETS; R65 link/OUTER, metric/METRIC, null/NULL, link/READOUT}.
+\end{itemize}
+
+\begin{proposition}[Primitive through seven]\label{pr:seven}
+\st{proved here, from the \Inn{M2} (F)--(Ang), proved in the research record} Let \(Y\in\I^1_{20}\) be closed through arity eight, \((sY)_{\le8}=0\). Then some \(X\in\I^0_{20}\) satisfies \((sX+Y)_{\le7}=0\). If \(X'\) solves the equation through arity six, one can take
+\[
+ X_{\le5}=X'_{\le5},
+\]
+with \(X_6\) changed and no reading of it fixed. This applies to \(Y=\{A,B\}\) for every full lower pair, including \(x=0\).
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: through six.} The free cohomology bounds (F) remove all components through arity four, and the consistency equations through arities six and seven give a primitive \(X'\) through six. \st{proved in the research record} \ev{R138 critic/FOUR; R139 critic/FIVE, critic/SIX}
+
+\emph{Step 2: one charge equation.} Put \(Y'=Y+sX'\). It starts at arity seven, and closure through eight gives
+\[
+ s_1Y'_7=0,\qquad s_2Y'_7+s_1Y'_8=0 ;
+\]
+closure of \(Y'_7\) alone would not suffice. On six conserved legs free degree zero is the space of regular physical cochains on the shell of nonzero momenta, and negative free groups vanish. (The six quadrics in \(55\) coordinates form a regular sequence, zero legs cost at least \(7,14,21,27\) degrees, and the shell is normal.) The labelled deletion cube makes the first arrow injective, tested by constant spinors and the two layers of a Killing vector. On two rigid parameters and six waves, with the wave--wave merger primitive chosen before imposing conservation, the Lorentz and translation insertions vanish by perfectness and because all skew matrices occur. What remains is a regular function \(f\) of six physical waves with a constant spinor index, of density \(20+\tfrac12\), with
+\[
+ Q_zf_w+Q_wf_z=0 ,
+\]
+\(Q\) the graded sum over the six legs of the supersymmetry action. \st{proved in the research record, from (F) and (R)} \ev{R218 history/SEVEN \S2} It suffices to find one regular equivariant physical cochain \(b\) on six waves with
+\[
+ Q_zb=f_z .
+\]
+Indeed, adding the free lift of \(b\) to \(X_6\) reproduces \(f\) through its cubic rigid insertion, so \(Y'_7\) becomes a free boundary, removed by \(X_7\). Conversely, with \(X_6\) fixed the remaining \(f\) must vanish, which in general it does not. This is why the sixth component is adjustable.
+
+\emph{Step 3: a five-plane.} On a nondegenerate five-plane, Bott vanishing over \(\mathrm{IGr}(4,12)\) for the Koszul complex of the five block forms leaves possible degree-one terms only at \((j,m,n)\in\{(1,4,0),(3,2,2),(3,3,3),(3,4,4)\}\), which the row differential kills. So \(f\) has a polynomial primitive \(N_P\). \st{proved in the research record; the root enumeration computed exactly (replayable)} \ev{R218 history/SEVEN \S3; the enumeration: R218 history/turn218.py (function bott), replayed; R140 contact/PLANE}
+
+\emph{Step 4: the scalar needs one common polynomial.} Fix nondegenerate \(D\subset W\subset P\) of dimensions three, four, five. Let \(N_4\) be the normal average of \(N_P|_W\), \(\Upsilon=N_P|_W-N_4\), and \(\Xi\) the excess of \(N_4\) at the centre \(D\). Then \(J(\Xi+\Upsilon)=0\), \(J\) twice the rotation of the two added axes. At the six readout flags \(\vartheta\), \(\Xi_\vartheta=Cx_\vartheta\) on \(44\) invariant columns and \(\Upsilon_\vartheta=TV_\vartheta z\) for \emph{one} \(z\in\C^{115}\). Eliminating with the Gram matrix of \([JC,JT]\) gives \(SV_\vartheta z=0\) and \(g_\vartheta x_\vartheta=-F_\vartheta V_\vartheta z\), with \(g\) the readout functional and \(S\) a Schur complement of rank three. Let \(H\) be three independent rows of \(S\). Then
+\[
+ \operatorname{rank}\begin{pmatrix}HV_1\\ \vdots\\ HV_6\end{pmatrix}
+ =\operatorname{rank}\begin{pmatrix}HV_1\\ \vdots\\ HV_6\\ \sum_\vartheta F_\vartheta V_\vartheta\end{pmatrix}=10
+\]
+on the \(18\times115\) test, the target row being an explicit rational combination of a ten-row basis. Hence \(\sum_\vartheta g_\vartheta x_\vartheta=0\): the scalar on the excess vanishes. At each flag separately, adjoining \(F_\vartheta V_\vartheta\) raises rank three to four, so the common polynomial is essential. \st{computed exactly (replayable): rational identities (rank factorization and row relation over \(\Q\))} \ev{R218 history/SEVEN \S\S4--5, history/turn218 (replayed)}
+
+\emph{Step 5: eleven dimensions.} Soft and metric charge tests reduce the \(72\) rigid choices to \(51\), \(46\), \(26\). The null transport has ambient bound \(18\) and homogeneous image \(17\), and the readout kills every homogeneous choice, so by Step~4 the centre passes. The determinant extension gives a regular eleven-dimensional \(b\), not necessarily restricting to \(N_P\). The sextic changes at this step form a space of dimension \(26-17-1=8\). \st{proved in the research record, from (Fr), (E) and (Ang); the counts certified by modular rank bounds} \ev{R218 history/SEVEN \S6; R60 link/FLAGS \S4; R64 link/JETS; R65 link/OUTER, metric/METRIC, null/NULL, link/READOUT, lift/LIFT}
+\end{proof}
+
+\begin{corollary}[The six-wave window vanishes]\label{co:window6}
+\st{proved here, given \In{M2}} \(H^1(\mathcal N_{\le6})=0\).
+\end{corollary}
+
+\begin{proof}
+By Lemma~\ref{le:window} (\(m=6\), \(t=1\)), \(H^1(\mathcal N_{\le6})\) is the image of \(H^1(\I_{20,\le8})\) in \(H^1(\I_{20,\le7})\). Its classes are represented by cochains closed through arity eight, which Proposition~\ref{pr:seven} makes exact through seven.
+\end{proof}
+
+The arity statement needs only the primitive, not the corollary. Neither needs an identification of the lower history with an earlier parametrized branch. \ev{R218 Round218 \S2, history/SEVEN \S\S1, 6}
+
+\subsection{The pure-point line and the kernel inclusion}\label{ssec:point}
+
+Let \(\epsilon\) be the pure supersymmetry ghost of \S\ref{ssec:reading} and
+\[
+ \mathcal L=H^{15}\big(E(5|10),\mathfrak{sl}_5\big)_{15},
+\]
+upper index the number of letters, lower index the sum of their grades. It is a line. \st{proved in the research record, with ranks certified by modular rank bounds; part of \In{M3}} \ev{R205 structure/RANKS, verify/ROWS; R219 structure/CLASS (2)}
+
+Let \(C_{\rm pt}\) be the point model at \(\epsilon\) with ordinary polynomial negative ghosts, keeping the waves, the radical ghosts and their wave partners. It has point character \(-45\), point degree \(29+t\), and wave truncations \((C_{\rm pt})_{\le m}\). Deleting the radical pairs identifies its degree-one cohomology with \(\mathcal L\). The \emph{Taylor map}
+\[
+ \varpi:\ \inlinetikzcd{H^1(\mathcal N)\ar[r]\&\mathcal L}
+\]
+is Taylor substitution at \(\epsilon\) followed by the two deletions. Substitution keeps wave count, and the first deletion does not lower it, since it keeps the torsion partners as waves. The second deletion is applied only to full cohomology, never to a truncation. \st{proved in the research record: the anchor, orbit and pure-point inputs (part of \In{M2})} \ev{R208 verify/HOOK \S2, review/GEOMETRY; R207 verify/GEOMETRY \S6; R218 structure/POINT \S\S1, 4}
+
+\begin{proposition}[Injection into seven waves]\label{pr:pointinj}
+\st{proved here, from \In{M} and Proposition~\ref{pr:ranks}} Restriction is injective:
+\[
+ \inlinetikzcd{\mathcal L\ar[r,hook]\& H^{30}\big((C_{\rm pt})_{\le7}\big)} .
+\]
+\end{proposition}
+
+\begin{proof}
+\emph{The generator.} Use the distribution row \(U_h\) and its comparison \inlinetikzcd{U_h\ar[r,"c_h"]\&\Cp^h} of \eqref{eq:les}. They intertwine the first differentials up to a sign that is constant within each simultaneous read. Let \(z\in U_{10}\) be the closed line representative, a rational generator by split closure, not a modular null vector. Then
+\[
+ f=c_{10}z\in\Cp^{10}\quad\text{satisfies}\quad\delta f=0 ,
+\]
+and a vertical lift of \(f\) extends to a polynomial relative cocycle with at least ten positive letters: the obstruction in positive count eleven is \(\delta f=0\), and those with at least twelve letters vanish since \(16<h+5\). \st{proved in the research record; part of \In{M3}} \ev{R207 review/DIRECT \S\S2, 4--5; R212 structure/DETECT, structure/EXTRA; R219 review/POINT \S2}
+
+\emph{Its mixed read.} Restrict the polynomial section of this cocycle to seven waves. A term with \(h\) positive letters reaches seven waves only through at least \(h-7\) substitutions of weight at least three, so at radical weight nine only three quadratic substitutions on the ten-letter part contribute, and at weight twelve only the correction splitting the quotient. The \emph{mixed read} \(\mathcal Y(f)\) is the unmarked triple of type \(333\) at weight nine together with the corrected singly marked fourth projections of types \(43221\), \(44211\), \(52221\), \(5322\) at weight twelve, normalized by \(\partial^3/3!\) and \(\partial^4/4!\). The two signs \((-1)^6\) on the split coordinates cancel, so
+\[
+ \mathcal Y(f)=c\,\mathcal Y^{\rm s}(z)
+\]
+in one common orientation, with \(\mathcal Y^{\rm s}(z)\) the supported read and \(c\) the comparison. \st{proved in the research record, with the commutation argument checked there} \ev{R218 structure/POINT \S2 (2); R212 transfer/EARLIER \S\S3, 6; R219 review/POINT \S4}
+
+\emph{Exactness would solve the mixed problem.} If the seven-wave section were exact, a primitive at radical weight zero could be removed by a full differential (the vertical cohomology vanishes through length fifteen), and in positive radical weight \(H\Delta+\Delta H=N\) yields a primitive of the horizontal equation at seven waves, with every earlier weight allowed. So \(\mathcal Y(f)\) would lie in the image \(\mathcal E\) of all ordinary earlier choices intersected with the compared target. By Proposition~\ref{pr:ranks}, \(\dim\mathcal E\le319\), while \(\mathcal E\) would then contain explicit changes spanning, together with the read of the line, \(320\) dimensions. This contradiction shows that the restriction of the generator is nonzero; since \(\mathcal L\) is a line, the restriction is injective. \ev{R218 structure/POINT \S3; R199 structure/KERNEL}
+\end{proof}
+
+In particular \(f\ne0\) in \(H^{10}(\Cp)_{25}\): a relative primitive of \(f\) would give the forbidden primitive through seven waves. No scalar normalization has to agree between the two models.
+
+\begin{proposition}[Kernel inclusion]\label{pr:kernel}
+\st{proved here, from \In{M2} and \In{M3}, given Lemma~\ref{le:window} and Proposition~\ref{pr:pointinj}}
+\[
+ \ker\big(\inlinetikzcd{H^1(\I_{20})\ar[r]\& H^1(\I_{20,\le8})}\big)\ \subseteq\ \mathcal J\big(\ker\varpi\big).
+\]
+\end{proposition}
+
+\begin{proof}
+If \([Y]\) is exact through arity eight, Lemma~\ref{le:window} (\(m=7\)) gives a normal representative of \(\mathcal J^{-1}[Y]\) starting at eight waves. (At each wave \(k\le7\) the leading free class is matched by a normal cochain, and a primitive with zero augmentation removes the leading cocycle; the augmentation kernel is acyclic for \(k\ge4\).) \ev{R206 transfer/ARITY \S\S3, 5; R218 structure/POINT \S4} Substitution and the first deletion keep the bound of eight waves, so the full section of the projection restricts to zero through seven waves, and Proposition~\ref{pr:pointinj} gives image zero in \(\mathcal L\).
+\end{proof}
+
+\subsection{The rank separation}\label{ssec:ranks}
+
+A primitive of the seven-wave section is built in radical weights \(3,6,9,12\). The components at weights three and six are the \emph{earlier choices}. Their responses enter the equation at weights nine and twelve, read in the five components above, of supported dimensions \(240,23,30,15,78\) (\(386\) in all). The comparison \(c\) maps this target to the ordinary target of polynomial joint coefficients. Let \(\mathsf I\), \(\mathsf J\) be the supported images of the incoming and the closed ten-letter coefficients (\(\mathsf J\) contains the read of the line):
+\[
+ \dim\mathsf I=291,\quad\dim\mathsf J=292,\quad\dim c\mathsf I=288,\quad\dim c\mathsf J=289 .
+\]
+\st{certified by modular rank bounds, with the upper bound proved in the research record} \ev{R212 structure/DETECT, structure/detect212.py with detect212.log, structure/EXTRA; R213 Round213 \S\S2--3; R217 structure/DECISION \S1} At fixed ordinary initial class at weight six, every ordinary earlier choice has a well-defined ordinary response, and changing intermediate primitives adds none. \st{proved in the research record} \ev{R218 review/COVERAGE \S3} Let \(\mathcal E\) be the intersection of the ordinary response image with \(\operatorname{im}c\).
+
+The explicit earlier changes (sans-serif, to distinguish them from deformation coefficients) are: \(\mathsf B\), fourteen unmarked increments beyond the strict Hessians (\(740\) representatives); \(\mathsf N\), the fifteenth; \(\mathsf F\), seven bare marked directions; \(\mathsf A\), seven marked directions with one active hook letter, at types \(531,5211,4311\) with \(3,2,2\) columns, computed with the corrected coefficient of Remark~\ref{re:insert}; \(\mathsf X\), the marked direction with two hook letters at type \(552\); and \(\mathsf D\), the ordinary response of the extra projected Hessian passing the leading test, admitted without a supported lift, which only enlarges the test. \ev{R214 structure/ANSWER, verify/MARK; R215 structure/SEPARATE, transfer/CONTACT; R216 structure/MIXED, structure/LAST; R217 structure/ASSEMBLY}
+
+\begin{proposition}[Rank separation]\label{pr:ranks}
+\st{certified by modular rank bounds, given \In{M}; the dimension counts and constructions proved in the research record; certificate types in the proof}
+\begin{enumerate}\itemsep1pt
+\item[(a)] \emph{Rational upper bound:}
+\[
+ \dim\mathcal E\ \le\ 380+13+4-2-75-1=319 .
+\]
+\item[(b)] \emph{Rational lower bounds:} every listed change lies in \(\mathcal E\), and
+\[
+ \dim\big(c(\mathsf I+\mathsf B+\mathsf F+\mathsf A+\mathsf X+\mathsf N)+\langle\mathsf D\rangle\big)=319,\qquad
+ \dim\big(c(\mathsf J+\mathsf B+\mathsf F+\mathsf A+\mathsf X+\mathsf N)+\langle\mathsf D\rangle\big)=320 .
+\]
+\end{enumerate}
+Hence the read of the line is not in \(\mathcal E\). The same holds after deleting either component \(44211\) or \(52221\).
+\end{proposition}
+
+\begin{proof}[Proof of (a)]
+Each term is a dimension count, or the subtraction of directions proven to have zero response.
+\begin{itemize}\itemsep1pt
+\item \(380\): the homogeneous unmarked earlier space after full boundaries. Of these, \(365\) are projected Hessians \(\Theta L\) of joint nine-tensors, and the strict ones, \(363\), have response exactly \(c\mathsf I\). \st{proved in the research record: dimension upper bound} \ev{R211 source/SECONDARY \S\S1--4, verify/COMPAT; R213 review/TOP}
+\item \(13+4\): the marked projection lies in \(J_6(3111)\), of dimension \(13\). On its kernel the two-mark equation at weight nine is the alternating radical triple applied to a de Rham-exact term, and the kernel of that triple (types \(531,333,32211\)) has joint multiplicities \(4,0,0\). The de Rham exactness \(\ker\big(\inlinetikzcd{T^2\ar[r,"D_W"]\& T^3}\big)=D_WT^1\) is proved in the research record from two cohomology vanishings. \st{proved in the research record: upper bound} \ev{R218 review/COVERAGE \S4; R210 verify/SEVEN \S\S4--6, verify/vertical210.log, source/RADICAL}
+\item \(-2\): two further weight-three gauges have zero response. A \(2\times2\) minor of their projected bands is \(743\bmod1009\), and the columns lift to rational ones (full odd rank \(9059\) attained), so their rank is at least two over \(\Q\). Subtracting a lower bound on zero-response directions gives an upper bound on the response. \st{certified by modular rank bounds: nonzero minor mod \(1009\)} \ev{R218 review/COVERAGE \S5, review/gauges218 (replayed); R214 verify/MARK \S\S2, 4--5}
+\item \(-75\): \(\dim\Cp^9=430\), \(\operatorname{rank}\delta=355\) and \(\ker\delta=\delta\Cp^8\). A Hessian \(\Theta L\) with \(L\in\ker\delta\) restricts a full change of primitive, so it has zero response, and \(\ker\delta\cap\ker\Theta=0\) makes these \(75\) directions independent inside the \(380\). The dimension \(75\) alone would not suffice. \st{proved in the research record: exact rank and injectivity; the lower bound on the rank also proved here, Proposition~\ref{pr:ghostzero}(a)} \ev{R207 review/DIRECT \S\S4--6; R213 verify/KERNEL; R214 review/AUDIT \S\S1--3}
+\item \(-1\): the leading triple of a supported target projects to zero in the line \(\operatorname{coker}c_7(333)\), and on the two extra Hessians this projection is onto (multiplication by the transverse cubic, \(p_3\mapsto p_3^2\)). Intersecting with \(\operatorname{im}c\) cuts one dimension. \st{proved in the research record} \ev{R213 structure/PLANE \S3; R218 review/COVERAGE \S6}
+\end{itemize}
+In terms of parameters: \(288\) strict responses, \(15\) unmarked increments, one extra Hessian and \(15\) marked directions, \(288+15+1+15=319\).
+\end{proof}
+
+\begin{proof}[Proof of (b)]
+Membership in \(\mathcal E\) follows from the actual earlier lifts, and for \(\mathsf D\) from the section of an ordinary nine-input vertical cycle and the leading test. \ev{R218 review/COVERAGE \S7} The ranks are assembled in four steps.
+\begin{enumerate}\itemsep1pt
+\item \emph{Supported, before \(\mathsf X,\mathsf N,\mathsf D\).} Let \(\mathsf H\) be the \(95\times386\) annihilator of \(\mathsf I\) at \(1009\) and \(\mathsf v\) the column of the line. Twenty-nine columns of \([\mathsf H\mathsf B\,|\,\mathsf H\mathsf F\,|\,\mathsf H\mathsf A\,|\,\mathsf v]\) and the \(66\) columns of \(\mathsf H\) at deleted coordinates form an invertible \(95\times95\) matrix over \(\mathbb F_{1009}\) (inverse computed, product checked), whose row \(28\) kills every change column and reads one on \(\mathsf v\). All columns reduce rational lifts with unit denominators, so the supported ranks are at least \(319\) and \(320\); they are at most \(291+28\) and \(292+28\). \st{certified by modular rank bounds: nonzero \(95\)-minor mod \(1009\); dimension counts} \ev{R218 structure/SHORT \S4, structure/short218 (replayed); R214 structure/ANSWER}
+\item \emph{Comparison loses exactly three.} The three cubic kernel directions lie in \(\mathsf I\). The two kernel directions on \(5322\) are detected by differentiated identities vanishing over \(\Q\) on \(\mathsf J,\mathsf B,\mathsf F,\mathsf A\). Ordinary ranks: \(316\) and \(317\). \st{proved in the research record: rational identities} \ev{R216 structure/SAFE \S3; R214 horizontal/SEVEN}
+\item \emph{\(\mathsf X\) adds one.} The skew of the two cubic extractions at \(6651\), in the odd quotient on the remaining four letters, kills the raw cubic image (hence \(\mathsf J\) and the comparison kernel) and kills \(\mathsf B,\mathsf F,\mathsf A\) over \(\Q\), including the term on the \(6522\) supplement. The \(144\times376\) odd matrix has rank \(142\) (rational upper bound from \(234\) relations, modular lower bound from \(142\) pivots), and adjoining the read of \(\mathsf X\), computed from its lift, raises it to \(143\); the new column is \((0,131)\bmod1009\) in the two-dimensional quotient. \st{proved in the research record: rational annihilation; certified by modular rank bounds: \(143\)-minor mod \(1009\)} \ev{R218 verify/SKEW, verify/prefix218 (replayed), source/SKEW, source/skew218 (replayed); R209 history/CLOSURE}
+\item \emph{\(\mathsf N\) and \(\mathsf D\) add two.} In an ordinary relation with nonzero \(\mathsf D\) coefficient (allowing \(\mathsf J\)), move \(\mathsf D\) and \(\mathsf J\) to the side of one ten-letter input \(p\), of nonzero defect, and subtract the zero-defect raw input matching \(\mathsf X\) at \(6663\). Since \(\mathsf B,\mathsf F,\mathsf A\) have zero seventh arrays there, the two observations through the prefix \(6642\) are multiples of those of \(\mathsf N\). The possible six-hook coefficients have a kernel of exact dimension five (exact integer elimination), and adjoining the two \(\mathsf N\) columns gives rank seven, with a seven-row minor \(886\bmod1009\), for unrelated scales of the two observations. So the defect of \(p\) vanishes, a contradiction, and likewise the coefficient of \(\mathsf N\). \st{computed exactly (replayable): kernel dimension; certified by modular rank bounds: nonzero minor mod \(1009\)} \ev{R218 structure/SHORT \S2, horizontal/FIBER, horizontal/fiber218 (replayed); R217 horizontal/PAIR}
+\end{enumerate}
+So the ordinary ranks are \(316+3=319\) and \(317+3=320\).
+\end{proof}
+
+\paragraph{Reconciling \(319\) and \(320\).}
+Both numbers concern the same earlier choices. The bound \(319\) is a \emph{rational upper bound} on everything any earlier choice can contribute to the compared target: a dimension count, lowered by \(2\) through a modular lower bound on the rank of zero-response gauges. The figure \(320\) is a \emph{rational lower bound}, from unit minors and exact rational annihilations, on the span of explicit members of \(\mathcal E\) and the line. If the line lay in \(\mathcal E\), so would that span:
+\[
+ \operatorname{read}(\text{line})\in\mathcal E\quad\Longrightarrow\quad 320\le\dim\mathcal E\le319 .
+\]
+The contradiction needs only these two bounds. That the explicit changes attain \(319\) shows in addition that they span \(\mathcal E\) (coverage); it is not needed. No step reads a modular zero as a rational zero: every vanishing used (the skew test, the seventh arrays, the \(5322\) identities) is proved over \(\Q\). The same ranks were first obtained by a longer route with the full five-component response of \(\mathsf X\) and a supported minor \(710\bmod1009\). \ev{R217 structure/DECISION \S\S2--3}
+
+\begin{remark}[The corrected one-letter coefficient]\label{re:insert}
+The columns \(\mathsf A\) solve the equation for marked choices with one original active hook letter \(w_c\). An earlier version counted the positive derivative of that letter twice. For a hook-free suffix \(h\), \([\partial_i,D](w_ch)=w_c\,\partial_iDh\), since \(D\) kills the letter, so the old-hook term comes only from \(D\partial_i/3\) and its numerator coefficient is \(1\), not \(4\). With coefficient \(1\), adjoining the term at \(55311\) leaves the rational rank \(17\) on both inputs \(531\) and \(4311\); the old coefficient gave \(18\) on \(4311\). The obstruction formerly claimed on the \(4311\) branch is therefore withdrawn; the earlier cutoff-six conclusion did not use the coefficient. All columns \(\mathsf A\) above carry coefficient \(1\). \st{computed exactly (replayable): rational ranks} \ev{R216 Round216 \S3, review/AUDIT \S\S1--2, verify/SOLVE \S2, review/fix216.py with fix216.log; the withdrawn claim: R215 verify/INSERT \S3}
+\end{remark}
+
+\subsection{Detection of the classical source at the pure point}\label{ssec:trace}
+
+\paragraph{The small algebra.}
+In the cyclic chart of \In{M6}, let \(\mathcal T_{\rm sm}\) consist of the scalar-trace polynomials of arity at least three in the holomorphic jets of the odd vector superfield \(Y\), its even scalar partner \(\mathfrak n\) and the field strength \(d_hA\) of the potential, with no odd scalar \(\mathfrak b\), modulo total derivatives (the superfields as in Section~\ref{sec:transport}). Here \emph{scalar trace} means multiplication by the scalar exterior coefficient followed by the six-bit top trace. It is closed under the bracket and preserved by \(s\). Setting \(\mathfrak n=0\) and \(\operatorname{div}Y=0\) gives a surjective, bracket-preserving quasi-isomorphism
+\[
+ \inlinetikzcd{(\mathcal T_{\rm sm},s)\ar[r,two heads]\&(C^{\ge3},\delta)}
+\]
+onto the unrestricted conserved complex of the unextended algebra. Positivity of the projection of a particular cochain is a separate assertion. Its kernel, generated by \(\mathfrak n\) and divergence factors, is a bracket ideal inside \(\mathcal T_{\rm sm}\) and is acyclic. So every binary cocycle of \(C^n\), \(n\ge3\), has an \(s\)-closed lift in \(\mathcal T_{\rm sm}\) whose arity-\(n\) term is any chosen polynomial lift; all higher repairs carry a factor \(\mathfrak n\). \st{proved in the research record} \ev{R27 review/SEW \S\S1--3}
+
+\begin{lemma}[A sufficient criterion]\label{le:trace}
+\st{proved here, from \In{M2}, \In{M3} and \In{M6} and the inputs named in the proof, proved in the research record; certified by modular rank bounds: the \(15\)-minor \(107\bmod1009\) behind \(H^{12}_{\rm abs}(E(5|10))_{20}=0\)} Let \(Y\in\I^1_{20}\) be closed. Shift by \(\sigma\) (Lemma~\ref{le:shift}), pass to the trace subcomplex of the cyclic chart and take the scalar exterior coefficient. Suppose this is equivalent, by a shifted scalar trace boundary, to a lift in the small algebra \(\mathcal T_{\rm sm}\) beginning at arity at least ten, whose projection has nonzero class in unrestricted \(H^{10}(C)_{25}\). Then
+\[
+ \varpi\,\mathcal J^{-1}[Y]\ne0 ,
+\]
+and by Proposition~\ref{pr:kernel} \(Y\) has no primitive through arity eight.
+\end{lemma}
+
+\begin{proof}
+\emph{The translated bottom.} Descend \(Y\) horizontally from \((d,g)=(20,1)\) to \((9,12)\); the shifted endpoints are \((T,j)=(100,41)\) and \((45,30)\). Total momenta form a regular sequence in positive arity and no constants occur at \(j=30+p\), so the shifted top determines the class of the bottom. In the translated point diagram
+\[
+ \begin{tikzcd}[column sep=18pt] \mathsf N_{\rm pt} & \mathsf R_{\rm pt}\ar[l]\ar[r] & L_{\rm pot} & \mathcal P_{\rm sh}\ar[l]\end{tikzcd}
+\]
+(normal, on-shell, potential and shifted point algebras) the outer arrows stay quasi-isomorphisms, by filtering by fluctuation ghost number minus \(j\) and centred completion. So \(\varpi\mathcal J^{-1}[Y]=0\) would make the shifted bottom vanish; no injectivity of the middle arrow is used. \st{proved in the research record, given \In{M6}: the detection diagram} \ev{R218 structure/TRACE \S\S1--2; R206 verify/DETECT \S\S3--5; R219 review/POINT \S5}
+
+\emph{Exterior coefficients.} In the chart every interaction has scalar exterior coefficient, and traces for a basis of constant exterior coefficients are independent in positive arity. Substituting \(\theta^a=-\epsilon\,dx^{n_a}\) into a holomorphic descent, a coefficient of positive exterior degree contributes an exterior factor in every form degree and has zero bottom. \ev{R218 structure/TRACE \S3}
+
+\emph{The scalar bottom survives.} Descend the small lift inside the point algebra on \(Y\), the divergence scalar and the strength slots; the descent exists from arity ten, since \(3m<5m-5\) excludes positive translation Tor and origin torsion (\(\mathcal T_{\rm sm}\) is what makes the strength slots available). Project to absolute \(E(5|10)\) cochains, where the differential is \(k\delta\), \(k=G/W\). After conjugation by the translation insertions, the coefficient cohomology in form degree \(r\) is \(H^{15-r}_{\rm abs}(E(5|10))_{15+2r}\). It vanishes for \(1\le r\le4\) by the central character of \(SL_5\) and for \(r=5\) by the relative translation quotient. So a zero bottom would make the scalar five-form a boundary, contrary to the premise of the lemma. \st{proved in the research record} \ev{R218 structure/TRACE \S4; R206 review/FORWARD \S5}
+
+\emph{The odd scalar.} The zero-mask bottom injects into the shifted point algebra on the free page, with cokernel a single odd scalar \(b_0\) (the zero-momentum mode of \(\mathfrak b\), as on the free page of Section~\ref{sec:line}) of bidegree \((-15,-3)\) times the \(E(5|10)\) algebra. A class could be killed only from quotient degree \((45,29)\), i.e.\ \((60,32)\) on \(E(5|10)\), and
+\[
+ H^{12}_{\rm abs}\big(E(5|10)\big)_{20}=0 .
+\]
+This reduces to \(E^{12}_{{\rm rel},20}=0\): the only candidate piece has dimension \(15\), and its outgoing map is injective by a \(15\)-minor \(107\bmod1009\) on lifted rational evaluations. \st{certified by modular rank bounds: nonzero minor mod \(1009\) on a space of dimension at most \(15\)} \ev{R207 transfer/SCALAR \S\S2--5, transfer/rank207.py with rank207.log}
+\end{proof}
+
+\begin{proposition}[The classical source is detected]\label{pr:source}
+\st{proved here, from \In{M2}, \In{M3}, \In{M5} and \In{M6}; for \(i[O]\ne0\) by the detector route of Proposition~\ref{pr:Osurvives}: Corollary~\ref{co:descends}, from \In{G2}, the \Inn{G3} and the \Inn{G4}, with the completed directions (Lemma~\ref{le:kernel}), the probes (Lemma~\ref{le:probes}) and the exact integer computation (Computation~\ref{cm:vanish}), the classical part of \In{G5} (\(O\in Z^{10}(\Cp)_{25}\), \(r(O)=-P\)) and the exact reading \(\lambda r(O)\ne0\) (Computation~\ref{cm:readings}); no \(\Theta_0\), corner or Theorem~\ref{th:graph}; the quartic normalization is not used} Let \((A,B)\) be a full lower pair with \(x=128\Kd\ne0\). Then \(\varpi\,\mathcal J^{-1}[\{A,B\}]\ne0\).
+\end{proposition}
+
+\begin{proof}
+\emph{The free class.} By the proof of the reading in Section~\ref{sec:line} (Steps 0--3), after conjugations that change the shifted source only by shifted boundaries, the scalar trace part \(R_{\rm sc}\) of the shifted mixed source begins at arity ten, with free class
+\[
+ \frac{G^2u^3}{W}\,O=2^{16}\Kd^3\,O=\frac{x^3}{32}\,O,
+ \qquad u=-\frac{\Kd}{G},\ G=\tfrac1{512},\ W=-\tfrac1{128} .
+\]
+This step uses \(\Kd\) only, not the multiplier \(a\). Since the trace subalgebra is a quasi-isomorphic subcomplex and the exterior-degree-zero projection is a strict morphism (\In{M6}), the equivalence holds by a shifted scalar trace boundary.
+
+\emph{The bridge to the small algebra.} By the lifting property of \(\mathcal T_{\rm sm}\), \(O\in\Cp^{10}\subset C^{10}\) has an \(s\)-closed lift \(\widetilde O\in\mathcal T_{\rm sm}\) beginning at arity ten, whose leading term is a polynomial lift of \(O\). The difference \(R_{\rm sc}-\tfrac{x^3}{32}\widetilde O\) is closed in the scalar trace complex and has zero free class at arity ten, so its leading term is a free boundary; subtracting the full differential of a free primitive leaves a closed difference beginning at arity eleven. In the scalar sector at \((T,j)=(100,41)\), with \((w,k)=(25,10)\), the free cohomology has entries only at arity ten (\(C^{10}_{25}\)) and arity nine (\(b_0C^8_{30}\)); there is none above ten. So the leading term of the difference is free exact at every arity \(\ge11\), and successive subtraction of full differentials converges in the arity completion:
+\[
+ R_{\rm sc}\ \equiv\ \frac{x^3}{32}\,\widetilde O\quad\text{modulo shifted scalar trace boundaries.}
+\]
+This is the strength representative used by the descent in Lemma~\ref{le:trace}. \st{proved here, from the lifting property and the free page, proved in the research record} \ev{R27 review/SEW \S3; R26 contact/DEGREE \S\S1--4; R218 structure/TRACE \S\S1, 5}
+
+\emph{Nonvanishing.} The projection of \(\frac{x^3}{32}\widetilde O\) to \(C\) is \(\frac{x^3}{32}O\), and \(O\) is not a boundary even in unrestricted cohomology: \(\lambda r\) kills \(\delta\Cp^9\) (Corollary~\ref{co:descends}) and \(\lambda r(O)\ne0\) (Computation~\ref{cm:readings}), so \([O]\ne0\), and the injection \(i\) of \In{M3} gives \(i[O]\ne0\) (Proposition~\ref{pr:Osurvives}). So Lemma~\ref{le:trace} applies when \(x\ne0\). Neither the bridge nor this step uses Theorem~\ref{th:group} as a statement; they share its rank certificates through \In{G2}. \ev{R218 structure/TRACE \S5, transfer/CURVATURE; R222 review/TEST \S1, structure/DETECTOR}
+\end{proof}
+
+\subsection{Proof of the arity statement, and the choice of route}\label{ssec:routes}
+
+\begin{proof}[Proof of the arity statement of Theorem~\ref{th:classical}]
+Let \((A,B)\) be any full lower pair. Existence through arity seven, with adjustable sixth component, is Proposition~\ref{pr:seven}, which needs only closure of \(\{A,B\}\) through arity eight. \ev{R218 history/SEVEN \S1} Suppose \(x=128\Kd\ne0\) and \((sX+\{A,B\})_{\le8}=0\) for some \(X\). By \eqref{eq:trunc} and Proposition~\ref{pr:kernel}, \(\varpi\mathcal J^{-1}[\{A,B\}]=0\). This contradicts Proposition~\ref{pr:source}, whose scalar coefficient is \(2^{16}\Kd^3\ne0\). Neither step uses the first multiplier \(a\). Neither uses Theorem~\ref{th:group} as a statement; both share the rank certificates of Propositions~\ref{pr:ghostone} and~\ref{pr:ghostzero} (the line \(\mathcal L\) from the same row ranks, and \(\operatorname{rank}\delta|_{\Cp^9}=355\)). The kernel in \eqref{eq:trunc} already ranges over every choice of \(X_{\le8}\), so reselecting earlier components does not help:
+\[
+ x\ne0\quad\Longrightarrow\quad\min\{\,n:\ \nexists X,\ (sX+\{A,B\})_{\le n}=0\,\}=8 .
+\]
+For \(x=0\) the reading \(\e[\{A,B\}]\) vanishes, and Theorem~\ref{th:line} (proved separately, from \In{M} and Input~\ref{hyp:ref}) gives a solution at all arities.
+\end{proof}
+
+\begin{corollary}[Arity eight decides]\label{co:eight}
+\st{proved here, from \In{M} and Input~\ref{hyp:ref}} A closed \(Y\in\I^1_{20}\) has a primitive through arity eight if and only if it has one at all arities.
+\end{corollary}
+
+\begin{proof}
+\(H^1(\I_{20})\) is a line (Theorem~\ref{th:group}) spanned by \([\{A_{\rm ref},B_{\rm ref}\}]\). Since \(K_{5,\rm ref}\ne0\), Propositions~\ref{pr:kernel} and~\ref{pr:source}, which need only \(K_{5,\rm ref}\ne0\), show that this class is not in the subspace \eqref{eq:trunc} at \(n=8\). So that subspace is zero. \ev{R219 structure/CLASS \S3 (3)}
+\end{proof}
+
+\paragraph{Why the pure-point route is primary.}
+The record gives two routes to the failure half. Both rest on Proposition~\ref{pr:ranks}; the rank computation is their common core, not an alternative to either.
+\begin{itemize}\itemsep1pt
+\item \emph{Pure-point route} (above): the injection into seven waves at \(\epsilon\), the kernel inclusion, and detection of the particular source by its translated scalar bottom.
+\item \emph{Global-line route}: identify \(H^1(\I_{20})\) with the line of global projective currents, use that the supported restriction through seven waves computes the polynomial one, show by \(319<320\) that this line restricts injectively, and conclude by Lemma~\ref{le:window} once \([\{A,B\}]\ne0\), here from \(\e[\{A,B\}]=2^{16}\Kd^3\). \ev{R217 structure/DECISION \S4, Round217 \S3; R206 structure/TRUNCATED \S\S1--3}
+\end{itemize}
+We take the pure-point route as primary for three reasons found in the sources. First, the release that states the theorem in its present form proves the failure half this way, and its later audit finds no failure under the stated inputs. \ev{R218 Round218 \S2; R219 review/POINT} Second, it needs only that \emph{this} mixed curvature is detected at the chosen pure point, not that every global ordinary anomaly is, and not the comparison with the nonpure eleven-dimensional spinor orbit that the global-line route needs as an extra localization input. Third, it uses the relative line \(\mathcal L\) but not the identification of \(H^1(\I_{20})\) with a line, so it does not use Theorem~\ref{th:group} as a statement, in keeping with \S\ref{ssec:order}; it does share the rank certificates of Propositions~\ref{pr:ghostone} and~\ref{pr:ghostzero}. The global-line route remains a valid second proof with its extra input.
+
+\subsection{What is used here}\label{ssec:arity-assumed}
+
+\begin{remark}[What is used here]\label{re:arity-assumed}
+\begin{itemize}\itemsep1pt
+\item \emph{Structural inputs, proved in the research record:} the finite-window theorem (Lemma~\ref{le:window}); the inputs (F)--(Ang), including Bott vanishing on \(\mathrm{IGr}(4,12)\) and the counts \(72,51,46,26\) and \(18,17\); the point model, anchor and deletions; the line \(\mathcal L\) and the relative \(E(5|10)\) comparisons (\In{M3}); the translated detection diagram and the cyclic chart (\In{M6}); the small algebra \(\mathcal T_{\rm sm}\) with its acyclic projection kernel and lifting property; the free page at \((100,41)\); the coefficient vanishings in Lemma~\ref{le:trace}.
+\item \emph{Rank inputs, proved in the research record or certified there by modular rank bounds:} the bound \(380\) and the multiplicities behind \(13+4\); the rank \(355\) and \(\ker\delta\cap\ker\Theta=0\); the dimensions \(291,292,288,289\); the lifts \(\mathsf B,\mathsf F,\mathsf A,\mathsf X,\mathsf N\) as reductions of rational lifts.
+\item \emph{Certificate types.} Rational upper bounds by dimension count: \(319\); \(291+28\), \(292+28\); the odd rank \(142\); the dimension \(15\) in Lemma~\ref{le:trace}. Modular lower bounds by nonzero minors mod \(1009\): \(743\); the \(95\)-square minor; the \(143\)-minor; \(886\); \(107\); and the archived modular panels of \In{G4}, which enter Corollary~\ref{co:descends} only as rank lower bounds. Exact rational identities: the rank ten in Proposition~\ref{pr:seven}, the five-dimensional kernel, the skew annihilation, the corrected ranks \(17\), and, for \(i[O]\ne0\), the exact integer vanishing of Computation~\ref{cm:vanish} and the exact reading \(\lambda r(O)\) of Computation~\ref{cm:readings}, with the classical part of \In{G5}. The historical \(352\to353\) route (residue \(851\)) is a cross-check only. No exact identity is inferred from a zero residue.
+\item \emph{Replays run for this article.} Six scripts of the R218 release were rerun on the archived inputs (Python 3.12, NumPy 2.3.5, SymPy 1.14): \texttt{structure/short218}, \texttt{review/gauges218}, \texttt{history/turn218}, \texttt{source/skew218}, \texttt{horizontal/fiber218}, \texttt{verify/prefix218}. Each reproduces its archived log byte for byte, each within a minute. They check the arithmetic of single implementations on saved intermediate data (for instance \(\mathsf H\), \(\mathsf v\) and the arrays \(\mathsf B,\mathsf F,\mathsf A\)); they neither regenerate those data nor constitute second implementations. The R217 minor \(710\) and the R216 rational ranks were not rerun.
+\item \emph{Quartic normalization: not used.} The record states the arity result for quartic-normalized pairs with \(a\ne0\) (R218 Round218 \S1). The reading in \(\Kd\) units removes that restriction; the failure argument needs only \(x=128\Kd\ne0\). The case \(x=0\) rests on Theorem~\ref{th:line}, not on this section.
+\item \emph{Choice:} the full lower pair under test (\In{M5}). Nothing is asserted about truncated lower histories, a separately measured anomaly or a regulated quantum term; an added term must have its class included, as is done for the two-loop term in Section~\ref{sec:transport}.
+\end{itemize}
+\end{remark}

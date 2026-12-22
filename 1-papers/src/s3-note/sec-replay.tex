@@ -1,0 +1,114 @@
+\section{How to replay}\label{sec:replay}
+The recipe is \S5 of \ev{work/proof-over-Q/PROOF-S3.md}; its run on 30 November is recorded in \ev{work/proof-over-Q/run-p1-p4/} with transcript hashes in \ev{work/proof-over-Q/run-p1-p4/TRANSCRIPTS.sha256} \st{checked, controller}. The commands below are those of PROOF-S3 \S5 with explicit paths; outputs go to a fresh folder \texttt{O}, never into the evidence folder. Every command runs through the wrapper \texttt{one} (one core, niceness 19, one thread): char0's scripts refuse to run unless niceness is 19 and a single CPU is allowed, and stop with an assertion otherwise. Paths in this section are relative to the folder \fn{work/} of the evidence mirror.
+{\footnotesize
+\begin{verbatim}
+cd work      # the folder work/ of the evidence mirror s3-over-Q/
+one() { nice -n 19 taskset -c 0 env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
+        PYTHONDONTWRITEBYTECODE=1 "$@"; }
+W=$PWD
+R1=$W/s3-run/results/s3_result.json
+R2=$W/s3-run-p2/results/s3_result.json
+R3=$W/s3-run-p345/s3_result_67108819.json
+R4=$W/s3-run-p345/p4/s3_result_67108777.json
+F1=$W/s3-run/results/readout.txt
+F2=$W/s3-run-p2/READOUT-67108837.json
+F3=$W/s3-run-p345/READOUT-67108819.json
+F4=$W/s3-run-p345/p4/READOUT-67108777.json
+O=$(mktemp -d)                                   # fresh output folder
+CERT=$W/../../../order-three-code/certificates.zip   # the release's certificates.zip
+\end{verbatim}}
+%nolabel: notation
+\texttt{R1}--\texttt{R4} are the four collections of L3 and \texttt{F1}--\texttt{F4} the frozen readouts.
+\begin{enumerate}
+%nolabel: instruction; expected outputs as recorded in the run of 30 November
+\item \emph{Seals.} Expected: 11 lines ``OK'' (\fn{proof-over-Q/run-p1-p4/STEP-1.txt}).
+{\footnotesize
+\begin{verbatim}
+(cd char0/outbox && one sha256sum -c COMMIT-four-primes.txt \
+    COMMIT-char0-classical.txt COMMIT-char0.txt)
+(cd audit-parent && one sha256sum -c COMMIT-VERIFY-four-primes.txt \
+    COMMIT-VERIFY-char0-classical.txt COMMIT-VERIFY-char0.txt)
+(cd orientation/outbox && one sha256sum -c COMMIT-exchange.txt)
+(cd crt-consumer-G1/outbox && one sha256sum -c COMMIT-crt-consumer.txt \
+    COMMIT-crt-consumer-followup1.txt COMMIT-crt-consumer-p2.txt)
+one sha256sum -c twisted/shared/TWISTED-STATUS-ADDENDUM-04.sha256
+\end{verbatim}}
+%nolabel: instruction
+\item \emph{The L1 certificate.} Expected: two lines ``OK'' and ``L1 certificate: identical''.
+{\footnotesize
+\begin{verbatim}
+(cd char0 && one sha256sum -c outbox/FOUR-PRIME-VERIFY.sha256 &&
+  one python3 -B four_prime_bound.py | cmp - outbox/FOUR-PRIME-BOUND.json &&
+  echo "L1 certificate: identical")
+\end{verbatim}}
+%nolabel: instruction
+\item \emph{Collections.} Expected: the hashes of L3; 6 of 6 ``OK'' for each of the \(p_3\) and \(p_4\) manifests; 6,720 of 6,720 units at both primes; the run info.
+{\footnotesize
+\begin{verbatim}
+one sha256sum "$R1" "$R2" "$R3" "$R4"
+(cd s3-run-p345 && one sha256sum -c SHA256SUMS-67108819)
+(cd s3-run-p345/p4 && one sha256sum -c SHA256SUMS-67108777)
+cat s3-run-p345/COLLECT-67108819.txt s3-run-p345/p4/COLLECT-67108777.txt
+cat s3-run-p345/RUN-INFO-67108819.json; echo
+cat s3-run-p345/p4/RUN-INFO-67108777.json; echo
+\end{verbatim}}
+The manifests of the first two runs can be checked as well: 18 of 18 ``OK'' at \(p_1\); at \(p_2\), 25 of 25 for the run files in place and 6720 for the unit files, which the last command unpacks from the unit archive into the output folder:
+{\footnotesize
+\begin{verbatim}
+(cd s3-run/results && one sha256sum -c SHA256SUMS)
+(cd s3-run-p2/results && grep -v ' units/' SHA256SUMS | one sha256sum -c -)
+mkdir "$O/p2" && one tar xzf s3-run-p2/results/units-67108837.tar.gz -C "$O/p2" &&
+  (cd "$O/p2" && grep ' units/' "$W/s3-run-p2/results/SHA256SUMS" |
+   one sha256sum -c - | grep -c ': OK$')
+\end{verbatim}}
+%nolabel: instruction
+\item \emph{Frozen readouts at \(p_2\), \(p_3\).} Expected: ``exactly one hypothesis passes'', with the residues of L3; \fn{OUT-2.json} and \fn{OUT-3.json} equal byte for byte to those of the recorded run.
+{\footnotesize
+\begin{verbatim}
+(cd strategy/agent-B/stages/package-v1.1 &&
+  one python3 -I -B readout.py "$R2" --json "$O/OUT-2.json" &&
+  one python3 -I -B readout.py "$R3" --json "$O/OUT-3.json")
+\end{verbatim}}
+%nolabel: instruction
+\item[4b.] \emph{Frozen readout at \(p_4\).} The shared package has no detector for \(p_4\); the script \fn{proof-over-Q/run-p1-p4/replay-step4b.sh}, added to the evidence folder next to the operator record \fn{run-step4b.sh}, rebuilds it with the package's \fn{make_detector.py} and reads \texttt{R4}, writing only into the folder it is given; it applies the wrapper \texttt{one} itself. It needs \texttt{python-flint} 0.9.0 and the release's \fn{certificates.zip}. Expected: rank 230, detector dimension 32, all arrays equal to the runner's sealed detector, \(c=20{,}840{,}421\) equal to \texttt{F4}.
+{\footnotesize
+\begin{verbatim}
+bash proof-over-Q/run-p1-p4/replay-step4b.sh "$CERT" "$O/step4b"
+\end{verbatim}}
+%nolabel: instruction
+\item \emph{Recovery and projection, implementation 1 (G1).} Expected last line: \texttt{VERDICT: lifted; c = 9/512; all 31 conditions hold over Q}, exit 0.
+{\footnotesize
+\begin{verbatim}
+(cd crt-consumer-G1 && one python3 -I -B consume.py --dx 2417884094545920000 \
+   --bound 4783217051294004635153056990494 \
+   --frozen 67108859="$F1" --frozen 67108837="$F2" \
+   --frozen 67108819="$F3" --frozen 67108777="$F4" \
+   --json "$O/SUMMARY-p1-p4.json" "$R1" "$R2" "$R3" "$R4")
+\end{verbatim}}
+%nolabel: instruction
+\item \emph{Recovery, implementation 2 (char0).} Expected: exit 0; \fn{RECOVERED-p1-p4.json} equal byte for byte to that of the recorded run (\hash{f1aa6ca2}).
+{\footnotesize
+\begin{verbatim}
+(cd char0 && one python3 -B four_prime_bound.py --recover "$R1" "$R2" "$R3" "$R4" \
+   > "$O/RECOVERED-p1-p4.json")
+\end{verbatim}}
+%nolabel: instruction
+\item \emph{Agreement.} Expected: \texttt{262 262} and \texttt{True}.
+{\footnotesize
+\begin{verbatim}
+one python3 -I -c "import json,sys
+a=[int(x) for x in json.load(open(sys.argv[1]))['Y']]
+b=[int(x) for x in json.load(open(sys.argv[2]))['numerators']]
+print(len(a),len(b)); print(a==b)" "$O/SUMMARY-p1-p4.json" "$O/RECOVERED-p1-p4.json"
+\end{verbatim}}
+%nolabel: instruction
+\item \emph{Consumer self-tests.} Expected: 39 of 39 and 20 of 20.
+{\footnotesize
+\begin{verbatim}
+(cd crt-consumer-G1 && one python3 -I -B consume.py --selftest &&
+  one python3 -I -B followup1_tests.py)
+\end{verbatim}}
+\end{enumerate}
+The writer of this note ran exactly these commands on a byte-exact copy of the planned evidence, as it is published (30 November): every step gave the expected output; \fn{OUT-2.json}, \fn{OUT-3.json}, \fn{OUT-4.json}, \fn{SUMMARY-p1-p4.json}, \fn{RECOVERED-p1-p4.json} and the rebuilt \(p_4\) detector are byte-identical to those of the recorded run, and the transcripts of steps 1, 2, 7 and 8 are identical, those of steps 3 and 5 up to the location of the folder \st{checked, by the writer; workspace record}. Step 3x was run at \(p_1\) and for the 25 run files at \(p_2\); its unit-file check waits for the unit archive, which is made at packaging \st{open}. Requirements: Python 3.10 with \texttt{numpy}; \texttt{python-flint} 0.9.0 only for step 4b; \texttt{gcc} only for the package self-test. Steps 1--8 take seconds on one core, step 4b up to about two minutes \st{checked}.
+
+The evidence files are published as produced, with the operator's local paths and the human director's name as they were written, so that no seal is broken by an edit; no device or account remark was removed. \fn{TRANSCRIPTS.sha256} verifies all 20 of its lines and \fn{COMMIT-PROOF-S3.txt} verifies. The only seal lines that do not check in the evidence folder name files that are not in it: the \(p_2\) unit files (in the unit archive, step 3x), the compiled kernels and the public \fn{certificates.zip} in \fn{PREP-staging-2.sha256}, and the runner's output folder in \fn{s3_result.sha256}; some seal files name their files relative to another folder, which the README of the evidence folder lists. Seal files written with Windows line endings are checked with \texttt{tr -d \textquotesingle\textbackslash r\textquotesingle{} < X | sha256sum -c -} \st{checked by the writer on a byte-exact copy of the planned evidence}.

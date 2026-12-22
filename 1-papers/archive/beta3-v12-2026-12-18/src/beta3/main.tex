@@ -1,0 +1,88 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,array,calc,xcolor}
+\usepackage[margin=26mm]{geometry}
+\usepackage[hyphens]{url}
+\usepackage{tikz-cd,mathrsfs}
+\usepackage[hidelinks,unicode,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Curvature-corrected eleven-dimensional supergravity exists through third order as a local solution of the renormalized quantum master equation},pdfauthor={The I8 project (nLab Materials)},pdfsubject={Draft; AI-generated results under human direction; not reviewed by human experts}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\setcounter{tocdepth}{2}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{hypothesis}[theorem]{Hypothesis}
+\newtheorem{computation}[theorem]{Computation}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% ---------- status labels (as in the S3 note) ----------
+% proved | computed (certificate type) | imported (source) | assumed | conditional | open
+\newcommand{\st}[1]{\textsf{\small[#1]}}
+% evidence pointers: round and file, e.g. \ev{R222 structure/DETECTOR \S1}
+\newcommand{\ev}[1]{{\small\textsf{#1}}}
+
+% ---------- inline arrows, drawn like displayed tikzcd arrows ----------
+\newcommand{\inlinetikzcd}[1]{\begin{tikzcd}[ampersand replacement=\&,column sep=17pt,cramped,baseline=(\tikzcdmatrixname-1-1.base)]#1\end{tikzcd}}
+
+% ---------- notation (see the notation table in Section 2) ----------
+\newcommand{\I}{\mathcal I}                 % ordinary integrated local BV complex
+\newcommand{\Cp}{C_+}                       % positive joint complex of the unextended E(5|10)
+\newcommand{\e}{\mathrm{e}}                 % shifted scalar reading
+\newcommand{\hb}{\hbar_{\mathrm{phys}}}
+\newcommand{\hf}{\hbar_{\mathrm{formal}}}
+\newcommand{\Tr}{\operatorname{Tr}_{11}}
+\newcommand{\Kc}{K_{\mathrm c}}             % graph corner (R221 K)
+\newcommand{\Kd}{K_5}                       % coefficient of the positive determinant D_5 (R21 K)
+\newcommand{\UJ}{U_J}                       % coefficient of the positive three-form cubic J (R21 U)
+\newcommand{\Def}{\mathrm{Def}}             % marked defect map
+\newcommand{\Ev}{\mathsf{E}}                % evaluation panel of the marked defect (R222 E)
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+
+\title{\vspace{-2em}% raises the three-line title so that the contents stay on pages 1-2
+Curvature-corrected eleven-dimensional supergravity exists through third order as a local solution of the renormalized quantum master equation\\[4pt]\large Draft. AI-generated results under human direction; not reviewed by human experts.}
+\author{The I8 project (nLab Materials)}
+\date{Draft, \today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Under stated hypotheses, we show that eleven-dimensional supergravity with its eight-derivative \(C\wedge I_8\) correction admits a local perturbative solution of the renormalized quantum master equation through third order in the correction if and only if \(\beta=-1\). Here \(\beta\) is the real coefficient in the Bianchi identity of the dual flux, \(dG_7=\tfrac12G_4\wedge G_4+\beta I_8\), in units with Chern--Simons level one. The eight-form \(I_8\) is the standard one in the Pontryagin classes, and the renormalized master equation is that of a specified two-loop prescription. At \(\beta=-1\) the two-loop quantum anomaly cancels the classical third-order obstruction, and the same value follows independently from either of two local anomaly-inflow hypotheses.
+
+The statement is perturbative and local, about flat space. Classically the deformation extends through second order but is obstructed at third order for every nonzero \(\beta\). When the cube of the correction and the two-loop term are counted at the same order, the obstruction lies in a one-dimensional cohomology group, so a single number decides whether a local solution exists. We compute this number in the semi-topological twist of the theory, which is more amenable to computation, by an exact evaluation of the two-loop graph and a proof that all boundaries are accounted for. We then prove that this twisted test detects the entire ordinary obstruction group. Earlier work had left that open: it tested only a necessary condition, on finitely many configurations in the twist, with an externally supplied normalization.
+
+All results were obtained by AI agents under human direction and have not been reviewed by human experts.
+\end{abstract}
+
+\tableofcontents
+\clearpage
+
+\input{sec-intro}
+\input{sec-setting}
+\input{sec-line}
+\input{sec-arity}
+\input{sec-graph}
+\input{sec-transport}
+
+\clearpage
+\appendix
+\input{app-tree}
+\input{app-group}
+\input{app-ident}
+\input{app-change}
+\input{app-evidence}
+
+\clearpage
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

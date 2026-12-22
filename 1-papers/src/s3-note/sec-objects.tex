@@ -1,0 +1,43 @@
+\section{The objects}\label{sec:objects}
+The fixture, the package, the detector and the classical column below were fixed before any production residue was read; the read \(A_2\) was fixed after the first-prime readout (\S\ref{sec:read}) \st{reported: \ev{work/proof-over-Q/PROOF-S3.md} \S1.1; the static inputs are checked by hash in every consumer run, \ev{work/proof-over-Q/run-p1-p4/STEP-5.txt}}.
+
+\subsection{The fixture and the frozen package}
+%nolabel: definitions
+The fixture is the released set of 262 ten-point test configurations (eight momenta and eight polarizations each, on an isotropic five-plane, with nine three-form legs and one vector-spinor leg), stored in \ev{work/strategy/agent-B/stages/package-v1.1/released_tests.npy} (\hash{b0ecf148}). The two-loop sums are specified and computed by the frozen package version~1.1 of strategy agent B, \ev{work/strategy/agent-B/stages/package-v1.1/}, whose manifest \fn{SHA256SUMS} has SHA-256 \hash{26e975c8}. The first prime was run with version~1.0, \ev{work/strategy/agent-B/stages/package/}, which has the same arithmetic \st{reported: \ev{work/strategy/agent-B/stages/package-v1.1/VERSION.txt}}.
+
+That versions 1.0 and 1.1 compute the same unit sums at \(p_1\) with both orientations was compared on two full units (708 placements, all rows, both orientations) \st{checked, B: \ev{work/strategy/agent-B/stages/package-v1.1/README.md}, section ``Version 1.1''}.
+
+\subsection{The loop rows}
+%nolabel: definitions
+A two-loop theta graph with ten external legs has two trivalent hubs joined by three paths; the five \emph{shapes} \(s\in\{166,256,346,355,445\}\) are the lengths of the three paths (13 edges in all). The graphs carry 12 cubic vertices of the twisted model (seven BF vertices and five J vertices). The external vector sits at one of the two legs of the charged pair; this is the \emph{orientation} \(o\in\{1,2\}\). For each shape and orientation,
+\[
+ X_{s,o}\in\Q^{262},\qquad X_{s,o}(r)=\sum_{i=1}^4\ \sum_{\text{canonical placements }T}\sigma(T)\,(-1)^{n_B(T)}\,D(T)\,I[N_T](r,i),
+\]
+where \(\sigma\) is the Wick sign, \((-1)^{n_B}\) the sign of the Schwinger chart, \(D\) the \(10\times10\) determinant of the external momenta, \(I[N_T]\) the integral of the numerator by the formula of \ev{I8/2-evidence/two-loop/phase3/work/two-loop-strategy/TWO-LOOP-PROOFS.md}, and \(i\) runs over the four horizontal axes. Canonical presentation reduces 2,949,120 ordered placements to 967,680, grouped into 6,720 work units (chunks of at most 480 ordered placements; 0 to 480 canonical placements each, 144 on average; 3,072 units are empty) \st{reported: package README; totals checked by every collection; distribution checked by the S3 release auditor from the \(p_2\) worker logs \ev{work/s3-run-p2/results/}}. Write \(X_o=\sum_sX_{s,o}\), with all five shape signs \(+\).
+
+The integral formula for \(I[N_T]\) is reported in the package, not proved by its author \st{reported: package README, ``What it computes''}; it was tested blind against an independent derivation on one labelled graph per shape, with one common constant \st{checked, B and the \(\pi_0\) agent: \ev{work/twisted/shared/theta-tests/COMPARISON.md}}. Canonical presentation rests on the independence of the presentation, which the package self-test checks on sampled graphs \st{checked, every production self-test}.
+
+\subsection{The read and the two-orientation read}\label{sec:read}
+%nolabel: definitions
+The \emph{read} is \(A_2:=X_2/4\), the orientation-2 sum with all five shape signs \(+\). It was registered in Addendum~05 (25 November), after the first-prime readout; before any result only proportionality for \emph{some} of the 32 sign hypotheses of the two-orientation read had been registered \st{reported: \ev{work/twisted/shared/PREREGISTRATION-S3.md}, item~1; \ev{work/twisted/shared/PREREGISTRATION-S3-ADDENDUM-05.md}; the package README does not fix the relative signs beforehand}. The release's row functional is the two-orientation read \(A:=(X_2-X_1)/8\); stage S0b checked on 32 of the 262 tests that this functional reproduces \(P\) \st{reported: released claim T2-twisted-premise-checks, status ``derived''}, and L6 below proves it on all 262 rows over \(\Q\). The package readout tests all sign assignments of the shapes and of the two orientations (16 hypotheses with one orientation) and reports which pass \st{reported: package README}.
+
+\subsection{The classical column}
+%nolabel: definitions
+\(P\in\Q^{262}\) is the released rational column, key \fn{physical_rows} of \ev{work/audit-twisted/replay/d9/d9-mixed-result.json} (\hash{43c5cbca}). Its denominators have least common multiple 10, its first entry is \(P_0=-12873/5\), and \(\max_r|P_r|=2050952/5\) \st{checked, G1: \ev{work/proof-over-Q/run-p1-p4/STEP-5.txt}}.
+
+\subsection{The detector}
+%nolabel: definitions
+\(D(J)\) is the \(262\times430\) matrix of the attachment map on the released upper space (419 relative generators and 11 lifts). The detector \(N\in\Z^{32\times262}\) has rows \(n_k=\mathrm{primitive}(u_k\cdot\ell)\), with \(u_k\) the primitive basis \fn{u_basis_primitive} of \ev{work/strategy/agent-B/checks/fixture-detector.json} (\hash{08c9a80b}) and \(\ell\) the coefficient rows of \ev{archive/Codex/I8-allorder/night-rank4/morning-affine-tests.json.gz} (\hash{1df2491f}).
+
+The rows of \(N\) span the left kernel of \(D(J)\) on the 262 tests. This rests on the rank 230 of \(D(J)\) over \(\Q\) \st{reported: B, \ev{work/strategy/agent-B/checks/fixture_exact_flint.py} and its output; released as proved, single agent, claim T2-twisted-detector-32}. At three primes G1 checked that \(N\) has rank 32 modulo \(p\), that \(N\cdot M_p\equiv0\) for the package's detector matrix \(M_p\), and that \(P\bmod p\) equals the package column \st{checked, G1, in every consumer run: \ev{work/proof-over-Q/run-p1-p4/STEP-5.txt}}. All 32 entries of \(N\cdot P\) are nonzero \st{checked, G1, same transcript}.
+
+\subsection{The class equation on the detector}
+Under the premises of the twisted route, the class equation on the fixture reads \(A+b^3P\in D(J)\), equivalently
+\[
+ N\cdot A-k=c\,N\cdot P,\qquad b^3=-c,
+\]
+where \(k=N\cdot r(K_{2,\mathrm{link}})\) is the projected lower link term of Hypothesis~7 \st{conditional: \ev{work/twisted/shared/PREREGISTRATION-S3.md}; \ev{work/twisted/shared/TWISTED-STATUS-ADDENDUM-04.md}}. The package's convention is \(b^3=-c\) \st{reported: package README, ``The readout''}. Fix the pivot \(k_0\), the first row with \((N\cdot P)_{k_0}\neq0\) (row 0). Then \(N\cdot A_2=c\,N\cdot P\) holds for some \(c\) if and only if
+\[
+ (N\cdot A_2)_k\,(N\cdot P)_{k_0}-(N\cdot A_2)_{k_0}\,(N\cdot P)_k=0\qquad (k\neq k_0),
+\]
+the \emph{31 conditions}, and then \(c=(N\cdot A_2)_{k_0}/(N\cdot P)_{k_0}\). Because all 32 entries of \(N\cdot P\) are nonzero, the verdict does not depend on the pivot \st{proved, elementary}. The S3 computation tests the link-free form \(k=0\); whether \(k\) vanishes on the detector is part of Hypothesis~7 \st{open}.

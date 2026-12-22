@@ -1,0 +1,56 @@
+\section{Q4(i) at fixed parameter \textperiodcentered{} Recovery of the local Ward field}\label{sec:recovery}
+
+\begin{hyp}[Fixed analytic data]\label{hyp:fix}
+\begin{itemize}
+\item A Euclidean free system: quadratic master $S^f$, constant pairing with inverse $K$, and one positive form $\ell$.
+\item An equivariant rational contraction $P_\infty$ over the localization at $\ell$, with finite denominator powers and $\DD P_\infty=-K$, where $\DD=D^{(2)}$ acts on both ends at opposite momenta.
+\item Profiles
+\[
+ P_L=\sum_{n=1}^Ng_n(L\ell)R_n,\qquad g_n(v)=1-e^{-v}\sum_{a=0}^{n-1}\frac{v^a}{a!},\qquad R_n=\frac{(n-1)!\,B_n}{\ell^n},
+\]
+where the $B_n$ are the polynomial coefficients of $t^{n-1}e^{-t\ell}dt$ after equal powers are combined. Scalar presentations are prescribed.
+\item The upper law: $K+\DD P_L=K^\uparrow_L$, with $K^\uparrow_L$ the actual upper kernel. For the simple law, $\DD B_1=-\ell K$ and $\DD B_{n>1}=0$, so $K^\uparrow_L=e^{-L\ell}K$. The doubled profile has $K^\uparrow_L=(1+L\ell)e^{-L\ell}K$.
+\item The weight $(\mu^2t)^\eta$ on each time density, and subtraction of the bridgeless rank-two poles on regulated trees over the whole family.
+\end{itemize}
+\end{hyp}
+Differentiating $K+\DD P_L$ in $L$ gives $e^{-L\ell}$ times a polynomial whose coefficients are the $\DD B_n$; this is the equivalence of the two forms of the simple law. After rescaling $\ell\mapsto\ell/L$, both upper kernels are a polynomial in $\ell$ times $e^{-\ell}$ times the constant $K$. So they are smooth at $\ell=0$ and rapidly decreasing, uniformly in $L\in(0,1]$. This is the rescaled upper estimate used below.
+
+\begin{prop}[Analytic field recovery]\label{pr:recovery}
+Under Hypothesis~\ref{hyp:fix}, the renormalized $W_L$ satisfies the exact scale law $W_{L'}=\mathscr W_{L',L}\circ W_L$, variations included. There is a unique local $\Phi=\fr+\hf^2\Gamma+O(\hf^3)$ on the admissible family with
+\[
+ F_L\big(W_L(I)\big)=DW_{L,I}\big[\Phi(I)\big]\pmod{\hf^3}.
+\]
+$\Gamma$ is polynomial in all loads, switch loads included, so each switched coefficient has total-diagonal support. Moreover $D\Phi[\Phi]=0$, and $DW_L$ is injective on insertions.
+\end{prop}
+\begin{proof}
+\emph{Scale law.} Put $T_{L',L}=\exp(\hf(\partial_{P_{L'}}-\partial_{P_L}))$ and $\mathscr W_{L',L}(Y)=\hf\log T_{L',L}e^{Y/\hf}$. The upper law gives $[Q,\partial_{P_L}]=\Delta-\Delta_L$, hence $\mathcal D_{L'}T_{L',L}=T_{L',L}\mathcal D_L$ for $\mathcal D_L=Q+\hf\Delta_L$, and
+\[
+ F_{L'}\big(\mathscr W_{L',L}Y\big)=D\mathscr W_{L',L,Y}\big[F_L(Y)\big].
+\]
+For the doubled line the upper kernel $(1+L\ell)e^{-L\ell}K$ follows from the common double truncation and needs no termwise simple-profile condition. A change from $L$ to a second positive scale uses only a smooth interval of times; at finite exponent one uses that interval and the same counterterm family, which is independent of $L$. The connected Wick semigroup identity holds algebraically before continuation. The scale law holds first at positive lower cutoff and finite exponent, on the whole subtracted family. A varied slot differentiates the complete expression, residue vertex and attachments included. The positive-scale integrations have Gaussian decay in their new chord momenta against the polynomially bounded subtracted vertices. This allows the lower cutoff to be removed and $\eta\to0$ to be taken after differentiation.
+
+\emph{Inverse trees.} Put $E_L=F_L(W_L(I))-DW_{L,I}[\fr(I)]$. Both terms transform by $D\mathscr W_{L',L}$. So the least possibly nonzero loop coefficient $e(L)$ obeys
+\[
+ e(L')=U_{L',L}\,e(L),
+\]
+where $U$ is the derivative of tree evolution at the tree background. For a fixed $L_*>0$ and $L<L_*$ write $e(L)=U_{L,L_*}e(L_*)$. At fixed arity only finitely many trees occur. Their connectors $P_L-P_{L_*}$ sit at external subset sums and are analytic down to $L=0$, and the other vertices are at $L_*$. Hence $e(0^+)=U_{0,L_*}e(L_*)$ exists. Since the tree evolution is invertible on these finite trees, $e$ vanishes identically once its limit vanishes.
+
+\emph{Locality.} Rescale $t_{\rm prop}=Lt'$ and the loop momenta by $L^{-1/2}$. After continuation and subtraction, each homogeneous piece of the residual is
+\[
+ L^{N-(11b+D)/2}\big(\log(mL)\big)^v\,f(\sqrt L\,k),\qquad f(-k)=(-1)^Df(k),
+\]
+with $N$ integral and $D$ the numerator degree; the same holds termwise for inhomogeneous polynomial presentations. The scale $m$ enters only through $\log(mL)$, because each regulated factor is $(mL)^\eta$ times real ratio powers and the pole vertices are independent of $m$. An upper self-contraction is integrated against the rescaled vertices before Taylor expansion, by the rescaled upper estimate.
+\begin{itemize}
+\item At tree level the limit is zero, because $DW^{\rm tree}_L\to1$ and the upper kernel tends to $K$.
+\item At one loop, Taylor order $a\equiv D\pmod2$ makes every power strictly half-integral. There is no constant term, so the one-loop residual vanishes on every input, varied ones included.
+\item At two loops the nonpositive powers are local Taylor polynomials. Finiteness of $e(0^+)$ removes negative powers and power-zero logarithms from the sum: a power-zero polynomial in $\log(mL)$ with a finite limit is constant. The constant term $\Gamma$ is therefore polynomial in all loads and \emph{independent of $m$}, provided the inputs and jets carry no other explicit scale dependence.
+\end{itemize}
+
+\emph{Reading the logarithm.} In the two-loop Euclidean action the only explicit scale logarithm is $\log(\mu^2L)$ times the tree transport of $\mathcal B_{\log}=\sum_qd_qC_q$. Each core contributes $(\mu^2L)^{d_q\eta}/\eta$, and the regulated attachments cancel their own logarithmic derivatives. After subtracting $DW_L[\fr]$, the coefficient of $L^0\log L$ in the residual is $\delta_{\fr}\mathcal B_{\log}$. Finiteness of $e(0^+)$ forces
+\[
+ \delta_{\fr}\mathcal B_{\log}=0 .
+\]
+This uses one scale logarithm per core with its edge count, and the finiteness of the first residual. It does not use the limit of a separately expanded upper trace.
+
+\emph{Recovery, injectivity, consistency.} Recovery by trees gives the law, with only the tree part of $DW_L$ needed on the new order-two term. At the least loop and label order, invertibility of the tree derivative gives injectivity and uniqueness. Since $\mathcal D_L^2=0$ and $DF_{L,Y}[Z]=e^{-Y/\hf}\mathcal D_L(e^{Y/\hf}Z)-F_L(Y)Z/\hf$, differentiating the law along the odd field $\Phi$ gives $DW_L[D\Phi[\Phi]]=0$; the graded-symmetric $D^2W_L$ vanishes on the repeated odd argument. Injectivity then gives $D\Phi[\Phi]=0$. \src{QC I §§2--4 (5)--(9), (13)--(14), (3)--(4); R224 review/FAMILY; R38 audit/WICK §5}.
+\end{proof}

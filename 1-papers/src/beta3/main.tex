@@ -1,0 +1,163 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,array,calc,xcolor}
+\usepackage[margin=26mm]{geometry}
+\usepackage[hyphens]{url}
+\usepackage{tikz-cd,mathrsfs}
+\usepackage[hidelinks,unicode,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Curvature-corrected eleven-dimensional supergravity exists through third order as a local solution of the renormalized quantum master equation},pdfauthor={The I8 project (nLab Materials)},pdfsubject={AI-generated results under human direction. No human expert review.}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\setcounter{tocdepth}{2}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{corollary*}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{hypothesis}[theorem]{Hypothesis}
+\newtheorem{inputs}[theorem]{Inputs}
+\newtheorem{oneinput}[theorem]{Input}
+\newtheorem{computation}[theorem]{Computation}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% ---------- status labels ----------
+% proved here | proved in the companion | proved in the research record | computed exactly (replayable)
+% | certified by modular rank bounds | pending | choice | identification
+\newcommand{\st}[1]{\textsf{\small[#1]}}
+% evidence pointers: round and file, e.g. \ev{R222 structure/DETECTOR \S1}
+\newcommand{\ev}[1]{{\small\textsf{#1}}}
+
+\makeatletter
+% ---------- named inputs (Section 2.6); the keys are source anchors only and never print ----------
+% \inpdef{key}{noun phrase}{Capitalized label}
+\newcommand{\inpdef}[3]{\expandafter\def\csname inpn@#1\endcsname{#2}\expandafter\def\csname inpc@#1\endcsname{#3}}
+\newcommand{\inp@chk}[1]{\ifcsname inpn@#1\endcsname\else\errmessage{Unknown input key #1}\fi}
+\newcommand{\Inn}[1]{\inp@chk{#1}\hyperref[inp:#1]{\csname inpn@#1\endcsname}}% noun phrase only
+\newcommand{\In}[1]{the \Inn{#1}}%  the noun phrase
+\newcommand{\Inc}[1]{The \Inn{#1}}% at the start of a sentence
+\newcommand{\Incap}[1]{\inp@chk{#1}\hyperref[inp:#1]{\csname inpc@#1\endcsname}}% capitalized label, linked
+\newcommand{\inpitem}[1]{\inp@chk{#1}\item[\csname inpc@#1\endcsname.]\phantomsection\label{inp:#1}}
+% groups
+\inpdef{M}{model inputs}{Model inputs}
+\inpdef{G}{graph inputs}{Graph inputs}
+\inpdef{P}{inputs of the Euclidean prescription}{Inputs of the Euclidean prescription}
+\inpdef{N}{physical normalization}{Physical normalization}
+\inpdef{OR}{inputs of the Lorentzian prescription}{Inputs of the Lorentzian prescription}
+\inpdef{T}{tree inputs}{Tree inputs}
+\inpdef{C}{comparisons of complexes}{Comparisons of complexes}
+% model
+\inpdef{M1}{complex of local functionals}{Complex of local functionals}
+\inpdef{M2}{component inputs}{Component inputs}
+\inpdef{M3}{comparison of complexes}{Comparison of complexes}
+\inpdef{M5}{lower-order solutions and reference pair}{Lower-order solutions and reference pair}
+\inpdef{M6}{identification of the twisted background}{Identification of the twisted background}
+% comparisons, the detail of the comparison of complexes
+\inpdef{C1}{descent comparison}{Descent comparison}
+\inpdef{C2}{current comparison}{Current comparison}
+\inpdef{C3}{distribution-row comparison}{Distribution-row comparison}
+\inpdef{C4}{positive-row comparison}{Positive-row comparison}
+\inpdef{C5}{incoming-row bound}{Incoming-row bound}
+\inpdef{C6}{four-lift comparison}{Four-lift comparison}
+% graph
+\inpdef{G1}{line bound}{Line bound}
+\inpdef{G2}{strict image}{Strict image}
+\inpdef{G3}{affine bound}{Affine bound}
+\inpdef{G4}{boundary measurements}{Boundary measurements}
+\inpdef{G5}{cocycle property}{Cocycle property}
+\inpdef{G6}{corner homotopy}{Corner homotopy}
+% Euclidean prescription
+\inpdef{P1}{Euclidean prescription}{Euclidean prescription}
+\inpdef{P2}{heat comparison}{Heat comparison}
+\inpdef{P3}{reduced-complex membership}{Reduced-complex membership}
+\inpdef{P4}{heat evaluation}{Heat evaluation}
+\inpdef{Pp}{product comparison}{Product comparison}
+% physical normalization
+\inpdef{N1}{sign and unit conventions}{Sign and unit conventions}
+\inpdef{N2}{physical identification of the first-order class}{Physical identification of the first-order class}
+\inpdef{N3}{Lorentzian real form}{Lorentzian real form}
+\inpdef{N4}{inflow scale}{Inflow scale}
+% Lorentzian prescription
+\inpdef{OR1}{fixed-source Ward identity}{Fixed-source Ward identity}
+\inpdef{OR2}{classical reduction and chart}{Classical reduction and chart}
+\inpdef{OR3}{transport to the twisted heat model}{Transport to the twisted heat model}
+\inpdef{OR4}{reality condition}{Reality condition}
+\inpdef{OR5}{five-wave measurement}{Five-wave measurement}
+% tree inputs
+\inpdef{T1}{common lower functions}{Common lower functions}
+\inpdef{T2}{pole law}{Pole law}
+\inpdef{T3}{full-state condition}{Full-state condition}
+\inpdef{T4}{lift condition}{Lift condition}
+\inpdef{T5}{quartic-normalized reference pair}{Quartic-normalized reference pair}
+\makeatother
+
+% ---------- inline arrows, drawn like displayed tikzcd arrows ----------
+\newcommand{\inlinetikzcd}[1]{\begin{tikzcd}[ampersand replacement=\&,column sep=17pt,cramped,baseline=(\tikzcdmatrixname-1-1.base)]#1\end{tikzcd}}
+
+% ---------- notation (see the notation table in Section 2) ----------
+\newcommand{\I}{\mathcal I}                 % ordinary integrated local BV complex
+\newcommand{\Cp}{C_+}                       % positive joint complex of the unextended E(5|10)
+\newcommand{\e}{\mathrm{e}}                 % shifted scalar reading
+\newcommand{\hb}{\hbar_{\mathrm{phys}}}
+\newcommand{\hf}{\hbar_{\mathrm{formal}}}
+\newcommand{\Tr}{\operatorname{Tr}_{11}}
+\newcommand{\Kc}{K_{\mathrm c}}             % graph corner (R221 K)
+\newcommand{\Kd}{K_5}                       % coefficient of the positive determinant D_5 (R21 K)
+\newcommand{\UJ}{U_J}                       % coefficient of the positive three-form cubic J (R21 U)
+\newcommand{\Def}{\mathrm{Def}}             % marked defect map
+\newcommand{\Ev}{\mathsf{E}}                % evaluation panel of the marked defect (R222 E)
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Ifr}{\I^{\mathrm{fr}}}          % complex of the full minimal frame (Section 6.9)
+\newcommand{\Cpr}{\mathsf C}                % compact fixed-source Lorentzian prescription (Hypothesis 6.25)
+\newcommand{\Vr}{\mathsf V}                 % signed five-wave reading (Hypothesis 6.25, OR5)
+\newcommand{\Htr}{H_{\mathrm{tr}}}          % transport primitive
+
+\title{\vspace{-2em}% raises the three-line title so that the contents stay on pages 1-2
+Curvature-corrected eleven-dimensional supergravity exists through third order as a local solution of the renormalized quantum master equation\\[4pt]\large AI-generated results under human direction. No human expert review.}
+\author{The I8 project (nLab Materials)}
+\date{Revision 15, 22 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For a specified two-loop renormalization prescription, we show that eleven-dimensional supergravity with its eight-derivative \(C\wedge I_8\) correction admits a local perturbative solution of the renormalized quantum master equation through third order in the correction if and only if \(\beta=-1\). Here \(\beta\) is the real coefficient in the Bianchi identity of the dual flux, \(dG_7=\tfrac12G_4\wedge G_4+\beta I_8\), in units with Chern--Simons level one, and \(I_8\) is the standard eight-form in the Pontryagin classes. Classically the correction is obstructed at third order for every nonzero \(\beta\). At exactly that order the two-loop term of the undeformed theory also contributes, and at \(\beta=-1\) it cancels the classical obstruction. The same value follows independently from either of two local anomaly-inflow hypotheses.
+
+We work in formal perturbation theory about flat space at zero flux, counting the cube of the correction and the two-loop term at the same order. The ordinary obstruction group is then one-dimensional, so a single number decides whether a local solution exists. We prove that a calculation in the semi-topological twist detects the whole group, identify the positive twisted group with the cohomology of a finite complex of distributions, and determine exactly the relative sign and magnitude of the classical and two-loop representatives. The criterion holds for a specified Euclidean heat-kernel prescription and, up to three pending clauses of the classical reduction, for a Lorentzian prescription with compactly switched interactions and fixed sources; the transport of the two-loop term to the twist is proved in a companion article and in the public research record. In the matched real gauges of the latter prescription, real lower terms and an imaginary loop parameter admit a real solution whenever the criterion holds.
+
+All results were obtained by AI agents under human direction and have not been reviewed by human experts.
+\end{abstract}
+
+{\small\tableofcontents}
+\clearpage
+
+\input{sec-intro}
+\input{sec-setting}
+\input{sec-line}
+\input{sec-arity}
+\input{sec-graph}
+\input{sec-transport}
+
+\clearpage
+\appendix
+\input{app-tree}
+\input{app-group}
+\input{app-ident}
+\input{app-change}
+\input{app-evidence}
+\clearpage
+\input{app-structure}
+\clearpage
+\input{app-companion}
+
+\clearpage
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

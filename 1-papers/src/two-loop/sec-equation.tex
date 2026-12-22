@@ -1,0 +1,87 @@
+\section{The cancellation equation}\label{sec:equation}
+
+\subsection{Counting}\label{sec:counting}
+\begin{proposition}[order counting]\label{prop:counting}
+\stAud{group-1 audit, G1.1 (b)} Put \(t=\hbar^{1/3}\) and \(\beta=b(\hbar\kappa_{11}^2)^{2/3}\), and assume mass-independent matching with no independent coupling of relative weight nine. A connected graph with \(L\) loops of the light CJS fields and total insertion order \(j\) in \(\beta\) contributes at order \(t^{3L+2j}\). At order \(t^6\), equivalently at relative weight eighteen, exactly two sectors contribute: \((L,j)=(0,3)\), the classical cubic order, and \((L,j)=(2,0)\), pure two-loop supergravity.
+\end{proposition}
+\begin{proof}[Sketch]
+In relative derivative weight a graph has \(r=9L+\sum_v r_v\), with \(r_v=6j_v\) for a vertex of order \(j_v\). The equation \(3L+2j=6\) has the nonnegative solutions \((0,3)\) and \((2,0)\) only. A one-loop graph at weight eighteen would need an insertion of weight nine. Local weight-nine densities exist (for instance the parity-odd gravitational Chern--Simons eleven-forms), but the released low-weight classification leaves no nonzero first-order deformation of weight nine in either parity \cite[appendix ``Details of the low-weight classification'']{I8OrderThree}. Hence the fixed branch has no weight-nine coupling, and a finite local weight-nine term of a restored \(\Gh_1\) is a coboundary, removable by a transported field redefinition. In odd dimension a one-loop ultraviolet Taylor coefficient has gamma factor \(\Gamma(a-j-D/2)\) at half-integral argument, so mass-independent subtraction produces no one-loop logarithmic pole and no positive cutoff power in a Wilson coefficient. In a cutoff scheme a term \(\hbar\kappa^2\Lambda^3R^4\) with \(\Lambda\sim\lP^{-1}\) would shift the apparent order; matching the \(R^4\) coefficient absorbs this shift, after which it must not be counted again. Details: Stage~1, \ev{I8/2-evidence/two-loop/TWO-LOOP-STAGE1.md}; A1, \S A1.1.
+\end{proof}
+
+\begin{remark}
+At fixed independent \(\beta\) the coefficient of \(\hbar^0\beta^3\) is already obstructed by \cite{I8OrderThree}, and no loop correction can change that. Allowing an additional independent lower coupling, or adding a homogeneous term \(H\) to \(S_2\), changes the question: the branch then changes by \((S_1,H)\).
+\end{remark}
+
+\subsection{The class equation}\label{sec:classeq}
+Define the \emph{pure two-loop breaking}
+\[
+ \A=s\Gh_2+\tfrac12(\Gh_1,\Gh_1)
+\]
+at relative weight eighteen, after lower restoration. The first term may be nonlocal; the quantum action principle makes the sum local once the lower Slavnov identities have been restored. The one-loop self-bracket is part of the pure two-loop breaking: \(\Gh_1\) can be finite and nonlocal, and its bracket can contain a local weight-eighteen term even though there is no one-loop pole. On the QAP side the same quantity is the two-loop insertion of the regularized master variation with its forest terms; the two descriptions overlap, and adding both counts the breaking twice (A2; A4, eq.~(1)).
+
+\begin{proposition}[cancellation equation]\label{prop:classeq}
+\stAud{group-1 audit, G1.1 (b)} Assume an admissible scheme with matched lower data, restored lower Slavnov identities (including the degree-five one-insertion Ward equation) and the counting of Proposition~\ref{prop:counting}. Then the restored effective action satisfies the weight-eighteen Slavnov identity if and only if there is a local functional \(B_{18}\) of ghost number zero with
+\[
+ sB_{18}+\A+b^3O=0 .
+\]
+Consequently cancellation of the order-three obstruction requires the class equation
+\[
+ [\A]=-b^3[O]\qquad\text{in } H^1 \text{ of the local BV complex at weight 18}.
+\]
+\end{proposition}
+\begin{proof}[Sketch]
+Expand the restored effective action in \(t\). The grade-six coefficient of its Slavnov curvature is \(s_0B_{18}+b^3O+\A\), where \(B_{18}\) collects the local order-eighteen counterterms and the cubic-order classical coefficient \(S_3\). The two contributing sectors are those of Proposition~\ref{prop:counting}. Taking local cohomology classes removes \(sB_{18}\). See A1, \S A1.1, and A3, \S``The conditional M-theory prediction''.
+\end{proof}
+
+We write \(X=\A+b^3O\) for the matched sum. Cancellation is the statement that \(X\) is exact in the local complex; the remainder of this paper is about testing that statement.
+
+\begin{proposition}[matched scheme independence]\label{prop:schemeindep}
+\stAud{group-1 audit, G1.1 (b), with the matching definition corrected} Let two admissible prescriptions of the same physical BV theory have matched lower data (in the sense of \S\ref{sec:matching}, in particular the same nonlocal \(\Gh_1\)). Then their pure breakings differ by a local coboundary: \(\A'-\A=sB\) in common coordinates, modulo a divergence. In particular the class \([\A]\), the class equation and every valence projection of it are scheme independent after matching.
+\end{proposition}
+\begin{proof}[Sketch]
+The finite order-two difference of the two effective actions is local once \(D_1=\Gh_1'-\Gh_1=0\) in matched coordinates, by the local extension argument, up to transported canonical changes; its variation shifts the breaking by \(sB\). In general \(\A'-\A=sD_2+(\Gh_1,D_1)+\tfrac12(D_1,D_1)\). Different lower deformations define different comparison problems. A difference of two regulators cannot determine the absolute value of the common class. A1, \S A1.1; A3, \S``Proof of matched prescription independence''.
+\end{proof}
+
+\begin{remark}[a fully supersymmetric regularization]\label{rem:wardPreserving}
+\stAud{P7} If a regularization of pure CJS preserved the full local supersymmetry Ward identities exactly, then \([\A]=0\). Since \([O]\ne0\), the class equation would fail and cancellation would be excluded. Preservation of a specified rigid subgroup leaves the question open. This is why the released overview, \S3.6, states the cancellation condition ``after matching the lower-order data in an admissible renormalization scheme'' and adds that a regularization preserving the full Ward identities would exclude cancellation \cite{I8Overview}. Admissibility, with restoration and matched finite lower data, is the assumption needed for the question to be open. None of dimensional reduction, unitarity-based constructions or the pure-spinor formulation currently supplies the restoration proof required for an exactly supersymmetric scheme of pure CJS (A1, \S A2.0). A survey of the pure-spinor and worldline constructions (\S\ref{sec:purespinor}) confirms this and locates the open step: the Cederwall--Karlsson prescription leaves the ordinary loop momenta under a cutoff, and no identity is known for the joint Cartan/apex/short-time corner of its regulated operator algebra. Tests of 20--21 November found that its own smoothing is not BRST-covariant after the auxiliary integration (\S\ref{sec:purespinor}).
+\end{remark}
+
+\subsection{Valence descent}\label{sec:descent}
+For the truncations \(C_m\) and \(G_m\) of \S\ref{sec:setting} there is an exact sequence
+\[
+ H^0(C_{m-1})\xrightarrow{\ \partial_m\ }H^1(G_m)\longrightarrow H^1(C_m)\longrightarrow H^1(C_{m-1}) .
+\]
+\begin{proposition}[lifting-step quotient]\label{prop:liftingstep}
+\stL\ (the exact sequence was checked in the group-1 audit, G1.1; the identification with \(H^1_{\rm rigid}(7)/L_7\) was not audited) Suppose \(X\) has a fill below valence \(m\). Its residual at valence \(m\) is a well-defined element of \(H^1(G_m)/\operatorname{im}\partial_m\). In the seven-field stationary transfer of \S\ref{sec:seven}, \(H^1(G_m)\) is the rigid group \(H^1_{\rm rigid}(7)\) and \(\operatorname{im}\partial_m=L_7\) is generated by the compatible lower changes \(D_1h_6+D_2h_5+D_3h_4\). A Wess--Zumino-consistent leading row must in addition extend through the outgoing equations.
+\end{proposition}
+\begin{proof}[Sketch]
+This is the long exact sequence of the filtration. The identification with the rigid quotient uses the stationary comparison of CHI9 and B5. TWO-LOOP-PROOFS, \S S1; B5, \S B5.1.
+\end{proof}
+
+\begin{lemma}[finite systems suffice]\label{lem:stabilization}
+\stL\ At fixed weight each finite jet of the problem is finite dimensional. The images of the longer compatible affine solution spaces stabilize at each stage. Hence, if every complete finite system has a solution, so does the formal local problem; the same counterterm coefficients must then work across all kinematic configurations.
+\end{lemma}
+The stabilization statement is used in the finite criterion of \S\ref{sec:criterion}, where the strategy audit checked it (P1).
+
+\begin{remark}[two different exclusion routes]
+Because \([O]\ne0\), a vanishing anomaly class excludes cancellation without any reference to the classical condition \(\chi_9\) of \S\ref{sec:chi9}. That condition is needed only to compare \emph{values} of a nonzero anomaly with the obstruction through the released ten-point scalar. This observation set the order of work in the supervised loop: anomaly side first.
+\end{remark}
+
+\subsection{Higher orders}\label{sec:higherorders}
+Could a rescue at weight eighteen fail at a higher order? Strategy agent A examined this on 21 November (see \emph{Provenance and status}; \ev{work/strategy/agent-A/outbox/RESPONSE-005.md}, \ev{-007.md}; replays in \ev{work/strategy/agent-A/falsify/}). Everything in this subsection is single-agent work, with the agent's sub-labels; it was rechecked in the audit of the higher-order claims \stAud{higher-order audit, 30 November 2026: verified with corrections} (\ev{I8/2-evidence/audits/higher-order/AUDIT-higher-order.md}; see \emph{Provenance and status}).
+
+\emph{Counting} (proved). With \(q=(\hbar\kappa_{11}^2)^2\), so that \(\beta^3=b^3q\), a term with \(L\) loops and total insertion order \(m\) (the sum of the orders of its \(S_j\) vertices) contributes at integer order \(n\) when \(9L+6m=6n\), with \(L\) the total loop number, also in brackets of effective coefficients (one-loop terms sit at half-integer orders and enter integer orders through such brackets). Hence \(L\) is even and \(m=n-3L/2\): two-loop terms first meet the deformation at order three (Proposition~\ref{prop:counting}), with one insertion of \(S_1\) at order four, and four loops enter at order six. Intervening lower identities are assumed restored.
+
+\begin{proposition}[a formal rescue at all orders]\label{prop:formalrescue}
+\stAud{higher-order audit, verified with corrections} (proved; replay \ev{falsify/check_orders.py}) Let \(P=S_0+\beta S_1+\beta^2S_2\) and \(C=\tfrac12(S_2,S_2)\). Then \(\tfrac12(P,P)=\beta^3(O+\beta C)\), and the Jacobi identity gives \(sO=0\), \((S_1,O)=-sC\), \((S_1,C)=-(S_2,O)\) and \((S_2,C)=0\). On the ray \(\beta^3=b^3q\) the formal two-loop breaking series \(\mathcal M_2(\beta)=-b^3(O+\beta C)\), with all other formal loop breakings zero, satisfies \(\tfrac12(P,P)+q\mathcal M_2=0\) and \((P,\mathcal M_2)=0\) identically, and its coefficients have the ghost numbers, weights, insertion orders and component gradings that the counting allows. Hence no argument that uses only counting, gradings and the BV consistency (Wess--Zumino) identities of the loop coefficients can exclude a two-loop rescue, at any order.
+\end{proposition}
+On the ray the identity \((P,\mathcal M_2)=0\) follows from \(\tfrac12(P,P)+q\mathcal M_2=0\) by the Jacobi identity, so the consistency identities cannot exclude any rescue; the content of the proposition is that the counting and the gradings admit this \(\mathcal M_2\).
+
+\emph{What ``formal'' leaves out.} \(\mathcal M_2\) is a test object, not computed from any Feynman or QAP functional: it supplies no nonlocal effective action, one-loop matching, forests, measure, unitarity cuts or higher-loop anomaly, and it is stated on one fixed ray \(\beta^3=b^3q\). Genuine loop coefficients obey relations as functionals of the full action that it does not impose: the genuine \(\A\) is a pure-CJS functional, independent of \(S_1\), \(S_2\) and \(b\), while the \(\beta^0\) coefficient of \(\mathcal M_2\) is \(-b^3(S_1,S_2)\), and the genuine one-insertion breaking is linear in \(S_1\). The four-loop coefficient is not a free zero. A loop-specific vanishing theorem or a stronger cohomology comparison would be a new premise and could still falsify the rescue.
+
+\begin{proposition}[the order-four condition]\label{prop:orderfour}
+\stAud{higher-order audit, verified with corrections} (derived) Assume \(sB_{18}+\A+b^3O=0\) (Proposition~\ref{prop:classeq}) after lower restoration, and let \(\widehat{\mathcal A}_{2,1}\) be the matched two-loop breaking with one insertion of \(S_1\), in units of \(q\beta\) and before the insertion of \(B_{18}\). The Slavnov identity holds at weight 24 if and only if \(R_{24}=\widehat{\mathcal A}_{2,1}+(S_1,B_{18})+b^3C\) satisfies \(R_{24}+sB_{24}=0\) for a local \(B_{24}\). Since \(sR_{24}=0\), and a change of the order-three fill by an admissible closed \(H_{18}\) adds \((S_1,H_{18})\), the condition is \([R_{24}]=0\) in \(H^1_{24}\) modulo \((S_1,H^0_{18,\rm adm})\).
+\end{proposition}
+Here \(H^0_{18,\rm adm}\) consists of the classes of the closed changes \(H_{18}\) of the order-three fill that the matching freedom allows; the evidence does not specify it further, and the content of the condition depends on it. The condition does not follow from order three by the consistency identities alone: a closed central ghost-one line \(Z\) of weight 24, adjoined to the formal algebra outside all boundaries and lower images and added as \(\beta Z\) to \(\mathcal M_2\), keeps every consistency identity and the order-three value but violates order four (proved, formally; no such line in CJS is asserted). Whether order three implies the condition in CJS is open; it would be automatic if the relevant quotient of \(H^1_{24}\) vanished. No cheaper detector for \([R_{24}]\) is known, and the weight-eighteen detectors do not transfer by arity alone (heuristic: twelve conserved momenta can span eleven dimensions, so the nine-plane reduction is not automatic).
+
+\emph{Cheap screens} (proved, exact; \ev{falsify/order_four_controls.py}). In the released exploratory flux model, with plane-bracket coefficients \(1,1,3/10,3/70,1/280\) (those of \(\sinh(tz)/t\) at \(t^2=6\); \(p_k\) in the release), the order-four Jacobi polynomial vanishes identically (at the fixture \((1,2,3)\) its terms are \(351/5\), \(-36/5\), \(-63\)). This check is automatic: the bracket with these coefficients is the commutator of an associative exponential product, so its Jacobi identity holds at every order, also at order three, where the classical theory is obstructed; it cannot detect an order-four failure. Under the hypotheses of Proposition~\ref{prop:456}, taken at action weight 26 instead of 20, and B4's hypotheses of polynomial helicity locality, generated kinetic depth and stationary return, in the supersymmetry-ghost-leading sector, at four and five physical fields and action weight 26 the rigid \v{C}ech checks leave no surviving target. The screens do not decide the order-four condition.

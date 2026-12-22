@@ -1,0 +1,174 @@
+\section{The reduced-product corollary}\label{sec:reduced}
+
+This section answers request E3 for reduced analytic products on its stated domain. Its dependencies are as follows. The full-frame route of Sections~\ref{sec:finite}--\ref{sec:chain} does not use this section. The simple-start relative construction, Theorem~\ref{th:reduced}(i)--(ii), uses neither the compact source law nor the same-gauge comparison. The heat reading, Theorem~\ref{th:reduced}(iii), invokes (R6), hence Corollary~\ref{co:simple}. Starting from the compact prescription E's (c) adds (R5).
+
+\paragraph{Split and maps.}
+\begin{itemize}
+\item[(R1)] Use the actual linear Q1 coordinates, including the cotangent correction of the Lorentz ghost, in which the \emph{free} differential and the pairing split. The free fibre doublet is $w=(a,c^*)$ and $v=Q_fw$; we keep $s_f$ for the interacting master.
+\end{itemize}
+Let $q\colon F\to R$ and $j\colon R\to F$ be the polynomial free field maps with
+\[
+ qj=1,\qquad qD_f=D_rq,\qquad D_fj=jD_r,\qquad q^{\otimes2}K_f=K_r,
+\]
+using reversed momentum and graded transposes on dual flags. Put $\se=q^*$, which pulls back retained functionals, and $\pi=j^*$, which sets the free fibre to zero. The stationary map $\varrho$ sets $w=0$ and eliminates $u=(a^*,c)$ by its Euler equations, sources included. It satisfies
+\[
+ \varrho\,\se=1,\qquad D\varrho_{\se J}=\pi,\qquad D\varrho[R_f]=R_r\circ\varrho .
+\]
+At the full master $I_*$ put $J_*=\varrho(I_*)$ and $\varpi=D\varrho_{I_*}$ (E's $\varpi$). In general $\varpi\neq\pi$: $\pi$ is the free projection on fields, $\varpi$ the interacting derivative on cochains.
+
+\begin{lem}[Restriction]\label{le:restriction}
+Let $f0$ be a full Euclidean product satisfying Hypothesis~\ref{hyp:fix}. Define the reference $r0$ by
+\[
+ P_{r0,\eta}=q^{\otimes2}P_{f0,\eta},\qquad K^\uparrow_{r0}=q^{\otimes2}K^\uparrow_{f0},
+\]
+for each regulated summand before subtraction, with the same scalar powers, numerator convention, scale, Wick signs, tests and counterterm rule. Then wherever both family laws hold,
+\[
+ W_{f0}(\se J)=\se\,W_{r0}(J),\qquad \Phi_{f0}(\se J)=\se\,\Phi_{r0}(J).
+\tag{\ref{sec:reduced}.R}
+\]
+The same holds for extended fields on a fixed-free profile path when the reduced odd edge is the projection and $q$ is fixed on the path. In particular, $H_f\circ\se=\se\circ H_r$ for the corresponding primitives.
+\end{lem}
+\begin{proof}
+Each derivative of a vertex $\se J=J\circ q$ supplies one $q$ on each incident field vector. Both ends of every internal line are therefore tested through $q$, self-edges included. So every regulated graph uses exactly $q^{\otimes2}P_{f0,\eta}$, including switches, labelled vacuum terms and retained-direction derivatives. Mixed entries of $P_{f0}$ never occur.
+
+Extracting a pole is linear and commutes with the fixed substitution. The pole is reinserted on regulated trees whose vertices are again retained-only. This gives $W_{f0}\circ\se=\se\circ W_{r0}$ and $DW_{f0}|_{\se J}\,\se=\se\,DW_{r0}|_J$.
+
+The free differential commutes with $\se$. The upper Laplacian and the bracket of two pulled-back functionals use exactly $q^{\otimes2}K^\uparrow_{f0}$ and $q^{\otimes2}K_f=K_r$, so $F^f_L\circ\se=\se\circ F^r_L$. This kernel is automatically $r0$'s own upper kernel, since
+\[
+ \DD_rq^{\otimes2}P_{f0}=q^{\otimes2}\DD_fP_{f0}=q^{\otimes2}(K^\uparrow_{f0}-K_f).
+\]
+Subtracting the two Ward identities gives $DW_{f0}|_{\se J}[\Phi_{f0}(\se J)-\se\Phi_{r0}(J)]=0$. Injectivity on the \emph{full} family proves (\ref{sec:reduced}.R), whatever the components of the direction.
+
+On a profile path use $P+dt\,X$. The extra kernel $-\dot P+\DD X$ projects because $q$ is constant and a chain map. No $r_t$ or moving chart occurs.
+\end{proof}
+
+\begin{rem}[Admissibility; the block-diagonal case]
+Write $P_{f0,\infty}=-\tfrac12(h_f\otimes1+1\otimes h_f)K_f$ with $D_fh_f+h_fD_f=1$ off the cone. Then $h_r=qh_fj$ satisfies
+\[
+ D_rh_r+h_rD_r=q(D_fh_f+h_fD_f)j=1 .
+\]
+In the symplectic direct sum, $(1\otimes q)K_f=(j\otimes1)K_r$. Hence the projected line is exactly the simple line of $h_r$, and $\DD_rq^{\otimes2}B_{f1}=-\ell K_r$. No side condition $h_r^2=0$ is used, and the presentation of $h_f$ may have come from other linear coordinates. One still needs a contraction of the same free theory. The block-diagonal choice of the first draft is the special case $P_{f0}=P_{r0}\oplus P_{\rm fib}$. The two archived shears need not be identified.
+\end{rem}
+
+\begin{hyp}[Reduced matching]\label{hyp:R}
+\begin{enumerate}[label=(R\arabic*)]
+\setcounter{enumi}{1}
+\item $f0=\Pfr$, the actual endpoint of the profile leg in the coordinates of (R1), and $r0$ is defined by Lemma~\ref{le:restriction}.
+\item $P$ is a reduced product in \emph{the same retained coordinates}, with the same stationary master, $K_r$, $\ell$, scale, volume $\tau$, units and conventions. Its numerators satisfy $\DD_rB_1=-\ell K_r$ and $\DD_rB_{n>1}=0$; E's Hypothesis 6.1 P1(c) contains both identities. If metric variables are used instead, first match the linear factor, then use the cotangent lift of $h\mapsto2h+s\,h^2$ along a fixed canonical path, keeping $-D\Gamma_s[J_s]$.
+\item Proposition~\ref{pr:recovery} holds for $f0$, $r0$ and $P$. Theorem~\ref{th:Q4} holds on the reduced straight segment from $r0$ to $P$.
+\item \emph{(Optional, Lorentzian start.)} Theorems~\ref{th:same}, \ref{th:Q2} and the profile leg.
+\item \emph{(Heat reading only.)} Corollary~\ref{co:simple}, and the chain section $L$ with homotopy $k$ built from the canonical splitting $U$ of \src{r05/controller/direct §2}.
+\end{enumerate}
+\end{hyp}
+
+\paragraph{The reduced straight segment.} Pad to the largest power $N$ and put $R_n=(n-1)!B_n/\ell^n$. Interpolate linearly from $r0$ to $P$ and take
+\[
+ X_L=g_{N+1}(L\ell)\,\mathfrak h_r\sum_n\dot R_n,\qquad \mathfrak h_r=\tfrac12(h_r\otimes1+1\otimes h_r).
+\]
+Then $\DD_rX_\infty=\sum_n\dot R_n$, because $\DD_r\sum\dot R_n=0$. The vertical kernel is
+\[
+ \sum_n\big(g_{N+1}-g_n\big)(L\ell)\,\dot R_n .
+\]
+Each difference is $e^{-v}\sum_{a=n}^{N}v^a/a!$, so each term is $L^n$ times a polynomial in $L\ell$ times $e^{-L\ell}$ times the numerator. It is smooth and rapidly decreasing after rescaling. At small momentum the numerator of $X_L$ is regular, because $g_{N+1}(v)=O(v^{N+1})$ dominates the denominators of $\mathfrak h_r\dot R_n$, which are at most $\ell^{N+1}$. Every intermediate point satisfies the simple-upper law. No generator occurs, and $\Gamma_{rP}-\Gamma_{r0}=\partial_rH_r$. If $P=r0$, the leg is constant and $H_r=0$. A rational inverse alone, without the finite-time upper law, would not suffice; an asymptotic homotopy does not fix the finite-time upper law.
+
+\begin{thm}[Reduced comparison]\label{th:reduced}
+Assume (R1)--(R4).
+\begin{enumerate}[label=(\roman*)]
+\item There is a local $T=\varrho+\hf^2C$ with
+\[
+ DT_I\big[\Phi_{\rm in}(I)\big]=\Phi_{rP}\big(T(I)\big)\pmod{\hf^3}
+\]
+on the whole admissible family, where $\Phi_{\rm in}=\Phi_{f0}$ and $C=C^0:=C_{\rm rel}-H_r\circ\varrho$. Under (R5) the same holds with $\Phi_{\rm in}=\widehat\Phi$ and
+\[
+ C=D\varrho\big[g_c-H_{\rm prof}\big]+C^0 .
+\]
+\item At the master, $\varpi\,\Gamma_{{\rm in},*}-\Gamma_{rP}(J_*)=s_rC_*$.
+\item Under (R6), with $\mathcal M=i^*V\sigma$,
+\[
+ \mathcal A-\mathcal ML\,\Gamma_{rP}(J_*)=s_{\rm mod}\Big[H_{\rm mod}+\mathcal M\big(k\Gamma_{f0,*}+LC^0_*\big)\Big].
+\]
+\end{enumerate}
+\end{thm}
+\begin{proof}
+\emph{Step 1.} Lemma~\ref{le:restriction} gives $\Gamma_{f0}\circ\se=\se\circ\Gamma_{r0}$.
+
+\emph{Step 2.} The defect $\mathcal B=D\varrho[\Gamma_{f0}]-\Gamma_{r0}\circ\varrho$ is odd. It vanishes on $\se$, by Step 1 together with $D\varrho_{\se J}=\pi$, $\pi\se=1$ and $\varrho\se=1$. It is $\partial_\varrho$-closed. Indeed, differentiating $D\varrho[R_f]=R_r\circ\varrho$ along the odd $\Gamma_{f0}$, the $D^2\varrho$ terms cancel by graded antisymmetry, so
+\[
+ \partial_\varrho\big(D\varrho[\Gamma_{f0}]\big)=D\varrho\big[D\fr_f[\Gamma_{f0}]+D\Gamma_{f0}[\fr_f]\big]=0,\qquad
+ \partial_\varrho(\Gamma_{r0}\circ\varrho)=\big(D\fr_r[\Gamma_{r0}]+D\Gamma_{r0}[\fr_r]\big)\circ\varrho=0 .
+\]
+The maps vanishing on $\se$ form a subcomplex, because $DF_{\se J}[\se Y]=0$ for such $F$.
+
+\emph{Step 3: relative acyclicity.} Let $N=\ker\pi$. The fibre-count contraction $k_1=w\partial_v/N_{\rm fib}$ on jets, extended by zero on $\se\mathcal R$, satisfies $Q_fk_1+k_1Q_f=1-\se\pi$, since $Q_f=Q_r+v\partial_w$ and both summands are subcomplexes. On $m$ slots let $k_m$ be the graded average of $k_1$ over the slots in $N$, and zero on all-retained words. Then
+\[
+ Q_f^{(m)}k_m+k_mQ_f^{(m)}=1-(\se\pi)^{\otimes m}.
+\]
+$k_m$ descends to graded-symmetric inputs, commutes with total derivatives and preserves arity. Let $D_0$ be closed, of parity $j$, with $D_0\circ\se=0$. At its least Taylor order $m$ the free part of $\partial_\varrho$ is $F_m\mapsto Q_rF_m-(-1)^{|F|}F_mQ_f^{(m)}$. So $G=(-1)^j(D_0)_mk_m$ has $\partial_0G=(D_0)_m$ and $G\circ\se=0$. The nonlinear parts raise the Taylor order.
+
+The output count persists under the recursion. Each term carries exactly one cost-two factor, and all other operations are trees or arity-preserving. So the output arity on $m$ inputs of valences $a_j$ stays $\sum(a_j-2)-2$. Each output arity therefore receives finitely many orders, and the recursion converges in the completion. This gives an even $C_{\rm rel}$ with
+\[
+ \partial_\varrho C_{\rm rel}=\mathcal B,\qquad C_{\rm rel}\circ\se=0,
+\]
+unique up to $\partial_\varrho K_{\rm rel}$ with $K_{\rm rel}\circ\se=0$.
+
+\emph{Step 4: composition.} With $\Gamma_{\rm in}-\Gamma_{\rm out}=\partial C$ for a leg $1+\hf^2C$, the legs are $1+\hf^2C_f$, $\varrho+\hf^2C_{\rm rel}$ and $1-\hf^2H_r$. Here $C_f=g_c-H_{\rm prof}$ for the Lorentzian start and $C_f=0$ for the simple start. Composing gives (i). At $I_*$ we have $\fr_f(I_*)=0$, so $(\partial_\varrho C)(I_*)=s_rC_*$, which is (ii).
+
+\emph{Step 5: heat reading.} $U$ takes the full master to the reduced master plus the free fibre, with $\pi U=\varpi$ on cochains (Proposition~\ref{pr:Q1}(b)). Put
+\[
+ L=U^{-1}\se,\qquad \varpi L=1,\qquad k=U^{-1}k_{\rm fib}U,\qquad 1-L\varpi=s_fk+ks_f,\qquad \varpi k=0 .
+\]
+The last identity holds because $k_{\rm fib}$ has image in positive fibre count. By (ii) at the simple start, and since $s_f\Gamma_{f0,*}=0$,
+\[
+ \Gamma_{f0,*}-L\Gamma_{rP}(J_*)=s_f\big(k\Gamma_{f0,*}+LC^0_*\big).
+\]
+Apply $\mathcal M$ and add Corollary~\ref{co:simple}.
+\end{proof}
+
+\begin{rem}[Representatives and transported solutions]\label{re:Xr}
+For the matched full simple endpoint, (ii) reads
+\[
+ \varpi\,\Gamma_{f0,*}-\Gamma_0=s_rC^0_*,\qquad \Gamma_0:=\Gamma_{rP}(J_*),
+\]
+Here $r0$ is the literal retained restriction of $f0$ and $\Gamma_{rP}-\Gamma_{r0}=\partial_rH_r$; the choice $rP=r0$ permits $H_r=0$. E's P3 holds directly for its product (a). What the relative comparison supplies is compatibility of (a) with a start on the full frame, under the relative comparison assumptions; a separately chosen reference needs its own proof. Starting instead from the actual ordinary position law, the common chart uses $C=C^0+D\varrho[g_c-H_{\rm prof}]$, and with $\varpi\Gamma_{f,*}-\Gamma_r=s_rC_*$ a full lower history is transported by
+\[
+ A_r=\varpi A,\qquad B_r=\varpi B+\tfrac12\varrho''[A,A],\qquad X_r=\varpi X+\varrho''[A,B]+\tfrac16\varrho'''[A,A,A]+h^2C_* .
+\]
+These signs depend on the stated input direction and must be rederived for another. Equality of cohomology classes alone does not justify differentiating the map comparison: the differentiated statements of Section~\ref{sec:variation} use the maps themselves. \src{INTERFACE; P01/real/REALITY §5; P04/dictionary §1}.
+\end{rem}
+
+\begin{prop}[Changing the reference]\label{pr:square}
+Let two full references $f0,f1$ be joined at fixed free data, and let the reduced path be the projection of the full one. Write $\Gamma_{f1}-\Gamma_{f0}=\partial_fH_f$ and $\Gamma_{r1}-\Gamma_{r0}=\partial_rH_r$, and normalize $C_i\circ\se=0$. Then
+\[
+ C_1-C_0-D\varrho[H_f]+H_r\circ\varrho=\partial_\varrho K,\qquad K\circ\se=0 .
+\]
+\end{prop}
+\begin{proof}
+Pushforward $F\mapsto D\varrho[F]$ and pullback $F\mapsto F\circ\varrho$ commute with the Hom differentials; the $D^2\varrho$ terms cancel. So $\partial_\varrho$ kills the left side. The left side vanishes on $\se$ by $H_f\circ\se=\se\circ H_r$ (Lemma~\ref{le:restriction}) and $D\varrho_{\se J}=\pi$. Relative acyclicity (Step 3) gives $K$.
+\end{proof}
+
+\paragraph{Status.} Every step above was checked, signs included, and the replays \src{descent.py}, \src{history.py}, \src{kernel.py} and \src{higher.py} match their logs. With Lemma~\ref{le:restriction}, the earlier open identification of the archived shears is no longer needed: $r0$ is defined as the projection of the actual endpoint. What remains is the following.
+\begin{enumerate}
+\item E's P1 designates its chosen reduced analytic product, E's (a), in the retained component variables of E's Definition~2.1; these are the coordinates of (R1). The retained restriction $r0$ is one particular reference for (a), and a separately chosen (a) is compared with it by the reduced straight segment under (R3)--(R4). E's P1(c) supplies the simple-upper identities, with the per-power grading of Section~\ref{sec:conv}.
+\item Theorem~\ref{th:reduced}(iii) gives the induced reading $\mathcal ML$. A different closed lift changes it by an explicit boundary, in agreement with the chosen-lift reading of E's Proposition~6.8 and the classical reading of E, Theorem~2.6. Agreement with an independently normalized chart is MH (Section~\ref{ssec:coframe}). If $(\mathcal ML-N)\Gamma_{rP}=s_{\rm mod}D$ for a specified other map $N$, add $D$ to the primitive.
+\item Part (iii) inherits Hypothesis~\ref{hyp:Ncan}.
+\end{enumerate}
+This is not a comparison of independently normalized collision laws. P4 still comes from Section~\ref{sec:heat}.
+
+\begin{cor}[E's reduced P2 in the full model target]\label{co:P2}
+Assume (R1)--(R4) and (R6), including the classical endpoint identification, and let $\Gamma_0=\Gamma_{rP}(J_*)$ for a matched analytic product E's (a). Then, with $\mathcal M=i^*V\sigma$ and $L,k$ as in Theorem~\ref{th:reduced},
+\[
+ \mathcal A-\mathcal ML\,\Gamma_0=s_{\rm mod}\Big[H_{\rm mod}+\mathcal M\big(k\Gamma_{f0,*}+LC^0_*\big)\Big].
+\]
+Starting from the compact prescription instead, under (R5) as well, the primitive is $H_{\rm mod}+\mathcal M(H_{\rm prof}-g_c)_*+\mathcal M(k\widehat\Gamma_*+LC_*)$; the two primitives have equal differentials. If the induced class map of $\mathcal ML$ agrees with the calibrated M6 map $\mathfrak t_{\rm M6}$ on this class, then
+\[
+ [\mathcal A_{\rm heat}]=\mathfrak t_{\rm M6}[\Gamma_0]
+\]
+in the full target cohomology of the model, before the ten-input scalar reading. This is E's P2. No inversion of the twist enters, and an independently selected chart requires its own agreement (MH).
+\end{cor}
+\begin{proof}
+Let $\gamma$ be closed with $\varpi\gamma-\Gamma_0=s_rc$. Since $\varpi L=1$, $1-L\varpi=s_fk+ks_f$ and $L$ is a chain map,
+\[
+ \gamma-L\Gamma_0=s_fk\gamma+L(\varpi\gamma-\Gamma_0)=s_f(k\gamma+Lc).
+\]
+For the simple start take $\gamma=\Gamma_{f0,*}$ and $c=C^0_*$ (Remark~\ref{re:Xr}); apply $\mathcal M$, which is a chain map, and add Corollary~\ref{co:simple}. For the compact start take $\gamma=\widehat\Gamma_*$ and $c=C_*$, and add Corollary~\ref{co:endpoint}. Both identities express $\mathcal A-\mathcal ML\Gamma_0$ as an $s_{\rm mod}$-boundary, so their primitives differ by a cycle. The last statement is the class form under the stated agreement. \src{Joint review READ-ME}.
+\end{proof}

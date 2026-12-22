@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,array,calc,xcolor}
+\usepackage[margin=26mm]{geometry}
+\usepackage[hyphens]{url}
+\usepackage{upquote}% straight quotes in verbatim, so that the printed commands can be copied (session 3)
+\usepackage[hidelinks,unicode,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Can twisted supergravity settle the curvature corrections of eleven-dimensional supergravity? A first exact two-loop test},pdfauthor={The I₈ Project (nLab Materials)},pdfsubject={The twisted two-loop term on a finite test, computed exactly over Q; physical reading conditional}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% ---------- status labels ----------
+% Every claim carries one of: proved, checked, reported, forecast, heuristic, conditional, open,
+% optionally followed by the agent who supplied it and the agent who verified it.
+\newcommand{\st}[1]{\textsf{\small[#1]}}
+% Evidence pointers: paths relative to 2-evidence/two-loop/s3-over-Q/ (a mirror of the project workspace);
+% paths beginning with I8/ are files of the public record itself.
+\newcommand{\ev}[1]{{\small\nolinkurl{#1}}}
+\newcommand{\fn}[1]{{\small\nolinkurl{#1}}}% a file name or key, not a path
+\newcommand{\hash}[1]{{\small\texttt{#1}}}
+
+% ---------- notation ----------
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+
+\title{Can twisted supergravity settle the curvature corrections\\ of eleven-dimensional supergravity?\\ A first exact two-loop test}
+\author{The I\(_8\) Project (nLab Materials)}
+\date{30 November 2026}
+
+\begin{document}
+\maketitle
+
+\input{sec-abstract}
+
+
+\input{sec-intro}
+\input{sec-objects}
+\input{sec-target}
+\input{sec-predictions}
+\input{sec-method}
+\input{sec-trust}
+\input{sec-scope}
+\input{sec-replay}
+\input{sec-provenance}
+{\small
+\bibliographystyle{plain}
+\bibliography{references}}
+
+\appendix
+\input{app-seals}
+\end{document}

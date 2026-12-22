@@ -1,0 +1,104 @@
+\section{Change of prescription: proof of Proposition~\ref{pr:transport}}\label{app:change}
+\label{ssec:change}
+
+For a general local prescription write its local Ward operation on whole actions as
+\[
+   \Phi(S)=\tfrac12\{S,S\}+\hbar W_1(S)+\hbar^2W_2(S)+O(\hbar^3),
+\]
+and put \(\mathcal W_1=W_1(S_0)\), \(R=DW_1|_{S_0}\) and \(\mathcal W_2=W_2(S_0)\). Then \(\mathcal W_1\) has ghost one and \(\mathcal W_2\) ghost one, and \(R\) is an odd linear operator raising ghost number by one. For a prescription homogeneous in density, \(\mathcal W_1\) has density eleven, \(R\) raises density by nine and \(\mathcal W_2\) has density twenty. For inhomogeneous contacts the same symbols denote the full jets. We project the compensated class to density twenty only at the end.
+
+\begin{hypothesis}[P\('\): product comparison]\label{hyp:Pprime}
+(a) \emph{Insertion identities:} \(D\Phi_S[\Phi(S)]=0\) through loop two, with all source variations, so that at \(S_0\)
+\[
+   s\mathcal W_1=0,\qquad sR+Rs=\{\mathcal W_1,-\},\qquad s\mathcal W_2=-R\mathcal W_1 .
+\]
+(b) \emph{Common comparison data:} the second product shares with the analytic one the off-shell domain of polynomial local vertices with compact switches, the free \(Q\) and cross contractions, translation and Spin covariance, finite local order and integration by parts; it agrees on separated clusters with the same ordered free kernels; these compact-product and separated-cluster assumptions apply also to the single-mark family, in which the cluster containing the mark uses the marked product, and the singleton products are local \ev{R224 horizontal/PRODUCT \S1}; the Ward convention is \(Q\widehat{\mathcal T}=\mathcal M[\widehat\Phi]\) with no additive source; the classical part of the Ward law is the ordinary curvature \(\mathfrak r\) on arbitrary inputs, including variations and the deformed classical test family; and all maps used below are defined coefficientwise in the arity completion. Homogeneity of loop contacts is not required.
+
+(c) \emph{Tree normalizations,} as in one of two cases.
+\begin{description}\itemsep1pt
+\item[(c1) Equal unmarked trees,] with separately normalized marks: the marked tree map \(E^{(0)}\) of \eqref{eq:D-comp} below is invertible and locally admissible, and \(E^{(0)}_I\,\mathfrak r(I)=\mathfrak r(I)\) on arbitrary inputs.
+\item[(c2) Unequal unmarked trees:] both products and insertions have the identity tree singleton and the Wick leg count at tree order; all maps are coefficientwise admissible in the arity completion; the unmarked tree comparison is homogeneous in density; \(E^{(0)}_I\,\mathfrak r(I)=\mathfrak r\big(Z^{(0)}(I)\big)\) on arbitrary inputs; the free systems, the reference master and the density-two vanishing are those of R224 horizontal/PRODUCT \S6; and the canonical transport \(V\) along the resulting path of masters is the identity modulo strictly arity-raising terms.
+\end{description}
+\st{assumed} \ev{R223 review/LOOP \S1; R224 horizontal/PRODUCT \S\S1, 3--6.3, structure/SCHEMES \S\S1--3}
+\end{hypothesis}
+
+\begin{proof}[Proof of Proposition~\ref{pr:transport}]
+Substitute the input
+\[
+   S=S_0+z^2A+z^3\Xi_3+z^4B+z^5\Xi_5+z^6X,\qquad\hbar=z^3h .
+\]
+The coefficients \(\Xi_3,\Xi_5\) at odd powers of \(z\) are even BV inputs of ghost number zero; for a prescription homogeneous in density they have densities eleven and seventeen. The coefficients of \(\Phi\) at \(z^3\), \(z^5\) and \(z^6\) give
+\[
+   s\Xi_3=-h\mathcal W_1,\qquad s\Xi_5=-\{A,\Xi_3\}-hRA,\qquad sX+\{A,B\}+\mathcal K(\Xi_3)=0,
+\]
+with \(\mathcal K(\Xi)=\tfrac12\{\Xi,\Xi\}+hR\Xi+h^2\mathcal W_2\).
+\begin{itemize}\itemsep1pt
+\item For a prescription homogeneous in density (this paragraph and the next treat homogeneous contacts), the right side at \(z^3\) is closed of ghost one and density eleven. It is exact because \(H^1(\I_{11})=0\), and by hypothesis \(\mathcal W_1=sU\).
+\item The right side at \(z^5\) is closed by the insertion identities and the derivation law. It has density seventeen, and \(H^1(\I_{17})=0\).
+\item The term \(\Xi_5\) first interacts at \(z^7\).
+\item By the insertion identities, \(s(\tfrac12\{\Xi,\Xi\})=-h\{\mathcal W_1,\Xi\}\) and \(s(hR\Xi)=h\{\mathcal W_1,\Xi\}+h^2R\mathcal W_1\). Hence \(s\mathcal K(\Xi_3)=0\).
+\end{itemize}
+\st{imported: \(H^1(\I_{11})=H^1(\I_{17})=0\)} \ev{R223 horizontal/DESCENT, review/LOOP \S1; R222 structure/SEVENTEEN}
+
+Take \(\Xi_3=-hU\). Then \(\mathcal K(-hU)=h^2\big(\mathcal W_2-RU+\tfrac12\{U,U\}\big)\). A change \(\Xi_3\mapsto\Xi_3+sP\) changes \(\mathcal K\) by the boundary
+\[
+   s\big(\{P,\Xi_3\}+\tfrac12\{P,sP\}-hRP\big).
+\]
+Two homogeneous primitives \(U,U'\) of \(\mathcal W_1\) differ by a closed element of \(\I^0_{11}\). Since \(H^0(\I_{11})=0\), \(U'-U=sP\) for some \(P\in\I^{-1}_{11}\), so \(\Xi_3\) changes by \(-h\,sP\), and by the display the class of \(\mathcal W_2-RU+\tfrac12\{U,U\}\) does not depend on the primitive \(U\). Theorem~\ref{th:line} and Theorem~\ref{th:classical} now give the test
+\[
+   \frac{x^3}{32}+h^2\,\e\big[\mathcal W_2-RU+\tfrac12\{U,U\}\big]=0 .
+\]
+
+To compare with the analytic product, write \(\widehat\Phi\) and \(\widehat{\mathcal W}_1,\widehat R,\widehat{\mathcal W}_2\) for the operation and the data \(\mathcal W_1,R,\mathcal W_2\) of the second prescription. Under P\('\)(b), a diagonal induction on separated clusters gives local maps \(Z=Z_0+\hbar f+\hbar^2g+O(\hbar^3)\) on inputs and \(E_I=E^{(0)}_I+\hbar E^{(1)}_I+\cdots\) on insertions with
+\begin{equation}\label{eq:D-comp}
+   E_I\,\widehat\Phi(I)=\mathfrak r\big(Z(I)\big)+\hbar^2\,\Gamma\big(Z(I)\big)\qquad\text{through loop two},
+\end{equation}
+where \(\Gamma=W_2\) is the two-loop operation of the analytic product (its one-loop operation vanishes by Lemma~\ref{le:oneloop}). Put
+\[
+   I'=Z_0(I_0),\qquad L=DZ_0|_{I_0},\qquad s'=D\mathfrak r|_{I'},\qquad E_0=E^{(0)}_{I_0},\qquad F=[\hbar]\,Z(I_0).
+\]
+In case (c1), \(Z_0=\mathrm{id}\), \(I'=I_0\), \(L=1\), and \(E_0\) is the invertible marked tree map. In case (c2), the identity tree singleton and the tree leg count make \(L\) and \(E_0\) the identity plus strictly arity-raising terms, invertible by triangular inversion on arity-completed local functionals; \(L^{-1}\) below is meant on that space. These linear maps need not be the identity, and an unchanged unmarked tree map does not by itself identify the marked map \(E_0\). Differentiating the classical part of \eqref{eq:D-comp} at the master gives \(E_0s=s'L\). We import the stronger relation
+\begin{equation}\label{eq:D-end}
+   E_0^{-1}\Gamma(I')=\Gamma(I_0)+sP,\qquad E_0^{-1}s'=sL^{-1},
+\end{equation}
+for a local \(P\), with \(\Gamma(I_0)=\Gamma_0\) \ev{R224 structure/SCHEMES \S1 (1); horizontal/PRODUCT \S\S5, 6.2--6.3}. Its proof separates the two cases.
+
+In case (c1), \(E_0s=s\), and the coefficient of \(z^6\) in the classical part of \eqref{eq:D-comp} on the test family \(I_0+z^2A+z^4B\) of a calibrated reference pair gives \(E_0\{A,B\}=\{A,B\}\). Thus \(E_0\) fixes every boundary and the calibrated representative, hence every closed density-twenty term; no arity bound on the separately normalized mark is needed.
+
+In case (c2) there are two steps. First, the canonical transport \(V\) along the path of masters from \(I_0\) to \(I'\) preserves density, as it does for the density-two generator of R224 horizontal/PRODUCT \S6.2, and identifies the two endpoint classes: integrating the derivative of \(\Gamma\) along the path shows that \(V^{-1}\Gamma(I')\) and \(\Gamma(I_0)\) are cohomologous. Second, the marked comparison acts identically on the calibrated line. Here \(E_0\{A,B\}\) is the order-six coefficient of \(\mathfrak r\big(Z_0(I_0+z^2A+z^4B)\big)\), homogeneous for homogeneous unmarked tree maps and \(s'\)-closed, so \(V^{-1}E_0\) maps boundaries onto boundaries and preserves the density-twenty cycles modulo unrestricted boundaries. Iterate \(V^{-1}E_0-1\) on representatives and then project to density twenty: each step strictly raises arity, so a sufficiently high power applied to the calibrated representative starts above BV arity eight. By Theorems~\ref{th:classical} and~\ref{th:line} together, no nonzero class of the line \(H^1(\I_{20})\) has such a representative; a nilpotent endomorphism of a line is zero, so \(V^{-1}E_0\) and its inverse act as the identity there. This step is needed even when the marked map mixes densities, and it is what makes \eqref{eq:D-end} a full cohomological identity rather than one after projection.
+
+The one-loop coefficient gives \(E_0\widehat{\mathcal W}_1=s'F\), so
+\[
+   U_*:=L^{-1}F\qquad\text{satisfies}\qquad sU_*=E_0^{-1}s'F=\widehat{\mathcal W}_1 .
+\]
+
+Now let \(U\) be any local primitive, \(sU=\widehat{\mathcal W}_1\), and put \(D'=U_*-U\), so \(sD'=0\). Then \(Z(I_0-\hbar U)=I'+\hbar LD'+\hbar^2M_2+O(\hbar^3)\) for a local \(M_2\). At \(I=I_0-\hbar U\) the coefficients of \(\hbar^0\) and \(\hbar^1\) vanish on both sides: on the left by \(\mathfrak r(I_0)=0\) and \(\widehat{\mathcal W}_1-sU=0\), on the right by \(\mathfrak r(I')=0\) and \(s'LD'=E_0sD'=0\). The coefficient of \(\hbar^2\) is therefore
+\[
+   E_0\Big(\widehat{\mathcal W}_2-\widehat RU+\tfrac12\{U,U\}\Big)=\Gamma(I')+s'M_2+\tfrac12\{LD',LD'\} .
+\]
+Differentiating the classical comparison \(E^{(0)}_I\mathfrak r(I)=\mathfrak r(Z_0(I))\) twice at \(I_0\) in the closed direction \(D'\) (the constant and linear curvatures do not contribute) gives
+\[
+   E_0\{D',D'\}=\{LD',LD'\}+s'D^2Z_0[D',D'] .
+\]
+Apply \(E_0^{-1}\) and use \(E_0^{-1}s'=sL^{-1}\):
+\[
+   \Big[\widehat{\mathcal W}_2-\widehat RU+\tfrac12\{U,U\}\Big]=[\Gamma_0]+\tfrac12\big[\{D',D'\}\big] .
+\]
+This is a full identity in \(H^1(\I)\) by \eqref{eq:D-end} and the display before it. For \(U=U_*\) the last term vanishes in every density. If \(U_*\) and \(U\) are both homogeneous of density eleven, then \(D'\) is closed of ghost zero and density eleven; since \(H^0(\I_{11})=0\), \(D'=sP\) and \(\{sP,sP\}=s\{P,sP\}\) is exact. Homogeneity of the prescription alone does not suffice, since a closed term of another density may be added to \(U\).
+
+For contacts inhomogeneous in density the density-eleven and density-seventeen arguments of the first part do not apply as stated. Then \(\mathcal W_1\), \(R\) and \(\mathcal W_2\) denote the full jets, and one projects only after compensation. For the lower history transported from the analytic product the compensation exists: with \(f=[\hbar]Z\) and all derivatives at \(I_0\), the choices
+\[
+   \Xi_3=-hU_*,\qquad \Xi_5=-L^{-1}\big(D^2Z_0[A,\Xi_3]+h\,Df[A]\big)
+\]
+kill the \(z^3\) and \(z^5\) terms of \(Z\). The even tree terms through \(z^4\) are unchanged, so the order-six curvature on the right of \eqref{eq:D-comp} is \(E_0\{A,B\}+h^2\Gamma(I')+s'(LX+M)\), with \(M\) the order-six difference of \(Z\) from the pure tree substitution at \(X=0\). All lower curvatures vanish, so at order six only the tree factor \(E_0\) acts on the left. Since \(X\) ranges over all local actions, \eqref{eq:D-end} gives full solvability at order six exactly at the signed condition \ev{R224 structure/SCHEMES \S3}. For an arbitrary fixed history, with \(C=\Xi_3\) any solution of \(sC=-h\widehat{\mathcal W}_1\), the same expansion, with \(\mathcal K\) formed from \(\widehat R\) and \(\widehat{\mathcal W}_2\), gives
+\[
+   [\mathcal K(C)]=h^2[\Gamma_0]+\tfrac12\big[\{C+hU_*,C+hU_*\}\big],
+\]
+and the second term projects to zero in density twenty by R223 structure/MIXED \S2. This gives the necessity of the test even at \(h=0\), without dividing by \(h\) and without assuming that \(C\) is proportional to \(h\). For an independently fixed inhomogeneous history the existence of a compensating \(\Xi_5\) is assumed, not proved, and no sufficiency statement is made. The density-twenty part of \(\{D',D'\}\) comes from closed homogeneous components with \(d+d'=22\), and closed integrated brackets with \(d+d'<24\) are exact (the only pair of potentially nonzero nonconstant classes is \((8,8)\), landing in \(H^1(\I_{14})=0\); the other pairs carry a boundary factor or a central constant. For \((2,20)\) the density-two factor is exact in the ordinary complex allowing unrestricted local predecessors, including changes that move the background; this argument does not establish the pointed version \ev{R223 structure/MIXED \S\S1--2}). In either case
+\[
+   \e\Big[\widehat{\mathcal W}_2-\widehat RU+\tfrac12\{U,U\}\Big]=\e[\Gamma_0]=\frac1{2^{36}\,27\,\pi^{10}},
+\]
+so the density-twenty class is fixed for any local primitive. Full order-six sufficiency is asserted only for the transported lower history above, not for every independently prescribed inhomogeneous history. \st{imported: product comparison} \ev{R224 structure/SCHEMES \S\S1--3 (1)--(3), horizontal/PRODUCT \S\S4--6.3 (6), (12)--(13); R223 structure/MIXED \S2}
+
+An independently added closed source \(\Delta\) on the left of the Ward identity contributes \(+\e[\Delta]\) to the test. It is not covered by P\('\) and needs its own computation. \ev{R220 history/BREAKING \S3}
+\end{proof}

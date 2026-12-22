@@ -1,0 +1,98 @@
+\appendix
+\section{Status of results and the interface with E}\label{app:status}
+
+\subsection{Status markers}
+\st{Thm}: proved in this article under the stated hypotheses. \st{Imp}: imported, with its source named. \st{Cond}: proved under an explicitly assumed input that is not supplied. \st{Chk}: a finite or symbolic check, not a proof of an analytic statement. \st{Obs}: an observation not used elsewhere.
+
+\subsection{The quantum comparison inputs OR1--OR5}
+For each of E's items the table gives the statements and proofs in this article, the precise domain and the inputs still assumed.
+
+\begin{center}\small
+\begin{longtable}{p{1cm}p{4.2cm}p{4.3cm}p{4.6cm}}
+\hline
+Item & Statements and proofs & Domain & Inputs still assumed\\
+\hline
+\endhead
+OR1 & Def.~\ref{de:C}; Prop.~\ref{pr:R4}; Lemmas~\ref{le:inverse}, \ref{le:modes}; Prop.~\ref{pr:R5}; Prop.~\ref{pr:recovery}; Thm.~\ref{th:Q2}(i)--(v); Cor.~\ref{co:marked}. \st{Thm} & Full gauge-fixed field block pulled to the full minimal frame by $\su^*$; compact smooth probes \emph{and} duals, independent compact switches, labelled vacuum, both parities; coefficientwise through $\hf^2$; positive filtration on low valence. & Q1(a) (Prop.~\ref{pr:Q1}); the grouped presentation fixed before regularization (Section~\ref{sec:conv}); the global sector estimates of Section~\ref{sec:analytic} as recorded in \src{P03/source §3} and \src{QC I §3}, written out but not independently recomputed.\\
+OR2 & Props.~\ref{pr:M1}, \ref{pr:M2}; Lemma~\ref{le:Ky}; the cotangent shear; Prop.~\ref{pr:Q1}(b)--(e). \st{Thm}/\st{Chk} & M's Lorentz variable, right-derivative antibracket, index-parity contractions; flat zero flux; completed arity category. & Prop.~\ref{pr:Q1}(a) \st{Imp} (Noether and resolution inputs listed there). A separately chosen higher-source representative needs its own real canonical match.\\
+OR3 & Thms.~\ref{th:same}, \ref{th:Q2}, \ref{th:Q4}; Lemma~\ref{le:coframe}; Cors.~\ref{co:simple} (start (b)), \ref{co:endpoint} (start (c)); Rem.~\ref{re:classform}; Thms.~\ref{th:H}, \ref{th:Q5}; Lemma~\ref{le:koszul}. For E's reduced P2 on (a): Thm.~\ref{th:reduced}(iii) and Cor.~\ref{co:P2}. \st{Thm} & Local coefficients only (never compact tests at complex momentum); compact inputs before the local limit, local identities at constant switch jets on the affine path; fixed paths, generators held fixed under variation; the path derivative and the sheet factor counted once; trace-tangent restriction of $\Dhe$ (tangent directions for variations); full target cohomology of the model before the ten-input reading. & Hypothesis~\ref{hyp:Ncan} for leg 3; Hypothesis~MFS on each leg; for Cor.~\ref{co:P2}, (R1)--(R4), (R6) and the classical endpoint identification, (R5) from start (c), and agreement of the class map of $\mathcal ML$ with M6. MH only if an independent chart is requested. E's graph ratio is not an input (it enters only in Section~\ref{sec:apps}).\\
+OR4 & Thm.~\ref{th:real}; Section~\ref{ssec:scales}; Prop.~\ref{pr:realprim}; Rem.~\ref{re:Xr}. \st{Thm} & Ordinary invariant complex complexified from $(10,1)$, all minimal ghosts and duals; at every $m>0$; before the twist; real first representative fixed before solving. & $J$-compatible grouped presentation at each scalar power; Prop.~\ref{pr:Q1}(a),(e); for the stationary lift, real $\varrho$ through third derivatives.\\
+OR5 & Lemma~\ref{le:direct}; Prop.~\ref{pr:five}; Rem.~\ref{re:readings}. \st{Thm}/\st{Imp} & First-order ordinary cocycles of ghost $0$, density $8$; the five-wave configuration with distinct labels; stripped convention. & The exact rank certificates of \src{QC r07/quintic §§1--4} \st{Imp}; the ordinary line and characteristic lift (E). No amplitude interpretation is used.\\
+\hline
+\end{longtable}
+\end{center}
+
+Other statements and their status: Proposition~\ref{pr:euler}, Corollaries~\ref{co:minors}, \ref{co:gain} (with Definition~\ref{de:Fa}) and \ref{co:flow} \st{Thm}; Theorem~\ref{th:Q6} and Proposition~\ref{pr:lift} \st{Thm} for a fixed path; Proposition~\ref{pr:Q6b} \st{Thm} under its full-projected-cochain hypothesis on the quintic insertion (through twelve inputs for a leading quintic); Proposition~\ref{pr:allorder} \st{Cond} on higher Ward fields; Proposition~\ref{pr:Q7} \st{Thm} under Hypothesis~\ref{hyp:Q7}; Theorem~\ref{th:reduced} \st{Thm} under (R1)--(R6) with the dependencies stated at the start of Section~\ref{sec:reduced}; Remark~\ref{re:strict} \st{Obs}. No soft-zero or positivity statement is made.
+
+\subsection{Convention-sensitive points}
+\begin{enumerate}
+\item The mixed source coefficient is $-\tfrac12$ on M's contracted $D$, because $(-1)^{C_0}=-1$ for a supersymmetry \emph{index}; the literal stripping rule after (M\,B.8) gives the wrong sign $+\tfrac12$ (Props.~\ref{pr:M1}, \ref{pr:M2}).
+\item The two derivative terms of (M\,D.5) need halves when $T$ is the contracted polynomial of (M\,3.17), as in (M\,D.6).
+\item $K_y=-y^*_{\rm M}$ for every species, with the inverse pairing, external source derivatives and the cotangent shear transported together; the cross term is $+K_a\lambda$ in our units and $-a^*_{\rm M}\lambda$ in M's.
+\item In the profile leg the $P_0$ coefficient is $-e^{-v}(v+v^2/2)$ and the $P_*$ coefficient $+e^{-v}v^2/2$.
+\item Input maps are written $W_a=W_b\circ(1+\hf^2K)$. The master primitive from position to the co-rotated product is target minus start, $H_{\rm prof}-g_c$, while the action input is $+g_c$.
+\item Co-rotated versus unrotated: $K_{UC}=-\log\gamma\,\mathcal B_{\log}$. At the Feynman boundary the map from position to unrotated time adds $+i\pi\mathcal B_{\log}/2$, with the conjugate angle on the reflected boundary; a derivative in $\log\mu$ doubles the generator.
+\item The Lorentzian-to-Euclidean loop ratio is $\sigma$ per loop; the radial pole phase $-1$ is already the Euclidean $i^2$ and is not appended again.
+\item Raw field ratios $G/W=-\tfrac14$, $G^2/W=-\tfrac1{2048}$, loop prefactor $-2^{-17}$; the native Euler quarter, the projected trace sign and the projective sheet sum are each applied once.
+\item Odd parameters stand on the left: $F(I+aY)=F(I)+(-1)^{|F|}aDF_I[Y]$; the constant-ghost identity $\iota\Gamma=-D\Gamma[\iota I]$ carries a minus from the odd field.
+\item $\tau=-i\,dV_E=+d^{10}x\,dT$ in the adopted orientation; it is distinct from E's $\tau_{\rm vol}$.
+\item In one transported chart, $X\mapsto X-h^2H_0$ cancels the bracket term and leaves exactly $h^2sH_1$ in the fourth source (Theorem~\ref{th:Q6}).
+\item $X_r=\varpi X+\varrho''[A,B]+\tfrac16\varrho'''[A,A,A]+h^2C_*$ presumes $\varpi\Gamma_{f,*}-\Gamma_r=s_rC_*$; another input direction needs the sign rederived.
+\item Formal deformation order is counted by $t=z^2$, loop order by $\hf=hz^3$ ($t^3=z^6$, $t^4=z^8$, $t^6=z^{12}$); $\beta$ denotes the fixed flux coefficient in $dG_7=\tfrac12G_4G_4+\beta I_8$.
+\item The evanescent example of Section~\ref{sec:conv} has three different readings: $-\eta\Gamma(1+\eta)(m/\ell)^\eta L$ in the Euclidean separate-power proper-time convention, zero in the co-rotated common double family, and $-\tfrac57\eta L+O(\eta^2)$ on the position family.
+\item In the heat calculation $M_\zeta$ is ten by ten, $\mathsf R$ is thirteen by twelve, and $D_Z$ is a scalar determinant. We have $\det M_\zeta=\prod_ax_a^{5-m_a}D_Z$ for $m_a\le5$, with $x_a$ identified with $\zeta_a$.
+\item In the chosen-lift reading, \emph{one may take} $H-\mathcal MB$ as the new primitive when the lift changes by $s_{\rm fr}B$; other choices differ by a cycle.
+\end{enumerate}
+
+\subsection{Conditions still assumed}
+\begin{itemize}
+\item The classical inputs of Proposition~\ref{pr:Q1}(a): off-shell invariance of the physical action under local supersymmetry, positive-antifield exactness of the resolution, properness and restrictions (imported).
+\item The global sector estimates of Section~\ref{sec:analytic}, written out from the record but not independently recomputed.
+\item Hypothesis~\ref{hyp:Ncan} (classical normalization path) and Hypothesis~MFS on each leg; fixed paths throughout.
+\item The grouped presentation fixed before regularization, $J$-compatible for the reality statements.
+\item Corollary~\ref{co:P2} uses (R1)--(R4), (R6), the classical endpoint identification and agreement of the induced class map with M6. The compact start adds (R5).
+\item The exact rank certificates used in Proposition~\ref{pr:five} (imported).
+\item For Proposition~\ref{pr:Q6b}: the full-projected-cochain hypothesis on the quintic insertion.
+\item For Proposition~\ref{pr:allorder}: the higher Ward fields.
+\item Path independence is not claimed; \src{SQUARE.md} and \src{COMPARISON (12)--(14)} are not used beyond Proposition~\ref{pr:lift}.
+\end{itemize}
+
+\subsection{Citation map for E}\label{app:citemap}
+Rows E1--E6 follow the companion article.
+\begin{center}\small
+\begin{longtable}{p{0.8cm}p{7.2cm}p{6.4cm}}
+\hline
+E row & Statements in this article & Qualification\\
+\hline
+\endhead
+E1 & Section~\ref{sec:master}: Props.~\ref{pr:M1}, \ref{pr:M2}, Lemma~\ref{le:Ky}, Prop.~\ref{pr:Q1}; coframe Lemma~\ref{le:coframe} & Component conventions and reduction; Noether, properness, resolution and master inputs imported (Prop.~\ref{pr:Q1}(a)).\\
+E2 & Sections~\ref{sec:finite}--\ref{sec:law}: Def.~\ref{de:C}, Prop.~\ref{pr:R4}, Lemmas~\ref{le:inverse}, \ref{le:modes}, Prop.~\ref{pr:R5}, Prop.~\ref{pr:recovery}, Thm.~\ref{th:Q2}, Cor.~\ref{co:marked} & Specified fixed-source prescription, compact smooth switched inputs and duals, grouped presentation, analytic estimates through two loops.\\
+E3 & Lemma~\ref{le:shear}, Thm.~\ref{th:same}, Hyp.~\ref{hyp:A}, Thm.~\ref{th:Q4}; Hyp.~\ref{hyp:Ncan}; Cors.~\ref{co:simple}, \ref{co:endpoint}; Rem.~\ref{re:classform}; for (a) see Hyp.~\ref{hyp:R}, Thm.~\ref{th:reduced}(iii), Cor.~\ref{co:P2} & MFS, calibrated classical path, split, trace restriction; any separate chart agreement (MH). The full ordinary route and the reduced comparison have different starts.\\
+E4 & Lemma~\ref{le:coframe}; Thm.~\ref{th:H}; Lemma~\ref{le:koszul}; Thm.~\ref{th:Q5}; Def.~\ref{de:theta} & Common trace endpoint, tangent variations where used. Q ends at the native signed multiple $L_*\Theta_0$; E supplies the class ratio.\\
+E5 & Thm.~\ref{th:real}; Section~\ref{ssec:scales}; Prop.~\ref{pr:realprim}; Rem.~\ref{re:Xr} & Specified involution, compatible paths, real lower history.\\
+E6 & Lemma~\ref{le:direct}; Prop.~\ref{pr:five}; Rem.~\ref{re:readings} & Stripped direct contact test with the stated rank inputs; the ordinary line, lift and physical normalization stay in E; no scattering-amplitude claim.\\
+\hline
+\end{longtable}
+\end{center}
+
+\section{Research record}\label{app:record}
+The bracketed sans-serif pointers \src{\ldots} in the text refer to the private research record of the I8 project. The following identifiers distinguish the source archives from later extracts.
+\begin{center}\footnotesize
+\begin{tabular}{p{8.6cm}l}
+\hline
+archive & SHA-256 (first 16 hex digits)\\
+\hline
+two-papers (with nested QC synthesis and preparation) & \texttt{a0430166de0fe34b}\\
+QC-inserted-heat & \texttt{8c2c65207a25d6c6}\\
+QC-higher-review & \texttt{7072bafc6b43d574}\\
+QC-writer-review-four-loop & \texttt{2bdeb5d96288de26}\\
+QC-reduced-comparison & \texttt{2babd445a17461d3}\\
+QC-retraction-review & \texttt{f49455944a6ef59a}\\
+QC-positive-heat & \texttt{cdfea2cc04f01700}\\
+QC-E-Q-resume-Michishita-v2 & \texttt{74f310e038974706}\\
+\quad nested Prewrite-Handoff (P01--P05) & \texttt{1810d8aacf0fdf34}\\
+QC-Joint-review-E14r5-Q3 (with soft/ referee branch) & \texttt{52f0fe4df675ac92}\\
+\hline
+\end{tabular}
+\end{center}
+Full digests are in the accompanying archive inventory. The original working archives remain private.

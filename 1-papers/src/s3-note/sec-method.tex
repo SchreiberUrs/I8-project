@@ -1,0 +1,65 @@
+\section{Method and proof}\label{sec:method}
+
+\subsection{Statement}
+\begin{theorem}[S3 over \(\Q\), the read \(A_2\)]\label{thm:main}
+Over \(\Q\),
+\[
+ N\cdot A_2=\frac{9}{512}\,N\cdot P .
+\]
+Equivalently, with pivot \(k_0=0\), \((N\cdot A_2)_{0}=\frac9{512}(N\cdot P)_{0}\) and the 31 conditions of \S\ref{sec:objects} hold. In the package's convention, \(b^3=-9/512\).
+\end{theorem}
+\noindent\st{proved, given the trust base T1--T3 of \S\ref{sec:trust}: \ev{work/proof-over-Q/PROOF-S3.md} \S1.2, \S2 and the completion record \S6}.
+
+\begin{corollary}[two-orientation form]\label{cor:two}
+\(N\cdot A=\frac9{512}N\cdot P\) over \(\Q\), with \(A=(X_2-X_1)/8\).
+\end{corollary}
+\noindent\st{proved, given T1--T3 and the exchange law L7 (\S\ref{sec:L7})}.
+
+The proof has seven links, L1--L7. The procedure was fixed before the last two collections were read and is not tuned to \(9/512\): had the value or a condition failed, the same steps would have proved the actual value or exhibited the failing row \st{reported: \ev{work/proof-over-Q/PROOF-S3-DRAFT.md}, sealed 27 November; \ev{work/proof-over-Q/COMMIT-PROOF-S3-DRAFT.txt}}.
+
+\subsection{L1: denominators and height}
+For every row \(r\),
+\[
+ d\,(X_2)_r\in\Z,\qquad |d\,(X_2)_r|\le B,
+\]
+\[
+ d=2417884094545920000,\qquad B=4783217051294004635153056990494 .
+\]
+The denominators come from the integration measures: a product of \(k\) components of a path coordinate on a path with \(m\) interior points integrates into \(F(m,k)\Z\), with \(F(m,k)\) the greatest common divisor of the factorial products \(\prod_j\alpha_j!\) over compositions \(|\alpha|=k\), divided by \((m+k)!\); the transport variable contributes Dirichlet moments. The bound \(B\) is a simultaneous real bound after a change of covector coordinates \st{proved, char0: \ev{work/char0/outbox/REPORT-four-primes.md} (\hash{4dbca223}); certificate replayed by \ev{work/char0/four_prime_bound.py} into \ev{work/char0/outbox/FOUR-PRIME-BOUND.json}; verified independently by audit-parent with its own enumeration, ``valid, including the Kronecker-delta terms'': \ev{work/audit-parent/outbox/VERIFY-four-primes.md} (\hash{600a5b49})}. The certificate uses only the frozen source, the fixed inputs and the four primes; no production residue entered it \st{checked, char0; confirmed by audit-parent}. An older, weaker certificate (\(D_X=15559084148402995200000\)) would need five primes; it is not used \st{proved, char0; verified, audit-parent: \ev{work/char0/outbox/REPORT-char0.md}, \ev{work/audit-parent/outbox/VERIFY-char0.md}}.
+
+\subsection{L2: uniqueness}
+With \(M_4=67108859\cdot67108837\cdot67108819\cdot67108777=20282360037730328997864673906829\) and \(2B=9566434102588009270306113980988<M_4\), two integers in \([-B,B]\) with the same residues modulo the four primes differ by a multiple of \(M_4\) of absolute value at most \(2B<M_4\), hence are equal \st{proved, elementary; the numbers checked by G1 and recomputed by the writer}.
+
+\subsection{L3: the modular collections}
+At each prime a complete collection of 6,720 units gives the orientation-2 slot of each shape modulo \(p\); summed over the shapes it is \(X_2\bmod p\). All four primes are of good reduction: \(p\nmid d\), so by L1 every denominator is prime to \(p\) \st{proved, elementary; \(p\nmid d\) checked by the writer}.
+\begin{center}
+\small
+\begin{tabular}{@{}lll>{\raggedright}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.33\textwidth}@{}}
+\toprule
+Prime & Package & \fn{s3_result} & Readout \(c\) & Run\\
+\midrule
+\(p_1=67108859\) & 1.0 & \hash{9beaf6b8} & 40501245 & 6720/6720 units, 625.9 CPU-h (both orientations)\\
+\(p_2=67108837\) & 1.1 & \hash{51f11d90} & 22413303 & 6720/6720 units, 0 worker errors\\
+\(p_3=67108819\) & 1.1 & \hash{87db1555} & 26869742 & 6720/6720 units, 0 errors, 177.7 CPU-h\\
+\(p_4=67108777\) & 1.1 & \hash{ea30962e} & 20840421 & 6720/6720 units, 0 errors, 176.9 CPU-h\\
+\bottomrule
+\end{tabular}
+\end{center}
+Collections: \ev{work/s3-run/results/s3_result.json}, \ev{work/s3-run-p2/results/s3_result.json}, \ev{work/s3-run-p345/s3_result_67108819.json}, \ev{work/s3-run-p345/p4/s3_result_67108777.json}, with their manifests, run records and frozen readouts in the same folders \st{checked at all four primes: hashes, manifests, unit coverage and run info in the final run, \ev{work/proof-over-Q/run-p1-p4/STEP-3.txt}; provenance of the units reported, see T2}. At \(p_2\) and \(p_3\) the shared package reproduces the frozen readouts byte for byte \st{checked, controller: \ev{work/proof-over-Q/run-p1-p4/OUT-2.json}, \ev{work/proof-over-Q/run-p1-p4/OUT-3.json}}. At \(p_4\) the shared package has no detector file; the controller rebuilt it with the package's \fn{make_detector.py} (rank of \(D(J)\) over \(\Q\) 230, detector dimension 32, all arrays equal to the runner's sealed detector) and obtained the frozen readout byte for byte \st{checked, controller: \ev{work/proof-over-Q/run-p1-p4/STEP-4b.txt}, \ev{work/proof-over-Q/run-p1-p4/p4-readout/detector_67108777.npz}}.
+
+\subsection{L4: exact recovery, twice}
+By L1 and L2, the centred representatives modulo \(M_4\) of the four residue vectors of \(d\,X_2\) are the integers \(d\,X_2\) \st{proved, given L1--L3}. Two implementations computed them:
+\begin{itemize}
+\item G1's consumer \ev{work/crt-consumer-G1/consume.py} (\hash{e436cbfe}), written blind to char0's code \st{reported: \ev{work/crt-consumer-G1/outbox/REPORT-crt-consumer.md}, \ev{work/crt-consumer-G1/outbox/REPORT-crt-consumer-followup1.md}};
+\item char0's \ev{work/char0/four_prime_bound.py} \fn{--recover} (\hash{7859704a}), which reads its own frozen bound receipt.
+\end{itemize}
+On 30 November both gave the same 262 integers; their largest absolute value is \(378580221225987379200\) (69 bits, against the bound's 102) \st{checked, controller run: \ev{work/proof-over-Q/run-p1-p4/STEP-5.txt}, \ev{work/proof-over-Q/run-p1-p4/STEP-6.txt}, \ev{work/proof-over-Q/run-p1-p4/STEP-7.txt}; data \ev{work/proof-over-Q/run-p1-p4/SUMMARY-p1-p4.json}, \ev{work/proof-over-Q/run-p1-p4/RECOVERED-p1-p4.json}}. G1's consumer passes its own tests on synthetic data, 39 of 39 and 20 of 20, including failures of the exact path and both (denominator, bound) pairs \st{checked: \ev{work/proof-over-Q/run-p1-p4/STEP-8.txt}}.
+
+\subsection{L5: exact projection}
+With \(a=N\cdot(d\,X_2)\in\Z^{32}\), \(N\cdot A_2=a/(4d)\). In exact rational arithmetic, G1's consumer finds \(c=(N\cdot A_2)_0/(N\cdot P)_0=9/512\), no failing condition among the 31, a single distinct value of \((N\cdot A_2)_k/(N\cdot P)_k\) over the 32 rows, and \(c\) reducing to the modular \(c\) at each of the four primes. Its verdict line reads ``lifted; c = 9/512; all 31 conditions hold over Q'' \st{checked, controller run of G1's consumer: \ev{work/proof-over-Q/run-p1-p4/STEP-5.txt}}. char0's projection \ev{work/char0/check_projection.py} consumes recovered rational rows by the formula of its report \S3--4; its own CRT has the older threshold \st{reported: \ev{work/char0/outbox/REPORT-char0.md}}.
+
+\subsection{L6: the classical column is exact}
+An independent rational sewing of the determinant-normalized quintic with the four rational seven-leg blocks gives \(S_1=-4P\) and \(S_2=+4P\) on all 262 rows over \(\Q\), so \((S_2-S_1)/8=P\): the released column is the classical third-order source \st{proved, char0: \ev{work/char0/outbox/REPORT-char0-classical.md} (\hash{ec23eacd}); verified by full replay, audit-parent: \ev{work/audit-parent/outbox/VERIFY-char0-classical.md} (\hash{5b8c8143})}. The identification of the seven-leg polynomial with the physical current is conditional \st{conditional, audit-parent}.
+
+\subsection{L7: the exchange law}\label{sec:L7}
+For every shape, row and horizontal axis, \(X_{s,2}(r,i)=-X_{s,1}(r,i)\) over \(\Q\). The proof relabels the charged pair, tracks one factor \(\det g\) per J vertex (five of them) and the square of \(\det g\) in the placement determinant, and pairs coloured graphs on their placement orbits, including the 6,912 canonical placements, all in shape 355, whose representative changes \st{proved, orientation agent: \ev{work/orientation/outbox/REPORT-exchange.md} (\hash{d0f4a71b}); verified independently, audit-parent, verdict proved, with independent evaluations of both orientations at three non-package primes: \ev{work/audit-parent/outbox/VERIFY-exchange.md} (\hash{0b0437c6})}. An exact control of the proof, \ev{work/orientation/check_exchange.py}, evaluates the source sorter on the 40 valid colourings of each shape, 320 generator--colouring combinations in all, and runs from the release together with \ev{work/orientation/check_orientation.py}, from which it imports a helper \st{checked: run by the writer and by the S3 release auditor on a copy of the planned evidence; \ev{work/orientation/outbox/REPORT-exchange.md}}. Hence \((X_2-X_1)/8=X_2/4\) and Corollary~\ref{cor:two} follows from the theorem. At \(p_1\), where both orientations were computed, the even sums vanish on all rows for each shape, and \(N(X_1+X_2)\equiv0\) \st{checked, B6 and G1: \ev{work/proof-over-Q/run-p1-p4/STEP-5.txt}}.

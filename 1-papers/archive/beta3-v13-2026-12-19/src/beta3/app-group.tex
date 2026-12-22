@@ -1,0 +1,156 @@
+\section{Proof of Theorem~\ref{th:group}: the ordinary group}\label{app:group}\label{ssec:group-proof}
+
+This appendix proves Theorem~\ref{th:group}. It uses the notation of Section~\ref{sec:line} and the comparisons C1--C6 of Hypothesis~\ref{hyp:M3}.
+
+
+\begin{lemma}[The top quotient]\label{le:topquotient}
+\(H^t(\mathsf T)=0\) for \(t\ge0\). Hence the inclusion \(\inlinetikzcd{\mathsf N\ar[r]\&\mathsf G}\) induces
+\[
+   H^t(\mathsf N)\cong H^t(\mathsf G)\quad(t\ge1),\qquad
+   \inlinetikzcd{H^{-1}(\mathsf G)\ar[r]\&H^{-1}(\mathsf T)\ar[r,"\partial"]\&H^0(\mathsf N)\ar[r]\&H^0(\mathsf G)\ar[r]\&0}\ \text{exact}.
+\]
+\st{proved, given the bundle description of \(\mathsf G\)} \ev{R203 structure/DESCENT \S6; R219 review/EULER \S2, structure/GLOBAL (5)}
+\end{lemma}
+
+\begin{proof}
+Fix the wave count \(n\) and filter by the index \(k\) preceding the Dolbeault degree \(p\), so that \(t=k+p\). The Dolbeault operator preserves \(k\), the coefficient operator raises it by one, and the curvature term raises it by two. So the first page is Dolbeault cohomology of line bundles \(\mathcal O(\ell)\) on \(\mathbf P^{31}\) with twist \(\ell=k+r\), where \(r\ge0\) is the translation-chain degree. The holomorphic sections are exactly the polynomial terms of \(\mathsf N\). The only other line-bundle cohomology is
+\[
+   H^{31}(\mathbf P^{31},\mathcal O(\ell))\ne0\ \Longleftrightarrow\ \ell\le-32 .
+\]
+On this row \(t=k+31=\ell-r+31\le-1-r\le-1\). At fixed \(t\), the indices, coefficient densities and wave counts are bounded. So the wave filtration is finite in each degree, and the bound passes to the full differential. The long exact sequence of \(\inlinetikzcd{0\ar[r]\&\mathsf N\ar[r]\&\mathsf G\ar[r]\&\mathsf T\ar[r]\&0}\) gives the rest.
+\end{proof}
+
+\begin{proposition}[Ghost one]\label{pr:ghostone}
+\(\dim H^1(\I_{20})=1\), and \(H^t(\mathcal E)_{15}=0\) for \(t\ge2\).
+\st{proved from C1--C3; computed: modular minors as rational lower bounds on ranks, closed by rational upper bounds from \(d_1^2=0\)} \ev{R205 structure/RANKS \S4}
+\end{proposition}
+
+\begin{proof}
+By C1, Lemma~\ref{le:topquotient} and C2,
+\[
+   H^1(\I_{20})\cong H^1(\mathsf N)\cong H^1(\mathsf G)\cong H^1(\mathcal E)_{15}.
+\]
+In total degree one, \(h-s=10\). By C3 the only nonzero position is \((h,s)=(10,0)\): \((10+k,k)\) vanishes for \(k\ge1\). An arrow of page \(j\ge2\) into \((10,0)\) would start at \((10-j,1-j)\), with negative \(s\); one leaving it would end at \((10+j,j-1)\), which vanishes. Hence
+\[
+   \dim H^1(\mathcal E)_{15}=\dim U_{10}-r_9-r_{10}=1055-r_9-r_{10}.
+\]
+For each \(h\) the certified minor is a nonsingular minor modulo \(1009\) of the common right compression \(Y=\mathsf A\mathsf G\) of the joint matrix \(\mathsf A\) (the columns of \([L_h,D_{h-1}]\), at \(h=9\) restricted to whole source words with fewer than three letters of grade two), by one fixed plan \(\mathsf G\) of weighted index injections per \(h\). Its entries reduce \(1009\)-integral rationals, and
+\[
+   \operatorname{rank}_{\mathbb F_{1009}}Y\le\operatorname{rank}_{\mathbb F_{1009}}\mathsf A\le\operatorname{rank}_\Q[L_h,D_{h-1}],
+\]
+even for a singular \(\mathsf G\). By C3 this gives:
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+target \(h\) & rows \(\dim R_h\) & certified joint rank & \(\dim U_h\) & lower bound on \(r_{h-1}\)\\ \midrule
+9 & 16718 & 16363 & 431 & \(r_8\ge76\)\\
+10 & 17131 & 16431 & 1055 & \(r_9\ge355\)\\
+11 & 11634 & 10891 & 1442 & \(r_{10}\ge699\)\\
+12 & 5198 & 4756 & 1185 & \(r_{11}\ge743\)\\
+13 & 1467 & 1330 & 579 & \(r_{12}\ge442\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Upper bound.} The two lower bounds \(r_9\ge355\) and \(r_{10}\ge699\) alone give the bound needed for detection:
+\[
+   \dim H^1(\I_{20})\le1055-355-699=1 .
+\]
+\emph{Equality.} Since \(d_1^2=0\), \(r_8+r_9\le\dim U_9=431\) and \(r_{10}+r_{11}\le\dim U_{11}=1442\). With the lower bounds these force \(r_8=76\), \(r_9=355\), \(r_{10}=699\) and \(r_{11}=743\) over \(\Q\). The dimension is therefore exactly one.
+
+\emph{Degrees \(t\ge2\).} The row is exact at every \(h\ge11\). The certified bound \(r_{12}\ge442\) and \(r_{11}+r_{12}\le1185\) give \(r_{12}=442\). With the terminal ranks \(137\) and \(20\) \st{imported} \ev{R199 arity/WEIGHT \S3 with R203 pure/EDGE \S6 (passage to the quotient row); R205 structure/RANKS \S4}, the dimensions of \(U_{11},\dots,U_{15}\) are exhausted, and by C3 no position with \(s>0\) and \(h\ge11\) survives:
+\[
+   1442=699+743,\quad 1185=743+442,\quad 579=442+137,\quad 157=137+20,\quad 20=20+0 .
+\]
+No inference uses a zero residue. The minors were replayed for this article from the archived inputs; the run matched the archived log. \st{computed: replay} \ev{R205 structure/ranks205.py, structure/ranks205.log (737 s)}
+\end{proof}
+
+\begin{proposition}[Ghost zero]\label{pr:ghostzero}
+\(\dim H^0(\I_{20})=4\). The connecting map \(\inlinetikzcd{H^{-1}(\mathsf T)\ar[r,"\partial"]\&H^0(\mathsf N)}\) is an isomorphism, and \(H^0(\mathsf G)=H^{-1}(\mathsf G)=0\).
+\st{proved from C1--C6} \ev{R219 structure/GLOBAL \S\S1--2, structure/CLASS \S\S1--2, horizontal/INCOMING}
+\end{proposition}
+
+\begin{proof}
+\emph{(a) \(H^0(\mathsf G)=0\).} By C2 and C4,
+\[
+   H^0(\mathsf G)\cong\ker\big(\inlinetikzcd{\Cp^9\ar[r,"\delta"]\&\Cp^{10}}\big)/\delta\Cp^8 .
+\]
+The exact sequences~\eqref{eq:les} have the dimensions
+\[
+\begin{array}{c|rrrr}
+ h&7&8&9&10\\\hline
+ U_h&7&83&431&1055\\
+ \mathsf K_h&0&1&3&4\\
+ \mathsf S_h&0&0&2&2\\
+ \Cp^h&7&82&430&1053
+\end{array}
+\]
+and \(\dim\Cp^h=\dim U_h-\dim\mathsf K_h+\dim\mathsf S_h\). Acyclicity of the total projective complex makes \(d_1\) of rank two on \(\mathsf K_9\) and on \(\mathsf K_{10}\). So the restriction of \(d_1\) to \(\mathsf K_9\) has a one-dimensional kernel.
+
+The row \(U\) is exact at nine, since \(431-76-355=0\). So that kernel lies in \(d_1U_8\), and \(d_1U_8\cap\mathsf K_9\) is one-dimensional. Hence \(\delta\Cp^8\) contains \(c_9(d_1U_8)\), of dimension \(76-1=75\), using \(\mathsf S_8=0\).
+
+Next, \(d_1U_9\cap\mathsf K_{10}\) lies in the kernel of \(d_1\) on \(\mathsf K_{10}\). That kernel is two-dimensional and contains the two-dimensional image of \(\mathsf K_9\), so the intersection is exactly that image. Hence \(c_{10}(d_1U_9)\) has dimension \(355-2=353\). The isomorphism \(\inlinetikzcd{\mathsf S_9\ar[r]\&\mathsf S_{10}}\) adds two more independent directions to \(\delta\Cp^9\). So \(\operatorname{rank}(\delta|_{\Cp^9})\ge355\). Since \(75+355=430=\dim\Cp^9\), the quotient vanishes.
+
+\emph{(b) Exact sequence.} \(H^{-1}(\mathsf N)=0\) (part (d) below). With (a), Lemma~\ref{le:topquotient} gives a surjection with kernel the image of \(H^{-1}(\mathsf G)\):
+\[
+   \inlinetikzcd{H^{-1}(\mathsf T)\ar[r,two heads,"\partial"]\&H^0(\mathsf N)} .
+\]
+
+\emph{(c) Upper bound four.} By C5 it suffices to bound \(D_n\), \(n\le4\). \(D_0=D_1=0\), since there is no positive density without waves and every single letter of density four is differentiated. \(D_2=0\): the differentiated strength norm is a translation image and the Weyl norm a charge image on independent momenta. \(D_3=0\): the four three-wave scalars lie in the image of five spinor contractions \st{computed: exact integer minors \(-10\,321\,920\) and \(1\,290\,240\) in two frames; determinant \(900\) on the fermionic part} \ev{R219 history/LOW (\(-10\,321\,920\)), source/THREE and source/three219.py (\(1\,290\,240\)), verify/LOW (\(900\))}. Finally \(D_4\subset\mathcal I_4\), and \(\dim\mathcal I_4=4\), which was recomputed here by a Weyl alternating sum over the weights of \(\operatorname{Sym}^4\Lambda^4\C^{11}\) \st{computed: exact integer character sum} \ev{Appendix~\ref{app:evidence}, checks made for this article}. So \(\dim H^{-1}(\mathsf T)\le4\).
+
+\emph{(d) Lower bound four.} By C6 the connecting images \(\partial(\mathcal I_4)\) are four classes whose leading four-wave free reads span a plane (the rank of the charge product); on the two-dimensional kernel, representatives begin at five waves and their leading five-wave reads have rank two. Suppose a linear combination of the four classes were a boundary \(\mathbb DV\). Then its leading free quartic class is zero, so the combination lies in the kernel and starts at five waves. The terms of \(V\) below five waves are closed for the free differential; they are removed recursively by subtracting full differentials of lower primitives, because the free group in degree \(-1\) vanishes at these wave counts. The leading quintic of \(\mathbb DV\) is then free-exact. So the leading quintic read of the combination vanishes, and the combination is zero.
+
+Separately, \(H^{-1}(\mathsf N)=0\). At fixed wave count, total momentum leaves only the translation volume from three waves on. At one and zero waves nothing survives. At two waves the exceptional index \(-1\) is killed by two divisions by the null quadric \(p^2\), using the boost bound of Proposition~\ref{pr:outside}(a). \ev{R206 transfer/ARITY \S3; R219 review/EULER \S5}
+
+\emph{(e) Conclusion.} By (b)--(d), \(\dim H^0(\mathsf N)=4\), \(\partial\) is an isomorphism, and \(H^{-1}(\mathsf G)\) maps to zero. Since \(H^{-1}(\mathsf N)=0\), the map \(\inlinetikzcd{H^{-1}(\mathsf G)\ar[r]\&H^{-1}(\mathsf T)}\) is injective, so \(H^{-1}(\mathsf G)=0\). C1 transports \(\dim H^0(\mathsf N)=4\) to \(\I_{20}\).
+\end{proof}
+
+\begin{computation}[Independent Euler check of the ghost-zero count]\label{cm:euler}
+This check avoids three inputs of Proposition~\ref{pr:ghostzero}: the positive-row ranks \(7\) and \(75\) out of \(\Cp^7\) and \(\Cp^8\), the low-wave charge minors of part~(c), and the four lifts of part~(d). It does use \(\dim H^1(\mathsf N)=1\) and \(H^{\ge2}(\mathsf N)=0\) from Proposition~\ref{pr:ghostone} and Lemma~\ref{le:topquotient}, hence the distribution-row ranks \(r_8,\dots,r_{12}\), including \(r_8\ge76\) for the equality \(r_9=355\). On the top row of Lemma~\ref{le:topquotient}, take invariants of
+\[
+   \Lambda^rV_{11}\otimes\operatorname{Sym}^mS_{32}\otimes(\operatorname{Sym}^n_{\rm gr}M)_w,\qquad t=-1-r-m,\quad 2w=8-2r-m,
+\]
+where \(M\) is the independent on-shell jet module. Grouped by \(\mu=r+m\) and signed by \((-1)^\mu\), the dimensions are:
+\begin{center}\small
+\begin{tabular}{@{}c|rrrrrrrrr|r@{}}
+\(n\backslash\mu\)&0&1&2&3&4&5&6&7&8&signed sum\\\hline
+0&0&0&0&0&0&0&0&1&1&0\\
+1&0&0&0&1&5&3&0&0&0&1\\
+2&2&3&5&12&7&0&0&0&0&\(-1\)\\
+3&4&5&1&0&0&0&0&0&0&0\\
+4&4&0&0&0&0&0&0&0&0&4
+\end{tabular}
+\end{center}
+With the extra sign from \(t=-1-\mu\), this gives \(\chi(\mathsf T)=-4\). The equality \(\chi(\mathsf G)=\chi(\mathcal E)_{15}\) uses the comparison of C2 in \emph{every} total degree, beyond the interval \(-1\le t\le2\) stated there: localization, formal adjoint and rigidity apply to the full arity interval in each degree, and the cohomologies of \(\mathsf T\), \(\mathsf G\) and \(\mathsf N\) are finite in total. \st{imported: all-degree comparison} \ev{R219 review/EULER \S\S1, 3, 5; R203 structure/TOTAL \S\S2--4} A one-variable character recurrence for the distribution complex gives \(\chi(\mathcal E)_{15}=-1\). Hence
+\[
+   \chi(\mathsf N)=\chi(\mathsf G)-\chi(\mathsf T)=3 .
+\]
+With \(H^{<0}(\mathsf N)=0\), \(\dim H^1(\mathsf N)=1\) and \(H^{\ge2}(\mathsf N)=0\), this gives \(\dim H^0(\mathsf N)=3+1=4\). The table is not a statement that each row is separately acyclic; the differential need not preserve \(n\).
+\st{computed: exact Weyl constant terms at roots of order 17 modulo \(103^{10}\), with integer bounds guaranteeing exact recovery; row sums and \(\chi\) rechecked} \ev{R219 review/EULER \S\S2--5, review/euler219.py; Appendix~\ref{app:evidence}, checks made for this article}
+\end{computation}
+
+\begin{proposition}[Degrees outside \(\{0,1\}\)]\label{pr:outside}
+\(H^g(\I_{20})=0\) for \(g<0\) and for \(g=2\).
+\st{imported: argument} \ev{R219 structure/GHOST \S\S1--3}
+\end{proposition}
+
+\begin{proof}[Sketch]
+\emph{(a) \(g<0\).} Remove leading terms by full boundaries in increasing arity. From arity three on the free negative groups vanish by the free Koszul bound, and arities zero and one carry nothing. At arity two, at momenta \(p,-p\), every invariant coefficient has momentum degree at least ten, since each generator has density at most five. A boost rescaling a nonzero null ray has weight at most two on each generator, so the coefficient vanishes on the cone and is divisible by \(p^2\), twice. Off the origin \(p^2\) kills both cohomology sheaves of the two-leg tensor, and origin-supported hypercohomology starts in degree \(11-8=3\).
+
+\emph{(b) \(g=2\).} On the total-two diagonal of horizontal descent, Spin-invariant coefficients at horizontal degrees \(1\le p\le10\) are contracted by the rotation Casimir, and \(p=11\) is excluded by the index bound. At \(p=0\) the last-scalar quotient needs Koszul index \(-1-j-l\); its only exception, two invariant waves at Koszul density \(23\), is killed as in (a). The strength point group has entries \(H^{2-j}(\mathsf N)\) times rotation cohomology of degree \(j\), zero by Proposition~\ref{pr:ghostone} and Lemma~\ref{le:topquotient} at \(j=0\), by semisimplicity at \(j=1,2\) and by negativity at \(j\ge3\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:group}]
+Propositions~\ref{pr:ghostone}, \ref{pr:ghostzero} and~\ref{pr:outside}.
+\end{proof}
+
+\begin{remark}[Spin invariance and the top quotient]\label{re:spin-top}
+Spin invariance (Definition~\ref{de:complex}) is used essentially in C1. Without it, integrated cohomology at density \(d>11\) and ghost \(g\) can carry the exterior types \(\Lambda^pV^*\), \(p\le g+1\) \ev{R220 structure/REVERSE \S2}. Everything in Section~\ref{sec:line} concerns the invariant group, so a source fed into Theorem~\ref{th:line} must be Spin-invariant; for \(\Gamma_0\) this is part of Lemma~\ref{le:closed}.
+
+The top quotient neither kills nor creates a class in ghost degree one, since \(H^0(\mathsf T)=H^1(\mathsf T)=0\) gives \(H^1(\mathsf N)\cong H^1(\mathsf G)\). In ghost degree zero it carries the whole group: \(H^0(\mathsf G)=0\), and all four ordinary classes are transgressions of the quartic strength invariants,
+\[
+   H^0(\I_{20})\cong H^0(\mathsf N)\cong H^{-1}(\mathsf T)\cong\mathcal I_4 .
+\]
+The ordinary ghost-zero group must therefore not be identified with that of the global currents. This is also why the shifted model loses these classes (\S\ref{ssec:line-proof}, Step~5).
+\end{remark}

@@ -1,0 +1,39 @@
+\section{The corrected superspace equations}\label{sec:gss}
+In classical eleven-dimensional supergravity the field equations can be read from two exterior differential equations on a super-spacetime. The vector torsion and the spinor components of the fluxes specify what fields enter these equations. The seven-form's vector component is the magnetic dual of the four-form. We ask how this description changes when the curvature polynomial \(I_8\) sources the seven-form identity. Both the identification of the dual and the torsion constraint must be allowed to change. Fix the trace normalization
+\[
+ I_8=X_8(R)=\operatorname{tr}_{V}(R^4)-\tfrac14(\operatorname{tr}_{V}R^2)^2 .
+\]
+A fixed numerical conversion to normalized Pontryagin forms is included in \(\beta\). Our statements concern a contractible patch with invertible frame, in the formal neighbourhood of the flat vacuum. Work over \(D_3=\mathbb K[\beta]/(\beta^3)\), with a characteristic-zero real form or its complexification.
+
+On an \((11|32)\)-dimensional super-spacetime let \(E^a,\Psi^\alpha\) be a super-coframe and \(\Omega^{ab}\) a spin connection. Wedge products are implicit. In GSS normalization the Cartan tensors are
+\[
+ T^a=dE^a+\Omega^a{}_b E^b-\bar\Psi\Gamma^a\Psi,\quad
+ \rho=d\Psi+\tfrac14\Omega_{ab}\Gamma^{ab}\Psi,\quad
+ R^{ab}=d\Omega^{ab}+\Omega^a{}_c\Omega^{cb}.
+\]
+The pair \((p,q)\) on a slot denotes its vector and spinor degrees. Vector slots alternate and spinor slots are symmetric. Retain three arbitrary intrinsic tensor readouts \(Z=(f,r,k)=((G_4)_{4,0},\rho_{2,0},R_{2,0})\). In particular neither a trace of the gravitino curl nor a Ricci component is eliminated in setting up the constitutive laws. Write \(Z_I=\nabla_{a_1}\cdots\nabla_{a_j}Z\) for ordered covariant vector derivatives. A natural tensor is a finite polynomial in these readouts with coefficients given by metric, orientation and spinor intertwiners.
+
+\begin{theorem}[Superspace existence, equivalence and flatness through order two]\label{thm:gss}
+Fix the unit \(I_8\) source and the eight-derivative invariant of Section~\ref{sec:first}. There is a choice of seventeen natural constitutive families \(p_{a,1},p_{a,2}\) of Section~\ref{sec:slots}. In each of the three slots the vector torsion constraint is \(T^a=\beta\,p_{T^a,1}+\beta^2p_{T^a,2}\), with the indexed expressions summed as forms. Impose also the indicated laws on \(\rho,G_4,G_7\). Then
+\begin{equation}\label{eq:main-bianchi}
+                dG_4=0,\qquad dG_7=\tfrac12G_4G_4+\beta I_8(R)
+\end{equation}
+is rheonomically equivalent to the Einstein, gravitino and three-form Euler equations of the locally supersymmetric action \(S_0+\beta S_1+\beta^2 S_2\). Here \(S_1\) contains \(C\wedge I_8\) and its \(R^4\) partner, and \(S_2\) has fourteen derivatives. The Euler equations and the geometric identities include all their spacetime prolongations. The odd curvature slots are consequences of the retained equations.
+
+For a chosen body three-form potential, every component solution has a unique completion in fermionic normal gauge with the specified identification of the body fields. Conversely every constrained normal-gauge geometry restricts, after that differential field identification, to a component solution. The maps are inverse maps of the universal differential algebras over \(D_3\), both flat as \(D_3\)-modules. Consequently the equivalence also holds on test superalgebras with \(\beta\)-torsion.
+\end{theorem}
+
+\paragraph{Classification at fixed source.}
+The order-two action class in the natural local variational sector with the stated asymptotic multiplet and lower-field normalization is unique modulo local field and gauge-generator changes, BV canonical equivalence and divergences. Its complete four-point seed and the five-point amplitude at fixed seed are unique. In the construction, changes of tensor representatives in the Euler ideal have the same evaluation on solutions. A change of local body variables is transported by its prolonged differential inverse; changes of coframe, connection and exact flux representatives act by natural substitutions, with the corresponding characteristic transgression. They identify the presentations of the same theory. The two directions of Theorem~\ref{thm:gss} identify solutions for each such choice. Initial data for those solutions do not change the numerical coefficients of the laws. The fixed \(I_8\) source precludes a free replacement \(\beta\mapsto\beta+a\beta^2\). The classification of the action is in the variational sector just specified; an identification of arbitrary independently postulated geometric laws would require a converse recovering their variational origin and realizing their equivalence by natural substitutions.
+
+\paragraph{The four-graviton corollary.}
+Write \(P=stu\) in Mandelstam variables. Normalize the complete classical four-wave tree to \(t_{\rm cl}K_4/P\), its \(R^4\) correction to \(\lambda K_4\), and the order-two contact to \(c P K_4\). Then
+\[
+                       10c\,t_{\rm cl}=3\lambda^2 .
+\]
+Equivalently the coefficient of \(P^2\) in the amplitude divided by the classical tree is \(3/10\) times the square of the coefficient of \(P\). This agrees with the value predicted via string theory and its conjectured dualities \cite{GV}, as tabulated by Chester, Pufu and Yin \cite[eqs.~(1.1)--(1.3)]{CPY}. The proof uses a regular six-wave Ward identity with separate first-order exchange and homogeneous contact contributions.
+
+The four-point \(D^6R^4\) supervertex exists for the linearized supercharges. Its extension in the interacting theory is the issue addressed here. Wang and Yin constructed eleven-dimensional four-point F-term supervertices by lifting from nine dimensions and conjectured that these exhaust the eleven-dimensional F-terms \cite[Sec.~4.4 and Discussion]{WangYin}. The full-superspace D-term carries 32 supercharges of weight \(1/2\), giving a sixteen-derivative threshold on a local polynomial seed of nonnegative momentum degree. At weight fourteen the absence of an independent higher-field deformation in our variational sector follows from Section~\ref{higher-factor-rigidity}.
+
+\paragraph{Choice of representative.}
+The choice of fermionic normal coordinates supplies a representative and an explicit inverse in the last step. Equations~\eqref{eq:main-bianchi} and all seventeen tensor laws are covariant before taking such coordinates. A body potential retains the ordinary form-gauge data locally when pulling back \(G_4\); the body four-form determines the exterior derivative of the potential.

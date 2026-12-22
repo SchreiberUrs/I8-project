@@ -1,0 +1,73 @@
+\section{Conventions}\label{sec:conv}
+
+\paragraph{Category and filtrations.} We work in formal perturbation theory about flat space at zero four-form flux. The objects are local integrated BV functionals modulo total derivatives over $\mathbb C$, polynomial at each arity and completed in BV arity, with the full ghost tower and all sources. Inputs carry finitely many graded test labels and compactly supported smooth switches with independent Fourier loads. Inputs of valence below three carry positive formal order or a nilpotent label. Every statement is coefficientwise, at fixed arity, label order and jet order. Part~1 works through two loops, that is modulo $\hf^3$, where $\hf$ is the formal loop parameter. The coupled substitution $\hf=z^3h$ is made only after regulator removal; it turns $\hf^2$ into $z^6h^2$. Labelled vacuum terms are retained. Constant switch jets are taken only on local identities (Section~\ref{ssec:switch}), never on products at separated points.
+
+\paragraph{Signs.} Odd parameters stand on the left. For odd $a,Y$ and a map $F$ of parity $|F|$,
+\[
+ F(I+aY)=F(I)+(-1)^{|F|}a\,DF_I[Y].
+\]
+The bracket is the positive classical BV bracket of the fixed constant pairing, and $Q=\{S^f,-\}$. Then $\fr(I)=QI+\tfrac12\{I,I\}$ and $D\fr_I[Z]=QZ+\{I,Z\}$ for both parities of $Z$. A contraction $\partial_T$ by a kernel $T$ includes the half for unordered pairs. With $\DD=D^{(2)}$ acting on both ends at opposite momenta with tensor signs,
+\[
+ [Q,\partial_T]=-(-1)^{|T|}\,\partial_{\DD T}.
+\]
+This is checked on two ordered linear functions by the Leibniz rule, since the contraction first gives a scalar. No multiplication operator enters.
+
+Let $\varrho$ be an even local map that intertwines homological fields, $D\varrho[R_{\rm in}]=R_{\rm out}\circ\varrho$. For local maps $F$ along $\varrho$ put
+\[
+ \partial_\varrho F=DR_{\rm out}|_\varrho[F]-(-1)^{|F|}DF[R_{\rm in}].
+\]
+On one input space with $\varrho=1$ and $R_{\rm in}=R_{\rm out}=\fr$, write $\delta_{\fr}=\partial_1$. A map $1+\hf^2C$ intertwines two Ward fields, $\Phi_{\rm in}$ and $\Phi_{\rm out}$, through order two exactly when
+\[
+ \Gamma_{\rm in}-\Gamma_{\rm out}=\partial C .
+\]
+
+\paragraph{Ward operations.} The \emph{compact law} of a product $\mathcal T$ on compact switched inputs is $Q\mathcal T=D\mathcal T[\Phi]$. For a Euclidean product at positive scale $L$ the \emph{positive-scale law} is
+\[
+ F_L(W_L)=DW_L[\Phi],\qquad F_L(Y)=\hf\,e^{-Y/\hf}\mathcal D_L\,e^{Y/\hf}=QY+\hf\Delta_LY+\tfrac12\{Y,Y\}_{K^\uparrow_L},
+\]
+with the operator $\mathcal D_L$ acting on the exponential. Here $\Delta_L=\partial_{K^\uparrow_L}$ is the upper contraction, never a bare Laplacian traced on an interacting density. In both laws $\Phi=\fr+\hf\Phi_1+\hf^2\Gamma+O(\hf^3)$ is the \emph{local Ward operation}. The family difference of two operations in common coordinates is written $\fD(I)$, never $\Delta$.
+
+\paragraph{Variables and maps.} $K$ denotes the inverse pairing. External BV dual coordinates are written $\sK_i$. $\sj$ is the independent left linear probe, and $\Lambda=\ell_\sj+L_K$ is the free probe covector; neither is related to the loop parameter $\hf$. $\su$ undoes the linear gauge shear and forgets \emph{all} nonminimal pairs, including the Lorentz multiplier and antighost. It retains the skew frame, the minimal Lorentz ghost and both duals. Pullback along $\su$ is $\su^*$. In Section~\ref{sec:reduced}, $q$ and $j$ are the free field maps of the retained split, with $\se=q^*$ and $\pi=j^*$ on functionals. The letter $e$ is reserved for the odd path parameter $dt$. The stationary map is $\varrho$ and its derivative at the master is $\varpi=D\varrho_{I_*}$ (Proposition~\ref{pr:Q1}). The ordered Euclidean volume is
+\[
+ \tau=-i\,dV_E ,
+\]
+which is E's $\tau$; it is distinct from E's Witt-frame symbol $\tau_{\rm vol}$, which we do not use. Proper time on a line is written $t_{\rm prop}$, the squared subtraction scale is $m=\mu^2$, and $\gamma=\sigma i$ with $\sigma=\pm1$ labels the two real boundaries, $\sigma=+1$ being Feynman. In the shift $\sigma_u$ and in $\mathcal M=i^*V\sigma$, the letter $\sigma$ denotes ghost translation, with $u=1$ in $\mathcal M$.
+
+\paragraph{Grouped presentation.} Every regulated line is built from a presentation of the unregulated inverse that is fixed \emph{before} regularization: on the full gauge-fixed field block, the numerator of scalar power $n$ is a polynomial $B_{n,ij}$ of homogeneous momentum degree $2n+d_i+d_j-2$, graded symmetric with the graded transpose at reversed momentum, Spin-equivariant and ghost-number preserving; for the reality statements it is also compatible with the involution $J$ of Section~\ref{sec:real}. The unregulated rational sum alone does not fix the regulated family. For example, add $\ell L$ to $B_1$ and $-\ell^2L$ to $B_2$, with $L(k)=k\wedge\iota_k$ on the free three-form block; its free tensor variation vanishes because the free Euler operator contains $\delta d$ and $d^2=0$. This leaves the rational contraction and both upper identities unchanged. The effect on the regulated family depends on the regularization rule:
+\begin{itemize}
+\item in the Euclidean separate-power proper-time convention the change is $-\eta\,\Gamma(1+\eta)(m/\ell)^\eta L$, up to smooth tails (\src{QC-PW P05/closing/READINESS, first part, point 2});
+\item in the co-rotated common double family of Section~\ref{sec:analytic} the two added numerators sum to zero, $\ell\cdot\ell L+1\cdot(-\ell^2L)=0$;
+\item for the position family of Definition~\ref{de:C}, the conversion of Section~\ref{sec:analytic} gives
+\[
+ (w_1-w_2)\,\ell^2L\,D^c_\eta=-\tfrac57\,\eta\,L+O(\eta^2),
+\]
+using $\ell^2D^c_0=1$ for the full line and $w_2'(0)-w_1'(0)=\tfrac57$; the finite-time version holds modulo smooth tails.
+\end{itemize}
+In the first and third cases the change has the wrong degree. The per-power grading excludes such terms from the prescribed family, which is unaffected.
+
+\paragraph{Crosswalk with E.} We cite the existence article as E. Its Hypothesis~6.1 (with P1--P4) is cited as ``E, Hyp.~6.1''. Our own moving-free-system hypothesis is Hypothesis~MFS (Section~\ref{sec:transport}). In shared formulas $\varrho,\varpi$ and $\tau$ have E's meaning. E's three products are named as follows:
+\begin{itemize}
+\item E's (a), its chosen reduced analytic product on the retained variables of E's Definition~2.1, which E's P1 designates; Section~\ref{sec:reduced} compares a separately chosen (a) with
+\item the retained restriction of E's (b), the full-minimal simple product $\Pfr$, which is one particular reference for (a);
+\item E's (c), the compact fixed-source prescription, which is our $\sC$.
+\end{itemize}
+E also uses a compact reference in its wider Appendix~D comparison; that reference is distinct from a positive upper-time family, and proving the generality of E's Proposition~2.11 is not a task of this article.
+
+\paragraph{Lorentzian objects and hats.} The Lorentzian compact position product of $\sC$ is $\mathcal T_x$, with Ward field $\Phi_\sC$ and two-loop coefficient $\Gamma_\sC$. $\cR_f$ and $\cR_r$ are the complex coframe identifications of local coefficients on full and reduced variables, with
+\[
+ ds=i\,dT,\qquad k_{E,s}=-ip_0,\qquad \tau=-i\,dV_E .
+\]
+Fields, duals, volume, derivatives and inverse pairing are transformed together. A hat always means this conversion of local coefficients:
+\[
+ \widehat\Gamma_*=\cR_f\,\Gamma_\sC(I_*),\qquad \widehat\Phi=\cR_f\,\Phi_\sC\,\cR_f^{-1}.
+\]
+Compact test functions are never evaluated at complex momenta.
+
+\paragraph{Symmetry.} Before the ghost translation we use covariance in the background. After specializing the pure ghost to a fixed nonzero $\epsilon$, only the stabilizer of $\epsilon$ and the invariances of the chosen gauge are used. The stabilizer of the annihilator five-plane preserves only the line of $\epsilon$. Full Spin invariance is never imposed on a path with a fixed nonzero ghost.
+
+\begin{lem}[Finite ghost bound]\label{le:ghost}
+In each ghost number and output arity, the translation $\sigma_u$ of the supersymmetry ghost by $u\epsilon$ inserts at most $g+4k$ constant ghosts into a term of ghost number $g$ with $k$ fluctuating slots. With homogeneous label degrees on variations, the bound is applied to each homogeneous component. Hence $\sigma_u$ is a polynomial in $u$ on each component and commutes with total derivatives and the constant bracket. For a quadratic perturbation of the free part along the ray, a background degree $k\ge1$ raises the bare vector-ghost number by $k-1$.
+\end{lem}
+\begin{proof}
+Each constant insertion has ghost number one, and every slot has ghost number at least $-4$, so $g\ge m-4k$. Derivatives kill constants, and translation preserves the constant odd symplectic form. The last statement is the ghost count of \src{QC I §5, leg 1}.
+\end{proof}

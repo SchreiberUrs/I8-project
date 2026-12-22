@@ -1,0 +1,101 @@
+\section{Lowest valence}\label{sec:seven}
+The detector of \S\ref{sec:detector} works at eleven slots. A detector at fewer fields would be much cheaper. This section reports the search for one.
+
+\subsection{Four, five and six fields}\label{sec:456}
+\begin{proposition}\label{prop:456}\sloppy
+\stL\ Assume the free stationary comparison \(H^{12}_{\rm free,stat}(n,9)\simeq H^1_Q(M_n;20)\) (CHI9~\S4.1), the tree BV elimination of CHI9~\S4.2 and the release's kinetic and one-particle normalization. Then the invariant polynomial ghost-one Ward cohomology \(H^1_Q(M_n;20)\) at relative weight eighteen, in the supersymmetry-leading sector, vanishes for \(n=4,5,6\) physical fields. Hence a read with one supersymmetry ghost needs at least seven physical fields (total valence eight) to see a candidate anomaly or \([O]\). Components with bosonic ghosts or antifields are not classified here.
+\end{proposition}
+
+{\small
+\begin{center}
+\begin{tabular}{@{}r>{\raggedright\arraybackslash}p{40mm}>{\raggedright\arraybackslash}p{95mm}@{}}\toprule
+Fields & Ward quotient at \(W=20\) & Determining equality\\\midrule
+4 & 0 & degree-six Laurent gluing has zero cokernel; finite read 79/79\\
+5 & 0 & one angular-two fibre type; four Bose coefficient functions, correction rank 4\\
+6 & 0 & leading Gram coefficient: dimension and adjustment rank 83; first derivative: 1 and 1\\
+7 & open globally & nonsoft rank-two chart: six scalar dimensions at auxiliary grade zero\\\bottomrule
+\end{tabular}
+\end{center}}
+
+Evidence: B4 and NOTES B-0004-1..4. The four- and five-field steps were rechecked in the G2 audit (Čech gluing; \(S_5\) Molien counts \(1,0,1,1,2,2,5\) giving the four-dimensional Gram target; Spin(7)-invariants of \(\Lambda^\bullet 8_s\) at degrees \(0,4,8\); dominant flag degrees). At six fields, the G2 audit replayed the compatibility ranks 31, 45, 46 and the spherical counts, which give the upper bound 83. The 83-square image minor that gives the matching lower bound uses two archived matrices; it was reproduced from the packaged matrices by B's code at release packaging (not an independent check). In the supersymmetry-ghost read, this lower bound applies both to a general candidate anomaly and to \([O]\). Together with the released ten-field read, the first physical read of \([O]\) lies between seven and ten physical fields.
+
+\subsection{The seven-field rigid group}\label{sec:sevenbounds}
+Let \(H^1_{\rm rigid}(7)\) be the rigid seven-field group in the stationary transfer, and \(L_7\) the image of compatible lower-order changes (Proposition~\ref{prop:liftingstep}). The obstruction is visible at seven fields modulo lower changes only if its residual is nonzero in \(H^1_{\rm rigid}(7)/L_7\).
+
+\begin{proposition}\label{prop:sevenbounds}
+\(\dim L_7\ge5\), hence \(\dim H^1_{\rm rigid}(7)\ge5\). Under premises (P1)--(P5) below, \(\dim H^1_{\rm rigid}(7)\le542\), and therefore \(\dim\bigl(H^1_{\rm rigid}(7)/L_7\bigr)\le537\).
+\end{proposition}
+\emph{Status.} The lower bound comes from the exact rank five of the sextic lower-change columns on ten reads (\S\ref{sec:fill}); the strategy audit verified it, with the qualification that it holds in the receiving rigid group when the stationary transfer applies (P7). If the classical source itself survived modulo all compatible lower changes at seven fields, it would contribute a sixth direction. The known global rigid classes are all lower-change transports.
+
+The upper bound is \stL\ (B11), partially audited: audit G4a replayed all its finite certificates and its arithmetic, but did not verify premise (P3). It replaces the released bound \(1472\), whose proof has a gap (Remark~\ref{rem:sevenwithdrawn}). Let \(H\) and \(T\) be the leading angular-four/six and angular-two parts of the forbidden seven-field data on the five-plane, \(Y\subseteq H\oplus T\) the space of simultaneous leading forbidden values of admissible representatives (including their homogeneous changes), and \(C\subseteq Y\) the image of genuine homogeneous contacts. Rank--nullity for \(Y\to H\), with (P3) on its kernel, gives
+\[
+ \dim H^1_{\rm rigid}(7)\;\le\;\dim Y-\dim C+7\;\le\;(403+2231-1446)-653+7\;=\;542 .
+\]
+Here \(403\) and \(2231\) are ambient section counts; \(1446=38+736+672\) is the rank of the four-span rotation rows evaluated on values only (no derivative rows); \(653=19+126+119+228+161\) is the rank of five correctly graded contact families on their isolating reads (scalar angular six; label \(220\) angular four; label \(400\) with the second \(220\) combination; label \(422\) and label \(440\) angular two), block triangular by \(\mathrm{Sp}(6)\) labels and exact rational couplings, with nonzero diagonal minors at the primes \(1009\) and \(1013\) on common integral frames; and \(4+3\) are the raw positive-jet ceilings. The premises are: (P1) every source in the class admits a regular primitive on a fixed nondegenerate six-plane (archive); (P2) the five-plane section and Fourier-parity counts (archive); (P3) on the kernel of \(Y\to H\) the rotation rows vanish (new, track B; argued in prose by subtracting a rotation-averaged local eleven-dimensional primitive on the hard-pair chart; the invariance of the difference under the internal rotation \(B_{e_{01}+e_{23}}\) is asserted, not derived: it would follow from stabilizer equivariance of the fixed-six-plane primitive if that rotation lies in its stabilizer at split four-spans, or from a generation lemma for local closed objects, and neither is written out); (P4) the successive-jet and normality/Euler extension once all forbidden parts vanish (archive); (P5) the five families are genuine homogeneous weight-20 contacts (archived recipes; their physical spinor degree \(24\) was checked). Without (P3) the same ingredients give only \(\dim H^1_{\rm rigid}(7)\le 403+2231-653+7=1988\), which does not recover \(1472\). Under (P1)--(P5), \(\dim(H^1_{\rm rigid}(7)/L_7)\) lies between zero and \(537\). No single-Gram primitive is asserted.
+
+\begin{remark}[a failed simplification]
+An earlier expectation that the rigid seven-field group is one dimensional was refuted (B5, B6, A10; TWO-LOOP-STRATEGY, ``Refuted as decision criteria''). A sequence of sharper upper bounds (\(\le756,102,33,13\)) was put on hold by track B itself after it found an inconsistent rank count (first reported as \(2234\) against \(2231\); \(1461+779>2231\) in the final receipts). Its cause is the one described in Remark~\ref{rem:sevenwithdrawn}: rotation equations that are valid only on objects without high-angular parts were combined with contact ranks counted with unremoved high-angular values. The proofs of all four bounds are withdrawn. The inequality \(\le756\) follows again from Proposition~\ref{prop:sevenbounds} under (P1)--(P5); \(102\), \(33\) and \(13\) are unproved.
+\end{remark}
+
+\begin{remark}[the released bound \(1472\) has a gap]\label{rem:sevenwithdrawn}
+The bound \(\dim H^1_{\rm rigid}(7)\le1472\) in the released archive (item \texttt{open-chi9} of \ev{I8/2-evidence/CLAIMS.yaml}; CHI9-SEVEN, \S5) was obtained as \(2234-762\). The angular-four/six part of the forbidden target was removed with a \(403\)-column family of lower-label contacts (\(258\) symmetric, \(126\) alternating, \(19\) scalar), leaving \(2231\) angular-two and three jet coordinates, from which \(761\) contact directions and one jet direction were subtracted. The argument is broken at two independent places (NOTE-9 check; track B, ALERT and B11; audit G4a).
+(i) \emph{Grading.} The \(258\) symmetric columns have momentum weight \(22\), not \(20\). Each pairs two tensors of physical spinor degree ten and is dressed by two pair masses, so it has spinor degree \(28\) where weight \(20\) requires \(24\). Under a dilation of all physical spinors by \(\lambda\), every column scales by \(\lambda^{28}\) (checked on two published integral frames, with \(\lambda=2\) and \(\lambda=3\)). The \(258\)-square determinant certifies independence of weight-22 functions only.
+(ii) \emph{Restoration.} Lower-label contacts cannot remove the high-angular parts of genuine hook contacts. At one rational split four-span an exact functional on three exterior coordinates vanishes on every value that the lower families can take there, with arbitrary coefficients, but not on a hook contact; it is nonzero on each of the \(204\) released hook columns. The subtraction of \(761\) presupposed that restoring the high-angular values leaves the hook reads unchanged.
+The value \(1472\) is not known to be false. The archived single-Gram existence statement (a regular primitive after one multiplication by the six-momentum Gram determinant) and the 2,234-coordinate presentation of the seven-field system are unproved. No released theorem depends on them. The released claim index (item \texttt{open-chi9}) and the reports CHI9 and CHI9-SEVEN now carry errata to this effect (November 2026).
+\end{remark}
+
+\subsection{Blind charts}\label{sec:blind}
+\begin{proposition}[nonsoft pilot is blind]\label{prop:blind}
+\stLA{A8, verdict ``verified with qualifications''} \stAud{G2 audit, G2.4 (b)} Under the relative BV transfer, physical factorization, matched lower amplitudes and the normalized one-particle action used in B4, the eight-field Wess--Zumino equation forces every Wess--Zumino-consistent seven-field breaking to have zero read on all 41 sections of the nonsoft rank-two chart. The obstruction also reads zero there. The originally planned seven-field pilot (six harmonic reads) factors through these sections and is therefore a consistency check, not a discriminating test.
+\end{proposition}
+The two qualifications recorded by track A are that closing a connected marked tree uses the external one-particle normalization in addition to ghost counting, and that faithfulness is a statement on the projective pure-ghost family rather than at a single spinor. The independent arithmetic used fresh flags at the prime 1013 (minors 443 and 283) and an integer evaluation of a full matrix element (A8). This is a worker-to-worker audit. The G2 audit replayed A8's and B's merger certificates and wrote a third implementation with its own generators (rank exactly 41; merger determinant \(9148\bmod10007\)). It also recomputed the input data independently: the 41 and 877 section counts by \(S_7\) and \(S_8\) characters; the unique Casimir zero at \((2,2,1,1)\); and, on the fixed Cartan-pure slice, \(\dim R=8\), vanishing vector bilinears, two-form bilinears \(f(c)\,p_1\wedge p_2\) with \(f\) nondegenerate, and a five-dimensional annihilator at a pure point (verdict (b)).
+
+Given Proposition~\ref{prop:blind}, the local restriction of every consistent seven-field class, including that of \(O\), vanishes at all-hard noncollinear momenta, so its local support lies on soft or collinear loci (NOTE-B-0005-14, \stL). This does not exclude a gluing (\v{C}ech) contribution (\S\ref{sec:completeness}). For a two-loop breaking the argument uses the lower restoration through six fields of Proposition~\ref{prop:456}. Several soft candidates were examined and eliminated, which taught a general lesson:
+
+\begin{remark}[detectors must annihilate lower changes]\label{rem:lowerchanges}
+A candidate read is a detector of \([O]\) only if it annihilates the image \((Dh_{<7})_7\) of compatible lower-restoration changes, not merely regular free boundaries. For example, the four-soft \((3,3,3,0)\) read of the initialized source is \(-36\) over \(\Q\), but the compatible sextic change \(h_1\) shifts it by \(-1512\); after subtracting \(h_1/42\) with its transported tails it is \(0\) exactly. A labelled four-soft line read zero for every compatible restoration (A9), and the \((3,3,0,0)\) minimal line is Bose-forbidden (B5). \stL
+\end{remark}
+
+\subsection{The minimal reads and a common lower fill}\label{sec:fill}
+The complete list of minimal four-origin seven-field reads has nine named evaluations in eight reduced coordinates: one \(3330\), the four \(3210\) coefficients \(a,b,c,d\) (from three ordinary flags and one collision flag), two proportional \(3111\) and two \(3321\) (B5, NOTE-B-0005-31). Let \(h_0,\dots,h_7\) be the eight compatible homogeneous sextic lower changes of the archived basis, \(D\) the induced map on reads and \(GX\) the read of the initialized source.
+
+\begin{theorem}[minimal reads are blind]\label{thm:fill}
+\stAud{P7, verdict (b): verified with corrections; G2 audit, G2.5 (b)} In row order \(3330\), \(3210(a,b,c,d)\), \(3111(B_0,B_1)\), \(3321(B_0,B_1)\), the exact source column is
+\[
+ GX=\bigl(-36,\,-2640,\,-\tfrac{105}4,\,\tfrac{10665}4,\,8640,\,\tfrac{244755}8,\,\tfrac{104895}2,\,88,\,-320\bigr).
+\]
+The sextic columns have rank four over \(\Q\) on these nine reads, and adjoining \(GX\) leaves the rank four. In the basis \(h_0,\dots,h_7\) the change
+\[
+ v_*=\tfrac1{504}(0,12,2,8,0,-5,0,-8)
+\]
+satisfies \(Dv_*=GX\) on all nine reads. Adjoining the first complete higher read \(F\) (the raised-\(k_1\) \(3321\,B_0\) flag) raises both the homogeneous and the augmented rank to five, and
+\[
+ v_{**}=v_*+\tfrac1{189}h_0=\bigl(\tfrac1{189},\tfrac1{42},\tfrac1{252},\tfrac1{63},0,-\tfrac5{504},0,-\tfrac1{63}\bigr)
+\]
+satisfies \(Dv_{**}=GX\) on all ten reads, with zero residual in all ten rational equations.
+\end{theorem}
+\begin{proof}[Sketch and checks]
+Track A computed the nine rational reads, including the collinear \(3210\) contact \(+1256/15\) that cancels its inner exchange, and the higher row \(F\) (A10, A11; NOTE-A-0011-12, -17). Track B independently obtained the \(3111\) and \(3321\) entries and the fill on them (B6). The theorist rebuilt the matrix, its kernel and the higher row (\ev{verify_strategy.py}, \ev{verify_higher_row.py}). The strategy audit reconstructed the matrices from the source receipts, evaluated all 90 higher contact roots with the archived rational evaluator, checked all 810 entries against their modular counterparts, and found
+\[
+ F=\bigl(-36864,\,282624,\,\tfrac{688128}5,\,-\tfrac{3022848}5,\,-995328,\,\tfrac{3451392}5,\,\tfrac{801792}5,\,-\tfrac{1552896}5\ \big|\ -\tfrac{31040}7\bigr),
+\]
+with \(F(GX-Dv_*)=-4096/21\) and \(F(Dh_0)=-36864\), hence the shift \(1/189\). The fifth minor on rows \((3330,3210a,b,d,F)\) and columns \((h_1,h_2,h_3,h_4,h_0)\) is \(2877175684489700966400\). The memo's modular coefficient \(12830\bmod65537\) is the image of \(1/189\); we checked \(189^{-1}\equiv12830\bmod65537\).
+\end{proof}
+
+The audit's corrections concern exposition, not the ranks: \(-2796970176000\) is the determinant of the four flag interpolation coordinates, the fraction \(41/364\) belongs only to the raised-low partial equation, and a phase error in the translation of the two quintic sources (corrected in NOTE-A-0011-8, NOTE-B-0007-13) does not affect the signed controls and sextic columns used in the fill.
+
+\begin{remark}[scope]
+Theorem~\ref{thm:fill} says that \emph{this family of reads} cannot detect \([O]\): on it, the obstruction lies in the image of one rational lower change. The nine reads are eight independent functionals: the second \(3111\) label is \(12/7\) times the first on every column. Membership on them therefore amounts to four independent rational identities satisfied by \(GX\): \(a+b+c=0\); \(3111B_0=\tfrac{441}{10}(3a+b+d)\); \(3321B_0=-\tfrac49\,3330+\tfrac1{120}d\); and \(2\cdot3321B_0+3321B_1=4\cdot3330\). The first is the collinear specialization, and the last was observed in B6 to hold on all sextics. If both hold for every Wess--Zumino-consistent class, only two conditions are discriminating. Since \(Dh_0\) vanishes on the nine minimal reads while \(F(Dh_0)\ne0\), membership on the tenth read is automatic: \(F\) raises the lower bound on \(\dim L_7\) to five but imposes no further condition. The exact rank including the two quintic continuations can be larger, and admitting them preserves membership on these reads. No global fill, no value of \(\chi_9\) and no quantum read follows. Global membership \([O]_7\in L_7\) would require all remaining components and compatible lower columns.
+\end{remark}
+
+\subsection{Completeness of the seven-field tests is open}\label{sec:completeness}
+\stL\ The minimal reads are not a complete set of seven-field tests (B7):
+\begin{itemize}
+\item The regular one-origin \([21]\) and two-origin \([3]\oplus[21]\) longitudinal spaces have dimensions 7 and \(5+3\), with determining orders seven and four. The minimal reads have rank four on the one-origin space and rank three on the two-origin space, so three and five directions are unseen there.
+\item At total boost four the five physical Bose sectors have local \(H^1\) intervals \(5\), \(36\)--\(77\), \(21\)--\(74\), \(99\)--\(401\) and \(28\)--\(174\), with sum at least 189. Restricting at most ten global lower columns leaves formal codimension at least 179, provided a common restriction map is used. These are local results with no claimed global multiplicity.
+\item Derived punctured-shell \(H^1\) agrees with the global group by an origin-depth calculation. Even after every nonzero stalk vanishes, the remaining kernel is a \v{C}ech \(H^1\) of ordinary supersymmetric contacts on the puncture.
+\end{itemize}
+A full local saturation with one common lower choice would give a restricted equality, and, if restriction is injective on the Wess--Zumino-consistent difference, \([O]_7\in L_7\) in rigid stationary cohomology. Even that would not settle removability through ten fields.
+
+\subsection{Interpretation}
+On present evidence the first discriminating read lies between seven and ten physical fields. All seven-field reads computed completely so far are blind: \(O\) is removable on them by one explicit rational sextic change. They impose four independent linear conditions. Whether some untested seven-field read can see \([O]\) modulo lower changes is open. If none can, the first discriminating read has at least eight physical fields, at higher cost. The strategy memo bounds the size of a certificate for a seven-field rank gap: at most six additional scalar reads and eleven in total, or four and nine for sextics alone (TWO-LOOP-STRATEGY, S3).

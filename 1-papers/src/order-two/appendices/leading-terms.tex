@@ -1,0 +1,129 @@
+\section{Leading corrections and their normalization}\label{sec:leading}
+An individual constitutive coefficient is meaningful only after specifying its frame, the representative for the flux and its lower-order field identification. Three calculations below give different information: a forced projection of a seven-form spinor slot, the relation of the torsion hooks to the lowest four-form, and a variational seven-form current. Only the last calculation uses the physical normalization of the four-point amplitude.
+
+\subsection{A spinorial seven-form component forced by the anomaly}
+At order one write \(g=G_4^{(1)}\), \(h=G_7^{(1)}\) in the moving coframe. Let \(\tau\) be the classical algebraic torsion differential and \(D_s\) the classical term of bidegree \((0,1)\). Since the classical seven- and four-forms begin at \((5,2)\) and \((2,2)\), the all-spinor part of the seven-form equation is
+\[
+                  D_s h_{0,7}+\tau h_{1,6}=I_{0,8}(R).
+\]
+On the cone \(v^a=\bar s\Gamma^a s=0\), the right side is zero by the curvature calculation in Appendix~\ref{app:classical}. An allowed exact seven-form change makes \(h_{0,7}=0\). Here is the finite proof in the local polynomial coefficient category. In the degree-seven cone ring, tensor with each classical jet sector at weight \(7/2\), then count scalar multiplicities. In order \(D^2r,Wr,(Df)r,fDr,f^2r\) the counts are \(0,1,0,0,3\); \(W\) is trace-free linearized curvature. These exhaust the odd monomials at that weight. The calculation uses the symmetric power of \(f\) and the cone quotient of the spinor polynomials. It extracts the trivial character by the Weyl alternating weight sum; the code \nolinkurl{lower_descent/k07_character_bounds.py} implements the irreducible differentiated-jet characters. At lowest field degree \(D_s\) is the linear physical differential. A component of \(2D_s\) on \(Wr\) equals 4096. For the three independent cubics, three evaluated rows of the differential are
+\[
+ \begin{pmatrix}16384&577536&-131072\\20992&153600&-167936\\-3072&0&-32768\end{pmatrix},
+ \qquad\det=550906865123328 .
+\]
+Thus neither sector has a closed nonzero class on the cone; after removal of the lowest sector the argument applies to the next one. \nolinkurl{lower_descent/replay_k07_exact.py} reconstructs the contractions. Off the cone \(h_{0,7}\) then belongs to the ideal of the eleven vector bilinears. A finite algebraic torsion primitive \(\Lambda_{1,5}\) realizes its removal by \(G_7\mapsto G_7-\beta d\Lambda_6\); higher slots must change with it.
+
+In this convention the class of \(h_{1,6}\) modulo \(\ker\tau\) is fixed. For the Gaussian-rational coefficient read, write \(\tau=(-i/8)\tau_{\!*}\) and \(R_{0,2}=(i/8)\bar R_{0,2}\) in the component units of Section~\ref{sec:slots}. In a fixed spin weight block form the matrix \(D\) of \(\tau_{\!*}\). Let \(B=D_{I,:}\) be independent target rows and \(N\) the positive compact-form Fischer norm matrix, including the vector-frame metric conversion. If \(X\) is the vector of coefficients of \(X_8(\bar R_{0,2})\), the forced projection is
+\[
+        \pi h_{1,6}=\frac{i}{512}\,N^{-1}B^t(BN^{-1}B^t)^{-1}X_I .
+\]
+This formula evaluates a tensor polynomial of degree four in \(f\). It leaves the Koszul cycles to the subsequent Bianchi equations. In the Witt frame with five inverse metric pairs \(g^{2j,2j+1}=1/2\), \(g^{10,10}=1\), set \(f_{0246}=f_{458,10}=2\). Number the 32 exterior-algebra spinors by their five-bit masks. For ordinary commuting monomials the unit-source read is
+\[
+ [s_0^6s_{31}^2]I_{0,8}=\frac1{20736},\qquad
+ [E^0 s_0^4s_1s_{31}]\,\pi h_{1,6}=\frac{17i}{69984}.
+\]
+The block has 542 columns, 1739 rows and rank 507. \nolinkurl{leading.py} computes the projection and checks its source. It is impossible to set both of these spinorial seven-form slots to zero identically: applying the lowest Bianchi equation would give zero on this input. The displayed component is the projection in the chosen \(h_{0,7}=0\) convention.
+
+\paragraph{A cubic seven-form normalization test.}
+The preceding projection leaves the spinorial cycles undetermined. A first test of a cubic cycle uses a jet where the quartic range term has known derivative. Set \(t_0=-i/8,\ c_0=i/8\) and work in the diagonal split Clifford frame with metric \((+,-,+,-,+,-,+,-,+,-,+)\). Let \(s\) have entries one at masks 0 and 7 and zero elsewhere. Put \(f_{468,10}=f_{5689}=1\) with all other independent entries zero. The Weyl tensor and covariant gradient of \(f\) are zero; \(f\wedge f=0\). Retain one odd polarization of the gamma-traceless gravitino curl. Its rational entries in \nolinkurl{lower_descent/secondary_witness_independent.json} satisfy \(Q_s f=t_0 A\cdot f\), where \(A=n\wedge m\), \(n=e_6-e_7,\ m=e_8-e_9\). The matrix convention is \(A^a{}_b=n^a m_b-m^a n_b\). It fixes \(s\).
+
+Write \(\widehat R=6R_{0,2}/c_0\) and \(\widehat K\) for a lower-index one-vector primitive of \(X_8(\widehat R)\) under \(\tau_*\). At this spinor the derivative in the ambient spinor coordinates gives
+\[
+    (\partial_s v)\widehat K=\partial_s X_8(\widehat R).
+\]
+Every vector in the kernel of this linear map is killed by \(A^t\), and \((A^t\widehat K)_8=0\). Covariance therefore fixes the read of \(D_s h_{1,6,[4]}\) in the pure \(f^4\) sector to zero there, independently of the quartic primitive. Indeed \(Q_s\widehat K=-t_0 A^t\widehat K\) along this orbit and \(D_s(E^a\widehat K_a)=-E^a Q_s\widehat K_a\). The curvature formula gives \([E^8]X_{1,7}=1/6912\) on the specified spinors and curl, after removing its odd polarization parameter. The \(\tau h_{2,5}\) term vanishes at \(v=0\).
+
+More explicitly \(Z_a\) in \nolinkurl{lower_descent/cubic19.json} is the indicated sum of nineteen contractions \(U_a{}^b(\bar s\gamma_{[p]}s) f(\bar s\gamma_{[r]} r)(\bar s\gamma_{[t]} r)\), where \(U_{ab}=s^t C_c\gamma_{ab}s\), the index \(b\) in \(U_a{}^b\) is raised with the split metric, and the table specifies the other pairings and integer coefficients. Evaluate \(Q_s Z_a\) by substituting \([\widetilde D_i,\widetilde D_j]s\) in the first and second curl with opposite signs. In this one-odd-parameter read the differentiated flux term vanishes. The physical spin connection commutator contains the Ricci part of curvature and the commutator of the two flux endomorphisms. The result is \(128/9\) on components 8 and 9, zero elsewhere. Thus a representative whose only cubic contribution is \(h_{1,6,[3]}=aE^u Z_u\) must satisfy
+\[
+              -a\,128/9=1/6912,\qquad a=-1/98304=-c_0^4/24 .
+\]
+This is a necessary physical normalization in this representative. The historical table's formula field would instead give \(-c_0^4/1296\) on transporting its unit-curvature convention. The historical exporter divides the original fit coefficients by 54. The source assembler, in contrast, evaluates the divided integers with derivative scale \(17280\) and divides the result by \(320\); this retains \(17280/320=54\) in the actual matrix. The printed standalone tensor loses this factor. A dual test on the assembled right-hand side cannot detect that export error. \nolinkurl{lower_descent/seven_cubic.py} tests the normal equation, the kernel independence, the characteristic trace and the nineteen contractions. A separate contraction in \nolinkurl{lower_descent/confirm_signed_witness.py} checks the same discrepancy against the derivative designated in the original table. This single jet does not by itself certify the full polynomial seven-form or the coefficient of the induced four-form class. The transport of this normalization through the \((1,7)\) equation on general jets and the \((2,6)\) connecting class has since been carried out at leading cubic field degree; the results are collected in the paragraph ``Certified values for unit anomaly'' below. The first-order eleven-form primitive in Section~\ref{sec:first} starts from the \((0,8)\) range identity and then uses acyclicity above vector degree two. The six-wave selection in Section~\ref{physical-determination-at-a-regular-point} uses the sewn component amplitudes. Both constructions are independent of the nineteen-term export.
+
+\subsection{The four-form, the torsion hooks and dimension one}
+Let \(c=g_{0,4}\), \(M=(G_4^{(0)})_{2,2}\), and \(t^a=(T^{a,(1)})_{0,2}\). The unit anomaly also gives a formula for the bottom four-form through the next two seven-form equations. Work with the expansion of forms in the moving coframe, so that the coefficient differential has an expansion \(d_{\rm cf}=d^{[0]}+\beta d^{[1]}+\beta^2d^{[2]}\). Its possible bidegrees are \((-1,2),(0,1),(1,0),(2,-1)\), regardless of the torsion. Thus \(d^{[1]}G_7^{(0)}\) cannot occur below four vector indices. Write \(X=I_8(R^{(0)})\). In the convention \(h_{0,7}=0\), the next two equations in increasing vector degree are exactly
+\begin{align}
+ \tau h_{2,5}&=X_{1,7}-D_s h_{1,6},\\
+ M c&=D_v h_{1,6}+D_s h_{2,5}+\tau h_{3,4}-X_{2,6}.
+\end{align}
+The factor of \(M c\) is one because both four-forms have even total degree. In the Koszul complex on the eleven translation quadrics, multiplication by the membrane cocycle induces the isomorphism \(m_M:H_\tau^{0,4}\longrightarrow H_\tau^{2,6}\) (Section~\ref{i6b.-the-last-translation-group-and-the-polynomial-cutoff}). Consequently the source-normalized formula in the scalar quotient is
+\[
+ [g_{0,4}]=m_M^{-1}[D_v h_{1,6}+D_s h_{2,5}-X_{2,6}].
+\]
+Here the brackets quotient by the algebraic torsion differential. They precede the quotient by spinorial gauge. The two primitives must be compatible with each other. In particular replacing the first primitive by its range projection alone can change the second equation's solvability. In finite jet and spin weight coordinates one computes the inverse by adjoining the columns of \(\tau:\Omega^{3,4}\to\Omega^{2,6}\) to the columns of \(M\) on representatives for the scalar quotient, eliminating dependent columns, and reading the scalar coordinates. Exact four-form changes act on these coordinates through the induced spinorial differential.
+
+For use at the next order, put \(g'=G_4^{(2)},h'=G_7^{(2)}\). In the same three bidegrees the source for \(d^{[0]}h'-G_4^{(0)}g'\) is now the corresponding slot of
+\[
+ X' +\tfrac12 g\wedge g-d^{[1]}h,\qquad
+ X'=4\operatorname{tr}(R^{[1]}R_0^3)
+          -\operatorname{tr}(R^{[1]}R_0)\operatorname{tr}(R_0^2).
+\]
+Here \(R^{[1]}\) is taken in the same moving coframe and \(R_0=R^{(0)}\). The term \(d^{[2]}G_7^{(0)}\) again has at least four vector indices. When \(h'_{0,7}\) is retained its three contributions are \(D_s h'_{0,7},D_v h'_{0,7},(d^{[0]})_{2,-1}h'_{0,7}\), respectively. The first-order gauge test at weight \(7/2\) supplies no order-two vanishing assertion for this slot.
+
+The two lowest four-form equations at leading cubic field degree are
+\[
+ \tau g_{1,3}=-D_s c,\qquad
+ \tau g_{2,2}+Jt=-(D_v c+D_sg_{1,3}),\qquad
+ Jt=t^a\partial_{E^a}M .
+\]
+Here \(D_v\) is the vector covariant term of bidegree \((1,0)\); the displayed equations are at the lowest field degree with the lower trivial terms removed. The first equation can be solved with the equivariant right inverse of \(\tau\) on its image. In the second, pass first to the polynomial quotient by \(\tau\), retaining its vector-valued cohomology. In conventional gauge write
+\[
+ t^a=\frac1{2!}\bar\Psi\Gamma^{bc}\Psi\,X_{bc}{}^a
+        +\frac1{5!}\bar\Psi\Gamma^{b_1\ldots b_5}\Psi\,
+                   Y_{b_1\ldots b_5}{}^a.
+\]
+Both tensors are traceless with zero total antisymmetrization. Their dimensions are 429 and 4290. The complement comes from algebraic frame redefinitions. These are dimension-zero coefficients. At dimension one it is the mixed component \(\rho_{a\beta}{}^\gamma\) which changes; it contains contributions from derivatives of the dimension-zero data.
+
+For an explicit response let the coefficient of the 97-term four-spinor polynomial \(c_*\) of \nolinkurl{lower_descent/one_derivative_candidate.json} be \(u\), in the diagonal split frame above. Use its \(\rho W\nabla f\) first lift \(-\tau^{-1}D_s c\) with the equivariant quintic section and project the next torsion to its two hooks. The null coframe used for the following output is \(\theta=P\eta E\), with five diagonal two-by-two blocks \(\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)\) of \(P\) and \(P_{10,10}=1\). The stored unscaled linear system \(J_*t_*+\tau_*g_*=-R_*\) uses the membrane polynomial \(4\mu\) in this coframe and records \(R_*=+Q b\) for the first lift coefficients \(b_a\). The actual differential on \(\theta^a b_a\) has spinorial contribution \(-\theta^a Qb_a\). In the \(W^2\nabla f\) polarization \(D_v c=0\) on bosonic jets and \(Q r|_W=\frac12\sum_{a<b}W_{ijab}\gamma^{ab}s\). Thus \(R_{\rm phys}=-u R_*/t_0,\ J_{\rm phys}=(i/32)J_*,\ \tau_{\rm phys}=t_0\tau_*\). The physical solution in this representative is \(t=-256u\,t_*,\ g_{2,2}=64u\,g_*\). On the indicated polarization with seed 83001 the two reads are
+\[
+ [s_2s_{27}](\Pi_{429}t)^1=159514624\,u/99,\qquad
+ [s_7s_{23}](\Pi_{4290}t)^0=-874774528\,u/11 .
+\]
+The code \nolinkurl{lower_descent/torsion_units.py} checks the null-coframe bilinears and substitutes both projected components and the shifted flux in all 2113 contributing rows of the physical identity. Its 2073 nonzero source entries can also be regenerated directly from the four-spinor tensor. The response is linear in the specified lowest representative. The corrected connecting calculation, summarized in the paragraph ``Certified values for unit anomaly'' below, gives \(u=i/1327104\) for unit anomaly. Algebraic conventional constraints remove the complement of the two hooks; derivative or exact flux changes can transport this representative and its higher slots.
+
+At dimension one there is a finite linear expression for the two unknowns \(H^{(n)}=(\rho_{1,1})^{(n)}\) and \(K^{(n)}=(G_7)_{7,0}^{(n)}\) for \(n=1,2\) with the lower slots specified. Hold the full intrinsic \(f\) fixed in taking the positive symbol. Form the \((3,2)\) four-form and \((6,2)\) seven-form residual \(b_n\) with these two unknowns set to zero, retaining the classical mixed torsion and duality. Define \(L\) as the derivative of this residual in the two unknowns at the classical coframe. For example let \(G_4^0=f+M,\ G_7^0=\star f+B\), where \(M,B\) include their classical spinor coframes and normalizations. Split the classical exterior derivative by vector degree as \(\tau,D_s,D_v,\ell\), with \(\ell\) of bidegree \((2,-1)\). Denote the corrections to the vector torsions of types \((0,2),(2,0)\) by \(t^a,V^a\), and put the unknown changes of mixed spinor torsion and duality temporarily equal to zero. At fixed intrinsic \(f\), \(g_{4,0}=0\). The full first-order right-hand data of the joint calculation, in increasing vector order, are
+\begin{align*}
+ b_{1,4}&=D_s g_{3,1}+D_v g_{2,2}+\ell g_{1,3}
+             +t^a\partial_{E^a} f+V^a\partial_{E^a} M,\\
+ b_{1,7}&=D_s h_{6,1}+D_v h_{5,2}+\ell h_{4,3}
+             +t^a\partial_{E^a}(\star f)+V^a\partial_{E^a} B
+             -(f\,g_{2,2})_{6,2}-X_{6,2}.
+\end{align*}
+These follow by applying the coframe derivation to \(f,M,\star f,B\); their bidegrees exclude all other torsion insertions. At order two add the corresponding slots of \(d^{[1]}g\) and \(d^{[1]}h-g^2/2-X'\) to the same linear expressions on the second-order slots; the last \(-X_{6,2}\) in the first-order seven-form formula is omitted at order two. Thus the positive mixed component is expressed in lower intrinsic flux and torsion polynomials and the actual characteristic source. The first component of \(L\) is the variation of \(dB_2\) under \(\delta\rho=U_a\Psi E^a\); its second is the variation of \(dB_5\) under the same change plus \(\tau V_{7,0}\). These descriptions use the full exterior derivative and hence fix the factors of two and all antisymmetrizations. Only classical slots multiply a change of order \(n\). In an orthonormal compact-form basis,
+\[
+                   (H^{(n)},K^{(n)})=-(L^*L)^{-1}L^* b_n .
+\]
+All divisions in this expression are numerical. To see injectivity, expand the eleven spin endomorphisms in Clifford ranks zero to five and the seven-form in increasing exterior indices. The two equations group into 1024 parity blocks. Reduction in \(\mathbb Z[i]\) at \(101,\ i\mapsto10\) gives ranks eleven in each of 694 blocks and twelve in each of 330 blocks. Their sum is 11594, the exact number of columns. The script \nolinkurl{classical/check_joint_kernel.py} constructs the blocks. A separate Gaussian-integer substitution of all 330 classical fluxes in \nolinkurl{classical/check_flux_particular.py} fixes the classical units on 413820 coframe coefficients. This yields an explicit response to any given lower-slot residual. A nonzero example at \(n=1\) is given below.
+
+\paragraph{Certified values for unit anomaly.} Normalize \(I_8=\operatorname{tr}_V R^4-\frac14(\operatorname{tr}_V R^2)^2\) with coefficient one and use the units \(t_0,c_0\) and frames above. A supplementary calculation, independently audited, establishes the following at leading cubic field degree.
+\begin{enumerate}
+\item \emph{The factor 54.} In \(H^1\) at bidegree \((1,7)\) the quartic compatibility equation \(-QK_{\rm compact}-I_{8,17}+54\,QZ-\sum_{j}\beta_j\,QC_j=0\) holds for a unique choice of the 26 quartic primitive coefficients \(\beta_j\), on the full 202-dimensional obstruction space of type \(\operatorname{Sym}^3F\otimes\rho\). Thus \(a=-c_0^4/24=-1/98304\) is the coefficient of the literal tensor \(Z\) for all jets, not only on the witness above.
+\item \emph{The four-spinor coefficient.} The first lifts exist universally in the sectors \(F W\rho\), \(F(\nabla f)\rho\), \(\Lambda^3\rho\) (obstruction dimensions 40, 88, 31). The connecting identity \([c]=r\,[c_*]\) modulo the complete 223-dimensional cubic gauge image holds in all six source sectors (dimensions 14, 54, 88, 70, 170, 218); the sectors \(F^2\nabla W\) and \(F^2\nabla^2 f\) vanish by field multidegree. A dual functional annihilating all 223 gauge columns gives \(r=1/108\) uniquely. With \(\rho_{\rm red}=\sqrt{t_0}\,\rho_{\rm phys}\) this gives \(u=(a/c_0)\,r=i/1327104\).
+\item \emph{Torsion hooks.} Consequently the two reads displayed above are \([s_2s_{27}](\Pi_{429}t)^1=9736i/8019\) and \([s_7s_{23}](\Pi_{4290}t)^0=-53392i/891\). These are reads of the hook-valued polynomials in the stated coframe and cochain gauge, not basis-independent coefficients.
+\item \emph{Dimension one, at \(n=1\).} On the pure-gravity polarization \(W_AW_B\nabla W_C\) (seed 100084) the identity-Clifford coefficient of \(H^{(1)}\) on \(E_2\) is \(477992125567/73635960006\), and \(K^{(1)}=0\), since \(\operatorname{Sym}^2W\otimes\nabla W\) contains no \(\Lambda^7V\cong\Lambda^4V\). The four-form residual is obtained by direct differentiation, with read \([E^0E^2E^6s_9s_{31}]\,b_{1,4}=4180172i/4403889\). The seven-form residual, with read \([E^0E^2E^3E^4E^5E^6s_9s_{29}]\,b_{1,7}=64i\), is inferred from Bianchi compatibility.
+\end{enumerate}
+Each identity is proved by the same principle: an evaluation map on a finite-dimensional equivariant space, whose rank on a nonsingular minor equals the independently computed character dimension, is injective, so exact rational zeros on those rows prove the identity. Modular determinants are used only to certify that a rational minor is nonzero. Code, data and replay instructions are in \texttt{2-evidence/supplementary/order2-explicit/}, and the audit is \texttt{2-evidence/audits/AUDIT-order2-explicit.md}. A direct differentiation of the seven-form residual and a mixed-torsion example at order \(n=2\) remain open.
+
+\subsection{The cubic magnetic current at both orders}
+On the flat pure-form sector choose a representative for the quartic action by extending its physical polynomial to independent fluxes. Put \(b=\lambda/t_{\rm cl}\), \(d_{ij}=2k_i k_j\), \(a_1=1,\ a_2=3/10\). For four-form slots \(f_i,f_j\) form the currents
+\[
+ S_{ab}=\eta_a[(\iota_a f_i,\iota_b f_j)+(\iota_a f_j,\iota_b f_i)]
+                       -\delta_{ab}(f_i,f_j),\quad
+ T_I=\operatorname{sgn}(I,I^c)(f_i\wedge f_j)_{I^c}
+\]
+in a diagonal frame, with metric inner products on ordered forms and \(I\) an increasing triple. The first current varies the classical kinetic density in the frame; the second varies \(CFF/6\) in the potential. Sew to currents \(U,V\) on the other pair by
+\[
+ N_{ij|\ell m}=\tfrac12\sum_{ab}U_{ab}
+ \big[-\eta_a\eta_b S_{ab}+\delta_{ab}\operatorname{tr}(S)/9\big]
+                  -\sum_I\eta_I T_I V_I .
+\]
+This is the sum of the metric and form channel numerators. Clearing its propagator with \(P^n\), then symmetrizing, gives the off-shell polynomial
+\[
+ V_n=\frac{a_n b^n}{8}\sum_{i,j,\ell,m\text{ distinct}}
+       d_{ij}^{\,n-1}(d_{i\ell}d_{im})^n N_{ij|\ell m},\qquad n=1,2 .
+\]
+On conserved null inputs the multiplier is \(P^n/(k_i+k_j)^2\). Each channel occurs eight times. Variation in the fourth flux, with \(k_4=-\sum_{i<4}k_i\) for the formal adjoint, gives the cubic addition to the body seven-form,
+\[
+ (H^{(n)}_{7,[3]})_{A^c}=-\operatorname{sgn}(A,A^c)
+                         V_n(f_1,f_2,f_3,e^A).
+\]
+For the covectors \(k_1=(1,1,0), k_2=(1,-1,0), k_3=(-1,0,1)\), padded with zeros, put \(C_1=C_3=e^{345}, C_2=e^{678}, f_i=k_i\wedge C_i\). At \(b=1\) the \((013459\,10),(123459\,10)\) current entries are respectively \((-32,-8)\) at order one and \((768/5,192/5)\) at order two. The physical pairing with the fourth on-shell form is invariant under local field changes. The two uncontracted entries refer to the chosen quartic representative. For general body jets \(H_7=-\mathcal E_F L_{\rm inv}\); changing the connection by \(\beta A\) adds \(\beta^2[4\operatorname{tr}(AR^3)-\operatorname{tr}(AR)\operatorname{tr}(R^2)]\) to the current. In the projected coframe \(jG_7\) also contains spinor pullbacks on a fermionic body. This is why the two magnetic-current entries alone do not specify the general intrinsic seven-form.

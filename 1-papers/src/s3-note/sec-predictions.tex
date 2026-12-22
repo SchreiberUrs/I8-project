@@ -1,0 +1,30 @@
+\section{Predictions written before each readout}\label{sec:predictions}
+The run at each prime takes about a day and a half of wall time with one orientation (\(p_2\)--\(p_4\)); the first prime, with both orientations, took about three days (69.5 hours) \st{checked by the S3 release auditor and the writer: \ev{work/s3-run/RUN-LOG.md}, launch, and \ev{work/s3-run/results/RUN-OUTPUT.log}, 4172.3 minutes at completion}. For each prime, the expected outcome was written into the workspace before its readout was published. The table gives the dates as recorded in the files themselves and in the controller's records \st{reported: the times are workspace records and file times, not external timestamps}.
+
+%nolabel: labelled in the next paragraph
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright}p{0.12\textwidth}>{\raggedright}p{0.30\textwidth}>{\raggedright}p{0.17\textwidth}>{\raggedright}p{0.12\textwidth}>{\raggedright\arraybackslash}p{0.15\textwidth}@{}}
+\toprule
+Prime & Written in advance & Written & Run & Read out\\
+\midrule
+\(p_1=67{,}108{,}859\) (v1.0, both orientations) & 31 conditions for \emph{some} of the 32 sign hypotheses; conditional target \(c=-72\), revised to \(+72\) & 22 Nov, 16:15Z to 23 Nov, 08:35Z (S3 at 2--30\,\%) & from 22 Nov, 14:25Z & 25 Nov; pass, \(c\equiv9/512\), not \(72\)\\
+\(p_2=67{,}108{,}837\) & read \(A_2\), 31 conditions, \(c\equiv22{,}413{,}303\) (the residue of \(+9/512\)) & 25 Nov, Addendum 05 (file time 16:07Z) & from 25 Nov, 14:15Z & 27 Nov, 00:21Z; as predicted\\
+\(p_3=67{,}108{,}819\) & only the all-plus hypothesis passes, all 31 conditions\textsuperscript{a}, \(c=26{,}869{,}742\) & 27 Nov, 06:03Z (gate of the \(p_4\) run) & from 27 Nov, 00:34Z & 28 Nov, 12:08Z; as predicted\\
+\(p_4=67{,}108{,}777\) & \(c=20{,}840{,}421\) & 27 Nov, 06:03Z & from 28 Nov, 14:11Z & 30 Nov, 01:35Z; as predicted\\
+\bottomrule
+\multicolumn{5}{@{}p{0.96\textwidth}@{}}{\footnotesize \textsuperscript{a}The package prints ``32 of 32'': it counts the pivot row, which fixes \(c\), with the 31 conditions (\fn{readout.py}, line 63).}
+\end{tabular}
+\end{center}
+
+Sources: for \(p_1\), \ev{work/twisted/shared/PREREGISTRATION-S3.md} and Addenda 01--04, the run log \ev{work/s3-run/RUN-LOG.md} and the first-prime record \ev{work/twisted/shared/TWISTED-STATUS-ADDENDUM-02.md}; for \(p_2\), \ev{work/twisted/shared/PREREGISTRATION-S3-ADDENDUM-05.md} (\hash{daf34f4f}), \ev{work/s3-run-p2/RUN-LOG.md} and the controller's check \ev{work/s3-run-p2/CONTROLLER-READOUT-CHECK.md}; for \(p_3\) and \(p_4\), the controller's instruction \ev{work/s3-run-p345/CONTROLLER-GO-P4.md} (\hash{5a2cef2b}; gate item~2 for \(p_3\), and its last line, ``for information only, not part of the gate'', for \(p_4\)) and the checks \ev{work/s3-run-p345/CONTROLLER-READOUT-CHECK-p3.md} and \ev{work/s3-run-p345/CONTROLLER-READOUT-CHECK-p4.md} \st{reported}. Each prediction was written before the readout of its prime; those for \(p_1\), \(p_2\) and \(p_3\) after the run at that prime had started, the one for \(p_4\) before its launch \st{reported, same sources}. The four residues are \(9\cdot512^{-1}\bmod p_i\) \st{checked: G1 and the controller; recomputed by the writer}.
+
+The status addendum written after the first readout says that ``the sign and shape hypothesis were registered'' (\ev{work/twisted/shared/TWISTED-STATUS-ADDENDUM-02.md} \S2). That statement is not borne out by the preregistration and Addenda 01--04, which register proportionality for some sign hypothesis but fix neither the shape signs nor the read; both were fixed in Addendum~05, after the first readout \st{checked by the writer and the S3 release auditor on the five files}.
+
+Three remarks fix what these predictions test.
+\begin{itemize}
+\item At the first prime the readout tested all 32 sign hypotheses. The 16 orientation-even ones pass emptily, because \(X_{s,1}+X_{s,2}\) vanishes on all 262 rows for each shape; among the 16 orientation-odd ones only the all-plus assignment passes \st{checked, B6 and A: \ev{work/strategy/agent-B/stages/readout-B6/readout_diag-B6.txt}; \ev{work/twisted/shared/TWISTED-STATUS-ADDENDUM-02.md} \S1}. From the second prime on, the all-plus read \(A_2\) was registered (Addendum~05, after the first readout) \st{reported}.
+\item The first-prime value alone fixes no rational number: \(+9/512\) is the unique reduced candidate with numerator in absolute value and denominator at most 5,792 \st{heuristic: rational reconstruction without a height bound}. After the second prime, \(9/512\) is the unique reduced fraction with \(|n|,d\le47{,}453{,}121\) having both residues \st{checked, controller: \(512x-9=273M\) for the two-prime CRT value \(x\); \ev{work/s3-run-p2/CONTROLLER-READOUT-CHECK.md}}.
+\item Once two primes agree on one rational coefficient, the predictions at \(p_3\) and \(p_4\) test that the modular computations are reductions of one rational vector with this coefficient. They are not independent tests of the physics, which entered only through the target value \st{heuristic}.
+\end{itemize}
+The scalar residues at all four primes reconstruct to \(9/512\): their CRT value \(x\) modulo \(M_4\) satisfies \(512x-9=403\,M_4\) \st{checked, controller; recomputed by the writer: \ev{work/s3-run-p345/CONTROLLER-READOUT-CHECK-p4.md}}. This is a consistency check and not part of the proof, which uses only the residue vectors (\S\ref{sec:method}) \st{proved}.

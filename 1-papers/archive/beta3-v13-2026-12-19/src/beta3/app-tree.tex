@@ -1,0 +1,113 @@
+\section{The simultaneous tree Ward failure at seven external waves}\label{app:tree}
+
+This appendix records a statement related to Theorem~\ref{th:classical}, about physical tree amplitudes. It concerns residue and Ward identities of rational tensors on conserved null shells with a given number of external \emph{waves}. It does not concern components of a local functional of a given \emph{BV arity}. It has its own hypotheses, and its proof uses Theorem~\ref{th:classical} for a reference pair. Section~\ref{ssec:tree-different} explains why the two are different equations.
+
+\subsection{Tree fits}\label{ssec:tree-setting}
+
+Work over \(\C\) in the ordinary theory of Section~\ref{sec:setting}, at the classical order. Let \(U_m\) be the shell of \(m\) null momenta with zero sum and every momentum nonzero. The physical fibre of a leg is the sum of the metric, form and gravitino states, of dimensions \(44\), \(84\) and \(128\), with gauge and equation relations imposed. Write \(V_m\) for the undeformed tree with all exchanges, \(A_m\) and \(B_m\) for the first and second totals, and \(C_m\) for a proposed third total. The subscript is the number of external waves. For a set \(I\) of labels put
+\[
+ q_I=\Big(\sum_{i\in I}p_i\Big)^2,\qquad [F]_I=(q_IF)\big|_{q_I=0},
+\]
+and use only splits with at least two labels on each side. On a split, \(F\star G\) is the \emph{single} graded sewing with one internal leg on each side. Its numerator is the physical pole numerator of the negative kinetic inverse, for example the factor \(-2/c\) on conserved transverse traceless metric currents. There is no reflecting, half-channel or ordering factor. All tensors use one common choice of field units.
+
+\begin{definition}[Tree fit]\label{de:treefit}
+A \emph{tree fit} of density \(d\) on \(m\) waves is an even, graded-symmetric, Spin-invariant rational section of the dual tensor product of the physical fibres over \(U_m\), with the following properties. It has density \(d\), counting momentum powers with an extra half for each external gravitino. It is killed by every simultaneous supercharge \(Q_z\). It has at most simple poles on the unordered channel divisors \(q_I=0\) and is regular on every other divisor. Equalities are required generically on the ambient shell and for \emph{every} polarization of the full multiplet.
+\end{definition}
+
+\begin{hypothesis}[T: tree inputs]\label{hyp:T}
+\begin{itemize}\itemsep1pt
+\item[T1] \emph{Common lower functions.} Each \(A_m,B_m,C_m\) is one graded-symmetric function of its own legs, with the internal leg treated as an external one, and the same function is used in every cut.
+\item[T2] \emph{Poles.} The pole law of Definition~\ref{de:treefit}.
+\item[T3] \emph{Full states.} The residue and Ward identities hold on all physical tensor arguments, including sums of decomposable tensors, not on selected states.
+\item[T4] \emph{Lift.} On \(U_m\), \(m\ge3\), regular physical sections are exactly the free integrated degree-zero classes. In the one-ghost identity, the proper-subset current laws hold, so that the tree of a trial \(X\) obeys \eqref{eq:QT} below.
+\item[T5] \emph{Quartic-normalized reference pair.} There is one completed lower pair in the same model whose first coefficient admits the full-channel quartic normalization, with four-wave multipliers \((1,\tfrac1{10})\). This is stronger than Hypothesis~\ref{hyp:ref}, which does not require the quartic normalization; here it is needed because \eqref{eq:tree-lower} is written in the multipliers \(a,b\). The four- and five-wave uniqueness inputs at densities eight and fourteen also hold.
+\end{itemize}
+\st{assumed for this appendix; T4 and T5 imported} \ev{R219 transfer/TREE \S\S1--2; R56 physical/PHYSICAL; R140 critic/END (3), (5), \S3; R59 link/TREE \S\S2--3; R57 physical/PHYSICAL \S\S4--5; R58 link/FOURTEEN \S4; R64 ambient/AMBIENT \S4}
+\end{hypothesis}
+
+\paragraph{A witness for T5.}
+Lemma~\ref{le:quartic}(c) supplies a full pair, quartic-normalized, with nonzero first multiplier: \(ac/\nu=\alpha\ne0\). Two further steps are needed before it is a witness for T5. First, after the lower normalizations, with the induced changes retained, normalize the four-wave amplitude by the undeformed tree and write it as \(1+z^2a\,stu+z^4b\,stu(s^3+t^3+u^3)+O(z^6)\), with \(s,t,u\) the full squared-momentum channels. A full pair solves the lower equations through BV arity seven, and every full local lower pair in the ordinary component model then necessarily satisfies
+\[
+ 10b=a^2 .
+\]
+In common units the soft trace is \(-70b\) and the reconstructed trace is \(-60b-a^2\); equating them gives the condition. It includes the case \(a=0\). \st{imported: necessary condition on full squared channels} \ev{R59 link/PENCIL \S1, RESULTS, soft/SOFT, link/TREE, review/REVIEW} Second, rescale the formal parameter by \(z'^2=a z^2\), so that \((A,B)\mapsto(A/a,B/a^2)\). This is the only step that needs \(a\ne0\). The result is again a full compatible pair, since \(s(B/a^2)=-\tfrac12\{A/a,A/a\}\), and its multipliers are \((1,b/a^2)=(1,\tfrac1{10})\). \ev{R219 transfer/TREE \S1} With these two qualifications, and with the separate uniqueness inputs at densities eight and fourteen listed in T5, T5 is discharged under the hypotheses of Lemma~\ref{le:quartic} and of the cited necessary condition.
+
+The lower input consists only of tree fits at four and five waves, of densities eight and fourteen, with
+\begin{equation}\label{eq:tree-lower}
+ A_4=a\,stu\,V_4,\quad B_4=b\,stu\,(s^3+t^3+u^3)\,V_4,\quad [A_5]_{ij}=V_3\star A_4,\quad [B_5]_{ij}=V_3\star B_4 ,
+\end{equation}
+where \(s+t+u=0\). It need not be the truncation of a completed lower history.
+
+\begin{theorem}[Ordinary simultaneous test]\label{th:tree}
+\st{proved under T and M, using Theorem~\ref{th:classical}} Seek tree fits \(C_m\) of density twenty with \(C_4\) regular, \([C_5]_{ij}=V_3\star C_4\), and the residues
+\begin{equation}\label{eq:tree-table}
+\begin{array}{c|l}
+ 6,\ 2|4 & V_3\star C_5\\
+ 6,\ 3|3 & V_4\star C_4+C_4\star V_4+A_4\star B_4+B_4\star A_4\\
+ 7,\ 2|5 & V_3\star C_6\\
+ 7,\ 3|4 & V_4\star C_5+C_4\star V_5+A_4\star B_5+B_4\star A_5 .
+\end{array}
+\end{equation}
+Each row prescribes the residue on every split of that kind. If \(ab\ne0\), solutions exist through six waves and none exists through seven. This holds also when \(10b\ne a^2\), in which case no completed lower history with these coefficients exists. If \(ab=0\), the zero family solves \eqref{eq:tree-table}. That says nothing about the separate lower equations.
+\end{theorem}
+
+\begin{theorem}[Seven-only formulation]\label{th:tree7}
+\st{proved under T and M, using Theorem~\ref{th:tree}} Let \(ab\ne0\). There is no rational, Spin-invariant seven-wave section \(C_7\) of density twenty that obeys the Ward identity on the whole seven-shell, has simple channel poles and no other poles, and satisfies both of the following conditions.
+\begin{itemize}\itemsep1pt
+\item \emph{Pairs.} On each pair cut the residue kills the kernel of the rooted cubic \(J_2\) on the two child slots. On the quotient it gives the same six-linear form for every generic splitting of any leg of the same sextuple.
+\item \emph{Triples.} Fix a generic internal momentum \(T\). For generic three-child splittings \(i,i'\) of \(T\) and four-child splittings \(j,j'\) of \(-T\), let \(R(i,j)\) be the triple residue minus \(A_4\star B_5+B_4\star A_5\). Then
+\[
+ R(i,j)(u,v)-R(i',j)(u',v)-R(i,j')(u,v')+R(i',j')(u',v')=0
+\]
+whenever \(J_3(i)u=J_3(i')u'\) and \(J_4(j)v=J_4(j')v'\).
+\end{itemize}
+No four- or five-wave third-order tensors are supplied. Spin invariance and density may be dropped from the hypotheses on \(C_7\), since they can be imposed by averaging and projection without losing a solution.
+\end{theorem}
+
+The first form of this statement assumed common rational \(C_4,C_5\) on the triple cuts and a common descent to one six-tensor on the pair cuts. The version above removes the common lower tensors. In both versions a different six-tensor for each split, or agreement only on selected states, is outside the hypotheses. \ev{R219 transfer/TREE \S\S1, 5--6; R220 review/SEVEN \S1}
+
+\subsection{Proofs}\label{ssec:tree-proofs}
+
+\begin{proof}[Proof of Theorem~\ref{th:tree}]
+\emph{The mixed terms scale by \(10ab\).} Two five-wave fits with the same residues differ by a regular fit, which is a free polynomial class by T4. At densities eight and fourteen this difference vanishes. Its outer rigid components vanish by the polynomial spinor weight bound. The middle scalar is a constant, respectively a multiple of the sum of cubes, and is excluded by a constant soft metric. Hence \eqref{eq:tree-lower} gives exactly \(a\) times and \(10b\) times the reference totals, and every mixed term in \eqref{eq:tree-table} is \(10ab\) times its reference value. If \(ab\ne0\), dividing every \(C_m\) by \(10ab\) turns a fit into a fit for the reference pair, and conversely. \st{imported: the uniqueness at densities eight and fourteen} \ev{R219 transfer/TREE \S2; R57 physical/PHYSICAL \S\S4--5; R58 link/FOURTEEN \S4}
+
+\emph{From trees to BV arity.} For the reference pair \((A^*,B^*)\) and a local trial \(X\), let \(R=sX+\{A^*,B^*\}\). It is closed by Jacobi. Suppose \(X\) solves the equation through BV arity \(m\), \(4\le m\le7\), and realizes the requested totals below \(m\). Its \(m\)-wave tree \(T_m\), with all interactions through order three, is physical with the required poles. On the physical shell, in the positive bracket convention,
+\begin{equation}\label{eq:QT}
+ Q_zT_m=I_zR_{m+1},
+\end{equation}
+where \(I_z\) inserts the constant spinor \(z\) and removes the conservation delta. This is the one-ghost coefficient of the master equation, evaluated on sourced trees on proper subsets. \st{imported: T4} \ev{R219 transfer/TREE \S2 (3); R59 link/TREE; R140 critic/SEVEN \S1} The difference \(C_m-T_m\) has zero residues, so it is regular. Add its free lift to \(X_m\). Then \(I_zR_{m+1}=0\) for all \(z\). The two closure equations \(s_1R_{m+1}=0\) and \(s_2R_{m+1}+s_1R_{m+2}=0\) make the leading residual a free boundary, which \(X_{m+1}\) removes. All readings through \(m\) are kept. At \(m=7\) this yields a solution through BV arity \emph{eight} for the reference pair, for which \(x_{\rm ref}=128K_{5,\rm ref}=ac/\nu\ne0\) by Lemma~\ref{le:quartic}(b), its first multiplier being one. That contradicts Theorem~\ref{th:classical}. Conversely, Proposition~\ref{pr:seven} gives a solution through BV arity seven, and by \eqref{eq:QT} its trees through six waves satisfy \eqref{eq:tree-table}. Scaling by \(10ab\) transfers both conclusions to \((a,b)\).
+\end{proof}
+
+There is also a variant for truncated lower representatives. Suppose the first two orders start at arity four, have the physical quartics \eqref{eq:tree-lower}, and satisfy their equations only through BV arity six. Then the third equation alone cannot hold through BV arity eight when \(ab\ne0\). The reason is a count of labels. A positive-order field correction uses at least three singleton labels, so the lower residuals enter the order-three identity only at eight field labels. That is above every current law used in \eqref{eq:tree-table}. \st{imported} \ev{R219 transfer/TREE \S3; R220 review/SEVEN \S2}
+
+\begin{proof}[Proof of Theorem~\ref{th:tree7} (outline)]
+\emph{Geometry.} For \(4\le m\le7\) the channel divisors of \(U_m\) are distinct, reduced and irreducible. On the open set of independent momenta the Gram map is submersive and its fibres are single Spin orbits, by Witt extension. Replacing a leg by two to four children summing to it gives a cut that projects smoothly to the base. At a generic base divisor no channel other than the inherited ones vanishes. So nested cuts are transverse, with exactly two vanishing channel functions, and the two orders of taking residues agree. \st{imported, with the stated checks} \ev{R219 transfer/TREE \S4; R220 review/SEVEN \S2}
+
+\emph{Surjective roots.} The rooted undeformed trees
+\inlinetikzcd{\bigotimes_{i=1}^rE_{p_i}\ar[r,"J_r"]\&E_P}, \(r=2,3,4\),
+intertwine the supercharges. At a nonzero null \(P\), the fibre \(E_P\) is the irreducible \(256\)-dimensional module of a Clifford form of rank sixteen. Since \(J_2\) is nonzero at every independent orthogonal null pair, it is onto, and \(J_3,J_4\) are generically onto. \st{imported} \ev{R219 transfer/TREE \S4; R24 ward/WARD \S\S1, 3; R56 physical/PHYSICAL \S6}
+
+\emph{Recovering the lower tensors.} Surjectivity of \(J_2\) turns the pair condition into a unique rational six-tensor \(C_6\) that satisfies the Ward identity and has the allowed poles. With fixed reference splittings, the triple condition writes the triple residue as \(\Phi_i(u,J_4(j)v)+\Psi_j(J_3(i)u,v)\), with marked functions \(\Phi\) and \(\Psi\). Their ambiguity is a form \(L_{T,P}\) on \(E_T\otimes E_{-T}\). It is constant in the two-child splitting of \(T\), because its derivative is covariant of density \(18\). Under the plane boost, after correcting the gravitino weight by \(\lambda^{1/2}\), states have weights of absolute value at most \(\tfrac72\) and the tangent action has weight at most two. Since \(2+2\cdot\tfrac72<18\), the derivative vanishes. After this normalization \(\Psi\) becomes an ordinary five-tensor \(C_5\) and \(\Phi\) a regular four-tensor \(C_4=fV_4\). Here \(f\) is symmetric and polynomial, of channel degree nine, hence divisible by \(stu\). The five-wave pair laws follow from disjoint triple cuts. The remaining defect is a covariant three-form of density twenty on three legs whose momenta scale together, and \(3\cdot\tfrac72<20\) forces it to vanish. The six-wave laws then follow from inherited cuts. This recovers a solution of \eqref{eq:tree-table} through seven waves, which Theorem~\ref{th:tree} excludes. \st{imported, with the weight bounds checked} \ev{R220 review/SEVEN \S\S3--5; R219 transfer/TREE \S\S5--6}
+\end{proof}
+
+\subsection{Why this is a different equation}\label{ssec:tree-different}
+
+\paragraph{Waves versus BV slots.}
+Theorem~\ref{th:classical} counts BV arity, so every field, ghost and antifield factor of the local functional \(X\). Theorem~\ref{th:tree} counts external physical waves of a tree. By \eqref{eq:QT}, the \(m\)-wave Ward identity is the constant-spinor insertion into the BV residual at arity \(m+1\). Hence ``none through seven waves'' corresponds to ``none through BV arity eight'' (Remark~\ref{re:waves}). The tree statement is not a restatement of the BV statement. It holds for arbitrary \((a,b)\), including \(10b\ne a^2\), and for truncated lower histories. It needs the residue, pole, common-function and full-state hypotheses T1--T3. Conversely, the BV statement needs none of them. The tree statement reaches the BV theorem only through the lift T4, applied to one reference pair.
+
+\paragraph{It does not constrain a prescription containing the two-loop term.}
+Table \eqref{eq:tree-table} contains only classical exchanges and the classical mixed products of the lower totals. It is the tree form of the classical equation \(sX+\{A,B\}=0\). At the coupled order of Theorem~\ref{th:main} the equation is
+\[
+ sX+\{A,B\}+h^2\,\Gamma_0=0,
+\]
+with a different right side. The trees of a solution of this equation satisfy a different system of cuts, one that includes the loop term. Nothing in this appendix excludes solutions of that system. Its solvability is decided by the criterion of Theorem~\ref{th:main}. In particular the seven-wave failure is not evidence against the two-loop cancellation. \ev{R230 SYNTHESIS \S1; R220 SYNTHESIS \S2}
+
+\begin{remark}[What is assumed here]\label{re:tree-assumed}
+\begin{itemize}\itemsep1pt
+\item \emph{Assumed:} the hypotheses T1--T3 on the tree data. They fix the system of cuts that is being tested. They are not consequences of the BV problem for an arbitrary family of rational tensors.
+\item \emph{Imported:} T4 (the identification of regular sections with free classes, and the one-ghost tree identity \eqref{eq:QT}) and T5 (a completed, quartic-normalized reference pair with multipliers \((1,\tfrac1{10})\), and uniqueness at densities eight and fourteen). Also imported are the geometry of cuts and the surjectivity of the roots.
+\item \emph{Used from the article:} Theorem~\ref{th:classical} for the reference pair (no primitive through BV arity eight) and Proposition~\ref{pr:seven} (existence through arity seven). These carry the hypotheses M of the main text.
+\item \emph{Not asserted:} anything about the full four-dimensional family of homogeneous trees beyond the cited rigidity, any finite extension of a seven-wave fit, or any statement about the coupled equation with the two-loop term.
+\end{itemize}
+No computation specific to this appendix was rerun.
+\end{remark}

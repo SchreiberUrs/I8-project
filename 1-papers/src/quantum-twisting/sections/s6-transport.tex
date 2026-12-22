@@ -1,0 +1,87 @@
+\section{Q4(i) \textperiodcentered{} Off-shell family transport}\label{sec:transport}
+
+\begin{hyp}[MFS: moving free system and path]\label{hyp:A}
+On a path piece $t\in[0,1]$, with $e=dt$ odd on the left, assume the following.
+\begin{enumerate}[label=(MFS\arabic*)]
+\item \emph{Fixed pairing; free path.} The constant odd pairing, its inverse $K$, the volume and the Wick signs are fixed. The quadratic masters $S^f_t$ satisfy $\{S^f_t,S^f_t\}=0$ and $\Delta S^f_t=0$. Put $r_t=\dot S^f_t$, $p_L=\partial_{P_L}$ and $x_L=\partial_{X_L}$. Assume $Q_tr_t=0$ and $\Delta r_t=0$, and, as a hypothesis, $p_Lr_t=0$ on the specified split. If $p_Lr_t\neq0$, the scalar is carried explicitly in the extended curvature.
+\item \emph{Filtered affine path.} The free data are piecewise smooth, with uniform finite jet and polynomial-degree bounds per coefficient. At the translated old split, bivalent interaction vertices can occur. They carry positive background degree, are filtered by it, and are controlled by Lemma~\ref{le:ghost} with homogeneous input degrees. The final heat model acquires no extra bivalent interaction from the completed shift.
+\item \emph{Contraction.} For each $t$, $P_{t,\infty}$ is a covariant rational contraction over the localization at one fixed positive $\ell$. It has finite denominator powers, uniformly bounded numerator degrees and prescribed graded-symmetric scalar presentations, compatible with the free master identities.
+\item \emph{Odd edge.} Write the closed second-order defect at infinity as $C(p_\infty,0)=\partial_Z$. Then $\DD Z=0$, and $X_\infty=-\mathfrak h Z$, with $\mathfrak h$ the symmetrized contracting homotopy, satisfies $[Q_t,x_\infty]=+\partial_{\DD X_\infty}=-\partial_Z$. The profiles $g_N(L\ell)$ and $g_M(L\ell)$ have $N$ and $M$ at least the denominator powers of $P$ and $X$.
+\item \emph{Second-order kernels.} At exponent zero the horizontal upper kernel and the parameter kernel
+\[
+ C(p_L,x_L)=-\dot p_L+\tfrac12[p_L,[p_L,M_{r_t}]]+[Q_t,x_L]
+\]
+are smooth at $\ell=0$ and rapidly decreasing after rescaling, uniformly on the path. Their rational parts cancel separately in each dilation degree. The linear part $[p_L,M_{r_t}]_{\rm lin}$ has polynomial growth and opens no loop.
+\item \emph{Regulator.} Every time density of both $P$ and $X$ carries $(m\,t_{\rm prop})^\eta$, co-rotated on a Lorentzian leg, and the whole family is subtracted on regulated trees. The positive-scale law is used at exponent zero after continuation. It is distinct from the lower mark at finite exponent, $\eta\int_0^L(\mu^2v)^\eta K_v\,dv/v$, and from the sharp mark.
+\item \emph{Generators.} $J_t$ is odd and local of arity $\ge3$, piecewise smooth with uniform jet bounds, and held fixed under every test variation. Transport is $\dot V_t=-\{J_t,-\}V_t$ with $V_0=1$, and $I_t(I)=V_t(S^f_{\rm in}+I)-S^f_t$.
+\item \emph{Domain and order of operations.} The analytic estimates and the positive-scale laws are applied to compactly switched inputs with independent loads, uniformly on the compact path, \emph{before} the local limit. The local Ward identities so obtained are then specialized to constant switch jets, and only these local identities are pulled back along the fixed affine path of (MFS7) (Section~\ref{ssec:switch}). Substitutions and their inverses are admissible on the local identities.
+\end{enumerate}
+\end{hyp}
+\paragraph{Status for the specified path.} For the path of Section~\ref{sec:chain} the research record verifies this hypothesis leg by leg, in written arguments: the profile leg in Section~\ref{sec:chain} and \src{QC r05/controller/direct §4}; legs 1 and 2 in Section~\ref{sec:chain} and \src{QC baseline/I §5, (19)}; the reduced segment in Section~\ref{sec:reduced}; leg 3 through Hypothesis~\ref{hyp:Ncan}; the interfaces in \src{QC r06/transport §§1--3}. (MFS6) and (MFS8) are procedural choices. The weakest point is leg 1, which rests on the component-symbol dictionary checked in \src{QC r04/source-check} and \src{QC-PW P02/master}.
+
+
+\begin{thm}[Off-shell family transport]\label{th:Q4}
+Assume Hypothesis~MFS. For each $t$ there is a unique local extended field
+\[
+ \Phi^{\rm ext}=\fr_t+\hf^2\Gamma^{[t]}+e\big(\dot I+r_t+\hf^2B_t\big)
+\]
+with $F_L(W_L)=DW_L[\Phi^{\rm ext}]$ and $D\Phi^{\rm ext}[\Phi^{\rm ext}]=0$ modulo $\hf^3$. Here $B_t$ is the form coefficient at zero form input. On the starting input space, off shell and in odd directions,
+\[
+ H(I)=\int_0^1V_t^{-1}\Big(B_t(I_t)-D\Gamma^{[t]}_{I_t}[J_t]\Big)\,dt,
+\]
+\[
+ \fD(I):=V_1^{-1}\Gamma^{[1]}\big(I_1(I)\big)-\Gamma^{[0]}(I)=D\fr_I[H(I)]-DH_I[\fr(I)] .
+\tag{\ref{sec:transport}.1}
+\]
+At a master $I_*$ with $s_*=D\fr_{I_*}$ and for even $Y$,
+\[
+ D\fD_{I_*}[Y]=\{Y,H_*\}+s_*DH_{I_*}[Y]-DH_{I_*}[s_*Y].
+\]
+In target coordinates, with $V_{1,t}=V_1V_t^{-1}$,
+\[
+ \Gamma^{[1]}(I_1)-V_1\Gamma^{[0]}(I_*)=s_{\rm out}\int_0^1V_{1,t}\big(B_t(I_t)-D\Gamma^{[t]}_{I_t}[J_t]\big)\,dt .
+\]
+\end{thm}
+\begin{proof}
+\emph{Flatness.} Let $\mathcal A=Q_t+\hf\Delta$. Since $Q_tr_t=0$ and $\Delta r_t=0$, we have $[\mathcal A,M_{r_t}/\hf]=\dot Q_t$. So the cross term of $(\mathcal A+e(\partial_t+M_{r_t}/\hf))^2$ vanishes, which fixes the plus sign. Conjugation by $\exp(\hf(p+ex))$ gives
+\[
+ \mathcal D_L=Q_t+\hf\big(\Delta-[Q_t,p]\big)+e\Big(\partial_t+M_{r_t}/\hf+[p,M_{r_t}]_{\rm lin}+\hf\,C(p,x)\Big).
+\]
+The last plus sign uses $[ex,Q_t]=e(xQ_t+Q_tx)$. The double commutator arises only from $r_t$, and $pr_t=0$ by (MFS1). Then $F_L(Y)=\hf\,e^{-Y/\hf}\mathcal D_Le^{Y/\hf}$ satisfies the connected law along the scale maps $T_{L',L}=\exp(\hf(p_{L'}-p_L+e(x_{L'}-x_L)))$.
+
+\emph{Analytic step.} By (MFS3)--(MFS6) and Section~\ref{sec:analytic}, each graph expands into finitely many profile choices before differentiation. The sector exponents are fixed for each choice, and only bounded coefficients depend on $t$. No division by an interpolating propagator, or by $t$ or $1-t$, occurs. In the extended $W_L$, a varied slot differentiates the complete subtracted expression.
+
+\emph{Extended residual.} Put $\mathcal R(I)=\fr_t(I)+e(\dot I+r_t)$ and $E_L=F_L(W_L(I))-DW_L[\mathcal R(I)]$. This subtraction is off shell. The argument of Proposition~\ref{pr:recovery} applies in both form degrees: inverse trees, a vanishing one-loop part, and a local constant term at two loops. The derivative of the path input in $e\,\partial_tW_L$ cancels $DW_L[e\dot I]$ exactly, so $\dot I$ does not occur in $B_t$. The connection term $eM_{r_t}/\hf$ cancels in the linearization and contributes $+er_t$ to the curvature. Recovery and injectivity then give the extended law.
+
+\emph{Consistency and its form component.} The formula for $DF_{L,Y}$ and $\mathcal D_L^2=0$ give $D\Phi^{\rm ext}[\Phi^{\rm ext}]=0$. Evaluate the law at $I_t(I)+eJ_t$. Since $\fr_t$ and $\Gamma^{[t]}$ are odd, the $e$-coefficient is
+\[
+ \dot I_t+r_t-D\fr_{t,I_t}[J_t]+\hf^2\big(B_t(I_t)-D\Gamma^{[t]}_{I_t}[J_t]\big).
+\]
+Canonicity of the total action and the flow sign give
+\[
+ \fr_t(I_t)=V_t\fr(I),\qquad \dot I_t+r_t=D\fr_{t,I_t}[J_t]+V_t\dot I .
+\]
+Pull back by the affine map with derivative $V_t$, and put $G_t=V_t^{-1}\Gamma^{[t]}(I_t)$ and $H_t=V_t^{-1}(B_t(I_t)-D\Gamma^{[t]}_{I_t}[J_t])$. The form component of order two of consistency is
+\[
+ \partial_tG_t-D\fr[H_t]+DH_t[\fr]=0,
+\]
+since the two moving-input terms cancel. Integrating at fixed $I$ gives (\ref{sec:transport}.1).
+
+\emph{Variation.} Differentiate (\ref{sec:transport}.1) at $I_*$; only $D^2H[Y,\fr(I_*)]$ drops out. For odd $Y$ use $-[a]\fD(I_*+aY)$: the first term becomes $\{H_*,Y\}=-\{Y,H_*\}$, and the other two keep their signs. \src{QC I §§2--4, (2), (6), (7), (13)--(18); r06/transport §§1--2; R224 review/FAMILY}.
+\end{proof}
+
+\begin{rem}[$B_t$, $J_t$, composition and commutation]\label{re:BJ}
+On a pure canonical change at fixed free data and fixed propagator, $B_t=0$ while $J_t\neq0$, and $-D\Gamma^{[t]}[J_t]$ is kept. On a change of gauge or free data, $J_t$ may vanish while $B_t\neq0$. In general the component is $B_t(I_t)-D\Gamma^{[t]}_{I_t}[J_t]$, counted once. Composition adds transported primitives: for $T_j=\varrho_j+\hf^2C_j$ the composite coefficient is $(D\varrho_2\circ\varrho_1)[C_1]+C_2\circ\varrho_1$. A path refitted at each varied input is not covered.
+
+The only commutation used is the following. For a \emph{fixed} consistent Ward field $\Phi$ and a fixed odd $J_t$, the field $X_t=D\Phi[J_t]$ satisfies $[X_t,\Phi]=0$ separately at each $t$ (Section~\ref{ssec:flow}). Nothing is asserted about commutation of the classical $V_t$ with a varying quantum field, and the flows are time ordered.
+\end{rem}
+
+\subsection{Switch jets, local substitution and the free insertion}\label{ssec:switch}
+Give the interaction slots independent compact switches, and work with the connected Fourier symbols after removing the total conservation delta. The sector bounds hold on all switch loads, even on graphs with no fluctuating field. Then:
+\begin{enumerate}
+\item The free insertion $e\,r_t$ is translation invariant and acts on one leg. It can be evaluated at zero added load by the smooth symbol bounds, with the other switches retained. The only isolated loop on it would be $e\,p_Lr_t$, which vanishes by (MFS1).
+\item Constant switch jets are taken in the \emph{local} consistency identity. Moving an inner divergence onto a switch produces a switch derivative, and that factor keeps positive order under all later jet substitutions. Equivalently, evaluating polynomial coefficients at zero independent switch loads commutes with local substitution and conservation. This gives the unswitched identity on integrated inputs.
+\item Only after this is the identity pulled back by the fixed affine path $I\mapsto V_t(S^f_{\rm in}+I)-S^f_t+eJ_t$. No compactly supported image of $S^f_{\rm in}$ under a nonlinear canonical map is needed.
+\item The unswitched master equation is used only on local coefficients after these steps. In particular it is used at the endpoint to kill $DW_L[\fr]$. Separated amplitudes are never evaluated without switches.
+\end{enumerate}
+\src{r06/transport §2}.

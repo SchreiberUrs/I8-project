@@ -1,0 +1,49 @@
+\section{Q7 \textperiodcentered{} Prescription dependence}\label{sec:prescription}
+
+\begin{hyp}[Sufficient hypotheses for a second prescription]\label{hyp:Q7}
+Through loop two the following hold.
+\begin{enumerate}[label=(H\arabic*)]
+\item \emph{Common free system.} The two products have, in one common free gauge, the same full off-shell species, linear BV differential, source coordinates, signed exponential and ordered free cross kernels, every differentiated component included. Both are integrated products on arbitrary compactly switched polynomial inputs. They are graded symmetric and translation and Spin (or stabilizer) covariant. They have local singletons, and their field and vertex coefficients are distributions of locally finite order, with field arguments supported at the insertion points. Integration by parts holds, including derivatives of switches. The vacuum sector is retained. Locality holds coefficientwise, and substitutions converge in the formal filtration. Products may have nonlocal separated contractions.
+\item \emph{Causal factorization} holds before connected parts are taken, or the corresponding separated-cluster rule with partial coincidences. It holds on every switched input, external sources included.
+\item \emph{Trees.} Identity singletons, the connected unit rule, Wick field counts, field independence under differentiation in \emph{all} BV arguments, and the linear-insertion rule hold. The linear-insertion rule says that the tree product with a smeared linear label is the derivative of the smaller product in the field profile given by the full prescribed free contraction, contact terms and integration by parts included. Direct equality of the unmarked trees may be assumed instead.
+\item \emph{Insertion.} The insertion is the variation of the \emph{entire} subtracted family, and the Ward operation is read from its $Q$-variation with no extra source. The reference has the Q2 law $Q\mathcal T=D\mathcal T[\Phi]$, with injective linearization in odd directions too. Input maps are admissible together with their inverses.
+\end{enumerate}
+\end{hyp}
+
+\begin{prop}[Q7]\label{pr:Q7}
+Under (H1)--(H4) the following hold.
+\begin{enumerate}[label=(\roman*)]
+\item $\widehat{\mathcal T}=\mathcal T\circ Z$ for a local $Z(I)=I+\lambda f(I)+\lambda^2g(I)$, and $DZ_I\,\widehat\Phi(I)=\Phi(Z(I))$. The one-loop difference is $\delta_{\fr}f$, which may be nonzero even if the reference has vanishing one-loop operation.
+\item With $U=Df[f]-g$, the second prescription's history modulo $z^9$ is
+\[
+\begin{aligned}
+ \widehat J={}&I_0+z^2A-hz^3f_0+z^4B-hz^5Df_0[A]+z^6\big(X+h^2U_0\big)\\
+ &-hz^7\big(Df_0[B]+\tfrac12D^2f_0[A,A]\big)+z^8\big(Y+h^2DU_0[A]\big),
+\end{aligned}
+\]
+where $DU_0[A]=D^2f_0[A,f_0]+Df_0[Df_0[A]]-Dg_0[A]$. Both terms in the derivative of $Df[f]$ are needed.
+\item The Ward identities of the two histories are equivalent through $z^8$, since $DZ=1+O(z^3)$. If all lower coefficients vanish, the $z^8$ residuals agree. The $z^7$ equation is satisfied by transport. No division by $h$ occurs, and no new three-loop data enter before $z^9$.
+\end{enumerate}
+\end{prop}
+\begin{proof}
+\emph{Trees.} For $n$ inputs of valences $m_i$ the output valence is $d=\sum m_i-2(n-1)$. If $d=0$, some input has valence at most one, and equality follows inductively from the unit or linear-insertion rule. If $d>0$, differentiate in an arbitrary field or source direction. Field independence and induction on total valence give equal derivatives, and positive homogeneous degree excludes a constant difference.
+
+\emph{Local change.} Induct on the number of labels and, at fixed number, on loop order. Match all proper blocks by the input map already obtained. Away from the total diagonal, choose a causally maximal centre and group all its coincident copies. The cluster then lies outside the closed past of every other centre, so causal factorization applies with the common ordered kernels. Disconnected terms are included before the connected part is extracted. The residual is supported on the total diagonal with finite-order normal derivatives, and covariance with integration by parts turns it into a local input. A bound on scaling degree alone would not suffice.
+
+\emph{Ward.} Differentiate the same product, then use the chain rule and injectivity. Formal reversion of $Z$ gives (ii). The reversion and $DU_0[A]$ were rederived and checked on 90 histories with four negative controls \src{checks/transport.py}. \src{06-PRESCRIPTION-COMPARISON; PREP R38 audit/COMPARE §§1--3; R224 horizontal/PRODUCT §§1--5}.
+\end{proof}
+
+\paragraph{Limits.}
+\begin{itemize}
+\item A separately normalized mark, $E\widehat\Phi=\Phi\circ Z$, transfers zeros only. Two-way transfer requires an invertible mark map. Such a mark does not identify independently extended two-mark responses.
+\item Locality of the unmarked data cannot fix an added source. Adding a multiple of a closed classical direction at order $\lambda^2$ changes the reading but violates the source law.
+\item Reality and fixed lower coefficients in a separately chosen scheme are independent questions. E's one-dimensional obstruction group is not used.
+\end{itemize}
+
+\begin{rem}[Strict position laws: an observation, not used elsewhere]\label{re:strict}
+Consider two strict position prescriptions of the form of Definition~\ref{de:C}, with the same unregulated data and free system, projected grouped numerators $B_{i,1},B_{i,2}$ ($i=a,b$) of the common projected inverse $P=B_{i,1}/\ell+B_{i,2}/\ell^2$, and positive scales $m_a,m_b$. With $T=B_{a,1}-B_{b,1}$ (so $B_{a,2}-B_{b,2}=-\ell T$) and $t=\log(m_a/m_b)$, the difference of the Fourier first jets, with the common exponent factored out, is
+\[
+ \mathcal J=tP-\tfrac57\,T/\ell ,
+\]
+by $w_1'(0)-w_2'(0)=-\tfrac57$. \emph{If} equality of the local Ward operations on the full switched family implies $\mathcal J=cP$ for a constant $c$ (the single-rate tensor theorem, which belongs to the separate article on reconstruction and is not proved here), then the crossed three-form entry $P(A_{123},A_{124})=-k_3k_4/\ell^2$, whose double pole is genuine because $\ell$ does not divide $k_3k_4$, forces $c=t$ and $T=0$. Then the input correction is $K=t\,\mathcal B_{\log}$; at equal scale, equality of the Ward operations is equivalent to equality of \emph{both} projected numerator groups, and $K=0$. In the same setting the local cost-two Ward operation is $J$-real if and only if its projected numerator groups are $J$-real in differential symbols. This remark is not used in any other statement of the article. \src{P03/source/SPLIT §1; P04/strict/REFEREE}.
+\end{rem}

@@ -1,0 +1,72 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,array,calc,xcolor,enumitem}
+\usepackage[margin=24mm]{geometry}
+\usepackage[hyphens]{url}
+\usepackage{tikz-cd,mathrsfs}
+\usepackage[hidelinks,unicode,bookmarksnumbered]{hyperref}
+\setlist{itemsep=1pt,topsep=3pt,parsep=0pt,leftmargin=*}
+\newcommand{\inlinetikzcd}[1]{\begin{tikzcd}[ampersand replacement=\&,column sep=17pt,cramped,baseline=(\tikzcdmatrixname-1-1.base)]#1\end{tikzcd}}
+\newcommand{\st}[1]{\textsf{\small[#1]}}
+\newcommand{\src}[1]{{\small\textsf{#1}}}
+\newcommand{\hf}{\hbar_f}
+\newcommand{\sC}{\mathsf C}
+\newcommand{\sH}{\mathsf H}
+\newcommand{\su}{\mathsf u}
+\newcommand{\sj}{\mathsf j}
+\newcommand{\sK}{\mathsf K}
+\newcommand{\se}{\mathsf e}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\fD}{\mathfrak D}
+\newcommand{\fr}{\mathfrak r}
+\newcommand{\DD}{\mathbb D}
+\newcommand{\Pfr}{\mathsf P^{\rm fr}_1}
+\newcommand{\Dhe}{\mathscr D_{\rm heat}}
+\newcommand{\Pf}{\operatorname{Pf}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\theoremstyle{plain}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\theoremstyle{definition}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{hyp}[thm]{Hypothesis}
+\newtheorem{rem}[thm]{Remark}
+\numberwithin{equation}{section}
+
+\newcommand{\tp}{t_{\rm prop}}
+\title{\vspace{-1cm}The two-loop BV anomaly of eleven-dimensional supergravity\\ from its semi-topological twist}
+\author{nLab Materials}
+\date{21 December 2026, revised 22 December 2026}
+\hypersetup{pdftitle={The two-loop BV anomaly of eleven-dimensional supergravity from its semi-topological twist},pdfauthor={nLab Materials},pdfsubject={Local Ward identities and the two-loop BV anomaly. AI-generated results under human direction. No human expert review.}}
+
+\begin{document}
+\maketitle
+\vspace{-0.8cm}
+\begin{abstract}\noindent\small
+Twisted eleven-dimensional supergravity is expected to capture supersymmetry-protected quantities of the physical theory. While the classical twist has been studied extensively, the comparison of quantum anomalies requires control of renormalization on both sides. Here we establish such a comparison for the two-loop Batalin--Vilkovisky anomaly. For a specified renormalized prescription of eleven-dimensional supergravity, built on Michishita's component master action, we prove a fixed-source Ward identity that determines a unique local two-loop anomaly. Under stated assumptions, we show that this anomaly is carried, up to an explicitly constructed BV-exact term, to a heat-kernel model of the semi-topological twist on $\mathbb C^5\times\mathbb R$. About flat space at zero flux, the projected two-loop coefficient equals $-1/(2^{27}3^5\pi^{10})$ times an explicit graph tensor. Under a further matching hypothesis, we also compute its projected first variation in the direction of the curvature correction $\beta I_8$ in the Bianchi identity $dG_7=\tfrac12G_4\wedge G_4+\beta I_8$. The undeformed anomaly supplies the quantum contribution to the third-order existence criterion for curvature-corrected supergravity established in a companion article. All results were obtained by AI agents under human direction. No human expert review has taken place.
+\end{abstract}
+\tableofcontents
+
+\input{sections/s0-intro}
+\part*{Part 1 \textperiodcentered{} The ordinary comparison through two loops}
+\input{sections/s1-conv}
+\input{sections/s1b-master}
+\input{sections/s2-finite}
+\input{sections/s3-analytic}
+\input{sections/s4-recovery}
+\input{sections/s5-law}
+\input{sections/s6-transport}
+\input{sections/s7-chain}
+\input{sections/s8-reduced}
+\part*{Part 2 \textperiodcentered{} Heat evaluation and applications}
+\input{sections/s9-heat}
+\input{sections/s10-variation}
+\input{sections/s11-prescription}
+\input{sections/s12-real}
+\input{sections/s14-apps}
+\input{sections/s13-status}
+\input{sections/bib}
+\end{document}

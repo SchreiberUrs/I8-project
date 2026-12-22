@@ -1,0 +1,481 @@
+\section{The two-loop Ward term and the cancellation criterion}\label{sec:transport}
+
+This section proves Theorem~\ref{th:main} and Corollary~\ref{co:phys}; the proof of Proposition~\ref{pr:transport} is in Appendix~\ref{app:change}. Here we specify the analytic product, show that its one-loop Ward coefficient vanishes and that it uses the classical bracket, derive the order-\(z^6\) equation, read the two-loop term with the same map \(\e\) as the classical source, and list every sign that decides the outcome. We write \(\mathfrak b\) and \(\mathfrak n\) for the odd bottom scalar and the even divergence scalar of the cyclic chart (called \(\beta,\nu\) in the record), since \(\beta\) is the Bianchi coefficient and \(\nu\) is the ordered-volume unit.
+
+\subsection{The analytic product}\label{ssec:product}
+
+Write \(S_0=S^{\rm f}+I_0\) (free part and interaction) and \(Q=\{S^{\rm f},-\}\), the linear vector field of the field differential \(D_0\): \((Qf)(v)=f(D_0v)\) on linear \(f\).
+
+\begin{hypothesis}[P1--P4: the analytic product]\label{hyp:Pdetail}
+\begin{description}\itemsep2pt
+\item[P1] \emph{The product.} (a) \emph{Free data:} the free action \(S^{\rm f}\) of \(S_0\) and its constant odd pairing \(\omega\) (coefficient \(W\)) are used throughout; the BV kernel \(K\) is the inverse pairing, \(\Delta=\partial_K\) is used only algebraically, and the exponential is positive, \(e^{I/\hbar}\). (b) \emph{Contour and volume:} Euclidean Fourier contour \(\C^5\times\mathbb R\), \(z_j=x_j+iy_j\), metric \(2\sum_j(dx_j^2+dy_j^2)+ds^2\), and volume
+\[
+   \tau=d\bar z_1\cdots d\bar z_5\,ds\,dz_1\cdots dz_5=-i\,dV_E .
+\]
+(c) \emph{Regulator:} propagators are finite sums of \(B(p)\int_0^L(\mu^2t)^\eta\,t^{n-1}e^{-t\ell(p)}\,dt\), \(n\ge1\), with \(B\) polynomial, built from a spin-equivariant homogeneous contracting homotopy off the null cone; one analytic exponent \(\eta\) on all lines (the regulator \(\eta\) is unrelated to the deformation variable \(z\) of (g)). (d) \emph{Subtraction:} tree and one-loop values at \(\eta=0\) by continuation; at two loops subtract \(\hbar^2C/\eta\), \(C\) the sum of residues at \(\eta=0\) of all bridgeless two-loop graphs, attached through \emph{regulated} trees; no other counterterms. The renormalized value at \(\eta=0\) is taken first; only then is the substitution of (g) made. (e) \emph{One source rule:} every BV coordinate is an input of the one family, source derivatives are derivatives of the whole renormalized family, and no contact is assigned independently to a product of sources. (f) \emph{Insertion law:} the Ward identity is read from the positive-scale curvature
+\[
+   F_L(I)=QW_L(I)+\hbar\Delta_LW_L(I)+\tfrac12\{W_L(I),W_L(I)\}_L,\qquad \Delta_L=\partial_{K_L},\ K_L=e^{-L\ell}K,
+\]
+of the connected effective interaction \(W_L(I)\); coincident insertions enter only through the unit-collapse term \(\tfrac12(\{I,I\}_{K_\epsilon}-\{I,I\}_1)\) produced by the classical master equation at the lower cutoff. (g) \emph{Coupled order:} the correction is counted at \(z^2\), with its physical coefficient held fixed in the first-order term, and \(\hf=z^3h\), with no independent inputs at odd powers of \(z\).
+\item[P2] \emph{Heat comparison:} the transport identity of Proposition~\ref{pr:bridge}, with the same classical coordinates and pairing for both sources.
+\item[P3] \emph{Interface:} \(\Gamma_0\in Z^1(\I_{20})\), i.e.\ local, polynomial per arity, translation- and Spin-invariant, arity-completed and closed, including the passage to reduced variables without the Lorentz pair. Lemma~\ref{le:closed} proves all but that passage.
+\item[P4] \emph{Heat evaluation:} the exterior saturation count, Gaussian constants, sheet orientation and projective sum of the thirteen markings of the marked core (\S\ref{ssec:heat}). Membership in the small trace algebra, formerly part of P4, is now Lemma~\ref{le:smallalg}.
+\end{description}
+\st{assumed} \ev{R27 bridge/FOREST \S1, bridge/BRIDGE \S1; R26 contact/HEAT \S1; R38 audit/WICK \S\S2, 5; R220 structure/RATIO \S1}
+\end{hypothesis}
+
+The \emph{admissible input family} consists of all translation-invariant polynomial local interactions \(I\) in all BV coordinates, those of valence below three carrying positive formal order, so that only finitely many graphs contribute at fixed arity and loop order. Write \(\mathfrak r(I)=QI+\tfrac12\{I,I\}\). With \(S=S^{\rm f}+I\) this is
+\[
+   \mathfrak r(I)=\tfrac12\{S,S\},
+\]
+because \(\{S^{\rm f},S^{\rm f}\}=0\) and, by Lemma~\ref{le:bracket}, \(Q=\{S^{\rm f},-\}\) for the bracket used throughout.
+
+\begin{lemma}[Local Ward operation]\label{le:ward}
+Through loop order two there is a unique local operation \(\Phi\) on the admissible input family with
+\[
+   F_L(I)=DW_L(I)\big[\Phi(I)\big],\qquad
+   \Phi(I)=\mathfrak r(I)+\hbar W_1(I)+\hbar^2W_2(I)+O(\hbar^3).
+\]
+Here \(DW_L(I)\) is the derivative of the whole renormalized family (left odd parameter for odd insertions); it is injective, so \(F_L(I)=0\iff\Phi(I)=0\) through loop two. Since \(F_L(I)=0\) is the scale-\(L\) quantum master equation of the effective interaction, the vanishing of the local Ward operation \(\Phi\) is the renormalized quantum master equation of the analytic product in local form; a solution of \(\Phi=0\) through order \(z^6\) is a local perturbative solution of that equation through the third order of the correction. \st{imported: construction of the local Ward operation, with the finite-limit argument sketched in Lemma~\ref{le:oneloop}} \ev{R38 audit/WICK \S5 (6); R224 review/FAMILY \S4 (3)--(4); R27 bridge/FLAT \S3}
+\end{lemma}
+
+\begin{lemma}[One-loop vanishing]\label{le:oneloop}
+For the product P1, the one-loop coefficient of the local Ward operation vanishes on the full admissible input family:
+\[
+   W_1(I)=0\qquad\text{for every admissible }I .
+\]
+In particular both \(W_1(S_0)\) and its insertion derivative \(DW_1|_{S_0}\) vanish. \st{proved, given the small-scale expansion of the product} \ev{R27 bridge/FOREST \S4, bridge/FLAT \S3; R38 audit/WICK \S5; R224 review/FAMILY \S\S2--4}
+\end{lemma}
+
+\begin{proof}
+Both \(F_L(I)\) and \(DW_L(I)[\mathfrak r(I)]\) transform as connected insertions under change of scale (by intertwining, resp.\ by differentiating the scale law), so the leading loop coefficient of their difference, the residual, is transported by classical trees alone. The inverse tree map from a fixed scale uses finitely many connectors per arity, analytic in \(L\) down to zero at fixed momenta. So a leading residual coefficient has a finite limit as \(L\downarrow0\), is the tree transport of that limit, and vanishes if the limit does. At tree level the limit is \(\mathfrak r(I)-\mathfrak r(I)=0\). The one-loop residual therefore has a finite limit. Rescaling \(t=Lt'\) and the loop momentum by \(L^{-1/2}\), a homogeneous numerator of degree \(D\) contributes
+\[
+   L^{\,N-(11+D)/2}\,f(\sqrt L\,k),\qquad N\in\Z,\qquad f(-k)=(-1)^Df(k),
+\]
+including source variations and the upper contraction on the tree vertex, provided rescaled kernels are integrated before Taylor expansion. Taylor expansion of \(f\) gives powers \(L^{N-(11+D)/2+j/2}\), \(j\equiv D\bmod2\), all in \(\tfrac12+\Z\) because \(11\) is odd. A finite limit of such an expansion is zero, so \(W_1(I)=0\). No master equation for \(I\) is used. \ev{R27 bridge/FOREST \S4; R38 audit/WICK \S5; R224 review/FAMILY \S\S2, 4}
+\end{proof}
+
+\begin{remark}\label{re:oneloop-scope}
+Lemma~\ref{le:oneloop} concerns the Ward operation, not the one-loop effective action. A finite one-loop counterterm would violate it; Proposition~\ref{pr:transport} treats that case. The two-loop residual then has a finite limit, a local polynomial by the Taylor expansions; this defines \(W_2(I)\), and
+\[
+   \Gamma_0:=W_2(S_0-S^{\rm f})
+\]
+is the two-loop ghost-one \emph{curvature} at \(S_0\), the coefficient of \(\hf^2=z^6h^2\). It is not the logarithmic action coefficient \(\mathcal B(I)=\sum_gd_gC_g(I)\) of \(\log\mu^2\). The \emph{sum} \(\mathcal B\) satisfies \(D\mathfrak r_I[\mathcal B(I)]=D\mathcal B_I[\mathfrak r(I)]\) on all inputs (this is not a statement about the individual cores), so neither \(\mu\) nor the real-time shift \(-\log\gamma\,\mathcal B(I)=-\varsigma\,\tfrac{i\pi}2\,\mathcal B(I)\) (with \(\log\gamma=\varsigma i\pi/2\) for the Schwinger sign \(\varsigma=\pm1\) of Lemma~\ref{le:S4}) changes the class of \(\Gamma_0\). \st{imported} \ev{R38 audit/WICK (7)--(8); R220 history/BREAKING \S4; R225 history/RG}
+\end{remark}
+
+\subsection{The common bracket}\label{ssec:bracket}
+
+The classical source \(\{A,B\}\) and \(s\) use one bracket; \(\Gamma_0\) uses the bracket generated by \(\Delta\). We show they agree, separating the two statements because they rest on different inputs.
+
+\begin{lemma}[Common bracket]\label{le:bracket}
+\begin{enumerate}\itemsep1pt
+\item[(i)] \emph{Common classical convention.} The bracket used for \(s=\{S_0,-\}\), for \(sB=-\tfrac12\{A,A\}\) and for \(\{A,B\}\) is the positive bracket of the pairing \(\omega\). That is, it is the constant odd bracket inverse to \(\omega\) whose Hamiltonian vector field of the free action is the free differential,
+\[
+   \{S^{\rm f},-\}=Q .
+\]
+On an odd–even pair it sews with coefficient \(1/W\). It is the negative of the bracket printed in \cite{Michishita}.
+\item[(ii)] \emph{Analytic identification.} The bracket \(\{-,-\}_\Delta\) generated by the BV Laplacian of the prescription, defined by \([\Delta,M_f]=\{f,-\}_\Delta+M_{\Delta f}\) for even \(f\), with \(M_f\) multiplication by \(f\), coincides with the bracket of (i):
+\[
+   \{-,-\}_\Delta=\{-,-\} .
+\]
+\end{enumerate}
+\st{(i) imported: classical convention of the component calculation; (ii) proved, given P1(a)} \ev{R29 check/PACKET \S5; R218 transfer/CURVATURE \S4; R27 bridge/FLAT \S\S1--2 (4); R26 contact/HEAT \S1}
+\end{lemma}
+
+\begin{proof}
+For (i): the component calculation uses \(\mathcal Q=-(S,-)\) of \cite{Michishita}; the positive bracket generates \(\mathcal Q\), whose linear part is the free differential. For an odd–even pair \(Y,A\) with \(\omega(Y,A)=W\) the Hamiltonian vector field of the action is \(QY=W^{-1}\partial_AS\), \(QA=W^{-1}\partial^L_YS\); in a unit Darboux pair (\(W=1\)) these are the right derivatives of the component calculation. Reversing the orientation of the pair replaces \(W\) by \(-W\) and reverses both formulas, so the odd–even sewing carries \(1/W\) either way.
+
+For (ii): by P1(a), \(K\) is the inverse of the same \(\omega\), so the bracket generated by \(\partial_K\) is \(c\{-,-\}\) for a universal \(c\in\{\pm1\}\) fixed by the order convention. In the prescription
+\[
+   Q=\{S^{\rm f},-\}_\Delta ,
+\]
+as one checks on a single pair: odd \(\xi\), even \(q\), \(Q=q\partial_\xi\), unit even kernel in the \(q\) direction. Then \(\Delta=\partial_q\partial_\xi\) and \(\Delta(q^2/2)=0\), so \(\{q^2/2,f\}_\Delta=\Delta(\tfrac{q^2}2f)-\tfrac{q^2}2\Delta f=q\,\partial_\xi f=Qf\). The same identity appears along any free path as \([Q_s+\hbar\Delta,M_r/\hbar]=\{r,-\}_\Delta=\dot Q_s\) for \(r=\dot S^{\rm f}_s\). Hence \(Q=c\,Q\). Since \(Q\neq0\), \(c=1\). \ev{R26 contact/HEAT \S1; R27 bridge/FLAT (4)}
+\end{proof}
+
+A mismatch \(c=-1\) would reverse \(\{A,B\}\) relative to \(\Gamma_0\); it appears in the sign ledger, \S\ref{ssec:signs}.
+
+\subsection{The Ward identity at order \texorpdfstring{\(z^6\)}{z6}}\label{ssec:z6}
+
+\begin{proposition}[Order six]\label{pr:z6}
+Under P1, put \(S(z)=S_0+z^2A+z^4B+z^6X\) and \(\hf=z^3h\). Then, modulo \(z^7\),
+\[
+   \Phi\big(S(z)-S^{\rm f}\big)=z^2\,sA+z^4\big(sB+\tfrac12\{A,A\}\big)+z^6\big(sX+\{A,B\}+h^2\Gamma_0\big).
+\]
+So, given the lower equations, the Ward identity through order \(z^6\) holds if and only if
+\[
+   sX+\{A,B\}+h^2\Gamma_0=0 .
+\]
+\st{proved under P1} \ev{R220 structure/RATIO \S3; R223 review/LOOP \S1}
+\end{proposition}
+
+\begin{proof}
+The tree term is \(\tfrac12\{S(z),S(z)\}\), with coefficients \(0,\ sA,\ sB+\tfrac12\{A,A\},\ sX+\{A,B\}\) at \(z^0,\dots,z^6\) (no factor two on the mixed term, \(A,B\) being even). The one-loop term vanishes by Lemma~\ref{le:oneloop}; it could only contribute at odd powers of \(z\) anyway. Since \(W_2\) is polynomial per arity, \(\hbar^2W_2(S(z)-S^{\rm f})=z^6h^2\Gamma_0+O(z^8)\), the first input correction \(DW_2[A]\) entering at \(z^8\); loop order three costs \(z^9\). Injectivity of \(DW_L\) (Lemma~\ref{le:ward}) completes the proof.
+\end{proof}
+
+\begin{lemma}[Interface]\label{le:closed}
+Under P1, \(\Gamma_0\) is local, polynomial in each arity, translation-invariant, Spin-invariant after complexification, of ghost number one and engineering density twenty. It is closed:
+\[
+   s\Gamma_0=0 .
+\]
+\st{proved under P1, except the passage to reduced variables without the Lorentz pair, which is imported (part of P3)} \ev{R27 bridge/BRIDGE \S2, bridge/FLAT (10)--(11); R26 contact/HEAT \S6; R224 horizontal/PRODUCT \S6.2; R218 transfer/CURVATURE \S2}
+\end{lemma}
+
+\begin{proof}
+\emph{Locality:} \(\Gamma_0\) is the constant Taylor coefficient of a residual whose nonpositive-power coefficients are local polynomials. \emph{Closedness:} \(\mathcal D_L^2=0\) at positive scale gives \(D\Phi[\Phi]=0\) through loop two (the second variation of the even \(W_L\) on two copies of an odd insertion vanishes, and \(DW_L\) is injective). Its two-loop component is
+\[
+   D\mathfrak r_I\big[W_2(I)\big]+DW_{2,I}\big[\mathfrak r(I)\big]=0 ,
+\]
+and at \(I=S_0-S^{\rm f}\), where \(\mathfrak r(I)=0\) and \(D\mathfrak r_I=s\), it gives \(s\Gamma_0=0\). \emph{Grading:} a propagator between slots of dimensions \(d_i,d_j\) has degree \(d_i+d_j-2\) and ghost sum zero, the upper kernel the same degree and ghost sum \(-1\), a vertex derivative degree two minus its field dimensions, and a loop measure eleven; a connected graph of cycle rank \(b\) thus has external derivative degree \(2+9b-\sum_{\rm ext}d_i\), i.e.\ density \(20\) at \(b=2\), and ghost one. \emph{Invariance:} the homotopy of P1(c) can be averaged over the compact spin group; integrals and subtraction preserve it, and polynomial identities complexify. \emph{Arity completion:} finitely many graphs per arity.
+\end{proof}
+
+Lemma~\ref{le:closed} is where the analytic construction meets the ordinary complex: Theorem~\ref{th:line} concerns ordinary classes only.
+
+\subsection{The heat endpoint and the reading of \texorpdfstring{\(\Gamma_0\)}{Gamma0}}\label{ssec:heat}
+
+The reading \(\e\) applies the shift \(\sigma\), the classical canonical transport \(V\) to the cyclic chart, restriction \(i^*\) along the cyclic inclusion of the four superfields, and the scalar projection on classes. The analytic product is followed along the same chain.
+
+\begin{proposition}[Transport identity]\label{pr:bridge}
+There is a local shifted functional \(H\) in the arity completion with
+\[
+   \mathcal A_{\rm heat}-i^*V\sigma\Gamma_0=s_{\rm mod}H .
+\]
+Here \(\mathcal A_{\rm heat}\) is the local two-loop insertion of the heat endpoint without the factor \(\hf^2\), taken before upper-scale tree transport. \(s_{\rm mod}\) is the classical differential of the cyclic model, and the sign is target minus transported start. \st{imported: Hypothesis P2} \ev{R27 bridge/BRIDGE (1), \S\S3--4, bridge/FLAT (12); R38 audit/WICK \S7; R224 review/FAMILY \S5}
+\end{proposition}
+
+\begin{proof}[Outline]
+Along a path \(s\in[0,1]\) of free actions, gauges or classical charts, with canonical generator \(J_s\), flow \(V_{t,s}\) on insertions and endpoint classical differential \(q_1\), the parameter Ward identity gives
+\[
+   A_1-V_{1,0}A_0=q_1\int_0^1V_{1,s}B_s\,ds
+\]
+for the two-loop limits \(A_s\), with \(B_s\) the parameter component of the local limit. Three legs are composed:
+\begin{enumerate}\itemsep1pt
+\item the free quadratic split along the ray of the pure ghost, with the finite contraction \(h_s=h_0(1+\alpha_sh_0)^{-1}\) (\(\alpha_sh_0\) strictly raises ghost number);
+\item linear interpolation of the profiled propagator to the normal heat gauge;
+\item the classical canonical chart, whose generators start at arity three.
+\end{enumerate}
+Translation commutes with the regulated vertices and their counterterms, since the constant ghost is a free zero mode and Laurent coefficients commute with placing labelled constant legs; at arity \(m\) at most \(1+4m\) constant insertions occur. At the heat endpoint every unmarked graph converges for \(\eta\) near zero, because the saturated subgraphs vanish pointwise in the times. So no counterterm remains, and the limit is the zero-cutoff heat calculation.
+\end{proof}
+
+Proposition~\ref{pr:bridge} identifies \emph{classes}, not raw representatives. Both sources are carried by the same \(\sigma,V,i^*\); charts differ by generators starting at arity three, which cannot alter a leading arity-ten coefficient.
+
+\paragraph{The endpoint cubic.}
+At the endpoint every interaction is a top trace of a constant exterior coefficient times an exterior product of holomorphic jets of the four superfields \(\mathfrak b,A,Y,\mathfrak n\). The scalar-in-\(c\) part of the cubic can be chosen on all ambient inputs as
+\[
+   C_3(X,Y,a)=-\big(p(X)a(Y)-p(Y)a(X)\big),\qquad C_3(a,b,c)=-\mathrm{vol}(a,p_b,b,p_c,c),
+\]
+in raw units, with \(p=p_a\). All other species blocks of that part vanish. In the geometric frame the two blocks carry \(G\) and \(\UJ=-G\) relative to the positive three-form cubic \(J\), so the geometric cubic is exactly \(G\) times the raw cubic on both blocks. \st{imported: classical chart} \ev{R26 contact/CHART \S\S1--3; R23 binary/UNITS \S3}
+
+\begin{lemma}[Core]\label{le:core}
+The heat insertion vanishes through nine inputs. At ten inputs, in exterior degree zero, every contributing graph is a theta graph with twelve trivalent cubic vertices and thirteen edges, with no attached trees. Every edge may carry the mark: twelve edges are propagators and one is the marked heat kernel. The two hubs have no external argument, and each of the ten path-interior vertices has exactly one. \st{imported: exterior saturation count, with the counting step proved here} \ev{R26 contact/HEAT \S\S4, 6}
+\end{lemma}
+
+\begin{proof}
+Exterior saturation leaves a single bridgeless marked rank-two core with \(5\cdot13+1=6(12-1)\). That core is a theta graph with thirteen edges, so \(E=13\) and \(V=E-1=12\). Each vertex has valence at least three. The external valence is therefore
+\[
+   n=\sum_v\operatorname{val}(v)-2E\ \ge\ 3V-2E=10 .
+\]
+Equality forces every vertex to be trivalent and no tree to be attached. In a trivalent theta graph the two hubs have three internal edges, and every path-interior vertex has two internal edges and hence one external argument. Exterior degree zero forces every constant coefficient to contribute its scalar part, so all vertices are the cubic above.
+\end{proof}
+
+\begin{lemma}[Small trace algebra]\label{le:smallalg}
+The ten-input constant term of the heat insertion lies in the small trace algebra \(\mathcal T_{\rm sm}\) of Section~\ref{sec:arity}: the scalar exterior coefficient followed by the top trace, of arity at least three, in holomorphic jets of \(Y\), of \(\mathfrak n\) and of the strengths \(F=d_hA\), with no \(\mathfrak b\), modulo total derivatives \ev{R27 review/SEW \S2}. Its projection \(\pi\) to the unrestricted complex \(C^{\ge3}\), which sets \(\mathfrak n=0\) and imposes \(\operatorname{div}Y=0\) modulo derivatives, is therefore defined on it, and
+\[
+   \pi\,\mathcal A_{\rm heat}\big|_{10}=L\,\Theta_0,\qquad L=\frac{G^{12}}{W^{13}}\cdot\frac{1}{2^{10}3^5\pi^{10}}=-\frac{1}{2^{27}3^5\pi^{10}} .
+\]
+\st{proved, given the heat evaluation P4} \ev{R226 review/MARK \S4, constant term of (3)--(5); R26 contact/HEAT \S6}
+\end{lemma}
+
+\begin{proof}
+This is the constant term of the transport of the Taylor family \(S_0+tA+t^2B\), specialized to \(t=0\) at the heat endpoint. Four points need checking.
+
+\emph{No scalar edges.} The scalar-in-\(c\) cubic has only the \(YYA\) and \(AAA\) blocks. A scalar edge pairs \(\mathfrak b\) with \(\mathfrak n\), so it needs a vertex containing \(\mathfrak b\), and there is none. By Lemma~\ref{le:core} every internal edge therefore joins a vector to a potential.
+
+\emph{\(\mathfrak n\)-corrections.} The lowest kernel errors of the trace subcomplex are exact for the free divergence differential, and their primitives raise the \(\mathfrak n\)-count by one. All higher repairs therefore carry \(\mathfrak n\), and \(\pi\) annihilates them.
+
+\emph{Potentials as strengths.} In the \(YYA\) block the potential enters as \(p(X)a(Y)-p(Y)a(X)=F(X,Y)\), already a strength. In the \(AAA\) block exactly one slot is bare. Polarized at conserved momenta, \(J\) is cyclically symmetric. Substituting \(p_a=-p_b-p_c\) gives
+\[
+   \mathrm{vol}(b,p_c,c,p_a,a)=-\mathrm{vol}(b,p_c,c,p_b,a)=\mathrm{vol}(a,p_b,b,p_c,c),
+\]
+where the last step is an odd permutation of the five covectors, and all three potentials are even. So the bare slot can be placed on any argument. By Lemma~\ref{le:core} a cubic vertex has at most one external argument. We place the bare slot on an internal argument, and every external potential then appears through its strength.
+
+\emph{Quotient contraction.} Each potential end annihilates its own momentum against arbitrary ambient vector testers, by the form of the cubic and conservation. Ambient contraction around the core therefore equals transverse-and-quotient contraction, first at nonzero momenta and then by polynomial extension. This is the contraction used in the graph rule of \(\Theta_0\).
+
+Hence the projected ten-input term is the graph rule of \(\Theta_0\) times the multiplier of Lemma~\ref{le:heatconst}, with \(G\) at each of the twelve vertices and \(1/W\) at each of the thirteen inverse pairings (the pairing rescales \(\Delta\), every propagator and the marked kernel by \(1/W\), and leaves \(Q\) unchanged).
+\end{proof}
+
+\begin{lemma}[Heat multiplier]\label{le:heatconst}
+In unit raw cubic and pairing conventions, without the factor \(\hf^2\), the ten-input top-trace coefficient of \(\mathcal A_{\rm heat}\) is the native graph rule of \(\Theta_0\), including its factor \(\tfrac14\), times
+\[
+   \frac{2^{-13}\pi^{-11}\cdot2\pi\cdot4}{3^5}=\frac{1}{2^{10}\,3^5\,\pi^{10}} .
+\]
+\st{imported: heat evaluation (P4); constants checked by exact arithmetic} \ev{R26 contact/HEAT \S5, replay contact/check.py (rerun, matches its log)}
+\end{lemma}
+
+\begin{proof}[Derivation of the constants]
+Label the three paths of the theta core \(a=0,1,2\), with \(m_a\) interior vertices (\(\sum_am_a=10\)), path times \(T_a\), and \(\Psi=T_0T_1+T_1T_2+T_2T_0\). The cycle rows are \(Z_0=(1,0)\), \(Z_1=(0,1)\), \(Z_2=(-1,-1)\). The constant has four sources.
+\begin{enumerate}\itemsep1pt
+\item \emph{Gaussian.} Two independent eleven-dimensional Fourier integrals give \((4\pi)^{-11}\Psi^{-11/2}\).
+\item \emph{Holomorphic and real rows.} Every holomorphic momentum is replaced by its Kirchhoff mean, since holomorphic covariances vanish. The ten holomorphic rows of currents \((-2h)\) give \(2^{10}D_Z\prod_aT_a^{m_a}\). The single surviving real Wick contraction gives
+\[
+   \mathbb E(k_0k_1)=-\tfrac12\big(A^{-1}\big)_{01}=\frac{T_2}{2\Psi},\qquad
+   A=\begin{pmatrix}T_0+T_2&T_2\\T_2&T_1+T_2\end{pmatrix}.
+\]
+Together with item 1 this gives \((4\pi)^{-11}\cdot2^{10}\cdot\tfrac12=2^{-13}\pi^{-11}\).
+\item \emph{Signs.} Moving the first real row past five holomorphic rows gives \(-1\). The conversion to \(\tau\) gives \((-i)^{V-1-E}=(-i)^{-2}=-1\). These cancel. The twelve graded separation signs of the propagators contribute \((-1)^{12}=1\).
+\item \emph{Projective integral.} The thirteen marked sheets form one projective integral, with no extra count of thirteen. In the variables \(x_a=(1/T_a)/\sum_b(1/T_b)\) the density is \(\prod_ax_a^{5-m_a}\prod_ax_a^{-1/2}\,dx_0dx_1\). The graph rule uses the expectation over the Dirichlet distribution \(\mathrm{Dir}(\tfrac12,\tfrac12,\tfrac12)\), whose total mass is \(\Gamma(\tfrac12)^3/\Gamma(\tfrac32)=2\pi\). The graph rule writes the determinant with the path rows \((-2,1),(1,-2),(1,1)\), which are \(Z_aM\) with \(M=\left(\begin{smallmatrix}-2&1\\1&-2\end{smallmatrix}\right)\), \(\det M=3\). On five holomorphic directions this multiplies the determinant by \(\det(M\otimes1_5)=3^5\). The native \(\tfrac14\) of the rule accounts for the factor \(4\).
+\end{enumerate}
+Labelled trivalent theta graphs have no stabilizer, so ordered presentations divided by twelve give the labelled weights; the \(\tfrac12\) of the bracket removes the order of the ends of the marked edge.
+\end{proof}
+
+\begin{proposition}[Reading of the two-loop term]\label{pr:reading}
+Under M, G and P1--P4,
+\[
+   \e[\Gamma_0]=\frac{G^{12}}{W^{13}}\cdot\frac{1}{2^{10}3^5\pi^{10}}\cdot\Big(-\frac9{512}\Big)=\frac{1}{2^{36}\,27\,\pi^{10}} .
+\]
+\st{proved under M, G, P; the arithmetic is an exact integer identity}
+\end{proposition}
+
+\begin{proof}
+By Proposition~\ref{pr:bridge} the class of \(i^*V\sigma\Gamma_0\) is that of \(\mathcal A_{\rm heat}\), which by Lemmas~\ref{le:core}--\ref{le:heatconst} projects to \(L\Theta_0\) at its leading arity ten, with no lower arities. Two points make this the reading. First, the chain \(\sigma\), \(V\), \(i^*\) agrees on classes with the chart M6 in which the reading of Definition~\ref{de:reading} is taken (Lemma~\ref{le:shift} and hypothesis M6). Hence \(T[\Gamma_0]\) is represented by the scalar heat insertion, whose ten-class is \(L\,i[\Theta_0]\), and
+\[
+   [\Gamma_0]\in\mathcal D .
+\]
+The domain \(\mathcal D\) consists of ordinary classes; only the arity-ten term needs the small-algebra identification. Second, that identification: the free class of the arity-ten term is its projection \(\pi\), because \(\pi\) is the projection of the small algebra \(\mathcal T_{\rm sm}\) onto the free page, a surjective bracket-preserving quasi-isomorphism onto \(C^{\ge3}\) with acyclic kernel \ev{R27 review/SEW \S\S1--3}. The absence of higher entries alone would not identify this projection. The uniqueness of the scalar ten-class (Lemma~\ref{le:domain}, which uses only \(H^7(C)_{30}=0\)) then gives the reading \(L[\Theta_0]\) \ev{R226 review/MARK \S4}; and Theorem~\ref{th:graph} gives \([\Theta_0]=-\tfrac9{512}[O]\). With \(G^{12}/W^{13}=2^{-108}/(-2^{-91})=-2^{-17}\),
+\[
+   \e[\Gamma_0]=\frac{-2^{-17}}{2^{10}3^5\pi^{10}}\cdot\Big(-\frac{9}{512}\Big)=\frac{9}{2^{36}3^5\pi^{10}}=\frac{1}{2^{36}\,27\,\pi^{10}} .\qedhere
+\]
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{th:main}}\label{ssec:proofmain}
+
+Lemma~\ref{le:oneloop} is the one-loop statement, and Proposition~\ref{pr:z6} is the order-\(z^6\) equation. By Lemma~\ref{le:closed} the source
+\[
+   Y:=\{A,B\}+h^2\Gamma_0\in Z^1(\I_{20})
+\]
+is closed. By Theorem~\ref{th:line} the equation \(sX+Y=0\) has a solution at all arities if and only if \(\e[Y]=0\). Theorem~\ref{th:classical} and Proposition~\ref{pr:reading} then give the criterion:
+\[
+   \e[Y]=\frac{x^3}{32}+\frac{h^2}{2^{36}\,27\,\pi^{10}}=0 .
+\]
+For \(x=0\) this reads \(h^2=0\), that is \(h=0\). Here injectivity uses the reference pair of Hypothesis~\ref{hyp:ref}, not the pair being tested. For \(x\ne0\), the reading \(\e\) is an isomorphism of the line \(H^1(\I_{20})\) onto \(\C\), and \(\e[\{A,B\}]=x^3/32\neq0\). The two readings and injectivity therefore give, for every \(x\ne0\) and independently of \(h\),
+\[
+   [\Gamma_0]=\frac{\e[\Gamma_0]}{\e[\{A,B\}]}\,[\{A,B\}]=\frac{32}{2^{36}\,27\,\pi^{10}\,x^3}[\{A,B\}]=\frac{[\{A,B\}]}{2^{31}\,27\,\pi^{10}\,x^3}.
+\]
+This identity holds also at \(h=0\), where cancellation fails. In terms of it, cancellation for \(x\ne0\) is equivalent to
+\[
+   h^2=-2^{31}\,27\,\pi^{10}\,x^3 .
+\]
+\([\Gamma_0]\ne0\) since its reading is nonzero. With the order of the correction and \(\hf\) independent, the coefficients of the cube of the correction and of \(\hf^2\) would have to vanish separately, which fails for \([\Gamma_0]\). Solutions, when they exist, form the affine space of Theorem~\ref{th:line} modulo canonical changes. Lemma~\ref{le:lowergen} covers changes generated at even powers of \(z\), and odd generators are covered as well. Allow in the logarithm of the classical canonical action of Lemma~\ref{le:lowergen} the additional terms \(z^3V_3+z^5V_5\), with no \(z^1\) term, and require the change to preserve the lower history, including the vanishing odd inputs through \(z^5\). This forces
+\[
+   sV_3=0,\qquad sV_5+\{A,V_3\}=0 .
+\]
+The only extra contribution to \(X\) is \(\tfrac12\{sV_3,V_3\}=0\), so Lemma~\ref{le:lowergen} still applies. In particular \(V_5\) need not be closed, and no vanishing in negative degree at density seventeen is used. An insertion correction proportional to \(hRV_3\) would be a separate action; under P it does not arise, since the family-wide one-loop vanishing (Lemma~\ref{le:oneloop}) gives \(R=0\) on the admissible variations. Changes of prescription and nonzero compensated odd inputs are the subject of Proposition~\ref{pr:transport}. \qed
+
+\subsection{The sign ledger}\label{ssec:signs}
+
+Cancellation requires
+\[
+   x^3=-\frac{h^2}{2^{31}\,27\,\pi^{10}} .
+\]
+For \(x=0\) this forces \(h=0\). For nonzero real \(x\) it says only that \(x^3\) and \(h^2\) have opposite signs; real \(x\) alone does not select them. Under N3, \(h^2<0\) for a nonzero real physical loop unit (Lemma~\ref{le:S5}), and then cancellation requires \(x>0\). Since the record documents reversals of some signs (Remark~\ref{re:history}), each sign is a separate lemma with a minimal check.
+
+\begin{lemma}[S1: units]\label{le:S1}
+In a frame with vector and potential scales \(a,b\) and orientation sign \(\sigma_{\rm or}=\pm1\) of the Clifford volume, the pairing, the two cubics and the positive determinant coefficient are
+\[
+   W=-\tfrac14ab,\qquad G=-\tfrac14a^2b,\qquad \UJ=\sigma_{\rm or}b^3,\qquad \Kd=-16\,\sigma_{\rm or}\,x\,a^4b .
+\]
+At \(a=-\tfrac14\), \(b=-\tfrac18\), \(\sigma_{\rm or}=1\) these are \(W=-\tfrac1{128}\), \(G=\tfrac1{512}\), \(\UJ=-\tfrac1{512}=-G\) and \(\Kd=x/128\). The combination
+\[
+   \frac{\Kd^3W^{12}}{G^{12}\UJ}=-2^{12}x^3
+\]
+is independent of \(a\), \(b\) and \(\sigma_{\rm or}\). In the geometric frame it is the ratio of the classical prefactor \(G^2u^3/W=-\Kd^3/(GW)=x^3/32\), with \(u=-4x\), to the loop prefactor \(G^{12}/W^{13}=-2^{-17}\). \st{imported: component units; computed: exact integer identity for the invariant} \ev{R23 binary/UNITS \S\S1, 3; R21 physical/UNITS; R28 physical/QUINTIC \S4; R218 transfer/PACKET (2); R29 check/PACKET \S5}
+\end{lemma}
+
+\begin{proof}
+The unscaled pairing and vector cubic are \(W_0=G_0=-i\sigma_{\rm or}\lambda r^2/8\), and \(U_0=\sigma_{\rm or}\). With \(\lambda=i\sigma_{\rm or}\) and \(r^2=-2\) this gives \(W_0=G_0=-\tfrac14\). The pairing, the cubics and the determinant scale with \(ab\), \(a^2b\), \(b^3\) and \(a^4b\) respectively. The raw quintic on four vectors and a potential is \(-D_5\), and the tensorial reading on unscaled inputs is \(-16x\) on the positive \(D_5\), times the orientation sign. Substitution gives
+\[
+   \Kd^3W^{12}/(G^{12}\UJ)=(-16)^3\sigma_{\rm or}^2x^3\,4^{-12}\cdot4^{12}=-4096\,x^3 .
+\]
+(checked exactly in four frames, with both signs of \(W\)); and \((x^3/32)/(-2^{-17})=-2^{12}x^3\).
+\end{proof}
+
+Here \(\Kd\) multiplies the positive determinant \(+D_5\) and \(\UJ\) the positive form cubic \(+J\). Under rescalings \(a\) of the vector inputs and \(b\) of the potential inputs, \((\Kd,W,G,\UJ)\) acquire the factors \((a^4b,\,ab,\,a^2b,\,b^3)\). Numerator and denominator of the invariant then both acquire \(a^{24}b^{15}\):
+\[
+   \Kd^3W^{12}\ \mapsto\ a^{24}b^{15}\,\Kd^3W^{12},\qquad G^{12}\UJ\ \mapsto\ a^{24}b^{15}\,G^{12}\UJ .
+\]
+The invariant is therefore unchanged under these changes of field frame, while the sign of \(W\) alone is not. Whether the geometric cubic is \(G\) times the raw cubic on both blocks is governed by
+\[
+   -\frac{\UJ}{G}=4\,\sigma_{\rm or}\Big(\frac ba\Big)^2 ,
+\]
+not by the sign of \(W\): for instance \(\sigma_{\rm or}=1\), \(a=-\tfrac14\), \(b=+\tfrac18\) gives \(W=\tfrac1{128}>0\) and still \(\UJ=\tfrac1{512}=-G\). In the paired geometric frame the values \((x/128,\,-1/128,\,1/512,\,-1/512)\) give the displayed sign. This is where ``\(W<0\) to the odd power 13'' comes from, and it remains a useful check on the count of thirteen inverse pairings.
+
+The invariant is not invariant under everything. A common rescaling of the action and the pairing by a factor \(\mu\), at fixed loop unit, multiplies it by \(\mu^2\):
+\[
+   \frac{\Kd^3W^{12}}{G^{12}\UJ}\ \mapsto\ \mu^{2}\,\frac{\Kd^3W^{12}}{G^{12}\UJ}.
+\]
+A common factor \(i\), for instance, reverses its sign. This is why the exponential convention and the loop unit need their own lines in the ledger (Lemmas~\ref{le:S4} and~\ref{le:S5}, hypothesis N3). \ev{R21 physical/UNITS; R23 binary/UNITS \S3}
+
+\begin{lemma}[S2: class ratio]\label{le:S2}
+\([\Theta_0]/[O]=-\tfrac9{512}<0\). The minimal check is the ratio of the two divided detector readings,
+\[
+   \frac{\lambda r(\Kc)}{\lambda r(O)}=\frac{38330585327428456142403/20}{-545146102434538042914176/5}=-\frac{9}{512},
+\]
+together with \([\Theta_0]=[\Kc]\). Here \(r(O)=-P\): the calibration of the classical column \(P\) must not be used as the sign of \(O\). \st{proved in Section~\ref{sec:graph}; computed: exact integer identity for the ratio} \ev{R221 structure/CORNER, structure/SHORT; R222 structure/DETECTOR; R220 structure/RATIO \S2}
+\end{lemma}
+
+\begin{lemma}[S3: heat multiplier]\label{le:S3}
+The heat multiplier of Lemma~\ref{le:heatconst} is positive: \((-2)^{10}>0\), twelve separation signs, the cancelling pair (row move, \((-i)^{V-1-E}\)), and the sheet orientation in the \emph{joint} projective ordering of both loops (signed coefficient times absolute Jacobian on the \(r\)-th sheet, \(\det[t,e_0,\dots,\widehat{e_r},\dots,e_{12}]=(-1)^rt_r\); the path coordinates give the \((-1)^{m_1}\) of the graph rule). \st{computed: exact rational replay of 65 marked sheets, 45 direct marked determinants and the numerical prefactors; a second sheet sign fails all 60 adjacent radial checks} \ev{R26 contact/HEAT \S5 (8)--(9), contact/check.py}
+\end{lemma}
+
+\begin{lemma}[S4: no further contour factor]\label{le:S4}
+In the real-time Schwinger prescription with sign \(\varsigma=\pm1\), \(\gamma=\varsigma i\) and \(\log\gamma=\varsigma i\pi/2\), the oscillatory Gaussian per integration loop equals \(\varsigma\) times the continued Euclidean Gaussian, including the factor \(i\) per loop carried by \(\tau\). Indeed
+\[
+   \frac{e^{-9\varsigma i\pi/4}}{i\,\gamma^{-11/2}}=\frac{e^{-9\varsigma i\pi/4}}{e^{i\pi/2-11\varsigma i\pi/4}}=e^{(\varsigma-1)i\pi/2}=\varsigma .
+\]
+At two loops the factor is \(\varsigma^2=1\). The pole subtraction leaves the finite action shift \(-\log\gamma\,\sum_gd_gC_g=-\log\gamma\,\mathcal B\), summed over the bridgeless cores \(g\) with \(d_g\) lines. Its Ward variation vanishes because the identity \(D\mathfrak r_I[\mathcal B(I)]=D\mathcal B_I[\mathfrak r(I)]\) of Remark~\ref{re:oneloop-scope} holds for the sum \(\mathcal B\); it does not assert separate closedness of each core. Therefore the local two-loop breaking in real time equals the continued Euclidean one as a tensor, and a second temporal factor must not be inserted. \st{proved: exact identity; the graph-by-graph continuation is imported} \ev{R38 audit/WICK \S\S3--5; R224 horizontal/PRODUCT \S2}
+\end{lemma}
+
+\begin{lemma}[S5: Lorentzian loop parameter]\label{le:S5}
+Under N3, with the bookkeeping power \(z^3\) carried by the physical loop unit as by the formal one,
+\[
+   \exp\Big(\frac{iS_L}{2\kappa^2z^3\hb}\Big)=\exp\Big(\frac{S_L}{\hf}\Big),\qquad \hf=z^3h .
+\]
+Hence \(h\), the loop coefficient with \(z^3\) removed, is
+\[
+   h=-2i\kappa^2\hb,\qquad h^2=-4\kappa^4\hb^2<0\quad(\hb\ne0\ \text{real}).
+\]
+\st{conditional on N3} A common factor \(i\) on action and pairing would leave the classical identities unchanged and reverse this sign: it is a statement about the real form. \ev{R23 binary/UNITS \S3, last paragraph; R21 physical/UNITS (\(\zeta=-1\))}
+\end{lemma}
+
+\begin{lemma}[S6: sign of the coupling]\label{le:S6}
+Write the local characteristic phase as \(2\pi i(ky^3/6-l\,yI_8)\) with \(y=F/D\). Then
+\[
+   \frac{l^3}{k}=2^{29}\,27\,\pi^{10}\,\frac{\alpha^3}{\kappa^4\hb^2},
+\]
+so \(\alpha>0\) for real \(\alpha\) if and only if \(l^3/k>0\). Each inflow criterion of N4 gives \(l^3/k=1\), independently of the overall matching sign. \st{proved: the identity; the positivity is conditional on N4} \ev{R224 structure/INFLOW \S\S1--3}
+\end{lemma}
+
+\begin{center}\small
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{4.1cm}>{\raggedright\arraybackslash}p{5.4cm}l@{}}
+\toprule
+& sign & value here & status \\ \midrule
+S1 & units invariant \(\Kd^3W^{12}/(G^{12}\UJ)\) & \(-2^{12}x^3\); loop prefactor \(G^{12}/W^{13}=-2^{-17}<0\) in the geometric frame (\(W<0\) to the power \(13\)) & imported/exact \\
+S2 & class ratio \([\Theta_0]/[O]\) & \(-9/512\) & proved/exact \\
+S3 & heat multiplier & \(+1/(2^{10}3^5\pi^{10})\) & computed \\
+S5 & \(h^2\) & \(-4\kappa^4\hb^2\) & conditional (N3) \\
+S6 & \(\alpha\) & \(>0\) & conditional (N4) \\ \midrule
+S4 & extra contour factor & none, \(\varsigma^2=1\) & proved \\
+--- & bracket constant \(c\) & \(+1\) (Lemma~\ref{le:bracket}) & proved given P1(a) \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+Table: the five independent signs (top) and two consistency factors (bottom).
+\end{center}
+
+The loop term has the sign of S5\(\cdot\)S1\(\cdot\)S3\(\cdot\)S2 \(=(-)(-)(+)(-)=-\), where S1 enters through the loop prefactor \(G^{12}/W^{13}<0\) (equivalently, the invariant is negative for \(x>0\)). So cancellation needs \(x^3>0\), supplied by S6. Reversing any one of S1, S2, S3 or S5, inserting an extra factor \(i\) per loop (violating S4), or a bracket constant \(c=-1\) destroys cancellation for real \(x>0\); reversing S6 makes \(x<0\) and destroys it as well.
+
+\begin{remark}[Sign history]\label{re:history}
+In the project's earlier finite test on 262 probes \cite{I8S3} the pre-registered target \(72\) became \(9/512\) when the loop frame was identified with the geometric frame (a factor \(2^{12}\)). On 26 November 2026 two compensating sign corrections were made: the two loops were placed in a joint ordering (a separated ordering had the opposite sign), and a factor \(i\) between physical and formal weights was found, making the squared formal loop parameter minus the squared physical one. On 1 December 2026 the package value was rewritten \(b_3^{\rm pkg}=-9/512\), distinct from the physical coefficient; no value changed. All of this followed the first readout, which is therefore no evidence for any sign; the signs above are derived independently. \st{imported: history} \ev{I8-two-loop-S3-note \S\S3.2--3.4, correction of 1 December 2026}
+\end{remark}
+
+\subsection{Physical normalization: proof of Corollary~\ref{co:phys}}\label{ssec:phys}
+
+\begin{hypothesis}[N1--N4: physical normalization]\label{hyp:Ndetail}
+\begin{description}\itemsep2pt
+\item[N1] \emph{Orientation.} The bare action has \(+CFF/6\) and uses the real tangent trace. The density is oriented by the positive Lorentz volume of the continued Witt convention,
+\[
+   \tau_{\rm vol}=f_0f_1f_2f_3f_4\,s^*\,e_0e_1e_2e_3e_4 .
+\]
+With this orientation, the antisymmetrized product of raised gamma matrices is \(\sigma_{\rm or}\), and \(\sigma_{\rm or}\) is the sign of the \(AFF/6\) term.
+\item[N2] \emph{Tensorial one-\(C\) comparison.} If the physical coefficient of \(C\wedge P_8\), \(P_8=\Tr\mathscr R^4-\tfrac14(\Tr\mathscr R^2)^2\), is \(2\alpha_{\rm phys}\), we identify the physical first-order class with \([A_{\alpha_{\rm phys}}]\) in the same conventions. Lemma~\ref{le:refpair}(i) then gives \(\Kd=\alpha_{\rm phys}/128\). Below we write \(\alpha\) for \(\alpha_{\rm phys}\).
+\item[N3] \emph{Lorentzian real form.} The action in the volume \(\tau=d^{10}x\,dT\), with \(1/(2\kappa^2)\) stripped from both action and pairing, is the real \((10,1)\) action, and all its coefficients \(c,G,W,\alpha\) are real. The physical weight is \(\exp\big(iS_L/(2\kappa^2z^3\hb)\big)\), the physical loop unit carrying the same bookkeeping power \(z^3\) as \(\hf=z^3h\), with no further time-contour factor.
+\item[N4] \emph{Characteristic scale} (needed only to assert that the physical scale satisfies the criterion): inflow solely from the local characteristic term, with the \(k,l\) of the action and no further independent contributions, onto either (a) a magnetic six-dimensional defect with full independent \(\mathrm{Spin}(6)\times\mathrm{Spin}(5)\) rotations carrying a free chiral \((2,0)\) tensor multiplet or a coincident stack, matched as universal invariant polynomials modulo products with no Green--Schwarz terms built from a chosen unit normal; or (b) a chiral ten-dimensional wall with a Majorana--Weyl adjoint and half the minimal chiral supergravity anomaly, with unit inflow multiplicity.
+\end{description}
+\st{assumed} \ev{R23 binary/UNITS; R28 physical/QUINTIC, physical/SOURCE \S5; R223 structure/CHARACTERISTIC \S6; R38 audit/WICK \S2; R224 structure/INFLOW, source/MULTIPLET, verify/SPHERE}
+\end{hypothesis}
+
+\begin{lemma}[The two normalizations agree]\label{le:xalpha}
+Under N2, \(x=\alpha\), and hence \(u=-4\alpha\). For quartic-normalized pairs, moreover, \(x=ac/\nu=\alpha\). \st{proved, given N2; the second statement also uses the quartic packet calculation} \ev{R218 transfer/PACKET \S\S1--5 (2); R28 physical/QUINTIC \S4; R223 structure/CHARACTERISTIC \S6}
+\end{lemma}
+
+\begin{proof}
+Both read the same positive determinant on the same five-wave packet: on unscaled inputs the quartic packet gives \(-8M/\nu\), \(M=2ac\), and the one-\(C\) term \(-16\alpha\); the frame factor \((-\tfrac14)^4(-\tfrac18)=-2^{-11}\) gives
+\[
+   \Kd=\frac{M}{256\,\nu}=\frac{ac}{128\,\nu}=\frac{x}{128}\qquad\text{and}\qquad\Kd=\frac{\alpha}{128}.
+\]
+Since \(x=128\Kd\) by definition (\S\ref{ssec:lower}), the second equality alone gives \(x=\alpha\); the first identifies this with \(ac/\nu\) for quartic-normalized pairs.
+\end{proof}
+
+\begin{lemma}[The volume is real in Lorentzian signature]\label{le:witt}
+The Witt-frame volume \(\tau_{\rm vol}\) of N1 is a real multiple of the Lorentzian volume. In Euclidean signature it is \(\pm i\) times the Euclidean volume. In particular \(\tau=-i\,dV_E=d^{10}x\,dT\) under \(ds=i\,dT\). \st{proved}
+\end{lemma}
+
+\begin{proof}
+For orthonormal \(u,v\), \(e=(u+iv)/\sqrt2\), \(f=(u-iv)/\sqrt2\): \(e\cdot f=1\), \(e\wedge f=-i\,u\wedge v\). In signature \((10,1)\) four such pairs and one real light-cone pair (\(e\wedge f=-u\wedge t\)) give \((\pm i)^4(\pm1)=\pm1\); in Euclidean signature five complex pairs give \((\pm i)^5\).
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{co:phys}]
+By Lemma~\ref{le:xalpha}, \(x=\alpha\). By Lemma~\ref{le:S5}, \(h^2=-4\kappa^4\hb^2\). Substituting both into the criterion of Theorem~\ref{th:main} gives
+\[
+   \frac{\alpha^3}{32}=\frac{4\kappa^4\hb^2}{2^{36}\,27\,\pi^{10}},\qquad\text{that is}\qquad 2^{29}\,27\,\pi^{10}\,\alpha^3=\kappa^4\hb^2 .
+\]
+In units of \(\kappa^4\hb^2/\pi^{10}\) the coefficient on \(\Theta_0\) is
+\[
+   h^2\,\frac{G^{12}}{W^{13}}\,\frac{1}{2^{10}3^5\pi^{10}}=(-4)(-2^{-17})\frac{1}{2^{10}\cdot243}=+\frac1{8153726976}=\frac{1}{972\cdot2^{23}}.
+\]
+After the class ratio this is \(-1/463856467968=-1/(2^{34}\,27)\). At equality the classical term is \(\alpha^3/32=+1/(2^{34}\,27)\), and the two terms cancel.
+
+For the scale, match the local transgression of \(2\pi i(ky^3/6-l\,yI_8)\), with \(I_8=(p_2-p_1^2/4)/48=-P_8/(192(2\pi)^4)\) in the real tangent trace, against the action terms \(\tfrac{i}{2\kappa^2\hb}\big(CFF/6+2\alpha\,C\wedge P_8\big)\). This gives
+\[
+   k=\frac{D^3}{4\pi\kappa^2\hb},\qquad l=\frac{384\,(2\pi)^4D\alpha}{4\pi\kappa^2\hb},\qquad \frac{l^3}{k}=\frac{(2^9\cdot3)^3\cdot4\,\pi^{10}\alpha^3}{\kappa^4\hb^2}=2^{29}\,27\,\pi^{10}\frac{\alpha^3}{\kappa^4\hb^2},
+\]
+so the criterion is \(l^3/k=1\), independently of the charge unit \(D\). At \(k=l=1\) one gets \(D^3=4\pi\kappa^2\hb\) and \(2\alpha=D^2/(192(2\pi)^4)\).
+
+\emph{The Bianchi coefficient.} Take \(F=dC\) and suppress the common prefactor and total derivatives. Variation of \(-\tfrac12F\wedge\star F+C\wedge F\wedge F/6+2\alpha\,C\wedge P_8\) gives
+\[
+   \delta C\wedge\big(-d{\star F}+\tfrac12F\wedge F+2\alpha P_8\big),
+\]
+the three Chern--Simons contributions agreeing. With the standard Lorentzian kinetic term the leading bosonic dual is therefore \(G_7=+\star F\), and with \(G_4=F\)
+\[
+   dG_7=\tfrac12G_4\wedge G_4+\beta_{\rm raw}I_8,\qquad \beta_{\rm raw}=-384\,(2\pi)^4\alpha .
+\]
+The variation of other tensorial \(F\)-dependent terms is absorbed into the corrected constitutive relation for \(G_7\). This identifies the characteristic coefficient; it does not prove an all-orders superspace Bianchi law. In a flux unit \(D\), put \(\beta=\beta_{\rm raw}/D^2\), the coefficient of \(I_8\) in the identity for \(G_7/D^2\) and \(G_4/D\). By the display above,
+\[
+   \beta=-\frac lk ,\qquad\text{so}\qquad \frac{l^3}{k}=1\iff k^2\beta^3=-1 .
+\]
+At Chern--Simons level \(k=1\) and for real \(\beta\) the criterion is \(\beta=-1\), and then \(\alpha=(4\pi\kappa^2\hb)^{2/3}/(384(2\pi)^4)\) for positive physical units. The rescalings by \(D\) are local choices of units; flux integrality alone does not select \(k=1\) (see below). This uses the nonzero loop unit and N1--N3; N4 independently supplies the scale. \st{proved: the variation and the arithmetic, given N1--N3}
+
+\emph{Periods do not decide.} Integrality of shifted-flux differences on all closed spin twelve-manifolds gives exactly \(k\in\Z\), \(k-l\in24\Z\); absolute periods of the bare polynomial add \(k\) even. Neither fixes \(l^3/k=1\): \((1,25)\) passes the first with \(l^3/k=25^3\), and attainable ratios are dense in \((0,\infty)\). In the first lattice, \(l^3/k=1\) iff \(k=l^3\) with \(l\) odd or \(8\mid l\); with \(k\) even in addition, iff \(8\mid l\). \st{proved: characteristic-number tests} \ev{R224 history/LEVELS \S\S1--5}
+
+\emph{Inflow.} Under N4(a), the push from the linking four-sphere at charge \(q\) gives \(L:=lq=-48c_T\), \(B:=kq^3=24(c_N-c_T)\), with \(c_T,c_N\) the coefficients of \(p_2(T),p_2(N)\) modulo products; the tensor multiplet polynomial \(\big(p_2(N)-p_2(T)+(p_1(T)-p_1(N))^2/4\big)/48\) gives \(L=B=\pm1\), so \(l^3/k=L^3/B=1\) (a stack gives \(L=n,B=n^3\); \(n\) decoupled copies would give \(n^2\)). Under N4(b), the \(p_3\) coefficient forces dimension \(248\), and the gravitational part gives \(lt=-\epsilon/4\), \(kt^3=-\epsilon/64\), so \(l^3/k=1\); the \(E_8\) gauge sectors give a version insensitive to extra gravitational terms.
+\st{conditional on N4} \ev{R224 structure/INFLOW \S\S2--5, source/MULTIPLET, verify/SPHERE}
+
+Choosing the positive real root fixes \(\alpha\). The flat local complex selects only the cube.
+\end{proof}
+
+\begin{remark}[A cross-check with the \(R^4\) normalization, conditional]\label{re:CPY}
+Take \(\hb=1\) and \(2\kappa^2=(2\pi)^5\ell_{11}^9\). The characteristic scale \(\alpha^3=\kappa^4/(2^{29}27\pi^{10})\) then gives exactly
+\[
+   \alpha=\frac{\ell_{11}^6}{384},
+\]
+the value attributed to \cite{ChesterPufuYin2018} in the earlier finite test. This agreement holds only if their \(R^4\) normalization corresponds, through supersymmetry, to the coefficient \(2\alpha\) of \(C\wedge P_8\) in N2. We have not verified that matching of conventions. The agreement is not used anywhere. \st{conditional}
+\end{remark}
+
+\subsection{Change of prescription}\label{ssec:change-stub}
+Proposition~\ref{pr:transport} compares the analytic product with a second prescription satisfying P\('\). Its proof, with the product-comparison hypothesis P\('\), is in Appendix~\ref{app:change}.
+
+\begin{remark}[What is assumed here]\label{re:assumed-transport}
+Not proved in this section:
+\begin{enumerate}\itemsep1pt
+\item that a physically specified quantum theory has the product P1, or that its real-time form (Lemma~\ref{le:S4}) agrees with an independently defined measure, adiabatic limit or unitarity condition;
+\item the construction of the local Ward operation, the regulator estimates and the injectivity of \(DW_L\) (Lemma~\ref{le:ward});
+\item P2: the proper-time estimates of the three transport legs and of the endpoint (Proposition~\ref{pr:bridge}, outline only);
+\item P3: the passage of \(\Gamma_0\) to reduced variables without the Lorentz pair;
+\item P4: the exterior saturation count and the heat evaluation (Gaussian means, sheet orientation, projective sum); the exact replay checks signs and constants, not the analytic limits;
+\item the classical chart and cubic, the component units of Lemma~\ref{le:S1} (including the raw quintic \(-D_5\)) and the classical bracket convention of Lemma~\ref{le:bracket}(i); part (ii) requires P1(a);
+\item the predecessor vanishing \(H^7(C)_{30}=0\), with absolute summands \(E^7_{30}\) and \(E^{12}_{20}\otimes\Lambda^5\langle\xi\rangle\), behind the uniqueness of the scalar ten-class, and the survival \(i[O]\ne0\) (Definition~\ref{de:reading}, Lemma~\ref{le:domain});
+\item N1--N4; N3 is supported, not proved, by Lemma~\ref{le:witt};
+\item for Proposition~\ref{pr:transport}: \(H^1(\I_{11})=H^0(\I_{11})=H^1(\I_{17})=H^1(\I_{14})=0\), the bracket bound below total density \(24\), and P\('\); full order-six sufficiency is shown only for the transported lower history;
+\item the convention match behind Remark~\ref{re:CPY}.
+\end{enumerate}
+\end{remark}
