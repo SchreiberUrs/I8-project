@@ -1,0 +1,265 @@
+{
+  "profiles": 119,
+  "rows": [
+    {
+      "w": 2,
+      "r": 3,
+      "single_coefficient_floor": 681505991.8158847,
+      "limiting_shape": [
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "archived": 667602437.8890606
+    },
+    {
+      "w": 2,
+      "r": 4,
+      "single_coefficient_floor": 772412659.8444268,
+      "limiting_shape": [
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "archived": 755083763.4321887
+    },
+    {
+      "w": 2,
+      "r": 5,
+      "single_coefficient_floor": 2108599224.809321,
+      "limiting_shape": [
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "archived": 2164765715.042704
+    },
+    {
+      "w": 2,
+      "r": 6,
+      "single_coefficient_floor": 3787902578.0989814,
+      "limiting_shape": [
+        5,
+        3,
+        3,
+        3,
+        2
+      ],
+      "archived": 3969455821.448268
+    },
+    {
+      "w": 4,
+      "r": 3,
+      "single_coefficient_floor": 538301401.8115277,
+      "limiting_shape": [
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "archived": 509004835.97221804
+    },
+    {
+      "w": 4,
+      "r": 4,
+      "single_coefficient_floor": 610917916.2350347,
+      "limiting_shape": [
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "archived": 578482728.6949703
+    },
+    {
+      "w": 4,
+      "r": 5,
+      "single_coefficient_floor": 1778812137.547382,
+      "limiting_shape": [
+        3,
+        3,
+        3,
+        2,
+        1
+      ],
+      "archived": 1684049008.3119705
+    },
+    {
+      "w": 4,
+      "r": 6,
+      "single_coefficient_floor": 3967365775.7415123,
+      "limiting_shape": [
+        3,
+        3,
+        3,
+        2,
+        1
+      ],
+      "archived": 3967365775.7415123
+    },
+    {
+      "w": 6,
+      "r": 3,
+      "single_coefficient_floor": 422664058.40120757,
+      "limiting_shape": [
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "archived": 422664058.40120757
+    },
+    {
+      "w": 6,
+      "r": 4,
+      "single_coefficient_floor": 482287185.4698596,
+      "limiting_shape": [
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "archived": 482287185.4698596
+    },
+    {
+      "w": 6,
+      "r": 5,
+      "single_coefficient_floor": 1404972088.745238,
+      "limiting_shape": [
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "archived": 1404972088.745238
+    },
+    {
+      "w": 6,
+      "r": 6,
+      "single_coefficient_floor": 3726488417.475187,
+      "limiting_shape": [
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "archived": 3726488417.475187
+    },
+    {
+      "w": 8,
+      "r": 3,
+      "single_coefficient_floor": 411788567.45151883,
+      "limiting_shape": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "archived": 411788567.45151883
+    },
+    {
+      "w": 8,
+      "r": 4,
+      "single_coefficient_floor": 471317100.0113465,
+      "limiting_shape": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "archived": 471317100.0113465
+    },
+    {
+      "w": 8,
+      "r": 5,
+      "single_coefficient_floor": 1377197314.6526754,
+      "limiting_shape": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "archived": 1377197314.6526754
+    },
+    {
+      "w": 8,
+      "r": 6,
+      "single_coefficient_floor": 2877333039.6715674,
+      "limiting_shape": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "archived": 2852820814.182045
+    },
+    {
+      "w": 10,
+      "r": 3,
+      "single_coefficient_floor": 132266980.83449265,
+      "limiting_shape": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "archived": 132266980.83449265
+    },
+    {
+      "w": 10,
+      "r": 4,
+      "single_coefficient_floor": 150415293.95290482,
+      "limiting_shape": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "archived": 150415293.95290482
+    },
+    {
+      "w": 10,
+      "r": 5,
+      "single_coefficient_floor": 482039654.18435955,
+      "limiting_shape": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "archived": 482039654.18435955
+    },
+    {
+      "w": 10,
+      "r": 6,
+      "single_coefficient_floor": 1457723528.4243934,
+      "limiting_shape": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "archived": 1457723528.4243934
+    }
+  ]
+}

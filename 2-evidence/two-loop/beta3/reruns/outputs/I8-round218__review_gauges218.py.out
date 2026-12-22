@@ -1,0 +1,5 @@
+passive (1, 2, 2, 2, 2, 4) (557, 45) ranks raw and projected 45 9
+passive (2, 2, 2, 2, 2, 3) (141, 45) ranks raw and projected 29 8
+combined (13, 45) rows [0, 5] cols [0, 1] det 743
+with seven bare [0, 5, 6, 7, 8, 9, 10, 11, 12] det 22
+original source 0,1 with seven bare [0, 5, 6, 7, 8, 9, 10, 11, 12] det 88

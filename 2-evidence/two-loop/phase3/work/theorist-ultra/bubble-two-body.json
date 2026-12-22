@@ -1,0 +1,46 @@
+{
+  "bubble_over_pi_to_three_halves": "1/6144",
+  "simple_yukawa_log_over_pi": "1/275360342400",
+  "independent_schwinger": {
+    "tensor_monomials": 316,
+    "nonzero_directional_differences": 238
+  },
+  "CJS": {
+    "per_species_mean_and_axis": [
+      [
+        "two_forms_CS",
+        "7/2",
+        "-1"
+      ],
+      [
+        "metric_internal_differentiated_form_k",
+        "77/20",
+        "-11/10"
+      ],
+      [
+        "metric_internal_differentiated_form_l",
+        "77/20",
+        "-11/10"
+      ],
+      [
+        "two_RS_Pauli",
+        "244944/5",
+        "-1702944/5"
+      ],
+      [
+        "commuting_SUSY_FP",
+        "-24/5",
+        "-16/5"
+      ]
+    ],
+    "signed_mean": "32/3",
+    "signed_anisotropy": "0",
+    "ten_spin_order_comparisons": true,
+    "twelve_labelled_placements_over_pi": "184582561607254598802272449073318776004970097866642303466796875/754196864755818373555321656"
+  },
+  "inputs": {
+    "bubble_two_body.py": "2538305dad9adc21f291175c4852213a4b628700791182ba0e279731732da1a7",
+    "B21-signed-short-path.json": "acea3a4ee9f91c91d5996ba4fee4422efcc89c05fc6135293bff0b056366d0e6",
+    "B21-path-integral.json": "735613fbbdfe0e38344cb67989208010c14c84818f6c6fb4448d141919d661eb"
+  }
+}

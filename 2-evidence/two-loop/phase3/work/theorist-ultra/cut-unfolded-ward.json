@@ -1,0 +1,27 @@
+{
+  "recoil_dimensions": [
+    35,
+    34
+  ],
+  "gauge_rank": 44,
+  "cycle_rank": 2,
+  "all_recoil_rank": 3,
+  "flat_recoil_rank": 2,
+  "flat_with_cycles": 2,
+  "all_with_cycles": 3,
+  "particular_cycle_indices": [
+    0,
+    1
+  ],
+  "particular_coefficients": [
+    "265665/58",
+    "776015/58"
+  ],
+  "pins": {
+    "holomorphic-cut-socle.json": "e85245a350f4a5c5f32136bd8c0caad6d65341e452773a9c0ef16afb55fd8b99",
+    "cut-flat-unfolding.json": "25286116331ceeba4c33e7d3596330a71e82696e71e56c114b92c7aa9206837e",
+    "cut_unfolded_ward.py": "673e2a2ad02ffaa33a8cc721ec4e7b99eb77dbd54575c8b1a8a6c356e3d67eb1",
+    "cut_quadratic_symbol.py": "3e2167bc9e472bdfc9103850ae9c4ad0322a70e9811272764cd200c91a300497",
+    "cut_flat_unfolding.py": "4e81ec0ce6a4a14753d3d7e564bdffff085f19ac47093692a261f5a0496e07a1"
+  }
+}

@@ -1,0 +1,86 @@
+{
+ "prime": 1200061,
+ "K_ff_nonzero": 0,
+ "K_ee_nonzero": 0,
+ "K_symmetric": true,
+ "states": [
+  {
+   "S": [],
+   "nonzero": 3280,
+   "QX_nonzero": 0,
+   "annihilator_dim": 16,
+   "pure": true
+  },
+  {
+   "S": [
+    0
+   ],
+   "nonzero": 3281,
+   "QX_nonzero": 0,
+   "annihilator_dim": 16,
+   "pure": true
+  },
+  {
+   "S": [
+    2,
+    5
+   ],
+   "nonzero": 3280,
+   "QX_nonzero": 0,
+   "annihilator_dim": 16,
+   "pure": true
+  },
+  {
+   "S": [
+    1,
+    4,
+    7
+   ],
+   "nonzero": 3281,
+   "QX_nonzero": 0,
+   "annihilator_dim": 16,
+   "pure": true
+  },
+  {
+   "S": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "nonzero": 3280,
+   "QX_nonzero": 0,
+   "annihilator_dim": 16,
+   "pure": true
+  },
+  {
+   "S": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "nonzero": 3281,
+   "QX_nonzero": 0,
+   "annihilator_dim": 16,
+   "pure": true
+  },
+  {
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "nonzero": 3280,
+   "QX_nonzero": 0,
+   "annihilator_dim": 16,
+   "pure": true
+  }
+ ]
+}

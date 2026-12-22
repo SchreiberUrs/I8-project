@@ -1,0 +1,268 @@
+{
+  "order_three_eight_point_degree": 8,
+  "residue_weight": 10,
+  "balanced_upper_arity": 7,
+  "upper_degree": 9,
+  "stripped_degree": "13/2",
+  "top_spinor_test_degree": "7/2",
+  "scalar_polynomial_degree": 10,
+  "all_unordered_cuts": 119,
+  "planar_cubic_cuts": 8,
+  "colour_dressed_cubic_cuts": 28,
+  "rows": [
+    {
+      "daughter_arities": [
+        3,
+        7
+      ],
+      "orders": [
+        0,
+        3
+      ],
+      "unordered_colour_dressed_cuts": 28,
+      "degrees": [
+        1,
+        9
+      ],
+      "ceilings": [
+        1,
+        9
+      ],
+      "survives": true,
+      "reason": "classical cubic attached to unknown order-three seven-leg upper"
+    },
+    {
+      "daughter_arities": [
+        3,
+        7
+      ],
+      "orders": [
+        1,
+        2
+      ],
+      "unordered_colour_dressed_cuts": 28,
+      "degrees": [
+        5,
+        5
+      ],
+      "ceilings": [
+        1,
+        9
+      ],
+      "survives": false,
+      "reason": "positive-weight supersymmetric three-point amplitude is zero"
+    },
+    {
+      "daughter_arities": [
+        3,
+        7
+      ],
+      "orders": [
+        2,
+        1
+      ],
+      "unordered_colour_dressed_cuts": 28,
+      "degrees": [
+        9,
+        1
+      ],
+      "ceilings": [
+        1,
+        9
+      ],
+      "survives": false,
+      "reason": "positive-weight supersymmetric three-point amplitude is zero"
+    },
+    {
+      "daughter_arities": [
+        3,
+        7
+      ],
+      "orders": [
+        3,
+        0
+      ],
+      "unordered_colour_dressed_cuts": 28,
+      "degrees": [
+        13,
+        -3
+      ],
+      "ceilings": [
+        1,
+        9
+      ],
+      "survives": false,
+      "reason": "positive-weight supersymmetric three-point amplitude is zero"
+    },
+    {
+      "daughter_arities": [
+        4,
+        6
+      ],
+      "orders": [
+        0,
+        3
+      ],
+      "unordered_colour_dressed_cuts": 56,
+      "degrees": [
+        0,
+        10
+      ],
+      "ceilings": [
+        2,
+        6
+      ],
+      "survives": false,
+      "reason": "summed component ceiling is below residue weight10"
+    },
+    {
+      "daughter_arities": [
+        4,
+        6
+      ],
+      "orders": [
+        1,
+        2
+      ],
+      "unordered_colour_dressed_cuts": 56,
+      "degrees": [
+        4,
+        6
+      ],
+      "ceilings": [
+        2,
+        6
+      ],
+      "survives": false,
+      "reason": "summed component ceiling is below residue weight10"
+    },
+    {
+      "daughter_arities": [
+        4,
+        6
+      ],
+      "orders": [
+        2,
+        1
+      ],
+      "unordered_colour_dressed_cuts": 56,
+      "degrees": [
+        8,
+        2
+      ],
+      "ceilings": [
+        2,
+        6
+      ],
+      "survives": false,
+      "reason": "summed component ceiling is below residue weight10"
+    },
+    {
+      "daughter_arities": [
+        4,
+        6
+      ],
+      "orders": [
+        3,
+        0
+      ],
+      "unordered_colour_dressed_cuts": 56,
+      "degrees": [
+        12,
+        -2
+      ],
+      "ceilings": [
+        2,
+        6
+      ],
+      "survives": false,
+      "reason": "summed component ceiling is below residue weight10"
+    },
+    {
+      "daughter_arities": [
+        5,
+        5
+      ],
+      "orders": [
+        0,
+        3
+      ],
+      "unordered_colour_dressed_cuts": 35,
+      "degrees": [
+        -1,
+        11
+      ],
+      "ceilings": [
+        5,
+        5
+      ],
+      "survives": false,
+      "reason": "odd extremal daughter is pole-free and has negative dual polynomial degree"
+    },
+    {
+      "daughter_arities": [
+        5,
+        5
+      ],
+      "orders": [
+        1,
+        2
+      ],
+      "unordered_colour_dressed_cuts": 35,
+      "degrees": [
+        3,
+        7
+      ],
+      "ceilings": [
+        5,
+        5
+      ],
+      "survives": false,
+      "reason": "odd extremal daughter is pole-free and has negative dual polynomial degree"
+    },
+    {
+      "daughter_arities": [
+        5,
+        5
+      ],
+      "orders": [
+        2,
+        1
+      ],
+      "unordered_colour_dressed_cuts": 35,
+      "degrees": [
+        7,
+        3
+      ],
+      "ceilings": [
+        5,
+        5
+      ],
+      "survives": false,
+      "reason": "odd extremal daughter is pole-free and has negative dual polynomial degree"
+    },
+    {
+      "daughter_arities": [
+        5,
+        5
+      ],
+      "orders": [
+        3,
+        0
+      ],
+      "unordered_colour_dressed_cuts": 35,
+      "degrees": [
+        11,
+        -1
+      ],
+      "ceilings": [
+        5,
+        5
+      ],
+      "survives": false,
+      "reason": "odd extremal daughter is pole-free and has negative dual polynomial degree"
+    }
+  ],
+  "lower_source_identically_zero": true,
+  "proof_dependency": "Odd extremal projections are polynomial in all transverse directions because every proper residue has strictly smaller summed daughter ceiling. A negative homogeneous dual degree then forces zero. Positive-weight cubics vanish by the unique three-point SYM Ward line and zero Mandelstam invariants."
+}

@@ -1,0 +1,114 @@
+{
+  "CC": {
+    "coefficient_support": [
+      237,
+      706,
+      745,
+      775,
+      613,
+      443,
+      192,
+      66,
+      0
+    ],
+    "elementary_divisor_valuations": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2
+    ],
+    "matrix_multiply_terms": 326,
+    "required_scalar_jet_lengths": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      7,
+      7
+    ]
+  },
+  "CH": {
+    "coefficient_support": [
+      11,
+      39,
+      39,
+      41,
+      30,
+      18,
+      0,
+      0,
+      0
+    ],
+    "elementary_divisor_valuations": [
+      0,
+      1
+    ],
+    "matrix_multiply_terms": 81,
+    "required_scalar_jet_lengths": [
+      9,
+      8
+    ]
+  },
+  "HC": {
+    "coefficient_support": [
+      11,
+      45,
+      48,
+      50,
+      39,
+      27,
+      6,
+      0,
+      0
+    ],
+    "elementary_divisor_valuations": [
+      0,
+      1
+    ],
+    "matrix_multiply_terms": 81,
+    "required_scalar_jet_lengths": [
+      9,
+      8
+    ]
+  },
+  "all": {
+    "coefficient_support": [
+      259,
+      790,
+      832,
+      866,
+      682,
+      488,
+      198,
+      66,
+      0
+    ],
+    "elementary_divisor_valuations": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2
+    ],
+    "matrix_multiply_terms": 326,
+    "required_scalar_jet_lengths": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      7,
+      7
+    ]
+  }
+}

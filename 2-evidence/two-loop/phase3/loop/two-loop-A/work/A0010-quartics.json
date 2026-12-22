@@ -1,0 +1,26 @@
+{
+  "historical_math_receipt_reproduced": true,
+  "gram_checks": 1620,
+  "ten_point": {
+    "assignments": {
+      "balanced": 45,
+      "negative_degree": 465,
+      "parity": 492
+    },
+    "lower_cuts": [],
+    "lower_rows": 262,
+    "basis_reads": [
+      0,
+      0
+    ],
+    "annihilated": [
+      419,
+      11
+    ],
+    "positive_control_sha256": "c406634df10698e96a124fabbbd43597836eec2ec05fb922325782b814a839b1"
+  },
+  "later_release_files_with_different_hash": [
+    "1-papers/src/order-two/main.tex",
+    "2-evidence/CLAIMS.yaml"
+  ]
+}

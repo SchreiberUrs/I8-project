@@ -1,0 +1,350 @@
+{
+  "formula": "z_a = -sum_i c_i Z_(i,a)/1296",
+  "Z": "U_a^b times the contraction below, whose free output letter a is relabeled b.",
+  "factor_order": "Six blocks: B^(p), F, gamma indices r on first sbar Gamma rho, two-form indices of first rho, gamma indices t on second sbar Gamma rho, two-form indices of second rho.",
+  "conventions": "ranks=[p,r,t]. One inverse metric for each repeated vector index. Odd rho factors are ordered first then second. No extra factorials. The authoritative derivative is test_extended_cycles.maps, including its outer U.",
+  "terms": [
+    {
+      "catalog_index": 7,
+      "c": "-20",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "adef",
+        "d",
+        "bc",
+        "",
+        "ef"
+      ]
+    },
+    {
+      "catalog_index": 10,
+      "c": "-16",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "abde",
+        "f",
+        "de",
+        "",
+        "cf"
+      ]
+    },
+    {
+      "catalog_index": 12,
+      "c": "-4",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "abde",
+        "f",
+        "cd",
+        "",
+        "ef"
+      ]
+    },
+    {
+      "catalog_index": 13,
+      "c": "-24",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "abde",
+        "d",
+        "cf",
+        "",
+        "ef"
+      ]
+    },
+    {
+      "catalog_index": 125,
+      "c": "-4",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "adef",
+        "dg",
+        "ef",
+        "g",
+        "bc"
+      ]
+    },
+    {
+      "catalog_index": 129,
+      "c": "-20",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "adef",
+        "dg",
+        "be",
+        "g",
+        "cf"
+      ]
+    },
+    {
+      "catalog_index": 130,
+      "c": "-40",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "adef",
+        "dg",
+        "be",
+        "f",
+        "cg"
+      ]
+    },
+    {
+      "catalog_index": 131,
+      "c": "8",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "adef",
+        "de",
+        "bg",
+        "g",
+        "cf"
+      ]
+    },
+    {
+      "catalog_index": 132,
+      "c": "8",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "adef",
+        "de",
+        "bg",
+        "f",
+        "cg"
+      ]
+    },
+    {
+      "catalog_index": 135,
+      "c": "8",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "adef",
+        "dg",
+        "bc",
+        "g",
+        "ef"
+      ]
+    },
+    {
+      "catalog_index": 150,
+      "c": "-16",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "abde",
+        "df",
+        "eg",
+        "g",
+        "cf"
+      ]
+    },
+    {
+      "catalog_index": 151,
+      "c": "16",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "abde",
+        "df",
+        "eg",
+        "f",
+        "cg"
+      ]
+    },
+    {
+      "catalog_index": 156,
+      "c": "12",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "abde",
+        "fg",
+        "cd",
+        "f",
+        "eg"
+      ]
+    },
+    {
+      "catalog_index": 157,
+      "c": "-4",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "abde",
+        "fg",
+        "cd",
+        "e",
+        "fg"
+      ]
+    },
+    {
+      "catalog_index": 158,
+      "c": "-16",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "abde",
+        "df",
+        "cg",
+        "g",
+        "ef"
+      ]
+    },
+    {
+      "catalog_index": 160,
+      "c": "16",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bc",
+        "abde",
+        "df",
+        "cg",
+        "e",
+        "fg"
+      ]
+    },
+    {
+      "catalog_index": 366,
+      "c": "-5",
+      "ranks": [
+        5,
+        1,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bcdef",
+        "abgh",
+        "g",
+        "cd",
+        "h",
+        "ef"
+      ]
+    },
+    {
+      "catalog_index": 373,
+      "c": "4",
+      "ranks": [
+        5,
+        1,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bcdef",
+        "abcg",
+        "h",
+        "dg",
+        "h",
+        "ef"
+      ]
+    },
+    {
+      "catalog_index": 374,
+      "c": "4",
+      "ranks": [
+        5,
+        1,
+        1
+      ],
+      "free_block": 1,
+      "blocks": [
+        "bcdef",
+        "abcg",
+        "g",
+        "dh",
+        "h",
+        "ef"
+      ]
+    }
+  ]
+}

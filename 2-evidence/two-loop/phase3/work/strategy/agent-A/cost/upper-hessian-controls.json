@@ -1,0 +1,8 @@
+{
+  "controls": {
+    "first source pairs": 48,
+    "metric Hessian controls": 20,
+    "nonzero Hessian controls": 16
+  },
+  "cpu_s": 0.359375
+}

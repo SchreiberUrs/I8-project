@@ -1,0 +1,125 @@
+[
+ {
+  "vertex_dimensions": [
+   2,
+   3
+  ],
+  "tau": [
+   2,
+   14
+  ],
+  "mass_defects": [
+   "74",
+   "-74"
+  ],
+  "shear_dimension": 40
+ },
+ {
+  "vertex_dimensions": [
+   1,
+   4
+  ],
+  "tau": [
+   1,
+   28
+  ],
+  "mass_defects": [
+   "28",
+   "-28"
+  ],
+  "shear_dimension": 40
+ },
+ {
+  "vertex_dimensions": [
+   2,
+   1,
+   2
+  ],
+  "tau": [
+   2,
+   9,
+   18
+  ],
+  "mass_defects": [
+   "43",
+   "25",
+   "-68"
+  ],
+  "shear_dimension": 40
+ },
+ {
+  "vertex_dimensions": [
+   1,
+   2,
+   2
+  ],
+  "tau": [
+   1,
+   5,
+   8
+  ],
+  "mass_defects": [
+   "39",
+   "54",
+   "-93"
+  ],
+  "shear_dimension": 40
+ },
+ {
+  "vertex_dimensions": [
+   2,
+   2,
+   2
+  ],
+  "tau": [
+   2,
+   5,
+   10
+  ],
+  "mass_defects": [
+   "65",
+   "51",
+   "-116"
+  ],
+  "shear_dimension": 48
+ },
+ {
+  "vertex_dimensions": [
+   2,
+   3,
+   1
+  ],
+  "tau": [
+   2,
+   27,
+   4
+  ],
+  "mass_defects": [
+   "37",
+   "83",
+   "-120"
+  ],
+  "shear_dimension": 48
+ },
+ {
+  "vertex_dimensions": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "tau": [
+   9,
+   9,
+   13,
+   10
+  ],
+  "mass_defects": [
+   "31",
+   "12",
+   "38",
+   "-81"
+  ],
+  "shear_dimension": 48
+ }
+]

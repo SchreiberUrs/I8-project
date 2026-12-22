@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "metric_diagonal": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "spinor_mask_coefficients": {
+    "0": 1,
+    "7": 1
+  },
+  "flux_nonzero_independent_component": {
+    "indices": [
+      0,
+      1,
+      6,
+      8
+    ],
+    "value": 1
+  },
+  "vector_bilinears": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "bar_R_nonzero_entries": [
+    [
+      0,
+      1,
+      -4
+    ],
+    [
+      1,
+      0,
+      -4
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      3,
+      2,
+      2
+    ],
+    [
+      4,
+      5,
+      2
+    ],
+    [
+      5,
+      4,
+      2
+    ]
+  ],
+  "trace_bar_R_squared": 48,
+  "trace_bar_R_fourth": 576,
+  "square_trace_bar_R_squared": 2304,
+  "four_times_trace4_minus_square_trace2": 0,
+  "necessary_source_relation": "a+4*b=0 for a tr R^4+b (tr R^2)^2",
+  "normalization": "R_(0,2)=(i/8)*bar_R_(0,2) in the cited release convention; all degree-four traces share the same nonzero factor.",
+  "scope": "A necessary lowest-slot condition for natural D2 laws. Uses the separately established h_(0,7) elimination; not a construction of the standard law."
+}

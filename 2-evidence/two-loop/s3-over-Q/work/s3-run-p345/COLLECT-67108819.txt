@@ -1,0 +1,1 @@
+s3: 6720 of 6720 units present; 967680 canonical placements; 177.7 CPU-hours

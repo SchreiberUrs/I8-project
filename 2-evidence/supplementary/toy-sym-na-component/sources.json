@@ -1,0 +1,25 @@
+{
+  "verified_utc_date": "2026-11-17",
+  "sources": [
+    {
+      "authors": "Simon Caron-Huot; Donal O'Connell",
+      "title": "Spinor Helicity and Dual Conformal Symmetry in Ten Dimensions",
+      "arxiv": "1010.5487",
+      "journal": "JHEP 08 (2011) 014",
+      "doi": "10.1007/JHEP08(2011)014",
+      "urls": [
+        "https://arxiv.org/abs/1010.5487",
+        "https://arxiv.org/html/1010.5487v1"
+      ],
+      "checked": "Metadata and section II.4 equations15-18; ordinary physical 8+8 Clifford representation."
+    },
+    {
+      "author": "Bernd Sturmfels",
+      "title": "Algorithmic Invariant Theory",
+      "date": "2014-09-15",
+      "url": "https://simons.berkeley.edu/sites/default/files/docs/1888/slidessturmfels.pdf",
+      "checked": "Slide23: SL maximal-minor generators and quadratic Pluecker relations."
+    }
+  ],
+  "storage": "References were read through the web tool; no third-party PDF is stored in the deliverable."
+}

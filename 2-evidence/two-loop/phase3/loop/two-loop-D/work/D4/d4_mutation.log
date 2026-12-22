@@ -1,0 +1,15 @@
+x|y|None deg 4 index [1, 0, 0, 1, 1] terms 76 maxbits 17 35s
+x|A|None deg 6 index [1, 1, 0, 1, 1] terms 402 maxbits 19 52s
+x|B|None deg 6 index [1, 0, 1, 1, 1] terms 402 maxbits 18 69s
+x|C|None deg 6 index [1, 0, 1, 1, 1] terms 261 maxbits 18 136s
+y|x|None deg 4 index [0, 1, 1, 0, 1] terms 60 maxbits 17 143s
+y|A|None deg 6 index [1, 1, 1, 0, 1] terms 286 maxbits 18 158s
+y|B|None deg 6 index [0, 1, 1, 1, 1] terms 480 maxbits 18 173s
+y|C|None deg 6 index [0, 1, 1, 1, 1] terms 316 maxbits 18 243s
+A|x|None deg 6 index [1, 1, 1, 0, 1] terms 307 maxbits 20 264s
+A|y|None deg 6 index [1, 1, 0, 1, 1] terms 432 maxbits 20 282s
+B|x|None deg 6 index [0, 1, 1, 1, 1] terms 509 maxbits 20 303s
+B|y|None deg 6 index [1, 0, 1, 1, 1] terms 423 maxbits 20 320s
+C|x|None deg 6 index [0, 1, 1, 1, 1] terms 329 maxbits 19 377s
+C|y|None deg 6 index [1, 0, 1, 1, 1] terms 277 maxbits 19 438s
+result sha256: 0b908931dd30bf0d4b29eaf4d501c1c48759e125fb416bb6b90ca8df5380dcf7

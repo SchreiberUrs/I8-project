@@ -1,0 +1,9 @@
+4. plan: leg assignments by shape [32, 160, 320, 640, 960]: OK
+1. kernel: 160 numerators evaluated at random points, equal to the direct evaluation: 160   (4 s)
+2. golden: 5 placements (S3 on all 262 rows, and the Ward sums), equal to golden_67108777.json: 5   (21 s)
+3. orbit: 22 other presentations compared on all 262 rows and both orientations, equal: 22   (128 s)
+5. skeleton: 3 skeletons at generic momenta; sum zero by the rule, nonzero without the chart sign, parts of the single shapes nonzero: 3; shapes compared: 5 of 5   (301 s)
+6. primes: 2820 values at the primes 67108859, 67108837, 67108819, 67108777, 67108763, 67108757, 67108753, 67108747; fractions from seven primes with the right residue at the eighth: 2820 (largest height 56 bits of at most 90);
+           stored values of version 1.0 reproduced at 67108859: True; control with one residue changed fails: True   (482 s)
+7. chain: synthetic results at three primes, planted constant found by the readout and reconstructed from two and from three primes: 8 of 8; controls rejected: True   (499 s)
+package version 1.1, prime 67108777; SELFTEST PASSED

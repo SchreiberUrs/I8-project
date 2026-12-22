@@ -1,0 +1,9 @@
+$ cd work/audit-paper3-g4b && <python3.12> -B -X utf8 scripts/protected_span.py
+# exit 0, 1.0 s
+--- stdout ---
+ordered span of generic T(q): 153 (B10: 153)
+ordered span incl. independent polarizations at repeated directions: 159 (B10: 159 of 6561)
+Bose-symmetrized span: 153 (B10: 153 of 2916)
+
+--- stderr ---
+

@@ -1,0 +1,96 @@
+{
+  "B4_positive_roots": 16,
+  "CPU_seconds": 156.5,
+  "Weyl_Galois_orbits": 578,
+  "all_primitive_coefficients": 139769561914163355811308550,
+  "cyclic_order": 53,
+  "invariant_controls": [
+    1,
+    5,
+    4,
+    4
+  ],
+  "maximum_coordinate_bound": 47,
+  "packing_bits": 192,
+  "rows": [
+    {
+      "action": 78,
+      "boson_antifield_SUSY": 0,
+      "boson_antifield_ordinary_gauge": 37,
+      "fermion_antifield_SUSY": 16,
+      "fermion_antifield_ordinary_gauge": 0,
+      "total_slots": 2
+    },
+    {
+      "action": 226264,
+      "boson_antifield_SUSY": 58684,
+      "boson_antifield_ordinary_gauge": 138728,
+      "fermion_antifield_SUSY": 65088,
+      "fermion_antifield_ordinary_gauge": 185128,
+      "total_slots": 3
+    },
+    {
+      "action": 698774203,
+      "boson_antifield_SUSY": 247839424,
+      "boson_antifield_ordinary_gauge": 632485475,
+      "fermion_antifield_SUSY": 396480036,
+      "fermion_antifield_ordinary_gauge": 909953004,
+      "total_slots": 4
+    },
+    {
+      "action": 1319799122569,
+      "boson_antifield_SUSY": 616751556456,
+      "boson_antifield_ordinary_gauge": 1541435975806,
+      "fermion_antifield_SUSY": 1088039450780,
+      "fermion_antifield_ordinary_gauge": 2671363987976,
+      "total_slots": 5
+    },
+    {
+      "action": 1367795117548277,
+      "boson_antifield_SUSY": 768841425935928,
+      "boson_antifield_ordinary_gauge": 2028875751695255,
+      "fermion_antifield_SUSY": 1511985131206264,
+      "fermion_antifield_ordinary_gauge": 3952133304600308,
+      "total_slots": 6
+    },
+    {
+      "action": 789369031365882936,
+      "boson_antifield_SUSY": 509926806027333532,
+      "boson_antifield_ordinary_gauge": 1444310125271919174,
+      "fermion_antifield_SUSY": 1102730183257808852,
+      "fermion_antifield_ordinary_gauge": 3099243114163029688,
+      "total_slots": 7
+    },
+    {
+      "action": 271530704442188389027,
+      "boson_antifield_SUSY": 195627445884941469440,
+      "boson_antifield_ordinary_gauge": 596167997764039207888,
+      "fermion_antifield_SUSY": 460376721934731560236,
+      "fermion_antifield_ordinary_gauge": 1392151822845203965512,
+      "total_slots": 8
+    },
+    {
+      "action": 60183859463970401287239,
+      "boson_antifield_SUSY": 47353417693627858341572,
+      "boson_antifield_ordinary_gauge": 154840392157957273735376,
+      "fermion_antifield_SUSY": 120244848943177155302796,
+      "fermion_antifield_ordinary_gauge": 389988291416291032268600,
+      "total_slots": 9
+    },
+    {
+      "action": 9218520279062427544522050,
+      "boson_antifield_SUSY": 7800678693573141048568016,
+      "boson_antifield_ordinary_gauge": 27251687893053575394842520,
+      "fermion_antifield_SUSY": 21222350229750308655186828,
+      "fermion_antifield_ordinary_gauge": 73500791199139877249401484,
+      "total_slots": 10
+    }
+  ],
+  "totals": {
+    "action": 9278976459968987115752643,
+    "boson_antifield_SUSY": 7848228249408918301103052,
+    "boson_antifield_ordinary_gauge": 27407125899549839800000259,
+    "fermion_antifield_SUSY": 21343056559658677367060896,
+    "fermion_antifield_ordinary_gauge": 73892174745576933227391700
+  }
+}

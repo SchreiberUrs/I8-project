@@ -1,0 +1,20 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B21_replay.py
+# exit 1, 0.2 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B21_replay.py", line 138, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B21_replay.py", line 114, in main
+    u=scientific();t=perf_counter();files=inventory()
+                                          ^^^^^^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B21_replay.py", line 67, in inventory
+    return dict(sorted((os.path.relpath(p,TRACK).replace('\\','/'),digest(p)) for p in inputs()))
+                                                                                       ^^^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B21_replay.py", line 39, in inputs
+    assert digest(p)==want,(k,want)
+           ^^^^^^^^^^^^^^^
+AssertionError: ('../PROTOCOL.md', 'a2f872bd6cf216f9be4abdc56a468673c4bbba2664169f5a4db932816881186f')
+

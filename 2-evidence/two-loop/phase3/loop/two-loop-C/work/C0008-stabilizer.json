@@ -1,0 +1,12 @@
+{
+ "dim_so11": 55,
+ "stab_e0": 39,
+ "stab_e0_e7": 26,
+ "stab_lbar": 32,
+ "stab_fixture_pointwise": 11,
+ "stab_fixture_with_t_rescaling": 11,
+ "orbit_dim_cartan_e0": 16,
+ "orbit_dim_line_point_t=1": 23,
+ "stab_fixture_and_externals": 3,
+ "stab_fixture_and_externals+loop": 3
+}

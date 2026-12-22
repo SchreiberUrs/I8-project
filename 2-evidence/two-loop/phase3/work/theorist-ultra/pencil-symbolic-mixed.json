@@ -1,0 +1,12 @@
+{
+  "interior_survivors": 1294093,
+  "visited_monomials": 636455,
+  "nonzero_coefficients": 0,
+  "coefficient_stream_sha256": "3f9429b0fec173c91e2a1b83f3e1be0297a522f478a3d0fc5a90d3715bc5d1eb",
+  "seconds": 91.7,
+  "kind": "mixed",
+  "scalar_variables": 255,
+  "oriented_assignments_per_word": 262144,
+  "weighted_graphs": 609,
+  "relation_sha256": "1a3e0584e0ace718da6b9c7dab700cdcd45edd1ff2df3ad4391f829892c6ccb4"
+}

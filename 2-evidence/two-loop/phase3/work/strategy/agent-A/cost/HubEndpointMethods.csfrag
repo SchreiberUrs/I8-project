@@ -1,0 +1,79 @@
+    // Count disjoint obstructions at the right theta hub before identifying
+    // the two hubs or permuting the paths. All three paths have a nonempty
+    // labelled external set. Direction 0 stores minimum accessible terminal
+    // charge, direction 1 the maximum, counted once per ordered path word.
+    static long[,,,,] terminal;
+    static void RecordEnd(int from,int to,int m,Dictionary<ulong,long> states) {
+        foreach(var kv in states){
+            int lo=99,hi=-99;
+            for(int j=0;j<W[to].Length;j++)if((kv.Key&(1UL<<j))!=0){
+                int v=W[to][j][0];lo=Math.Min(lo,v);hi=Math.Max(hi,v);
+            }
+            if(lo < -4 || hi > 4 || hi < lo)throw new Exception("terminal range");
+            terminal[0,from,to,m,4+lo]+=kv.Value;
+            terminal[1,from,to,m,4+hi]+=kv.Value;
+        }
+    }
+    static long[] HubLoss(long[][] C,long[][][] P,int side) {
+        for(int a=0;a<3;a++)for(int b=0;b<3;b++)for(int m=0;m<N;m++){
+            long z=0;for(int h=0;h<9;h++)z+=terminal[side,a,b,m,h];
+            if(z!=P[a][b][m])throw new Exception("path count disagreement");
+        }
+        long[] T=new long[27*N];int width=1;
+        for(int g=0;g<27;g++)Array.Copy(C[g],0,T,g*N,N);
+        for(int pos=0;pos<3;pos++){
+            Controls();int nextWidth=width+8;
+            var V=new long[27*N*nextWidth];
+            for(int a=0;a<3;a++)for(int b=0;b<3;b++)for(int c=0;c<3;c++){
+                int[] types={a,b,c};int from=types[pos];int src=Index(a,b,c,3);
+                for(int dest=0;dest<3;dest++){
+                    types[pos]=dest;int target=Index(types[0],types[1],types[2],3);
+                    for(int old=0;old<N;old++){
+                        int o=(src*N+old)*width;bool any=false;
+                        for(int i=0;i<width;i++)if(T[o+i]!=0){any=true;break;}
+                        if(!any)continue;
+                        int rem=full^old;
+                        for(int sub=rem;sub>0;sub=(sub-1)&rem){
+                            if(P[from][dest][sub]==0)continue;
+                            int offOut=(target*N+(old|sub))*nextWidth;
+                            for(int h=0;h<9;h++){
+                                long count=terminal[side,from,dest,sub,h];
+                                if(count==0)continue;
+                                for(int i=0;i<width;i++)V[offOut+i+h]+=T[o+i]*count;
+                            }
+                        }
+                    }
+                }
+            }
+            T=V;width=nextWidth;
+        }
+        long dead=0,total=0;
+        for(int a=0;a<3;a++)for(int b=0;b<3;b++)for(int c=0;c<3;c++){
+            int g=Index(a,b,c,3);
+            for(int m=0;m<N;m++){
+                int rhs=full^m;if(C[g][rhs]==0)continue;
+                int d;if(!Local(a,b,c,rhs,out d))throw new Exception("archived hub local mismatch");
+                for(int i=0;i<width;i++){
+                    long count=T[(g*N+m)*width+i];total+=count;
+                    int charge=q[rhs,0]+i-12;
+                    if(side==0 ? charge>2*d : charge< -2*d)dead+=count;
+                }
+            }
+        }
+        return new[]{dead,total};
+    }
+    static long[] EndpointDelta(long[][] C,long[][][] P,long bare) {
+        if(k!=1)throw new Exception("Only one physical Cartan is implemented");
+        long[] low=HubLoss(C,P,0),high=HubLoss(C,P,1);
+        var Q=new long[3][][];
+        for(int a=0;a<3;a++){
+            Q[a]=new long[3][];
+            for(int b=0;b<3;b++){Q[a][b]=(long[])P[a][b].Clone();Q[a][b][0]=0;}
+        }
+        long all=Total(C,Q,null,3,false),dead=low[0]+high[0];
+        if(low[1]!=all || high[1]!=all || dead>all)throw new Exception("ordered identity control");
+        // Retain the entire archived grouping correction as an allowance
+        // against possible overlap, even though every counted path is occupied.
+        long saving=Math.Max(0L,dead-18*bare)/12;
+        return new[]{all,low[0],high[0],dead,saving};
+    }

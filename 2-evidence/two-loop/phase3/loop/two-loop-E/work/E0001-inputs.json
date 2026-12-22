@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "certificate_sha256": "98bb8e938275bdf97b8940b715a08efc9daa307aac32413f25b02e541480a2aa",
+  "computational_inputs": {
+    "loop/two-loop-E/work/E0001_cubic.py": "49da836a7e29a890735258ad740fc8d11140ef1a8ff02315f3a13d3e4b6697ac",
+    "loop/two-loop-E/work/E0001_top_tensor.py": "d0b67473a8f5ba51c4b4512a14eb1da2549509e000b8a8dcfabdd2e4ce35bd27",
+    "loop/two-loop-E/work/E0001_domain.py": "49412589b161a321f0aa618f79984fbbbb7941afe24547244e59fe8745cff3ad",
+    "loop/two-loop-E/work/E0001_replay.py": "ebdcb35b7763256fcac34e4b676f678c6aafb779d4fb0e67a7094de3ae588743",
+    "loop/two-loop-A/work/A0016_geometry.py": "efdad027b966a8953a94f17b93a26c373b8153bb57f8ad3169444a8b9b4de90d"
+  },
+  "context_at_capture": {
+    "loop/PROTOCOL.md": "edbf89ac2ac8e19dc0a1b61b208e00c6dc45d6878273ba833635d6ab4d157f8c",
+    "loop/STEERING.md": "2fea5c2bd4cb763fcd650359d2bcdb7c7db28550e90724c1d3c20126c19f7559",
+    "loop/DIGEST.md": "c18ee90374ae90877bdbc4c9f2eee41c78ed7b307fe5dfd50b98e7356bc54752",
+    "work/paper3/src/sec-setting.tex": "9103a3495301a9a5ad1ebd4f39d0588559802257b930289a3967863c586b0bb0",
+    "work/paper3/src/sec-equation.tex": "586ec76af7d3b385d20f65de4698cb43dc174d4ce546725ac0a5b4844cda7a75",
+    "work/audit-paper3-g1/AUDIT-paper3-g1.md": "b9d7b543fcc0f6a13eb7d15f707e385ad1893180273e0241eaeaba49f55f503f",
+    "loop/two-loop-A/outbox/REPORT-A-0016.md": "cd7a3a78f602d7cf682c5bc3c9d6ac9adf77284d94911365e9017763d019c39b",
+    "loop/two-loop-A/outbox/NOTE-A-0016-6.md": "c97c5aac42e04b01a2527986bea8bae4a0b275aade113590c4e38ecdacb8f03a",
+    "loop/two-loop-E/inbox/INSTR-E-0001.md": "54b2eb764febeda8db3dedab27a587312f3439c5826808f9e5ecc083de7e87af",
+    "loop/two-loop-E/inbox/NOTE-controller-E-0001-supplement.md": "c9bd8de5a168e9cbb711ce5e76629e82e0c5a8599243dd9d89805bb5313c473d",
+    "loop/two-loop-C/outbox/NOTE-C-0001-1.md": "e6a00d4baf61ca0d8587ad3983a2b1c40246bdcea99f557e74187f3aee892af0",
+    "loop/two-loop-C/outbox/NOTE-C-0001-2.md": "397d32a2dc52009f606c2367c02b6a5276a841944740a2320d4e10be0f803724",
+    "loop/two-loop-C/outbox/NOTE-C-0001-3.md": "c69e71c3171c5da57248ed193e4a1f5a29a937a998fd069638504e84e1cc384a",
+    "loop/two-loop-C/outbox/NOTE-C-0002-1.md": "ae84f4a2ccf680c7c31836965355adb5cde840601251b780ad100c275f6728d7",
+    "loop/two-loop-C/outbox/NOTE-C-0002-2.md": "f6f78daa334c2d6d5521a801793b4bca355e141f6023a8ba7c294dc9f9eb86af",
+    "loop/two-loop-C/outbox/NOTE-C-0002-3.md": "74945473f13bb2dff953fbd27e3c54316ce265e8971236bf106e285f263bcd5b",
+    "loop/two-loop-C/outbox/NOTE-C-0003-1.md": "154d7d31e4dde1345f29f54fb2e28b718f9b043e9678bc2465fef13f4ab7192c",
+    "loop/two-loop-C/outbox/NOTE-C-0003-2.md": "d55f22c2391911f1850a8c3bc81c27a64c1bddf9869b304684c90cf3b414dc0f",
+    "loop/two-loop-C/outbox/NOTE-C-0003-3.md": "21c65a0fb272745eda10ba3ccc0130168e54f2822d47d321427044fecdcd97d4",
+    "loop/two-loop-C/outbox/NOTE-C-0003-4.md": "51326898c2b107733742bd12c346f3bbd5f8cff61493736f5c15b46b5fba947b",
+    "loop/two-loop-C/outbox/NOTE-C-0004-1.md": "b8932e1cb8cb56371d5c715d5b9bdedfc8cd747a80e5f6abdf14c77846cbedde",
+    "loop/two-loop-C/outbox/NOTE-C-0004-2.md": "c8511fc870aa3aca7d1118a58f6bec6fa6a9c5cbfff9cf7b8fdcd4d066ddc7a6",
+    "loop/two-loop-C/outbox/NOTE-C-0004-3.md": "61f7dcb2c48c4b5b423cb5371f998c0c08e16f6e88d26fa795b63f7ffd77d885",
+    "loop/two-loop-C/outbox/NOTE-C-0005-1.md": "d3bec71f9387b2b984c5b39fdc3525491080ee95911bcbf3572a872651a7d399",
+    "loop/two-loop-C/outbox/NOTE-C-0006-1.md": "f5f3ebbf78d17e391207812310ffa9d653f43841c310b104ece240e4b2125d53",
+    "loop/two-loop-C/outbox/NOTE-C-0006-2.md": "b47c10b38c916b88483420e64d7887c5238e2e6448d9896a905df8e06536fc61",
+    "loop/two-loop-C/outbox/NOTE-C-0007-1.md": "7a4df9273933e023abf54cc3804d8430ebb057d717c6624807bad2c711e5ffd2",
+    "loop/two-loop-C/outbox/NOTE-C-0007-2.md": "89c7304bbeb89a3f22b1a29f482d2044788aea3f81d230042e243b14aa1d49ce",
+    "loop/two-loop-C/outbox/NOTE-C-0008-1.md": "6b71f66ed9fdd5338691753ab478f6f706b5b4f7295f40f3cce796aba1161f2c",
+    "loop/two-loop-C/outbox/NOTE-C-0008-2.md": "71285c60cf86cb8b479754db6ef17b98eb903d08dd3a939542878c8d83cd9cdb",
+    "loop/two-loop-C/outbox/NOTE-C-0009-1.md": "ba4a27b5043727d14c6a4ca019cf96d3efae8b7e59301f522d776e2518a3a7b2",
+    "loop/two-loop-C/outbox/NOTE-C-0009-2.md": "d4397cbe627ac50aa7dd23aa4f7a37c229bc67b1f1092673bf81171b22a532e2",
+    "loop/two-loop-C/outbox/NOTE-C-0009-2a.md": "280bd9483343a45c7dc1b67c74be6b41e1b87bda902df5a0c58eb655c73e6436",
+    "loop/two-loop-C/outbox/NOTE-C-0009-3.md": "4d35cb08b767677b64c4c2d39ea9f251dca2a654813c6ae79bde8a455b69b454",
+    "loop/two-loop-C/outbox/NOTE-C-0009-4.md": "5e5181ba26c1d4382d02b4bc369e85c3551e94295a3c89da9993c3e5ab7d62ac",
+    "loop/two-loop-C/outbox/NOTE-C-0010-1.md": "d4b653df28edb95fd97823b64c82067299f5a2a3ede09df4dc793b44039da88d",
+    "loop/two-loop-C/outbox/NOTE-C-0010-2.md": "b5b1ffe8053a3a43d369617480e2a705c89be0d40df02ac7a5e20b296f51e209",
+    "loop/two-loop-C/outbox/NOTE-C-0011-1.md": "bddbd3ef678ad5df03ffb2f6ff1c898dba93c206a4cfef34918fbd91186f3703",
+    "loop/two-loop-C/outbox/NOTE-C-0011-2.md": "be4e68b5459f921f084134f5de64e61d7b6707c43e8263fd713c6ddf06542600",
+    "loop/two-loop-C/outbox/NOTE-C-0012-1.md": "dfe5416a0c3eb43251971bd5d5d075f59098ec484ff20874575389dcbf4557ba",
+    "loop/two-loop-C/outbox/NOTE-C-0012-2.md": "b10bff8e264d1386b94b0b2d8a61cf4c61e19d700600d01d57bc0daf8b57116d",
+    "loop/two-loop-C/outbox/REPORT-C-0001.md": "8b70b8bd17d69fb9cf61a2f658c3a3f8a00cebc29aa67e23f27ad6b372a1ab99",
+    "loop/two-loop-C/outbox/REPORT-C-0002.md": "14e0668456b9e6a3f9809508e3756b256ca15be43119e6d2539060f407cf0e3a",
+    "loop/two-loop-C/outbox/REPORT-C-0003.md": "f136072e0b06fd9db5d598396201fdc6a0718c1c8bafed4893ca1ace79f8a82d",
+    "loop/two-loop-C/outbox/REPORT-C-0004.md": "c295c6fdfbf30790e01142495116b4f401a1bed874e965ed9158fed8e3d975c8",
+    "loop/two-loop-C/outbox/REPORT-C-0005.md": "9dafab77c8d30ddb9cacf06a2fc3e4000db0e0d2709a32c878fc7e14b4945914",
+    "loop/two-loop-C/outbox/REPORT-C-0006.md": "acaebfb1e39c3321ba423bdc40727d83f09e9cc1d13c4b8d870c38fa9e2d2aea",
+    "loop/two-loop-C/outbox/REPORT-C-0007.md": "1a9bd07983fde9b1f545a857ba962d9120371068bf7280a06d7bdf29893237f0",
+    "loop/two-loop-C/outbox/REPORT-C-0008.md": "04733726af72a6fb40395a11c61aae9e59db290160f8649a3dae3f5b1e1d9314",
+    "loop/two-loop-C/outbox/REPORT-C-0009.md": "ddb45954e7b9ef83210eb7ba75eee23fc6d62504007835e908d4052d48a1e983",
+    "loop/two-loop-C/outbox/REPORT-C-0010.md": "a25c6706d60043cd628dfee8ce04e8fe0c0ac082814720eaa439a4a7b6cfcdf2",
+    "loop/two-loop-C/outbox/REPORT-C-0011.md": "39e766b3db84c41a60a819586f2126053c6325931392e9273e067c7e247b95da",
+    "loop/two-loop-E/outbox/NOTE-E-0001-1.md": "3db88deef9dcaaaaee47f042535595489b7ed017fdc025bade3470e38be3323a",
+    "loop/two-loop-E/outbox/NOTE-E-0001-2.md": "71235fc43af316b3b438b80c7ef592e53545d5fc38d611585dfb5cf0b757511b",
+    "loop/two-loop-E/outbox/NOTE-E-0001-3.md": "4328b0d89b0d5075d24f858b482be912b50f915e5dd364ed0587665f0468c40f",
+    "loop/two-loop-E/outbox/NOTE-E-0001-4.md": "00929f5857421fb9b7837e7a5139ba65d0bc6d929123e5e513fcc4828d5c1179",
+    "loop/two-loop-E/outbox/NOTE-E-0001-5.md": "dbe581fa24e3922e1c873ada1215f9ba94a088b5c07581a3113eadeedfd3cc15"
+  },
+  "primary_sources": {
+    "hep-th/0201151v4": {
+      "url": "https://arxiv.org/pdf/hep-th/0201151v4",
+      "bytes": 440212,
+      "sha256": "04712555c7d830f777a3c0be5afe6fb6f7766e5c803f33d6290d6f3fe2080e49",
+      "equations": "Berkovits (4.17), (4.20)-(4.25)"
+    },
+    "0912.1814v2": {
+      "url": "https://arxiv.org/pdf/0912.1814v2",
+      "bytes": 308690,
+      "sha256": "49014aad218ef2a7a661ef6b6569907f499fb4a665429ef102b6ed0e556abafe",
+      "equations": "Cederwall (2.6)-(2.12), (3.9)-(3.13), (4.5), Appendix B"
+    },
+    "1001.0112v1": {
+      "url": "https://arxiv.org/pdf/1001.0112v1",
+      "bytes": 268417,
+      "sha256": "da008f693dea7ef80c1e75e0f6c3ff9ce29e87efab7f09fb35e03934f0f05826",
+      "equations": "Cederwall (2.1)-(2.5), (3.2), (3.5)-(3.11)"
+    },
+    "1212.5175v2": {
+      "url": "https://arxiv.org/pdf/1212.5175v2",
+      "bytes": 596553,
+      "sha256": "a9b623d1e5150dc9fdf581400be157c38fe06b839c4abf2734287136d530bc06",
+      "equations": "Cederwall and Karlsson (2.19)-(2.36), (3.1), (3.6)-(3.14), (4.1)"
+    },
+    "1105.0127v3": {
+      "url": "https://arxiv.org/pdf/1105.0127v3",
+      "bytes": 414000,
+      "sha256": "803d1aa096db1405adcb94fdf5470f280e5fb19e591368f4e5ad18874f328ca7",
+      "equations": "Movshev (6), (41), Proposition 17 and Corollary 18"
+    },
+    "2106.15640v1": {
+      "url": "https://arxiv.org/pdf/2106.15640v1",
+      "bytes": 391106,
+      "sha256": "c8cc75c65d3523ca6694e8f4b7c93c7de1fa2332603ccb8d07e207e6a12ec899",
+      "equations": "Eager and Hahner (3.11)-(3.24), (3.34)-(3.35), Tables II-III"
+    },
+    "2111.01162v2": {
+      "url": "https://arxiv.org/pdf/2111.01162v2",
+      "bytes": 585415,
+      "sha256": "29ea31c986e3d47a4fdf2e156cd4c7d3c41d1c6b8f819a5cbf29b39221b4f51f",
+      "equations": "Eager, Hahner, Saberi and Williams (3.68)-(3.70)"
+    },
+    "2304.12371v2": {
+      "url": "https://arxiv.org/pdf/2304.12371v2",
+      "bytes": 736258,
+      "sha256": "82dd7f5c7d12362837f4fa663a585f5551b6ef92a7dc4ae335c293160a7ac854",
+      "equations": "Hahner and Saberi (5.26)-(5.31), section 5.4.3"
+    },
+    "1606.08171v2": {
+      "url": "https://arxiv.org/pdf/1606.08171v2",
+      "bytes": 274183,
+      "sha256": "966b5b5b0be92a69d51e44cefa18876c2ce56adb7e3242aef42f213756e9ef16",
+      "equations": "Michishita (2.1), (4.36), (5.1)"
+    },
+    "0901.4860v1": {
+      "url": "https://arxiv.org/pdf/0901.4860v1",
+      "bytes": 431044,
+      "sha256": "50610a992883dfacd8994c38e8fc84b7d5bd3bf7dea13add6818903d9dba6411",
+      "equations": "Cioroianu, Diaconu and Sararu (233), (245), (257), (263) and conclusions"
+    },
+    "1804.06979v2": {
+      "url": "https://arxiv.org/pdf/1804.06979v2",
+      "bytes": 599772,
+      "sha256": "d2ae63109dedc826f65f6c55ce10763405c05ff26f8423049c71e7309fa3771c",
+      "equations": "Berkovits and Guillen (5.8)-(5.26), Appendix C"
+    },
+    "1412.5983v3": {
+      "url": "https://arxiv.org/pdf/1412.5983v3",
+      "bytes": 397903,
+      "sha256": "3a0ead046ea13736d22aeea43b322a8306aa58cc95b68847e0560ce423284343",
+      "equations": "Karlsson (4.4a)-(4.4c)"
+    },
+    "1703.05116v2": {
+      "url": "https://arxiv.org/pdf/1703.05116v2",
+      "bytes": 746008,
+      "sha256": "d80fe492247f26b04159a473363121743b29a687ac7c9ece3d73bfe8f65b1e03",
+      "equations": "Berkovits and Guillen (3.8), (3.20)-(3.21), section 4 and Appendix I"
+    },
+    "2212.13653v1": {
+      "url": "https://arxiv.org/pdf/2212.13653v1",
+      "bytes": 183981,
+      "sha256": "6de69b95b45d9e0b9d558321d9ebe2b6c91a00e5b4e6b1bae0688709e37f155b",
+      "equations": "Guillen (3.28)-(3.30)"
+    },
+    "2508.19748v2": {
+      "url": "https://arxiv.org/pdf/2508.19748v2",
+      "bytes": 426847,
+      "sha256": "a0a6a3a4172601389d96ba951b2c86b42ee10f7e09198a1373a81965010e608f",
+      "equations": "Guillen, dos Santos and Viana (3.24), (4.1), (4.16) and conclusions"
+    },
+    "0705.3160v4": {
+      "url": "https://arxiv.org/pdf/0705.3160v4",
+      "bytes": 492578,
+      "sha256": "0e3f911ce8ad3c14b7d5feb8feb1a25aa05482d4d1a8023dba40770bfda9050e",
+      "equations": "Brennecke and Duetsch Theorem 7, (5.12), (5.48), (5.51)"
+    }
+  }
+}

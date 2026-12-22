@@ -1,0 +1,54 @@
+{
+  "shell": 5075,
+  "shuffle": 15120,
+  "spin_columns": 45408,
+  "spin_nonzero": 1552,
+  "archived": {
+    "hard-first-rarita.json": {
+      "counts": {
+        "0": 16030
+      },
+      "first": null
+    },
+    "hard-first-marked.json": {
+      "counts": {
+        "1": 681,
+        "0": 4194
+      },
+      "first": {
+        "index": [
+          0,
+          225
+        ],
+        "value": "-4973/1247400",
+        "leading": 10
+      }
+    },
+    "hard-first-twice-marked.json": {
+      "counts": {
+        "1": 4570,
+        "0": 24959
+      },
+      "first": {
+        "index": [
+          0,
+          0,
+          225
+        ],
+        "value": "31069/467775",
+        "leading": 6
+      }
+    }
+  },
+  "input_sha256": {
+    "prime_shell_transport.py": "fb594afe3cf589cb82fed3e1fa041e0fc26fd4a96375b1ee1f49ea8cca18bff0",
+    "hard_raw_line.py": "bc0e8309d7a3fca6c4d2c98c32051ae5de053f49ceb876080060fc5bade4d320",
+    "hard_field_transfer.py": "b67e2b23b13b4a9a175c74d6648ac29fb863d20431a02fc7d44c4fa6bd2d2251",
+    "passive_flux.py": "6ce1db308164ad79ac016f10036dc72d69a69fecea6d799c532921f173a1f635",
+    "bottom_susy.py": "fa3002fbb2fe6ec2499c058b7700d036d71a8b25df6368e4288061dbdd982baf",
+    "rs_null_flux.py": "24324beac105d9ca7e092eed4959640cdfe3d04d0ffef23f3f34ebc21be17c34",
+    "hard-first-rarita.json": "6bb82dc6acc19dc5fa7b0dbe68754aa0eeba8a530fcc9b4c4c5e4b633ec6d9a7",
+    "hard-first-marked.json": "329f31d8b6a835c722dd14d335c8289216332b33c4b711e558840dec6db34eef",
+    "hard-first-twice-marked.json": "201064ae93da78242560bd54209bf0526e6e982b0977f6c56d785b2a269ed588"
+  }
+}

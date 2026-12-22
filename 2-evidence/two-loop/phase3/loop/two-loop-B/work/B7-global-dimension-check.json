@@ -1,0 +1,21 @@
+{
+ "period": 41,
+ "prime": 100139549,
+ "nodes": 15504,
+ "cycle_types": 15,
+ "ward": [
+  28434486,
+  99432938,
+  27960929
+ ],
+ "independent": [
+  2024994,
+  51408935,
+  85522224
+ ],
+ "inputs": {
+  "B7-global-dimensions.json": "9cafceec9cbae965aaa6c4d4f05c86bd1638dabd52c1beeb205bc6b2b530be47",
+  "B7_global_dimension_check.py": "71d86cfaba41c203cbb66841c5c5110fba9458e3c0257ecff1f26553e4bbce48",
+  "B7_global_dimensions.py": "b3c4afe89bc124bf946e278bb6622eb930001e68f4c7403c38d3aa3b5c91d110"
+ }
+}

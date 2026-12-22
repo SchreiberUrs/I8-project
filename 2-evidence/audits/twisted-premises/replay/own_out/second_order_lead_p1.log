@@ -1,0 +1,30 @@
+    ... sampled 200, rank 67, last increase 102
+    ... sampled 400, rank 67, last increase 102
+    ... sampled 600, rank 67, last increase 102
+    ... sampled 800, rank 67, last increase 102
+    ... sampled 1000, rank 67, last increase 102
+    ... sampled 1200, rank 67, last increase 102
+    ... sampled 1400, rank 67, last increase 102
+    ... sampled 1600, rank 67, last increase 102
+    ... sampled 1800, rank 67, last increase 102
+    ... sampled 2000, rank 67, last increase 102
+    ... sampled 2200, rank 67, last increase 102
+  sampled block F1V6 m=15 pos=True: sampled 2200 generators, last rank increase at 102 -> dim = 67 (points 100)
+{'prime': 2147483647, 'positive_dim_F1': 67, 'sampled': 2200, 'last_increase_at': 102, 'l_out_consistent': True, 'rank_deltaV_on_positive': 67} 31.0
+{
+ "prime": 2147483647,
+ "positive_dim_F1": 67,
+ "sampled": 2200,
+ "last_increase_at": 102,
+ "l_out_consistent": true,
+ "rank_deltaV_on_positive": 67,
+ "rank_with_O2[c4,c4]": 67,
+ "O2[c4,c4] nonzero": true,
+ "rank_with_O2[c2^2,c2^2]": 68,
+ "O2[c2^2,c2^2] nonzero": true,
+ "rank_with_O2[mixed]": 68,
+ "O2[mixed] nonzero": true,
+ "rank_with_both_controls": 69,
+ "solution_found": true,
+ "seconds": 32.0
+}

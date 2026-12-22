@@ -1,0 +1,4 @@
+trial 0: residual 4.1e-16, tangent dim 23, rank B_ab 2, |B.B|/|B|^2 8.7e-17, rank dB|tangent 16
+trial 1: residual 5.0e-14, tangent dim 23, rank B_ab 2, |B.B|/|B|^2 6.9e-17, rank dB|tangent 16
+trial 2: residual 3.6e-16, tangent dim 23, rank B_ab 2, |B.B|/|B|^2 7.1e-17, rank dB|tangent 16
+Cartan point: residual 3.0e-18; Cartan-cone tangent dim 16 (expect 16); pure-spinor Jacobian rank there 6

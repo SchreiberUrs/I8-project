@@ -1,0 +1,687 @@
+{
+  "unordered_scalar_keys": 2415,
+  "scalar_secs": 0.16048479999881238,
+  "scalar_sha256": "34a8b59610b236a41bc50b2f04aa665b6f402de9bf6469ca9ee4554061545fe1",
+  "ordered_covariance_master_keys": 801735,
+  "by_pairs": {
+    "1": [
+      13,
+      14,
+      165
+    ],
+    "2": [
+      15,
+      19,
+      396
+    ],
+    "3": [
+      17,
+      24,
+      780
+    ],
+    "4": [
+      19,
+      30,
+      1365
+    ],
+    "5": [
+      21,
+      37,
+      2205
+    ],
+    "6": [
+      23,
+      44,
+      3360
+    ],
+    "7": [
+      25,
+      52,
+      4896
+    ],
+    "8": [
+      27,
+      61,
+      6885
+    ],
+    "9": [
+      29,
+      70,
+      9405
+    ],
+    "10": [
+      31,
+      80,
+      12540
+    ],
+    "11": [
+      33,
+      91,
+      16380
+    ],
+    "12": [
+      35,
+      102,
+      21021
+    ],
+    "13": [
+      37,
+      114,
+      26565
+    ],
+    "14": [
+      39,
+      127,
+      33120
+    ],
+    "15": [
+      41,
+      140,
+      40800
+    ],
+    "16": [
+      43,
+      154,
+      49725
+    ],
+    "17": [
+      45,
+      169,
+      60021
+    ],
+    "18": [
+      47,
+      184,
+      71820
+    ],
+    "19": [
+      49,
+      200,
+      85260
+    ],
+    "20": [
+      51,
+      217,
+      100485
+    ],
+    "21": [
+      53,
+      234,
+      117645
+    ],
+    "22": [
+      55,
+      252,
+      136896
+    ]
+  },
+  "sector_envelope": {
+    "3,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        1,
+        12
+      ],
+      "max_normal_pairs": 2
+    },
+    "3,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        1,
+        11
+      ],
+      "max_normal_pairs": 1
+    },
+    "3,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        1,
+        10
+      ],
+      "max_normal_pairs": 1
+    },
+    "3,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        1,
+        9
+      ],
+      "max_normal_pairs": 0
+    },
+    "3,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        1,
+        8
+      ],
+      "max_normal_pairs": 0
+    },
+    "4,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        1,
+        13
+      ],
+      "max_normal_pairs": 3
+    },
+    "4,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        1,
+        12
+      ],
+      "max_normal_pairs": 2
+    },
+    "4,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        1,
+        11
+      ],
+      "max_normal_pairs": 2
+    },
+    "4,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        1,
+        10
+      ],
+      "max_normal_pairs": 1
+    },
+    "4,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        1,
+        9
+      ],
+      "max_normal_pairs": 1
+    },
+    "4,10": {
+      "derivative_degree": 15,
+      "vacuum_pairs": [
+        1,
+        8
+      ],
+      "max_normal_pairs": 0
+    },
+    "5,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        1,
+        14
+      ],
+      "max_normal_pairs": 4
+    },
+    "5,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        1,
+        13
+      ],
+      "max_normal_pairs": 3
+    },
+    "5,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        1,
+        12
+      ],
+      "max_normal_pairs": 3
+    },
+    "5,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        1,
+        11
+      ],
+      "max_normal_pairs": 2
+    },
+    "5,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        1,
+        10
+      ],
+      "max_normal_pairs": 2
+    },
+    "5,10": {
+      "derivative_degree": 15,
+      "vacuum_pairs": [
+        1,
+        9
+      ],
+      "max_normal_pairs": 1
+    },
+    "6,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        1,
+        15
+      ],
+      "max_normal_pairs": 5
+    },
+    "6,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        1,
+        14
+      ],
+      "max_normal_pairs": 4
+    },
+    "6,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        1,
+        13
+      ],
+      "max_normal_pairs": 4
+    },
+    "6,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        1,
+        12
+      ],
+      "max_normal_pairs": 3
+    },
+    "6,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        1,
+        11
+      ],
+      "max_normal_pairs": 3
+    },
+    "6,10": {
+      "derivative_degree": 15,
+      "vacuum_pairs": [
+        1,
+        10
+      ],
+      "max_normal_pairs": 2
+    },
+    "7,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        1,
+        16
+      ],
+      "max_normal_pairs": 6
+    },
+    "7,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        1,
+        15
+      ],
+      "max_normal_pairs": 5
+    },
+    "7,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        1,
+        14
+      ],
+      "max_normal_pairs": 5
+    },
+    "7,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        1,
+        13
+      ],
+      "max_normal_pairs": 4
+    },
+    "7,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        1,
+        12
+      ],
+      "max_normal_pairs": 4
+    },
+    "7,10": {
+      "derivative_degree": 15,
+      "vacuum_pairs": [
+        1,
+        11
+      ],
+      "max_normal_pairs": 3
+    },
+    "8,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        1,
+        17
+      ],
+      "max_normal_pairs": 7
+    },
+    "8,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        1,
+        16
+      ],
+      "max_normal_pairs": 6
+    },
+    "8,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        1,
+        15
+      ],
+      "max_normal_pairs": 6
+    },
+    "8,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        1,
+        14
+      ],
+      "max_normal_pairs": 5
+    },
+    "8,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        1,
+        13
+      ],
+      "max_normal_pairs": 5
+    },
+    "8,10": {
+      "derivative_degree": 15,
+      "vacuum_pairs": [
+        1,
+        12
+      ],
+      "max_normal_pairs": 4
+    },
+    "9,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        1,
+        18
+      ],
+      "max_normal_pairs": 8
+    },
+    "9,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        1,
+        17
+      ],
+      "max_normal_pairs": 7
+    },
+    "9,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        1,
+        16
+      ],
+      "max_normal_pairs": 7
+    },
+    "9,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        1,
+        15
+      ],
+      "max_normal_pairs": 6
+    },
+    "9,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        1,
+        14
+      ],
+      "max_normal_pairs": 6
+    },
+    "9,10": {
+      "derivative_degree": 15,
+      "vacuum_pairs": [
+        1,
+        13
+      ],
+      "max_normal_pairs": 5
+    },
+    "10,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        1,
+        19
+      ],
+      "max_normal_pairs": 9
+    },
+    "10,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        1,
+        18
+      ],
+      "max_normal_pairs": 8
+    },
+    "10,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        1,
+        17
+      ],
+      "max_normal_pairs": 8
+    },
+    "10,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        1,
+        16
+      ],
+      "max_normal_pairs": 7
+    },
+    "10,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        1,
+        15
+      ],
+      "max_normal_pairs": 7
+    },
+    "10,10": {
+      "derivative_degree": 15,
+      "vacuum_pairs": [
+        1,
+        14
+      ],
+      "max_normal_pairs": 6
+    },
+    "11,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        1,
+        20
+      ],
+      "max_normal_pairs": 10
+    },
+    "11,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        1,
+        19
+      ],
+      "max_normal_pairs": 9
+    },
+    "11,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        1,
+        18
+      ],
+      "max_normal_pairs": 9
+    },
+    "11,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        1,
+        17
+      ],
+      "max_normal_pairs": 8
+    },
+    "11,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        1,
+        16
+      ],
+      "max_normal_pairs": 8
+    },
+    "11,10": {
+      "derivative_degree": 15,
+      "vacuum_pairs": [
+        1,
+        15
+      ],
+      "max_normal_pairs": 7
+    },
+    "12,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        1,
+        21
+      ],
+      "max_normal_pairs": 11
+    },
+    "12,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        1,
+        20
+      ],
+      "max_normal_pairs": 10
+    },
+    "12,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        1,
+        19
+      ],
+      "max_normal_pairs": 10
+    },
+    "12,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        1,
+        18
+      ],
+      "max_normal_pairs": 9
+    },
+    "12,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        1,
+        17
+      ],
+      "max_normal_pairs": 9
+    },
+    "12,10": {
+      "derivative_degree": 15,
+      "vacuum_pairs": [
+        1,
+        16
+      ],
+      "max_normal_pairs": 8
+    },
+    "13,0": {
+      "derivative_degree": 20,
+      "vacuum_pairs": [
+        2,
+        22
+      ],
+      "max_normal_pairs": 12
+    },
+    "13,2": {
+      "derivative_degree": 19,
+      "vacuum_pairs": [
+        2,
+        21
+      ],
+      "max_normal_pairs": 11
+    },
+    "13,4": {
+      "derivative_degree": 18,
+      "vacuum_pairs": [
+        2,
+        20
+      ],
+      "max_normal_pairs": 11
+    },
+    "13,6": {
+      "derivative_degree": 17,
+      "vacuum_pairs": [
+        2,
+        19
+      ],
+      "max_normal_pairs": 10
+    },
+    "13,8": {
+      "derivative_degree": 16,
+      "vacuum_pairs": [
+        2,
+        18
+      ],
+      "max_normal_pairs": 10
+    },
+    "13,10": {
+      "derivative_degree": 15,
+      "vacuum_pairs": [
+        2,
+        17
+      ],
+      "max_normal_pairs": 9
+    }
+  },
+  "timing_by_pairs": [
+    [
+      1,
+      3,
+      0.00010269999620504677,
+      "846915539ad4c21918d3e5668651823c45ab21b17d4a64d8b284d6da25a2bf70"
+    ],
+    [
+      3,
+      10,
+      0.00021469997591339052,
+      "af165bad7e9c4d827044d319b7b0946dfdc335aaaad13a9c2129c020ddacaaa3"
+    ],
+    [
+      6,
+      28,
+      0.0010080999927595258,
+      "62ea47112b9462842b35a6403fe107d3d35d004c90a55c4e5c641dfe0ebee84b"
+    ],
+    [
+      10,
+      66,
+      0.006755499984137714,
+      "1d94866ab6c9d40de7b4476b5ced12a106b4ba86ec214c5613cf450ce904ab14"
+    ],
+    [
+      14,
+      120,
+      0.020529600005829707,
+      "edd274ab5ed1739f3515b752c43bbdc1cee997fee11701ff3ede2f8f26699fc0"
+    ],
+    [
+      18,
+      190,
+      0.031378199986647815,
+      "33133f499f4dd7bc5778975e561c09ad37261c5d862d2786171851ff1e52aa1f"
+    ],
+    [
+      22,
+      276,
+      0.06558590001077391,
+      "d03fbbcb683eb3903fc7eb5b151e62ee1315834a31e4b733aa898a787bb64bc4"
+    ]
+  ],
+  "normal_harmonics": 48,
+  "max_vacuum_pairs": 22,
+  "scope": "generic universal vacuum Taylor table, intentionally includes unused keys at specific routings; all numerator moments of both ordinary families use this same library"
+}

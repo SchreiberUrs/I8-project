@@ -1,0 +1,10 @@
+rank of [B | lifts] modulo 2^61-1: 230 (rational rank 230)
+subsets of 200 tests, 50 random samples: rank histogram {200: 50} -> conditions carried: [0]
+subsets of 230 tests, 200 random samples: rank histogram {230: 200} -> conditions carried: [0]
+subsets of 231 tests, 200 random samples: rank histogram {230: 200} -> conditions carried: [1]
+subsets of 240 tests, 100 random samples: rank histogram {230: 100} -> conditions carried: [10]
+seconds: 26.2
+
+real	0m26.244s
+user	0m25.713s
+sys	0m0.124s

@@ -1,0 +1,32 @@
+{
+  "null_slice": {
+    "H": 54,
+    "C": 120,
+    "psi": 144
+  },
+  "residual_gauge": {
+    "H": 10,
+    "C": 36,
+    "psi": 16
+  },
+  "physical_quotient": {
+    "H": 44,
+    "C": 84,
+    "psi": 128
+  },
+  "unrestricted_nonnull_gauge": {
+    "H": 11,
+    "C": 45,
+    "psi": 32
+  },
+  "complete_basis_charge_checks": {
+    "H": 1728,
+    "C": 3840,
+    "psi": 4608
+  },
+  "compensations_nonzero": {
+    "C_to_psi": 1056,
+    "psi_to_C": 192
+  },
+  "seconds": 4.685009399981936
+}

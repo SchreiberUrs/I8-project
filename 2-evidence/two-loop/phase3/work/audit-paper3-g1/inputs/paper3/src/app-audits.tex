@@ -1,0 +1,31 @@
+\section{Audits and independent checks}\label{app:audits}
+
+\subsection{The strategy audit}
+A fresh auditor agent, distinct from the agents that produced the work, audited the theorist memo against a written brief (\ev{work/audit-two-loop-strategy/BRIEF-audit-two-loop-strategy.md}). It reviewed the memo at its 05:38 UTC version of 19 November and later loop evidence through A12 notes 7--10 and B9 notes 1--7. Its verdicts are:
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{50mm}>{\raggedright\arraybackslash}p{30mm}>{\raggedright\arraybackslash}p{68mm}@{}}\toprule
+Item & Verdict & Used here\\\midrule\endhead
+\bottomrule\endfoot
+P1 finite ten-plane criterion & (a) verified & Theorem~\ref{thm:criterion}\\
+P2 guaranteed nine-plane detector & (a) verified & Theorem~\ref{thm:detector}; full adjoint and its cost still to be assembled\\
+P3 ten-plane separation & (a) verified & Theorem~\ref{thm:tenplane}\\
+P4 strict Schwinger identity & (a) in the stated prescription & Theorem~\ref{thm:schwinger}; physical ghost-one tensor needs further calculation\\
+P5 two-torus nine-plane zero & (a) as an implication & Theorem~\ref{thm:torus}, conditional\\
+P6 circle/IIA prediction & (c) gap for the actual class & Prediction~\ref{pred:circle}, conditional\\
+P7 overview correction and seven-field data & (b) verified with corrections & Remark~\ref{rem:wardPreserving}; Theorem~\ref{thm:fill}\\
+\end{longtable}}
+
+The audit found no error requiring a change to a released claim. Its ``Judgment for a paper'' is the guide used throughout this draft. It recommends publishing as proved, in the stated mathematical or regulated category: the sixteen-slot relative criterion; the eleven-slot relative nine-plane detector and its existence and transpose proofs; the positive-even homogeneous binary separation; the strict-source identity and scalar reduction in its named prescription; and the exact seven-field ranks and fills on their named reads. The five quartic numbers are checked perturbative or classical coefficients. The torus statement may be stated as a theorem with the compactification and subtraction hypotheses in its statement. It lists as conditional physical predictions: the pure absolute nine-plane zero; the nonzero protected ten-plane component; the full absolute ten-plane equality; and the one-circle classical nine-plane zero. It asks to withhold: a numerical value for the full pure-CJS two-loop anomaly; full eleven-dimensional cancellation or its exclusion; absolute classical nine-plane nonvanishing from the released row; global seven-wave membership from ten reads; \(\chi_9=0\); and an end-to-end measured cost for the full-source adjoint.
+
+Content hashes recorded by the audit: memo \texttt{e2256824\ldots f48a4f9}, supporting proofs \texttt{2c391439\ldots f3ca7e7b}, input manifest \texttt{07c75a78\ldots dfad7a}, recorded checks \texttt{51055660\ldots d52b2d}. The audit report itself has SHA-256 beginning \texttt{db26777c} according to the steering log.
+
+\subsection{Other checks}
+\begin{itemize}
+\item \emph{Worker-to-worker audit (A8).} Track A audited track B's argument that the nonsoft seven-field pilot is blind (NOTE-B-0005-13): verdict (b), verified with two qualifications (Proposition~\ref{prop:blind}). This is not an external audit.
+\item \emph{Cross-track confirmations.} Track B independently recomputed the Gate~A2 normalization (B2) and the \(3111\), \(3321\) seven-field entries and fill (B6). Track A and track B independently found the \((3,3,3,0)\) read movable (A10, B notes). Track B's explicit relative functional (B8), a single-agent result, is consistent with and makes explicit the existence statement of Theorem~\ref{thm:detector}.
+\item \emph{Controller replays.} The loop controller replayed the four-point conversion, the rank-two full-superspace projection, the 540 Gram checks and the ten-point cut census of B1, and the arithmetic of B2.
+\item \emph{Six-particle check and follow-up.} A fresh agent, not otherwise involved, carried out the falsification test of \S\ref{sec:sixparticle} and the independent normalization; the offline replay was reproduced on the project computer. These are single-agent results.
+\item \emph{Order-two explicit coefficients.} Released separately and audited; not used here except through the released order-two paper.
+\end{itemize}
+No result in this paper has been reviewed by human experts.

@@ -1,0 +1,40 @@
+ratios (Lagrangian vertex) / (component of the supersymmetric structure), at 2 random polarization points:
+   AAA                CS             -25088                 constant: PASS
+   AAh                DF2            -1229312/3             constant: PASS
+   AAh                F2             25088/3                constant: PASS
+   AAh                RFF            -1229312/3             constant: PASS
+   Ahh                CSR            -1229312               constant: PASS
+   Ahh                CSR/script05   4                      constant: PASS
+   hAA                DF2            -1229312/3             constant: PASS
+   hAA                F2             25088/3                constant: PASS
+   hAA                RFF            -1229312/3             constant: PASS
+   hhh                EH             6272                   constant: PASS
+   hhh                Riem2          -614656                constant: PASS
+   same constants for the ordering (h, A, A): PASS
+
+(B) the classical cubic.  With L_0 = a_EH R + a_F f^2 + a_CS eps v f f, a_EH = 1/2, a_F = -3/8:
+    x = c n_h^3 = 3136,  y = c n_h n_A^2 = -3136;  supersymmetry requires a_CS^2 = y^3/(x rho_CS^2) = -1/64
+    the action has a_CS = iota/8, a_CS^2 = -1/64: PASS
+    n_A/n_h = (1) iota,  (n_A/n_h)^2 = -1 = y/x: PASS
+
+(C) the seeds of L_1 = b_R2 Riem^2 + b_CSR eps v R R + b_RFF R f f + b_DF2 (Df)^2 with b_R2 = -1/4:
+    supersymmetry requires b_CSR = (-1/8) iota; the action has -iota/8: PASS
+    supersymmetry requires the A A h seed Z = X y/x = -153664; the action gives -(3/8) rho_RFF + (3/4) rho_DF2 = -153664: PASS
+    (with the opposite curvature sign for the R f f term one would get -460992: distinguishable)
+
+(D) further identities at three points:
+    Ricci-type vertices vanish; D f D f = R f f; F_4 has no A A A and F_2 no A h h component; gauge independence of the A h h vertex: PASS
+    A h h vertex = (4) x [eps(a,k1,e1,k2,e2) ((k1.k2)(e1.e2) - (k1.e2)(k2.e1))] of script 05: constant ratio PASS
+
+(E) comparison with arXiv:2201.04690, eqs. (1.7), (2.39), (2.40) as read from a text extraction of that paper:
+    there  L = R - (1/4)F^2 + a eps F F A + c_1 [ Riem^2-type - (1/2) C F F + c_5' eps R R A + (1/8) F^4 ],  a = -1/(12 sqrt3), c_5' = +1/(2 sqrt3).
+    With A = sqrt(3) v and an overall factor 2, the action above has the same |a|, the same |c_5'|, and the same
+    sign and size of the C F F term relative to Riem^2 (three-point equivalent: -(1/4) + (1/2) = +1/4 of R f f
+    in units where Riem^2 has coefficient -1/2, i.e. -1/2 relative to +1).
+    Sign of (mixed CS coefficient)/(A F F coefficient) per unit Riem^2 coefficient: here +1, there -1.
+    The relative sign of the two Chern-Simons terms differs.  The supersymmetric three-point functions fix it as in
+    arXiv:2311.00679 (check C).  arXiv:2201.04690 states no epsilon convention and uses both index positions;
+    this is recorded as a point to settle from the PDF, not as an error of either paper.
+
+wrote inputs/three_point.json, inputs/S1_bosonic_onshell.json
+ALL CHECKS PASSED

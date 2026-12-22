@@ -1,0 +1,15 @@
+{
+  "prime": 11,
+  "allowed_orders": 72,
+  "nonzero_operator_orders": 64,
+  "entries": 10560,
+  "nonzero": 227,
+  "result_sha256": "a3eb1fde1bcec682a21c1e1bd025866b13682f9bcf0fa509eb3b7f8caeda311a",
+  "inputs": {
+    "prime_longitudinal_sew.py": "2d6d439f48175fd223cdcd5880e633de2eb1f57fc5591674560cd10c5b42a4e8",
+    "prime_mixed_gauge.py": "5d16d0d485517ca1b48a79f23561fbfdc603dbeb07a148b3ff90cb707118bb55",
+    "hard-first-marked.json": "329f31d8b6a835c722dd14d335c8289216332b33c4b711e558840dec6db34eef",
+    "passive_flux.py": "6ce1db308164ad79ac016f10036dc72d69a69fecea6d799c532921f173a1f635",
+    "hard_raw_line.py": "bc0e8309d7a3fca6c4d2c98c32051ae5de053f49ceb876080060fc5bade4d320"
+  }
+}

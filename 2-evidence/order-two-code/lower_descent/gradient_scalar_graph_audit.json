@@ -1,0 +1,130 @@
+{
+  "total_graphs": 1205,
+  "last_trial": 50,
+  "evaluated": 42,
+  "refused_count": 7,
+  "refused": [
+    {
+      "pattern": {
+        "family": [
+          2,
+          5
+        ],
+        "blocks": [
+          "ab",
+          "cdefg",
+          "ah",
+          "bcdi",
+          "h",
+          "efgi"
+        ]
+      },
+      "reason": "No affordable binary contraction path"
+    },
+    {
+      "pattern": {
+        "family": [
+          6,
+          5
+        ],
+        "blocks": [
+          "abcdef",
+          "abghi",
+          "cj",
+          "ghjk",
+          "d",
+          "efik"
+        ]
+      },
+      "reason": "No affordable binary contraction path"
+    },
+    {
+      "pattern": {
+        "family": [
+          6,
+          5
+        ],
+        "blocks": [
+          "abcdef",
+          "abghi",
+          "cd",
+          "efjk",
+          "g",
+          "hijk"
+        ]
+      },
+      "reason": "No affordable binary contraction path"
+    },
+    {
+      "pattern": {
+        "family": [
+          6,
+          5
+        ],
+        "blocks": [
+          "abcdef",
+          "abcgh",
+          "ij",
+          "deik",
+          "k",
+          "fghj"
+        ]
+      },
+      "reason": "No affordable binary contraction path"
+    },
+    {
+      "pattern": {
+        "family": [
+          6,
+          5
+        ],
+        "blocks": [
+          "abcdef",
+          "abcgh",
+          "di",
+          "gijk",
+          "e",
+          "fhjk"
+        ]
+      },
+      "reason": "No affordable binary contraction path"
+    },
+    {
+      "pattern": {
+        "family": [
+          6,
+          5
+        ],
+        "blocks": [
+          "abcdef",
+          "abghi",
+          "jk",
+          "cdgh",
+          "i",
+          "efjk"
+        ]
+      },
+      "reason": "No affordable binary contraction path"
+    },
+    {
+      "pattern": {
+        "family": [
+          6,
+          5
+        ],
+        "blocks": [
+          "abcdef",
+          "abghi",
+          "cj",
+          "ghjk",
+          "k",
+          "defi"
+        ]
+      },
+      "reason": "No affordable binary contraction path"
+    }
+  ],
+  "domain_rank": 110,
+  "image_rank": 67,
+  "complete_enumeration": false
+}

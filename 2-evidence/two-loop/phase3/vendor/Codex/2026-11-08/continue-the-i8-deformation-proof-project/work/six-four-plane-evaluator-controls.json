@@ -1,0 +1,21 @@
+{
+ "generic": [
+  {
+   "seed": 137,
+   "seed_components": 2120,
+   "exchange_components": 256,
+   "bose_sign": -1
+  },
+  {
+   "seed": 142,
+   "seed_components": 2120,
+   "exchange_components": 256,
+   "bose_sign": -1
+  }
+ ],
+ "extra_hard_frames": [
+  7,
+  8,
+  9
+ ]
+}

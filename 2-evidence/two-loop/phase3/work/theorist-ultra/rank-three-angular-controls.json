@@ -1,0 +1,20 @@
+{
+  "potential_row": 0,
+  "axis": 0,
+  "alternate_pole_residue": "-547637/313600",
+  "main_at_splits": [
+    "0",
+    "0",
+    "0"
+  ],
+  "potential_target": "0",
+  "strength_row": 83,
+  "strength_axis": 2,
+  "strength_nodes": [
+    "-30317993415135000/65219",
+    "-364028187266120000/195657",
+    "-819215191742187500/195657"
+  ],
+  "strength_target": "1061331422500/27951",
+  "sites_sha256": "a0ba62cc84049365d5316e826d913c07df904711a8fe252636562b92e48bda9e"
+}

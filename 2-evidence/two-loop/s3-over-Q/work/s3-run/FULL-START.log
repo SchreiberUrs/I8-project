@@ -1,0 +1,14 @@
+SHA256SUMS: OK
+i8theta.py: OK
+theta_kernel.c: OK
+selftest.py: OK
+golden.json: OK
+released_tests.npy: OK
+detector.npz: OK
+readout.py: OK
+run_all.py: OK
+VALIDATION.txt: OK
+README.md: OK
+RUN-ON-HPC.md: OK
+RUN-ON-NOTEBOOK.md: OK
+tmux session i8-s3, compute pane PID 2918

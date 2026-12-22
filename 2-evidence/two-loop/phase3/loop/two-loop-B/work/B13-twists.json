@@ -1,0 +1,186 @@
+{
+  "commutative_Frobenius": [
+    {
+      "Euler_basis_coefficients": [
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "4/5"
+      ],
+      "dimension": 5,
+      "exponent_limits": [
+        1,
+        1
+      ],
+      "scalar_two_loop_control": "1/2",
+      "theta_external_entries_checked": 25,
+      "tree_trace_including_Dx": "5",
+      "two_loop_coefficients": [
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "weights": [
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    {
+      "Euler_basis_coefficients": [
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "6/5"
+      ],
+      "dimension": 7,
+      "exponent_limits": [
+        2,
+        1
+      ],
+      "scalar_two_loop_control": "1/2",
+      "theta_external_entries_checked": 49,
+      "tree_trace_including_Dx": "5",
+      "two_loop_coefficients": [
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "weights": [
+        0,
+        0,
+        -2,
+        1,
+        -1,
+        2,
+        0
+      ]
+    },
+    {
+      "Euler_basis_coefficients": [
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "6/5"
+      ],
+      "dimension": 7,
+      "exponent_limits": [
+        1,
+        2
+      ],
+      "scalar_two_loop_control": "1/2",
+      "theta_external_entries_checked": 49,
+      "tree_trace_including_Dx": "10",
+      "two_loop_coefficients": [
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "weights": [
+        0,
+        0,
+        -1,
+        -2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "Euler_basis_coefficients": [
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "9/5"
+      ],
+      "dimension": 10,
+      "exponent_limits": [
+        2,
+        2
+      ],
+      "scalar_two_loop_control": "1/2",
+      "theta_external_entries_checked": 100,
+      "tree_trace_including_Dx": "10",
+      "two_loop_coefficients": [
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "weights": [
+        0,
+        0,
+        -2,
+        -4,
+        2,
+        0,
+        -2,
+        4,
+        2,
+        0
+      ]
+    }
+  ],
+  "finite_cover_hessians": {
+    "1": "-48",
+    "10": "-839680000/1070599167",
+    "11": "-4062068736/8577357823",
+    "12": "-2148007936/7629906375",
+    "2": "-640/27",
+    "3": "-5184/343",
+    "4": "-34816/3375",
+    "5": "-211200/29791",
+    "6": "-133120/27783",
+    "7": "-6472704/2048383",
+    "8": "-33685504/16581375",
+    "9": "-170201088/133432831"
+  },
+  "matrix_flavour": {
+    "Jacobiator_in_units_x_d_dx": [
+      [
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "Witt_nested_coefficients": [
+      2,
+      -2,
+      0
+    ]
+  }
+}

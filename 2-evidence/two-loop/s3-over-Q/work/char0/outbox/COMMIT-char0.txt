@@ -1,0 +1,1 @@
+e8e292b445fab76fd4bc03ccca039c2411b2c6192b45afd5210c0bdbba905b16  REPORT-char0.md

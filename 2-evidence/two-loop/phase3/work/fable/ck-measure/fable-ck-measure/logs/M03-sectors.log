@@ -1,0 +1,59 @@
+(1) one-loop pentagon Lambda-word, patterns by m = 4..15: [55, 401, 2045, 7400, 21830, 53055, 110847, 200215, 318665, 447825, 561205, 626498]
+    omega-free: [55, 401, 1335, 2695, 3680, 3570, 2502, 1260, 445, 105, 15, 1] | m=16..23: 2304212 | total: 4654253
+    reproduces REPORT-C-0008 corrected table exactly: True
+    n = 4-gon: m_min = 5, patterns at m_min = 4
+    n = 6-gon: m_min = 3, patterns at m_min = 110
+(2) pentagon, K = b b' (two b's on one line): m_min = 3
+    m = 3: patterns by n_act (external R1) {0: 20}; omega-free {0: 20}
+    m = 4: patterns by n_act (external R1) {0: 110, 1: 100}; omega-free {0: 110, 1: 100}
+    m = 5: patterns by n_act (external R1) {0: 810, 1: 550, 2: 200}; omega-free {0: 260, 1: 550, 2: 200}
+    m = 6: patterns by n_act (external R1) {0: 2449, 1: 3950, 2: 1100, 3: 200}; omega-free {0: 347, 1: 1300, 2: 1100, 3: 200}
+    m = 7: patterns by n_act (external R1) {0: 9728, 1: 11695, 2: 7700, 3: 1100, 4: 100}; omega-free {0: 289, 1: 1735, 2: 2600, 3: 1100, 4: 100}
+    m = 8: patterns by n_act (external R1) {0: 21015, 1: 44690, 2: 22290, 3: 7500, 4: 550, 5: 20}; omega-free {0: 156, 1: 1445, 2: 3470, 3: 2600, 4: 550, 5: 20}
+(2) pentagon, b^3 on one line: m_min = 2
+    m = 2: patterns by n_act (external R1) {0: 5}; omega-free {0: 5}
+    m = 3: patterns by n_act (external R1) {0: 45, 1: 25}; omega-free {0: 45, 1: 25}
+    m = 4: patterns by n_act (external R1) {0: 450, 1: 225, 2: 50}; omega-free {0: 175, 1: 225, 2: 50}
+    m = 5: patterns by n_act (external R1) {0: 1940, 1: 2225, 2: 450, 3: 50}; omega-free {0: 395, 1: 875, 2: 450, 3: 50}
+    m = 6: patterns by n_act (external R1) {0: 9452, 1: 9475, 2: 4400, 3: 450, 4: 25}; omega-free {0: 581, 1: 1975, 2: 1750, 3: 450, 4: 25}
+    m = 7: patterns by n_act (external R1) {0: 27424, 1: 45035, 2: 18500, 3: 4350, 4: 225, 5: 5}; omega-free {0: 587, 1: 2905, 2: 3950, 3: 1750, 4: 225, 5: 5}
+(3) two loops (2, 2, 0) [planar double box, 4 legs]: max rows 18 = 10 + 2j, m_min = 11  (enumerated to m <= 23)
+    patterns by m: {11: 81, 12: 486, 13: 1917, 14: 5292, 15: 11646, 16: 20718, 17: 31032, 18: 39186, 19: 42453, 20: 39186, 21: 31032, 22: 20718, 23: 11646}
+    omega-free   : {11: 81, 12: 486, 13: 1269, 14: 1890, 15: 1764, 16: 1062, 17: 405, 18: 90, 19: 9}
+    lowest sector by n_act: {0: 81}
+(3) two loops (2, 1, 1) [non-planar double box, 4 legs]: max rows 18 = 10 + 2j, m_min = 11  (enumerated to m <= 23)
+    patterns by m: {11: 108, 12: 648, 13: 2547, 14: 7011, 15: 15381, 16: 27297, 17: 40806, 18: 51471, 19: 55737, 20: 51471, 21: 40806, 22: 27297, 23: 15381}
+    omega-free   : {11: 108, 12: 648, 13: 1683, 14: 2475, 15: 2259, 16: 1314, 17: 477, 18: 99, 19: 9}
+    lowest sector by n_act: {0: 108}
+(3) two loops (3, 1, 0) [4 legs, triangle sub-loop]: no pattern fills 9 + 9 normal D slots (m <= 23); max rows 18 = 10 + 2j
+(3) two loops (4, 0, 0) [4 legs, bubble sub-loop]: no pattern fills 9 + 9 normal D slots (m <= 23); max rows 18 = 10 + 2j
+(3) two loops (3, 0, 1) [4 legs, (3,0,1)]: no pattern fills 9 + 9 normal D slots (m <= 23); max rows 18 = 10 + 2j
+(3) two loops (1, 1, 2) [4 legs, (1,1,2)]: max rows 18 = 10 + 2j, m_min = 11  (enumerated to m <= 23)
+    patterns by m: {11: 108, 12: 648, 13: 2547, 14: 7011, 15: 15381, 16: 27297, 17: 40806, 18: 51471, 19: 55737, 20: 51471, 21: 40806, 22: 27297, 23: 15381}
+    omega-free   : {11: 108, 12: 648, 13: 1683, 14: 2475, 15: 2259, 16: 1314, 17: 477, 18: 99, 19: 9}
+    lowest sector by n_act: {0: 108}
+(3) two loops (3, 2, 0) [5 legs (3,2,0)]: max rows 20 = 10 + 2j, m_min = 10  (enumerated to m <= 12)
+    patterns by m: {10: 2385, 11: 18174, 12: 93988}
+    omega-free   : {10: 2385, 11: 18174, 12: 62992}
+    lowest sector by n_act: {0: 2385}
+(3) two loops (2, 2, 1) [5 legs (2,2,1)]: max rows 20 = 10 + 2j, m_min = 10  (enumerated to m <= 12)
+    patterns by m: {10: 7605, 11: 57231, 12: 293490}
+    omega-free   : {10: 7605, 11: 57231, 12: 193806}
+    lowest sector by n_act: {0: 7605}
+(3) two loops (3, 1, 1) [5 legs (3,1,1)]: max rows 20 = 10 + 2j, m_min = 10  (enumerated to m <= 12)
+    patterns by m: {10: 2896, 11: 21930, 12: 113033}
+    omega-free   : {10: 2896, 11: 21930, 12: 75257}
+    lowest sector by n_act: {0: 2896}
+(3) two loops (2, 2, 2) [6 legs (2,2,2)]: max rows 22 = 10 + 2j, m_min = 9  (enumerated to m <= 10)
+    patterns by m: {9: 83925, 10: 759519}
+    omega-free   : {9: 83925, 10: 759519}
+    lowest sector by n_act: {0: 83925}
+(3) two loops (3, 3, 0) [6 legs (3,3,0)]: max rows 22 = 10 + 2j, m_min = 9  (enumerated to m <= 10)
+    patterns by m: {9: 45199, 10: 415653}
+    omega-free   : {9: 45199, 10: 415653}
+    lowest sector by n_act: {0: 45199}
+    relabelling check: (2,0,2) planar with chain 2 shared -> {11: 81, 12: 486, 13: 1917} | equals (2,2,0): True
+    minimal sector m = 11 of (2, 2, 0): operator multisets (lines | outer loop-side R | inner R | external R):
+        81 x (('b0', 'b0', 'b0', 'b0', 'b1a', 'b1a', 'b1a'), ('R1', 'R1', 'R1', 'R1'), ('R1', 'R1', 'R1', 'R1'), ('R0', 'R0', 'R0', 'R0'))
+    minimal sector m = 11 of (2, 1, 1): operator multisets (lines | outer loop-side R | inner R | external R):
+        108 x (('b0', 'b0', 'b0', 'b0', 'b1a', 'b1a', 'b1a'), ('R1', 'R1', 'R1', 'R1'), ('R1', 'R1', 'R1', 'R1'), ('R0', 'R0', 'R0', 'R0'))

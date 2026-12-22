@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-17T17:21:54.482045+00:00",
+  "outcomes": {
+    "A1": "precise obstruction; reduced-feasibility inference refuted by filtered BV countermodel; actual CJS chi_9 unevaluated",
+    "A2": "mu=-2 in the specified common physical convention"
+  },
+  "deliverables": {
+    "GATE-A2.md": "ee1ebde2261f085e1fc9115dcdabd122fc6ca09f13e2c3a12ff93c59c68df615",
+    "A2-clifford-lab.py": "298369dc2f6f48a52cf299d0b3fc49b68a2a2e3d25faacf8fc88974d16c325ff",
+    "REPLAY-GATE-A2.py": "2a22478fba6e1f67d47afbdbccbc658680e4f0e56f9e416529ff3de43f7c84fb",
+    "A2-EXACT-RECEIPT.json": "7bedbf04e68fb5b6735f25dec78b964b9d513980f5ffb38d31166a575a17f845",
+    "handoffs\\A2-00-start.md": "1b54ec9bd9e1949da4f99aef8b4f396dacfabe5d109d26da7d36b1a3c623f8ce",
+    "handoffs\\A2-arity-and-final.md": "0406c1bd5bf29378caf6a4e8ab5352b00b3337df74b56577dc1e6b7e80807722",
+    "handoffs\\A2-normalization.md": "63136e614e0674585194fff3140d9b284e3a63b61e42ab59712cda7188e95670"
+  },
+  "read_only_inputs": {
+    "I8/2-evidence\\order-three-code\\certificates.zip": "a66f69e48ab9fe05546e7998cf32c22e3d3c9725e9c08e6c3a89f4802d6c6edf",
+    "I8/1-papers\\src\\order-three\\component.tex": "33c58ce20b6509769dbba2892ffc63c6aee5f5238cd16c998cb88500509df3c3",
+    "I8/1-papers\\src\\order-two\\appendices\\first-order.tex": "ef1f56d9eb10d93a0a87ff0d457de473ca72c1a47e1e4676b5837d1806365e38",
+    "I8/1-papers\\src\\order-two\\appendices\\classical.tex": "9d935a3e42a35c15d8f2cec83d1eda5c12e6bd2004416d9d3a1cce343bb87810",
+    "I8/2-evidence\\provenance\\collab\\certificates\\order3-diagnostics\\D3.md": "d691c652d7987dac54d3b7dfa2853743dba3b9f4be4ad7b7ba00022de16f5cc4",
+    "I8/2-evidence\\provenance\\collab\\certificates\\order3-diagnostics\\ordinary-transfer\\D9.md": "4a2a4332b3c1fc679f8e876a00071fc7ea400ee5f4f0a3c7bbc6bc8f0fc1c1bf",
+    "I8/2-evidence\\provenance\\collab\\order3-paper\\O4-positive-control.md": "1eba708eab5b50232aa6c7b1031c6541bbbd8ee3354cc86e7e2e4c8849c7f687",
+    "<workspace>/two-loop\\BRIEF-GATE-A2.md": "90966bf00e87e4113c693ff6841d7f17f91d5945304fc516800410426187e3f5"
+  },
+  "scratch": "none created",
+  "helper_agents": false,
+  "loop_integrals": false
+}

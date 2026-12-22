@@ -1,0 +1,24 @@
+{
+ "charts": [
+  1,
+  2,
+  -2
+ ],
+ "minimal_and_higher_h0_h1": [
+  [
+   "0",
+   "580608"
+  ],
+  [
+   "-159744",
+   "755712"
+  ]
+ ],
+ "reference_GX_and_other_six_zero_on_extreme": true,
+ "inputs": {
+  "A0011_B1_low_spinor.py": "55cd2414b115c33e875cd3d442da62219b491bc7b17005dce5bbe271a11219e4",
+  "A0011_low_mhv.py": "ddf78390a4da5e42dc07d5969561b6777c91f0f80177a2c52a1b945fd4223615",
+  "B6-3321-r1-c0.npy": "560828006cb8a9059f3b77a42d52f04c3a99e2c11aa3ef81a7fb792ab8ee8209",
+  "A0011-low-mhv.json": "fbfcaf660d4b55e1b255e75453b3f791ceac40be93b1fdf819b1c32df34d4015"
+ }
+}

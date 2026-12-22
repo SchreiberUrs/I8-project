@@ -1,0 +1,3 @@
+# Addendum 02 to the pre-registered reading of S3 (controller, 22 Nov 2026, 23:10Z; S3 at 13%, no production result read)
+
+The sign question of Addendum 01, item 1, is resolved in favour of **c = −72**: agents A and B determined sign(K₅·U) = −1 independently on B's package tensors under commit-before-read (`sign-check/COMPARISON.md`), agreeing with π0. The auditor's +72 route rested on the dictionary entry "archived cubic = −J", which agent A shows to be wrong (same-wave ratio +1). Items 2 and 3 of Addendum 01 stand (72 uses the external CPY α; reading as a conditional prediction, not evidence). Remaining conditions as listed in `sign-check/COMPARISON.md`.

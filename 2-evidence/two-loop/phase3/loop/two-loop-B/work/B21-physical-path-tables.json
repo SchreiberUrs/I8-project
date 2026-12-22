@@ -1,0 +1,16 @@
+{
+  "decoded_table_hashes": {
+    "-1": "35dddcb1ebd9c1b003bc6df628452e753e80f19aec36602cd6a0636e4af78cbe",
+    "0": "9f8557553b9bba71944f97211e7a06ffdd504459abc1331eb5ac6c7a955c000b",
+    "1": "f3fb95bc9c37a6f7776dc19a25e16b1fec995e54c94d0b44297618abd8ee0257",
+    "2": "1c3c8ac515a4a6b4b09bf7aad547d050746e6b16c75ccac56cf640ff9784ea4f",
+    "4": "878bd16711ae8a2eada920e70dceaa91e8a5d1164af81136cd2b8169467ef46d",
+    "8": "fdf20d313ab568c5d3247aac6c92f94860d4d0bf487ff0046516c3748859a80d",
+    "16": "c32969f9e89a408c11c3d77301bb92fc7b7530b540e3b98d448926af98b33f28",
+    "32": "265f6aeae25647c3fb0156f3602c71895d44e47d91e065147cccf6a6b613c6e8",
+    "64": "0c44444be73c69aa9a7bc7917b472b99410eef43303af0323ae986dac1e592ab",
+    "128": "5d17f027a328931223b5fd67525c973f52a10df62a7d5b408fd53b9cea592d9e",
+    "256": "fa18ea80320cf1be61054fac107433c18fbc4fdb6f6985b67badb2fb318e2a27"
+  },
+  "definition": "Unmodified A22 path recursion and cubic endpoint tests with the validated two-weight rule. The additional null-transfer runs restrict the external subsets allowed at each individual quantum vertex."
+}

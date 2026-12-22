@@ -1,0 +1,52 @@
+{
+  "results": {
+    "FP": {
+      "subset": [
+        0,
+        2
+      ],
+      "component": 13,
+      "sample_count": 10,
+      "extra_holdouts": 2,
+      "numerator_degree": 3,
+      "proved_degree_cap": 7,
+      "checked_radial_coefficients": 21,
+      "top_taylor_sha256": "4e9cebda48442f362f71d1ad664fcbe6da2d3cb2324a4652271214cf0e70ef79"
+    },
+    "RS": {
+      "subset": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "component": 207,
+      "sample_count": 26,
+      "extra_holdouts": 2,
+      "numerator_degree": 15,
+      "proved_degree_cap": 23,
+      "checked_radial_coefficients": 21,
+      "top_taylor_sha256": "4ba355a49baa0bcf125233184a2329fefd07fd91f9368e15b9e6cedc490005b0"
+    },
+    "boson": {
+      "subset": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "component": 49,
+      "sample_count": 26,
+      "extra_holdouts": 2,
+      "numerator_degree": 15,
+      "proved_degree_cap": 23,
+      "checked_radial_coefficients": 21,
+      "top_taylor_sha256": "2d0f11db2c69aad49aa922a7674c1f3af474e6c0d0ed3fe016908a6575e6a489"
+    }
+  },
+  "inputs": {
+    "B10_ray_recheck.py": "4c4aabdb877e9ba24c33ce6c1664709ed7a5ccad88fe08d95c21737bd105a3c4",
+    "B10-ray-parametrix.json": "a6fc4c8096bedc62dd8177247c31f0c529188bcea35741beda4942621a5036cd",
+    "B10_neutral_fixture.py": "c20b6a30b6e3acaa87fa4505a0551eb3c8f17a2afa364b6aa25891edb2c85e49"
+  }
+}

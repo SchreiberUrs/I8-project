@@ -1,0 +1,2 @@
+S5 Molien counts (Mandelstam degree) 0..11: ['1', '0', '1', '1', '2', '2', '5', '4', '8', '9', '13', '15']
+degree 6 minus det(G4)*degree-2 : 4

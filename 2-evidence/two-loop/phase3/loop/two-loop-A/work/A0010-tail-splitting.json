@@ -1,0 +1,96 @@
+{
+  "rational_quintic_seeds": [
+    "Cayley times Gram determinant times sum of squared masses",
+    "paired extremal E and conjugate with middle M/3"
+  ],
+  "independent_quintic_starts": 2,
+  "output_coordinates": [
+    "3330 normalized",
+    "3210 flag 0",
+    "3210 flag 1",
+    "3210 flag 2"
+  ],
+  "lower_columns": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "determinant_mod_65537": 31933,
+  "matrix_mod_65537": [
+    [
+      64025,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      38051,
+      5996,
+      31913
+    ],
+    [
+      0,
+      64751,
+      50356,
+      19794
+    ],
+    [
+      0,
+      786,
+      2058,
+      7360
+    ]
+  ],
+  "columns_of_inverse_mod_65537": [
+    [
+      47549,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      27139,
+      15337,
+      61912
+    ],
+    [
+      0,
+      18355,
+      27376,
+      25059
+    ],
+    [
+      0,
+      27444,
+      36405,
+      3354
+    ]
+  ],
+  "four_individual_3210_coefficient_witnesses_mod_65537": [
+    [
+      "a",
+      3,
+      30274
+    ],
+    [
+      "b",
+      2,
+      8064
+    ],
+    [
+      "c",
+      2,
+      57473
+    ],
+    [
+      "d",
+      3,
+      35195
+    ]
+  ],
+  "normalization": "Given any compatible lift u, subtract h_[1,2,3,4] times M_Q^{-1} R(u). Both seeds then read zero on the four stated coordinates.",
+  "fifth_read": "No simultaneous additional normalization follows from this minor."
+}

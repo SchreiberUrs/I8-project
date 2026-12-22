@@ -1,0 +1,6664 @@
+{
+  "compiled_portfolio": [
+    {
+      "rank": 3,
+      "boost": 2,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1882234973,
+        700933434,
+        8061216
+      ],
+      "per_row": 723691919.9218507,
+      "independent_marginals": 350,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 2,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1882234973,
+        700933434,
+        8061216
+      ],
+      "per_row": 819062112.8287106,
+      "independent_marginals": 350,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 2,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1882234973,
+        700933434,
+        8061216
+      ],
+      "per_row": 2509013352.7902985,
+      "independent_marginals": 350,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 2,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1882234973,
+        700933434,
+        8061216
+      ],
+      "per_row": 7534095088.955036,
+      "independent_marginals": 350,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 2,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1882234973,
+        700933434,
+        8061216
+      ],
+      "per_row": 7534095088.955036,
+      "independent_marginals": 350,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 3,
+      "boost": 4,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 684605014.3767352,
+      "independent_marginals": 178,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 4,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 776802241.5002241,
+      "independent_marginals": 178,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 4,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 2371317206.4486065,
+      "independent_marginals": 178,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 4,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 7153258201.056324,
+      "independent_marginals": 178,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 4,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 7153258201.056324,
+      "independent_marginals": 178,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 3,
+      "boost": 6,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        0,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": null,
+      "orbits": [
+        1652813756,
+        478593791,
+        6201296
+      ],
+      "per_row": 589456193.1963408,
+      "independent_marginals": 56,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 6,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        0,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": null,
+      "orbits": [
+        1652813756,
+        478593791,
+        6201296
+      ],
+      "per_row": 673201936.4271098,
+      "independent_marginals": 56,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 6,
+      "second": 0,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -2,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "second_axis": null,
+      "orbits": [
+        1564817698,
+        581547942,
+        5042811
+      ],
+      "per_row": 2063813295.8713443,
+      "independent_marginals": 56,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 6,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        0,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": null,
+      "orbits": [
+        1652813756,
+        478593791,
+        6201296
+      ],
+      "per_row": 6257369510.852769,
+      "independent_marginals": 56,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 6,
+      "second": 0,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        0,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": null,
+      "orbits": [
+        1652813756,
+        478593791,
+        6201296
+      ],
+      "per_row": 6257369510.852769,
+      "independent_marginals": 56,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 3,
+      "boost": 8,
+      "second": 0,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": null,
+      "orbits": [
+        1363864252,
+        437803019,
+        4003347
+      ],
+      "per_row": 483357265.87284374,
+      "independent_marginals": 10,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 8,
+      "second": 0,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": null,
+      "orbits": [
+        1363864252,
+        437803019,
+        4003347
+      ],
+      "per_row": 552462345.0355663,
+      "independent_marginals": 10,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 8,
+      "second": 0,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": null,
+      "orbits": [
+        1363864252,
+        437803019,
+        4003347
+      ],
+      "per_row": 1722544604.3893895,
+      "independent_marginals": 10,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 8,
+      "second": 0,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": null,
+      "orbits": [
+        1363864252,
+        437803019,
+        4003347
+      ],
+      "per_row": 5258229032.39925,
+      "independent_marginals": 10,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 8,
+      "second": 0,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": null,
+      "orbits": [
+        1363864252,
+        437803019,
+        4003347
+      ],
+      "per_row": 5258229032.39925,
+      "independent_marginals": 10,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 3,
+      "boost": 10,
+      "second": 0,
+      "chart": "metric",
+      "outer": "9,0,0",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        4,
+        4
+      ],
+      "second_axis": null,
+      "orbits": [
+        358176791,
+        146303654,
+        838320
+      ],
+      "per_row": 132266980.83449265,
+      "independent_marginals": 1,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 10,
+      "second": 0,
+      "chart": "metric",
+      "outer": "9,0,0",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        4,
+        4
+      ],
+      "second_axis": null,
+      "orbits": [
+        358176791,
+        146303654,
+        838320
+      ],
+      "per_row": 150415293.95290482,
+      "independent_marginals": 1,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 10,
+      "second": 0,
+      "chart": "metric",
+      "outer": "9,0,0",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        4,
+        4
+      ],
+      "second_axis": null,
+      "orbits": [
+        358176791,
+        146303654,
+        838320
+      ],
+      "per_row": 482039654.18435955,
+      "independent_marginals": 1,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 10,
+      "second": 0,
+      "chart": "metric",
+      "outer": "9,0,0",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        4,
+        4
+      ],
+      "second_axis": null,
+      "orbits": [
+        358176791,
+        146303654,
+        838320
+      ],
+      "per_row": 1457723528.4243934,
+      "independent_marginals": 1,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 10,
+      "second": 0,
+      "chart": "metric",
+      "outer": "9,0,0",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        4,
+        4
+      ],
+      "second_axis": null,
+      "orbits": [
+        358176791,
+        146303654,
+        838320
+      ],
+      "per_row": 1457723528.4243934,
+      "independent_marginals": 1,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 3,
+      "boost": 2,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1882234973,
+        700933434,
+        8061216
+      ],
+      "per_row": 723691919.9218507,
+      "independent_marginals": 2763,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 2,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1882234973,
+        700933434,
+        8061216
+      ],
+      "per_row": 819062112.8287106,
+      "independent_marginals": 2763,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 2,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1882234973,
+        700933434,
+        8061216
+      ],
+      "per_row": 2509013352.7902985,
+      "independent_marginals": 2763,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 2,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1882234973,
+        700933434,
+        8061216
+      ],
+      "per_row": 7534095088.955036,
+      "independent_marginals": 2763,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 2,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1882234973,
+        700933434,
+        8061216
+      ],
+      "per_row": 7534095088.955036,
+      "independent_marginals": 2763,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 3,
+      "boost": 4,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 684605014.3767352,
+      "independent_marginals": 995,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 4,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 776802241.5002241,
+      "independent_marginals": 995,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 4,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 2371317206.4486065,
+      "independent_marginals": 995,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 4,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 7153258201.056324,
+      "independent_marginals": 995,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 4,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 7153258201.056324,
+      "independent_marginals": 995,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 3,
+      "boost": 4,
+      "second": 4,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 684605014.3767352,
+      "independent_marginals": 298,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 4,
+      "second": 4,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 776802241.5002241,
+      "independent_marginals": 298,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 4,
+      "second": 4,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 2371317206.4486065,
+      "independent_marginals": 298,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 4,
+      "second": 4,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 7153258201.056324,
+      "independent_marginals": 298,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 4,
+      "second": 4,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "orbits": [
+        1819613026,
+        627140511,
+        7625331
+      ],
+      "per_row": 7153258201.056324,
+      "independent_marginals": 298,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 3,
+      "boost": 6,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        0,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1652813756,
+        478593791,
+        6201296
+      ],
+      "per_row": 589456193.1963408,
+      "independent_marginals": 151,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 6,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        0,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1652813756,
+        478593791,
+        6201296
+      ],
+      "per_row": 673201936.4271098,
+      "independent_marginals": 151,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 6,
+      "second": 2,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -2,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1564817698,
+        581547942,
+        5042811
+      ],
+      "per_row": 2063813295.8713443,
+      "independent_marginals": 151,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 6,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        0,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1652813756,
+        478593791,
+        6201296
+      ],
+      "per_row": 6257369510.852769,
+      "independent_marginals": 151,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 6,
+      "second": 2,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        0,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1652813756,
+        478593791,
+        6201296
+      ],
+      "per_row": 6257369510.852769,
+      "independent_marginals": 151,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 3,
+      "boost": 6,
+      "second": 4,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1618094070,
+        476582878,
+        6225591
+      ],
+      "per_row": 581073376.8496084,
+      "independent_marginals": 25,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 6,
+      "second": 4,
+      "chart": "metric",
+      "outer": "4,1,4",
+      "weights": [
+        -4,
+        -4,
+        4,
+        4,
+        -2,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        -2,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1618094070,
+        476582878,
+        6225591
+      ],
+      "per_row": 663059922.5311959,
+      "independent_marginals": 25,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 6,
+      "second": 4,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -2,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "second_axis": [
+        -2,
+        0,
+        0,
+        0,
+        0,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1564817698,
+        581547942,
+        5042811
+      ],
+      "per_row": 2063813295.8713443,
+      "independent_marginals": 25,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 6,
+      "second": 4,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -2,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "second_axis": [
+        -2,
+        0,
+        0,
+        0,
+        0,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1564817698,
+        581547942,
+        5042811
+      ],
+      "per_row": 6239695327.895378,
+      "independent_marginals": 25,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 6,
+      "second": 4,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -2,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -1
+      ],
+      "second_axis": [
+        -2,
+        0,
+        0,
+        0,
+        0,
+        -3,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1564817698,
+        581547942,
+        5042811
+      ],
+      "per_row": 6239695327.895378,
+      "independent_marginals": 25,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 3,
+      "boost": 8,
+      "second": 2,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1363864252,
+        437803019,
+        4003347
+      ],
+      "per_row": 483357265.87284374,
+      "independent_marginals": 8,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 4,
+      "boost": 8,
+      "second": 2,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1363864252,
+        437803019,
+        4003347
+      ],
+      "per_row": 552462345.0355663,
+      "independent_marginals": 8,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 5,
+      "boost": 8,
+      "second": 2,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1363864252,
+        437803019,
+        4003347
+      ],
+      "per_row": 1722544604.3893895,
+      "independent_marginals": 8,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 6,
+      "boost": 8,
+      "second": 2,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1363864252,
+        437803019,
+        4003347
+      ],
+      "per_row": 5258229032.39925,
+      "independent_marginals": 8,
+      "source": "summed stationary symbols"
+    },
+    {
+      "rank": 7,
+      "boost": 8,
+      "second": 2,
+      "chart": "metric",
+      "outer": "5,0,4",
+      "weights": [
+        -4,
+        -4,
+        -4,
+        4,
+        4,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "second_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "orbits": [
+        1363864252,
+        437803019,
+        4003347
+      ],
+      "per_row": 5258229032.39925,
+      "independent_marginals": 8,
+      "source": "summed stationary symbols"
+    }
+  ],
+  "marginal_profiles": 1703,
+  "results": {
+    "angular": {
+      "expanded": {
+        "lower": 5471780751008892.0,
+        "upper": 520772939010004.9,
+        "tomography": 1415077883823.0425,
+        "shared": 5735420261647.422,
+        "seconds": 5999704188164367.0,
+        "allocations": [
+          {
+            "rank": 3,
+            "boost": 10,
+            "second": 0,
+            "rows": 22,
+            "per_row": 305960509.7910164,
+            "cell": 6731131215.402361,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "7,2,0",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 8,
+            "second": 0,
+            "rows": 990,
+            "per_row": 593515629.3200815,
+            "cell": 587580473026.8806,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "1,4,4",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 6,
+            "second": 4,
+            "rows": 1612,
+            "per_row": 784280755.6989998,
+            "cell": 1264260578186.7876,
+            "source": "separate tilted insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 6,
+            "second": 0,
+            "rows": 42792,
+            "per_row": 912290986.6491479,
+            "cell": 39038755900690.336,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 4,
+            "second": 4,
+            "rows": 35540,
+            "per_row": 935782096.9922785,
+            "cell": 33257695727105.58,
+            "source": "separate tilted insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 4,
+            "second": 0,
+            "rows": 528469,
+            "per_row": 1085027837.5284557,
+            "cell": 573403576270825.5,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 2,
+            "second": 0,
+            "rows": 1125200,
+            "per_row": 1232129278.4385939,
+            "cell": 1386391864099105.8,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 4,
+            "boost": 2,
+            "second": 0,
+            "rows": 454568,
+            "per_row": 1320463955.1943228,
+            "cell": 600240659184773.0,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 5,
+            "boost": 2,
+            "second": 0,
+            "rows": 287859,
+            "per_row": 3893512967.79998,
+            "cell": 1120782749397934.5,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 6,
+            "boost": 6,
+            "second": 0,
+            "rows": 4164,
+            "per_row": 4992353486.911756,
+            "cell": 20788159919500.55,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "1,4,4",
+            "orbits": null
+          },
+          {
+            "rank": 7,
+            "boost": 6,
+            "second": 0,
+            "rows": 49,
+            "per_row": 5001565428.761944,
+            "cell": 245076706009.33524,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "1,4,4",
+            "orbits": null
+          },
+          {
+            "rank": 6,
+            "boost": 4,
+            "second": 0,
+            "rows": 59608,
+            "per_row": 5743900442.359612,
+            "cell": 342382417568171.75,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "0,9,0",
+            "orbits": null
+          },
+          {
+            "rank": 7,
+            "boost": 4,
+            "second": 0,
+            "rows": 1000,
+            "per_row": 6351673194.542801,
+            "cell": 6351673194542.801,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "0,9,0",
+            "orbits": null
+          },
+          {
+            "rank": 6,
+            "boost": 2,
+            "second": 0,
+            "rows": 201435,
+            "per_row": 6570217231.779548,
+            "cell": 1323471708083513.2,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "0,9,0",
+            "orbits": null
+          },
+          {
+            "rank": 7,
+            "boost": 2,
+            "second": 0,
+            "rows": 3434,
+            "per_row": 6863087587.155125,
+            "cell": 23567842774290.7,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "0,9,0",
+            "orbits": null
+          }
+        ]
+      },
+      "hybrid": {
+        "1,0": {
+          "lower": 4051178772117844.5,
+          "upper": 520772939010004.9,
+          "tomography": 1415077883823.0425,
+          "shared": 5735420261647.422,
+          "seconds": 4579102209273319.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 132266980.83449265,
+              "cell": 2909873578.3588386,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 483357265.87284374,
+              "cell": 478523693214.1153,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "5,0,4",
+              "orbits": [
+                1363864252,
+                437803019,
+                4003347
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 581073376.8496084,
+              "cell": 936690283481.5687,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1618094070,
+                476582878,
+                6225591
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 589456193.1963408,
+              "cell": 25224009419257.816,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 564009,
+              "per_row": 684605014.3767352,
+              "cell": 386123389553608.06,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 723691919.9218507,
+              "cell": 641508018111685.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 776802241.5002241,
+              "cell": 185470856785076.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 819062112.8287106,
+              "cell": 372319426504321.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 2509013352.7902985,
+              "cell": 722121642079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992353486.911756,
+              "cell": 20788159919500.55,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001565428.761944,
+              "cell": 245076706009.33524,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5743900442.359612,
+              "cell": 342382417568171.75,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6351673194.542801,
+              "cell": 6351673194542.801,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6570217231.779548,
+              "cell": 1323471708083513.2,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6863087587.155125,
+              "cell": 23567842774290.7,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1,1000000": {
+          "lower": 4053655776117844.5,
+          "upper": 520772939010004.9,
+          "tomography": 1415077883823.0425,
+          "shared": 5735420261647.422,
+          "seconds": 4581579213273319.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 133266980.83449265,
+              "cell": 2931873578.3588386,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 484357265.87284374,
+              "cell": 479513693214.1153,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "5,0,4",
+              "orbits": [
+                1363864252,
+                437803019,
+                4003347
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 582073376.8496084,
+              "cell": 938302283481.5687,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1618094070,
+                476582878,
+                6225591
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 590456193.1963408,
+              "cell": 25266801419257.816,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 564009,
+              "per_row": 685605014.3767352,
+              "cell": 386687398553608.06,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 724691919.9218507,
+              "cell": 642394456111685.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 777802241.5002241,
+              "cell": 185709618785076.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 820062112.8287106,
+              "cell": 372773994504321.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 2510013352.7902985,
+              "cell": 722409453079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992353486.911756,
+              "cell": 20788159919500.55,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001565428.761944,
+              "cell": 245076706009.33524,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5743900442.359612,
+              "cell": 342382417568171.75,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6351673194.542801,
+              "cell": 6351673194542.801,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6570217231.779548,
+              "cell": 1323471708083513.2,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6863087587.155125,
+              "cell": 23567842774290.7,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1,10000000": {
+          "lower": 4075948812117844.5,
+          "upper": 520772939010004.9,
+          "tomography": 1415077883823.0425,
+          "shared": 5735420261647.422,
+          "seconds": 4603872249273319.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 142266980.83449265,
+              "cell": 3129873578.3588386,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 493357265.87284374,
+              "cell": 488423693214.1153,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "5,0,4",
+              "orbits": [
+                1363864252,
+                437803019,
+                4003347
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 591073376.8496084,
+              "cell": 952810283481.5687,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1618094070,
+                476582878,
+                6225591
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 599456193.1963408,
+              "cell": 25651929419257.816,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 564009,
+              "per_row": 694605014.3767352,
+              "cell": 391763479553608.06,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 733691919.9218507,
+              "cell": 650372398111685.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 786802241.5002241,
+              "cell": 187858476785076.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 829062112.8287106,
+              "cell": 376865106504321.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 2519013352.7902985,
+              "cell": 724999752079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992353486.911756,
+              "cell": 20788159919500.55,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001565428.761944,
+              "cell": 245076706009.33524,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5743900442.359612,
+              "cell": 342382417568171.75,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6351673194.542801,
+              "cell": 6351673194542.801,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6570217231.779548,
+              "cell": 1323471708083513.2,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6863087587.155125,
+              "cell": 23567842774290.7,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1,100000000": {
+          "lower": 4298879172117844.5,
+          "upper": 520772939010004.9,
+          "tomography": 1415077883823.0425,
+          "shared": 5735420261647.422,
+          "seconds": 4826802609273319.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 232266980.83449265,
+              "cell": 5109873578.358838,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 583357265.8728437,
+              "cell": 577523693214.1154,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "5,0,4",
+              "orbits": [
+                1363864252,
+                437803019,
+                4003347
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 681073376.8496084,
+              "cell": 1097890283481.5687,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1618094070,
+                476582878,
+                6225591
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 689456193.1963408,
+              "cell": 29503209419257.816,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 564009,
+              "per_row": 784605014.3767352,
+              "cell": 442524289553608.06,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 823691919.9218507,
+              "cell": 730151818111685.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 876802241.5002241,
+              "cell": 209347056785076.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 919062112.8287106,
+              "cell": 417776226504321.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 2609013352.7902985,
+              "cell": 750902742079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992353486.911756,
+              "cell": 20788159919500.55,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001565428.761944,
+              "cell": 245076706009.33524,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5743900442.359612,
+              "cell": 342382417568171.75,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6351673194.542801,
+              "cell": 6351673194542.801,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6570217231.779548,
+              "cell": 1323471708083513.2,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6863087587.155125,
+              "cell": 23567842774290.7,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1,300000000": {
+          "lower": 4792198053966157.0,
+          "upper": 520772939010004.9,
+          "tomography": 1415077883823.0425,
+          "shared": 5735420261647.422,
+          "seconds": 5320121491121632.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 305960509.7910164,
+              "cell": 6731131215.402361,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "7,2,0",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 784280755.6989998,
+              "cell": 1264260578186.7876,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 889456193.1963408,
+              "cell": 38061609419257.81,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 4,
+              "rows": 35540,
+              "per_row": 935782096.9922785,
+              "cell": 33257695727105.58,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 528469,
+              "per_row": 984605014.3767352,
+              "cell": 520333227342658.9,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 1023691919.9218507,
+              "cell": 907439418111685.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 1076802241.500224,
+              "cell": 257099456785076.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1119062112.8287106,
+              "cell": 508689826504321.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 2809013352.7902985,
+              "cell": 808464942079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992353486.911756,
+              "cell": 20788159919500.55,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001565428.761944,
+              "cell": 245076706009.33524,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5743900442.359612,
+              "cell": 342382417568171.75,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6351673194.542801,
+              "cell": 6351673194542.801,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6570217231.779548,
+              "cell": 1323471708083513.2,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6863087587.155125,
+              "cell": 23567842774290.7,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1,1000000000": {
+          "lower": 5361117071258551.0,
+          "upper": 520772939010004.9,
+          "tomography": 1415077883823.0425,
+          "shared": 5735420261647.422,
+          "seconds": 5889040508414026.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 305960509.7910164,
+              "cell": 6731131215.402361,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "7,2,0",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 784280755.6989998,
+              "cell": 1264260578186.7876,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 912290986.6491479,
+              "cell": 39038755900690.336,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 4,
+              "rows": 35540,
+              "per_row": 935782096.9922785,
+              "cell": 33257695727105.58,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 528469,
+              "per_row": 1085027837.5284557,
+              "cell": 573403576270825.5,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 1125200,
+              "per_row": 1232129278.4385939,
+              "cell": 1386391864099105.8,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1320463955.1943228,
+              "cell": 600240659184773.0,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 3509013352.7902985,
+              "cell": 1009932642079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992353486.911756,
+              "cell": 20788159919500.55,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001565428.761944,
+              "cell": 245076706009.33524,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5743900442.359612,
+              "cell": 342382417568171.75,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6351673194.542801,
+              "cell": 6351673194542.801,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6570217231.779548,
+              "cell": 1323471708083513.2,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6863087587.155125,
+              "cell": 23567842774290.7,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1.25,10000000": {
+          "lower": 4659474704550392.0,
+          "upper": 520772939010004.9,
+          "tomography": 1415077883823.0425,
+          "shared": 5735420261647.422,
+          "seconds": 5187398141705867.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 175333726.04311582,
+              "cell": 3857341972.9485483,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 736341721.0620105,
+              "cell": 1186982854351.961,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1618094070,
+                476582878,
+                6225591
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 746820241.4954259,
+              "cell": 31957931774072.266,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 564009,
+              "per_row": 865756267.970919,
+              "cell": 488294326942010.06,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 914614899.9023134,
+              "cell": 810749402639606.9,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 981002801.8752801,
+              "cell": 234226190981345.62,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1033827641.0358882,
+              "cell": 469944963130401.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 3146266690.987873,
+              "cell": 905530162599910.8,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992353486.911756,
+              "cell": 20788159919500.55,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001565428.761944,
+              "cell": 245076706009.33524,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5743900442.359612,
+              "cell": 342382417568171.75,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6351673194.542801,
+              "cell": 6351673194542.801,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6570217231.779548,
+              "cell": 1323471708083513.2,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6863087587.155125,
+              "cell": 23567842774290.7,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1.5,10000000": {
+          "lower": 5236455222116233.0,
+          "upper": 520772939010004.9,
+          "tomography": 1415077883823.0425,
+          "shared": 5735420261647.422,
+          "seconds": 5764378659271708.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 208400471.25173897,
+              "cell": 4584810367.538258,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 784280755.6989998,
+              "cell": 1264260578186.7876,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 894184289.7945112,
+              "cell": 38263934128886.73,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 4,
+              "rows": 35540,
+              "per_row": 935782096.9922785,
+              "cell": 33257695727105.58,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 528469,
+              "per_row": 1036907521.5651028,
+              "cell": 547973481013988.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 1095537879.882776,
+              "cell": 971126407167528.2,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 1163914607.546741,
+              "cell": 277898579527074.97,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1238593169.2430658,
+              "cell": 563024819756482.0,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 3773520029.1854477,
+              "cell": 1086060573119892.9,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992353486.911756,
+              "cell": 20788159919500.55,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001565428.761944,
+              "cell": 245076706009.33524,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5743900442.359612,
+              "cell": 342382417568171.75,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6351673194.542801,
+              "cell": 6351673194542.801,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6570217231.779548,
+              "cell": 1323471708083513.2,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6863087587.155125,
+              "cell": 23567842774290.7,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "2,10000000": {
+          "lower": 5471780059624834.0,
+          "upper": 520772939010004.9,
+          "tomography": 1415077883823.0425,
+          "shared": 5735420261647.422,
+          "seconds": 5999703496780309.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 274533961.6689853,
+              "cell": 6039747156.717677,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 784280755.6989998,
+              "cell": 1264260578186.7876,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 912290986.6491479,
+              "cell": 39038755900690.336,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 4,
+              "rows": 35540,
+              "per_row": 935782096.9922785,
+              "cell": 33257695727105.58,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 528469,
+              "per_row": 1085027837.5284557,
+              "cell": 573403576270825.5,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 1125200,
+              "per_row": 1232129278.4385939,
+              "cell": 1386391864099105.8,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1320463955.1943228,
+              "cell": 600240659184773.0,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287859,
+              "per_row": 3893512967.79998,
+              "cell": 1120782749397934.5,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992353486.911756,
+              "cell": 20788159919500.55,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001565428.761944,
+              "cell": 245076706009.33524,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5743900442.359612,
+              "cell": 342382417568171.75,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6351673194.542801,
+              "cell": 6351673194542.801,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6570217231.779548,
+              "cell": 1323471708083513.2,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6863087587.155125,
+              "cell": 23567842774290.7,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "3,10000000": {
+          "lower": 5471780751008892.0,
+          "upper": 520772939010004.9,
+          "tomography": 1415077883823.0425,
+          "shared": 5735420261647.422,
+          "seconds": 5999704188164367.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 305960509.7910164,
+              "cell": 6731131215.402361,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "7,2,0",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 784280755.6989998,
+              "cell": 1264260578186.7876,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 912290986.6491479,
+              "cell": 39038755900690.336,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 4,
+              "rows": 35540,
+              "per_row": 935782096.9922785,
+              "cell": 33257695727105.58,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 528469,
+              "per_row": 1085027837.5284557,
+              "cell": 573403576270825.5,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 1125200,
+              "per_row": 1232129278.4385939,
+              "cell": 1386391864099105.8,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1320463955.1943228,
+              "cell": 600240659184773.0,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287859,
+              "per_row": 3893512967.79998,
+              "cell": 1120782749397934.5,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992353486.911756,
+              "cell": 20788159919500.55,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001565428.761944,
+              "cell": 245076706009.33524,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5743900442.359612,
+              "cell": 342382417568171.75,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6351673194.542801,
+              "cell": 6351673194542.801,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6570217231.779548,
+              "cell": 1323471708083513.2,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6863087587.155125,
+              "cell": 23567842774290.7,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        }
+      }
+    },
+    "direct": {
+      "expanded": {
+        "lower": 5485749462245781.0,
+        "upper": 520844129354831.4,
+        "tomography": 0,
+        "shared": 5735420261647.422,
+        "seconds": 6012329011862259.0,
+        "allocations": [
+          {
+            "rank": 3,
+            "boost": 10,
+            "second": 0,
+            "rows": 22,
+            "per_row": 305960509.7910164,
+            "cell": 6731131215.402361,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "7,2,0",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 8,
+            "second": 0,
+            "rows": 990,
+            "per_row": 593515629.3200815,
+            "cell": 587580473026.8806,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "1,4,4",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 6,
+            "second": 4,
+            "rows": 1612,
+            "per_row": 784280755.6989998,
+            "cell": 1264260578186.7876,
+            "source": "separate tilted insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 6,
+            "second": 0,
+            "rows": 42792,
+            "per_row": 912301714.8136332,
+            "cell": 39039214980304.99,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 4,
+            "second": 4,
+            "rows": 35540,
+            "per_row": 935782096.9922785,
+            "cell": 33257695727105.58,
+            "source": "separate tilted insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 4,
+            "second": 0,
+            "rows": 528469,
+            "per_row": 1085160323.5836546,
+            "cell": 573473591043930.4,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 3,
+            "boost": 2,
+            "second": 0,
+            "rows": 1125200,
+            "per_row": 1236604908.4394686,
+            "cell": 1391427842976090.0,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 4,
+            "boost": 2,
+            "second": 0,
+            "rows": 454568,
+            "per_row": 1324939585.1951976,
+            "cell": 602275137363010.6,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 5,
+            "boost": 2,
+            "second": 0,
+            "rows": 287859,
+            "per_row": 3900368253.114092,
+            "cell": 1122756104973169.4,
+            "source": "separate stationary insertions",
+            "chart": "mixed",
+            "outer": "3,2,4",
+            "orbits": null
+          },
+          {
+            "rank": 6,
+            "boost": 6,
+            "second": 0,
+            "rows": 4164,
+            "per_row": 4992356184.886623,
+            "cell": 20788171153867.9,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "1,4,4",
+            "orbits": null
+          },
+          {
+            "rank": 7,
+            "boost": 6,
+            "second": 0,
+            "rows": 49,
+            "per_row": 5001608667.7359,
+            "cell": 245078824719.05908,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "1,4,4",
+            "orbits": null
+          },
+          {
+            "rank": 6,
+            "boost": 4,
+            "second": 0,
+            "rows": 59608,
+            "per_row": 5751498759.305748,
+            "cell": 342835338044697.0,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "0,9,0",
+            "orbits": null
+          },
+          {
+            "rank": 7,
+            "boost": 4,
+            "second": 0,
+            "rows": 1000,
+            "per_row": 6365300472.787896,
+            "cell": 6365300472787.896,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "0,9,0",
+            "orbits": null
+          },
+          {
+            "rank": 6,
+            "boost": 2,
+            "second": 0,
+            "rows": 201435,
+            "per_row": 6591514340.496104,
+            "cell": 1327761691177832.8,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "0,9,0",
+            "orbits": null
+          },
+          {
+            "rank": 7,
+            "boost": 2,
+            "second": 0,
+            "rows": 3434,
+            "per_row": 6891590951.029591,
+            "cell": 23665723325835.613,
+            "source": "separate stationary insertions",
+            "chart": "form",
+            "outer": "0,9,0",
+            "orbits": null
+          }
+        ]
+      },
+      "hybrid": {
+        "1,0": {
+          "lower": 4056033196871556.5,
+          "upper": 520844129354831.4,
+          "tomography": 0,
+          "shared": 5735420261647.422,
+          "seconds": 4582612746488035.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 132266980.83449265,
+              "cell": 2909873578.3588386,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 483357265.87284374,
+              "cell": 478523693214.1153,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "5,0,4",
+              "orbits": [
+                1363864252,
+                437803019,
+                4003347
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 581073376.8496084,
+              "cell": 936690283481.5687,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1618094070,
+                476582878,
+                6225591
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 589456193.1963408,
+              "cell": 25224009419257.816,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 564009,
+              "per_row": 684605014.3767352,
+              "cell": 386123389553608.06,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 723691919.9218507,
+              "cell": 641508018111685.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 776802241.5002241,
+              "cell": 185470856785076.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 819062112.8287106,
+              "cell": 372319426504321.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 2509013352.7902985,
+              "cell": 722121642079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992356184.886623,
+              "cell": 20788171153867.9,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001608667.7359,
+              "cell": 245078824719.05908,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5751498759.305748,
+              "cell": 342835338044697.0,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6365300472.787896,
+              "cell": 6365300472787.896,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6591514340.496104,
+              "cell": 1327761691177832.8,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6891590951.029591,
+              "cell": 23665723325835.613,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1,1000000": {
+          "lower": 4058510200871556.5,
+          "upper": 520844129354831.4,
+          "tomography": 0,
+          "shared": 5735420261647.422,
+          "seconds": 4585089750488035.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 133266980.83449265,
+              "cell": 2931873578.3588386,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 484357265.87284374,
+              "cell": 479513693214.1153,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "5,0,4",
+              "orbits": [
+                1363864252,
+                437803019,
+                4003347
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 582073376.8496084,
+              "cell": 938302283481.5687,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1618094070,
+                476582878,
+                6225591
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 590456193.1963408,
+              "cell": 25266801419257.816,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 564009,
+              "per_row": 685605014.3767352,
+              "cell": 386687398553608.06,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 724691919.9218507,
+              "cell": 642394456111685.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 777802241.5002241,
+              "cell": 185709618785076.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 820062112.8287106,
+              "cell": 372773994504321.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 2510013352.7902985,
+              "cell": 722409453079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992356184.886623,
+              "cell": 20788171153867.9,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001608667.7359,
+              "cell": 245078824719.05908,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5751498759.305748,
+              "cell": 342835338044697.0,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6365300472.787896,
+              "cell": 6365300472787.896,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6591514340.496104,
+              "cell": 1327761691177832.8,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6891590951.029591,
+              "cell": 23665723325835.613,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1,10000000": {
+          "lower": 4080803236871556.5,
+          "upper": 520844129354831.4,
+          "tomography": 0,
+          "shared": 5735420261647.422,
+          "seconds": 4607382786488035.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 142266980.83449265,
+              "cell": 3129873578.3588386,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 493357265.87284374,
+              "cell": 488423693214.1153,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "5,0,4",
+              "orbits": [
+                1363864252,
+                437803019,
+                4003347
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 591073376.8496084,
+              "cell": 952810283481.5687,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1618094070,
+                476582878,
+                6225591
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 599456193.1963408,
+              "cell": 25651929419257.816,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 564009,
+              "per_row": 694605014.3767352,
+              "cell": 391763479553608.06,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 733691919.9218507,
+              "cell": 650372398111685.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 786802241.5002241,
+              "cell": 187858476785076.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 829062112.8287106,
+              "cell": 376865106504321.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 2519013352.7902985,
+              "cell": 724999752079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992356184.886623,
+              "cell": 20788171153867.9,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001608667.7359,
+              "cell": 245078824719.05908,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5751498759.305748,
+              "cell": 342835338044697.0,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6365300472.787896,
+              "cell": 6365300472787.896,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6591514340.496104,
+              "cell": 1327761691177832.8,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6891590951.029591,
+              "cell": 23665723325835.613,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1,100000000": {
+          "lower": 4303733596871556.5,
+          "upper": 520844129354831.4,
+          "tomography": 0,
+          "shared": 5735420261647.422,
+          "seconds": 4830313146488035.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 232266980.83449265,
+              "cell": 5109873578.358838,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 583357265.8728437,
+              "cell": 577523693214.1154,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "5,0,4",
+              "orbits": [
+                1363864252,
+                437803019,
+                4003347
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 681073376.8496084,
+              "cell": 1097890283481.5687,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1618094070,
+                476582878,
+                6225591
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 689456193.1963408,
+              "cell": 29503209419257.816,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 564009,
+              "per_row": 784605014.3767352,
+              "cell": 442524289553608.06,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 823691919.9218507,
+              "cell": 730151818111685.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 876802241.5002241,
+              "cell": 209347056785076.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 919062112.8287106,
+              "cell": 417776226504321.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 2609013352.7902985,
+              "cell": 750902742079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992356184.886623,
+              "cell": 20788171153867.9,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001608667.7359,
+              "cell": 245078824719.05908,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5751498759.305748,
+              "cell": 342835338044697.0,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6365300472.787896,
+              "cell": 6365300472787.896,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6591514340.496104,
+              "cell": 1327761691177832.8,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6891590951.029591,
+              "cell": 23665723325835.613,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1,300000000": {
+          "lower": 4797052478719869.0,
+          "upper": 520844129354831.4,
+          "tomography": 0,
+          "shared": 5735420261647.422,
+          "seconds": 5323632028336347.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 305960509.7910164,
+              "cell": 6731131215.402361,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "7,2,0",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 784280755.6989998,
+              "cell": 1264260578186.7876,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 889456193.1963408,
+              "cell": 38061609419257.81,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 4,
+              "rows": 35540,
+              "per_row": 935782096.9922785,
+              "cell": 33257695727105.58,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 528469,
+              "per_row": 984605014.3767352,
+              "cell": 520333227342658.9,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 1023691919.9218507,
+              "cell": 907439418111685.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 1076802241.500224,
+              "cell": 257099456785076.5,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1119062112.8287106,
+              "cell": 508689826504321.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 2809013352.7902985,
+              "cell": 808464942079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992356184.886623,
+              "cell": 20788171153867.9,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001608667.7359,
+              "cell": 245078824719.05908,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5751498759.305748,
+              "cell": 342835338044697.0,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6365300472.787896,
+              "cell": 6365300472787.896,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6591514340.496104,
+              "cell": 1327761691177832.8,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6891590951.029591,
+              "cell": 23665723325835.613,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1,1000000000": {
+          "lower": 5373112426920204.0,
+          "upper": 520844129354831.4,
+          "tomography": 0,
+          "shared": 5735420261647.422,
+          "seconds": 5899691976536682.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 305960509.7910164,
+              "cell": 6731131215.402361,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "7,2,0",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 784280755.6989998,
+              "cell": 1264260578186.7876,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 912301714.8136332,
+              "cell": 39039214980304.99,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 4,
+              "rows": 35540,
+              "per_row": 935782096.9922785,
+              "cell": 33257695727105.58,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 528469,
+              "per_row": 1085160323.5836546,
+              "cell": 573473591043930.4,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 1125200,
+              "per_row": 1236604908.4394686,
+              "cell": 1391427842976090.0,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1324939585.1951976,
+              "cell": 602275137363010.6,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 3509013352.7902985,
+              "cell": 1009932642079928.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992356184.886623,
+              "cell": 20788171153867.9,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001608667.7359,
+              "cell": 245078824719.05908,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5751498759.305748,
+              "cell": 342835338044697.0,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6365300472.787896,
+              "cell": 6365300472787.896,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6591514340.496104,
+              "cell": 1327761691177832.8,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6891590951.029591,
+              "cell": 23665723325835.613,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1.25,10000000": {
+          "lower": 4664329129304104.0,
+          "upper": 520844129354831.4,
+          "tomography": 0,
+          "shared": 5735420261647.422,
+          "seconds": 5190908678920582.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 175333726.04311582,
+              "cell": 3857341972.9485483,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 736341721.0620105,
+              "cell": 1186982854351.961,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1618094070,
+                476582878,
+                6225591
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 746820241.4954259,
+              "cell": 31957931774072.266,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 564009,
+              "per_row": 865756267.970919,
+              "cell": 488294326942010.06,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 914614899.9023134,
+              "cell": 810749402639606.9,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 981002801.8752801,
+              "cell": 234226190981345.62,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1033827641.0358882,
+              "cell": 469944963130401.6,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 3146266690.987873,
+              "cell": 905530162599910.8,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992356184.886623,
+              "cell": 20788171153867.9,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001608667.7359,
+              "cell": 245078824719.05908,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5751498759.305748,
+              "cell": 342835338044697.0,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6365300472.787896,
+              "cell": 6365300472787.896,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6591514340.496104,
+              "cell": 1327761691177832.8,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6891590951.029591,
+              "cell": 23665723325835.613,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "1.5,10000000": {
+          "lower": 5241334149212812.0,
+          "upper": 520844129354831.4,
+          "tomography": 0,
+          "shared": 5735420261647.422,
+          "seconds": 5767913698829290.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 208400471.25173897,
+              "cell": 4584810367.538258,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 784280755.6989998,
+              "cell": 1264260578186.7876,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 894184289.7945112,
+              "cell": 38263934128886.73,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1652813756,
+                478593791,
+                6201296
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 4,
+              "rows": 35540,
+              "per_row": 935782096.9922785,
+              "cell": 33257695727105.58,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 528469,
+              "per_row": 1036907521.5651028,
+              "cell": 547973481013988.3,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1819613026,
+                627140511,
+                7625331
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 886438,
+              "per_row": 1095537879.882776,
+              "cell": 971126407167528.2,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 4,
+              "boost": 4,
+              "second": 0,
+              "rows": 238762,
+              "per_row": 1164017230.0028565,
+              "cell": 277923081869942.03,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1238593169.2430658,
+              "cell": 563024819756482.0,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287811,
+              "per_row": 3773520029.1854477,
+              "cell": 1086060573119892.9,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "4,1,4",
+              "orbits": [
+                1882234973,
+                700933434,
+                8061216
+              ]
+            },
+            {
+              "rank": 6,
+              "boost": 8,
+              "second": 0,
+              "rows": 48,
+              "per_row": 3883907659.676639,
+              "cell": 186427567664.47867,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992356184.886623,
+              "cell": 20788171153867.9,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001608667.7359,
+              "cell": 245078824719.05908,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5751498759.305748,
+              "cell": 342835338044697.0,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6365300472.787896,
+              "cell": 6365300472787.896,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6591514340.496104,
+              "cell": 1327761691177832.8,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6891590951.029591,
+              "cell": 23665723325835.613,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "2,10000000": {
+          "lower": 5485748770861722.0,
+          "upper": 520844129354831.4,
+          "tomography": 0,
+          "shared": 5735420261647.422,
+          "seconds": 6012328320478200.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 274533961.6689853,
+              "cell": 6039747156.717677,
+              "source": "summed stationary symbols",
+              "chart": "metric",
+              "outer": "9,0,0",
+              "orbits": [
+                358176791,
+                146303654,
+                838320
+              ]
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 784280755.6989998,
+              "cell": 1264260578186.7876,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 912301714.8136332,
+              "cell": 39039214980304.99,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 4,
+              "rows": 35540,
+              "per_row": 935782096.9922785,
+              "cell": 33257695727105.58,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 528469,
+              "per_row": 1085160323.5836546,
+              "cell": 573473591043930.4,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 1125200,
+              "per_row": 1236604908.4394686,
+              "cell": 1391427842976090.0,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1324939585.1951976,
+              "cell": 602275137363010.6,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287859,
+              "per_row": 3900368253.114092,
+              "cell": 1122756104973169.4,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992356184.886623,
+              "cell": 20788171153867.9,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001608667.7359,
+              "cell": 245078824719.05908,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5751498759.305748,
+              "cell": 342835338044697.0,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6365300472.787896,
+              "cell": 6365300472787.896,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6591514340.496104,
+              "cell": 1327761691177832.8,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6891590951.029591,
+              "cell": 23665723325835.613,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        },
+        "3,10000000": {
+          "lower": 5485749462245781.0,
+          "upper": 520844129354831.4,
+          "tomography": 0,
+          "shared": 5735420261647.422,
+          "seconds": 6012329011862259.0,
+          "allocations": [
+            {
+              "rank": 3,
+              "boost": 10,
+              "second": 0,
+              "rows": 22,
+              "per_row": 305960509.7910164,
+              "cell": 6731131215.402361,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "7,2,0",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 8,
+              "second": 0,
+              "rows": 990,
+              "per_row": 593515629.3200815,
+              "cell": 587580473026.8806,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 4,
+              "rows": 1612,
+              "per_row": 784280755.6989998,
+              "cell": 1264260578186.7876,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 6,
+              "second": 0,
+              "rows": 42792,
+              "per_row": 912301714.8136332,
+              "cell": 39039214980304.99,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 4,
+              "rows": 35540,
+              "per_row": 935782096.9922785,
+              "cell": 33257695727105.58,
+              "source": "separate tilted insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 4,
+              "second": 0,
+              "rows": 528469,
+              "per_row": 1085160323.5836546,
+              "cell": 573473591043930.4,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 3,
+              "boost": 2,
+              "second": 0,
+              "rows": 1125200,
+              "per_row": 1236604908.4394686,
+              "cell": 1391427842976090.0,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 4,
+              "boost": 2,
+              "second": 0,
+              "rows": 454568,
+              "per_row": 1324939585.1951976,
+              "cell": 602275137363010.6,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 5,
+              "boost": 2,
+              "second": 0,
+              "rows": 287859,
+              "per_row": 3900368253.114092,
+              "cell": 1122756104973169.4,
+              "source": "separate stationary insertions",
+              "chart": "mixed",
+              "outer": "3,2,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 6,
+              "second": 0,
+              "rows": 4164,
+              "per_row": 4992356184.886623,
+              "cell": 20788171153867.9,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 6,
+              "second": 0,
+              "rows": 49,
+              "per_row": 5001608667.7359,
+              "cell": 245078824719.05908,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "1,4,4",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 4,
+              "second": 0,
+              "rows": 59608,
+              "per_row": 5751498759.305748,
+              "cell": 342835338044697.0,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 4,
+              "second": 0,
+              "rows": 1000,
+              "per_row": 6365300472.787896,
+              "cell": 6365300472787.896,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 6,
+              "boost": 2,
+              "second": 0,
+              "rows": 201435,
+              "per_row": 6591514340.496104,
+              "cell": 1327761691177832.8,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            },
+            {
+              "rank": 7,
+              "boost": 2,
+              "second": 0,
+              "rows": 3434,
+              "per_row": 6891590951.029591,
+              "cell": 23665723325835.613,
+              "source": "separate stationary insertions",
+              "chart": "form",
+              "outer": "0,9,0",
+              "orbits": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "interpretation": "Compiled tariffs multiply measured separated-symbol rates by the stated inflation and add the indicated seconds per whole row. Exact word counts. Dense symbol assembly and an entire matched row are unmeasured. Separate-symbol schedule retained wherever cheaper.",
+  "seconds": 2.323070800048299
+}

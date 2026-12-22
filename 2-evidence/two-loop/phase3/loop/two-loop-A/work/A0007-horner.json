@@ -1,0 +1,15 @@
+{
+  "period": "-18246527775444296118133444165430400864675006201229088365789589249771424711604121728/22412130937036419754079891199199578840373125",
+  "stage": {
+    "prepare_ns": 23297000,
+    "contractions_ns": 244705700,
+    "integration_ns": 38199000,
+    "open_polynomial_terms": 53375,
+    "universal_rows": 495,
+    "active_indices": 3
+  },
+  "identical_open_moments": 153,
+  "cpu_ns": 375000000,
+  "wall_ns": 449420200,
+  "peak_RSS_bytes": 62472192
+}

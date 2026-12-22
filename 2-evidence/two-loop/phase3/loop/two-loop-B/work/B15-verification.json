@@ -1,0 +1,42 @@
+{
+  "actual_screened_upper_minors": {
+    "1009": [
+      62,
+      660
+    ],
+    "65537": [
+      64855,
+      22490
+    ]
+  },
+  "bounded_CRT_product": "647196935103903612608573678188893664852970522269801589",
+  "coordinate_exponent_bound": 51,
+  "dimension_majorant": "1408035514705524966693129414718514860677073469440000",
+  "exact_ratio_to_A19_graph_forecast": "91785685326478196186067396199163740731/53838922448180200000000000000000000000",
+  "exact_rational_tariff_floor": "275357055979434588558202188597491222193/40000000000000",
+  "fresh_elementary_certificates": [
+    "boson_dimensions",
+    "physical_products",
+    "gram_separation",
+    "extremal_physical",
+    "low_stationary",
+    "soft_trade",
+    "multisoft",
+    "divided_upper",
+    "prices"
+  ],
+  "integral_CRT_matching_histograms": 219,
+  "integral_blocks": 102,
+  "integral_orbits": 2530,
+  "least_ten_rank_all_marks": 57243556239180339,
+  "susy_minimum_ranks_grades_5_to_10": [
+    46865588979,
+    3751087120746,
+    182674697465702,
+    5905207409500490,
+    135941953981771830,
+    1942052825655645180
+  ],
+  "total_raw_lower_bound": 182674697465703,
+  "visible_ten_histograms": 66
+}

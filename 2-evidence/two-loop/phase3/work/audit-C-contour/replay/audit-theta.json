@@ -1,0 +1,13 @@
+{
+  "prime": 1048573,
+  "t": 5,
+  "seed": 20261121,
+  "vertices": [
+    1,
+    2,
+    3
+  ],
+  "theta_no_row": 0,
+  "theta_one_row": 670901,
+  "scope": "one theta block with three fibre R1 directions on actual even-Lambda fields; loop indices tested by fixed covectors"
+}

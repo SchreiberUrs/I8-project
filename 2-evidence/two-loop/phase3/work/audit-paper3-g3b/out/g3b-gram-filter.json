@@ -1,0 +1,44 @@
+{
+ "4": {
+  "formal_total": 184756,
+  "formal_claimed": 184756,
+  "candidates": 5927,
+  "candidates_claimed": 5927,
+  "agree": true
+ },
+ "5": {
+  "formal_total": 3268760,
+  "formal_claimed": 3268760,
+  "candidates": 10571,
+  "candidates_claimed": 10571,
+  "agree": true
+ },
+ "6": {
+  "formal_total": 44352165,
+  "formal_claimed": 44352165,
+  "candidates": 9150,
+  "candidates_claimed": 9150,
+  "agree": true
+ },
+ "7": {
+  "formal_total": 472733756,
+  "formal_claimed": 472733756,
+  "candidates": 3830,
+  "candidates_claimed": 3830,
+  "agree": true
+ },
+ "8": {
+  "formal_total": 4076350421,
+  "formal_claimed": 4076350421,
+  "candidates": 703,
+  "candidates_claimed": 703,
+  "agree": true
+ },
+ "9": {
+  "formal_total": 29248649430,
+  "formal_claimed": 29248649430,
+  "candidates": 46,
+  "candidates_claimed": 46,
+  "agree": true
+ }
+}

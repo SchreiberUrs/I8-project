@@ -1,0 +1,286 @@
+{
+  "created_utc": "2026-11-17T21:36:01.027149+00:00",
+  "no_third_party_pdf_copied": true,
+  "inputs": [
+    {
+      "kind": "task",
+      "path": "I8-workspace\\work\\torsion-class\\BRIEF.md",
+      "url": null,
+      "bytes": 6127,
+      "sha256": "39bbddb75253f63c94e43c58f87a0b7f114b0e511f5413bd14fe4b365cf2cd67"
+    },
+    {
+      "kind": "read-only prior work",
+      "path": "I8-workspace\\work\\first-order\\FIRST-ORDER.md",
+      "url": null,
+      "bytes": 41365,
+      "sha256": "224f5430e1991d9d4a74f54f574edfdfcd1ef45581b23ec83b567b77b2f5c2b0"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\tensor_path_plan.py",
+      "url": null,
+      "bytes": 1754,
+      "sha256": "bfbd19a763d5b42a0e138e5d7e8ccdb02ed89cbb3aad08dc79379d0383f898e9"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\extended_cycle_patterns.py",
+      "url": null,
+      "bytes": 1826,
+      "sha256": "3ed228074856b17bce13115866c3810dfce9d1ccfe53beb75bd3be1da3f29110"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\full_cubic_input.json",
+      "url": null,
+      "bytes": 2498812,
+      "sha256": "1580e36e309c4f9b1de8b2561dde4ce81e673516d5a142b8c2e86fec8850401c"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\full_weyl_input.json",
+      "url": null,
+      "bytes": 1132357,
+      "sha256": "e640d3b38e8c666965dc4ac62c87c22e67939af5a5a83a9accfc8b1e717ae289"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\full_gradient_input.json",
+      "url": null,
+      "bytes": 4028521,
+      "sha256": "26747dab8e795e4efd0b4d2bdf51c728cc1d21071a7f68a8ee6294e846fe195b"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\overview\\main.tex",
+      "url": null,
+      "bytes": 89885,
+      "sha256": "8e44ff70264baaef75708f7954251c7832c5c186acb74289e16fd84c7089cbed"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\order-two\\main.tex",
+      "url": null,
+      "bytes": 222591,
+      "sha256": "4fa339f8d913cde3d3ed787b90e58376eda6dde1edd59f184c00879fc713365a"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\order-two\\appendices\\superspace-theorem.tex",
+      "url": null,
+      "bytes": 6589,
+      "sha256": "4970b5894264ef065fe6d9b4a072f49f76a506dd8f6b33960ab45e6bb39faa17"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\order-two\\appendices\\slots.tex",
+      "url": null,
+      "bytes": 5778,
+      "sha256": "3b5b363117fb2fe8b2b2f98a5a78156ae25f7610dd9af76bfc02232632d59eaf"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\order-two\\appendices\\literature.tex",
+      "url": null,
+      "bytes": 5340,
+      "sha256": "05e445686008b22b9780acb2449819b04786be12a2e0b636d40fa8a47e1c1c9e"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\order-two\\appendices\\first-order.tex",
+      "url": null,
+      "bytes": 14991,
+      "sha256": "ef1f56d9eb10d93a0a87ff0d457de473ca72c1a47e1e4676b5837d1806365e38"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\order-two\\appendices\\leading-terms.tex",
+      "url": null,
+      "bytes": 19216,
+      "sha256": "3c327c3bea03626f346a58d2258a5348446b83bcf1478d454c87e8abff818593"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\order-two\\appendices\\classical.tex",
+      "url": null,
+      "bytes": 15504,
+      "sha256": "9d935a3e42a35c15d8f2cec83d1eda5c12e6bd2004416d9d3a1cce343bb87810"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\order-three\\superspace.tex",
+      "url": null,
+      "bytes": 12182,
+      "sha256": "a3b18bb97154188f16fe66d4a936d46eb257a4190658508e6b93e132eb420e46"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\order-three\\onshell.tex",
+      "url": null,
+      "bytes": 6789,
+      "sha256": "9edbe4eeef6cc5b785246120e6a099cbc82ec2fd1746f0ac831d56c2c1e2b8a9"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\1-papers\\src\\order-three\\classification.tex",
+      "url": null,
+      "bytes": 22557,
+      "sha256": "3242bdc2f9b9b14e30ce5694f1003d9fb2534645febe4b3093b88ce639890e45"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\CLAIMS.yaml",
+      "url": null,
+      "bytes": 17724,
+      "sha256": "a63d90d82d144c39b811a7a9673042e5d7c315b51d2f3c88cc7082848caf63f6"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\audits\\AUDIT-superspace.md",
+      "url": null,
+      "bytes": 29803,
+      "sha256": "b00275e554aea4fbd3ba81890f8d18cba7e0557ae300eb465330df7cfd68244b"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\provenance\\collab\\order3-onshell\\N1-formulation.md",
+      "url": null,
+      "bytes": 3726,
+      "sha256": "8aba2e50b8f6f931b8c2740ebf30e88b8c0744c6ee17c44477e08dbb6fd7717c"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\k07_character_bounds.py",
+      "url": null,
+      "bytes": 2009,
+      "sha256": "789f3155de3f2ca39e1cf2f5ad72017168412264893428e45c5f2de224918717"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\k07_character_bounds.json",
+      "url": null,
+      "bytes": 2708,
+      "sha256": "e83f881de4c38462c10525b885adbd62b49573a275194512f3f583c22ee3fbb1"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\replay_k07_exact.py",
+      "url": null,
+      "bytes": 4007,
+      "sha256": "965e3583bbbc0a5ce1dbf41553fb44eb33b770c0c8d7abe179ae70973ceccd9a"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\k07_exact_replay.json",
+      "url": null,
+      "bytes": 741,
+      "sha256": "3028f15077f033ea7ce1e632352aad91c91baff05cd40ffe265ec6e1dce64518"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\k07_injectivity_certificate.json",
+      "url": null,
+      "bytes": 4905,
+      "sha256": "f385de990ba0374da5517f7c430e7d8004bdb1589ab7493d579fb7b6d45abacf"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\k07_F2rho_certificate.npz",
+      "url": null,
+      "bytes": 677,
+      "sha256": "9ea84f8c7b0f8f4deee943ef853ff4849e8f6ef221a52fcc57a995635f181233"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\k07_Wrho_certificate.npz",
+      "url": null,
+      "bytes": 470,
+      "sha256": "228291446fecc8b2fb33cbbc93332c0476f17457c2c96943e70713f9ecaac250"
+    },
+    {
+      "kind": "third-party PDF read in place",
+      "path": "I8-workspace\\work\\first-order\\inputs\\hep-th-0305129.pdf",
+      "url": "https://arxiv.org/pdf/hep-th/0305129",
+      "bytes": 246585,
+      "sha256": "437551d7423d80756c8936b88bf8e7ac42d659227aeecce9878e559d230a83c7"
+    },
+    {
+      "kind": "third-party PDF read in place",
+      "path": "I8-workspace\\work\\first-order\\inputs\\hep-th-0409107.pdf",
+      "url": "https://arxiv.org/pdf/hep-th/0409107",
+      "bytes": 454562,
+      "sha256": "e4244f80f47dc87bb04c18658d1c9db79886ca96fe0693b943d84184c4bd21ec"
+    },
+    {
+      "kind": "third-party PDF read in place",
+      "path": "I8-workspace\\work\\first-order\\inputs\\hep-th-0407271.pdf",
+      "url": "https://arxiv.org/pdf/hep-th/0407271",
+      "bytes": 136814,
+      "sha256": "58e86c144fc88370b5f499e0d4dad8b333296d6703bbcebda35efba8aed6224f"
+    },
+    {
+      "kind": "third-party PDF read in place",
+      "path": "I8-workspace\\work\\first-order\\inputs\\1612.02021.pdf",
+      "url": "https://arxiv.org/pdf/1612.02021",
+      "bytes": 411641,
+      "sha256": "231a4f66197c1d8c313a7d0083d41e5627cda41678042ee463e712e0733347a5"
+    },
+    {
+      "kind": "third-party PDF read in place",
+      "path": "I8-workspace\\work\\first-order\\inputs\\1303.6211.pdf",
+      "url": "https://arxiv.org/pdf/1303.6211",
+      "bytes": 327918,
+      "sha256": "93fa416fbf964b4cb99b427b32c5cceb2c3b15a6d1af477ae274db157016dd53"
+    },
+    {
+      "kind": "third-party PDF read in place",
+      "path": "I8-workspace\\work\\first-order\\inputs\\hep-th-0010167.pdf",
+      "url": "https://arxiv.org/pdf/hep-th/0010167",
+      "bytes": 462318,
+      "sha256": "637eda65acc2fdb589d94a35a561364a291a61c2ec35e622a3d5560366fd54ef"
+    },
+    {
+      "kind": "third-party PDF fetched into memory only",
+      "url": "https://arxiv.org/pdf/hep-th/0110069",
+      "bytes": 215605,
+      "sha256": "feaeed1e042b26462494b23356ed8b65fc493fc8f4660b3599d8535d37ed7d81",
+      "pages": 23
+    },
+    {
+      "kind": "third-party PDF fetched into memory only",
+      "url": "https://arxiv.org/pdf/1001.0112",
+      "bytes": 268417,
+      "sha256": "da008f693dea7ef80c1e75e0f6c3ff9ce29e87efab7f09fb35e03934f0f05826",
+      "pages": 14
+    },
+    {
+      "kind": "third-party PDF fetched into memory only",
+      "url": "https://arxiv.org/pdf/hep-th/0002245",
+      "bytes": 1351032,
+      "sha256": "5ee9e6cfdd557a06c135bf78c8bfce93d3d5085a61d016da2dff8f543fa381bf",
+      "pages": 150
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\linearized_susy_fullspin.py",
+      "url": null,
+      "bytes": 5580,
+      "sha256": "d652bc15ad2a466396644f5be20ae03fe3fe773ad0d4cef6a248c2688c4773a2"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\cubic_descent_engine.py",
+      "url": null,
+      "bytes": 7000,
+      "sha256": "aee4af79e75dbd4d4659f63df255054d06faa42d55e60699ed418fad0ce0c83d"
+    },
+    {
+      "kind": "read-only public release",
+      "path": "I8\\2-evidence\\order-two-code\\lower_descent\\secondary_exact.py",
+      "url": null,
+      "bytes": 10730,
+      "sha256": "b9edeb12f7fb15604cc7ff6df1f050535d8eaf11333fdcf37536f29815c590fd"
+    }
+  ]
+}

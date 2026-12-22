@@ -1,0 +1,19 @@
+{
+  "pairs": 45,
+  "verified_recoils": 135,
+  "spectator_choices": {
+    "2": 1,
+    "1": 8,
+    "0": 36
+  },
+  "complete_offshell_closed_source_columns": [
+    120,
+    55,
+    320
+  ],
+  "chart_hash": "b6aa4c0d8e6808c5213f63d99a799dd0ea844f28137e6c85c4694f60e9966998",
+  "pole_order_per_pair": 1,
+  "jet_order_after_clearing": 1,
+  "global_interpolation_points_upper": 26,
+  "convention": "p_pair(t)=q-t*n, p_spect(t)=h+t*n; q.n=1, h.n=0; source vector indices transported by 1+t n tensor n-flat. t times merged wave is regular."
+}

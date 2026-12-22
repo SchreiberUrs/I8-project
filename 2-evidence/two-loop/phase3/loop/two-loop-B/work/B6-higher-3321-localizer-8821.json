@@ -1,0 +1,34 @@
+{
+ "shape": [
+  8,
+  8,
+  2,
+  1
+ ],
+ "higher_rank_lower_bound": 2,
+ "augmented_rank_lower_bound": 3,
+ "additional": [
+  {
+   "seed": 1,
+   "values": [
+    "11297181459240",
+    "-598750617339720",
+    "56485907296200"
+   ]
+  },
+  {
+   "seed": 2,
+   "values": [
+    "-418414128120",
+    "16597093748760",
+    "-7670925682200"
+   ]
+  }
+ ],
+ "minor": "553784526536776413525617901119239680000",
+ "inputs": {
+  "B6-two-origin-orders-8821.json": "8093967e6c83cff29b67b9d158a347bed227093c22b74367ac91acb77c223eab",
+  "B6_higher_localizer.py": "e0524b4ff1552e6bee6a868730540b8bf1cde03d726b9694b440780aad9896c6",
+  "B6_two_origin_higher.py": "5210f56dc0b8c7f180f772f24fe1a0d0bfc5ff57235b4302048ce50f5df9666b"
+ }
+}

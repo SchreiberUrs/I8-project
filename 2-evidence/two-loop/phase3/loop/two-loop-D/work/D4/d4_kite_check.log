@@ -1,0 +1,4 @@
+eps 1/13 kite rel.diff 2.67e-51  sunset rel.diff 4.01e-51
+eps 2/7 kite rel.diff 2.67e-51  sunset rel.diff 2.67e-51
+eps -3/11 kite rel.diff 5.35e-51  sunset rel.diff 2.67e-51
+known-value check: True

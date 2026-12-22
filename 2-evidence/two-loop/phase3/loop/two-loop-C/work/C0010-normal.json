@@ -1,0 +1,17 @@
+{
+ "prime": 1048573,
+ "rank_meas_cartan": 6,
+ "rank_meas_t5": 9,
+ "degeneracy_order_d": 3,
+ "fit_ok": true,
+ "meas_order_b0": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "meas_order_w": [
+  -1
+ ]
+}

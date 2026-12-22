@@ -1,0 +1,55 @@
+{
+  "generic_flags": [
+    {
+      "n": 6,
+      "rank": 4,
+      "kernel": 1,
+      "signed_Gale_vector": [
+        "4487648",
+        "2680128",
+        "61635808",
+        "-36103712",
+        "28180768"
+      ]
+    },
+    {
+      "n": 7,
+      "rank": 4,
+      "kernel": 2
+    },
+    {
+      "n": 8,
+      "rank": 4,
+      "kernel": 3
+    },
+    {
+      "n": 9,
+      "rank": 4,
+      "kernel": 4
+    }
+  ],
+  "special_flags": {
+    "original_special_leg_rank": 2,
+    "transverse_normal_ranks": [
+      7,
+      7
+    ],
+    "residual_first_fibre": 6
+  },
+  "explicit_involutions": {
+    "half_form_fixed_sets": 16,
+    "Lambda4_twined": "4608/35",
+    "spin_character": "4608/35",
+    "adjoint_twined": "-3811189/44100"
+  },
+  "characters": {
+    "horizontal_strip_dimensions": 392,
+    "one_two_three_cycle_plethysms": 4229,
+    "sha256": "6dfb9182822959d43974afebae54c411b759f45f33493bb0e7b495fef0fe89c8"
+  },
+  "complete_crossing_table": {
+    "default_table_lines": 18453,
+    "canonical_LF_sha256": "c7a24b3ab7aa0dfa2cc33fb6d54bbcedd7d1644f1e27a2de82e8f855b11d7026"
+  },
+  "seconds": 2.149783300003037
+}

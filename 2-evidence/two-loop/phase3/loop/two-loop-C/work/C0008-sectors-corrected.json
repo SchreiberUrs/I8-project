@@ -1,0 +1,108 @@
+{
+ "table": {
+  "4": {
+   "patterns": 55,
+   "omega_free": 55,
+   "min_omega": 0
+  },
+  "5": {
+   "patterns": 401,
+   "omega_free": 401,
+   "min_omega": 0
+  },
+  "6": {
+   "patterns": 2045,
+   "omega_free": 1335,
+   "min_omega": 0
+  },
+  "7": {
+   "patterns": 7400,
+   "omega_free": 2695,
+   "min_omega": 0
+  },
+  "8": {
+   "patterns": 21830,
+   "omega_free": 3680,
+   "min_omega": 0
+  },
+  "9": {
+   "patterns": 53055,
+   "omega_free": 3570,
+   "min_omega": 0
+  },
+  "10": {
+   "patterns": 110847,
+   "omega_free": 2502,
+   "min_omega": 0
+  },
+  "11": {
+   "patterns": 200215,
+   "omega_free": 1260,
+   "min_omega": 0
+  },
+  "12": {
+   "patterns": 318665,
+   "omega_free": 445,
+   "min_omega": 0
+  },
+  "13": {
+   "patterns": 447825,
+   "omega_free": 105,
+   "min_omega": 0
+  },
+  "14": {
+   "patterns": 561205,
+   "omega_free": 15,
+   "min_omega": 0
+  },
+  "15": {
+   "patterns": 626498,
+   "omega_free": 1,
+   "min_omega": 0
+  },
+  "16": {
+   "patterns": 626130,
+   "omega_free": 0,
+   "min_omega": 1
+  },
+  "17": {
+   "patterns": 557790,
+   "omega_free": 0,
+   "min_omega": 2
+  },
+  "18": {
+   "patterns": 443550,
+   "omega_free": 0,
+   "min_omega": 3
+  },
+  "19": {
+   "patterns": 312000,
+   "omega_free": 0,
+   "min_omega": 4
+  },
+  "20": {
+   "patterns": 193697,
+   "omega_free": 0,
+   "min_omega": 5
+  },
+  "21": {
+   "patterns": 104260,
+   "omega_free": 0,
+   "min_omega": 6
+  },
+  "22": {
+   "patterns": 48290,
+   "omega_free": 0,
+   "min_omega": 7
+  },
+  "23": {
+   "patterns": 18495,
+   "omega_free": 0,
+   "min_omega": 8
+  }
+ },
+ "total_patterns": 4654253,
+ "omega_free_patterns_extR0": 56,
+ "omega_free_cnumber_terms": 3029356,
+ "rules": "C0005 capacity rules on A line; b1a group capacity n+1; requirement >= 9; m <= 23"
+}

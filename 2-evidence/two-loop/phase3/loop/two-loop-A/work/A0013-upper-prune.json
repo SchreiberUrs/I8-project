@@ -1,0 +1,123 @@
+{
+  "bins": {
+    "C,12": {
+      "physical": 62661755520,
+      "FP": 8473662720,
+      "previous_physical": 62755862400,
+      "previous_FP": 8473662720,
+      "removal_relative_to_note4": [
+        94106880,
+        0
+      ],
+      "bare_intersection": [
+        456261120,
+        228130560
+      ],
+      "oriented_ghost_before_signed_weights": {
+        "0": 5737132800,
+        "1": 2683860480,
+        "2": 277240320,
+        "3": 6773760
+      },
+      "seconds": 15928215685301.621
+    },
+    "C,13": {
+      "physical": 102445136640,
+      "FP": 15853731840,
+      "previous_physical": 102644962560,
+      "previous_FP": 15884974080,
+      "removal_relative_to_note4": [
+        199825920,
+        31242240
+      ],
+      "bare_intersection": [
+        2361139200,
+        1180569600
+      ],
+      "oriented_ghost_before_signed_weights": {
+        "0": 9039582720,
+        "1": 6338304000,
+        "2": 1009290240,
+        "3": 70640640,
+        "4": 2903040
+      },
+      "seconds": 26489742189096.746
+    },
+    "H,12": {
+      "physical": 61989822720,
+      "FP": 9826827264,
+      "previous_physical": 62143683840,
+      "previous_FP": 9839683584,
+      "removal_relative_to_note4": [
+        153861120,
+        12856320
+      ],
+      "bare_intersection": [
+        586414080,
+        293207040
+      ],
+      "oriented_ghost_before_signed_weights": {
+        "0": 6317498880,
+        "1": 3412523520,
+        "2": 386588160,
+        "3": 9192960
+      },
+      "seconds": 16107155563103.047
+    },
+    "H,13": {
+      "physical": 64589495040,
+      "FP": 11230822656,
+      "previous_physical": 64754968320,
+      "previous_FP": 11266281216,
+      "removal_relative_to_note4": [
+        165473280,
+        35458560
+      ],
+      "bare_intersection": [
+        1460229120,
+        730114560
+      ],
+      "oriented_ghost_before_signed_weights": {
+        "0": 6173314560,
+        "1": 4618252800,
+        "2": 828334080,
+        "3": 66286080,
+        "4": 2903040
+      },
+      "seconds": 17006047322669.887
+    }
+  },
+  "total_upper_worker_seconds": 75531160760171.3,
+  "forbidden": [
+    "HCCCCH",
+    "HCCHCH",
+    "HCHCCH",
+    "CCCCCCH",
+    "CCCCHCH",
+    "CCCHCCH",
+    "CCHCCCH",
+    "CCHCHCH",
+    "HCCCCCC",
+    "HCCCCCH",
+    "HCCCHCC",
+    "HCCCHCH",
+    "HCCHCCC",
+    "HCCHCCH",
+    "HCHCCCC",
+    "HCHCCCH",
+    "HCHCHCC",
+    "HCHCHCH",
+    "CCCCCCCC",
+    "CCCCCHCC",
+    "CCCCHCCC",
+    "CCCHCCCC",
+    "CCCHCHCC",
+    "CCHCCCCC",
+    "CCHCCHCC",
+    "CCHCHCCC",
+    "SSSSSSS",
+    "wwww"
+  ],
+  "elapsed_seconds": 26.72259990000748,
+  "meaning": "Runs restart at a nonneutral vertex or path endpoint. The intersection with the previously cancelled bare family is independently enumerated. Each surviving pair pattern is tested against the 231-fixture signed tensor."
+}

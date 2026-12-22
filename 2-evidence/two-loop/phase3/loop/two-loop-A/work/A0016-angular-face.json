@@ -1,0 +1,101 @@
+{
+  "angular_checks": {
+    "highest_weight_moments_for_k_0_through_16": [
+      "1",
+      "1/10",
+      "1/50",
+      "1/175",
+      "1/490",
+      "1/1176",
+      "1/2520",
+      "1/4950",
+      "1/9075",
+      "1/15730",
+      "1/26026",
+      "1/41405",
+      "1/63700",
+      "1/95200",
+      "1/138720",
+      "1/197676",
+      "1/276165"
+    ],
+    "independent_Selberg_integrals": 17,
+    "degree_one_matrix_comparisons": 100,
+    "degree_two_Plucker_Gram": [
+      [
+        "1/150",
+        "1/300",
+        "-1/300"
+      ],
+      [
+        "1/300",
+        "1/150",
+        "1/300"
+      ],
+      [
+        "-1/300",
+        "1/300",
+        "1/150"
+      ]
+    ]
+  },
+  "uncontracted_face_probes": [
+    {
+      "block_r_orders": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "eta_denominator_power": 12,
+      "holomorphic_bivector_power": 7,
+      "meromorphic_normal_order": 5,
+      "residue": "1/4950",
+      "r_degree": 6,
+      "pure_ghost_before_chart_factor": -4,
+      "chart_spinor_factor_degree": 10
+    },
+    {
+      "block_r_orders": [
+        2,
+        2,
+        2
+      ],
+      "eta_denominator_power": 9,
+      "holomorphic_bivector_power": 4,
+      "meromorphic_normal_order": 5,
+      "residue": "1/490",
+      "r_degree": 6,
+      "pure_ghost_before_chart_factor": -4,
+      "chart_spinor_factor_degree": 10
+    },
+    {
+      "block_r_orders": [
+        3,
+        3
+      ],
+      "eta_denominator_power": 8,
+      "holomorphic_bivector_power": 3,
+      "meromorphic_normal_order": 5,
+      "residue": "1/175",
+      "r_degree": 6,
+      "pure_ghost_before_chart_factor": -4,
+      "chart_spinor_factor_degree": 10
+    },
+    {
+      "block_r_orders": [
+        6
+      ],
+      "eta_denominator_power": 7,
+      "holomorphic_bivector_power": 2,
+      "meromorphic_normal_order": 5,
+      "residue": "1/50",
+      "r_degree": 6,
+      "pure_ghost_before_chart_factor": -4,
+      "chart_spinor_factor_degree": 10
+    }
+  ],
+  "meaning": "Polarized normal-slice test tensors in normalized geometric units. No CJS Ward insertion was measured."
+}

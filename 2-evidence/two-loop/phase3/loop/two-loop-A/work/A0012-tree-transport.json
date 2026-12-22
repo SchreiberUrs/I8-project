@@ -1,0 +1,80 @@
+{
+  "collapsed_hard_mass_jets": {
+    "0": [
+      [
+        0,
+        1
+      ],
+      [
+        "0",
+        "8603",
+        "95023",
+        "-508055/2"
+      ]
+    ],
+    "17": [
+      [
+        2,
+        3
+      ],
+      [
+        "0",
+        "-748",
+        "79120",
+        "-316480"
+      ]
+    ]
+  },
+  "census": {
+    "physical_subcurrents_by_species": {
+      "S": 504,
+      "C": 508,
+      "H": 501
+    },
+    "rooted_updates_by_classical_action": {
+      "Pauli": 237806,
+      "Rarita-Schwinger": 72543,
+      "form kinetic": 106974,
+      "Chern-Simons": 6762,
+      "Einstein": 10164,
+      "quartic gravitino": 20966
+    },
+    "distinct_derivative_source_families": 6,
+    "fully_rigid_local_slots": {
+      "3": 1002,
+      "4": 27210,
+      "5": 123566,
+      "6": 162890,
+      "7": 80528,
+      "8": 17108,
+      "9": 1646,
+      "10": 69,
+      "11": 1
+    },
+    "compensate_removed_form_local_slots": {
+      "3": 504,
+      "4": 8404,
+      "5": 25018,
+      "6": 21902,
+      "7": 7146,
+      "8": 968,
+      "9": 54,
+      "10": 1
+    },
+    "compensate_removed_gravitino_local_slots": {
+      "3": 622,
+      "4": 9676,
+      "5": 28532,
+      "6": 25172,
+      "7": 8232,
+      "8": 1092,
+      "9": 58,
+      "10": 1
+    }
+  },
+  "maximum_tree_hard_pole": 3,
+  "maximum_above_two_physical_blocks": 2,
+  "exception": "At two physical blocks the complementary root propagators can both contain the same collapsed mass; a nested disjoint pair supplies the third pole.",
+  "common_angular_direction": "A+7B, H_R; center after Laurent specialization",
+  "cutoff": "complete physical perturbiner through proper subsets with 2..8 legs for the ten-wave extraction"
+}

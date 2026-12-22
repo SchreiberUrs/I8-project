@@ -1,0 +1,57 @@
+{
+  "prime": 1000000007,
+  "FLINT_threads": 1,
+  "modular": [
+    {
+      "n": 128,
+      "initialize": 0.005798199999844655,
+      "solve": 0.0011640999873634428,
+      "repetitions": 3
+    },
+    {
+      "n": 256,
+      "initialize": 0.01799570000730455,
+      "solve": 0.004939300008118153,
+      "repetitions": 3
+    },
+    {
+      "n": 512,
+      "initialize": 0.07000310000148602,
+      "solve": 0.03521000000182539,
+      "repetitions": 3
+    },
+    {
+      "n": 1024,
+      "initialize": 0.46486259999801405,
+      "solve": 0.581986200006213,
+      "repetitions": 3
+    }
+  ],
+  "rational": [
+    {
+      "n": 32,
+      "solve": 0.03713320000679232,
+      "first_solution_bits": [
+        217,
+        217
+      ]
+    },
+    {
+      "n": 64,
+      "solve": 0.005622199998470023,
+      "first_solution_bits": [
+        478,
+        481
+      ]
+    },
+    {
+      "n": 128,
+      "solve": 0.03581040000426583,
+      "first_solution_bits": [
+        1026,
+        1026
+      ]
+    }
+  ],
+  "scope": "dense single-RHS systems with generated entries, checked over the base field; no pivot search or communication"
+}

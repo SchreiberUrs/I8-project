@@ -1,0 +1,192 @@
+{
+  "basis": [
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      4
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      1,
+      3,
+      0
+    ],
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      4,
+      0
+    ]
+  ],
+  "Haar_moments": [
+    "8/315",
+    "0",
+    "-1/630",
+    "0",
+    "1/1680",
+    "-1/63",
+    "0",
+    "1/840",
+    "0",
+    "1/70",
+    "0",
+    "-1/630",
+    "-1/63",
+    "0",
+    "8/315"
+  ],
+  "results": {
+    "1009": {
+      "original": 572,
+      "full_three_metric": 945,
+      "Haar_of_regular_contact": 612,
+      "positive_spin": 969,
+      "coefficients": [
+        203,
+        72,
+        341,
+        912,
+        0,
+        178,
+        652,
+        929,
+        97,
+        223,
+        572,
+        748,
+        334,
+        722,
+        71
+      ],
+      "independent_vertices": [
+        994,
+        71,
+        592
+      ]
+    },
+    "1013": {
+      "original": 522,
+      "full_three_metric": 276,
+      "Haar_of_regular_contact": 773,
+      "positive_spin": 762,
+      "coefficients": [
+        800,
+        830,
+        177,
+        618,
+        0,
+        148,
+        350,
+        628,
+        395,
+        147,
+        869,
+        208,
+        683,
+        990,
+        248
+      ],
+      "independent_vertices": [
+        364,
+        248,
+        965
+      ]
+    },
+    "65537": {
+      "original": 900,
+      "full_three_metric": 32007,
+      "Haar_of_regular_contact": 50823,
+      "positive_spin": 15614,
+      "coefficients": [
+        51601,
+        42045,
+        10071,
+        48412,
+        0,
+        42027,
+        41960,
+        38293,
+        17125,
+        58981,
+        21896,
+        17173,
+        29602,
+        25173,
+        14400
+      ],
+      "independent_vertices": [
+        53353,
+        14400,
+        38860
+      ]
+    }
+  },
+  "external_products": 1848,
+  "inputs": {
+    "B10_upper_spin.py": "fa8122ba17b3dad11204f6ffce6b3d14f82d34fa6427979d5161fbfd50779054",
+    "B10_adapted_contact.py": "e5923db4328ac4052025024d16d34cdeae22f891c07f3d6f1ad2c695f8c8c825",
+    "B10-contact-exact.json": "8cdb98970a566a3291315e0f8d94e1c9fba8fd19903a2fb614cfc4cd3e0178d5",
+    "D9-ordinary-ten-wave.zip": "a4d3649c7eb9e4678d8a3c737086c4b1f517c87d8d658075f2c136410dfac4be",
+    "order3-centered-separation.zip": "32f7c29126fba5b1ecacf816a117a83278af0cb06d000e59bfcbe4e9fbf88a83",
+    "D2-audit.zip": "a8e33ba712707e702e066a89f388e53eb6df6483f5c804991374a006b2b72577",
+    "A0012-onepoint-contact.json": "5a7c08713dfe89f003ee40a01d786b906bb7c77b42b0c10c430ba2a96ecad0d6"
+  }
+}

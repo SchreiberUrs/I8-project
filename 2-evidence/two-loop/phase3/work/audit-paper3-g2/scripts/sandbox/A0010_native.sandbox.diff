@@ -1,0 +1,21 @@
+12c12,15
+< lib=C.CDLL(str(Path(__file__).with_name('A0010_jetllvm.dll')))
+---
+> try:
+>     lib=C.CDLL(str(Path(__file__).with_name('A0010_jetllvm.dll')))
+> except OSError:
+>     lib=None  # auditor sandbox (Linux): fall back to the pure numpy product F.mul
+15,16c18,19
+< kernel=lib.jet_accumulate
+< kernel.argtypes=[C.c_int,C.c_int,*[array_arg(np.int32)]*3,*[array_arg(np.int64)]*3];kernel.restype=None
+---
+> kernel=lib.jet_accumulate if lib else None
+> if lib: kernel.argtypes=[C.c_int,C.c_int,*[array_arg(np.int32)]*3,*[array_arg(np.int64)]*3];kernel.restype=None
+37c40
+<     F.mul=dense
+---
+>     if lib: F.mul=dense
+48c51
+< 
+---
+> 

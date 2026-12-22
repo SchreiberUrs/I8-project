@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-17T21:01:32.813769+00:00",
+  "files": [
+    {
+      "path": "TOYSYM.md",
+      "sha256": "9ad588d5f1e21fef782ccabf1a0909ac4d7e1d654ae23ab1d4ad80f1c3f8f9ca"
+    },
+    {
+      "path": "README-replay.txt",
+      "sha256": "b56aa9083cef043160044314a58fd6743ac2f22f7b672f4b3fdea01e98b1e47e"
+    },
+    {
+      "path": "INPUT-HASHES.json",
+      "sha256": "9a11a891dc3e4e44a7d110ccc4d00331dc13e077bf0025e4038b2f63f268c3f0"
+    },
+    {
+      "path": "results/FINAL-VERIFICATION.json",
+      "sha256": "cce00e5a5623a523d30b390cba450e288fc775698d37f4ae4f4bdbc1d3c4a485"
+    },
+    {
+      "path": "handoffs/2026-11-17T2030Z.md",
+      "sha256": "2226a4165de23b6de87a2e4aeaa13f49777d5e840dcd18345dadf03cdcd90222"
+    },
+    {
+      "path": "handoffs/FINAL-2026-11-17T2101Z.md",
+      "sha256": "5228068ceb872ecce610f32234dee14a65bc94a60b57c3e54e5f5071cb8682b2"
+    }
+  ]
+}

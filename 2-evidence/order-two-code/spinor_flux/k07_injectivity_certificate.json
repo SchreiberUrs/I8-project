@@ -1,0 +1,266 @@
+{
+  "status": "CERTIFIED_NO_LEADING_K07",
+  "prime": 2147483629,
+  "sectors": {
+    "Wrho": {
+      "status": "CERTIFIED_INJECTIVE",
+      "dimension": 1,
+      "domain_rank": 1,
+      "closure_rank_lower_bound": 1,
+      "first_sector_rank": 1,
+      "patterns": [
+        {
+          "family": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "blocks": [
+            "ab",
+            "cd",
+            "ef",
+            "",
+            "ce",
+            "df",
+            "ab"
+          ]
+        }
+      ],
+      "closure_matrix": [
+        [
+          4096
+        ],
+        [
+          0
+        ],
+        [
+          256
+        ],
+        [
+          0
+        ],
+        [
+          10816
+        ],
+        [
+          3136
+        ],
+        [
+          0
+        ],
+        [
+          1600
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          2304
+        ],
+        [
+          256
+        ]
+      ],
+      "normalization": "2 Q_linear; Q_Wrho=Wmat(W)*s/2",
+      "domain_pivot_cases": [
+        0
+      ]
+    },
+    "F2rho": {
+      "status": "CERTIFIED_INJECTIVE",
+      "dimension": 3,
+      "domain_rank": 3,
+      "closure_rank_lower_bound": 3,
+      "first_sector_rank": 2,
+      "patterns": [
+        {
+          "family": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "blocks": [
+            "ab",
+            "cd",
+            "ef",
+            "",
+            "ce",
+            "abgh",
+            "dfgh"
+          ]
+        },
+        {
+          "family": [
+            2,
+            2,
+            5,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "cd",
+            "efghi",
+            "j",
+            "ab",
+            "cdej",
+            "fghi"
+          ]
+        },
+        {
+          "family": [
+            2,
+            2,
+            6,
+            0
+          ],
+          "blocks": [
+            "ab",
+            "cd",
+            "efghij",
+            "",
+            "ef",
+            "abgh",
+            "cdij"
+          ]
+        }
+      ],
+      "closure_matrix": [
+        [
+          16384,
+          577536,
+          -131072
+        ],
+        [
+          20992,
+          153600,
+          -167936
+        ],
+        [
+          -24576,
+          1161216,
+          196608
+        ],
+        [
+          -21504,
+          -595968,
+          172032
+        ],
+        [
+          3072,
+          786432,
+          -24576
+        ],
+        [
+          -3584,
+          18432,
+          28672
+        ],
+        [
+          -67584,
+          983040,
+          540672
+        ],
+        [
+          55296,
+          1191936,
+          -442368
+        ],
+        [
+          4096,
+          122880,
+          -32768
+        ],
+        [
+          -6144,
+          1622016,
+          49152
+        ],
+        [
+          512,
+          -24576,
+          -4096
+        ],
+        [
+          4096,
+          -1056768,
+          -32768
+        ],
+        [
+          -3072,
+          0,
+          -32768
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -5888,
+          0,
+          -28672
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          279552
+        ],
+        [
+          21504,
+          0,
+          -114688
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -14720,
+          0,
+          15360
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4608,
+          0,
+          -55296
+        ],
+        [
+          6144,
+          0,
+          -45056
+        ]
+      ],
+      "normalization": "2 Q_linear; Q_Wrho=Wmat(W)*s/2",
+      "domain_pivot_cases": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "seconds": 84.61123609542847,
+  "maximum_binary64_bound": 57677312,
+  "scope": "Exact small-domain tests of the lowest seven-form correction.\n\nSaturate independently counted domain dimensions, then exhibit injective\nclosure evaluations. A nonzero minor suffices; no target unisolvence is\nneeded. Engineering dimensions and the leading-field-degree filtration\nare separate assumptions recorded in the report.\n",
+  "limits": "Local covariant polynomial classical on-shell jet ansatz of engineering dimension7/2; absence of degree1 and other degree2 sectors must be certified separately. This does not settle full I8 consistency or all changes to higher seven-form components."
+}

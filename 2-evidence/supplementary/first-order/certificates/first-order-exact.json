@@ -1,0 +1,166 @@
+{
+  "arithmetic": "integers and fractions.Fraction only",
+  "one_flavor_ward_rank": 15,
+  "one_flavor_kernel_dimension": 1,
+  "full_four_leg_kernel_dimension": 1,
+  "one_flavor_hard_tester_cyclic_rank": 16,
+  "full_hard_cyclic_dimension": 4294967296,
+  "quartic_reads": [
+    {
+      "helicities": "++--",
+      "t8": "{(2, 0): Fraction(16, 1)}",
+      "K4": "{(4, 0): Fraction(32, 1)}"
+    },
+    {
+      "helicities": "+-+-",
+      "t8": "{(0, 2): Fraction(16, 1)}",
+      "K4": "{(0, 4): Fraction(32, 1)}"
+    },
+    {
+      "helicities": "+--+",
+      "t8": "{(2, 0): Fraction(16, 1), (1, 1): Fraction(32, 1), (0, 2): Fraction(16, 1)}",
+      "K4": "{(4, 0): Fraction(32, 1), (3, 1): Fraction(128, 1), (2, 2): Fraction(192, 1), (1, 3): Fraction(128, 1), (0, 4): Fraction(32, 1)}"
+    }
+  ],
+  "shift": {
+    "finite_zero_exclusion_determinants": [
+      1,
+      -4,
+      -2,
+      -1
+    ],
+    "initial_hard_span_rank": 4,
+    "limiting_hard_span_rank": 3,
+    "limiting_hard_pairing": -1
+  },
+  "characteristic_trace_coefficients": [
+    8,
+    0
+  ],
+  "stationary_inventory": [
+    {
+      "N": 5,
+      "positions_p012": [
+        -5,
+        -4,
+        -3
+      ],
+      "minimum_translation_degree": 5,
+      "empty_before_tau": false,
+      "shift_decay_exponent": 1
+    },
+    {
+      "N": 6,
+      "positions_p012": [
+        -7,
+        -6,
+        -5
+      ],
+      "minimum_translation_degree": 7,
+      "empty_before_tau": false,
+      "shift_decay_exponent": 2
+    },
+    {
+      "N": 7,
+      "positions_p012": [
+        -9,
+        -8,
+        -7
+      ],
+      "minimum_translation_degree": 9,
+      "empty_before_tau": false,
+      "shift_decay_exponent": 3
+    },
+    {
+      "N": 8,
+      "positions_p012": [
+        -11,
+        -10,
+        -9
+      ],
+      "minimum_translation_degree": 11,
+      "empty_before_tau": false,
+      "shift_decay_exponent": 4
+    },
+    {
+      "N": 9,
+      "positions_p012": [
+        -13,
+        -12,
+        -11
+      ],
+      "minimum_translation_degree": 13,
+      "empty_before_tau": true,
+      "shift_decay_exponent": 5
+    }
+  ],
+  "Euler_depth_margins": [
+    {
+      "n": 3,
+      "origin_margin": 10,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 4,
+      "origin_margin": 17,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 5,
+      "origin_margin": 24,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 6,
+      "origin_margin": 31,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 7,
+      "origin_margin": 38,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 8,
+      "origin_margin": 45,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 9,
+      "origin_margin": 52,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 10,
+      "origin_margin": 59,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 11,
+      "origin_margin": 66,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 12,
+      "origin_margin": 73,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 13,
+      "origin_margin": 80,
+      "minimum_proper_soft_margin": 6
+    },
+    {
+      "n": 14,
+      "origin_margin": 87,
+      "minimum_proper_soft_margin": 6
+    }
+  ],
+  "transported_CS_coefficients": [
+    "1/2",
+    "1/2"
+  ],
+  "verified_input_hashes": 19,
+  "script_sha256": "a6bb438c7f300100996d169734ec57010db2c79cde879716e248bea9f68510a5",
+  "scope": "Finite identities and open-set witnesses. Analytic and homological implications are proved or explicitly imported in FIRST-ORDER.md."
+}

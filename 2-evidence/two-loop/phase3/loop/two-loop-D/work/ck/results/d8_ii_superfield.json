@@ -1,0 +1,84 @@
+{
+ "prime": 1048573,
+ "seed": 1,
+ "kappaV": "0",
+ "kappaV_over_ksq": null,
+ "kappaW": 0,
+ "all_equal": true,
+ "any_DWU_nonzero": true,
+ "subsets": [
+  {
+   "S": [
+    0,
+    1
+   ],
+   "lhs": 0,
+   "rhs": 0,
+   "equal": true,
+   "D_W_U": 540826
+  },
+  {
+   "S": [
+    0,
+    2
+   ],
+   "lhs": 0,
+   "rhs": 0,
+   "equal": true,
+   "D_W_U": 222502
+  },
+  {
+   "S": [
+    0,
+    3
+   ],
+   "lhs": 0,
+   "rhs": 0,
+   "equal": true,
+   "D_W_U": 241832
+  },
+  {
+   "S": [
+    1,
+    2
+   ],
+   "lhs": 0,
+   "rhs": 0,
+   "equal": true,
+   "D_W_U": 825673
+  },
+  {
+   "S": [
+    1,
+    3
+   ],
+   "lhs": 0,
+   "rhs": 0,
+   "equal": true,
+   "D_W_U": 678323
+  },
+  {
+   "S": [
+    2,
+    3
+   ],
+   "lhs": 0,
+   "rhs": 0,
+   "equal": true,
+   "D_W_U": 309264
+  },
+  {
+   "S": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "lhs": 0,
+   "rhs": 0,
+   "equal": true,
+   "D_W_U": 784222
+  }
+ ],
+ "seconds": 133.6
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "certificate_sha256": "90643a5cb4dc75fa1256663b9741f59e6e652600fb4031111a263617ca69226f",
+  "computational_inputs": {
+    "loop/two-loop-E/work/E0005_replay.py": "67a16b7cb3cbf2057dcb1c1156cf8ba8d9e561b8db87d6d64b8a85aba7526a1b",
+    "loop/two-loop-E/work/E0004_uv.py": "72249064fc9159e712f22618d2dc26cf9e0a0ebeedea00e5cc9d297ee09ede84",
+    "loop/two-loop-E/work/E0004_faces.py": "4b1a865c7783665a80780afccfa436bdfa1be3f450ab9eaff0049d6b81300229",
+    "loop/two-loop-E/work/E0004_plucker.py": "19353ff07484c3cadc11cbfd9bbccdeeab4ff9acbaa728caaf7a1a5c37ce07c0",
+    "loop/two-loop-E/work/E0004_barred.py": "fe04e0fd3346e17d00c864a3df36324db031152c29ac3a47a1fc0cc91ba4fe1e",
+    "loop/two-loop-E/work/E0003_contact.py": "7d2171fc1b1aa279f97ed889b71cbce0c966878d0ca96312930c4157ff3276d5",
+    "loop/two-loop-E/work/E0003_sources.py": "4386b19f065cb5512f021bfdc009e2003efc978765b2b68b820456ca5dbf5713",
+    "loop/two-loop-E/work/E0003_engine.py": "fe82398c5f9f689c99d2f15bfffa8fccfeb6636d4a954eb6de7dfc62225aea67",
+    "loop/two-loop-E/work/E0003_r3.py": "18a9c54e0da24b3d883925a0da36f69ec7e9c9a60225668dd44a5c9b2c50047f",
+    "loop/two-loop-E/work/E0003_replay.py": "cc57ac15517512e0ba7ba354e47992b5a0762005de26dd35b28c5fb093cc1aa6",
+    "loop/two-loop-E/work/E0002_replay.py": "ec2f0acdbd91ddb99514180aafc309d09eec17c745cc28f5d51ddfa1419c8ca1",
+    "loop/two-loop-E/work/E0001_replay.py": "ebdcb35b7763256fcac34e4b676f678c6aafb779d4fb0e67a7094de3ae588743",
+    "loop/two-loop-E/work/E0005_external.py": "f4ebbe71df645d14727b26099636f6fa221db95da53dd6a14bd56d20b3b2a7ac",
+    "loop/two-loop-E/work/E0005_paths.py": "b88c686acdb8082d5b2ed4adef066142b656074913ab3bfdbd9fe4785938b256",
+    "loop/two-loop-E/work/E0005_symbols.py": "6d77adae1a1cc83b731c7eaae0a0f856f46f57abdd0a3520d605656e989ea600",
+    "loop/two-loop-E/work/E0005_jets.py": "5fdf21dc289d8beb9e4893f04755634f9b6c205363f7a019b48b62d15113715c",
+    "loop/two-loop-E/work/E0005_planar.py": "d129a68490f4eb7a80475fcde233a97bd736a697941d451d3ccec4504db6145e",
+    "loop/two-loop-E/work/E0005_sectors.py": "f84fdae05bb8a40345f12df57578210d842fc74e18627d1942ec94e2c46014a6",
+    "loop/two-loop-E/work/E0005_units.py": "70daf963a7bafcd88c2793d25a4f1ed821381702e778cc663838e12f102ac75e",
+    "loop/two-loop-E/work/E0005_gravitons.py": "abb5ee520c5cde84ad1e2de7f48f76562796e4edaeaa4087897cdb7681056a4a",
+    "loop/two-loop-E/work/E0005_forests.py": "d700b98bc496f1ec4a16b6796accc3ddf66e2021604d8207612873b1f4de18ee",
+    "loop/two-loop-E/work/E0005_verify.py": "add07d835a0ac25aca7ef6522c991f173c77abfac3ada15033f2309f58e5cebd",
+    "loop/two-loop-E/work/E0003_inputs/A0016_geometry.py": "efdad027b966a8953a94f17b93a26c373b8153bb57f8ad3169444a8b9b4de90d",
+    "loop/two-loop-E/work/E0003_inputs/physical_gravitino_cut.py": "213c8a7958cd557666a42d9329719185aa7258dec4b39d0917481631f7940905",
+    "loop/two-loop-E/work/E0003_inputs/C0003_superfields.py": "8428039b471496dc8dd9f09598267ad9de375da55022c096c8d41499fffecd00",
+    "loop/two-loop-E/work/E0003_inputs/C0004_Tcheck.py": "00b37ebf8293d0f23b5c3503eb3b214970e4157dfc71f34d6f879c8e009dd8bc",
+    "loop/two-loop-E/work/E0003_inputs/C0006-phi-rational.json": "5dc36edd24519817ed9d47443ff7d22dc1c7e6064bd29e78b34e3b8931bb1bc3",
+    "loop/two-loop-E/work/E0003_inputs/C0011_contour.py": "65e8479e994225284fd38a241264747ffe739a7b755092995fb641819586c97b"
+  },
+  "context_at_capture": {
+    "loop/two-loop-E/inbox/INSTR-E-0005.md": "89ebe2abf7e4f4d4e1bf78c77e36c6c27bde1017f08e393d939aaf24acb9a61c",
+    "loop/two-loop-E/outbox/REPORT-E-0004.md": "48447ad9ec0221e881a7feb4da6d8853ff2807821a2053000fc83e87340214f8",
+    "loop/two-loop-E/work/E0004-certificate.json": "52ac9b0acbe9e525d88a15ecb7072642c7828c39092aba8ea61df69441811bff",
+    "work/fable/ck-measure/fable-ck-measure/REPORT-ck-measure.md": "dfe21dd98d0015947a5d2d8cf4779fa3d104c3ebd6acc2b90c8e04f193f11918",
+    "loop/two-loop-C/outbox/REPORT-C-0004.md": "c295c6fdfbf30790e01142495116b4f401a1bed874e965ed9158fed8e3d975c8",
+    "loop/two-loop-C/outbox/REPORT-C-0008.md": "04733726af72a6fb40395a11c61aae9e59db290160f8649a3dae3f5b1e1d9314",
+    "loop/two-loop-C/work/C0004_ckb.py": "de64b81f47b1f8f91a70a0902a957306b82110ac41dcbb8c8acee0adb80dd496",
+    "loop/two-loop-C/work/C0004_bghost.py": "c51d38b42865cdfe4581fba9974bb0e171fd95d6f0e84ce786bcd5220e3f131f",
+    "loop/two-loop-C/work/C0005_bcheck.py": "bb4569fff203c3056ac04c73bdac26662e7f1f9557d6e3322232b3fbb1f17c07",
+    "loop/two-loop-C/work/C0005_sfcalc.py": "cc668338b51b84d36fbe048aa507b08d2759f77d6d251c23af243f26d6946eb7",
+    "work/paper3/src/sec-setting.tex": "91384d4d2a5f9f86075f1f1e56ddc07d1d46c0de45b6b284f45de651043f9861",
+    "work/paper3/src/sec-equation.tex": "586ec76af7d3b385d20f65de4698cb43dc174d4ce546725ac0a5b4844cda7a75",
+    "loop/two-loop-E/outbox/NOTE-E-0005-1.md": "ce3e30e4fc507beae76f72e2b4dcf9cff867516c2308418717a27e68d159103e",
+    "loop/two-loop-E/outbox/NOTE-E-0005-2.md": "0e3f44436cb5c6d84c1230f6be08894466bf983a08def9a3e4a45a4493026b53",
+    "loop/two-loop-E/outbox/NOTE-E-0005-3.md": "279f9bc33336670c74a6ed56d502869c5fe18ff8589ac244a1033f087430a8e4",
+    "loop/two-loop-E/outbox/NOTE-E-0005-4.md": "877592dde61f4eceb49c5d13c132f6110bb857e4f0bf07594f379042b0c39875",
+    "loop/two-loop-E/outbox/NOTE-E-0005-5.md": "0ea15eb3ecce4fedc3724149b1522f10c4f07cb123fd341239486ee6bd6fb9c9",
+    "loop/two-loop-E/outbox/NOTE-E-0005-6.md": "1fef3aaad13c132f95dc48e1385c5762994fc6dcfeb7e81b34cfc0ed89d6fda8"
+  },
+  "primary_sources": {
+    "pdf/1212.5175v2": {
+      "url": "https://arxiv.org/pdf/1212.5175v2",
+      "sha256": "a9b623d1e5150dc9fdf581400be157c38fe06b839c4abf2734287136d530bc06",
+      "bytes": 596553,
+      "scope": "original CK operators, (2.29)-(2.34), cubic placement, \u00a73.4, proper time and UV count"
+    },
+    "src/1212.5175v2": {
+      "url": "https://arxiv.org/src/1212.5175v2",
+      "sha256": "ee8f84e038b5c57d27da9a95f3b0f82dce1e2de580e06ee4aaf66c085df4d5db",
+      "bytes": 175954,
+      "scope": "source of b1 and b2 (2.30) and L^(p) antisymmetry (2.31)"
+    },
+    "pdf/1412.5983v3": {
+      "url": "https://arxiv.org/pdf/1412.5983v3",
+      "sha256": "3a0ead046ea13736d22aeea43b322a8306aa58cc95b68847e0560ce423284343",
+      "bytes": 397903,
+      "scope": "comparison with the published normal-row and UV estimates"
+    },
+    "pdf/1001.0112v1": {
+      "url": "https://arxiv.org/pdf/1001.0112v1",
+      "sha256": "da008f693dea7ef80c1e75e0f6c3ff9ce29e87efab7f09fb35e03934f0f05826",
+      "bytes": 268417,
+      "scope": "canonical scalar BV field parity, cubic, quartic and source terms"
+    },
+    "pdf/2305.19898v1": {
+      "url": "https://arxiv.org/pdf/2305.19898v1",
+      "sha256": "0c6666d26c3ad3f715bb57600963de03b308e670b841170fb67d5ee682687234",
+      "bytes": 222453,
+      "scope": "physical graviton and three-form wave (4.30)"
+    },
+    "pdf/1105.0127v3": {
+      "url": "https://arxiv.org/pdf/1105.0127v3",
+      "sha256": "803d1aa096db1405adcb94fdf5470f280e5fb19e591368f4e5ad18874f328ca7",
+      "bytes": 414000,
+      "scope": "incidence resolution and Spin orbits of eleven-dimensional pure spinors"
+    }
+  },
+  "external_theorem": "https://doi.org/10.1103/PhysRev.118.838"
+}

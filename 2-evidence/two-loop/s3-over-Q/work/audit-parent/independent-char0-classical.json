@@ -1,0 +1,105 @@
+{
+  "quintic": {
+    "sha256_chart": "dc4519eb2aa588de7418f71bc3fef8801cfa3dde0472e48d000daee1b76a2ec7",
+    "sectors": {
+      "1": {
+        "tested_per_frame": 1024,
+        "frames": 2,
+        "nonzero_canonical": 9
+      },
+      "3": {
+        "tested_per_frame": 1024,
+        "frames": 2,
+        "nonzero_canonical": 27
+      },
+      "5": {
+        "tested_per_frame": 1024,
+        "frames": 2,
+        "nonzero_canonical": 30
+      }
+    }
+  },
+  "rational_lift": {
+    "1": {
+      "dimensions": [
+        97,
+        67
+      ],
+      "denominator": 278480,
+      "nonzero_rhs": 92,
+      "minor_mod_1009": 917,
+      "minor_mod_1013": 459,
+      "rooted_sources_recomputed": 97
+    },
+    "3": {
+      "dimensions": [
+        615,
+        585
+      ],
+      "denominator": 1113875480094335755466403993425996000780834385552000,
+      "nonzero_rhs": 560,
+      "minor_mod_1009": 321,
+      "minor_mod_1013": 734
+    },
+    "5": {
+      "dimensions": [
+        527,
+        497
+      ],
+      "denominator": 359376622405799961415720235840543069886737671931039945688045566636555117672949307010502240,
+      "nonzero_rhs": 500,
+      "minor_mod_1009": 500,
+      "minor_mod_1013": 412
+    },
+    "7": {
+      "dimensions": [
+        60,
+        31
+      ],
+      "denominator": 749120,
+      "nonzero_rhs": 58,
+      "minor_mod_1009": 870,
+      "minor_mod_1013": 160
+    }
+  },
+  "release": {
+    "dual_chart": {
+      "row": 0,
+      "parts": [
+        [
+          "25746/5",
+          "25746/5"
+        ],
+        [
+          "-25746/5",
+          "-25746/5"
+        ]
+      ],
+      "pivots": [
+        -4,
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "rows": 262,
+    "exact_component_comparisons": 1048,
+    "exact_orientation_comparisons": 524,
+    "binary_frames_sha256": "2c27c05abf150aee1feece38fa9140e2634ec84cdaab60ee3efd84528d22dd0b",
+    "row_payload_equal": true,
+    "nonzero_P": 262,
+    "process_cpu_seconds": 355.12556969999997,
+    "calls": {
+      "5": 65240,
+      "7": 112676
+    },
+    "fallbacks": {
+      "5": 0,
+      "7": 0
+    }
+  }
+}

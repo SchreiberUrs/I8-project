@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "exact_modulus_prime": 2147483629,
+  "tensor_replay": true,
+  "verified": [
+    {
+      "name": "quartic",
+      "rank": 26,
+      "tensor_replay": true
+    },
+    {
+      "name": "cubic-outgoing",
+      "rank": 73
+    },
+    {
+      "name": "cubic-incoming",
+      "rank": 27
+    },
+    {
+      "name": "quadratic",
+      "ranks": [
+        8,
+        9
+      ]
+    }
+  ],
+  "max_contraction_integer_bound": 34022966630400,
+  "aggregate_bound_multiplier": 528
+}

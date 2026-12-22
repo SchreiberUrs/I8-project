@@ -1,0 +1,198 @@
+{
+ "toy_lemma": [
+  {
+   "m": 3,
+   "brute": "-14",
+   "formula": "-14",
+   "equal": true
+  },
+  {
+   "m": 4,
+   "brute": "6",
+   "formula": "6",
+   "equal": true
+  },
+  {
+   "m": 1,
+   "brute": "54",
+   "formula": "54",
+   "equal": true
+  },
+  {
+   "m": 1,
+   "brute": "-4",
+   "formula": "-4",
+   "equal": true
+  },
+  {
+   "m": 0,
+   "brute": "737",
+   "formula": "737",
+   "equal": true
+  },
+  {
+   "m": 1,
+   "brute": "-210",
+   "formula": "-210",
+   "equal": true
+  },
+  {
+   "m": 4,
+   "brute": "2",
+   "formula": "2",
+   "equal": true
+  },
+  {
+   "m": 0,
+   "brute": "398",
+   "formula": "398",
+   "equal": true
+  },
+  {
+   "m": 4,
+   "brute": "-3",
+   "formula": "-3",
+   "equal": true
+  },
+  {
+   "m": 0,
+   "brute": "-152",
+   "formula": "-152",
+   "equal": true
+  },
+  {
+   "m": 1,
+   "brute": "-87",
+   "formula": "-87",
+   "equal": true
+  },
+  {
+   "m": 1,
+   "brute": "119",
+   "formula": "119",
+   "equal": true
+  }
+ ],
+ "eleven_d": [
+  {
+   "rank_constraints": 9,
+   "dim_R": 23,
+   "dim_W": 9,
+   "CG_symmetric": true,
+   "R_annihilates_W": true,
+   "rank_lbar_two_form": 2,
+   "DI_paired_span_rank": 23,
+   "cone_tangent_dim": 23,
+   "DI_saturation_covectors_C_G_lam_rank": 9,
+   "DI_paired_annihilate_saturation_covectors": true
+  },
+  {
+   "rank_constraints": 9,
+   "dim_R": 23,
+   "dim_W": 9,
+   "CG_symmetric": true,
+   "R_annihilates_W": true,
+   "rank_lbar_two_form": 2,
+   "DI_paired_span_rank": 23,
+   "cone_tangent_dim": 23,
+   "DI_saturation_covectors_C_G_lam_rank": 9,
+   "DI_paired_annihilate_saturation_covectors": true
+  },
+  {
+   "rank_constraints": 9,
+   "dim_R": 23,
+   "dim_W": 9,
+   "CG_symmetric": true,
+   "R_annihilates_W": true,
+   "rank_lbar_two_form": 2,
+   "DI_paired_span_rank": 23,
+   "cone_tangent_dim": 23,
+   "DI_saturation_covectors_C_G_lam_rank": 9,
+   "DI_paired_annihilate_saturation_covectors": true
+  }
+ ],
+ "selection_rules": {
+  "rule": "theta budget 9+rho; vanishes if the lowest supplied theta-degree exceeds the budget",
+  "corners": [
+   {
+    "R": [
+     "R0",
+     "R0"
+    ],
+    "rho": 0,
+    "D": 0,
+    "legs": "flux or Q Lambda_s, psi, psi",
+    "theta_needed": 9,
+    "lowest_supplied": 11,
+    "vanishes": true,
+    "parity_ok": true
+   },
+   {
+    "R": [
+     "R0",
+     "R1"
+    ],
+    "rho": 1,
+    "D": 1,
+    "legs": "flux or Q Lambda_s, psi, psi",
+    "theta_needed": 10,
+    "lowest_supplied": 10,
+    "vanishes": false,
+    "parity_ok": true
+   },
+   {
+    "R": [
+     "R0",
+     "R2"
+    ],
+    "rho": 2,
+    "D": 0,
+    "legs": "flux or Q Lambda_s, psi, psi",
+    "theta_needed": 11,
+    "lowest_supplied": 11,
+    "vanishes": false,
+    "parity_ok": true
+   },
+   {
+    "R": [
+     "R1",
+     "R1"
+    ],
+    "rho": 2,
+    "D": 2,
+    "legs": "flux or Q Lambda_s, psi, psi",
+    "theta_needed": 11,
+    "lowest_supplied": 9,
+    "vanishes": false,
+    "parity_ok": true
+   },
+   {
+    "R": [
+     "R1",
+     "R2"
+    ],
+    "rho": 3,
+    "D": 1,
+    "legs": "flux or Q Lambda_s, psi, psi",
+    "theta_needed": 12,
+    "lowest_supplied": 10,
+    "vanishes": false,
+    "parity_ok": true
+   },
+   {
+    "R": [
+     "R2",
+     "R2"
+    ],
+    "rho": 4,
+    "D": 0,
+    "legs": "flux or Q Lambda_s, psi, psi",
+    "theta_needed": 13,
+    "lowest_supplied": 11,
+    "vanishes": false,
+    "parity_ok": true
+   }
+  ]
+ },
+ "toy_lemma_all_equal": true
+}

@@ -1,0 +1,2 @@
+('A', 'C', None) ('B', 'C', None) [P2P2] equal at 4 random Gram points mod p: True
+('C', 'A', None) ('C', 'B', None) [P2P2] equal at 4 random Gram points mod p: True

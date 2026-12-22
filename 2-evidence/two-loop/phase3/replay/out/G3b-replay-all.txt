@@ -1,0 +1,219 @@
+$ cd work/audit-paper3-g3b && bash replay_all.sh
+# exit 1, 14.3 s
+--- stdout ---
+{
+ "v_dot_h8": "0",
+ "v_dot_h9": "0",
+ "v_dot_R": "1",
+ "null": true,
+ "conserved": true,
+ "n_sq": -2,
+ "s_sq": 2,
+ "s_dot_n": 0,
+ "all_in_H9": true,
+ "all_in_e8": true,
+ "gens_in_H9": true,
+ "last_gen_sq": "2",
+ "H9_gram_det": "2",
+ "H9_gens_rank": 9,
+ "e8_dim": 8,
+ "e8_gram_det_nonzero": true,
+ "s_in_H9": true,
+ "rank_momenta": 5,
+ "gram_rank": 2,
+ "full_neutral_sum_mass": [
+  "0",
+  "0"
+ ],
+ "proper_channels": 508,
+ "proper_channels_zero_mass": 0,
+ "input_zip_sha256": "a4d3649c7eb9e4678d8a3c737086c4b1f517c87d8d658075f2c136410dfac4be"
+}
+{
+ "a12_row_consistent": {
+  "rank_D": 4,
+  "kernel_dim": 2,
+  "I": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "J": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "f_on_boundaries": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "f_on_O": "1"
+ },
+ "a12_row_when_kernel_inclusion_fails": {
+  "rank_D": 4,
+  "kernel_dim": 2,
+  "I": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "J": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "f_on_boundaries": [
+   "0",
+   "0",
+   "0",
+   "6/7",
+   "0"
+  ],
+  "f_on_O": "1"
+ },
+ "a13_reordered_row": {
+  "I2": [
+   8,
+   7,
+   6,
+   5
+  ],
+  "on_boundaries": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "on_O": "1",
+  "f1_on_random_Z": "-147485438282157/318320079539",
+  "f2_on_random_Z": "4070891393536824/6973426987009"
+ },
+ "b8_vs_p2": [
+  {
+   "rank_M": 5,
+   "F_equals_P2_projector_row": true,
+   "F_kills_M": true,
+   "F_on_o": "1",
+   "w_equals_h0_times_Po": true
+  },
+  {
+   "rank_M": 5,
+   "F_equals_P2_projector_row": true,
+   "F_kills_M": true,
+   "F_on_o": "1",
+   "w_equals_h0_times_Po": true
+  }
+ ],
+ "b9_coset": [
+  {
+   "M_Cstar_equals_o": true,
+   "cramer_formula_matches": true,
+   "N_Cstar_minus_N_C0_in_N_kerM": true,
+   "h_order": 4,
+   "h_formula": 4,
+   "pivot_free_equals_hierarchical_min_norm": true,
+   "pivot_free_same_coset_as_lexicographic": true
+  },
+  {
+   "M_Cstar_equals_o": true,
+   "cramer_formula_matches": true,
+   "N_Cstar_minus_N_C0_in_N_kerM": true,
+   "h_order": 4,
+   "h_formula": 4,
+   "pivot_free_equals_hierarchical_min_norm": true,
+   "pivot_free_same_coset_as_lexicographic": true
+  }
+ ],
+ "b9_coset_inconsistent_source": {
+  "M_Cstar_equals_o": false,
+  "cramer_formula_matches": true,
+  "N_Cstar_minus_N_C0_in_N_kerM": null
+ },
+ "d0_factorisation_holds": true,
+ "d0_factorisation_fails_if_kerD0_not_in_kerg": true
+}
+{'claim_even_l_nonzero': True, 'claim_odd_l_zero': True, 'ranges': {'binary_l_max': 22, 'harmonic_l_max': 12}, 'binary_formula_agrees': True, 'reflection_on_zonal': {1: '-1', 2: '1', 3: '-1', 4: '1', 5: '-1', 6: '1', 7: '-1', 8: '1'}, 'reflection_on_weight_minus2': '1', 'angular_all_agree': True, 'b9_zero_recoil_table_matches': True}
+{0: '-2', 2: '2/3', 4: '-4/15', 6: '16/105', 8: '-32/315', 10: '256/3465', 12: '-512/9009', 14: '2048/45045', 16: '-4096/109395', 18: '65536/2078505', 20: '-131072/4849845', 22: '524288/22309287', 24: '-1048576/50702925'}
+{"gamma_words": ["IIIIE", "IIIIX", "IIIXZ", "IIIZZ", "IIEEZ", "IEXEZ", "XEZEZ", "ZEZEZ", "EIZEZ", "EXXEZ", "EZXEZ"], "clifford_relations": true, "C_gamma_symmetric": true, "spin3_preserves_C": true, "fock_joint_kernel_dims": null, "fock_nonmaximal_isotropic_dims": null, "all_fixtures_lagrangian": true, "collinear_control_fails": true}
+{'fixture0': ([16, 16, 16, 16], 32, 3), 'fixture0_lorentz_rotated': ([16, 16, 16, 16], 32, 8), 'fixture1': ([16, 16, 16, 16], 32, 3), 'fixture1_lorentz_rotated': ([16, 16, 16, 16], 32, 8), 'fixture2': ([16, 16, 16, 16], 32, 3), 'fixture2_lorentz_rotated': ([16, 16, 16, 16], 32, 8), 'fixture3': ([16, 16, 16, 16], 32, 3), 'fixture3_lorentz_rotated': ([16, 16, 16, 16], 32, 8), 'fixture4': ([16, 16, 16, 16], 32, 3), 'fixture4_lorentz_rotated': ([16, 16, 16, 16], 32, 8), 'collinear_control': ([16, 16, 16, 16], 16, 2)}
+{"gamma_words": ["IIIIE", "IIIIX", "IIIXZ", "IIIZZ", "IIEEZ", "IEXEZ", "XEZEZ", "ZEZEZ", "EIZEZ", "EXXEZ", "EZXEZ"], "clifford_relations": true, "C_gamma_symmetric": true, "spin3_preserves_C": true, "fock_joint_kernel_dims": {"n=2": 1, "n=3": 1, "n=4": 1, "n=5": 1, "n=6": 1}, "fock_nonmaximal_isotropic_dims": {"n=2,drop1": 2, "n=3,drop1": 2, "n=4,drop1": 2, "n=5,drop1": 2}, "all_fixtures_lagrangian": null, "collinear_control_fails": null}
+{}
+{"4": {"formal_total": 184756, "formal_claimed": 184756, "candidates": 5927, "candidates_claimed": 5927, "agree": true}, "5": {"formal_total": 3268760, "formal_claimed": 3268760, "candidates": 10571, "candidates_claimed": 10571, "agree": true}, "6": {"formal_total": 44352165, "formal_claimed": 44352165, "candidates": 9150, "candidates_claimed": 9150, "agree": true}, "7": {"formal_total": 472733756, "formal_claimed": 472733756, "candidates": 3830, "candidates_claimed": 3830, "agree": true}, "8": {"formal_total": 4076350421, "formal_claimed": 4076350421, "candidates": 703, "candidates_claimed": 703, "agree": true}, "9": {"formal_total": 29248649430, "formal_claimed": 29248649430, "candidates": 46, "candidates_claimed": 46, "agree": true}}
+{
+"A12_local_primary_rows": true,
+"A12_total_probe_design": true,
+"A12_rank_lower_endpoint": true,
+"A12_upper_endpoint_equals_stationary_ceiling_plus_O": true,
+"A12_gap_percent_0.00563": true,
+"A13_residual_rank_lower_bound": true,
+"A13_extra_local_bounds": true,
+"A13_rigid_probes_equal_u_after_nine": true,
+"A13_support_ceiling_equals_residual_plus_rigid": true,
+"A13_support_gap_equals_A12_rank_gap": true,
+"A13_quoted_7.7008e29": true,
+"A13_quoted_7.7276e29": true,
+"A13_quoted_3.6035e30": true,
+"A13_quoted_3.6061e30": true,
+"A13_quoted_2.2952e30": true,
+"A13_quoted_2.2980e30": true,
+"A13_quoted_2.3060e30_both": true,
+"A13_quoted_dense_1.1041e43": true,
+"A13_quoted_dense_rational_3.4784e44": true,
+"A13_all_direct_2.3393e30": true,
+"A13_largest_ninth_rank": true,
+"A13_factor_4.46e21": true,
+"A13_other_physical_4.8016e29": true,
+"A13_51_days": true,
+"A12_dense_9.69e38": true,
+"A13_dense_1.020e35": true,
+"A12_short_bubble_sum_zero": true,
+"A15_shape_determinant": true,
+"A13_fixture_null_conserved": true,
+"A13_fixture_stu": true,
+"A13_quartic_forecast_parts": true,
+"A15_1.15_days": true,
+"A15_compensation_is_minus_selfenergy": true,
+"A15_raw_contact_pole_minus_1_16": true
+}
+ALL OK
+upper-sumV 749 factor 4.456465605032207e+21 2.7786784141239617e+21
+C13a sec-tests.tex 1 0 True True True False
+C13b sec-tests.tex 1 0 True True True False
+C1 main.tex 1 0 True True True False
+C2 sec-intro.tex 1 0 True True True False
+C3 sec-intro.tex 1 0 True True True False
+C4 sec-intro.tex 1 0 True True True False
+C5 sec-intro.tex 1 0 True True True False
+C6 sec-intro.tex 1 0 True True True False
+C7 sec-classical.tex 1 0 True True True False
+C8 sec-classical.tex 1 0 True True True False
+C9 sec-classical.tex 1 1 True True True True
+C10 sec-classical.tex 1 0 True True True False
+C11 sec-tests.tex 1 1 True True True True
+C12 sec-remains.tex 1 0 True True True False
+C14 sec-tests.tex 1 0 True True True False
+C15 sec-tests.tex 1 1 True True True True
+C16 app-evidence.tex 1 0 True True True False
+C17 app-audits.tex 1 0 True True True False
+blocks 18 FAIL
+patched copy written to out/patched-src
+Output written on main.pdf (38 pages, 561054 bytes).
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/work/audit-paper3-g3b/scripts/g3b_hashes.py", line 23, in <module>
+    p = ws/rel; lines.append(f'{hashlib.sha256(p.read_bytes()).hexdigest()}  I8-workspace/{rel}')
+  File "<python3.10>/pathlib.py", line 1126, in read_bytes
+    with self.open(mode='rb') as f:
+  File "<python3.10>/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '<phase3>/archive/README.md'
+

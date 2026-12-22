@@ -1,0 +1,19 @@
+# I8 — completed four-plane six-point order-two body for the seven-point control
+
+Start 2026-11-07 20:38:07 UTC. Next fixed checkpoint 04:38:07 UTC. W=<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project. Earlier outputs at 02:02 (global sextic certificate and data), 02:07/02:15 (three-R4 primitive and simultaneous-cut map), 02:26/02:30 (seven-point scalar image and first local obstruction target) remain in force. The 02:41 handoff documents the full rational pole recursion at six points.
+
+**Result.** Under the audited existence of the order-two lift and its physical factorization/normalization, its full all-state six-point four-plane restriction is determined. In the seven-column order of work/six-lower-contact-14.json its regular contact correction to the Cartan pole body is
+
+    c · (0, 0, −1/864, 1/12960, −1/77760, −1/144, 0).
+
+Keep c multiplying the homogeneous-seed poles and λ² multiplying the two-R4 exchange poles. All source and contact equations were formed before imposing a ratio. The physical calibration of the broken Spin8 generator separately gives the Cayley multiplier 1/4 and chiral residual octic orientation −1. At a five-point three-plane frame choose residual vector r by (λrow1 wedge λrow2) wedge r=star(tildeλrow1 wedge tildeλrow2), with r²=1. The classical outer waves vanish, and both outer R4 waves equal 6. On the Cayley four-form φ_raw=sum of the seven octonionic generator two-forms squared, the broken generator gives 18 times its value on the vacuum in degree 2 and −18 times its value on the volume in degree 6. The five-point physical middle coefficient is −4/3. This fixes φ_phys=φ_raw/4, with the physical orientation on the eight residual spinors opposite the ordered octonionic volume. The six-point rank computation also determines these identifications independently.
+
+**Exact certificate.** On six rational nondegenerate three-plane frames the complete broken-generator equations have seven contact columns and six known pole columns (MHV, Cayley, seed octic, exchange octic, opposite MHV, opposite Cayley). An integral-reduction 12-square minor is 786 mod 1009. The rational nullspace vector, normalized to the MHV coefficient one, equals
+
+    (0,0,−1/864,1/12960,−1/77760,−1/144,0 ; 1,1/4,−1,−10/3,1,1/4).
+
+Direct rational multiplication checks all 6,144 equations. The ratio of the two octic entries derives the compatibility equation 3λ²=10c in the stated unit lower-body normalization. The M-theory value is an independent check of that equation. The polynomial contact coefficients above remain expressed in c. Conditional existence of the physical amplitude plus the established complete seven-dimensional contact upper bound and the injective finite map make the solution unique on the entire four-plane locus. Testing six frames alone would not prove unconditional global existence.
+
+**Files.** In W/work the lower pole sums are six_mhv_reconstruction.py, six_cayley_reconstruction.py, six_octic_reconstruction.py and their three rational JSON controls. The seven tableau columns and prior injectivity are six_lower_contact_control.py and six-lower-contact-14.json. The actual boundary assembly, rational full matrices, rank/solve producer and compact receipt are six_four_plane_contact.py, six-four-plane-spin8.json, six_four_plane_solve.py, six-four-plane-solution.json. The restored six-point class is suitable for the 2|5 chart where its six-point side lies in a four-plane.
+
+**Next.** Implement the generic four-plane exterior-wave evaluator including Fourier duals and check relabelling/frame covariance. Extend this actual input to a dense five-plane six-momentum frame. The lower contact uniqueness result from 02:15 removes any full homogeneous ambiguity, but four-plane values alone require control of the first five-plane normal jet for the rational pole body. The complete seven-point obstruction and full order-three lift are still open.

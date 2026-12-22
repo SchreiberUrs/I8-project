@@ -1,0 +1,41 @@
+ghost-number-one monomial types at two loops (dimension 3), antifield independent:
+  xi   fields                 #der   charge  Lorentz 
+  0    c                      2      0       True     <-- candidate
+  0    phi c                  1      1       False    
+  0    phib c                 1      -1      False    
+  0    A c                    1      0       True     <-- candidate
+  0    phi phi c              0      2       True     
+  0    phi phib c             0      0       True     <-- candidate
+  0    phi A c                0      1       False    
+  0    phib phib c            0      -2      True     
+  0    phib A c               0      -1      False    
+  0    A A c                  0      0       True     <-- candidate
+  1    psi                    1      1       True     
+  1    psib                   1      -1      True     
+  1    lam                    1      0       True     <-- candidate
+  1    phi psi                0      2       True     
+  1    phi psib               0      0       True     <-- candidate
+  1    phi lam                0      1       True     
+  1    phib psi               0      0       True     <-- candidate
+  1    phib psib              0      -2      True     
+  1    phib lam               0      -1      True     
+  1    psi A                  0      1       True     
+  1    psib A                 0      -1      True     
+  1    A lam                  0      0       True     <-- candidate
+
+candidates (neutral Lorentz scalars), each with coefficient e^(n_f+2):
+    c d d
+    A c d
+    phi phib c
+    A A c
+    xi lam d
+    xi phi psib
+    xi phib psi
+    xi A lam
+
+Reading (see REPORT section 5.1):
+   xi psi phib (+h.c.)   = s0 of  e^4 phibar phi          [the term found in the continued schemes]
+   xi lam A  and  c A d  = the two pieces of s0 of e^4 A^2/2   [absent: gauge invariance / shift argument]
+   xi lam d,  c d d      = total derivatives
+   c phi phib, c A A     = odd under charge conjugation: excluded
+

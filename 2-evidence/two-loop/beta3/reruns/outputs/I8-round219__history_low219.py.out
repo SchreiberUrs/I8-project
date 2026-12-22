@@ -1,0 +1,10 @@
+Sym2 F, doubled weights [((0, 0, 0, 0, 0), 1), ((2, 2, 2, 0, 0), 1), ((2, 2, 2, 2, 0), 1), ((4, 0, 0, 0, 0), 1), ((4, 2, 2, 2, 2), 1), ((4, 4, 0, 0, 0), 1), ((4, 4, 2, 2, 2), 1), ((4, 4, 4, 0, 0), 1), ((4, 4, 4, 4, 0), 1)]
+targets FF.dF FF.R F.UU [0, 1, 3]
+spinor inputs 5
+Clifford, alternating adjoint and null curl conventions verified
+columns [(2, 0, 0), (2, 0, 1), (2, 0, 2), (1, 1, 0), (1, 1, 2)]
+[0, 0, 2, 0, 4]
+[-336, 336, 168, -672, 0]
+[-80, 80, 8, -160, -144]
+[-24, 96, 48, 0, 0]
+four-column determinants by omitted column [-10321920, 2580480, 0, -3870720, 0]

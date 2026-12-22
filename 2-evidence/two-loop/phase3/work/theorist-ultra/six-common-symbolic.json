@@ -1,0 +1,15 @@
+{
+  "polarizations": [
+    6,
+    1,
+    1
+  ],
+  "integer_relation_sha256": "00e170ef790e316e225b91b231f1f9bfb10138614ea5a916402a10d428357c9b",
+  "raw_binary_nonzeros": 440,
+  "source80_factor": "1701",
+  "terms": 448,
+  "interior_survivors": 1278961,
+  "visited_monomials": 932244,
+  "nonzero_coefficients": 0,
+  "elapsed_seconds": 108.0
+}

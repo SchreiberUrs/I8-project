@@ -1,0 +1,5 @@
+p1p2_mutation S plane2 total: {'(0, 1, 0, 0, 3, 0, -1)': '[Fraction(5046272, 9), Fraction(-20242432, 81), Fraction(2809856, 81), Fraction(-114688, 81)]'}
+p1p2_mutation S plane10 total: {'(0, 1, 0, 0, 3, 0, -1)': '[Fraction(5046272, 9), Fraction(-127705088, 405), Fraction(7970816, 135), Fraction(-1490944, 405)]'}
+p1p2_mutation S ambient total: {'(0, 1, 0, 0, 3, 0, -1)': '[Fraction(5046272, 9), Fraction(-841004863744, 1699299), Fraction(79673544317535872, 693186544575), Fraction(22852829270703872, 1221328673775)]', '(0, 0, 2, 0, 4, -2, 0)': '[Fraction(0, 1), Fraction(-271546, 5103), Fraction(-4816153379, 1285956), Fraction(-3594006819197, 648121824)]'}
+p1p2_mutation S regmut total: {'(0, 1, 0, 0, 3, 0, -1)': '[Fraction(5046272, 9), Fraction(-632835422336, 1699299), Fraction(57096112349604736, 693186544575), Fraction(-9237140157520864, 15388741289565)]', '(0, 0, 2, 0, 4, -2, 0)': '[Fraction(0, 1), Fraction(-135773, 5103), Fraction(-2464560905, 2571912), Fraction(-120030948335, 1296243648)]'}
+time 52s result sha256: 89c1d94d9d0c3a27f5f3e42afd853ae0aa10717c57b775d4761fa4f7b571f3f2

@@ -1,0 +1,40 @@
+{
+ "type": [
+  4,
+  1
+ ],
+ "lagrangian": [
+  6,
+  2,
+  1,
+  1
+ ],
+ "orbital": [
+  1,
+  1
+ ],
+ "spin_type": [
+  3,
+  0
+ ],
+ "indices": [
+  0,
+  0,
+  0
+ ],
+ "depth": 0,
+ "rank2_coordinates": [
+  "0",
+  "0",
+  "8",
+  "0",
+  "0",
+  "16"
+ ],
+ "input_hashes": {
+  "B7_collinear_edge.py": "6fbd21413e7ac2b6024c13929c8db932359af35fdf11c53644fd948a7fcc652c",
+  "B5_overlap_hook.py": "09ddffe42731180c3bac451463374b0f9f675bd736ee819ad90b795494a6c7e2",
+  "seven_exact_target_basis.py": "ffb69d86d7307c27802cbd1dbb6e30a8149c1b67b13b8b221d438967e277cb31",
+  "seven_physical_coupling.py": "242dd860b8b60c994b735521907cf9441590bd50de8b76666f50851ac07f5d36"
+ }
+}

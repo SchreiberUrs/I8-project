@@ -1,0 +1,62 @@
+{
+  "n": 10,
+  "rank": 2,
+  "ps": [
+    [
+      1,
+      -2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      -5
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      -5
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      -18,
+      6
+    ]
+  ],
+  "ordered_words": 3628800,
+  "short_species_words_per_long": 6,
+  "strict": "-1429281229166442547771341056/41496788025",
+  "pole_orientation_difference": "-2227804676056688541777418332992/137561852302875",
+  "tensor_recurrence": {
+    "subset_rows": 8151,
+    "label_joins": 10240,
+    "tensor_joins": 57012,
+    "polynomial_terms_at_full": 447
+  },
+  "poly_sha256": "a746b64b1c19d956aba303c2f6d58de15e025ba66bb5f61bf0905b7d1efa39be",
+  "recurrence_seconds": 13.010532100015553,
+  "angular_seconds": 0.04817919997731224,
+  "control": {},
+  "seconds": 13.06077519999235,
+  "scope": "one numbered long path with common transverse three-form; the full four-channel short bubble has its A12 weights; no unmeasured calibration or full anomaly conclusion."
+}

@@ -1,0 +1,30 @@
+[PASS] C1 R x C^5, two loops V=12 E=13 legs=10
+[PASS] C1 R x C^5, one loop  V=7 E=7 legs=7
+[PASS] C1 legs = 3L+4 for L=1..6 
+     (for comparison: R x C^2 gives (6, 7, 4) ; R x C^3 gives (8, 9, 6) )
+[PASS] C2 legs-4 = weight/3 for all (L,j) 
+[PASS] C2 weight 18: (L,j)=(0,3) and (2,0) both at ten legs 
+[PASS] C3 deg(dbar) = -1 from gamma dbar mu 
+[PASS] C3 beta dbar nu has degree 0 
+[PASS] C3 mu mu d gamma has degree 0 
+[PASS] C3 deg J = -6 
+[PASS] C3 deg of candidate tw(S1) = gamma c4(dd mu) is -2 
+[PASS] C3 antibracket has degree -1 
+[PASS] C3 odd form count: S1 (5 legs) = -2, S2 (7 legs) = -4, S3 (9 legs) = 0, O (10 legs) = -1 (mod 6) 
+[PASS] C3 leading components: deg S2 = 2 deg S1 = -4, deg O = -7 
+[PASS] C3 external (mu,gamma) content (11-2j, 2j-1), 1<=j<=5 {1: (9, 1), 2: (7, 3), 3: (5, 5), 4: (3, 7), 5: (1, 9)}
+[PASS] C3 degree of the j-component equals degree of content (form count 2j-1) {0: -1, 1: -7, 2: -13, 3: -19, 4: -25, 5: -31}
+[PASS] C3 first/second order never meet an obstruction degree; third order does 
+[PASS] C3 leading c4 candidate feeds j=1 (content 9 mu, 1 gamma) 
+[PASS] C3 released fixture (9 form slots, 1 vector slot) is j=5, degree -31 
+[PASS] C4 five theta shapes [(1, 6, 6), (2, 5, 6), (3, 4, 6), (3, 5, 5), (4, 4, 5)]
+[PASS] C5 scalar theta moments reproduce the quoted values ['1/633600', '1/1140480', '1/1330560', '1/3193344', '1/3991680']
+[PASS] C6 p2/p1^2 = 3/10 
+[PASS] C6 |p3/p1^3| = 3/70 
+[PASS] C6 10 p2 = 3 p1^2 and 7 |p3| = |p1| p2 
+[PASS] C6 3/10 = (3!)^2/5! 
+[PASS] C7 one-loop vertex: 6V = 5E + 6, six legs 
+[PASS] C7 one-loop vertex content (6-2j mu, 2j gamma), degree -6j {0: (6, 0), 1: (4, 2), 2: (2, 4), 3: (0, 6)}
+[PASS] C7 one-loop obstruction content (7-2j mu, 2j gamma), degree -6j-1 {0: (7, 0), 1: (5, 2), 2: (3, 4), 3: (1, 6)}
+[PASS] C7 two-loop vertex: nine legs, odd form count 2j-1 
+ALL PASS

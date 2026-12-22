@@ -1,0 +1,99 @@
+{
+  "raw_nine_plane_by_physical_slots": {
+    "0": {
+      "susy": 0,
+      "diffeomorphism": 0,
+      "two_form": 0
+    },
+    "1": {
+      "susy": 35009694720,
+      "diffeomorphism": 10906340445,
+      "two_form": 54531702225
+    },
+    "2": {
+      "susy": 41385514897520640,
+      "diffeomorphism": 19285911596276622,
+      "two_form": 96429557981383110
+    },
+    "3": {
+      "susy": 2252622808132995133440,
+      "diffeomorphism": 1166497710767675984313,
+      "two_form": 5832488553838379921565
+    },
+    "4": {
+      "susy": 21554962654307030339263488,
+      "diffeomorphism": 12232448032083180873882471,
+      "two_form": 61162240160415904369412355
+    },
+    "5": {
+      "susy": 66935306977340943504109125632,
+      "diffeomorphism": 41095361746042132188726747450,
+      "two_form": 205476808730210660943633737250
+    },
+    "6": {
+      "susy": 93155575826356796813112054266880,
+      "diffeomorphism": 61277531475246209573630997739725,
+      "two_form": 306387657376231047868154988698625
+    },
+    "7": {
+      "susy": 70556271049836971450823588491304960,
+      "diffeomorphism": 49352715356954993663082526836399753,
+      "two_form": 246763576784774968315412634181998765
+    },
+    "8": {
+      "susy": 33024881395056553194212549287441543168,
+      "diffeomorphism": 24416599155931770984761239402928974719,
+      "two_form": 122082995779658854923806197014644873595
+    },
+    "9": {
+      "susy": 10435326055362851271799943969666499667968,
+      "diffeomorphism": 8114814407503301490684976551281887245120,
+      "two_form": 40574072037516507453424882756409436225600
+    }
+  },
+  "total_lower": 59304104110410866076136273553286415064604,
+  "raw_ambient_by_total_slots": {
+    "1": {
+      "ordinary_before_total_divergences": 6940398465,
+      "field_antifield_primary_ghost": 0
+    },
+    "2": {
+      "ordinary_before_total_divergences": 15313702396034328,
+      "field_antifield_primary_ghost": 530995565100
+    },
+    "3": {
+      "ordinary_before_total_divergences": 952342432068717263805,
+      "field_antifield_primary_ghost": 2039789445305657760
+    },
+    "4": {
+      "ordinary_before_total_divergences": 9517623683548756323162615,
+      "field_antifield_primary_ghost": 166318680295826217642450
+    },
+    "5": {
+      "ordinary_before_total_divergences": 29611137575797272168816795499,
+      "field_antifield_primary_ghost": 1998850940465708033178119382
+    },
+    "6": {
+      "ordinary_before_total_divergences": 40424817422085674620377180174560,
+      "field_antifield_primary_ghost": 7132522808156316062459806783340
+    },
+    "7": {
+      "ordinary_before_total_divergences": 29693466771174904902148830425866865,
+      "field_antifield_primary_ghost": 10851411770094406558576295004325978
+    },
+    "8": {
+      "ordinary_before_total_divergences": 13394115520549812821247198994564303625,
+      "field_antifield_primary_ghost": 8714388340833448577013693064717439914
+    },
+    "9": {
+      "ordinary_before_total_divergences": 4064719926980715045435502399262040534071,
+      "field_antifield_primary_ghost": 4239550785862796969612121330490685554224
+    },
+    "10": {
+      "ordinary_before_total_divergences": 886461693523660738049990625896834440208336,
+      "field_antifield_primary_ghost": 1373600635334412960871316886032394997821514
+    }
+  },
+  "ambient_count": 2268388748667246095370719872319542753651831,
+  "caption": "Raw noninvariant polynomial coefficients after Bose statistics. Ghost-free ordinary columns retain divergences; admissibility and covariance can reduce both spaces."
+}

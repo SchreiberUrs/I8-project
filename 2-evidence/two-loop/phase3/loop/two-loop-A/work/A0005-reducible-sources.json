@@ -1,0 +1,24 @@
+{
+  "script_sha256": "970253cc424d07c9ed5e79c3f58b9019c2dee0c9d5f79cbc85cb742fac2e3b86",
+  "spacetime_test_dimension": 5,
+  "nonzero_first_variations": [
+    30,
+    50,
+    50,
+    34,
+    4
+  ],
+  "four_ghost_scalar_source": {
+    "78": "6604",
+    "86": "2288",
+    "90": "-364",
+    "92": "-1456"
+  },
+  "nonzero_second_variations": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,10 @@
+{
+ "prime": 1048571,
+ "results": {
+  "b0 (5 cut momenta): normal directions reached (generic t)": 0,
+  "R1 (11 x 3 r-slots): normal directions reached (generic t)": 6,
+  "9 generic R1 combinations: extra t-order": "det identically 0 (degenerate modulo T_lambda)",
+  "5 b0 (cut momenta) + 4 generic R1: extra t-order": "det identically 0 (degenerate modulo T_lambda)",
+  "4 b0 combinations + 5 generic R1: extra t-order": "det identically 0 (degenerate modulo T_lambda)"
+ }
+}

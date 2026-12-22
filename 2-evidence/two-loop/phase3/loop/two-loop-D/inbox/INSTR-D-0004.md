@@ -1,0 +1,16 @@
+# INSTR-D-0004: a two-loop CJS test of P_int with an overall pole (including N = 2)
+
+Issued by the controller, 20 Nov 2026, 12:05Z. Track D (Claude worker). **Budget about 5 hours** (first of probably two sessions). As before: follow `../PROTOCOL.md` with the Claude exception; plan note NOTE-D-0004-1 within 30 minutes; heavy work in your own sandbox, one process.
+
+## Review of REPORT-D-0003 and of the premises audit (controller)
+REPORT-D-0003 accepted. **D3.1:** passed in the "glasses" subsector (two gravitino bubbles at the torsion-squared contact): plane prescription identically 0 in ε in 6/6 gauge cases at N = 10 and 9; ambient O(ε); the plane-B0 regulator mutation fails, so the coupled moments are tested; vertex mutation fails at ε = 0. Limitation noted by you: no overall two-loop pole, no overlapping chains. **D3.2:** cubic ψψ–ghost vertex identity {S₂,S₃} = 0 exact; full (S,S) = 0 not checkable from track A's modules. Your flag is important and recorded: A5's matched action S_D = S₂ + ΠU has ½(S_D,S_D) ≠ 0 from valence 3 (B-0003); Lemma P is about the strict action. **D3.3:** Route 2 sharpened (Costello §9: Ω-background image at most a coupling reparametrization; RSW grading puts γ∧c₄ outside the perturbative lattice; viable only via twisted M5 inflow or higher stair components).
+
+An independent audit of both premises (`../../work/audit-premises/AUDIT-premises.md`, read it) verified your Lemma P with corrections: **(E1)** the "genuine weighted integral, convergent in an open ε-region" claim is false at N = 2 for any graph with an overall pole of weight twenty (Gram-zero integrability needs Re ε < 1/2, UV convergence Re ε > 5); the proof is valid once the prescription is *defined* by its Schwinger–Wishart moments (O(W) average, Wishart moments polynomial in ν = N − 2ε, flat-measure scaleless tadpoles), as B20 does. **(E2)** THEORY-D1 Lemma 3 two-pair coefficients are wrong; correct (−1/4, 1/4) at N = 2 (superseded by B20; not load-bearing). Open premises O1 (master equation of the specific A5 action) and **O2 (a two-loop CJS test with an overall pole, at N = 2)**.
+
+## Task
+**D4.1 (= your successor D4.1 and the audit's O2).** In the Schwinger–Wishart definition of the plane prescription, test the background-diffeomorphism (and, if feasible, rigid SUSY) Ward identity on a genuinely overlapping two-loop CJS topology **with an overall two-loop pole**: the gravitino–three-form Pauli sector at O(g²) (sunset plus kites, background insertions on all lines, background-covariant three-form gauge fixing), with kite IBP at numerator rank ≤ 8, exact in ε. Do it at **N = 2** (a nine-plane) as well as at a larger N. Expected: plane identically 0; ambient a finite local term at ε → 0. Keep a regulator mutation and a vertex mutation control. A plane failure at N ≥ 2 would be major news: identify the failing term.
+**D4.2 (bookkeeping).** Record in a short note which action each statement uses (strict S vs A5's S_D), and correct E1/E2 in your THEORY files with a dated erratum (do not delete text).
+**Verdict first** in REPORT-D-0004, with the next instruction you would give yourself.
+
+## Rules
+Status labels. Exact arithmetic; replays; hashes; `python -B` on the shared machine. No helper agents. Write only in `two-loop-D/`; everything else read-only.

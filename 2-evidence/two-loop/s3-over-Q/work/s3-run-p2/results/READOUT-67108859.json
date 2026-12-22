@@ -1,0 +1,12 @@
+{
+ "what": "I8 readout",
+ "prime": 67108859,
+ "orientations": [
+  1,
+  2
+ ],
+ "complete": true,
+ "passing_hypotheses": 17,
+ "orientation_relation": null,
+ "package_version": "1.0"
+}

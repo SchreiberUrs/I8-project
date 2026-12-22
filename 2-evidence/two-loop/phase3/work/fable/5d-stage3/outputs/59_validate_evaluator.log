@@ -1,0 +1,11 @@
+4 (1, 1, 1, 1) None 16 7202 evaluator == reference: True ; nothing outside the pattern: True ; nonzero: True
+4 (1, 1, 1, 2) 0 17 23580 evaluator == reference: True ; nothing outside the pattern: True ; nonzero: True
+4 (0, 1, 1, 1) 1 17 23580 evaluator == reference: True ; nothing outside the pattern: True ; nonzero: True
+5 (1, 1, 1, 1, 1) None 14 6360 evaluator == reference: True ; nothing outside the pattern: True ; nonzero: True
+5 (0, 1, 1, 1, 2) None 16 6407 evaluator == reference: True ; nothing outside the pattern: True ; nonzero: True
+5 (0, 1, 1, 2, 2) 0 15 2681 evaluator == reference: True ; nothing outside the pattern: True ; nonzero: True
+5 (1, 1, 1, 1, 2) 0 15 27966 evaluator == reference: True ; nothing outside the pattern: True ; nonzero: True
+5 (0, 1, 1, 1, 1) 1 15 27966 evaluator == reference: True ; nothing outside the pattern: True ; nonzero: True
+5 (0, 0, 1, 1, 2) 1 17 29098 evaluator == reference: True ; nothing outside the pattern: True ; nonzero: True
+matmul_p exact: True
+ALL CHECKS PASSED

@@ -1,0 +1,37 @@
+[
+  {
+    "path": "I8-workspace/work/toy-sym/BRIEF.md",
+    "sha256": "251ed0bb72a4c61f7f8983d39aee9ec36bb863616c0ca7466448eb9405dcf5c8",
+    "access": "read-only"
+  },
+  {
+    "path": "I8-workspace/work/toy-sym/scripts/ward8.py",
+    "sha256": "071daadc2daded4bef856215afa1352cb1fb25d16279f343354ce27878bce817",
+    "access": "read-only"
+  },
+  {
+    "path": "I8-workspace/work/toy-sym/scripts/ward8susy.py",
+    "sha256": "00d4b33607dc198dbc3d0e1390f155a741f7b2565d8c2c18646b589bc31161e3",
+    "access": "read-only"
+  },
+  {
+    "path": "I8/1-papers/src/order-three/sewing.tex",
+    "sha256": "be5d56c846497d5285112765fbbcadf1954a4bcf109b3236d1317ceac530af03",
+    "access": "read-only"
+  },
+  {
+    "path": "I8/1-papers/src/order-three/kernel.tex",
+    "sha256": "17c48b5eec0a39e1cfc90298f9dbf9ad6e2f2f41a524225b379aa601b9c8e47f",
+    "access": "read-only"
+  },
+  {
+    "path": "I8/2-evidence/order-three-code/README.md",
+    "sha256": "947baec50ad239943f162e02c805d51808998a0c774be29f8e8351e154d2a503",
+    "access": "read-only"
+  },
+  {
+    "path": "I8/2-evidence/README-for-agents.md",
+    "sha256": "253f73c593b26219128bb9c31b0e54c1e86c626d29a8d080b53ae6da2c9c1b17",
+    "access": "read-only"
+  }
+]

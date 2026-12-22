@@ -1,0 +1,12 @@
+shapes: B 262x419  G 262x787  ell 42x262  C 42x11
+1. ell.B exact zeros: 17598 of 17598
+   rank(ell) mod primes: [42, 42]
+2. rank(B) mod primes: [220, 220]  -> rank_Q(B) >= 220; with 42 independent exact left-null rows, rank_Q(B) <= 220
+   rank_Q(B) = 220 certified: True
+3. rank_Q(C) = 10 (exact);  left kernel of D(J) on the 262 tests has dimension 32
+4. a = u_a.ell exactly; u_a.C zeros: 11 of 11
+5. a(P): integer True, 1328 digits, mod 1009 = 950, matches release value: True
+   basis rows of the left kernel of D(J): 32; nonzero on P: 32
+   basis rows kill the sampled B columns exactly: True
+   u_a lies in the span of the kernel basis: True
+seconds: 33.5

@@ -1,0 +1,39 @@
+{
+  "cartan": {
+    "tangent_dimension": 26,
+    "cartan": true
+  },
+  "smooth_fixtures": [
+    {
+      "tangent_dimension": 23,
+      "affine_bivector_differential_rank": 16,
+      "projective_bivector_differential_rank": 15,
+      "projective_vertical_dimension": 8,
+      "T_nonzero": true,
+      "rank_of_vertical_T_contractions": 0,
+      "T_is_horizontal": true
+    },
+    {
+      "tangent_dimension": 23,
+      "affine_bivector_differential_rank": 16,
+      "projective_bivector_differential_rank": 15,
+      "projective_vertical_dimension": 8,
+      "T_nonzero": true,
+      "rank_of_vertical_T_contractions": 0,
+      "T_is_horizontal": true
+    },
+    {
+      "tangent_dimension": 23,
+      "affine_bivector_differential_rank": 16,
+      "projective_bivector_differential_rank": 15,
+      "projective_vertical_dimension": 8,
+      "T_nonzero": true,
+      "rank_of_vertical_T_contractions": 0,
+      "T_is_horizontal": true
+    }
+  ],
+  "affine_normal_line_exact_scalings": 5,
+  "pure_spinor_dimension": 23,
+  "normal_projective_fiber_dimension": 6,
+  "isotropic_two_plane_dimension": 15
+}

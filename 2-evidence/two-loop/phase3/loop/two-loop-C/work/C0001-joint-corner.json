@@ -1,0 +1,120 @@
+{
+ "A_two_cap_check": {
+  "radial_cap": "-delta/(delta + epsilon)",
+  "short_time_cap": "epsilon/(delta + epsilon)",
+  "abs_sum": "1"
+ },
+ "cap_fractions": {
+  "phi_s_over_1_plus_s": [
+   {
+    "eps_over_kappa_delta": "1",
+    "local_operation_weight": "1/2",
+    "gluing_contact_weight": "1/2",
+    "total": "1"
+   },
+   {
+    "eps_over_kappa_delta": "3",
+    "local_operation_weight": "1/4",
+    "gluing_contact_weight": "3/4",
+    "total": "1"
+   }
+  ],
+  "phi_s2_over_1_plus_s2": [
+   {
+    "eps_over_kappa_delta": "1",
+    "local_operation_weight": "1/2",
+    "gluing_contact_weight": "1/2",
+    "total": "1"
+   },
+   {
+    "eps_over_kappa_delta": "3",
+    "local_operation_weight": "1/10",
+    "gluing_contact_weight": "9/10",
+    "total": "1"
+   }
+  ]
+ },
+ "separate_agreement_two_ratios": [
+  {
+   "r1": "1",
+   "r2": "3",
+   "solutions": [
+    "{Z: 0}"
+   ]
+  },
+  {
+   "r1": "1",
+   "r2": "3",
+   "solutions": [
+    "{Z: 0}"
+   ]
+  }
+ ],
+ "homogeneous_corner_components": [
+  {
+   "e": 1,
+   "beta": 2,
+   "alpha": 1,
+   "alpha_e_minus_beta_plus_1": 0,
+   "class_": "resonant (log)",
+   "corner_integral": "log((delta/y0)**kappa)",
+   "corner_limit_if_convergent": null,
+   "kappa1_minus_kappa3": "-2*log(delta) + 2*log(y0)"
+  },
+  {
+   "e": 2,
+   "beta": 3,
+   "alpha": 1,
+   "alpha_e_minus_beta_plus_1": 0,
+   "class_": "resonant (log)",
+   "corner_integral": "log((delta/y0)**(kappa**2/2))",
+   "corner_limit_if_convergent": null,
+   "kappa1_minus_kappa3": "-4*log(delta) + 4*log(y0)"
+  },
+  {
+   "e": 1,
+   "beta": 3,
+   "alpha": 2,
+   "alpha_e_minus_beta_plus_1": 0,
+   "class_": "resonant (log)",
+   "corner_integral": "log((delta/y0)**kappa)",
+   "corner_limit_if_convergent": null,
+   "kappa1_minus_kappa3": "-2*log(delta) + 2*log(y0)"
+  },
+  {
+   "e": 1,
+   "beta": 1,
+   "alpha": 1,
+   "alpha_e_minus_beta_plus_1": 1,
+   "class_": "vanishing corner",
+   "corner_integral": "kappa*(delta - y0)",
+   "corner_limit_if_convergent": "0",
+   "kappa1_minus_kappa3": "-2*delta + 2*y0"
+  },
+  {
+   "e": 2,
+   "beta": 2,
+   "alpha": 2,
+   "alpha_e_minus_beta_plus_1": 3,
+   "class_": "vanishing corner",
+   "corner_integral": "kappa**2*(delta**3 - y0**3)/6",
+   "corner_limit_if_convergent": "0",
+   "kappa1_minus_kappa3": "-4*delta**3/3 + 4*y0**3/3"
+  },
+  {
+   "e": 1,
+   "beta": 3,
+   "alpha": 1,
+   "alpha_e_minus_beta_plus_1": -1,
+   "class_": "power divergent",
+   "corner_integral": "kappa/y0 - kappa/delta",
+   "corner_limit_if_convergent": null,
+   "kappa1_minus_kappa3": "-2/y0 + 2/delta"
+  }
+ ],
+ "radially_critical_component": {
+  "e": 0,
+  "inner_radial_integral_with_apex_cutoff_x0": "log(kappa*y/x0)",
+  "meaning": "radially critical: log(apex) at every proper time, not only at the corner"
+ }
+}

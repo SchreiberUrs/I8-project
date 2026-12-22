@@ -1,0 +1,63 @@
+{
+  "eleven_dimensional_block_counts": [
+    46410,
+    76176,
+    46410
+  ],
+  "projective_test": {
+    "full_affine_simplex_nodes": 184756,
+    "maximum_degree": 10,
+    "projective_ray_checks": 11,
+    "rational_sphere_integral": "-533042/2431"
+  },
+  "signed_degree_tests": [
+    {
+      "coefficient": "-7687",
+      "fermions": 2,
+      "labels": 5,
+      "positive_rational_rays": 11,
+      "signs": 8
+    },
+    {
+      "coefficient": "-53987",
+      "fermions": 4,
+      "labels": 5,
+      "positive_rational_rays": 11,
+      "signs": 2
+    }
+  ],
+  "sparse_derivative_jet_tests": [
+    {
+      "derivative_layouts_per_end": 10,
+      "literal_ordered_flavour_terms": 6400,
+      "result": [
+        23521,
+        -1737116,
+        -2740314,
+        -1335494
+      ],
+      "sequential_block_counts": [
+        30,
+        36,
+        30
+      ],
+      "space": 1
+    },
+    {
+      "derivative_layouts_per_end": 28,
+      "literal_ordered_flavour_terms": 50176,
+      "result": [
+        577921,
+        -2583928,
+        -2788896,
+        668367
+      ],
+      "sequential_block_counts": [
+        168,
+        225,
+        168
+      ],
+      "space": 2
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+$ cd loop/two-loop-A/work && <python3.12> -B -X utf8 A0011_ten.py
+# exit 0, 0.3 s
+--- stdout ---
+{
+ "prime": 65537,
+ "new_test": "B7 first hard flag, 3321 raised k1 B0",
+ "marked_contacts_and_inner": [
+  [
+   12289,
+   55293,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   16386,
+   13803,
+   15221,
+   12028,
+   25867,
+   47120,
+   13682,
+   0
+  ],
+  [
+   0,
+   0,
+   16386,
+   13803,
+   15221,
+   12028,
+   25867,
+   47120,
+   13682,
+   0
+  ],
+  [
+   16384,
+   30720,
+   52424,
+   10087,
+   22822,
+   63282,
+   29980,
+   27725,
+   57730,
+   0
+  ]
+ ],
+ "GX_outer_Q": "4096",
+ "full_first_higher": [
+  28673,
+  20476,
+  19659,
+  37693,
+  53264,
+  21801,
+  16177,
+  56428,
+  23653
+ ],
+ "columns": [
+  "h0",
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "h5",
+  "h6",
+  "h7",
+  "GX"
+ ],
+ "minor_rows": [
+  "3330",
+  "3210 a",
+  "3210 b",
+  "3210 d",
+  "higher"
+ ],
+ "minor_columns": [
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "h0"
+ ],
+ "minor_matrix": [
+  [
+   64025,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   30274,
+   7577,
+   0
+  ],
+  [
+   0,
+   8064,
+   18413,
+   30589,
+   0
+  ],
+  [
+   0,
+   0,
+   35195,
+   10012,
+   0
+  ],
+  [
+   20476,
+   19659,
+   37693,
+   53264,
+   28673
+  ]
+ ],
+ "minor_det": 28900,
+ "characteristic_zero_ranks_H_HGX": [
+  5,
+  5
+ ],
+ "old_fill_residual_mod_p": 15409,
+ "additional_h0_fill_mod_p": 12830,
+ "characteristic_zero_membership": "The old nine-row identity over Q persists after adding the exact new residual divided by the new nonzero h0 coordinate times h0. This rule includes either quintic continuation in the allowed image.",
+ "sha256": {
+  "A0011-nine.json": "ceec39137081560777575bd0ba559b70c6285b36c1a0eaa086837803da5aec2e",
+  "A0011-low-mhv.json": "fbfcaf660d4b55e1b255e75453b3f791ceac40be93b1fdf819b1c32df34d4015",
+  "A0011-wall-audit.json": "17f144581281dd33045738ab9aef4186435c6e479051fec7c9614da52145af4d",
+  "A0011_ten.py": "85f4f06d1984c84fcff56da26a48962ce158e19f2bdcab18fa47f3e0a5171b02",
+  "A0011_higher_blocks.py": "6107c0829b3f1e9b845ba7d9a05c159ef0a9fc6eb8b474c4b4dc74fa94d8732e",
+  "A0011-higher-3321-k1-B0-mark4.json": "abed903e895c69744065232b7ebf0975ced924d1c16ee799e1478aead4a1b677",
+  "A0011-higher-3321-k1-B0-mark5.json": "e9f7055f6ef0be8aee49e525d577756d93a27049e7d3a77ac9a469b26e960e9f",
+  "A0011-higher-3321-k1-B0-mark6.json": "d390abf76333bcc0b75e2afe96b96e24c266dd0c8e385500bff24f00175da536"
+ }
+}
+
+--- stderr ---
+

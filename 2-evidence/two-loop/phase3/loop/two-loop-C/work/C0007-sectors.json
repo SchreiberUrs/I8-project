@@ -1,0 +1,88 @@
+{
+ "table": {
+  "8": {
+   "patterns": 45,
+   "omega_free": 45,
+   "min_omega": 0
+  },
+  "9": {
+   "patterns": 460,
+   "omega_free": 235,
+   "min_omega": 0
+  },
+  "10": {
+   "patterns": 2396,
+   "omega_free": 501,
+   "min_omega": 0
+  },
+  "11": {
+   "patterns": 8425,
+   "omega_free": 555,
+   "min_omega": 0
+  },
+  "12": {
+   "patterns": 22325,
+   "omega_free": 335,
+   "min_omega": 0
+  },
+  "13": {
+   "patterns": 47275,
+   "omega_free": 105,
+   "min_omega": 0
+  },
+  "14": {
+   "patterns": 82870,
+   "omega_free": 15,
+   "min_omega": 0
+  },
+  "15": {
+   "patterns": 122997,
+   "omega_free": 1,
+   "min_omega": 0
+  },
+  "16": {
+   "patterns": 156860,
+   "omega_free": 0,
+   "min_omega": 1
+  },
+  "17": {
+   "patterns": 173405,
+   "omega_free": 0,
+   "min_omega": 2
+  },
+  "18": {
+   "patterns": 166940,
+   "omega_free": 0,
+   "min_omega": 3
+  },
+  "19": {
+   "patterns": 139975,
+   "omega_free": 0,
+   "min_omega": 4
+  },
+  "20": {
+   "patterns": 101897,
+   "omega_free": 0,
+   "min_omega": 5
+  },
+  "21": {
+   "patterns": 63805,
+   "omega_free": 0,
+   "min_omega": 6
+  },
+  "22": {
+   "patterns": 33890,
+   "omega_free": 0,
+   "min_omega": 7
+  },
+  "23": {
+   "patterns": 14840,
+   "omega_free": 0,
+   "min_omega": 8
+  }
+ },
+ "total_patterns": 1138405,
+ "omega_free_patterns_extR0": 56,
+ "omega_free_cnumber_terms": 3029356,
+ "rules": "C0005 capacity rules on A line; b1a group capacity n+1; requirement >= 9; m <= 23"
+}

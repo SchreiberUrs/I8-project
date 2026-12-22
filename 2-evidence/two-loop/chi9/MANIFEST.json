@@ -1,0 +1,60 @@
+{
+  "outcome": "X4(c)",
+  "files": [
+    {
+      "path": "CHI9.md",
+      "bytes": 39867,
+      "sha256": "fd9c363e4b5112ace26dd29eb7957a67a8a81dcf47664d3b60f7600a4ced33ec"
+    },
+    {
+      "path": "CLASSICAL-CORE.log",
+      "bytes": 1141,
+      "sha256": "8c2f95ca8a75a95a10289b42a42a92357185364be53911f90c95eb077cb8e623"
+    },
+    {
+      "path": "EXACT-RECEIPT.json",
+      "bytes": 25151,
+      "sha256": "eb1b0f53d9a64fa06c362d96349205a75d71b0d6b3876ce66c34015fb78168a3"
+    },
+    {
+      "path": "handoffs/20261117T174557Z-initial.md",
+      "bytes": 2238,
+      "sha256": "a42d7278b2c9e936b3a30ee711ac3fded44379b0e110599b9e441d7f7f301357"
+    },
+    {
+      "path": "handoffs/20261117T181516Z-final.md",
+      "bytes": 2207,
+      "sha256": "1a19961963251fe7a56a08c5cc1a1872c0058ae09caaf01153af15c4815077d5"
+    },
+    {
+      "path": "handoffs/20261117T181626Z-final.md",
+      "bytes": 2207,
+      "sha256": "442a1611730a4cab220cff3ed542501419e3e713c2072c31df3ed4a30a5b09bb"
+    },
+    {
+      "path": "INITIAL-HANDOFF.md",
+      "bytes": 2238,
+      "sha256": "a42d7278b2c9e936b3a30ee711ac3fded44379b0e110599b9e441d7f7f301357"
+    },
+    {
+      "path": "INPUT-HASHES.json",
+      "bytes": 12338,
+      "sha256": "b409ace4152d142f9b5edd7295ba62bac9911040bb08bc853389c529c6381e51"
+    },
+    {
+      "path": "REPLAY-CHI9.py",
+      "bytes": 14727,
+      "sha256": "4443c9828744b2ca63b796afce3a886763ca5ad6669e79b273bf74313c495f09"
+    },
+    {
+      "path": "RUN-RECORD.json",
+      "bytes": 491,
+      "sha256": "e94fec4f47e02841abdab78881d87802dc706ea272b8d322a344874df08838be"
+    },
+    {
+      "path": "SEVEN-HOOK-INPUT.json",
+      "bytes": 6212,
+      "sha256": "714f2ee6adcda0c5f86f409d7fab836f60b86b36e3ef904fc84cdda1945c7f54"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "CPU_seconds": 19.8594,
+  "N_parent": 13,
+  "binary_rank_ceiling_modulo_ambient_boundaries": 121877760,
+  "counts_weight6_4_weight12_4_5_6BB_6FF": [
+    3,
+    4,
+    2200,
+    246420,
+    258924
+  ],
+  "cyclic_symmetric_tester": {
+    "Schmidt_rank": 65536,
+    "exact_determinants_SHA256": "db047621db0fd6fa4563b160cc9e4da4a1eae72967e4154963d9c06582ff200a",
+    "integer_block_count": 95,
+    "prime_rank_checks": [
+      43,
+      6617
+    ]
+  },
+  "dilaton_jet_pair_multiplicities": [
+    21,
+    15,
+    10
+  ],
+  "filtered_binary_rank_ceiling": 5086461,
+  "filtered_normal_neutral_binary_rank_ceiling": 1941461,
+  "four_point_check": {
+    "R4_three_components": [
+      "16*s^4",
+      "16*t^4",
+      "16*u^4"
+    ],
+    "conserved_32_square_integer_minor": 115422332637413376,
+    "conserved_creation_ranks": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "independent_four_point_seeds_by_weight": {
+      "12": 1,
+      "6": 1
+    },
+    "t8_on_each_like_pair": "4*s_ij^2"
+  },
+  "neutral_5_6BB_6FF": [
+    1220,
+    93396,
+    98918
+  ],
+  "orbit_count": 678,
+  "permutation_group_orders": [
+    4,
+    4,
+    4,
+    48,
+    48,
+    4,
+    48,
+    48
+  ],
+  "weight12_parent_ceiling": 4062592,
+  "weight6_parent_ceiling": 30
+}

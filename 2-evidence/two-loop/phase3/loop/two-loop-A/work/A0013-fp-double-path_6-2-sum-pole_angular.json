@@ -1,0 +1,33 @@
+{
+  "n": 6,
+  "path_sizes": [
+    2,
+    4,
+    0
+  ],
+  "mode": "sum",
+  "method": "pole_angular",
+  "momenta": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    -20
+  ],
+  "labelled_orders": 720,
+  "label_partitions": 15,
+  "numerator_monomials": 75451,
+  "reduction": {
+    "normal_keys": 231,
+    "Schwinger_bins": 110,
+    "reduced_beta_keys": 3252,
+    "max_quadratic_degree": 5
+  },
+  "period": "-369066485302701353296715840/176446179",
+  "background_seconds": 0.05199690000154078,
+  "sew_seconds": 0.9725496000028215,
+  "normal_and_projective_seconds": 2.62781089998316,
+  "seconds": 3.652357699989807,
+  "units": "Bare internal three-form, two oriented commuting SUSY paths, unit common C, 32-spin trace, trivial propagator denominators normalized as in A12. Includes all selected Fourier labels, strips shared external coupling, loop-statistics and automorphism. Other physical and ghost species are outside this named family."
+}

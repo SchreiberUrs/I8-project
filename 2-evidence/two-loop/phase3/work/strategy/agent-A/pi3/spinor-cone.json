@@ -1,0 +1,33 @@
+{
+  "clifford_basis_checks": 3872,
+  "spinor_pairs_checked": 1024,
+  "rank_of_translation_linearization": 6,
+  "tangent_dimension": 26,
+  "nonzero_degree_masks": [
+    15,
+    23,
+    27,
+    29,
+    30,
+    31
+  ],
+  "eta_masks": [
+    7,
+    25
+  ],
+  "second_order_covector": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "augmented_rank": 7,
+  "decomposable_tangent_extends": true
+}

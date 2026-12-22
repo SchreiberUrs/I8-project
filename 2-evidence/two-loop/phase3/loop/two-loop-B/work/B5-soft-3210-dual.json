@@ -1,0 +1,336 @@
+{
+  "legs": [
+    "large",
+    "mid",
+    "small",
+    "zero"
+  ],
+  "prime": 1000003,
+  "dimensions": [
+    11,
+    42,
+    88
+  ],
+  "ranks": [
+    9,
+    32
+  ],
+  "nonboundary_augmented_minor": {
+    "rows": [
+      1,
+      0,
+      2,
+      4,
+      11,
+      12,
+      10,
+      14,
+      13,
+      6
+    ],
+    "cols": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      11
+    ],
+    "det": 375002
+  },
+  "convention": "highest HZ columns, multiplied by scale and coefficient; harmonic evaluated at e7 squared; scalar multiplied by B(c,c)",
+  "terms": [
+    {
+      "d": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 0,
+      "scale": 8,
+      "coefficient": 3
+    },
+    {
+      "d": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 1,
+      "scale": 8,
+      "coefficient": -4
+    },
+    {
+      "d": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 2,
+      "scale": 8,
+      "coefficient": -1
+    },
+    {
+      "d": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 4,
+      "scale": 8,
+      "coefficient": 6
+    },
+    {
+      "d": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "highest": [
+        0,
+        0,
+        0
+      ],
+      "column": 0,
+      "scale": 1,
+      "coefficient": 24
+    },
+    {
+      "d": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "highest": [
+        0,
+        0,
+        0
+      ],
+      "column": 1,
+      "scale": 1,
+      "coefficient": 12
+    },
+    {
+      "d": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 1,
+      "scale": 8,
+      "coefficient": 4
+    },
+    {
+      "d": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "highest": [
+        0,
+        0,
+        0
+      ],
+      "column": 0,
+      "scale": 1,
+      "coefficient": -24
+    },
+    {
+      "d": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 2,
+      "scale": 8,
+      "coefficient": 2
+    },
+    {
+      "d": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 4,
+      "scale": 8,
+      "coefficient": -4
+    },
+    {
+      "d": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 5,
+      "scale": 8,
+      "coefficient": 2
+    },
+    {
+      "d": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 3,
+      "scale": 8,
+      "coefficient": -2
+    },
+    {
+      "d": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 4,
+      "scale": 8,
+      "coefficient": -2
+    },
+    {
+      "d": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 5,
+      "scale": 8,
+      "coefficient": -2
+    },
+    {
+      "d": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 6,
+      "scale": 8,
+      "coefficient": 6
+    },
+    {
+      "d": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 7,
+      "scale": 8,
+      "coefficient": -2
+    },
+    {
+      "d": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 11,
+      "scale": 8,
+      "coefficient": -2
+    },
+    {
+      "d": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "highest": [
+        2,
+        2,
+        2
+      ],
+      "column": 13,
+      "scale": 8,
+      "coefficient": -2
+    }
+  ]
+}

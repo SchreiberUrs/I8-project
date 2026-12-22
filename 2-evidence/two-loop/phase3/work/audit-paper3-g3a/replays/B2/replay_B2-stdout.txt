@@ -1,0 +1,1 @@
+PASS: mu=-2, cancellation=pi^6*lP^18*A/442368, normalized loop target=160875*A.

@@ -1,0 +1,41 @@
+{
+  "source_hashes": 396,
+  "receipt_hashes": 63,
+  "recomputed": [
+    "A0010_trace.py",
+    "A0010_tree_row.py",
+    "A0010_fiveplane.py",
+    "A0010_graviton_soft.py",
+    "A0010_longitudes.py",
+    "A0010_twoflags.py",
+    "A0010_residual.py",
+    "A0010_Q3330.py",
+    "A0010_joint3111.py",
+    "A0010_symbolwalls.py",
+    "A0010_tail_splitting.py",
+    "A0010_collision.py",
+    "A0010_graviton_wall.py",
+    "A0010_rank_one.py",
+    "A0010_3210_primitive.py",
+    "A0010_quartics.py",
+    "A0010_volumes.py",
+    "A0010_modverify.py",
+    "A0010_totalcontact.py",
+    "A0010_cross.py",
+    "A0010_thincheck.py",
+    "A0010_gxwall.py",
+    "A0010_wallshift.py",
+    "A0010_fourfive.py",
+    "A0010_topwall.py",
+    "A0010_corners.py",
+    "A0010_independent_cuts.py",
+    "A0010_absolute.py",
+    "A0010_middle_absolute.py"
+  ],
+  "certified_rank_bounds": [
+    3,
+    4
+  ],
+  "recomputed_attachments": 0,
+  "status": "passed"
+}

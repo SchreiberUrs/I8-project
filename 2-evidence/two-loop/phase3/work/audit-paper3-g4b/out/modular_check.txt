@@ -1,0 +1,8 @@
+(w=6,12): s=-1/2,t=5/2  continued marked mean at u->0: 0.1840558465423740618335259
+            2 pi^3 zeta(3)/405                          : 0.1840558465423740618335259  agree: True
+(w=8,10): s=1/2,t=3/2   residue at u=0: -13.780567413466586745  -4pi^3/9: -13.780567413466586745  agree: True
+cusp y^0 coefficient of Z_{-1/2}Z_{5/2}: -0.17576038669309298828  -2pi^2zeta(3)/135: -0.17576038669309298828
+scattering phi(u)=xi(2u-1)/xi(2u) slope at 0: -1.0471975511966  -pi/3: -1.0471975511966
+difference marked - unmarked = -(pi/3)*y0: 0.18405584654237406183  agree with 2pi^3zeta(3)/405: True
+handle element on Q[x,y]/(x^2,y^2): {'1': '0', 'x': '0', 'y': '0', 'xy': '4/5'}  (B13: 4xy/5)
+E^2 on that summand: {'1': '0', 'x': '0', 'y': '0', 'xy': '0'} ; on Q summand: 1/4 (B13: E^2=(1/4,0))

@@ -1,0 +1,11 @@
+$ cd work/audit-paper3-g4b && <python3.12> -B -X utf8 scripts/cartan_invariants.py
+# exit 0, 43.1 s
+--- stdout ---
+sanity mult V(w5) in Lambda^1 S: 1 ; trivial in Lambda^0: 1
+sanity Lambda^2 S: trivial 1 , 3-form 1 , 4-form 1 , V(2w5) 0
+(d,k)=(5,17): invariant multiplicity in C_5 (x) Lambda^17 theta = 0
+(d,k)=(6,16): invariant multiplicity in C_6 (x) Lambda^16 theta = 1
+(d,k)=(7,15): invariant multiplicity in C_7 (x) Lambda^15 theta = 0
+
+--- stderr ---
+

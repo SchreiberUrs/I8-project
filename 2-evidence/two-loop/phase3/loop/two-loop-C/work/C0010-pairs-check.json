@@ -1,0 +1,41 @@
+{
+ "prime": 1048573,
+ "checks": [
+  {
+   "npair": 1,
+   "contraction": 470024,
+   "explicit": 470024,
+   "agree": true
+  },
+  {
+   "npair": 2,
+   "contraction": 330518,
+   "explicit": 330518,
+   "agree": true
+  },
+  {
+   "npair": 1,
+   "contraction": 272074,
+   "explicit": 272074,
+   "agree": true
+  },
+  {
+   "npair": 2,
+   "contraction": 1010005,
+   "explicit": 1010005,
+   "agree": true
+  },
+  {
+   "npair": 1,
+   "contraction": 365898,
+   "explicit": 365898,
+   "agree": true
+  },
+  {
+   "npair": 2,
+   "contraction": 431460,
+   "explicit": 431460,
+   "agree": true
+  }
+ ]
+}

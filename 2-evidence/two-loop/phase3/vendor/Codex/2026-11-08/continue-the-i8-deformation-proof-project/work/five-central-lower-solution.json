@@ -1,0 +1,48 @@
+{
+  "frames": [
+    {
+      "seed": 137,
+      "eqs": 18,
+      "independent_columns": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "seed": 142,
+      "eqs": 18,
+      "independent_columns": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "selected_rows": [
+    0,
+    2,
+    3,
+    20
+  ],
+  "coefficients": [
+    [
+      "100/63",
+      "0"
+    ],
+    [
+      "20/21",
+      "0"
+    ],
+    [
+      "10/27",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "equations": 36
+}

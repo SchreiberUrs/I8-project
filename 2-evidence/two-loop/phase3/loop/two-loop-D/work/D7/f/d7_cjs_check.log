@@ -1,0 +1,5 @@
+('A', 'B', None) 2^(1+nC) brute(1,1) == [P1P1] - [P1P2] + [P2P2] mod p: True
+('x', 'y', None) 2^(1+nC) brute(1,1) == [P1P1] - [P1P2] + [P2P2] mod p: True
+('C', 'x', None) 2^(1+nC) brute(1,1) == [P1P1] - [P1P2] + [P2P2] mod p: True
+('A', 'C', None) 2^(1+nC) brute(1,1) == [P1P1] - [P1P2] + [P2P2] mod p: True
+ALL AGREE

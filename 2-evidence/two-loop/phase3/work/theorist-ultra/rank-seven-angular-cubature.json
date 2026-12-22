@@ -1,0 +1,52 @@
+{
+  "angular_kernel_sha256": "af11a67e0844c3dcdceb7c586cf16efe512834c2aa962693fe393927a4f4b2d7",
+  "grid": 8,
+  "common_radicand": "6017722849510734337909/3759582871562298913440000000",
+  "conditional_residual": "6176/5828625",
+  "nodes": [
+    {
+      "sigma": "1/4",
+      "weight": "436804288/4566507225",
+      "product_rational": "4877/276320",
+      "product_sqrt_coefficient": "-93561300/6825067"
+    },
+    {
+      "sigma": "7/8",
+      "weight": "879623936/2159874675",
+      "product_rational": "176773/1105280",
+      "product_sqrt_coefficient": "70170975/3436031"
+    },
+    {
+      "sigma": "9/8",
+      "weight": "340369664/2041430895",
+      "product_rational": "313669/1105280",
+      "product_sqrt_coefficient": "-70170975/1329569"
+    },
+    {
+      "sigma": "366338/222765",
+      "weight": "3648245502445830075/11043301497294659579",
+      "product_rational": "56862897543311/85701071503575",
+      "product_sqrt_coefficient": "80640/14851"
+    }
+  ],
+  "xy_preview": [
+    [
+      0.2487684432106125,
+      0.0012315567893874946
+    ],
+    [
+      0.5125595531766287,
+      0.36244044682337134
+    ],
+    [
+      0.8777563762412913,
+      0.24724362375870867
+    ],
+    [
+      0.8979230393756441,
+      0.7465812588758765
+    ]
+  ],
+  "exact_moments": 9,
+  "proof": "The 4x4 moment Gram matrix of 1,sigma,sigma^2,pi is positive definite. Any point-evaluation cubature for the symmetrized odd-odd angular polynomial needs at least four exchange orbits."
+}

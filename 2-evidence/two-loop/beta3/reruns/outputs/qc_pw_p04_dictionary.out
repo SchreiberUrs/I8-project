@@ -1,0 +1,7 @@
+degree 0 variables 36408 rows 198044 rank 36406 nullity 2 max pivot-row entry 1
+degree 1 variables 19702 rows 109631 rank 19701 nullity 1 max pivot-row entry 1
+R [(5, (11, 0), (0, 31), 1), (5, (11, 32), (0, 63), -1), (6, (6, 32), (0, 31), -1), (6, (11, 32), (1, 31), -1), (7, (7, 32), (0, 31), -1), (7, (11, 32), (2, 31), -1), (8, (8, 32), (0, 31), -1), (8, (11, 32), (3, 31), -1), (9, (9, 32), (0, 31), -1), (9, (11, 32), (4, 31), -1), (10, (10, 32), (0, 31), -1), (10, (11, 32), (5, 31), -1)]
+j 15 cases before and after alternating bounds 12 []
+j 16 cases before and after alternating bounds 16 [(5, 1, 0, 4, 1), (5, 1, 0, 2, 3), (5, 1, 0, 0, 5)]
+max positive-index weight, scalar/vector/strength counts and index (0, 1, 0, 1, 3)
+W G U and cubic multiplier -1/128 1/512 -1/512 1/32

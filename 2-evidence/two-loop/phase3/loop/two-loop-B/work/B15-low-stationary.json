@@ -1,0 +1,62 @@
+{
+  "CPU_seconds": 0.0938,
+  "conserved_small_strata": [
+    {
+      "dependent_nonzero_min_depth": 5,
+      "dimension": 9,
+      "fields": 3,
+      "maximum_span_plus_radical": 4,
+      "origin_min_depth": 6,
+      "partial_zero_min_depth": 4
+    },
+    {
+      "dependent_nonzero_min_depth": 3,
+      "dimension": 9,
+      "fields": 4,
+      "maximum_span_plus_radical": 6,
+      "origin_min_depth": 11,
+      "partial_zero_min_depth": 5
+    },
+    {
+      "dependent_nonzero_min_depth": 7,
+      "dimension": 11,
+      "fields": 3,
+      "maximum_span_plus_radical": 4,
+      "origin_min_depth": 10,
+      "partial_zero_min_depth": 6
+    },
+    {
+      "dependent_nonzero_min_depth": 5,
+      "dimension": 11,
+      "fields": 4,
+      "maximum_span_plus_radical": 6,
+      "origin_min_depth": 17,
+      "partial_zero_min_depth": 7
+    }
+  ],
+  "four_point_Q_minor": 115422332637413376,
+  "four_point_Q_ranks": [
+    8,
+    8,
+    8,
+    8
+  ],
+  "kinetic_projector_tests": [
+    {
+      "metric_basis": 66,
+      "p_squared": 5,
+      "three_form_basis": 165,
+      "vector_spinor_basis": 352
+    },
+    {
+      "metric_basis": 66,
+      "p_squared": 4,
+      "three_form_basis": 165,
+      "vector_spinor_basis": 352
+    }
+  ],
+  "maximum_denominator_one_gauge_one_inverse": 4,
+  "maximum_denominator_two_gauge_projectors": 4,
+  "quadratic_clearing_power_boson": 7,
+  "quadratic_clearing_power_fermion": 8
+}

@@ -1,0 +1,7 @@
+{
+ "block": "later",
+ "rank": 672,
+ "seconds": 254.2,
+ "log": "Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.\ncluster 15 127\nextremal row (3, 3, 0) (3, 0, -3) 0 6\nextremal row (4, 1, 1) (4, 1, -1) 0 1\n",
+ "environment": "cloud workspace, Python 3.13.18, NumPy 2.5.3; inputs scratch/replay-inputs.tgz sha256 59d30df972fb271a3239fba2ce088c432d96b25380172f90c4971af6ad73f058; ARCH line patched in the copy only"
+}

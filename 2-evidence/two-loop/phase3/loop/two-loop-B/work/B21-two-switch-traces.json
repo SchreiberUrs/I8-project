@@ -1,0 +1,19 @@
+{
+  "columns": [
+    "mask on external spinor 7",
+    "direction",
+    "normal-normal C derivatives and RS(p)",
+    "first normal C derivative and RS(normal)",
+    "second normal C derivative and RS(normal)",
+    "common denominator"
+  ],
+  "contracted_rows": 266,
+  "data_SHA256": "492363e289c9743d28eb8e2752fa1222a16f0261adc8aa9f62a5392e8e05220e",
+  "description": "All 128 ordered complementary allocations of seven distinguishable boson waves on the two Pauli switches; reverse order explicit at five allocations. The two assignments with a singleton on one end have null transfer and are kept before amputation.",
+  "modes": [
+    "2n=2e4+e9",
+    "z=e10",
+    "e4 holdout",
+    "e9 holdout"
+  ]
+}

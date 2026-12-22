@@ -1,0 +1,38 @@
+{
+  "paths": [
+    4,
+    4,
+    5
+  ],
+  "external_slots": 10,
+  "loop_spin_D": 18,
+  "external_spin_D": 1,
+  "Cederwall_same_input_R1_collision": 0,
+  "endpoint_remaining_max_independent_loop_D": 17,
+  "raw_normal_pole": 31,
+  "two_loop_measure_zero_order": 4,
+  "quotient_spin_D_zero_order": 12,
+  "effective_normal_pole": 15,
+  "normal_jet_tested": 4,
+  "normal_circle_integrand_power": -7,
+  "fourth_normal_jet_residue": 0,
+  "first_holomorphic_test_degree_hit": 10,
+  "exact_control_fixtures": [
+    {
+      "seed": 1,
+      "t": 1,
+      "ordinary_R0_numerator": -21964800,
+      "diagonal_marked_D_det": -872122388480,
+      "full_five_internal_one_external_spin_sum": -5232734330880,
+      "distinct_evaluated_minors": 30
+    },
+    {
+      "seed": 2,
+      "t": 1,
+      "ordinary_R0_numerator": -13628160,
+      "diagonal_marked_D_det": 2212176226304,
+      "full_five_internal_one_external_spin_sum": 13273057357824,
+      "distinct_evaluated_minors": 30
+    }
+  ]
+}

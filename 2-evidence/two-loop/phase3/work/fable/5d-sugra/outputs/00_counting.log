@@ -1,0 +1,59 @@
+(1) weight equation (D-2) L + w j = W
+   11D CJS + C^I8/R^4             D=11 w=6 W=18 :  (L,j) = [(0, 3), (2, 0)]
+   5D minimal (8 Q) + A^tr(R^R)   D= 5 w=2 W= 6 :  (L,j) = [(0, 3), (2, 0)]
+   5D half-maximal (16 Q) + R^2   D= 5 w=2 W= 6 :  (L,j) = [(0, 3), (2, 0)]
+   5D maximal (32 Q) + R^4        D= 5 w=6 W= 6 :  (L,j) = [(0, 1), (2, 0)]
+   7D half-maximal + R^2          D= 7 w=2 W=10 :  (L,j) = [(0, 5), (2, 0)]
+   7D maximal + R^4               D= 7 w=6 W=30 :  (L,j) = [(0, 5), (6, 0)]
+   6D (1,0) + R^2 (one loop)      D= 6 w=2 W= 4 :  (L,j) = [(0, 2), (1, 0)]
+   10D N=1 + R^2 (one loop)       D=10 w=2 W= 8 :  (L,j) = [(0, 4), (1, 0)]
+
+   5D: all weights W <= 6 with their sectors (w = 2):
+      W=0 : [(0, 0)]
+      W=1 : []
+      W=2 : [(0, 1)]
+      W=3 : [(1, 0)]
+      W=4 : [(0, 2)]
+      W=5 : [(1, 1)]
+      W=6 : [(0, 3), (2, 0)]
+   -> at W = 6 exactly (0,3) and (2,0).  One loop (L=1) sits at odd weights 3, 5 and needs an insertion of
+      odd total weight; with w = 2 only, none exists.  An independent coupling of weight 1 or 3 would change this.
+
+(2) dimensions D and deformation weights w with (L,j) = (2,3) at the same weight and no other solution:
+      D= 5  w= 2  W= 6   [(0, 3), (2, 0)]
+      D= 8  w= 4  W=12   [(0, 3), (2, 0)]
+      D=11  w= 6  W=18   [(0, 3), (2, 0)]
+   (w = 2(D-2)/3 must be an integer: D = 5 with w = 2 [curvature squared], D = 8 with w = 4, D = 11 with w = 6 [R^4].)
+
+(3) sizes
+   5D minimal  (g, psi^i, A)         on-shell   8 +   8 =  16 states; little group SO(3); gamma matrices 4x4; field components (metric, form, gravitino) = (15, 5, 40)
+   5D half-max (g, 4 psi, 6 A, 4 chi, phi) on-shell  24 +  24 =  48 states; little group SO(3); gamma matrices 4x4
+   11D CJS     (g, psi, C)           on-shell 128 + 128 = 256 states; little group SO(9); gamma matrices 32x32; field components (metric, form, gravitino) = (66, 165, 352)
+
+   n-particle state counts (products of one-particle multiplets):
+      n     16^n (5D minimal)     48^n (5D half-max)    256^n (11D)
+      3     4.096e+03             1.106e+05             1.678e+07
+      4     6.554e+04             5.308e+06             4.295e+09
+      5     1.049e+06             2.548e+08             1.100e+12
+      6     1.678e+07             1.223e+10             2.815e+14
+      7     2.684e+08             5.871e+11             7.206e+16
+      8     4.295e+09             2.818e+13             1.845e+19
+      10    1.100e+12             6.493e+16             1.209e+24
+      11    1.759e+13             3.116e+18             3.095e+26
+   ratio 16^7/256^10 = 2.22e-16 ;  16^5/256^10 = 8.67e-19
+
+(4) ordered positive triples (a,b,c) with a+b+c = D+1, summed over odd D:
+      D = 3..31 : 2600   (paper 3 quotes 2600)  PASS
+      D = 3..69 : 27965   (paper 3 quotes 27965)  PASS
+   unordered positive triples with a+b+c = D: D=11 -> 10 (paper 3: ten sunset residues); D=5 -> 2
+
+(5) crude size proxies used in the forecast of REPORT-5d, section 5 (not measurements of any algorithm):
+    dense state count S^n, derivative placements C(n+m-1, m) for m derivatives on n legs, field components c^n
+    case                         legs n  derivs m   states^n     placements    components^n
+    11D, weight 18, ten fields     10      20       1.21e+24     10015005      4.54e+27      states ratio to 11D: 1.0e+00
+    5D,  weight 6,  ten fields     10       8       1.10e+12     24310         6.05e+17      states ratio to 11D: 9.1e-13
+    5D,  weight 6,  seven fields    7       8       2.68e+08     3003          2.80e+12      states ratio to 11D: 2.2e-16
+    5D,  weight 6,  five fields     5       8       1.05e+06     495           7.78e+08      states ratio to 11D: 8.7e-19
+    5D half-max, weight 6, seven    7       8       5.87e+11     3003             -          states ratio to 11D: 4.9e-13
+    theta-graph residue table: unordered index triples with a+b+c = D:  D=11 -> 10,  D=5 -> 2
+    antisymmetrizer at the rank threshold: D+1 slots: 12 (D=11), 6 (D=5);  gamma-matrix basis: 2^5 = 32 x 32 = 1024 (D=11), 4 x 4 = 16 (D=5)

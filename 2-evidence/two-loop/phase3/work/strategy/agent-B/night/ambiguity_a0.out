@@ -1,0 +1,4 @@
+type-A maps without fixed points, up to relabelling: 40; plus 1 candidate of type B
+prime 2147483629: dim C = 9 (type B column nonzero: False); rank delta = 6; dim Z = dim H = 3;  control without the alternating signs: rank 9, 'cocycles' 0
+prime 2147483587: dim C = 9 (type B column nonzero: False); rank delta = 6; dim Z = dim H = 3;  control without the alternating signs: rank 9, 'cocycles' 0
+seconds: 9

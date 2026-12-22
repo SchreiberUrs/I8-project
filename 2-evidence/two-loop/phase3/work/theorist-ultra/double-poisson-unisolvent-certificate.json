@@ -1,0 +1,20 @@
+{
+  "start": 0,
+  "stop": 16588,
+  "rational_sites": 16588,
+  "nodes": 16588,
+  "row_stream_sha256": "534d9f9f87fd8f165215e92a2f1e77b5acc7186006bf9949360cf889c4e6f086",
+  "method_counts": {
+    "0": 12284,
+    "4": 3008,
+    "5": 656,
+    "3": 256,
+    "9": 112,
+    "7": 224,
+    "6": 16,
+    "12": 16,
+    "13": 16
+  },
+  "relation_sha256": "bb6600c579e372bc4dd60ed187ac60175d591f7c9dc0fb7b5650be0fa2a4c91f",
+  "elapsed_seconds": 864.6
+}

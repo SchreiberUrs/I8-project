@@ -1,0 +1,50 @@
+{
+  "Clifford_D_probes": [
+    {
+      "Fock_index": 6,
+      "sign": 1
+    },
+    {
+      "Fock_index": 5,
+      "sign": -1
+    },
+    {
+      "Fock_index": 3,
+      "sign": 1
+    }
+  ],
+  "charts": [
+    {
+      "h": 1,
+      "contracted_coefficient": 32768,
+      "ordered_tensor_checks": 225
+    },
+    {
+      "h": 65,
+      "contracted_coefficient": 8998912000,
+      "ordered_tensor_checks": 225
+    },
+    {
+      "h": -35,
+      "contracted_coefficient": -1404928000,
+      "ordered_tensor_checks": 225
+    }
+  ],
+  "cubic_principal_symbols_ghost": -6,
+  "holomorphic_bivector_test_degree": 4,
+  "extra_holomorphic_spinor_power": 4,
+  "normal_pole_order": 5,
+  "angular_moment_unit_normalization": "1/490",
+  "coefficient_in_ordered_slot_normalization": "16384/245",
+  "independent_loop_flow_junctions": {
+    "subdivided_theta": [
+      0,
+      1
+    ],
+    "two_self_loops": [
+      0
+    ],
+    "separated_loops": []
+  },
+  "scope": "Single Cartan normal slice and cubic principal symbols on labelled probes."
+}

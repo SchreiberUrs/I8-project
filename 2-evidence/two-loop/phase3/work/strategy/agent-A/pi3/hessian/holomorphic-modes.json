@@ -1,0 +1,214 @@
+{
+  "nine_holomorphic_momenta": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      -1
+    ],
+    [
+      -1,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "nine_potential_polarizations": [
+    [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "tenth_vector_momentum": [
+    -1,
+    -1,
+    -2,
+    -2,
+    -1
+  ],
+  "divergence_free_vector": [
+    -1,
+    1,
+    0,
+    0,
+    0
+  ],
+  "cases": [
+    {
+      "wave_coefficients": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "additional_metric_shear": false,
+      "finite_matrices_changed": [
+        440,
+        0,
+        0
+      ],
+      "exact_determinant_ratios": [
+        "1",
+        "1",
+        "1"
+      ],
+      "residual_vector": [
+        12,
+        0,
+        12,
+        4,
+        8
+      ],
+      "maximum_absolute_entry": 442368
+    },
+    {
+      "wave_coefficients": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "additional_metric_shear": true,
+      "finite_matrices_changed": [
+        616,
+        0,
+        4
+      ],
+      "exact_determinant_ratios": [
+        "1",
+        "1",
+        "1"
+      ],
+      "residual_vector": [
+        -4,
+        -8,
+        -12,
+        -4,
+        8
+      ],
+      "maximum_absolute_entry": 442368
+    }
+  ],
+  "note": "The holomorphic diffeomorphism ghost occurs in the constraint forcing only and drops out of the three determinant blocks.",
+  "cpu_seconds": 0.609375
+}

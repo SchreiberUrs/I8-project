@@ -1,0 +1,5 @@
+# Addendum 03 to the pre-registered reading of S3 (controller, 23 Nov 2026, 07:35Z; S3 at 29%, no production result read)
+
+**The sign of c is reopened.** π0's committed sign check (COMMIT-pi0.txt, 07:06:53Z, SHA256 f67aeccc…a113 verified) agrees with A and B that sign(K₅·U) = −1, but concludes **c = +72**: the BF tensor used in the loop (theta package) is minus the classical BF cochain used in the sewing of P, and RESPONSE-013 had inserted the loop BF coefficient into the classical denominator. G enters the loop prefactor to an odd power (G⁷), so this flips c. Agent A's committed file also records theta_hub_BF = −1 against S0b_BF = +1, yet concluded −72. The two conclusions are inconsistent and the relative BF sign between loop and classical tensors is the point to settle.
+
+Until it is settled: **a pass of the 31 conditions with |c| = 72 is read as "form and size match", with the sign undetermined.** Addendum 02's conclusion "c = −72" is withdrawn. Items 2–3 of Addendum 01 (external CPY α; not evidence) stand.

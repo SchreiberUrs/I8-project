@@ -1,0 +1,75 @@
+{
+ "legs": 7,
+ "physical_weight": 20,
+ "branches": {
+  "0": {
+   "relative_hard_modes": 5,
+   "vertex_tensor_choices": 1,
+   "zero_order_resonance_with_variable_degree": [],
+   "candidates_before_no_variable_check": [],
+   "minimum_required_hard_degree": 20,
+   "j_positive_hidden_upper_at_j_one": -8
+  },
+  "1": {
+   "relative_hard_modes": 4,
+   "vertex_tensor_choices": 4,
+   "zero_order_resonance_with_variable_degree": [],
+   "candidates_before_no_variable_check": [],
+   "minimum_required_hard_degree": 18,
+   "j_positive_hidden_upper_at_j_one": -8
+  },
+  "2": {
+   "relative_hard_modes": 3,
+   "vertex_tensor_choices": 16,
+   "zero_order_resonance_with_variable_degree": [],
+   "candidates_before_no_variable_check": [],
+   "minimum_required_hard_degree": 16,
+   "j_positive_hidden_upper_at_j_one": -8
+  },
+  "3": {
+   "relative_hard_modes": 2,
+   "vertex_tensor_choices": 64,
+   "zero_order_resonance_with_variable_degree": [],
+   "candidates_before_no_variable_check": [],
+   "minimum_required_hard_degree": 14,
+   "j_positive_hidden_upper_at_j_one": -8
+  },
+  "4": {
+   "relative_hard_modes": 1,
+   "vertex_tensor_choices": 256,
+   "zero_order_resonance_with_variable_degree": [],
+   "candidates_before_no_variable_check": [],
+   "minimum_required_hard_degree": 12,
+   "j_positive_hidden_upper_at_j_one": -8
+  },
+  "5": {
+   "relative_hard_modes": 0,
+   "vertex_tensor_choices": 1024,
+   "zero_order_resonance_with_variable_degree": [],
+   "candidates_before_no_variable_check": [
+    4
+   ],
+   "minimum_required_hard_degree": 10,
+   "j_positive_hidden_upper_at_j_one": -8
+  }
+ },
+ "origin_highest_omitted_momentum_power": {
+  "ghost0_weight20": 14,
+  "ghost1_weight41over2": 14,
+  "ghost2_weight21": 15
+ },
+ "inputs": {
+  "loop/two-loop-B/work/B7_soft_resonance.py": "c9dc925c645852799bb592cb016bef357bb6006a7e6b44240c2ce08dd62f59ef",
+  "<private-archive>/Codex/i8u4/project/work/continuation-until-notice-2026-11-04/four-five-point-high-weight-ward-comparison.md": "5f0ccef676e48baf3427e9590d8f54e493ff77f209f3be982fcb56592757d0a0",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/outputs/I8-all-order-20261109-094927Z-joint-null-cone-transfer.md": "427613e3c5c337ea5a7fac1f84d210f75866605a84111785c161537fe535f35e",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/outputs/I8-all-order-20261109-113943Z-linear-curvature-screen-comparison.md": "40b1bbb9612f94f509d0676d0c36ec0e88b3e935038e02d2b5688e87271e8aae",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/outputs/I8-all-order-20261109-122421Z-mixed-soft-hard-Ward-normal-form.md": "95c726bce0f36091661028b699d94a018938a789252df34dd246ba44fa7c891f",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/outputs/I8-all-order-20261109-122850Z-exact-soft-vertex-kernel.md": "f92e517f4df289ca67afef3da0aaab1beab2c4f4fc9fa0809efb40a8b7c24558",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/outputs/I8-all-order-20261109-123025Z-soft-flux-boost-identification.md": "4f406a7c5a55aa30f23b72ab7241851f311da3ed9e5a9c475f4805ee3595f33e",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/outputs/I8-all-order-20261109-124729Z-many-soft-hard-jet-bound.md": "4bbaf3d08482e8403c1762ad69c26504d21228f7b1340425108e34d16b868e48",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/outputs/I8-all-order-20261109-125120Z-all-mixed-nonpure-homology.md": "0e33306c56c8abc1ea80a816441b53854ba260ec5d368094386cafca279c75af",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/outputs/I8-all-order-20261109-125454Z-exact-pure-normal-family.md": "fca0eb2a4faf6a36237e94503c287c6c8a4ff0fbedcca4d9109ce2a7f51f90fd",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/outputs/I8-all-order-20261109-125955Z-no-invariant-higher-normal-defect.md": "067cf8d215fe7e5a3f4c6a8834728e3ded8a22044aafe1e42c3fbccb645d1708",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/outputs/I8-all-order-20261109-130250Z-soft-vertex-resonance.md": "5f4582d701cbd1372b935e9ad356c256c9790284a6f726780120bf7c539616a5"
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "script_sha256": "3fd9910c8305530801e84564f1f81ff886c2cb4441f2003fa1a451c23d21a8da",
+  "lifts": [
+    {
+      "momentum_extra": 1,
+      "tangent_only": 0,
+      "spin_dim": 128,
+      "spin_flavour": "1/2",
+      "ordinary_closed_trace": "32",
+      "two_circuits": "1024",
+      "p2": 3,
+      "mixed_projected_kinetic_coefficient": 1
+    },
+    {
+      "momentum_extra": 1,
+      "tangent_only": 1,
+      "spin_dim": 256,
+      "spin_flavour": "1/4",
+      "ordinary_closed_trace": "32",
+      "two_circuits": "1024",
+      "p2": 3,
+      "mixed_projected_kinetic_coefficient": 1
+    },
+    {
+      "momentum_extra": 0,
+      "tangent_only": 2,
+      "spin_dim": 256,
+      "spin_flavour": "1/4",
+      "ordinary_closed_trace": "32",
+      "two_circuits": "1024",
+      "p2": 2,
+      "mixed_projected_kinetic_coefficient": 0
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "groups": [
+    {
+      "name": "sextic_lower",
+      "status": "complete_exact",
+      "files": [
+        "SEXTIC-HOMOGENEOUS-KERNEL.json",
+        "SEXTIC-PARITY.json",
+        "HOMOGENEOUS-SEXTIC-READS.json"
+      ],
+      "scope": "Eight sextic directions with determining and physical comparisons; not full L6."
+    },
+    {
+      "name": "polar_tensors",
+      "status": "complete_exact",
+      "files": [
+        "PAIR-CUT-TENSORS.json",
+        "TRIPLE-CUT-TENSORS.json",
+        "SEVEN-POLAR-CUTS.json",
+        "HOMOGENEOUS-SEXTIC-POLAR-COLUMNS.json",
+        "HOMOGENEOUS-POLAR-RANK.json"
+      ],
+      "scope": "Full factorized cut data at the archived fixtures; not a regular seven-field source."
+    },
+    {
+      "name": "lower_polynomials",
+      "status": "complete_exact",
+      "files": [
+        "HOMOGENEOUS-OUTER-POLYNOMIALS.json",
+        "HOMOGENEOUS-PRIMITIVE-POLYNOMIALS.json",
+        "HOMOGENEOUS-SQUARE-POLYNOMIALS.json"
+      ],
+      "scope": "Common source/lower polynomial projections under stated eligible-space comparisons."
+    },
+    {
+      "name": "physical_central",
+      "status": "complete_exact",
+      "files": [
+        "SEXTIC-PROJECTION-COMPLETENESS.json",
+        "SEXTIC-UNSEEN-TYPE.json",
+        "CENTRAL-SEXTIC-PRESENTATION.json",
+        "CENTRAL-PHYSICAL-PROJECTOR.json"
+      ],
+      "scope": "106 physical coordinates, including the 55-dimensional central component; not incidence cohomology."
+    },
+    {
+      "name": "marked_charts",
+      "status": "complete_exact_local",
+      "files": [
+        "OUTER-MARKED-SEWING-CONTROLS.json",
+        "HOOK-LOWER-SEWING-CONTROLS.json",
+        "SQUARE-LOWER-SEWING-CONTROLS.json",
+        "MARKED-ALL-BASIS-COVARIANCE.json"
+      ],
+      "scope": "Local sewing and covariance controls, not global regularity."
+    },
+    {
+      "name": "common_jets",
+      "status": "complete_exact_local",
+      "files": [
+        "OUTER-LOWER-TAYLOR.json",
+        "HOOK-LOWER-TAYLOR.json",
+        "SQUARE-LOWER-PARTIAL-TAYLOR.json"
+      ],
+      "scope": "Five coefficients for all nine columns in three charts. Nonzero principal remainders retained."
+    },
+    {
+      "name": "preliminary_contacts",
+      "status": "complete_exact",
+      "files": [
+        "SYMMETRIC-CONTACT-BLOCK.json",
+        "ALTERNATING-CONTACT-BLOCK.json",
+        "SCALAR-CONTACT-BLOCK.json",
+        "EXACT-ANGULAR-COUPLINGS.json"
+      ],
+      "scope": "403 preliminary directions; not additional to the 762 bound."
+    },
+    {
+      "name": "leading_contacts",
+      "status": "complete_scoped_lower_bound",
+      "files": [
+        "HOOK-CONTACT-BLOCK.json",
+        "BRIDGE-CONTACT-BLOCK.json",
+        "HOOK-PROJECTION-KERNEL.json",
+        "QUOTIENT-CONTACT-MODULAR.json",
+        "SMALL-TRACE-CONTACT-BLOCK.json",
+        "POSITIVE-JET-MAPS.json"
+      ],
+      "scope": "Rebuild of the 762 lower bound. The 418 quotient minor is modular and used only for a Q lower bound."
+    },
+    {
+      "name": "rejected_stronger_contact",
+      "status": "rejected_exactly",
+      "files": [
+        "LEADING-CANDIDATE-COVARIANCE-FAILURE.json",
+        "EXACT-LITTLE-GROUP-PROJECTION.json",
+        "BOSE-CANDIDATE-COVARIANCE-FAILURE.json",
+        "SQUARE-LEADING-CONTACT-CONTROLS.json",
+        "REJECTED-KERNEL-ALIGNED-BASELINE.json",
+        "LEADING-NORMAL-DEPENDENCE.json"
+      ],
+      "scope": "Independent chiral covariance fails even after the Bose sum. No audited theorem claim affected."
+    },
+    {
+      "name": "restricted_partial_ansatz",
+      "status": "complete_exact_negative_for_ansatz_only",
+      "files": [
+        "OUTER-RESTRICTED-REMAINDER.json"
+      ],
+      "scope": "Separator excludes only the fixed partial correction plus eight sextic choices. Not a full seven-field witness."
+    },
+    {
+      "name": "failed_rational_function_build",
+      "status": "computational_failure",
+      "files": [
+        "SOURCE-HOOK-RF-ATTEMPT-STATUS.json"
+      ],
+      "scope": "No complete RF sextic or projected pole certificate from the original run."
+    },
+    {
+      "name": "global_membership",
+      "status": "not_assembled",
+      "files": [],
+      "scope": "No actual common a7/J7/U7 system, complete Ward/BV return, or detector quotient value."
+    },
+    {
+      "name": "bounded_Laurent_controls",
+      "status": "controls_complete_diagnostic_closed",
+      "files": [
+        "LAURENT-PRECISION-CONTROLS.json",
+        "LAURENT-SEXTIC-CONSTANT-CONTROL.json",
+        "LAURENT-CONFORMAL-CONTROLS.json",
+        "HOOK-CONTRACTION-FACTORIZATION.json",
+        "REJECTED-KERNEL-ALIGNED-BASELINE.json",
+        "DIRECT-LAURENT-SEXTIC-CONSTANT-CONTROL.json",
+        "LAURENT-PROJECTION-CONTROLS.json",
+        "NATIVE-LAURENT-SEXTIC-CONSTANT-CONTROL.json",
+        "NATIVE-LAURENT-SECTOR-CONTROLS.json",
+        "INTEGER-LAURENT-SEXTIC-CONSTANT-CONTROL.json",
+        "INTEGER-LAURENT-SECTOR-CONTROLS.json",
+        "LAURENT-SERIALIZATION-CONTROLS.json",
+        "LAURENT-PRECISION-BUDGET.json",
+        "LAURENT-STRUCTURAL-SUPPORT.json",
+        "BOUNDED-LAURENT-ATTEMPT-STATUS.json",
+        "INTEGER-BOUNDED-SOURCE-HOOK-RF-HOOK-P4.json"
+      ],
+      "scope": "The original full Q(t) hook reconstruction failed computationally: one run exhausted a FLINT allocation and the other accumulated very large intermediate rational functions. A bounded exact Laurent rebuild was then implemented, with explicit absolute precision. Controls cover 480 rational arithmetic operations, 102,384 conformal-covariant entries, complete 4,900-state constant tensors, two full synthetic-pole projections, 10,768 native/generic and 11,210 integer/generic varying-series coefficient comparisons, and 720 cache round trips. A compiled variable-geometry checkpoint is retained. The integer-series evaluation completed the variable-geometry child and selected-pair hook projection; its certificate is `INTEGER-BOUNDED-SOURCE-HOOK-RF-HOOK-P4.json`. The first nonzero computed Laurent coefficient is at order -7, giving a pole in this auxiliary selected-pair prescription. These are auxiliary-prescription diagnostics. They neither construct the globally regular a7 and compatible U7 nor give a separator for the full seven-field image or a detector quotient value."
+    },
+    {
+      "name": "common_curve_lower_restriction",
+      "status": "complete_exact_restricted_solution",
+      "files": [
+        "COMMON-PRINCIPAL-LOWER-RESTRICTION.json"
+      ],
+      "scope": "The six summed leading and first principal reads on one common curve can be canceled by the eight sextic choices. Rational solution and two kernel vectors multiply back. This is not global regularity or seven-field membership."
+    }
+  ],
+  "outcome": "c\u2033",
+  "final_report": "CHI9-SEVEN.md",
+  "membership_status": "MEMBERSHIP-STATUS.json",
+  "final_replay": "REPLAY-RECEIPT.json"
+}

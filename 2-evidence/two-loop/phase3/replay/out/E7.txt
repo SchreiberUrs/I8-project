@@ -1,0 +1,7 @@
+$ cd loop/two-loop-E/work && <python3.12> -B -X utf8 E0007_replay.py
+# exit 0, 11.6 s
+--- stdout ---
+{"replay": "passed", "exact_programs": 6, "computational_inputs": 32, "pdf_sources": 45, "tex_archives": 18, "online_verified": 0, "context_drift": ["work/paper3/src/sec-equation.tex"], "certificate_sha256": "5b7983bb8ca9233d63d2cce53ee5a957273590948b2a1a0e58ec894d4255ddc0", "manifest_sha256": "0c64a8da19a384d7bb4a874d3939c61ffa124d4d81106d64ff7e7e609acfc207"}
+
+--- stderr ---
+

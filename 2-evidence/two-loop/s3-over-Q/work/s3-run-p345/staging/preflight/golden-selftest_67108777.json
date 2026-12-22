@@ -1,0 +1,16 @@
+{
+  "prime": 67108777,
+  "registered_shapes": 5,
+  "golden_scalars": 2820,
+  "kernel_points": 160,
+  "orbit_checks": 22,
+  "skeletons": 3,
+  "cross_prime_consistent": 2820,
+  "chain_trials": 8,
+  "anchor_reproduced": true,
+  "negative_controls_rejected": true,
+  "golden_child_cpu_seconds": 24.982003000000002,
+  "selftest_child_cpu_seconds": 494.929953,
+  "golden_sha256": "89df479c1e03d0a0c2f8983a5293ffc7a47cca97fc85c3bfc07af438ebc06917",
+  "utc": "2026-11-26T12:07:08Z"
+}

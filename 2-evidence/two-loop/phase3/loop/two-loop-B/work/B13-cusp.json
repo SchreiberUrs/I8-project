@@ -1,0 +1,229 @@
+{
+  "charged_CJS_hard_box": {
+    "Einstein_relative_coefficients": {
+      "in_pi4_ellP9_Rs": "35/144",
+      "in_pi6_ellP9_Rs3": "125/6804"
+    },
+    "bound_on_abs_Q": 25,
+    "charged_variance_checks": 864,
+    "double_traces": [
+      10000,
+      0,
+      0
+    ],
+    "external_long_charges": "N*(5,-5,3,-3)",
+    "large_N_condition": "N>=10 gives n^2 N^2-Q >= 3*n^2*N^2/4",
+    "mostly_minus_p": [
+      [
+        5,
+        0,
+        5
+      ],
+      [
+        5,
+        0,
+        -5
+      ],
+      [
+        -5,
+        4,
+        3
+      ],
+      [
+        -5,
+        -4,
+        -3
+      ]
+    ],
+    "s_t_u": [
+      100,
+      -80,
+      -20
+    ],
+    "single_traces": [
+      100,
+      0,
+      1600
+    ],
+    "summed_three_boxes": {
+      "at_degree_2": "35/3",
+      "at_degree_3": "2500/189"
+    },
+    "t8_F4": -6400,
+    "unscaled_t8_square": 40960000
+  },
+  "local_polynomial": {
+    "exact_reconstruction_points_per_monomial": 25,
+    "integer_samples_per_fixed_ray": 22,
+    "integer_simplex_size_for_ten_independent_normal_charges": 44352165,
+    "line_binomial_evaluation_determinant": 1,
+    "normal_degree_upper_bound": 21,
+    "universal_max_slots": 11
+  },
+  "rank_two_interior": {
+    "external_completed_shift": [
+      "1/2",
+      "1/3"
+    ],
+    "finite_N_subsequence": "N=6k",
+    "normalized_Poisson_series": [
+      [
+        0,
+        "1/3"
+      ],
+      [
+        2,
+        "2/3"
+      ],
+      [
+        5,
+        "4/3"
+      ],
+      [
+        8,
+        "2/3"
+      ],
+      [
+        9,
+        "4/3"
+      ],
+      [
+        17,
+        "4/3"
+      ],
+      [
+        18,
+        "2"
+      ],
+      [
+        20,
+        "8/3"
+      ],
+      [
+        23,
+        "-4/3"
+      ],
+      [
+        26,
+        "8/3"
+      ],
+      [
+        27,
+        "-4/3"
+      ],
+      [
+        29,
+        "4/3"
+      ],
+      [
+        32,
+        "2/3"
+      ],
+      [
+        35,
+        "-4/3"
+      ],
+      [
+        36,
+        "2"
+      ],
+      [
+        38,
+        "-4/3"
+      ],
+      [
+        41,
+        "4/3"
+      ],
+      [
+        44,
+        "-4/3"
+      ],
+      [
+        45,
+        "4"
+      ],
+      [
+        47,
+        "-8/3"
+      ],
+      [
+        50,
+        "14/3"
+      ],
+      [
+        54,
+        "-4"
+      ],
+      [
+        59,
+        "8/3"
+      ],
+      [
+        62,
+        "4/3"
+      ],
+      [
+        63,
+        "8/3"
+      ],
+      [
+        65,
+        "4"
+      ],
+      [
+        68,
+        "4/3"
+      ],
+      [
+        71,
+        "4"
+      ],
+      [
+        72,
+        "2"
+      ],
+      [
+        74,
+        "4"
+      ],
+      [
+        77,
+        "-8/3"
+      ],
+      [
+        80,
+        "8/3"
+      ],
+      [
+        81,
+        "-4/3"
+      ],
+      [
+        86,
+        "-20/3"
+      ],
+      [
+        89,
+        "-4/3"
+      ],
+      [
+        90,
+        "12"
+      ]
+    ],
+    "shear": "1/3",
+    "theta_Gram": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "through_power": 90,
+    "unit": "q=exp(-pi*N^2/9)"
+  }
+}

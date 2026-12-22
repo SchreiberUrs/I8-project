@@ -1,0 +1,31 @@
+[
+  {
+    "arxiv": "2305.19898v1",
+    "title": "Superspace Expansion of The 11D Linearized Superfields in The Pure Spinor Formalism, and The Covariant Vertex Operator",
+    "authors": [
+      "Ben-Shahar, Maor",
+      "Guillen, Max"
+    ],
+    "doi": null,
+    "abs_url": "https://arxiv.org/abs/2305.19898v1",
+    "pdf_url": "https://arxiv.org/pdf/2305.19898v1",
+    "pdf_sha256": "0c6666d26c3ad3f715bb57600963de03b308e670b841170fb67d5ee682687234",
+    "pdf_bytes": 222453,
+    "pdf_pages": 29
+  },
+  {
+    "arxiv": "hep-th/9907155v2",
+    "title": "Light-cone Quantum Mechanics of the Eleven-dimensional Superparticle",
+    "authors": [
+      "Green, Michael B.",
+      "Gutperle, Michael",
+      "Kwon, Hwang-h."
+    ],
+    "doi": "10.1088/1126-6708/1999/08/012",
+    "abs_url": "https://arxiv.org/abs/hep-th/9907155v2",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/9907155v2",
+    "pdf_sha256": "757ef5896733ad39288eb3cb8ec59a0c315e793d723d6f007c052c5a73a388c7",
+    "pdf_bytes": 300700,
+    "pdf_pages": 31
+  }
+]

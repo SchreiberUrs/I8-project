@@ -1,0 +1,11 @@
+    ... sampled 50, rank 31, last increase 34
+    ... sampled 100, rank 31, last increase 34
+    ... sampled 150, rank 31, last increase 34
+    ... sampled 200, rank 31, last increase 34
+    ... sampled 250, rank 31, last increase 34
+    ... sampled 300, rank 31, last increase 34
+    ... sampled 350, rank 31, last increase 34
+    ... sampled 400, rank 31, last increase 34
+    ... sampled 450, rank 31, last increase 34
+  sampled block F7V0 m=18 pos=True: sampled 450 generators, last rank increase at 34 -> dim = 31 (points 60)
+  F7 done in 226 s

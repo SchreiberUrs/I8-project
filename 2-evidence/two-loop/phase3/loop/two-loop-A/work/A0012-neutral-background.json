@@ -1,0 +1,98 @@
+[
+  {
+    "single_parameter_degrees": [
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "ordered_nonzeros": 68,
+    "summed_nonzero_pairs": 20,
+    "pairs_nonzero_mod_gauge": 20,
+    "pairs": 28
+  },
+  {
+    "single_parameter_degrees": [
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "ordered_nonzeros": 67,
+    "summed_nonzero_pairs": 17,
+    "pairs_nonzero_mod_gauge": 17,
+    "pairs": 28
+  },
+  {
+    "single_parameter_degrees": [
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "ordered_nonzeros": 77,
+    "summed_nonzero_pairs": 23,
+    "pairs_nonzero_mod_gauge": 23,
+    "pairs": 28
+  }
+]

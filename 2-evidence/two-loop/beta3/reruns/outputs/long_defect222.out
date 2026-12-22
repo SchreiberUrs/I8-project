@@ -1,0 +1,14 @@
+words 1394 sha256 92c6ff48def7a3669a0071e1ed3ba999d572eb8c26158186cabaf2aeada735ea
+basis rows by band [138, 276, 276, 276, 276, 128, 13]
+E shape, maximum, digest (1383, 1394) 472632845 c0f620666d0c1ff62d3bf998bbe52d58813bac60734364d015effd8e7d52a50a
+fixed minor unit mod 1009, inverse b5d9832f581524acf976c58d9a6a8299e4d6b0b4187a31df0192c99e0d67d5ec
+old input killed, first ten null columns killed by 1672 archived rows
+new normalized null columns mod 1009 a9fdf735f32cb90c72c1d2c5b6534c106521b68411eb8daeba33a5e10f712eef
+independent 4+4 7 1 all j [6024, -459854, -58728, 350278]
+independent 4+4 7 1009 all j [448140, -147016, 207757, -273718]
+independent 4+4 7 1392 all j [-583979, 199513, -307643, -299173]
+independent 4+4 7 1393 all j [1405521, 479936, -344361, -730038]
+independent 4+4 8 1 all j [-334920, -985244, 294488, 207988]
+independent 4+4 8 1009 all j [-549954, 398790, 96474, -609214]
+independent 4+4 8 1392 all j [214774, 1981494, 900076, -1100800]
+independent 4+4 8 1393 all j [-495948, -423587, 313865, 834990]

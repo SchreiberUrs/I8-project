@@ -1,0 +1,17 @@
+{
+  "synthetic_primes": [
+    60000011,
+    60000013,
+    60000023,
+    60000047,
+    60000049
+  ],
+  "full_pass": true,
+  "full_diagnostic": [
+    "exact projected even-orientation sum zero False",
+    "exact registered read full failing proportionality rows []",
+    "exact coefficient 9/512 matches 9/512 True"
+  ],
+  "four_primes_rejected": true,
+  "ellB_exact_zero_entries": 17598
+}

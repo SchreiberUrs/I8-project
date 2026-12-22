@@ -1,0 +1,134 @@
+[
+  {
+    "alpha": [
+      2,
+      1,
+      2,
+      2
+    ],
+    "susy": false,
+    "method": "cubature",
+    "period": "-5177917405539598336/339658894575",
+    "path_moments": 36,
+    "sha256": "61f10d12b0119acf3689b4e1ca85d25ca71a61a70d876ea30207ea716011505b",
+    "stage": {
+      "forest_assignments": 10,
+      "passive_terms_or_nodes": 54,
+      "box": 54,
+      "open_polynomial_terms": 11590
+    },
+    "cpu_ns": 234375000,
+    "wall_ns": 234440700,
+    "peak_RSS_bytes": 47136768
+  },
+  {
+    "alpha": [
+      2,
+      1,
+      2,
+      2
+    ],
+    "susy": false,
+    "method": "coefficients",
+    "period": "-5177917405539598336/339658894575",
+    "path_moments": 36,
+    "sha256": "61f10d12b0119acf3689b4e1ca85d25ca71a61a70d876ea30207ea716011505b",
+    "stage": {
+      "forest_assignments": 10,
+      "passive_terms_or_nodes": 54,
+      "box": 54,
+      "open_polynomial_terms": 11590
+    },
+    "cpu_ns": 187500000,
+    "wall_ns": 215997000,
+    "peak_RSS_bytes": 51449856
+  },
+  {
+    "alpha": [
+      2,
+      1,
+      2,
+      2
+    ],
+    "susy": true,
+    "method": "cubature",
+    "period": "103739931340803407872/22643926305",
+    "path_moments": 36,
+    "sha256": "d16a4629ac426f8f88b330209759b9d2d38d82a3b2d38a6f9ab1660b29dc3316",
+    "stage": {
+      "forest_assignments": 4,
+      "passive_terms_or_nodes": 54,
+      "box": 54,
+      "open_polynomial_terms": 10843
+    },
+    "cpu_ns": 109375000,
+    "wall_ns": 119414100,
+    "peak_RSS_bytes": 51449856
+  },
+  {
+    "alpha": [
+      2,
+      1,
+      2,
+      2
+    ],
+    "susy": true,
+    "method": "coefficients",
+    "period": "103739931340803407872/22643926305",
+    "path_moments": 36,
+    "sha256": "d16a4629ac426f8f88b330209759b9d2d38d82a3b2d38a6f9ab1660b29dc3316",
+    "stage": {
+      "forest_assignments": 4,
+      "passive_terms_or_nodes": 53,
+      "box": 54,
+      "open_polynomial_terms": 10843
+    },
+    "cpu_ns": 62500000,
+    "wall_ns": 55607800,
+    "peak_RSS_bytes": 51449856
+  },
+  {
+    "alpha": [
+      3,
+      2,
+      2,
+      2
+    ],
+    "susy": true,
+    "method": "cubature",
+    "period": "3803461431646247821770752/40759067349",
+    "path_moments": 53,
+    "sha256": "7880ebcddbed6037cea0efa34ba7490a1eef830009a55d64532687e941a9e4ad",
+    "stage": {
+      "forest_assignments": 134,
+      "passive_terms_or_nodes": 108,
+      "box": 108,
+      "open_polynomial_terms": 14656
+    },
+    "cpu_ns": 13390625000,
+    "wall_ns": 13794021800,
+    "peak_RSS_bytes": 51449856
+  },
+  {
+    "alpha": [
+      3,
+      2,
+      2,
+      2
+    ],
+    "susy": true,
+    "method": "coefficients",
+    "period": "3803461431646247821770752/40759067349",
+    "path_moments": 53,
+    "sha256": "7880ebcddbed6037cea0efa34ba7490a1eef830009a55d64532687e941a9e4ad",
+    "stage": {
+      "forest_assignments": 134,
+      "passive_terms_or_nodes": 107,
+      "box": 108,
+      "open_polynomial_terms": 14656
+    },
+    "cpu_ns": 8015625000,
+    "wall_ns": 8201335800,
+    "peak_RSS_bytes": 55672832
+  }
+]

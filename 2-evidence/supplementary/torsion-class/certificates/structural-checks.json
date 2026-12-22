@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "koszul_character_checks": [
+    {
+      "q": 2,
+      "Htau_1_dimension": 11,
+      "character_Euler_identity": true
+    },
+    {
+      "q": 3,
+      "Htau_1_dimension": 320,
+      "character_Euler_identity": true
+    },
+    {
+      "q": 4,
+      "Htau_1_dimension": 4719,
+      "character_Euler_identity": true
+    },
+    {
+      "q": 5,
+      "Htau_1_dimension": 47200,
+      "character_Euler_identity": true
+    },
+    {
+      "q": 6,
+      "Htau_1_dimension": 361075,
+      "character_Euler_identity": true
+    },
+    {
+      "q": 7,
+      "Htau_1_dimension": 2257024,
+      "character_Euler_identity": true
+    }
+  ],
+  "three_point_diagonal_charge_rank": 24,
+  "four_point_diagonal_charge_rank": 32,
+  "source_fixture_matrix": [
+    [
+      8,
+      0
+    ],
+    [
+      0,
+      32
+    ]
+  ],
+  "source_fixture_determinant": 256,
+  "standard_source_vector": [
+    8,
+    -8
+  ],
+  "all_spinor_seven_form_minor_determinant": 550906865123328,
+  "all_spinor_seven_form_minor_input_sha256": "3028f15077f033ea7ce1e632352aad91c91baff05cd40ffe265ec6e1dce64518",
+  "matrix_sizes": {
+    "D3": [
+      2247,
+      422
+    ],
+    "D4": [
+      9256,
+      2247
+    ],
+    "seven_in": [
+      144,
+      45
+    ],
+    "seven_out": [
+      415,
+      144
+    ]
+  },
+  "dense_entries": 21746466,
+  "limits": "No spinorial derivative matrix D3/D4 or natural lifting map has been constructed. The published k07 minor is rechecked, not its full contraction engine."
+}

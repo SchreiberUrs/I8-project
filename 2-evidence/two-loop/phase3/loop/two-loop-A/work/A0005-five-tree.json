@@ -1,0 +1,12 @@
+{
+  "script_sha256": "c17869848b0f9bc32475ffd89a329ee09b0290bbd64285cd2b08e6b58100f91e",
+  "variables": [
+    "a",
+    "b",
+    "x",
+    "y"
+  ],
+  "factorization_terms": 3,
+  "common_side_monomials": 66,
+  "difference_monomials": 0
+}

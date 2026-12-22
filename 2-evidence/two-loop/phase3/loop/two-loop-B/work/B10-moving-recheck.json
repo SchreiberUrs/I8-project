@@ -1,0 +1,23 @@
+{
+  "all_hard_subsets_through_degree_four": 162,
+  "physical_intertwiners": [
+    512,
+    512,
+    512,
+    512,
+    616
+  ],
+  "k_squared_over_two": 4,
+  "ell_coordinates": [
+    3,
+    -2,
+    5,
+    1
+  ],
+  "inputs": {
+    "B10_moving_recheck.py": "0739241fe6c3f69e89bb5e7fdbfdf7e230dc3efb66a4c8bafbb31450befc6f67",
+    "B10-moving-frame.json": "f790bb89c27f5e786d0a2eb159f5f0ed8d7b55cab27d89511176b3354c017ba0",
+    "B10-canonical-physical.json": "f13c48f29552de646d0ef36d4df37390b6159e87b72dca457df627b69427f2f0",
+    "B10-fifth-probe.json": "94450f8d96ac2afbdbce04c5816dd253e857d5cd114049194366af8434334b7c"
+  }
+}

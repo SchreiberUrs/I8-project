@@ -1,0 +1,16 @@
+{
+ "legs": "R330",
+ "degree": 2,
+ "n": 5,
+ "ranks": [
+  3,
+  1
+ ],
+ "H": 1,
+ "inputs": {
+  "B7_k3_first.py": "fd5a53a126671f856298d86fd3040da813e8fc76c5dedf1d6a2a56bda363e1b2",
+  "B7_k4_module.py": "62eedc8f34b41f713362fe42dc21233e072ead6b66249343a7f04e8c6ccd8a55",
+  "B7_intrinsic_char.py": "70bd916c28c8fb087520e08ee8f4db6ed0ab05cbecf950dbcf7450ac302d77b3",
+  "B5_soft_mixed_exact.py": "88f1f79c9d65595dfcec8fd1a0ba71222d258d2a84bf616f6cd5b72d86eba3f4"
+ }
+}

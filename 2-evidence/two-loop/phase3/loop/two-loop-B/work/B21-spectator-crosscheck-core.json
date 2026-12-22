@@ -1,0 +1,22 @@
+{
+  "all_nonzero_matched_orbits": [
+    108,
+    42,
+    7704
+  ],
+  "definition": "All nonzero measured physical, directed FP, one/two-mark and integrated three-mark paths remain in the independent two-axis census. Membership is tested for every individually nonzero orbit, including each orientation and the sum of all allowed constituent terms.",
+  "mixed_orbit_and_vertex_tests_by_inventory_code": {
+    "2": 85,
+    "3": 3575,
+    "4": 108,
+    "5": 42,
+    "6": 150,
+    "8": 1731,
+    "9": 2163
+  },
+  "screened_survivors_among_measured": [
+    112,
+    48,
+    10034
+  ]
+}

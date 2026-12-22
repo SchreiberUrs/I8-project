@@ -1,0 +1,5 @@
+cjs gauge1 S ambient total: {'(0, 0, 2, 0, 4, -2, 0)': '[Fraction(0, 1), Fraction(-186476576, 189), Fraction(759782675780, 11907), Fraction(-21843592945201, 1500282)]', '(0, 1, 0, 0, 3, 0, -1)': '[Fraction(0, 1), Fraction(-1952472499093504, 2202795), Fraction(17783126007829884928, 25673575725), Fraction(-14528443218050968576, 678515929875)]'}
+cjs gauge1 S plane10 total: 0
+cjs gauge1 S plane2 total: 0
+cjs gauge1 S regmut total: {'(0, 0, 2, 0, 4, -2, 0)': '[Fraction(0, 1), Fraction(-93238288, 189), Fraction(189193676582, 11907), Fraction(-7933875954731, 3000564)]', '(0, 1, 0, 0, 3, 0, -1)': '[Fraction(0, 1), Fraction(-976236249546752, 2202795), Fraction(1771278458630760448, 8557858575), Fraction(-729352724956378683904, 42746503582125)]'}
+result sha256: 7f629e9fba6b26e92f6cfe6f650cf47a707d9e3037667486023c8d0e2ba80bd2

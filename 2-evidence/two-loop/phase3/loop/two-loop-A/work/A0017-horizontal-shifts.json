@@ -1,0 +1,118 @@
+{
+  "full_projective_shift_pivot_diagonals": {
+    "0": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1
+    ],
+    "1": [
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1
+    ],
+    "-2": [
+      -2,
+      2,
+      -2,
+      -2,
+      2,
+      -2,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1
+    ],
+    "3": [
+      3,
+      -3,
+      3,
+      3,
+      -3,
+      3,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1
+    ],
+    "7": [
+      7,
+      -7,
+      7,
+      7,
+      -7,
+      7,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1
+    ]
+  },
+  "horizontal_nonzero_type_count": 9,
+  "vertical_suppressed_type_count": 6,
+  "constant_grade_three_probes_dual_to": [
+    9,
+    10,
+    12,
+    17,
+    18,
+    20
+  ],
+  "independent_horizontal_jacobians": [
+    1,
+    1,
+    1
+  ],
+  "all_horizontal_conversion_normal_order": 0,
+  "angular_unit_moment": "1/9791320",
+  "raw_source_threshold": [
+    {
+      "extra_pairs": 3,
+      "required_loss_of_Y": 6,
+      "minimum_theta5_C_terms_in_one_Y_quotient": 3
+    },
+    {
+      "extra_pairs": 4,
+      "required_loss_of_Y": 6,
+      "minimum_theta5_C_terms_in_one_Y_quotient": 2
+    }
+  ]
+}

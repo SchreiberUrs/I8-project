@@ -1,0 +1,39 @@
+{
+  "connected_two_loop_Ward_primary_source": {
+    "minimum_raw_r_by_arity_ignoring_Y": {
+      "1": 14,
+      "2": 13,
+      "3": 12,
+      "4": 11,
+      "5": 10,
+      "6": 9,
+      "7": 9,
+      "8": 10,
+      "9": 11,
+      "10": 12,
+      "11": 13
+    },
+    "arities_for_joint_best_bound": [
+      6,
+      7
+    ],
+    "minimal_common_cone_raw_r": 9,
+    "unconverted_six_angular_lower_primary_probes": 0,
+    "histogram_count_for_arities_8_to_11": 404,
+    "excluded_histograms_by_arity_8_to_11": [
+      0,
+      1,
+      54,
+      111
+    ],
+    "sampled_A12_upper_raw_r_minimum": 18
+  },
+  "unmarked_one_loop_five_form_amplitude": {
+    "minimum_raw_r": 7,
+    "theta_pairs_at_threshold": [
+      2
+    ],
+    "minimum_raw_r_for_five_leading_C_inputs": 10,
+    "detects_physical_pentagon_amplitude": false
+  }
+}

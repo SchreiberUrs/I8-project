@@ -1,0 +1,1575 @@
+{
+  "pole_dense_quantum_rows": [
+    587951075214796146234,
+    587951075214856726496
+  ],
+  "raw_formal_pole_rows": 1162268256988042391618,
+  "price_by_n_formal_low_priced_formfree": {
+    "2": [
+      14,
+      10,
+      14,
+      10
+    ],
+    "4": [
+      83995923,
+      23432265,
+      83995923,
+      23432265
+    ],
+    "6": [
+      111960459280382,
+      51690995919000,
+      51690995919000,
+      14980313835280
+    ],
+    "8": [
+      9066757697890945764,
+      4385789329980250427,
+      4385789329980250427,
+      833127276653008228
+    ],
+    "3": [
+      26478,
+      9878,
+      26478,
+      9878
+    ],
+    "5": [
+      142492287671,
+      68296935007,
+      68296935007,
+      23513820455
+    ],
+    "7": [
+      43129490755297521,
+      20133831867219621,
+      20133831867219621,
+      4556381641740370
+    ],
+    "9": [
+      1153158257696360557865,
+      583545100293632380026,
+      583545100293632380026,
+      93844329192848612502
+    ]
+  },
+  "full_explicit_strength_lower_words": [
+    14000259494454992383234006501285,
+    7005696756939590504161645489032,
+    27086736713000743773603186762
+  ],
+  "word_seconds_by_channel": [
+    3.911359177364047e+32,
+    2.161660899658417e+32,
+    3.4056534375926456e+29
+  ],
+  "word_seconds": 6.076425730460056e+32,
+  "ideal_1000_seconds": 6.076425730460056e+29,
+  "dense_values_min_eight_byte_bytes": 4703608601718369169872,
+  "budget_per_complete_pole_read_1000cores_2days_seconds": 2.939020052593168e-13,
+  "one_microsecond_per_complete_pole_read_ideal_1000_seconds": 587951075214.7961,
+  "unadapted_dense_interpolation_square_entries": 39056679189738683892350487581591260008056,
+  "unadapted_one_prime_interpolation_seconds": 1.839031423815575e+51,
+  "top_geometry": {
+    "0,10,0": {
+      "universal_rank": 57,
+      "admitted_pairs": 14733,
+      "square_entries_ceiling": 47867517,
+      "cubic_units_ceiling": 2728448469
+    },
+    "1,9,0": {
+      "universal_rank": 84,
+      "admitted_pairs": 26226,
+      "square_entries_ceiling": 185050656,
+      "cubic_units_ceiling": 15544255104
+    }
+  },
+  "top_geometry_solve_proxy": {
+    "one_prime_seconds": 9.90411389273612,
+    "rational_cubic_proxy_seconds": 312.01974111008997
+  },
+  "lower_block_bounds": {
+    "2": 2,
+    "3": 10,
+    "4": 62,
+    "5": 288,
+    "6": 630,
+    "7": 950,
+    "8": 1496,
+    "9": 1880
+  },
+  "common_residual_calibration_solve_seconds": 7.366466256099878e+44,
+  "ordinary_direct_lower_seconds": 1.2632538650710254e+31,
+  "ordinary_direct_placements": 172125552908823614077954,
+  "ordinary_action_count_to_dense_pole_rows_ratio": 292.7548909506174,
+  "old_connected_plane_tomographic_rows": 11261853201287722334389,
+  "old_no_pole_quantum_tomography_seconds": 7.924296012009955e+33,
+  "histogram": {
+    "0,0,2": {
+      "formal_rank": 4,
+      "dC_character": 4,
+      "priced_rank": 4,
+      "lower_rank_used": 4,
+      "per_read_word_counts": [
+        391,
+        768,
+        6
+      ],
+      "max_angular_rank": 1
+    },
+    "0,0,4": {
+      "formal_rank": 14528590,
+      "dC_character": 14528590,
+      "priced_rank": 14528590,
+      "lower_rank_used": 14528590,
+      "per_read_word_counts": [
+        41927,
+        49512,
+        270
+      ],
+      "max_angular_rank": 62
+    },
+    "0,0,6": {
+      "formal_rank": 5908573077356,
+      "dC_character": 5908573077356,
+      "priced_rank": 5908573077356,
+      "lower_rank_used": 5908573077356,
+      "per_read_word_counts": [
+        7951620,
+        6133620,
+        26190
+      ],
+      "max_angular_rank": 533
+    },
+    "0,0,8": {
+      "formal_rank": 157503972025543191,
+      "dC_character": 157503972025543191,
+      "priced_rank": 157503972025543191,
+      "lower_rank_used": 157503972025543191,
+      "per_read_word_counts": [
+        2384329990,
+        1263824520,
+        4797660
+      ],
+      "max_angular_rank": 588
+    },
+    "0,1,2": {
+      "formal_rank": 11949,
+      "dC_character": 6106,
+      "priced_rank": 11949,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        2927,
+        3240,
+        36
+      ],
+      "max_angular_rank": 10
+    },
+    "0,1,4": {
+      "formal_rank": 36751672385,
+      "dC_character": 19868909163,
+      "priced_rank": 19868909163,
+      "lower_rank_used": 19868909163,
+      "per_read_word_counts": [
+        417012,
+        304512,
+        2112
+      ],
+      "max_angular_rank": 288
+    },
+    "0,1,6": {
+      "formal_rank": 4551964310219632,
+      "dC_character": 2839052354668075,
+      "priced_rank": 2839052354668075,
+      "lower_rank_used": 2839052354668075,
+      "per_read_word_counts": [
+        99932040,
+        50577540,
+        278100
+      ],
+      "max_angular_rank": 512
+    },
+    "0,1,8": {
+      "formal_rank": 44687189463966750540,
+      "dC_character": 31323492542148881856,
+      "priced_rank": 31323492542148881856,
+      "lower_rank_used": 31323492542148881856,
+      "per_read_word_counts": [
+        36294544020,
+        13269104520,
+        63824880
+      ],
+      "max_angular_rank": 449
+    },
+    "0,2,0": {
+      "formal_rank": 4,
+      "dC_character": 2,
+      "priced_rank": 4,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        269,
+        360,
+        12
+      ],
+      "max_angular_rank": 2
+    },
+    "0,2,2": {
+      "formal_rank": 26515360,
+      "dC_character": 6788690,
+      "priced_rank": 26515360,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        25532,
+        19332,
+        234
+      ],
+      "max_angular_rank": 56
+    },
+    "0,2,4": {
+      "formal_rank": 24842027086340,
+      "dC_character": 8427245032836,
+      "priced_rank": 8427245032836,
+      "lower_rank_used": 8427245032836,
+      "per_read_word_counts": [
+        4720562,
+        2384400,
+        19728
+      ],
+      "max_angular_rank": 446
+    },
+    "0,2,6": {
+      "formal_rank": 948644076891267436,
+      "dC_character": 423546785960422205,
+      "priced_rank": 423546785960422205,
+      "lower_rank_used": 423546785960422205,
+      "per_read_word_counts": [
+        1393862010,
+        503706960,
+        3339480
+      ],
+      "max_angular_rank": 419
+    },
+    "0,3,0": {
+      "formal_rank": 915,
+      "dC_character": 48,
+      "priced_rank": 915,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        1926,
+        2160,
+        54
+      ],
+      "max_angular_rank": 4
+    },
+    "0,3,2": {
+      "formal_rank": 22930691214,
+      "dC_character": 3595233103,
+      "priced_rank": 3595233103,
+      "lower_rank_used": 3595233103,
+      "per_read_word_counts": [
+        261336,
+        144468,
+        1908
+      ],
+      "max_angular_rank": 241
+    },
+    "0,3,4": {
+      "formal_rank": 5547097363993380,
+      "dC_character": 1387420183932959,
+      "priced_rank": 1387420183932959,
+      "lower_rank_used": 1387420183932959,
+      "per_read_word_counts": [
+        60188808,
+        22516560,
+        211896
+      ],
+      "max_angular_rank": 349
+    },
+    "0,3,6": {
+      "formal_rank": 76164251561597970398,
+      "dC_character": 27239248196408606878,
+      "priced_rank": 27239248196408606878,
+      "lower_rank_used": 27239248196408606878,
+      "per_read_word_counts": [
+        21435374790,
+        5857673400,
+        44874540
+      ],
+      "max_angular_rank": 324
+    },
+    "0,4,0": {
+      "formal_rank": 1709235,
+      "dC_character": 133806,
+      "priced_rank": 1709235,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        20454,
+        16632,
+        396
+      ],
+      "max_angular_rank": 35
+    },
+    "0,4,2": {
+      "formal_rank": 6907057415196,
+      "dC_character": 818678655127,
+      "priced_rank": 818678655127,
+      "lower_rank_used": 818678655127,
+      "per_read_word_counts": [
+        3055926,
+        1309104,
+        18144
+      ],
+      "max_angular_rank": 253
+    },
+    "0,4,4": {
+      "formal_rank": 488576639124440186,
+      "dC_character": 102353118170189326,
+      "priced_rank": 102353118170189326,
+      "lower_rank_used": 102353118170189326,
+      "per_read_word_counts": [
+        857103678,
+        249125688,
+        2589948
+      ],
+      "max_angular_rank": 315
+    },
+    "0,5,0": {
+      "formal_rank": 694843309,
+      "dC_character": 27807368,
+      "priced_rank": 27807368,
+      "lower_rank_used": 27807368,
+      "per_read_word_counts": [
+        218460,
+        150840,
+        3240
+      ],
+      "max_angular_rank": 124
+    },
+    "0,5,2": {
+      "formal_rank": 782787583177256,
+      "dC_character": 82331019333252,
+      "priced_rank": 82331019333252,
+      "lower_rank_used": 82331019333252,
+      "per_read_word_counts": [
+        40659210,
+        13930200,
+        201780
+      ],
+      "max_angular_rank": 257
+    },
+    "0,5,4": {
+      "formal_rank": 19744521912528059199,
+      "dC_character": 3803598645642778339,
+      "priced_rank": 3803598645642778339,
+      "lower_rank_used": 3803598645642778339,
+      "per_read_word_counts": [
+        13511668140,
+        3161719800,
+        35531280
+      ],
+      "max_angular_rank": 209
+    },
+    "0,6,0": {
+      "formal_rank": 126852742442,
+      "dC_character": 5739188537,
+      "priced_rank": 5739188537,
+      "lower_rank_used": 5739188537,
+      "per_read_word_counts": [
+        2966130,
+        1616760,
+        34020
+      ],
+      "max_angular_rank": 154
+    },
+    "0,6,2": {
+      "formal_rank": 38254501571448324,
+      "dC_character": 3974475240952508,
+      "priced_rank": 3974475240952508,
+      "lower_rank_used": 3974475240952508,
+      "per_read_word_counts": [
+        605339100,
+        170755560,
+        2553660
+      ],
+      "max_angular_rank": 188
+    },
+    "0,7,0": {
+      "formal_rank": 8341464341644,
+      "dC_character": 382884767612,
+      "priced_rank": 382884767612,
+      "lower_rank_used": 382884767612,
+      "per_read_word_counts": [
+        42937020,
+        19799640,
+        400680
+      ],
+      "max_angular_rank": 158
+    },
+    "0,7,2": {
+      "formal_rank": 916344199186563181,
+      "dC_character": 100876246243224266,
+      "priced_rank": 100876246243224266,
+      "lower_rank_used": 100876246243224266,
+      "per_read_word_counts": [
+        10017936180,
+        2371594680,
+        36484560
+      ],
+      "max_angular_rank": 134
+    },
+    "0,8,0": {
+      "formal_rank": 252592938118020,
+      "dC_character": 13914593078835,
+      "priced_rank": 13914593078835,
+      "lower_rank_used": 13914593078835,
+      "per_read_word_counts": [
+        723010680,
+        275274720,
+        5518800
+      ],
+      "max_angular_rank": 126
+    },
+    "0,9,0": {
+      "formal_rank": 3855390889625501,
+      "dC_character": 258222741576809,
+      "priced_rank": 258222741576809,
+      "lower_rank_used": 258222741576809,
+      "per_read_word_counts": [
+        13156622640,
+        4271551200,
+        84369600
+      ],
+      "max_angular_rank": 83
+    },
+    "1,0,2": {
+      "formal_rank": 7955,
+      "dC_character": 7955,
+      "priced_rank": 7955,
+      "lower_rank_used": 7955,
+      "per_read_word_counts": [
+        3131,
+        5940,
+        30
+      ],
+      "max_angular_rank": 8
+    },
+    "1,0,4": {
+      "formal_rank": 19648686573,
+      "dC_character": 19648686573,
+      "priced_rank": 19648686573,
+      "lower_rank_used": 19648686573,
+      "per_read_word_counts": [
+        462277,
+        542724,
+        2142
+      ],
+      "max_angular_rank": 243
+    },
+    "1,0,6": {
+      "formal_rank": 2938842515171468,
+      "dC_character": 2938842515171468,
+      "priced_rank": 2938842515171468,
+      "lower_rank_used": 2938842515171468,
+      "per_read_word_counts": [
+        112581090,
+        87076740,
+        292770
+      ],
+      "max_angular_rank": 740
+    },
+    "1,0,8": {
+      "formal_rank": 37827559975317264463,
+      "dC_character": 37827559975317264463,
+      "priced_rank": 37827559975317264463,
+      "lower_rank_used": 37827559975317264463,
+      "per_read_word_counts": [
+        41319539030,
+        22029572880,
+        69011460
+      ],
+      "max_angular_rank": 633
+    },
+    "1,1,0": {
+      "formal_rank": 0,
+      "dC_character": 0,
+      "priced_rank": 0,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        234,
+        504,
+        6
+      ],
+      "max_angular_rank": 1
+    },
+    "1,1,2": {
+      "formal_rank": 26747013,
+      "dC_character": 14041187,
+      "priced_rank": 26747013,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        27949,
+        31260,
+        228
+      ],
+      "max_angular_rank": 62
+    },
+    "1,1,4": {
+      "formal_rank": 28401006924375,
+      "dC_character": 16434422342964,
+      "priced_rank": 16434422342964,
+      "lower_rank_used": 16434422342964,
+      "per_read_word_counts": [
+        5273550,
+        3899076,
+        20220
+      ],
+      "max_angular_rank": 533
+    },
+    "1,1,6": {
+      "formal_rank": 1426407907216687811,
+      "dC_character": 940228930140323758,
+      "priced_rank": 940228930140323758,
+      "lower_rank_used": 940228930140323758,
+      "per_read_word_counts": [
+        1579873170,
+        809522040,
+        3561120
+      ],
+      "max_angular_rank": 588
+    },
+    "1,2,0": {
+      "formal_rank": 3736,
+      "dC_character": 1232,
+      "priced_rank": 3736,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        2239,
+        3036,
+        48
+      ],
+      "max_angular_rank": 10
+    },
+    "1,2,2": {
+      "formal_rank": 35025942029,
+      "dC_character": 10207721567,
+      "priced_rank": 10207721567,
+      "lower_rank_used": 10207721567,
+      "per_read_word_counts": [
+        284278,
+        221436,
+        1830
+      ],
+      "max_angular_rank": 288
+    },
+    "1,2,4": {
+      "formal_rank": 11003299058046015,
+      "dC_character": 4259295215963794,
+      "priced_rank": 4259295215963794,
+      "lower_rank_used": 4259295215963794,
+      "per_read_word_counts": [
+        67428010,
+        34834200,
+        219960
+      ],
+      "max_angular_rank": 512
+    },
+    "1,2,6": {
+      "formal_rank": 202850795046949335409,
+      "dC_character": 99271076283327916534,
+      "priced_rank": 99271076283327916534,
+      "lower_rank_used": 99271076283327916534,
+      "per_read_word_counts": [
+        24350898870,
+        8961513000,
+        48161520
+      ],
+      "max_angular_rank": 449
+    },
+    "1,3,0": {
+      "formal_rank": 2089059,
+      "dC_character": 150699,
+      "priced_rank": 2089059,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        18498,
+        21852,
+        288
+      ],
+      "max_angular_rank": 56
+    },
+    "1,3,2": {
+      "formal_rank": 15939596134138,
+      "dC_character": 3126280292167,
+      "priced_rank": 3126280292167,
+      "lower_rank_used": 3126280292167,
+      "per_read_word_counts": [
+        3323910,
+        1910016,
+        17784
+      ],
+      "max_angular_rank": 446
+    },
+    "1,3,4": {
+      "formal_rank": 1533353249966929807,
+      "dC_character": 454275133182100226,
+      "priced_rank": 454275133182100226,
+      "lower_rank_used": 454275133182100226,
+      "per_read_word_counts": [
+        958437768,
+        368782056,
+        2696616
+      ],
+      "max_angular_rank": 419
+    },
+    "1,4,0": {
+      "formal_rank": 2012143509,
+      "dC_character": 197937339,
+      "priced_rank": 197937339,
+      "lower_rank_used": 197937339,
+      "per_read_word_counts": [
+        224310,
+        194976,
+        2772
+      ],
+      "max_angular_rank": 241
+    },
+    "1,4,2": {
+      "formal_rank": 2680804703606728,
+      "dC_character": 418071573221352,
+      "priced_rank": 418071573221352,
+      "lower_rank_used": 418071573221352,
+      "per_read_word_counts": [
+        43715190,
+        19561608,
+        196704
+      ],
+      "max_angular_rank": 349
+    },
+    "1,4,4": {
+      "formal_rank": 92540697040149627034,
+      "dC_character": 23300425233208017475,
+      "priced_rank": 23300425233208017475,
+      "lower_rank_used": 23300425233208017475,
+      "per_read_word_counts": [
+        15047521362,
+        4513043520,
+        37031436
+      ],
+      "max_angular_rank": 324
+    },
+    "1,5,0": {
+      "formal_rank": 428838626750,
+      "dC_character": 26980249394,
+      "priced_rank": 26980249394,
+      "lower_rank_used": 26980249394,
+      "per_read_word_counts": [
+        2704260,
+        2014920,
+        27360
+      ],
+      "max_angular_rank": 253
+    },
+    "1,5,2": {
+      "formal_rank": 189390538562938888,
+      "dC_character": 26520172406869907,
+      "priced_rank": 26520172406869907,
+      "lower_rank_used": 26520172406869907,
+      "per_read_word_counts": [
+        645465330,
+        231669000,
+        2495700
+      ],
+      "max_angular_rank": 315
+    },
+    "1,6,0": {
+      "formal_rank": 42459662494890,
+      "dC_character": 2882664513800,
+      "priced_rank": 2882664513800,
+      "lower_rank_used": 2882664513800,
+      "per_read_word_counts": [
+        40961790,
+        24172560,
+        340740
+      ],
+      "max_angular_rank": 257
+    },
+    "1,6,2": {
+      "formal_rank": 6391942453370150684,
+      "dC_character": 874650824480776790,
+      "priced_rank": 874650824480776790,
+      "lower_rank_used": 874650824480776790,
+      "per_read_word_counts": [
+        10554901560,
+        3122877240,
+        35494740
+      ],
+      "max_angular_rank": 209
+    },
+    "1,7,0": {
+      "formal_rank": 1757340094263832,
+      "dC_character": 121713359812089,
+      "priced_rank": 121713359812089,
+      "lower_rank_used": 121713359812089,
+      "per_read_word_counts": [
+        654669540,
+        327491640,
+        4611600
+      ],
+      "max_angular_rank": 188
+    },
+    "1,8,0": {
+      "formal_rank": 37093815064718724,
+      "dC_character": 2938625664970586,
+      "priced_rank": 2938625664970586,
+      "lower_rank_used": 2938625664970586,
+      "per_read_word_counts": [
+        12076951320,
+        4984277760,
+        72016560
+      ],
+      "max_angular_rank": 134
+    },
+    "2,0,0": {
+      "formal_rank": 6,
+      "dC_character": 6,
+      "priced_rank": 6,
+      "lower_rank_used": 6,
+      "per_read_word_counts": [
+        289,
+        792,
+        9
+      ],
+      "max_angular_rank": 2
+    },
+    "2,0,2": {
+      "formal_rank": 8243355,
+      "dC_character": 8243355,
+      "priced_rank": 8243355,
+      "lower_rank_used": 8243355,
+      "per_read_word_counts": [
+        29053,
+        53100,
+        186
+      ],
+      "max_angular_rank": 52
+    },
+    "2,0,4": {
+      "formal_rank": 8240216565688,
+      "dC_character": 8240216565688,
+      "priced_rank": 8240216565688,
+      "lower_rank_used": 8240216565688,
+      "per_read_word_counts": [
+        5707727,
+        6602028,
+        19818
+      ],
+      "max_angular_rank": 590
+    },
+    "2,0,6": {
+      "formal_rank": 518905193565462789,
+      "dC_character": 518905193565462789,
+      "priced_rank": 518905193565462789,
+      "lower_rank_used": 518905193565462789,
+      "per_read_word_counts": [
+        1744063590,
+        1341574860,
+        3655710
+      ],
+      "max_angular_rank": 850
+    },
+    "2,1,0": {
+      "formal_rank": 0,
+      "dC_character": 0,
+      "priced_rank": 0,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        1848,
+        3984,
+        24
+      ],
+      "max_angular_rank": 8
+    },
+    "2,1,2": {
+      "formal_rank": 18594310747,
+      "dC_character": 10199764167,
+      "priced_rank": 10199764167,
+      "lower_rank_used": 10199764167,
+      "per_read_word_counts": [
+        302927,
+        338916,
+        1740
+      ],
+      "max_angular_rank": 243
+    },
+    "2,1,4": {
+      "formal_rank": 7107312788198099,
+      "dC_character": 4376666677427669,
+      "priced_rank": 4376666677427669,
+      "lower_rank_used": 4376666677427669,
+      "per_read_word_counts": [
+        73662510,
+        54631812,
+        220140
+      ],
+      "max_angular_rank": 740
+    },
+    "2,1,6": {
+      "formal_rank": 171917467755622963479,
+      "dC_character": 118634333457123991649,
+      "priced_rank": 118634333457123991649,
+      "lower_rank_used": 118634333457123991649,
+      "per_read_word_counts": [
+        27075896070,
+        13941376800,
+        50267880
+      ],
+      "max_angular_rank": 633
+    },
+    "2,2,0": {
+      "formal_rank": 3479607,
+      "dC_character": 1155569,
+      "priced_rank": 3479607,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        20957,
+        28980,
+        276
+      ],
+      "max_angular_rank": 62
+    },
+    "2,2,2": {
+      "formal_rank": 13666691156411,
+      "dC_character": 4556859381034,
+      "priced_rank": 4556859381034,
+      "lower_rank_used": 4556859381034,
+      "per_read_word_counts": [
+        3535814,
+        2800548,
+        16770
+      ],
+      "max_angular_rank": 533
+    },
+    "2,2,4": {
+      "formal_rank": 1731265739548377114,
+      "dC_character": 748853783193038091,
+      "priced_rank": 748853783193038091,
+      "lower_rank_used": 748853783193038091,
+      "per_read_word_counts": [
+        1052185682,
+        550999944,
+        2743200
+      ],
+      "max_angular_rank": 588
+    },
+    "2,3,0": {
+      "formal_rank": 1475040653,
+      "dC_character": 158681331,
+      "priced_rank": 158681331,
+      "lower_rank_used": 158681331,
+      "per_read_word_counts": [
+        200154,
+        246204,
+        2016
+      ],
+      "max_angular_rank": 288
+    },
+    "2,3,2": {
+      "formal_rank": 3549079108994267,
+      "dC_character": 848470338061407,
+      "priced_rank": 848470338061407,
+      "lower_rank_used": 848470338061407,
+      "per_read_word_counts": [
+        46646022,
+        27540360,
+        190080
+      ],
+      "max_angular_rank": 512
+    },
+    "2,3,4": {
+      "formal_rank": 164536408101055508850,
+      "dC_character": 55988771765278373859,
+      "priced_rank": 55988771765278373859,
+      "lower_rank_used": 55988771765278373859,
+      "per_read_word_counts": [
+        16526947872,
+        6487129512,
+        37904040
+      ],
+      "max_angular_rank": 449
+    },
+    "2,4,0": {
+      "formal_rank": 687309562425,
+      "dC_character": 86603869934,
+      "priced_rank": 86603869934,
+      "lower_rank_used": 86603869934,
+      "per_read_word_counts": [
+        2756130,
+        2518416,
+        23868
+      ],
+      "max_angular_rank": 446
+    },
+    "2,4,2": {
+      "formal_rank": 372021585139682062,
+      "dC_character": 72789266881761184,
+      "priced_rank": 72789266881761184,
+      "lower_rank_used": 72789266881761184,
+      "per_read_word_counts": [
+        683255154,
+        315924264,
+        2404944
+      ],
+      "max_angular_rank": 419
+    },
+    "2,5,0": {
+      "formal_rank": 84340611753843,
+      "dC_character": 7734711169745,
+      "priced_rank": 7734711169745,
+      "lower_rank_used": 7734711169745,
+      "per_read_word_counts": [
+        37183260,
+        29365560,
+        274320
+      ],
+      "max_angular_rank": 349
+    },
+    "2,5,2": {
+      "formal_rank": 18002179886079160696,
+      "dC_character": 3177563579818312399,
+      "priced_rank": 3177563579818312399,
+      "lower_rank_used": 3177563579818312399,
+      "per_read_word_counts": [
+        11108704950,
+        4135339800,
+        34351740
+      ],
+      "max_angular_rank": 324
+    },
+    "2,6,0": {
+      "formal_rank": 5143499160074541,
+      "dC_character": 487929408358442,
+      "priced_rank": 487929408358442,
+      "lower_rank_used": 487929408358442,
+      "per_read_word_counts": [
+        623167650,
+        391404960,
+        3944700
+      ],
+      "max_angular_rank": 315
+    },
+    "2,7,0": {
+      "formal_rank": 147494781017814610,
+      "dC_character": 14177361211903510,
+      "priced_rank": 14177361211903510,
+      "lower_rank_used": 14177361211903510,
+      "per_read_word_counts": [
+        10914262380,
+        5829342120,
+        60207840
+      ],
+      "max_angular_rank": 209
+    },
+    "3,0,0": {
+      "formal_rank": 1923,
+      "dC_character": 1923,
+      "priced_rank": 1923,
+      "lower_rank_used": 1923,
+      "per_read_word_counts": [
+        2273,
+        5724,
+        39
+      ],
+      "max_angular_rank": 10
+    },
+    "3,0,2": {
+      "formal_rank": 3728983747,
+      "dC_character": 3728983747,
+      "priced_rank": 3728983747,
+      "lower_rank_used": 3728983747,
+      "per_read_word_counts": [
+        308135,
+        540960,
+        1398
+      ],
+      "max_angular_rank": 179
+    },
+    "3,0,4": {
+      "formal_rank": 1519599833919387,
+      "dC_character": 1519599833919387,
+      "priced_rank": 1519599833919387,
+      "lower_rank_used": 1519599833919387,
+      "per_read_word_counts": [
+        78166429,
+        88442904,
+        210150
+      ],
+      "max_angular_rank": 950
+    },
+    "3,0,6": {
+      "formal_rank": 46688065990540164663,
+      "dC_character": 46688065990540164663,
+      "priced_rank": 46688065990540164663,
+      "lower_rank_used": 46688065990540164663,
+      "per_read_word_counts": [
+        29373668910,
+        22320057060,
+        50530050
+      ],
+      "max_angular_rank": 916
+    },
+    "3,1,0": {
+      "formal_rank": 23384,
+      "dC_character": 1903,
+      "priced_rank": 23384,
+      "lower_rank_used": 0,
+      "per_read_word_counts": [
+        16812,
+        36336,
+        132
+      ],
+      "max_angular_rank": 52
+    },
+    "3,1,2": {
+      "formal_rank": 5269760418431,
+      "dC_character": 3050097933383,
+      "priced_rank": 3050097933383,
+      "lower_rank_used": 3050097933383,
+      "per_read_word_counts": [
+        3686941,
+        4093872,
+        15636
+      ],
+      "max_angular_rank": 590
+    },
+    "3,1,4": {
+      "formal_rank": 840385510625017228,
+      "dC_character": 546120052676189423,
+      "priced_rank": 546120052676189423,
+      "lower_rank_used": 546120052676189423,
+      "per_read_word_counts": [
+        1127964042,
+        832921668,
+        2692068
+      ],
+      "max_angular_rank": 850
+    },
+    "3,2,0": {
+      "formal_rank": 1455832071,
+      "dC_character": 518088380,
+      "priced_rank": 518088380,
+      "lower_rank_used": 518088380,
+      "per_read_word_counts": [
+        223015,
+        312888,
+        1992
+      ],
+      "max_angular_rank": 243
+    },
+    "3,2,2": {
+      "formal_rank": 2293669574539515,
+      "dC_character": 865827496967170,
+      "priced_rank": 865827496967170,
+      "lower_rank_used": 865827496967170,
+      "per_read_word_counts": [
+        48700162,
+        38878356,
+        176646
+      ],
+      "max_angular_rank": 740
+    },
+    "3,2,4": {
+      "formal_rank": 139608634967209134212,
+      "dC_character": 66217605634768001845,
+      "priced_rank": 66217605634768001845,
+      "lower_rank_used": 66217605634768001845,
+      "per_read_word_counts": [
+        17828855962,
+        9396316968,
+        37896840
+      ],
+      "max_angular_rank": 633
+    },
+    "3,3,0": {
+      "formal_rank": 409683317503,
+      "dC_character": 62037884490,
+      "priced_rank": 62037884490,
+      "lower_rank_used": 62037884490,
+      "per_read_word_counts": [
+        2430318,
+        3082428,
+        17136
+      ],
+      "max_angular_rank": 533
+    },
+    "3,3,2": {
+      "formal_rank": 373806944542895654,
+      "dC_character": 105622693018576998,
+      "priced_rank": 105622693018576998,
+      "lower_rank_used": 105622693018576998,
+      "per_read_word_counts": [
+        717046266,
+        431158464,
+        2293776
+      ],
+      "max_angular_rank": 588
+    },
+    "3,4,0": {
+      "formal_rank": 100703588934975,
+      "dC_character": 15934695225749,
+      "priced_rank": 15934695225749,
+      "lower_rank_used": 15934695225749,
+      "per_read_word_counts": [
+        37611390,
+        35718120,
+        241236
+      ],
+      "max_angular_rank": 512
+    },
+    "3,4,2": {
+      "formal_rank": 26708529392119945971,
+      "dC_character": 6293320805939696864,
+      "priced_rank": 6293320805939696864,
+      "lower_rank_used": 6293320805939696864,
+      "per_read_word_counts": [
+        11596351422,
+        5494550256,
+        32740992
+      ],
+      "max_angular_rank": 449
+    },
+    "3,5,0": {
+      "formal_rank": 7881643916003066,
+      "dC_character": 980234991780265,
+      "priced_rank": 980234991780265,
+      "lower_rank_used": 980234991780265,
+      "per_read_word_counts": [
+        562729620,
+        465368040,
+        3161520
+      ],
+      "max_angular_rank": 419
+    },
+    "3,6,0": {
+      "formal_rank": 326499085967509313,
+      "dC_character": 40706685740054583,
+      "priced_rank": 40706685740054583,
+      "lower_rank_used": 40706685740054583,
+      "per_read_word_counts": [
+        10354905630,
+        6840578520,
+        51565140
+      ],
+      "max_angular_rank": 324
+    },
+    "4,0,0": {
+      "formal_rank": 660320,
+      "dC_character": 660320,
+      "priced_rank": 660320,
+      "lower_rank_used": 660320,
+      "per_read_word_counts": [
+        20617,
+        48876,
+        225
+      ],
+      "max_angular_rank": 42
+    },
+    "4,0,2": {
+      "formal_rank": 815171549191,
+      "dC_character": 815171549191,
+      "priced_rank": 815171549191,
+      "lower_rank_used": 815171549191,
+      "per_read_word_counts": [
+        3687541,
+        6204432,
+        12426
+      ],
+      "max_angular_rank": 630
+    },
+    "4,0,4": {
+      "formal_rank": 149737446786718978,
+      "dC_character": 149737446786718978,
+      "priced_rank": 149737446786718978,
+      "lower_rank_used": 149737446786718978,
+      "per_read_word_counts": [
+        1177324463,
+        1295947752,
+        2517210
+      ],
+      "max_angular_rank": 1186
+    },
+    "4,1,0": {
+      "formal_rank": 37991299,
+      "dC_character": 8972134,
+      "priced_rank": 8972134,
+      "lower_rank_used": 8972134,
+      "per_read_word_counts": [
+        175260,
+        378336,
+        924
+      ],
+      "max_angular_rank": 179
+    },
+    "4,1,2": {
+      "formal_rank": 734664655171725,
+      "dC_character": 449019039525219,
+      "priced_rank": 449019039525219,
+      "lower_rank_used": 449019039525219,
+      "per_read_word_counts": [
+        49888799,
+        54655632,
+        162156
+      ],
+      "max_angular_rank": 950
+    },
+    "4,1,4": {
+      "formal_rank": 56920526612754026190,
+      "dC_character": 38712461447764943417,
+      "priced_rank": 38712461447764943417,
+      "lower_rank_used": 38712461447764943417,
+      "per_read_word_counts": [
+        18807333942,
+        13746793740,
+        36589212
+      ],
+      "max_angular_rank": 916
+    },
+    "4,2,0": {
+      "formal_rank": 286823813923,
+      "dC_character": 110440971555,
+      "priced_rank": 110440971555,
+      "lower_rank_used": 110440971555,
+      "per_read_word_counts": [
+        2673053,
+        3785640,
+        17268
+      ],
+      "max_angular_rank": 590
+    },
+    "4,2,2": {
+      "formal_rank": 204294285981565405,
+      "dC_character": 85900960225854606,
+      "priced_rank": 85900960225854606,
+      "lower_rank_used": 85900960225854606,
+      "per_read_word_counts": [
+        736884590,
+        588998268,
+        2105634
+      ],
+      "max_angular_rank": 850
+    },
+    "4,3,0": {
+      "formal_rank": 54265324842510,
+      "dC_character": 10808204982698,
+      "priced_rank": 10808204982698,
+      "lower_rank_used": 10808204982698,
+      "per_read_word_counts": [
+        32815506,
+        42595380,
+        170928
+      ],
+      "max_angular_rank": 740
+    },
+    "4,3,2": {
+      "formal_rank": 22688097710622838422,
+      "dC_character": 7366859937305615974,
+      "priced_rank": 7366859937305615974,
+      "lower_rank_used": 7366859937305615974,
+      "per_read_word_counts": [
+        11995156542,
+        7295916240,
+        30866832
+      ],
+      "max_angular_rank": 633
+    },
+    "4,4,0": {
+      "formal_rank": 7882397292633530,
+      "dC_character": 1521943487640775,
+      "priced_rank": 1521943487640775,
+      "lower_rank_used": 1521943487640775,
+      "per_read_word_counts": [
+        565079442,
+        553139640,
+        2792124
+      ],
+      "max_angular_rank": 588
+    },
+    "4,5,0": {
+      "formal_rank": 427778886623582560,
+      "dC_character": 68020803884116800,
+      "priced_rank": 68020803884116800,
+      "lower_rank_used": 68020803884116800,
+      "per_read_word_counts": [
+        9299561340,
+        7982373240,
+        41085360
+      ],
+      "max_angular_rank": 449
+    },
+    "5,0,0": {
+      "formal_rank": 136150135,
+      "dC_character": 136150135,
+      "priced_rank": 136150135,
+      "lower_rank_used": 136150135,
+      "per_read_word_counts": [
+        214361,
+        483768,
+        1623
+      ],
+      "max_angular_rank": 154
+    },
+    "5,0,2": {
+      "formal_rank": 96730715256100,
+      "dC_character": 96730715256100,
+      "priced_rank": 96730715256100,
+      "lower_rank_used": 96730715256100,
+      "per_read_word_counts": [
+        49230311,
+        79280484,
+        127830
+      ],
+      "max_angular_rank": 919
+    },
+    "5,0,4": {
+      "formal_rank": 9000950407489399013,
+      "dC_character": 9000950407489399013,
+      "priced_rank": 9000950407489399013,
+      "lower_rank_used": 9000950407489399013,
+      "per_read_word_counts": [
+        19358417677,
+        20646386196,
+        33649542
+      ],
+      "max_angular_rank": 1386
+    },
+    "5,1,0": {
+      "formal_rank": 14498247168,
+      "dC_character": 5296282299,
+      "priced_rank": 5296282299,
+      "lower_rank_used": 5296282299,
+      "per_read_word_counts": [
+        2068164,
+        4444320,
+        7836
+      ],
+      "max_angular_rank": 511
+    },
+    "5,1,2": {
+      "formal_rank": 58225617436842698,
+      "dC_character": 37415991382720738,
+      "priced_rank": 37415991382720738,
+      "lower_rank_used": 37415991382720738,
+      "per_read_word_counts": [
+        743844589,
+        800640108,
+        1908948
+      ],
+      "max_angular_rank": 1186
+    },
+    "5,2,0": {
+      "formal_rank": 30088648752777,
+      "dC_character": 12514969291492,
+      "priced_rank": 12514969291492,
+      "lower_rank_used": 12514969291492,
+      "per_read_word_counts": [
+        35715799,
+        50854908,
+        174648
+      ],
+      "max_angular_rank": 950
+    },
+    "5,2,2": {
+      "formal_rank": 11110016871685760665,
+      "dC_character": 5118958153677130374,
+      "priced_rank": 5118958153677130374,
+      "lower_rank_used": 5118958153677130374,
+      "per_read_word_counts": [
+        12162081778,
+        9684723516,
+        28044390
+      ],
+      "max_angular_rank": 916
+    },
+    "5,3,0": {
+      "formal_rank": 4014461919571026,
+      "dC_character": 991786881150313,
+      "priced_rank": 991786881150313,
+      "lower_rank_used": 991786881150313,
+      "per_read_word_counts": [
+        488428158,
+        645191532,
+        1955088
+      ],
+      "max_angular_rank": 850
+    },
+    "5,4,0": {
+      "formal_rank": 380393864528377426,
+      "dC_character": 87069351589863202,
+      "priced_rank": 87069351589863202,
+      "lower_rank_used": 87069351589863202,
+      "per_read_word_counts": [
+        9275109150,
+        9300720960,
+        36377172
+      ],
+      "max_angular_rank": 633
+    },
+    "6,0,0": {
+      "formal_rank": 16352643045,
+      "dC_character": 16352643045,
+      "priced_rank": 16352643045,
+      "lower_rank_used": 16352643045,
+      "per_read_word_counts": [
+        2523649,
+        5459472,
+        14049
+      ],
+      "max_angular_rank": 388
+    },
+    "6,0,2": {
+      "formal_rank": 6921629322702545,
+      "dC_character": 6921629322702545,
+      "priced_rank": 6921629322702545,
+      "lower_rank_used": 6921629322702545,
+      "per_read_word_counts": [
+        726044773,
+        1118563524,
+        1495626
+      ],
+      "max_angular_rank": 1496
+    },
+    "6,1,0": {
+      "formal_rank": 2230666489895,
+      "dC_character": 1038196427258,
+      "priced_rank": 1038196427258,
+      "lower_rank_used": 1038196427258,
+      "per_read_word_counts": [
+        27298668,
+        58264032,
+        77964
+      ],
+      "max_angular_rank": 776
+    },
+    "6,1,2": {
+      "formal_rank": 2928830816478051391,
+      "dC_character": 1966794477264008949,
+      "priced_rank": 1966794477264008949,
+      "lower_rank_used": 1966794477264008949,
+      "per_read_word_counts": [
+        12126142127,
+        12785361660,
+        25168620
+      ],
+      "max_angular_rank": 1386
+    },
+    "6,2,0": {
+      "formal_rank": 1892686078438855,
+      "dC_character": 846135178618443,
+      "priced_rank": 846135178618443,
+      "lower_rank_used": 846135178618443,
+      "per_read_word_counts": [
+        526981997,
+        752194956,
+        2018436
+      ],
+      "max_angular_rank": 1186
+    },
+    "6,3,0": {
+      "formal_rank": 187023503756274827,
+      "dC_character": 54777752533835692,
+      "priced_rank": 54777752533835692,
+      "lower_rank_used": 54777752533835692,
+      "per_read_word_counts": [
+        7951130994,
+        10643151060,
+        25211376
+      ],
+      "max_angular_rank": 916
+    },
+    "7,0,0": {
+      "formal_rank": 1208577393415,
+      "dC_character": 1208577393415,
+      "priced_rank": 1208577393415,
+      "lower_rank_used": 1208577393415,
+      "per_read_word_counts": [
+        33242033,
+        69286668,
+        141879
+      ],
+      "max_angular_rank": 778
+    },
+    "7,0,2": {
+      "formal_rank": 325718253795928014,
+      "dC_character": 325718253795928014,
+      "priced_rank": 325718253795928014,
+      "lower_rank_used": 325718253795928014,
+      "per_read_word_counts": [
+        11729397815,
+        17290937352,
+        19624278
+      ],
+      "max_angular_rank": 1880
+    },
+    "7,1,0": {
+      "formal_rank": 179203230742053,
+      "dC_character": 97032947804067,
+      "priced_rank": 97032947804067,
+      "lower_rank_used": 97032947804067,
+      "per_read_word_counts": [
+        398866212,
+        844347648,
+        889692
+      ],
+      "max_angular_rank": 1141
+    },
+    "7,2,0": {
+      "formal_rank": 78575693496647838,
+      "dC_character": 37520229280948232,
+      "priced_rank": 37520229280948232,
+      "lower_rank_used": 37520229280948232,
+      "per_read_word_counts": [
+        8515938535,
+        12159379920,
+        26238792
+      ],
+      "max_angular_rank": 1386
+    },
+    "8,0,0": {
+      "formal_rank": 59034952580725,
+      "dC_character": 59034952580725,
+      "priced_rank": 59034952580725,
+      "lower_rank_used": 59034952580725,
+      "per_read_word_counts": [
+        484826617,
+        977592084,
+        1637505
+      ],
+      "max_angular_rank": 1119
+    },
+    "8,1,0": {
+      "formal_rank": 8779690791548243,
+      "dC_character": 5264837736220642,
+      "priced_rank": 5264837736220642,
+      "lower_rank_used": 5264837736220642,
+      "per_read_word_counts": [
+        6394141740,
+        13414583712,
+        11449644
+      ],
+      "max_angular_rank": 1496
+    },
+    "9,0,0": {
+      "formal_rank": 2034565705856349,
+      "dC_character": 2034565705856349,
+      "priced_rank": 2034565705856349,
+      "lower_rank_used": 2034565705856349,
+      "per_read_word_counts": [
+        7759821641,
+        15188329728,
+        21261783
+      ],
+      "max_angular_rank": 1578
+    }
+  },
+  "assumptions": "Multiple exact lower ordinary off-shell pole coordinates can enter one calibrated row. Dense interpolation is optional if a dual coefficient oracle is already supplied. Counts do not predict the sparsity of f s9 R; strict C-gauge rows are screened in both methods."
+}

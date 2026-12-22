@@ -1,0 +1,14 @@
+# A batch of physical gravitino readings at one fixed momentum site
+
+**Measured.** For six signed B21 subrows on one rank-six momentum site, computing all 24 right-hand gravitino polarizations by transposing the contraction took 1.484 seconds versus 10.392 seconds for the scalar-first kernel. The 144 exact values agree. The single-worker CPU times were 1.188 and 9.359 seconds. These are kernel savings of 7.00 times by elapsed time and 7.88 times by CPU time for this batch. There is no portfolio credit in the lower graph price.
+
+On each of the two external gravitino momenta construct a 24-dimensional space of physical vector-spinors at the original pair of normal charges. Use the existing light-cone gauge basis, select the other normal weight, and remove primitive common factors. Independently check the Dirac equation, transversality to momentum and reference, gamma trace, both charges and full rational rank. The original measured spinor lies in the span. A second basis is obtained by integral shears of determinant one and primitive rescaling. Both supply ordinary physical waves at the historical site.
+
+Hold the other eight waves fixed. Period evaluation and the remaining three factors of the odd loop form a linear functional of the right bare Pauli switch. Contract the left two vertices, including the full integer de Donder numerator and its denominator, and apply the transposed propagator and signed period functional once. The result can be applied to each of the 24 physical switch matrices. An independent path for each scalar wave uses the existing precontracted signed period, with its shared right-side cache across subrows. For the historical wave the switch itself agrees entry by entry, and the Cartesian direct contraction reproduces the archived rational integral. In each basis the solved expansion of that wave in the 24 new waves reproduces the same archived value exactly.
+
+| Scope | Compared signed values | Scalar-first kernel wall / CPU seconds | Transposed kernel wall / CPU seconds | Common preparation and controls, wall seconds |
+|---|---:|---:|---:|---:|
+| Three subrows, sparse physical basis | 72 of 72 nonzero | 2.613 / 2.109 | 0.718 / 0.625 | 1.314 + 1.268 |
+| Six subrows, mixed physical basis | 144 of 144 nonzero | 10.392 / 9.359 | 1.484 / 1.188 | 1.374 + 2.010 |
+
+The archive supplies the left tree-dressed inputs and shared periods. The experiment changes the right physical wave at fixed geometry, with all diagrams of the named subrow. A different collection of calibration rows may have different momenta, species, charge assignments or values on the other legs. A complete saving requires the actual classical rows to share enough of those data and the remaining quantum graph families to admit comparable kernels. The physical input bank and signed values are in b21-right-spin-banks.json, b21-adjoint-first.json and b21-adjoint-mixedsix.json.

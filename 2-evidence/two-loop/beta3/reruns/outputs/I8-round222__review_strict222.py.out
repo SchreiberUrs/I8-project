@@ -1,0 +1,8 @@
+triple 234=1,243=-1,324=-1,342=1,423=1,432=-1
+four-vector words at exact soft degrees 43
+alternating 2-color {1103: 1728}
+alternating 3-color {1393: -864}
+strict determinant of two completed tests at 1009 497
+raw rows omitted [121, 122, 123, 124, 125, 126, 127, 128, 129] det 376
+dyad rows omitted [175, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247] det 602
+block determinant 336

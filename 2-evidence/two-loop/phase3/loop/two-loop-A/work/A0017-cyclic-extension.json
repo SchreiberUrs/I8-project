@@ -1,0 +1,40 @@
+{
+  "exact_graded_extension_tests": 2220,
+  "exposed_face_raw": "1/490",
+  "exposed_face_contact": "-1/490",
+  "exposed_face_sum": "0",
+  "connected_fourth_jet_raw": "0",
+  "mixed_corner_control": {
+    "cartan_dimension": 16,
+    "critical_Cartan_primitive_r": 15,
+    "traced_source_lambda_theta": [
+      6,
+      16
+    ],
+    "ambient_total_r": 23,
+    "unit_radial_kernel_moments": {
+      "1": [
+        "1",
+        "16",
+        "272",
+        "4896",
+        "93024"
+      ],
+      "2": [
+        "1",
+        "8",
+        "68",
+        "612",
+        "5814"
+      ],
+      "11": [
+        "1",
+        "16/11",
+        "272/121",
+        "4896/1331",
+        "93024/14641"
+      ]
+    }
+  },
+  "scope": "A common cyclic linear cochain extension on a nonzero Cartan annulus."
+}

@@ -1,0 +1,38 @@
+{
+  "prior": 92475081841728.02,
+  "after": 92434266986243.27,
+  "saved": {
+    "whole tensor": 40399407610.880646,
+    "pole envelope": 415447873.8733968
+  },
+  "gross_saved": {
+    "whole tensor": 59229707461.53297,
+    "pole envelope": 604076238.2477133
+  },
+  "shared_retained": 19018928215.026634,
+  "affected_terms": {
+    "whole tensor": 248435,
+    "pole envelope": 229361
+  },
+  "distinct_word_species": {
+    "(1, 1, True, True)": 1017,
+    "(1, 2, True, True)": 946,
+    "(2, 1, False, False)": 4516,
+    "(2, 2, False, False)": 1061,
+    "(2, 2, True, True)": 4523,
+    "(2, 1, True, True)": 1068,
+    "(3, 1, True, False)": 1320,
+    "(3, 2, True, False)": 1296,
+    "(3, 1, True, True)": 7248,
+    "(3, 2, True, True)": 7248,
+    "(3, 2, False, False)": 24,
+    "(4, 1, True, False)": 3363,
+    "(4, 2, True, False)": 1112,
+    "(4, 2, True, True)": 15160,
+    "(4, 1, True, True)": 12909,
+    "(1, 1, False, False)": 71,
+    "(1, 2, False, False)": 142
+  },
+  "elapsed_s": 30.198407100000622,
+  "cpu_s": 28.8125
+}

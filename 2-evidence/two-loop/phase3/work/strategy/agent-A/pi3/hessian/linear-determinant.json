@@ -1,0 +1,78 @@
+{
+  "singlet_coordinate_order": [
+    "e_bar^bar",
+    "e_z^z",
+    "e_t^t",
+    "C_bar_i,z_i,t",
+    "w_scalar"
+  ],
+  "harmonic_singlets": [
+    {
+      "vector": [
+        1,
+        1,
+        5,
+        1,
+        0
+      ],
+      "odd_logdet": "84295/258",
+      "even_constraint_logdet": "-10",
+      "even_square_logdet": "1325/6",
+      "total_log_J": "23115/43",
+      "nonzero_H_entries": [
+        401,
+        16,
+        55
+      ]
+    },
+    {
+      "vector": [
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "odd_logdet": "886451/1806",
+      "even_constraint_logdet": "-56",
+      "even_square_logdet": "80",
+      "total_log_J": "929795/1806",
+      "nonzero_H_entries": [
+        446,
+        16,
+        55
+      ]
+    }
+  ],
+  "one_mu_shear": {
+    "odd_logdet": "0",
+    "even_constraint_logdet": "0",
+    "even_square_logdet": "0",
+    "total_log_J": "0",
+    "nonzero_H_entries": [
+      44,
+      0,
+      1
+    ]
+  },
+  "one_gamma_wave": {
+    "odd_logdet": "0",
+    "even_constraint_logdet": "0",
+    "even_square_logdet": "0",
+    "total_log_J": "0",
+    "nonzero_H_entries": [
+      0,
+      0,
+      0
+    ],
+    "projected_pauli_nonzero_entries": 6,
+    "one_entry": [
+      41,
+      158,
+      384
+    ]
+  },
+  "control_toy": "-1/2",
+  "control_10D": "0",
+  "cpu_seconds": 0.6875
+}

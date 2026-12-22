@@ -1,0 +1,20 @@
+PASS D1: q xi = 1
+PASS D1: Nbar xi = 0
+PASS D2: rho != 0
+PASS D2: rho^3 = 0 (nilpotent)
+PASS D2: Q H = 1
+PASS D3: {s,Kbar} = Nbar on test elements
+PASS D3: {q,Kbar} = 0 on test elements (both odd)
+PASS D3: X = Q(f) is closed, weight 0, nonzero
+PASS D3: Q(Kbar X) = 0  (quartet homotopy gives no primitive at weight 0)
+PASS D3: but X = Q(H X)
+PASS D4: X = s(eta)/eta closed, weight 0
+PASS D4: Kbar X = 2 (constant; no primitive)
+PASS D4: X = Q(H X)
+PASS D5: weight-1 closed Y: Nbar Y = Y
+PASS D5: Y = Q(Kbar Y)/n
+INFO max eta-pole order of xi = 1
+INFO max eta-pole order of H = 2
+INFO max eta-pole order of Y = 2
+INFO max eta-pole order of Kbar Y = 1
+ALL PASS

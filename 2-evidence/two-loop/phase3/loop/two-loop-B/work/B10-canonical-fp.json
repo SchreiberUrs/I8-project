@@ -1,0 +1,23 @@
+{
+  "neutral_polarization_rows": 231,
+  "covered_ordered_one_leg_columns": 32,
+  "covered_ordered_two_leg_columns": 896,
+  "nonzero_one_leg_columns": 26,
+  "nonzero_two_leg_columns": [
+    196,
+    196
+  ],
+  "stored_integer_entries": 2096,
+  "full_spinor_covariance_checks": 192,
+  "independent_radial_coefficients": 21,
+  "tensor_record_sha256": "39e1ec0c9f4000569c7048bce5796ab1d021060f1ce0bc8dc51e66d14a495a47",
+  "inputs": {
+    "B10_canonical_fp.py": "d9e21e649efbee0fe356b614f43f067d7fbb0ae5074dde451b2b7dd626337ffb",
+    "B10-canonical-fp-tensors.json.gz": "bfa43d0ec566c5b78abe44bad5fd367424c201a77fcfe5a410ca97162ab80a05",
+    "B10-ray-parametrix.json": "a6fc4c8096bedc62dd8177247c31f0c529188bcea35741beda4942621a5036cd",
+    "B10-neutral-inverse.json": "771e94560522ac2eba36803be0ee1dcb386a55d1a6e1c5701905b48a1727a2f5",
+    "D9-ordinary-ten-wave.zip": "a4d3649c7eb9e4678d8a3c737086c4b1f517c87d8d658075f2c136410dfac4be",
+    "order3-centered-separation.zip": "32f7c29126fba5b1ecacf816a117a83278af0cb06d000e59bfcbe4e9fbf88a83",
+    "D2-audit.zip": "a8e33ba712707e702e066a89f388e53eb6df6483f5c804991374a006b2b72577"
+  }
+}

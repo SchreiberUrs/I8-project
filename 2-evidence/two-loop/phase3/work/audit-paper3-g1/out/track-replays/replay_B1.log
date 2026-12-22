@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<private-archive>/replayB/root/I8-workspace/loop/two-loop-B/work/replay_B1.py", line 61, in <module>
+    main()
+    ~~~~^^
+  File "<private-archive>/replayB/root/I8-workspace/loop/two-loop-B/work/replay_B1.py", line 58, in main
+    assert cert==json.loads(RECEIPT.read_bytes())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+real	0m1.734s
+user	0m1.605s
+sys	0m0.052s

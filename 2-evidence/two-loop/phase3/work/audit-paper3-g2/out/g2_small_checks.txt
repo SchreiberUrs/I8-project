@@ -1,0 +1,21 @@
+five_flag_multidegrees : {0: (Fraction(1, 1), Fraction(11, 1)), 4: (Fraction(6, 1), Fraction(6, 1)), 8: (Fraction(11, 1), Fraction(1, 1))}
+six_even_columns : 225
+six_upper_space : 129
+six_upper_bound_after_46 : 83
+CHI9_leading : 2231
+CHI9_target : 2234
+upper_bound_B5 : 1472
+upper_bound_CHI9 : 1472
+image_761 : 761
+label11_incidence : (1486, 1486)
+NOTE9_rank_sums : {'1436+released_761': 2197, '1436+NOTE7_779': 2215, '1436+NOTE8_783': 2219, '1451+released_761': 2212, '1451+NOTE7_779': 2230, '1451+NOTE8_783': 2234}
+NOTE5_bound : 756
+NOTE6_bound : 102
+NOTE7_bound : 33
+NOTE8_bound : 13
+collinear_ratio : (['-6/5'], True)
+3330_high_factor : -1
+3330_recurrence_ok : True
+sum_cubes_identity : True
+B7_sum_lower : 189
+B7_codim : 179

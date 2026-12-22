@@ -1,0 +1,27 @@
+n = 5, spinor degree D0 = 12 (momentum degree 6, relative weight 4), R-charge 2, seed 5, FLINT True
+    C^0 pattern (0, 1, 2, 2, 2): 0 monomials, dimension 0   [0s]
+        (1, 1, 1, 2, 2) ghost None: 29 monomials, 7 representatives   [0s]
+        (1, 1, 1, 2, 2) ghost None: 7 blocks, 8 points, 0 rows, rank 0   [0s]
+        (1, 1, 1, 2, 2) ghost None: 7 blocks, 16 points, 0 rows, rank 0   [0s]
+    C^0 pattern (1, 1, 1, 2, 2): 29 monomials, dimension 0   [0s]
+    C^1 (ghost eps_1) pattern (0, 2, 2, 2, 2): 0 monomials, dimension 0   [0s]
+        (1, 1, 2, 2, 2) ghost 0: 129 monomials, 17 representatives   [0s]
+        (1, 1, 2, 2, 2) ghost 0: 17 blocks, 8 points, 320 rows, rank 8   [0s]
+        (1, 1, 2, 2, 2) ghost 0: 17 blocks, 16 points, 640 rows, rank 8   [0s]
+    C^1 (ghost eps_1) pattern (1, 1, 2, 2, 2): 129 monomials, dimension 8   [1s]
+    C^1 (ghost eps_2) pattern (0, 0, 2, 2, 2): 0 monomials, dimension 0   [1s]
+        (0, 1, 1, 2, 2) ghost 1: 129 monomials, 41 representatives   [0s]
+        (0, 1, 1, 2, 2) ghost 1: 41 blocks, 8 points, 960 rows, rank 28   [0s]
+        (0, 1, 1, 2, 2) ghost 1: 41 blocks, 16 points, 1920 rows, rank 28   [0s]
+    C^1 (ghost eps_2) pattern (0, 1, 1, 2, 2): 129 monomials, dimension 28   [1s]
+        (1, 1, 1, 1, 2) ghost 1: 2066 monomials, 118 representatives   [1s]
+        (1, 1, 1, 1, 2) ghost 1: 118 blocks, 8 points, 640 rows, rank 33   [1s]
+        (1, 1, 1, 1, 2) ghost 1: 118 blocks, 16 points, 1280 rows, rank 33   [1s]
+    C^1 (ghost eps_2) pattern (1, 1, 1, 1, 2): 2066 monomials, dimension 33   [2s]
+    8 points: rank E1 = 69, rank Q|C0 = 0, rank Q|C1 = 69, rank [E1, Q C0] = 69, rank E0 = 0   [3s]
+    16 points: rank E1 = 69, rank Q|C0 = 0, rank Q|C1 = 69, rank [E1, Q C0] = 69, rank E0 = 0   [3s]
+  dim C^0 = 0, dim C^1 = 69
+  Q^2 = 0 on the bases: True;  bases independent on the common points: True;  Q(C^0) inside C^1: True;  stable: True
+  rank Q|C^0 = 0, rank Q|C^1 = 69
+  H^0 = 0, H^1 = 0   (16 points, 3 s)
+ALL CHECKS PASSED

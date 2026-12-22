@@ -1,0 +1,91 @@
+{
+  "clifford_sign_checks": [
+    {
+      "clifford_dimension": 2,
+      "coefficient": [
+        [
+          -7639447,
+          3676302
+        ],
+        [
+          -3983753,
+          1674098
+        ]
+      ],
+      "fermions": 2,
+      "labelled_assignments": 3125,
+      "labels": 5,
+      "radial_coefficient": 3,
+      "signed_direct_members": 1250
+    },
+    {
+      "clifford_dimension": 4,
+      "coefficient": [
+        [
+          5155170,
+          -3298863
+        ],
+        [
+          3534650,
+          -2882618
+        ]
+      ],
+      "fermions": 4,
+      "labelled_assignments": 3125,
+      "labels": 5,
+      "radial_coefficient": 2,
+      "signed_direct_members": 1500
+    },
+    {
+      "clifford_dimension": 1,
+      "coefficient": [
+        [
+          -840978,
+          697582
+        ],
+        [
+          -1199356,
+          1267500
+        ]
+      ],
+      "fermions": 0,
+      "labelled_assignments": 625,
+      "labels": 4,
+      "radial_coefficient": 2,
+      "signed_direct_members": 0
+    }
+  ],
+  "rational_sphere_identities": 480,
+  "sphere_node_counts": {
+    "10": {
+      "0": 12124169174520,
+      "1": 205811513765,
+      "2": 12353085771
+    },
+    "5": {
+      "0": 418094152866,
+      "1": 12565671261,
+      "2": 1028781351
+    },
+    "6": {
+      "0": 895068996640,
+      "1": 23667689815,
+      "2": 1806201577
+    },
+    "7": {
+      "0": 1823810410032,
+      "1": 42757703560,
+      "2": 3055662808
+    },
+    "8": {
+      "0": 3558497368608,
+      "1": 74473879480,
+      "2": 5004208264
+    },
+    "9": {
+      "0": 6681687099710,
+      "1": 125595622175,
+      "2": 7963447581
+    }
+  }
+}

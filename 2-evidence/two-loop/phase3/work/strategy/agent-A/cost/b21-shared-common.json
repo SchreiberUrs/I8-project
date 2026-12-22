@@ -1,0 +1,359 @@
+{
+  "rows": [
+    {
+      "row": [
+        40,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 256,
+      "closed_cycles": 319783,
+      "integrated_num": "8802209581585805162430696160144817771298731823551802347459455221458586392010097851585676867200000000000",
+      "integrated_den": "6253419858123361422151988133103087367904306459830963404800000000",
+      "right_mask": 0,
+      "new_right_pairs": 17816,
+      "right_pair_hits": 44128,
+      "new_routes": 70082,
+      "route_hits": 73051,
+      "new_combined_routes": 70082,
+      "combined_route_hits": 0,
+      "wall_s": [
+        0.1924407,
+        0.1054514,
+        0.123603,
+        0.1890027,
+        0.2995488
+      ],
+      "cpu_s": [
+        0.1875,
+        0.09375,
+        0.09375,
+        0.125,
+        0.25
+      ]
+    },
+    {
+      "row": [
+        44,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 256,
+      "closed_cycles": 626606,
+      "integrated_num": "-351203466053925409968542976423203362796377693133249086128396956202633000000000000000000",
+      "integrated_den": "308009972955125278006444464460207613930373120000",
+      "right_mask": 0,
+      "new_right_pairs": 3856,
+      "right_pair_hits": 115460,
+      "new_routes": 25480,
+      "route_hits": 287014,
+      "new_combined_routes": 25480,
+      "combined_route_hits": 70067,
+      "wall_s": [
+        0.8094439,
+        0.1794682,
+        0.1130383,
+        0.16595,
+        0.2394468
+      ],
+      "cpu_s": [
+        0.4375,
+        0.125,
+        0.109375,
+        0.140625,
+        0.203125
+      ]
+    },
+    {
+      "row": [
+        45,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 245,
+      "closed_cycles": 45213,
+      "integrated_num": "5150936710630898520930406566764814745613349085953991680000000000000000000",
+      "integrated_den": "24849600418501506429953055917541949440000",
+      "right_mask": 0,
+      "new_right_pairs": 272,
+      "right_pair_hits": 9112,
+      "new_routes": 1934,
+      "route_hits": 12346,
+      "new_combined_routes": 1934,
+      "combined_route_hits": 9318,
+      "wall_s": [
+        0.0277412,
+        0.0177103,
+        0.0064857,
+        0.0097504,
+        0.0087134
+      ],
+      "cpu_s": [
+        0.03125,
+        0.015625,
+        0.0,
+        0.015625,
+        0.0
+      ]
+    },
+    {
+      "row": [
+        60,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 256,
+      "closed_cycles": 714247,
+      "integrated_num": "117590731383490935052781338432532611331108509559404133161477668864000000000",
+      "integrated_den": "70424186836455488589079847507066880000",
+      "right_mask": 0,
+      "new_right_pairs": 472,
+      "right_pair_hits": 135096,
+      "new_routes": 3034,
+      "route_hits": 360989,
+      "new_combined_routes": 3034,
+      "combined_route_hits": 95779,
+      "wall_s": [
+        0.5584696,
+        0.1676771,
+        0.1474736,
+        0.1306908,
+        0.1429984
+      ],
+      "cpu_s": [
+        0.515625,
+        0.15625,
+        0.125,
+        0.125,
+        0.109375
+      ]
+    },
+    {
+      "row": [
+        69,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 256,
+      "closed_cycles": 230668,
+      "integrated_num": "97306265358975198849778344667652416175758414314920806386509484907556988518400000000000",
+      "integrated_den": "550701734589100021510510814471155843793839718400000",
+      "right_mask": 0,
+      "new_right_pairs": 2016,
+      "right_pair_hits": 36480,
+      "new_routes": 15464,
+      "route_hits": 55620,
+      "new_combined_routes": 15464,
+      "combined_route_hits": 30182,
+      "wall_s": [
+        0.1234699,
+        0.0455118,
+        0.03014,
+        0.0605369,
+        0.0454123
+      ],
+      "cpu_s": [
+        0.109375,
+        0.046875,
+        0.03125,
+        0.0625,
+        0.046875
+      ]
+    },
+    {
+      "row": [
+        74,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 247,
+      "closed_cycles": 42966,
+      "integrated_num": "475762310018124041501254585406412253266056366011444512306405638288789947200000000000",
+      "integrated_den": "927706145445355288248378834711762708725760000000",
+      "right_mask": 0,
+      "new_right_pairs": 0,
+      "right_pair_hits": 6504,
+      "new_routes": 0,
+      "route_hits": 22670,
+      "new_combined_routes": 0,
+      "combined_route_hits": 22670,
+      "wall_s": [
+        0.0548408,
+        0.0151397,
+        0.0078849,
+        0.0094259,
+        0.010538
+      ],
+      "cpu_s": [
+        0.046875,
+        0.015625,
+        0.015625,
+        0.0,
+        0.015625
+      ]
+    },
+    {
+      "row": [
+        79,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 256,
+      "closed_cycles": 1497451,
+      "integrated_num": "212803074461648977946248981743543625592139119009714437288896528384000000000000",
+      "integrated_den": "2385535372141098237646338102677100287754240000",
+      "right_mask": 0,
+      "new_right_pairs": 1688,
+      "right_pair_hits": 199654,
+      "new_routes": 9656,
+      "route_hits": 565183,
+      "new_combined_routes": 9656,
+      "combined_route_hits": 109139,
+      "wall_s": [
+        0.9311497,
+        0.2874065,
+        0.2156675,
+        0.2839268,
+        0.2783373
+      ],
+      "cpu_s": [
+        0.8125,
+        0.265625,
+        0.1875,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "row": [
+        83,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 256,
+      "closed_cycles": 1850422,
+      "integrated_num": "347930985137225692777510085730606001221659374470873937167815239613055000000000000000000",
+      "integrated_den": "174014643778388715186562668044792005184716800000",
+      "right_mask": 0,
+      "new_right_pairs": 0,
+      "right_pair_hits": 269616,
+      "new_routes": 87,
+      "route_hits": 889778,
+      "new_combined_routes": 87,
+      "combined_route_hits": 121509,
+      "wall_s": [
+        1.3103513,
+        0.3795936,
+        0.312303,
+        0.3512331,
+        0.2950983
+      ],
+      "cpu_s": [
+        1.125,
+        0.3125,
+        0.265625,
+        0.328125,
+        0.265625
+      ]
+    },
+    {
+      "row": [
+        105,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 256,
+      "closed_cycles": 933105,
+      "integrated_num": "-67794805962700115684627156707300450800658565064214752566579684809113600000000000",
+      "integrated_den": "131462711934165528717715440990053990400000000",
+      "right_mask": 0,
+      "new_right_pairs": 0,
+      "right_pair_hits": 108400,
+      "new_routes": 13195,
+      "route_hits": 257462,
+      "new_combined_routes": 13195,
+      "combined_route_hits": 68998,
+      "wall_s": [
+        0.4116805,
+        0.1371527,
+        0.0917308,
+        0.1058725,
+        0.1290858
+      ],
+      "cpu_s": [
+        0.328125,
+        0.109375,
+        0.09375,
+        0.109375,
+        0.109375
+      ]
+    },
+    {
+      "row": [
+        123,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 249,
+      "closed_cycles": 281448,
+      "integrated_num": "2074141434472740558470580682102399907511840052826899680000000000",
+      "integrated_den": "139231714517510169442687238799360000",
+      "right_mask": 0,
+      "new_right_pairs": 0,
+      "right_pair_hits": 32685,
+      "new_routes": 0,
+      "route_hits": 97482,
+      "new_combined_routes": 0,
+      "combined_route_hits": 55394,
+      "wall_s": [
+        0.1636367,
+        0.0535014,
+        0.0375624,
+        0.0395646,
+        0.0466267
+      ],
+      "cpu_s": [
+        0.15625,
+        0.046875,
+        0.03125,
+        0.03125,
+        0.046875
+      ]
+    }
+  ],
+  "methods": [
+    "full direct",
+    "cold right",
+    "shared right",
+    "shared right and index routes",
+    "shared right and routes with left reduction"
+  ],
+  "all_retained_cartesian_and_signed_archive_agree": true,
+  "native_cpu_s": 10.109375,
+  "elapsed_s": 13.070846899998287,
+  "prep_s": 1.4404023,
+  "aggregate_wall_s": [
+    4.5832243,
+    1.3886127,
+    1.0858892,
+    1.3459537,
+    1.4958058
+  ],
+  "aggregate_cpu_s": [
+    3.75,
+    1.1875,
+    0.953125,
+    1.1875,
+    1.296875
+  ]
+}

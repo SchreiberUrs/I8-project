@@ -1,0 +1,222 @@
+% Extract of the 'Problem description -- Technical' section of the project write-up (I8-project-writeup_26-11-16.zip, main.tex lines 1060-1280), for reference: the target theorem in GSS superspace form.
+...
+
+%%%%%%%%%%%%%%
+\subsection
+{Technical}
+\label{sec:technical}
+%%%%%%%%%%%%%%
+
+We state the theorem that the $I_8$-project is working towards, in the form of a deformation of the superspace characterization of 11D SuGra due to \parencites[Thm. 3.1]{GSS24-SuGra}[Thm. 3.16]{GSS25-SuGra}. Everything here is \emph{local} (on a contractible patch of super-spacetime) and \emph{formal} in a deformation parameter $\beta$.
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Setup}
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{itemize}
+\item \emph{Super-spacetime}: an $(11\vert 32)$-dimensional supermanifold $X$ with super-coframe $(E^a, \Psi^\alpha)$ and $\mathrm{Spin}(1,10)$-connection $\Omega^{ab}$. Its \emph{super-torsion}, \emph{curvature} and \emph{gravitino field strength} are \parencites[Def. 3.13]{GSS25-SuGra}
+\begin{equation}
+  \label{eq:CartanStructure}
+  T^a := \mathrm{d}E^a + \Omega^a{}_b\, E^b - \big(\overline{\Psi}\Gamma^a\Psi\big)
+  \,,
+  \qquad
+  R^{ab} := \mathrm{d}\Omega^{ab} + \Omega^a{}_c\, \Omega^{cb}
+  \,,
+  \qquad
+  \rho := \mathrm{d}\Psi + \tfrac{1}{4}\Omega_{ab}\Gamma^{ab}\Psi
+  \,.
+\end{equation}
+
+\item \emph{Slots}: every super-form $\omega$ expands in the super-coframe; we call its component with $q$ factors of $\Psi$ its \emph{$q$-spinor slot}. For example $T^a$ has the three slots $T^a{}_{bc}\,E^bE^c$, $T^a{}_{b\alpha}\,E^b\Psi^\alpha$, $T^a{}_{\alpha\beta}\,\Psi^\alpha\Psi^\beta$.
+
+\item \emph{Super-flux densities}: a pair of super-forms $(G_4, G_7)$ whose purely bosonic slots $(G_4)_{a_1\cdots a_4}$, $(G_7)_{a_1\cdots a_7}$ are arbitrary superfields, and whose remaining slots are prescribed (see below).
+
+\item \emph{Engineering weight}: $w(E^a) = -1$, $w(\Psi^\alpha) = -\tfrac12$, $w(\nabla_a) = 1$, $w\big((G_4)_{abcd}\big) = 1$, $w\big(R_{abcd}\big) = 2$, and
+\begin{equation}
+  w(\beta) = -6
+  \,.
+\end{equation}
+All equations below are homogeneous of total weight zero. Hence the $\beta^n$-coefficient of a slot of weight $d$ is an expression of weight $d + 6n$.
+
+\item \emph{Natural expressions}: local polynomials, with constant $\mathrm{Spin}(1,10)$-invariant coefficients (built from $\eta_{ab}$, $\epsilon_{a_1 \cdots a_{11}}$ and the $\Gamma$-matrices), in the super-covariant derivatives of the \emph{basic superfields} $(G_4)_{a_1\cdots a_4}$, $\rho_{ab}$ and $R_{abcd}$. Inverse fields or inverse differential operators are not allowed.
+
+\item \emph{The correction term}: the 8-form
+\begin{equation}
+  \label{eq:X8}
+  X_8(R) := \mathrm{tr}\big(R^4\big) - \tfrac{1}{4}\,\big(\mathrm{tr}\, R^2\big)^2
+\end{equation}
+of the super-curvature. It is proportional to the Chern--Weil representative of the M-theory class $I_8 = \tfrac{1}{48}\big(p_2 - (\tfrac{1}{2}p_1)^2\big)$; the normalization is absorbed into $\beta$.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{The undeformed theorem}
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{theorem}[{\parencites[Thm. 3.1]{GSS24-SuGra}[Thm. 3.16]{GSS25-SuGra}}]
+\label[theorem]{thm:GSS}
+Let $X$ be a super-spacetime that is super-torsion-free, $T^a = 0$, and let $(G_4, G_7)$ be super-flux densities with odd slots
+\begin{equation}
+  \label{eq:ClassicalOddSlots}
+  \begin{aligned}
+  G_4 & = \tfrac{1}{4!}(G_4)_{a_1\cdots a_4}E^{a_1}\cdots E^{a_4} + \tfrac{1}{2}\big(\overline{\Psi}\Gamma_{a_1a_2}\Psi\big)E^{a_1}E^{a_2}
+  \,,
+  \\
+  G_7 & = \tfrac{1}{7!}(G_7)_{a_1\cdots a_7}E^{a_1}\cdots E^{a_7} + \tfrac{1}{5!}\big(\overline{\Psi}\Gamma_{a_1\cdots a_5}\Psi\big)E^{a_1}\cdots E^{a_5}
+  \,.
+  \end{aligned}
+\end{equation}
+Then the Bianchi identities
+\begin{equation}
+  \label{eq:ClassicalBianchi}
+  \mathrm{d}\,G_4 = 0
+  \,,
+  \qquad
+  \mathrm{d}\,G_7 = \tfrac{1}{2}\, G_4\, G_4
+\end{equation}
+hold if and only if the fields satisfy the equations of motion of 11D SuGra (Einstein, Rarita--Schwinger, Maxwell--Chern--Simons with $G_7 = \star G_4$), \emph{rheonomically}: all superfields are determined by their restriction to the underlying ordinary spacetime.
+\end{theorem}
+
+The theorem has three ingredients:
+\begin{enumerate}
+\item a \emph{constitutive law}: the torsion vanishes, and the odd slots of the fluxes are fixed as in \eqref{eq:ClassicalOddSlots};
+\item the \emph{Bianchi identities} \eqref{eq:ClassicalBianchi};
+\item the \emph{equivalence} with the equations of motion.
+\end{enumerate}
+The deformed theorem keeps the form of (ii) up to the single term $\beta X_8$. It allows the constitutive law (i) to be deformed, and asks for (iii) with deformed equations of motion. It is expected that torsion-freeness cannot be retained (\cite{CederwallEtAl2004}; cf. \cite[p. 35]{GSS24-SuGra}).
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Constitutive laws and their equivalence}
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{definition}
+\label[definition]{def:ConstitutiveLaw}
+An \emph{$I_8$-constitutive law} is a prescription, as formal power series in $\beta$ whose $\beta^n$-coefficients are natural expressions of the weight fixed by homogeneity, of the following slots:
+\begin{enumerate}
+\item all three slots of the torsion $T^a$;
+\item the slots of the gravitino field strength $\rho$ with at least one spinor leg;
+\item the slots of the curvature $R^{ab}$ with at least one spinor leg;
+\item the slots of $G_4$ with at least one spinor leg;
+\item all slots of $G_7$, including the bosonic slot, which deforms the duality relation:\\ $(G_7) = \star (G_4) + \sum_{n \geq 1} \beta^n (\cdots)$.
+\end{enumerate}
+At $\beta = 0$ these are required to reduce to the values of \cref{thm:GSS}: $T^a = 0$, \eqref{eq:ClassicalOddSlots}, $G_7 = \star G_4$, and the values of the odd slots of $\rho$ and $R$ implied by these \parencites[\S 3]{GSS24-SuGra}.
+\end{definition}
+
+\begin{definition}
+\label[definition]{def:Equivalence}
+A \emph{natural redefinition} is a substitution
+\begin{equation*}
+  \begin{aligned}
+    E^a & \mapsto E^a + \textstyle{\sum_{n\geq1}}\beta^n(\cdots)
+    \,,
+    &
+    \Psi & \mapsto \Psi + \textstyle{\sum_{n\geq1}}\beta^n(\cdots)
+    \,,
+    \\
+    \Omega & \mapsto \Omega + \textstyle{\sum_{n\geq1}}\beta^n(\cdots)
+    \,,
+    &
+    G_p & \mapsto G_p + \textstyle{\sum_{n\geq1}}\beta^n(\cdots)
+    \,,
+  \end{aligned}
+\end{equation*}
+with natural coefficients, preserving the Bianchi identities \eqref{eq:I8Bianchi} below. This includes the conventional constraints. Two $I_8$-constitutive laws are \emph{equivalent} if they are related by a natural redefinition. Equivalent laws have isomorphic spaces of solutions.
+\end{definition}
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{The expected theorem}
+%%%%%%%%%%%%%%%%%%%%
+
+The following two statements are the target of the project. The first is the analogue of \cref{thm:GSS}; the second says how unique the resulting theory is.
+\par
+
+\begin{standout}
+\begin{theorem}[Existence and equivalence; \emph{expected}]
+\label[theorem]{thm:ExistenceAndEquivalence}
+There is an $I_8$-constitutive law (\cref{def:ConstitutiveLaw}) such that on super-spacetimes subject to it the following hold:
+\begin{enumerate}
+\item \textbf{Equivalence.} Super-flux densities satisfy the $I_8$-corrected Bianchi identities
+\begin{equation}
+  \label{eq:I8Bianchi}
+  \mathrm{d}\,G_4 = 0
+  \,,
+  \qquad
+  \mathrm{d}\,G_7 = \tfrac{1}{2}\, G_4\, G_4 + \beta\, X_8(R)
+\end{equation}
+if and only if the fields on the underlying spacetime satisfy, rheonomically, the Euler--Lagrange equations of a local action
+\begin{equation}
+  \label{eq:CorrectedAction}
+  S(\beta) = S_0 + \beta\, S_1 + \beta^2\, S_2 + \cdots
+\end{equation}
+that is invariant under a correspondingly deformed local supersymmetry, where:
+\begin{itemize}
+\item $S_0$ is the action of 11D SuGra;
+\item $S_1$ is the eight-derivative invariant, whose bosonic part contains the $R^4$-terms and the Chern--Simons term $C_3 \wedge X_8(R)$;
+\item $S_2$ contains the fourteen-derivative $D^6R^4$-invariant, with coefficient \emph{not free} but fixed by the square of the $R^4$-coefficient (to the value predicted by M-theory, $3/10$ in the normalization of the order-two audit).
+\end{itemize}
+
+\item \textbf{No new fields.} Every solution of these equations on ordinary spacetime has a unique completion, in fermionic normal gauge, to a super-spacetime satisfying the constitutive law and \eqref{eq:I8Bianchi}.
+
+\item \textbf{Flatness.} The algebra of constrained superfield components is flat over $\mathbb{R}[\![\beta]\!]$: the equations neither gain nor lose independent constraints from one order in $\beta$ to the next.
+\end{enumerate}
+\end{theorem}
+\end{standout}
+
+\begin{standout}
+\begin{theorem}[Classification of the choices; \emph{expected}]
+\label[theorem]{thm:Choices}
+Consider the constitutive laws of \cref{thm:ExistenceAndEquivalence} up to equivalence (\cref{def:Equivalence}).
+\begin{enumerate}
+\item \textbf{Rigidity through order two.} Any two such laws are equivalent modulo $\beta^3$. (Status: the uniqueness of the selected $D^6R^4$ coefficient and of the five-point amplitude at fixed seed are established; full rigidity additionally needs the absence of homogeneous $14$-derivative supervertices with six or more fields, which is open.)
+
+\item \textbf{Freedom from order three.} For $n \geq 3$, the equivalence classes of extensions of a given law from modulo $\beta^{n}$ to modulo $\beta^{n+1}$ form an affine space modelled on the vector space $H^0_{6n+2}$ of natural linearized supersymmetric invariants of weight $6n+2$, modulo trivial ones. Equivalently, $H^0_{6n+2}$ is the ghost-number zero local BRST cohomology of 11D SuGra in this weight \cite{BarnichHenneaux1993}. It contains the four-point full-superspace (``D-type'') invariants with bosonic part $\sigma_2^{\,a}\,\sigma_3^{\,b}\, R^4$ for $2a + 3b = 3n-3$ (two of them at $n = 3$), and possibly invariants of higher multiplicity.
+
+\item \textbf{Moduli.} Hence the equivalence classes of $I_8$-corrected 11D SuGra theories form an iterated affine space: a point through order two, followed by one factor $H^0_{6n+2}$ for each order $n \geq 3$.
+\end{enumerate}
+\end{theorem}
+\end{standout}
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Theories versus solutions}
+%%%%%%%%%%%%%%%%%%%%
+
+The choices in \cref{thm:ExistenceAndEquivalence} fall into three distinct kinds:
+\begin{enumerate}
+\item \textbf{Redundancy (same theory).} Natural redefinitions (\cref{def:Equivalence}) change the presentation of the constitutive law but induce isomorphisms of solution spaces. In BV language they are the exact (cohomologically trivial) deformations.
+\item \textbf{Couplings (different theories).} Classes in $H^0_{6n+2}$ (\cref{thm:Choices}) change the theory. The physical invariant that distinguishes them is the on-shell S-matrix: natural redefinitions preserve it, nontrivial couplings change it. Supersymmetry together with \eqref{eq:I8Bianchi} fixes the theory through order two and leaves these couplings free beyond, consistent with \cite{WangYin2015}. M-theory is expected to select one point in this moduli space.
+\item \textbf{Solutions (within one theory).} For a fixed constitutive law, its solutions are the super-spacetimes satisfying it. The coefficients of the constitutive law are constants multiplying natural expressions, the same for every solution; they can never act as integration constants.
+\end{enumerate}
+The formal parameter itself cannot be reparametrized: because \eqref{eq:I8Bianchi} contains exactly $\beta X_8$ and no $\beta^2 X_8$, $\beta$ is fixed by the equation.
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Which components change}
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{itemize}
+\item By homogeneity, the $\beta^n$-correction of a slot of weight $d$ is a natural expression of weight $d + 6n$. For instance, the dimension-zero torsion slot $T^a{}_{\alpha\beta}$ (weight $0$) receives at order $\beta$ a correction of weight $6$, such as terms cubic in the curvature.
+\item Modulo conventional constraints, the dimension-zero torsion deformation can be normalized to lie in the representations $\mathbf{429} \oplus \mathbf{4290}$ of $\mathrm{Spin}(1,10)$ \cite{CederwallEtAl2004}. The first-order deformation is governed by the spinorial cohomology of \cite{HoweTsimpis2003}.
+\item Which coefficients are nonzero, beyond what homogeneity allows, depends on the representatives chosen in each equivalence class; only the classes in \cref{thm:Choices} are intrinsic.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Status}
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{itemize}
+\item \textbf{Modulo $\beta^2$}: \cref{thm:ExistenceAndEquivalence} (i)--(iii) is established in the project's first-order note, under the inputs recorded there.
+\item \textbf{Modulo $\beta^3$}: existence of $S_2$, with its forced coefficient, is established under the hypotheses of the order-two audit (stationary and geometric comparisons). The superspace parts (ii) and (iii) at this order are open.
+\item \textbf{All orders}: open. The current proof strategy shows that the order-$n$ obstruction is a class in degree-one cohomology of the rigid supersymmetry Ward identities on polynomial amplitudes. This class is supported on totally isotropic momentum configurations, and the remaining task is to show that the actual sources vanish at finitely many exceptional strata, uniformly in $n$. A model for an argument uniform in $n$ is the all-order construction of the non-abelian Born--Infeld deformation of 10D SYM \cite{ChangLinWangYin2014}.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%
+\paragraph{Beyond: stronger targets}
+%%%%%%%%%%%%%%%%%%%%
+
+Once \cref{thm:ExistenceAndEquivalence} is proven:
+\begin{enumerate}
+\item \textbf{Explicit moduli.} Compute the spaces $H^0_{6n+2}$ in \cref{thm:Choices}, including their higher-multiplicity part. Settle whether a five-point $14$-derivative F-type invariant exists, since this is the only possible obstruction to rigidity through order two.
+\item \textbf{Rigidity of the torsion class.} Show that the first-order torsion deformation is a specific class in spinorial cohomology, independent of representatives.
+\item \textbf{Global version.} The Bianchi identities \eqref{eq:I8Bianchi} are those of the tangentially twisted $\mathfrak{l}S^4$-valued fluxes whose flux quantization involves the shifted class $[G_4 + \tfrac14 p_1]$ \cite[\S 2.1.7]{GSS24-SuGra}. A super-flux version of \cref{thm:GSS} in this twisted setting would lift flux quantization in twisted Cohomotopy to the curvature-corrected theory.
+\end{enumerate}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

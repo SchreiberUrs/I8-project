@@ -1,0 +1,32 @@
+{
+  "id": 0,
+  "path": [
+    2,
+    9,
+    3,
+    5,
+    4,
+    7,
+    0,
+    8
+  ],
+  "pair": [
+    1,
+    6
+  ],
+  "cnf": [
+    0,
+    0,
+    0
+  ],
+  "degree_bound": 11,
+  "grid_points": 4368,
+  "nonzero_samples": 2843,
+  "monomial_vectors": 416,
+  "nonzero_scalar_terms": 1267,
+  "maximum_degree": 9,
+  "coefficient_sha256": "3da5284fb0bf62271990dd965fe3a1d888099d4ea4cc03c7947a74023bd0af25",
+  "sample_seconds": 45.06353739998303,
+  "elapsed_seconds": 45.291107199998805,
+  "independent_Q_evaluations": 3
+}

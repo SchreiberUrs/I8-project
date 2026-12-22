@@ -1,0 +1,27 @@
+{
+  "comparisons": [
+    {
+      "model": "soft",
+      "warm_repeats": 48,
+      "checks": 15,
+      "open": 35,
+      "intermediate_terms": 3438,
+      "cpu_ns": 3255208,
+      "wall_ns": 3597735,
+      "signature": "a173fbb8657bb008e2e73dc0e453817b84e2bdaade9345ad73d62116129d4b0d"
+    },
+    {
+      "model": "nonsoft",
+      "warm_repeats": 48,
+      "checks": 15,
+      "open": 70,
+      "intermediate_terms": 10552,
+      "cpu_ns": 24088541,
+      "wall_ns": 25334014,
+      "signature": "ee67510ea534686755903b6fb08afcbf59030c1e93688d393c6034f82717fb81"
+    }
+  ],
+  "small_direct_expansions": 2,
+  "independent_twoforest_tests": 30,
+  "ordered_gap_tests": 16
+}

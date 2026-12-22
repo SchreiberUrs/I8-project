@@ -1,0 +1,30 @@
+{
+ "vacuum_raw_amplitude": "1",
+ "orthogonal_even_words": 128,
+ "local_matrix_rank": 7,
+ "parallel_all_lowerings": [
+  "0",
+  "0",
+  "0",
+  "0",
+  "0",
+  "0",
+  "1"
+ ],
+ "perpendicular_opposite_lowerings": [
+  "1",
+  "0",
+  "0",
+  "-1",
+  "0",
+  "0",
+  "0"
+ ],
+ "convention": "two chiral then two antichiral species",
+ "sha256": {
+  "A0011_normal_coordinates.py": "295d30958823e8f9c5cc30e75e11b9a73a01000b1b3d5ce4ad4f9a0538188f8d",
+  "B7_small_velocity.py": "02dc84232040ad7c6e38c9bd2f38172093d99e37a059a1c3d64ce493153d5698",
+  "six_chirality_transform.py": "07f597ab030e9ae08fefa405dac30b18556d5eab3ccc396a51304d815e9850a0",
+  "B7-small-velocity.json": "cc3c2a35a40fa21b619eebf3f00d64eef89c819dd173ee1616ca3aa3f312dffa"
+ }
+}

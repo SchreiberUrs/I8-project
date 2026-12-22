@@ -1,0 +1,30 @@
+{
+  "A20_hashed_files": 223,
+  "A20_manifest_sha256": "6acedf6bf5bcc5a3daac38729de17622c5ee42c129f9d395bc59a031f5124d17",
+  "body_label_trace_checks": 40,
+  "crossed_label_audit": {
+    "A_horizontal_nonzero_traces": 5652,
+    "A_horizontal_shapes": 392,
+    "A_horizontal_zero_traces": 4267,
+    "additional_independent_shapes": 224,
+    "ordinary_raw_entries_in_original_B_set": 16275,
+    "published_raw_entries": 18453
+  },
+  "eight_connected_and_reflected_rows": 3483,
+  "exact_proper_channel_tests": 186372,
+  "exact_regular_upper_products": 744,
+  "exact_upper_target": "3/1408",
+  "fourier_support_including_measures": {
+    "eight_Cartan_with_measure": 24,
+    "eight_charge_with_projector": 22,
+    "eight_disconnected_Cartan": 24,
+    "folded_Cartan_with_measure": 26,
+    "folded_charge": 20,
+    "label_fold_maximum_variable_power": 6,
+    "nine_Cartan_with_measure": 26,
+    "nine_charge": 20
+  },
+  "full_target_ledger_jets": 156,
+  "nine_connected_and_reflected_rows": 3483,
+  "nine_self_dual_traces": 765
+}

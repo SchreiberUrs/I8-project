@@ -1,0 +1,18 @@
+{
+ "prime": 1048573,
+ "seed": 1,
+ "c_times_a_lambda": {
+  "delta": 420092,
+  "predicted_a_dot_v": 420092,
+  "match": true,
+  "nonzero": true,
+  "seconds": 68.2
+ },
+ "c_times_eta": {
+  "delta": 0,
+  "predicted_v_eta": 0,
+  "match": true,
+  "nonzero": false,
+  "seconds": 80.6
+ }
+}

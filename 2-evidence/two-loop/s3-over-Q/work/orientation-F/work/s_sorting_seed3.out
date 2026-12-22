@@ -1,0 +1,5 @@
+shape (1, 6, 6): Jacobian determinant / coefficient of the factorized form, for e0 = 0, 5, 12: -1.0, -1.0, -1.0
+shape (2, 5, 6): Jacobian determinant / coefficient of the factorized form, for e0 = 0, 5, 12: -1.0, -1.0, -1.0
+shape (3, 4, 6): Jacobian determinant / coefficient of the factorized form, for e0 = 0, 5, 12: -1.0, -1.0, -1.0
+shape (3, 5, 5): Jacobian determinant / coefficient of the factorized form, for e0 = 0, 5, 12: -1.0, -1.0, -1.0
+shape (4, 4, 5): Jacobian determinant / coefficient of the factorized form, for e0 = 0, 5, 12: -1.0, -1.0, -1.0

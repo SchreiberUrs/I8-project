@@ -1,0 +1,40 @@
+{
+ "prime": 1048573,
+ "A6": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "fams": [
+  "S1",
+  "S2",
+  "S3"
+ ],
+ "mode": "exact4",
+ "verified": true,
+ "coeffs": [
+  0,
+  0,
+  0,
+  816305,
+  494965,
+  951873,
+  604001,
+  696287,
+  1011098,
+  586624,
+  921623,
+  759116,
+  397765,
+  98825,
+  461982
+ ],
+ "lowest": 3,
+ "detB_order": 7,
+ "tminus5_over_detB": 0,
+ "convention": "INV includes Theta (engine); E1Theta files carry -1",
+ "seconds": 4424.0
+}

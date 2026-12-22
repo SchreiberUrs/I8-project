@@ -1,0 +1,20 @@
+# A finite three-hard contact sequence satisfying both families of constant charges
+
+Use the glued λ of 18:19–27 at each order n>=2, with hard product h of total plane momentum p, plane area b, transverse volume ω. Write I for insertion of Y in the first transverse mark and T_v for replacement by ∂_v Z as in 18:21. Use the orientation in which form times C_v=i_v ω gives the vector dual to their wedge for b∧ω, and vector times C_v gives -d i_V C_v. Express a plane Hamiltonian by its contraction with b to avoid a J-sign ambiguity. Choose the sign of the initial scalar consistently. All cochains below use the same h. Iλ=0, {I,T_v}=∂_v and [T_v,∂_w]=0.
+
+Define a(v)=T_v λ, E(v,w)=T_v T_w λ, and Uω(v,w,t)=T_v T_w T_t λ (U has four vector marks). Then IE=d_w a, d_w E=I(Uω), and T_v E=U i_v ω. Every T_v U=0 by antisymmetry in four transverse directions. At p=0, U itself vanishes, a stronger assertion than vanishing after insertion. Indeed the Euler representative has label scalars λ_i=ξ_i(V) for one common symmetric V. On any four marked Fourier fields the full triple replacement is the alternating 4 by 4 determinant with first column λ_i and remaining columns the three coordinates of ξ_i. The first column is their linear combination at each fixed tuple. This argument also covers unused spectator fluxes; at n=2 three replacements vanish by flux degree.
+
+Apply the 18:25 polynomial splitting to U itself. Choose a plane one-form η with p∧η=U b. The split is a fixed linear map in hard determinant coefficients only, with factors in the quadratic-soft ideal, averaged over labels if necessary. Thus T_vη=0, and I, total transverse derivatives and the splitting commute. Locality in each input Hamiltonian is preserved. No division by p or by any matrix invariant enters. With that SAME η use the following contacts, indexed by the number of transverse vector marks:
+    
+    0: zero
+    1: plane vector with i_V b=h p λ
+    2: closed form d(h a)
+    3: vector with i_(V_perp) ω=h E and i_(V_plane) b=-h Iη
+    4: closed form d(h η)
+    >=5: zero.
+
+The third vector has zero full divergence: its plane divergence multiplies b by -h IU, cancelling h d_w E/ω. For the constant transverse charge C_v, the Ward succession on the displayed contacts is q_v L_j=T_v L_(j-1). At j=1 this is zero. At j=2 the wedge reads plane covector h p a(v). At j=3, -d i_V C_v=d(h i_v E)=d(h T_v a). At j=4 the plane-two part of d(hη) gives transverse component h U v, while its mixed part gives plane covector -h ∂_vη. These agree respectively with T_v(h E) in volume duality and -h T_v Iη=-h∂_vη. Beyond this, T_v d(hη)=0 since η is T-closed. These checks need no transversely constant jets.
+
+For the constant plane area charge, B L_j=I L_(j+1) in these placements. At j=0 this uses Iλ=0. At j=1 it is -d(h p λ)=d(h d_wλ) and Ia=d_wλ. At j=2 only the transverse part survives, namely h d_w a=h IE; the inserted plane correction is zero by I²=0. At j=3 it is -d i_V b=d(h Iη)=I d(hη). Finally b∧d(hη)=0 because η is a plane one-form. Thus both charge families hold through the entire sequence and its termination. This is an all-order statement about the corrective vertices on the separated three-hard profiles, with the lower mixed vertices fixed as in the earlier handoffs. It does not require extending a single prescribed plane divergence lift after the fact.
+
+Next check the master residual rather than only the contacts: the q_v of the three-mark form residual is determined by the solved two-mark equation IF the positive outer vertices also satisfy these Ward rules on all inner mixed outputs. On nonzero p, a closed two-form annihilated by every C_v has vanishing plane-two and mixed parts, then closure forces its transverse-two part to vanish. The outstanding step is to verify those outer Ward rules on the two-plane mixed profiles and new intermediate vectors/forms, not an unknown three-hard contact divergence. Additional constant mixed charges and cyclic/global and natural superspace extension remain open. Seed c symbolic. Next regular handoff 20:38:07 UTC.

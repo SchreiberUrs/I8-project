@@ -1,0 +1,11 @@
+{
+  "decoded_bytes": 27049524,
+  "definition": "The full arbitrary-momentum Cartesian support is read from the same complete physical Hessians as the measured torus-pair archive. A four-form Pauli coordinate with exterior derivative along a is converted to its covariant three-form coordinate by Witt duality. Transpose-equivalent physical slot orientations are included conservatively. The massless graviton inverse, three-form inverse and union of all eleven Grassmann propagator numerators are independently exported as coordinate relations.",
+  "free_propagator_bytes_SHA256": "550f538a421deb0c4796038235d367dd29a8fec24cbf85de2fd2322e76a5f265",
+  "free_propagator_nonzeros_by_species": [
+    96,
+    165,
+    8032
+  ],
+  "open_physical_supports_decoded_sha256": "677e6126ff54a5c62fdd90f084d704878334786eec7989ca3790c555a2c3844b"
+}

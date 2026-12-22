@@ -1,0 +1,31 @@
+{
+  "entries": 116160,
+  "nonzero": 681,
+  "by_vector_index": [
+    94,
+    96,
+    88,
+    90,
+    86,
+    0,
+    0,
+    0,
+    0,
+    0,
+    227
+  ],
+  "live_orders": 64,
+  "connection_flux_total": [
+    2,
+    5,
+    7
+  ],
+  "sha256_uint8": "e7bdaeb7d6bb3ef8fe53a76fde890d5d8bd92cdd55a70cef1b839a22353e21d2",
+  "inputs": {
+    "prime_full_sew.py": "66bbef22d2b912c31fe2726acea5829a04cac2734bc7d90f81c90539b33d1f0b",
+    "prime_longitudinal_sew.py": "2d6d439f48175fd223cdcd5880e633de2eb1f57fc5591674560cd10c5b42a4e8",
+    "hard-first-marked.json": "329f31d8b6a835c722dd14d335c8289216332b33c4b711e558840dec6db34eef",
+    "hard-first-rarita.json": "6bb82dc6acc19dc5fa7b0dbe68754aa0eeba8a530fcc9b4c4c5e4b633ec6d9a7",
+    "hard_pauli.py": "353273c7b8c3469af1155414c693ce0c86f7626e8f252ff8a8d0aa666e04a7a3"
+  }
+}

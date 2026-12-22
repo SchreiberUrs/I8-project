@@ -1,0 +1,10 @@
+{
+ "prime": 1048573,
+ "family": "E3Theta(1,2,3) generic stand-in",
+ "patterns": "all",
+ "pinned": true,
+ "t0": 7,
+ "values": {
+  "13": 470226
+ }
+}

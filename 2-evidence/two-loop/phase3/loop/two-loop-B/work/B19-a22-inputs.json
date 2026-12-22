@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "295e24e5ae1191fc67198efb2584efc0423b23b06d429e9806b81759d08b204a",
+  "frozen_input_sha256": {
+    "A0022-all-normal-merge.json": "07e2b5d94e662798546086323e75ceaeb0efabc833a10ba1d7b3d26ba2a8a0b9",
+    "A0022-all-normal-outer.json": "ea793821709a2c74e45691817a4696abcf7acecc6b8e2ff7817b199cc2f7d200",
+    "A0022-joint-first.json": "929b99bce69671e108b782a0149b1019a38822f9b3623ba0f7e58d9552823444",
+    "A0022-price-joint1.json": "d87bbbd97605447d7809fb135b6628b97b364a12865f31c17b83397b9fa43ebf",
+    "A0022-support.json": "830fd2823b429c68cf0de4bd0f3196e59ff7fb5196571f7a0f9e2c9506faf3a8",
+    "A0022Flow.cs": "cb4a7cfd67fa6dff35932495dab31a248a724be3909fb266b7eed9651729dc12"
+  },
+  "reference_angular_seconds": 7134288535268703.0
+}

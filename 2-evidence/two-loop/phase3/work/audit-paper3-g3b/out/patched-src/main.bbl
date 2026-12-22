@@ -1,0 +1,181 @@
+\begin{thebibliography}{10}
+
+\bibitem{BGGPS2026}
+Pietro Benetti~Genolini, Florian Gaar, Jerome~P. Gauntlett, Jaeha Park, and
+  James Sparks.
+\newblock {Localizing the M-theory path integral}.
+\newblock arXiv:2609.31829, 2026.
+
+\bibitem{BGPS2026}
+Pietro Benetti~Genolini, Jerome~P. Gauntlett, Jaeha Park, and James Sparks.
+\newblock {Localizing the M-theory path integral: membrane instantons}.
+\newblock arXiv:2611.23369, 2026.
+
+\bibitem{Bern}
+Z.~Bern, L.~Dixon, D.~C. Dunbar, M.~Perelstein, and J.~S. Rozowsky.
+\newblock On the relationship between {Yang--Mills} theory and gravity and its
+  implication for ultraviolet divergences.
+\newblock {\em Nucl. Phys. B}, 530:401--456, 1998.
+\newblock arXiv:hep-th/9802162.
+
+\bibitem{BinderChesterPufu2018}
+Damon~J. Binder, Shai~M. Chester, and Silviu~S. Pufu.
+\newblock {Absence of $D^4R^4$ in M-theory from ABJM}.
+\newblock {\em JHEP}, 04:052, 2020.
+\newblock arXiv:1808.10554.
+
+\bibitem{BobevCharlesHristovReys2020}
+Nikolay Bobev, Anthony~M. Charles, Kiril Hristov, and Valentin Reys.
+\newblock {The unreasonable effectiveness of higher-derivative supergravity in
+  AdS$_4$ holography}.
+\newblock {\em Phys. Rev. Lett.}, 125:131601, 2020.
+\newblock arXiv:2006.09390.
+
+\bibitem{CederwallKarlsson2012}
+M.~Cederwall and A.~Karlsson.
+\newblock {Loop amplitudes in maximal supergravity with manifest
+  supersymmetry}.
+\newblock arXiv:1212.5175, 2012.
+
+\bibitem{ChakrabortyMoch2026}
+M.~Chakraborty and S.-O. Moch.
+\newblock {Dimensional reduction is supersymmetric at three loops}.
+\newblock arXiv:2603.02892, 2026.
+
+\bibitem{ChesterPufuYin2018}
+Shai~M. Chester, Silviu~S. Pufu, and Xi~Yin.
+\newblock {The M-theory S-matrix from ABJM: beyond 11D supergravity}.
+\newblock arXiv:1804.00949, 2018.
+
+\bibitem{CJS}
+E.~Cremmer, B.~Julia, and J.~Scherk.
+\newblock Supergravity theory in eleven dimensions.
+\newblock {\em Phys. Lett. B}, 76:409--412, 1978.
+
+\bibitem{DS}
+S.~Deser and D.~Seminara.
+\newblock {Tree amplitudes and two-loop counterterms in {D=11} supergravity}.
+\newblock arXiv:hep-th/0002241, 2000.
+
+\bibitem{DGPR2015}
+E.~D'Hoker, M.~B. Green, B.~Pioline, and R.~Russo.
+\newblock {Matching the \(D^6R^4\) interaction at two-loops}.
+\newblock arXiv:1405.6226, 2014.
+
+\bibitem{DHokerGutperlePhong2005}
+E.~D'Hoker, M.~Gutperle, and D.~H. Phong.
+\newblock {Two-loop superstrings and S-duality}.
+\newblock arXiv:hep-th/0503180, 2005.
+
+\bibitem{DuffLiuMinasian1995}
+Michael~J. Duff, James~T. Liu, and Ruben Minasian.
+\newblock {Eleven-dimensional origin of string/string duality: a one-loop
+  test}.
+\newblock {\em Nucl. Phys. B}, 452:261--282, 1995.
+\newblock arXiv:hep-th/9506126.
+
+\bibitem{GomezMafra2013}
+H.~Gomez and C.~R. Mafra.
+\newblock {The closed-string 3-loop amplitude and S-duality}.
+\newblock arXiv:1308.6567, 2013.
+
+\bibitem{GreenWen2019}
+M.~B. Green and C.~Wen.
+\newblock {Modular forms and \(SL(2,\mathbb{Z})\)-covariance of type IIB
+  superstring theory}.
+\newblock arXiv:1904.13394, 2019.
+
+\bibitem{GreenGutperleVanhove1997}
+Michael~B. Green, Michael Gutperle, and Pierre Vanhove.
+\newblock {One loop in eleven dimensions}.
+\newblock {\em Phys. Lett. B}, 409:177--184, 1997.
+\newblock arXiv:hep-th/9706175.
+
+\bibitem{GreenKwonVanhove1999}
+Michael~B. Green, Hwang-h. Kwon, and Pierre Vanhove.
+\newblock {Two loops in eleven dimensions}.
+\newblock {\em Phys. Rev. D}, 61:104010, 2000.
+\newblock arXiv:hep-th/9910055.
+
+\bibitem{GreenVanhove2005}
+Michael~B. Green and Pierre Vanhove.
+\newblock {Duality and higher derivative terms in M theory}.
+\newblock arXiv:hep-th/0510027, 2005.
+
+\bibitem{HahnerSaberi2023}
+F.~Hahner and I.~Saberi.
+\newblock {Eleven-dimensional supergravity as a {Calabi--Yau} twofold}.
+\newblock arXiv:2304.12371, 2023.
+
+\bibitem{Michishita}
+Y.~Michishita.
+\newblock {A Master Action for \(D=11\) Supergravity in the Component
+  Formulation}.
+\newblock arXiv:1606.08171, 2016.
+
+\bibitem{Movshev2011}
+M.~V. Movshev.
+\newblock {Geometry of a desingularization of eleven-dimensional gravitational
+  spinors}.
+\newblock arXiv:1105.0127, 2011.
+
+\bibitem{I8Overview}
+{nLab Materials}.
+\newblock {The I8-Project}.
+\newblock project overview, I8 release, 2026.
+
+\bibitem{RussoTseytlin1997}
+Jorge~G. Russo and Arkady~A. Tseytlin.
+\newblock {One-loop four-graviton amplitude in eleven-dimensional
+  supergravity}.
+\newblock {\em Nucl. Phys. B}, 508:245--259, 1997.
+\newblock arXiv:hep-th/9707134.
+
+\bibitem{Sen2016}
+A.~Sen.
+\newblock {Wilsonian effective action of superstring theory}.
+\newblock arXiv:1609.00459, 2016.
+
+\bibitem{Siegel1980}
+W.~Siegel.
+\newblock Inconsistency of supersymmetric dimensional regularization.
+\newblock {\em Phys. Lett. B}, 94:37--40, 1980.
+
+\bibitem{Stockinger2005}
+D.~St{\"o}ckinger.
+\newblock Regularization by dimensional reduction: consistency, quantum action
+  principle, and supersymmetry.
+\newblock {\em JHEP}, 03:076, 2005.
+\newblock arXiv:hep-ph/0503129.
+
+\bibitem{I8OrderThree}
+{The I8 project (nLab Materials)}.
+\newblock The {\(c\wedge i_8\)} deformation of eleven-dimensional supergravity
+  does not extend to third order.
+\newblock companion write-up, I8 release, 2026.
+
+\bibitem{I8OrderTwo}
+{The I8 project (nLab Materials)}.
+\newblock The corrected flux {Bianchi} identities of eleven-dimensional
+  supergravity.
+\newblock companion write-up, I8 release, 2026.
+
+\bibitem{Tseytlin2000}
+Arkady~A. Tseytlin.
+\newblock {$R^4$ terms in 11 dimensions and conformal anomaly of (2,0) theory}.
+\newblock {\em Nucl. Phys. B}, 584:233--250, 2000.
+\newblock arXiv:hep-th/0005072.
+
+\bibitem{VafaWitten1995}
+Cumrun Vafa and Edward Witten.
+\newblock {A one-loop test of string duality}.
+\newblock {\em Nucl. Phys. B}, 447:261--270, 1995.
+\newblock arXiv:hep-th/9505053.
+
+\bibitem{Zagier1981}
+D.~Zagier.
+\newblock The {Rankin--Selberg} method for automorphic functions which are not
+  of rapid decay.
+\newblock {\em J. Fac. Sci. Univ. Tokyo Sect. IA Math.}, 28:415--437, 1981.
+
+\end{thebibliography}

@@ -1,0 +1,584 @@
+{
+ "prime": 1200061,
+ "cases": [
+  {
+   "n": 2,
+   "k": 2,
+   "nR": 1,
+   "nL": 2,
+   "expanded": 367182,
+   "algebra": 367182,
+   "ratio": 1
+  },
+  {
+   "n": 2,
+   "k": 2,
+   "nR": 2,
+   "nL": 2,
+   "expanded": 261254,
+   "algebra": 261254,
+   "ratio": 1
+  },
+  {
+   "n": 2,
+   "k": 2,
+   "nR": 1,
+   "nL": 3,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 2,
+   "k": 2,
+   "nR": 1,
+   "nL": 3,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 2,
+   "k": 2,
+   "nR": 1,
+   "nL": 1,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 2,
+   "k": 2,
+   "nR": 1,
+   "nL": 1,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 2,
+   "k": 2,
+   "nR": 1,
+   "nL": 3,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 2,
+   "k": 2,
+   "nR": 1,
+   "nL": 1,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 2,
+   "nR": 2,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 2,
+   "nR": 1,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 2,
+   "nR": 2,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 2,
+   "nR": 1,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 2,
+   "nR": 1,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 2,
+   "nR": 2,
+   "nL": 3,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 2,
+   "nR": 1,
+   "nL": 4,
+   "expanded": 366932,
+   "algebra": 366932,
+   "ratio": 1
+  },
+  {
+   "n": 3,
+   "k": 2,
+   "nR": 1,
+   "nL": 2,
+   "expanded": 1141440,
+   "algebra": 1141440,
+   "ratio": 1
+  },
+  {
+   "n": 3,
+   "k": 3,
+   "nR": 3,
+   "nL": 1,
+   "expanded": 688841,
+   "algebra": 688841,
+   "ratio": 1
+  },
+  {
+   "n": 3,
+   "k": 3,
+   "nR": 2,
+   "nL": 0,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 3,
+   "nR": 1,
+   "nL": 0,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 3,
+   "nR": 2,
+   "nL": 1,
+   "expanded": 415146,
+   "algebra": 415146,
+   "ratio": 1
+  },
+  {
+   "n": 3,
+   "k": 3,
+   "nR": 1,
+   "nL": 1,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 3,
+   "nR": 2,
+   "nL": 0,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 3,
+   "nR": 1,
+   "nL": 0,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 3,
+   "k": 3,
+   "nR": 2,
+   "nL": 4,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 2,
+   "nR": 1,
+   "nL": 0,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 2,
+   "nR": 2,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 2,
+   "nR": 2,
+   "nL": 1,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 2,
+   "nR": 1,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 2,
+   "nR": 2,
+   "nL": 6,
+   "expanded": 142539,
+   "algebra": 142539,
+   "ratio": 1
+  },
+  {
+   "n": 4,
+   "k": 2,
+   "nR": 1,
+   "nL": 2,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 2,
+   "nR": 1,
+   "nL": 7,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 2,
+   "nR": 1,
+   "nL": 3,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 3,
+   "nR": 1,
+   "nL": 7,
+   "expanded": 104546,
+   "algebra": 104546,
+   "ratio": 1
+  },
+  {
+   "n": 4,
+   "k": 3,
+   "nR": 1,
+   "nL": 6,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 3,
+   "nR": 3,
+   "nL": 1,
+   "expanded": 584238,
+   "algebra": 584238,
+   "ratio": 1
+  },
+  {
+   "n": 4,
+   "k": 3,
+   "nR": 1,
+   "nL": 0,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 3,
+   "nR": 1,
+   "nL": 3,
+   "expanded": 1186085,
+   "algebra": 1186085,
+   "ratio": 1
+  },
+  {
+   "n": 4,
+   "k": 3,
+   "nR": 3,
+   "nL": 2,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 3,
+   "nR": 1,
+   "nL": 0,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 3,
+   "nR": 1,
+   "nL": 2,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 4,
+   "nR": 1,
+   "nL": 4,
+   "expanded": 830603,
+   "algebra": 830603,
+   "ratio": 1
+  },
+  {
+   "n": 4,
+   "k": 4,
+   "nR": 1,
+   "nL": 7,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 4,
+   "nR": 1,
+   "nL": 6,
+   "expanded": 491898,
+   "algebra": 491898,
+   "ratio": 1
+  },
+  {
+   "n": 4,
+   "k": 4,
+   "nR": 3,
+   "nL": 1,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 4,
+   "nR": 4,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 4,
+   "nR": 3,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 4,
+   "nR": 4,
+   "nL": 3,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 4,
+   "k": 4,
+   "nR": 2,
+   "nL": 0,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 5,
+   "k": 3,
+   "nR": 3,
+   "nL": 3,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 5,
+   "k": 3,
+   "nR": 3,
+   "nL": 5,
+   "expanded": 453187,
+   "algebra": 453187,
+   "ratio": 1
+  },
+  {
+   "n": 5,
+   "k": 3,
+   "nR": 3,
+   "nL": 9,
+   "expanded": 463625,
+   "algebra": 463625,
+   "ratio": 1
+  },
+  {
+   "n": 5,
+   "k": 3,
+   "nR": 1,
+   "nL": 3,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 5,
+   "k": 3,
+   "nR": 3,
+   "nL": 8,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 5,
+   "k": 3,
+   "nR": 2,
+   "nL": 4,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 5,
+   "k": 3,
+   "nR": 2,
+   "nL": 7,
+   "expanded": 526883,
+   "algebra": 526883,
+   "ratio": 1
+  },
+  {
+   "n": 5,
+   "k": 3,
+   "nR": 1,
+   "nL": 9,
+   "expanded": 115481,
+   "algebra": 115481,
+   "ratio": 1
+  },
+  {
+   "n": 5,
+   "k": 4,
+   "nR": 3,
+   "nL": 0,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 5,
+   "k": 4,
+   "nR": 3,
+   "nL": 2,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 5,
+   "k": 4,
+   "nR": 3,
+   "nL": 0,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 5,
+   "k": 4,
+   "nR": 2,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 5,
+   "k": 4,
+   "nR": 4,
+   "nL": 8,
+   "expanded": 842913,
+   "algebra": 842913,
+   "ratio": 1
+  },
+  {
+   "n": 5,
+   "k": 4,
+   "nR": 3,
+   "nL": 5,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  },
+  {
+   "n": 5,
+   "k": 4,
+   "nR": 2,
+   "nL": 4,
+   "expanded": 51558,
+   "algebra": 51558,
+   "ratio": 1
+  },
+  {
+   "n": 5,
+   "k": 4,
+   "nR": 1,
+   "nL": 2,
+   "expanded": 0,
+   "algebra": 0,
+   "ratio": null
+  }
+ ],
+ "bad": 0,
+ "nonzero": 18,
+ "timing": []
+}

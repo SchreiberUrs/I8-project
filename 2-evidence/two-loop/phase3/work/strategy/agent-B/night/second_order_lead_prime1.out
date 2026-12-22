@@ -1,0 +1,10 @@
+O2[c4*c4]: nonzero True; delta_V O2 = 0 at nine legs: True
+O2[c2sq*c2sq]: nonzero True; delta_V O2 = 0 at nine legs: True
+O2[c4*c2sq + c2sq*c4]: nonzero True; delta_V O2 = 0 at nine legs: True
+C7 (one form, six vectors, 15 momenta): dim 770; sampling [(826, 770), (962, 770), (1097, 770), (1237, 770)]   (152 s)
+delta_V on C7: rank 741; delta_V-cocycles 29   (2257 s)
+   O2[c4*c4] in the image of delta_V: True
+   O2[c2sq*c2sq] in the image of delta_V: False
+   O2[c4*c2sq + c2sq*c4] in the image of delta_V: False
+gauge parameters (one form, five vectors, 14 momenta): dim 29, rank of delta_V 29;  H(delta_V) at seven legs, one form: 770 - 741 - 29 = 0
+seconds: 2290

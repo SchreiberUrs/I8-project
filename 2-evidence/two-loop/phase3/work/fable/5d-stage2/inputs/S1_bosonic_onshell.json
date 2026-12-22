@@ -1,0 +1,47 @@
+{
+ "source": "arXiv:2311.00679 eqs. (3.15), (3.21), (5.7); auxiliary fields eliminated at lowest order; curvature sign standard",
+ "L0": [
+  [
+   "1/2",
+   "R"
+  ],
+  [
+   "-3/8",
+   "f_ab f^ab"
+  ],
+  [
+   "iota/8",
+   "eps^{abcde} v_a f_bc f_de"
+  ]
+ ],
+ "L1_terms_with_three_point_content": [
+  [
+   "-1/4",
+   "R_abcd R^abcd"
+  ],
+  [
+   "-iota/8",
+   "eps^{abcde} v_a R_bc^{fg} R_de fg"
+  ],
+  [
+   "-3/8",
+   "R^{abcd} f_ab f_cd"
+  ],
+  [
+   "3/4",
+   "D_a f_bc D^a f^bc"
+  ]
+ ],
+ "L1_other_terms": "Ricci-type terms, terms proportional to the lowest-order field equations, and terms of valence >= 4 (f^4, eps f f D f): see eq. (5.7) of arXiv:2311.00679 with W_ab = -f_ab, D = -(3/32) R_theirs - (3/128) f^2; NOT checked in this stage",
+ "auxiliary_solution_lowest_order": {
+  "W_ab": "-f_ab",
+  "D": "0 on shell",
+  "X_ij": "0",
+  "F": "0",
+  "H_a": "0",
+  "Phi_ab^ij": "0",
+  "W": "1 (gauge)",
+  "G": "1"
+ },
+ "status": "three-point content verified against supersymmetry (script 21); higher valence not verified"
+}

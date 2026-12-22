@@ -1,0 +1,92 @@
+{
+  "mode": "all",
+  "flux_dimension": 20,
+  "image_tower": [
+    {
+      "C": {
+        "rank": 145,
+        "nnz": 148,
+        "digest": "975806a427d25cc208bf1aee62ea081f5c18f22aa02eddb0b68c7c8a2387f7dc"
+      },
+      "H": {
+        "rank": 54,
+        "nnz": 63,
+        "digest": "0d755b4f6aee098c4328a6b289bc710b8c6acfc183dab306769068f0de14e085"
+      }
+    },
+    {
+      "C": {
+        "rank": 110,
+        "nnz": 110,
+        "digest": "ec50cdba1fd100342c21a509fa083addbd3a3840f3c8491f32c4f41702a79535"
+      },
+      "H": {
+        "rank": 44,
+        "nnz": 53,
+        "digest": "283ca5cc4a6bc20e0a47317e2b50dbc9ffef2581c484a6c9b287f52102b6bc28"
+      }
+    },
+    {
+      "C": {
+        "rank": 80,
+        "nnz": 80,
+        "digest": "0386d3c63af2ebca20ab189aca4142b2a307b04d05b0d3e63ab9af7643b7f036"
+      },
+      "H": {
+        "rank": 40,
+        "nnz": 49,
+        "digest": "2c13b7e5e82cff5c68080d3f5a40e939f46a8cbaf28481db3af02238610765cb"
+      }
+    },
+    {
+      "C": {
+        "rank": 60,
+        "nnz": 60,
+        "digest": "5392c31f6258e1c1c40195d796a28ac1012d30190e20d3032d518fbc598041dc"
+      },
+      "H": {
+        "rank": 20,
+        "nnz": 20,
+        "digest": "1f7e8e72e91ae9fc15d82a89df186ff52e74de3fd0a66e15314b39ef28306b71"
+      }
+    },
+    {
+      "C": {
+        "rank": 20,
+        "nnz": 20,
+        "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+      },
+      "H": {
+        "rank": 15,
+        "nnz": 15,
+        "digest": "fed1e5c68f149523fff1f68a9c303a96221abd66bc7b4f10c1bd89be44183c10"
+      }
+    },
+    {
+      "C": {
+        "rank": 10,
+        "nnz": 10,
+        "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+      },
+      "H": {
+        "rank": 0,
+        "nnz": 0,
+        "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    {
+      "C": {
+        "rank": 0,
+        "nnz": 0,
+        "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "H": {
+        "rank": 0,
+        "nnz": 0,
+        "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    }
+  ],
+  "seconds": 6.308717800013255,
+  "criterion": "Independent arbitrary flux in the 20-dimensional kernel of contraction and arbitrary routing vectors at each insertion. A zero image proves every word of that run length is zero."
+}

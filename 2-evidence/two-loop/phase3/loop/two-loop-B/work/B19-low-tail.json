@@ -1,0 +1,15 @@
+{
+  "bell_four": 15,
+  "generic_low_graph_worker_seconds": 166351.76279494082,
+  "generic_unit_including_own_periods": 136.91503110694717,
+  "independent_full_background": {
+    "False": {
+      "largest_complete_updates": 25466591988441325153431169359341040,
+      "rank_four_maximum": 169752839187656804388013924884362804
+    },
+    "True": {
+      "largest_complete_updates": 4857236207092714367777398977537019440,
+      "rank_four_maximum": 96320801304435055707748140034758518204
+    }
+  }
+}

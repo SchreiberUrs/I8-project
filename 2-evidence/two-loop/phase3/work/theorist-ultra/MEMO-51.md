@@ -1,0 +1,33 @@
+# Five projective momentum directions suffice, and four never do
+
+20 November 2026, 22:22 UTC. The least uniform number of distinct **projective** neutral directions in a normalized strict detector is five. Arbitrary harmonics and polarizations on four lines cannot suffice. Five directions already work at a single fixed tuple of six distinct vectors, one of them the second harmonic of another. This realizes the frequency minimum of Memo 49 at the same time. A first radial derivative at colliding frequencies gives a second exact normalized rule.
+
+## The four-ray identity
+
+For four independent directions choose the coordinate axes by a linear change. Write the whole closed field as
+\[
+ V(y)=\sum_{i=0}^3 e_i\wedge a_i(y_i).
+\]
+All transverse components of each \(a_i\) may vary freely with its one coordinate. The proper binary and sewn source see derivative orders one through five, giving 60 independent scalar variables. At an internal bivector with derivative order \(d\), all incoming derivative indices must coincide with its ray \(i\). Given the two outgoing indices \(j,k\), the factor is zero unless \(i,j,k\) are distinct. Otherwise its single surviving scalar is the remaining component of \(a_i^{(d)}\), with the orientation sign of the four indices.
+
+A proper paired root with nonzero value has exactly two distinct ray indices among its incoming slots. It pairs the two differentiated ray vectors with the multiplicities specified by those slots. The two independent sewn roots have the same two-ray property. I expanded the weighted original graphs with root rays fixed to the pair \(\{0,1\}\), then restored all six possible pairs by signed coordinate permutations. The relative determinant character is the seventh power, so an odd coordinate permutation contributes a minus sign. The 517 nonzero raw coefficients in the rational comparison file have source80 factor **1008**. All **12,327 reached monomials** vanish after the full sum. Linear covariance and specialization include dependent directions, fewer rays, arbitrary repeated harmonics, and distinct polarizations at identical momenta. A nonzero independent integer control gives 847 in both implementations. [Jet and comparison solve](four_rays.py), [symbolic expansion](four_ray_identity.py), [rational relation](four-ray-comparison.json), [zero-polynomial receipt](four-ray-symbolic.json).
+
+## A radial first response
+
+At the first four axis frequencies and a fifth vector \(h\), take arbitrary base polarizations. Add one separately tagged wave
+\[
+      \lambda\,r(h\wedge b)\exp(rh\cdot y).
+\]
+Extract the term linear in \(\lambda\), and its first derivative at \(r=1\). If the base polarization at \(h\) is \(a\), the marked \(b\) can differ from \(a\). The induced order-\(d\) two-form jet is \((d+1)h^I(h\wedge b)\). All five directions are fixed. When \(b=a\), this derivative is tangent to the five-frequency stratum and its Memo 49 defect vanishes. For independent \(b\), 307 of 320 sampled first responses violate that relation modulo 1009. This distinguishes a change of magnitude on one polarized occurrence from moving the entire base wave together.
+
+A rational combination of **271 radial first derivatives** normalizes the source and satisfies all 376 comparison equations. Its common denominator has 2,784 digits. Four approximately 19-bit primes reconstruct the signed integer table with a checked bound; the separate prime 1009 and the independent cubic-quintic source agree. This proof is a local jet calculation. A loop functional with propagator singularities at coinciding momenta would require an additional regular-limit argument to interpret its derivative. The finite harmonic reading below avoids that issue for classical calibration. [Derivative replay](coalescent_frequency.py), [rational derivative rule](coalescent-radial-exact.json), SHA-256 0366b7eeaa8c00a19097f9099902166c4ac938a1b5d745a79d82869704277243.
+
+## A single regular fixed frequency tuple
+
+Set \(h=(1,2,3,4)\). Use frequencies \((e_0,e_1,e_2,e_3,h,2h)\) with occupancies \((2,2,1,1,1,1)\). At each product all six polarization representatives \(a_s\) can lie in one two-plane. Four explicitly fixed rational two-planes suffice for the entire rule. On each plane with basis \(u,v\) choose \(a_s=u+t_s v\), with \(0\le t_s\le m_s\), for the exact tensor-product interpolation of multidegree \(m_s\). The complete 144-node tables on the four planes have individual projected ranks 109. Their successive union ranks are 109, 171, 214, and 231 modulo 1009. A rational solve gives **231 ordinary products**, with a 2,041-digit common denominator and all 376 identities verified. The [four-plane rule](fixed-harmonic-planes-exact.json) has SHA-256 9dfc6cd60d9232aa4b6169f95f712912604ba8ba8d813657d946e670e9350ec4. [Fixed angular tables](fixed_harmonic_planes.py), [independent binary and sewn feature construction](fixed_harmonic_species.py).
+
+The initial total is \((5,8,10,13)\). A single rational determinant-one change sends it to \((4,2,2,3)\); apply it to all six momenta and all polarization representatives. There are 142 nonempty proper occupation subtotals and all 142 are distinct. Both standard recoil covectors are nonzero on each centered subtotal, with least absolute pairing \(37/5\). The two pencil charts have 120 distinct finite mass roots altogether. For the fully polarized eight-slot convention the stored Fourier-coefficient weight is divided by four, the product of the two repeated-mode factorials. [Center and regularity replay](harmonic_center.py), [exact common center](harmonic-center.json). This is a strict upper calibration with regular charged partial sums. The full pure-neutral top-Killing cancellation of the Clebsch construction is absent on generic products in this rule. Its full quantum lower matching and price are open.
+
+## The two lower bounds are independent
+
+There is also a normalized rule supported on the *union* of the two excluded families: 106 five-frequency products at occupancy \(3,2,1,1,1\), 110 at \(2,2,2,1,1\), and ten four-ray jets. The latter can be realized by finite nonzero harmonics using ordinary univariate Vandermonde interpolation of the five derivatives on each ray. The full rational comparison has denominator length 2,030. Thus a detector must somewhere exceed four rays and somewhere exceed five distinct frequencies, but those two exceedances may occur in different products. The single harmonic tuple above attains both upper bounds simultaneously. [Mixed-family replay](four_ray_five_frequency_union.py), [exact mixed-family weights](four-ray-five-frequency-exact.json).

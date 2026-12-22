@@ -1,0 +1,20 @@
+{
+ "prime": 1048573,
+ "checks": {
+  "c1_k0": true,
+  "c1_k1": true,
+  "c1_k2": true,
+  "c1_k3": true,
+  "c1_k4": true,
+  "c1_k5": true,
+  "c1_k6": true,
+  "c4_k0": true,
+  "c4_k1": true,
+  "c4_k2": true,
+  "c4_k3": true,
+  "c4_k4": true,
+  "c4_k5": true,
+  "c4_k6": true
+ },
+ "all": true
+}

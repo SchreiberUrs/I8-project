@@ -1,0 +1,63 @@
+{
+  "applicability": "closed physical amplitudes of the marked input and binary factors; arbitrary primary Ward currents require their own consistency and calibration",
+  "chosen_rows": [
+    [
+      3,
+      7,
+      11,
+      15,
+      19,
+      23,
+      27,
+      31
+    ],
+    [
+      1,
+      5,
+      9,
+      13,
+      17,
+      21,
+      25,
+      29
+    ],
+    [
+      4,
+      6,
+      12,
+      14,
+      20,
+      22,
+      28,
+      30
+    ],
+    [
+      0,
+      2,
+      8,
+      10,
+      16,
+      18,
+      24,
+      26
+    ]
+  ],
+  "creation_map_row_ranks": [
+    8,
+    8,
+    8,
+    8
+  ],
+  "last_two_limiting_normal_components": [
+    [
+      1,
+      1
+    ],
+    [
+      -1,
+      -1
+    ]
+  ],
+  "span_of_first_four_physical_slots": 4294967296,
+  "stacked_integer_minor": 4294967296
+}

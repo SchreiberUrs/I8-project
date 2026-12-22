@@ -1,0 +1,18 @@
+{
+ "key": "M220",
+ "dims": [
+  21,
+  82,
+  200
+ ],
+ "ranks": [
+  16,
+  66
+ ],
+ "H1": 0,
+ "inputs": {
+  "B7_first_K6.py": "2b517196093fc55d985d5b28a6f67da0951befb309b811769e7384719aa53bef",
+  "B7_k3_first.py": "fd5a53a126671f856298d86fd3040da813e8fc76c5dedf1d6a2a56bda363e1b2",
+  "B5_soft_tate_rational.py": "ff91dea283b713a4d7d2d4efddbbd0bd3d6448a0cdf5f90220d00664032eb499"
+ }
+}

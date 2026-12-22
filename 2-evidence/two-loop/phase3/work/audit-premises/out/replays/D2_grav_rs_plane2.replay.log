@@ -1,0 +1,5 @@
+1b-gauge-plane2 N = 9 k = [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] | done
+1b-gauge-plane2 N = 9 k = [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] | done
+1b-control-nongauge-plane2 N = 9 k = [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] | done
+1c-mutation-wsign-gauge-plane1 N = 10 k = [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] | done
+result sha256: e0e0b2df3f815abb822351fc21128c745d70e75b13b75cf653bff0279612753b

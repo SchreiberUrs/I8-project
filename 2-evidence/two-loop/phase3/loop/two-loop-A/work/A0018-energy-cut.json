@@ -1,0 +1,33 @@
+{
+  "rank_on_each_pole": 128,
+  "projector_idempotences": 10,
+  "clocks": [
+    {
+      "clock": 7,
+      "signed_twice_energies": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "raw_energy_pole_trace": "509607936/3125",
+      "invariant_cut_trace": "16307453952"
+    },
+    {
+      "clock": 5,
+      "signed_twice_energies": [
+        6,
+        6,
+        -6,
+        -6,
+        -6
+      ],
+      "raw_energy_pole_trace": "-2097152",
+      "invariant_cut_trace": "16307453952"
+    }
+  ],
+  "common_factors": "Pauli vertices, closed Majorana and common measure factors as A3",
+  "cpu_seconds": 0.797,
+  "scope": "One actual maximal one-loop cut in the matched data, not an equal-time anomaly or a complete one-loop match."
+}

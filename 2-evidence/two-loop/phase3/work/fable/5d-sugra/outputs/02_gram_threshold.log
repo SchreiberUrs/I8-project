@@ -1,0 +1,38 @@
+(i) Schur complement  G_{m+2}(k,l,v) = G_m(v) G_2(k_perp,l_perp)  (random rational vectors, exact):
+    m=2 external vectors in N=4 dimensions: PASS
+    m=2 external vectors in N=6 dimensions: PASS
+    m=4 external vectors in N=6 dimensions: PASS
+    m=4 external vectors in N=8 dimensions: PASS
+    m=4 external vectors in N=9 dimensions: PASS
+
+(ii) isotropic average  <G_2(Pk,Pl)> / <G_2(k,l)> = n(n-1)/(N(N-1))  for a rank-n projector P in N dimensions
+     (exact Gaussian moments <k_i k_j> = A d_ij, <l_i l_j> = B d_ij, <k_i l_j> = C d_ij; Wick's theorem):
+    N=4, n=2: ratio = 1/6   expected 1/6   PASS
+    N=6, n=2: ratio = 1/15   expected 1/15   PASS
+    N=7, n=3: ratio = 1/7   expected 1/7   PASS
+    N=8, n=4: ratio = 3/14   expected 3/14   PASS
+    N=9, n=5: ratio = 5/18   expected 5/18   PASS
+
+(iii) continuation n = d - (D-1), d = D - 2 eps:
+    D= 3: (d-D)(d-D+1)/(d(d-1)) = -epsilon/3 + O(eps^2)
+    D= 5: (d-D)(d-D+1)/(d(d-1)) = -epsilon/10 + O(eps^2)
+    D=11: (d-D)(d-D+1)/(d(d-1)) = -epsilon/55 + O(eps^2)
+
+(iv) finite local remainder  -2/(D(D-1)) * rho_D[G_2/(x^a y^b z^c)] * G_{D-1}(v)   (measure d^dk/pi^(d/2)):
+    D= 3 (2, 2, 1): rho[G_2/...] = pi/2          finite term = (-pi/6) * G_2(v)
+    D= 3 (3, 1, 1): rho[G_2/...] = -pi/4         finite term = (pi/12) * G_2(v)
+    D= 5 (3, 2, 2): rho[G_2/...] = pi/6          finite term = (-pi/60) * G_4(v)
+    D= 5 (3, 3, 1): rho[G_2/...] = pi/4          finite term = (-pi/40) * G_4(v)
+    D= 5 (4, 2, 1): rho[G_2/...] = -pi/6         finite term = (pi/60) * G_4(v)
+    D= 5 (5, 1, 1): rho[G_2/...] = pi/24         finite term = (-pi/240) * G_4(v)
+    D=11 (5, 4, 4): rho[G_2/...] = pi/36288      finite term = (-pi/1995840) * G_10(v)
+    D=11 (6, 4, 3): rho[G_2/...] = pi/12096      finite term = (-pi/665280) * G_10(v)
+    D=11 (5, 5, 3): rho[G_2/...] = 5*pi/145152   finite term = (-pi/1596672) * G_10(v)
+
+Reading: the evanescent Gram factor always meets a nonzero theta-graph residue, so the remainder is nonzero whenever
+D-1 independent external vectors can appear twice (or D-1 on each side of a generalized Gram determinant):
+   D = 3 : 2 external vectors  -> absent from the two-loop local sectors of the toy models (dimension <= 3);
+   D = 5 : 4 external vectors  -> available from three points on (two momenta and polarization vectors);
+   D = 11: 10 external vectors -> available from four points on (three momenta and up to eight polarization vectors).
+
+ALL CHECKS PASSED

@@ -1,0 +1,1 @@
+e85dc79221949fce8393a9ac292f8a075376e78e39cec8cb1a19ace8ad1e1edc  VERIFY-char0.md

@@ -1,0 +1,89 @@
+{
+ "audit": "unit audit of the S3 constant c: location of the factor 2^12",
+ "author": "independent auditor (Opus)",
+ "written_utc": "2026-11-25T14:08:28Z",
+ "prime": 67108859,
+ "c_measured_residue": 40501245,
+ "c_measured_fraction": {
+  "value": "9/512",
+  "label": "heuristic (one prime, reported from RESPONSE-055); 9/512 == 72/4096 mod p checked"
+ },
+ "b3_measured_residue": 26607614,
+ "c_target_as_in_files": {
+  "value": "72",
+  "units": "stripped couplings W=1/2, G=-1/8 (G_theta=+1/8), U=1/8, K5=-beta*kappa/4, hbar_str=2kappa^2 hbar, trace (2 pi i)^-10/243",
+  "classical_multiplier": "+1/(2^28*27) (sign convention of pi0 local units; A: -1/(2^28*27))",
+  "loop_multiplier": "-1/(2^31*243) (A: +1/(2^31*243))",
+  "label": "checked (arithmetic reproduced)"
+ },
+ "factor": {
+  "value": 4096,
+  "as": "v^-2",
+  "v": "-1/64",
+  "v_meaning": "ordered six-charge restoration of the spectator volume (Gate A2 (12); pi0 stage 6: speeds C0=+d_t/2, Ci=-d_bi/2)",
+  "why_12": "6 spectator directions x 2 loops (per-loop rescaling eta = 1/v = -64)"
+ },
+ "location": {
+  "side": "target (unit conversion), not the package",
+  "defect": "all four couplings were divided once by v (stripped units = overall action rescaling by 1/v), but the loop parameter hbar_str and the unit-speed Dolbeault trace (2 pi i)^-10/243 were kept; c scales as (overall action normalization)^2 at fixed hbar",
+  "label": "derived (reading) + proved (scaling) + checked (arithmetic); conditional on lambda = 1",
+  "files": [
+   "twisted/pi0/outbox/CONVENTIONS-units.md (H=16, hbar_R=hbar_str/H)",
+   "twisted/pi0/outbox/RESPONSE-013.md",
+   "twisted/pi0/outbox/RESPONSE-015.md",
+   "strategy/agent-A/outbox/RESPONSE-025.md",
+   "strategy/agent-B/stages/BTW-CHECK-B.md"
+  ]
+ },
+ "couplings_per_unit_spectator_volume": {
+  "W": "-1/128",
+  "G": "+1/512",
+  "G_theta": "-1/512",
+  "U": "-1/512",
+  "K5": "+beta*kappa/256",
+  "label": "checked (= v * stripped; W=-1/128 printed by pi0 free_top_bridge.py)"
+ },
+ "c_target_corrected": {
+  "value": "+9/512",
+  "residue": 40501245,
+  "b3_package": "-9/512",
+  "b3_residue": 26607614,
+  "classical_multiplier": "-1/(2^34*27)",
+  "loop_multiplier": "+1/(2^25*243)",
+  "label": "checked arithmetic; conditional on lambda=1 and on all conditions of Addendum 04 (CPY alpha external, not evidence; pi0-pi3; link term; hypothesis 7; physical measure and orientation identification); found after S3 was read, so not a pre-registered pass"
+ },
+ "premise_lambda": "the frame in which the trace (2 pi i)^-10/243 is normalized (Q = dbar + d_R, int K^dz = 1) is the stage-6 unit-speed spectator frame (D(k)=sum k_j E_j); in general c_target = 72 (v/lambda)^2",
+ "deciding_computation": "in the frame where the free differential of pi0 formula (1) is exactly dbar + d_R (the frame of K_eps = exp(-r^2/2eps) dzbar/(4 pi i eps)), compute the translation speeds of the six stripping charges of Gate A2 (12), equivalently the physical kinetic pairing on unit reduced inputs per unit volume of that frame: speeds +-1/2 (pairing -1/128) -> target 9/512; speeds +-1 (pairing +1/2) -> target stays 72 and the factor lies in the kinetic/Einstein read ratio (G*w) or compound inputs",
+ "package_side": {
+  "result": "no unexplained factor of 2, 3 or pi",
+  "items": [
+   "weight sigma*(-1)^nB*D*I, no symmetry factor (trivial stabilizer with ten distinct labels)",
+   "vertex kernels = polarized cubics (2! and 3! absorbed), on which G and U are defined",
+   "1/4 = mass of alpha_Gamma (pi cancels); scalar periods of all five shapes reproduced",
+   "D = 243 D_Z (checked on random momenta)",
+   "blind tests: package = pi0 formula (1) with constant 1 (reported)",
+   "readout functional (second-first)/8 and q-sum identical for A and P"
+  ],
+  "per_vertex_factor_2_lead": "not supported"
+ },
+ "sensitivity_c_when_input_doubled": {
+  "s_mu": "1",
+  "s_gamma": "1",
+  "v": "1/4",
+  "kinetic_read": "4096",
+  "Einstein_read": "1/4096",
+  "geometric_cubic_read": "4096",
+  "CS_read": "1/2",
+  "quintic_read": "8",
+  "hbar^2": "1/2",
+  "trace": "1/2"
+ },
+ "not_checked": [
+  "physical reads kappa_W=-1/4, E=-1/2, J=+1, K_read=-8 beta kappa (Gate A2, pi0 stages 6-9)",
+  "holomorphic-direction measure (dz^dzbar vs Lebesgue) in the physical stripping; would give -2^(+-10) if mismatched",
+  "S3 residue itself (reported)",
+  "hbar_str = 2 kappa^2 hbar and the CPY chain beyond arithmetic"
+ ],
+ "independence": "did not open A RESPONSE-054, A pi3 files from 25 Nov 13:27Z, controller comparisons, nor pi0 RESPONSE-048..050 (after S3 read)",
+ "replay": "python3 -I audit_units.py (exact rationals, <1 s); output audit_units_out.json"
+}

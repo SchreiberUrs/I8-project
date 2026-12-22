@@ -1,0 +1,9 @@
+$ cd work/strategy/agent-A && <python3.12> -B -X utf8 check_followup_003_a5.py
+# exit 0, 2.8 s
+--- stdout ---
+checked=121 agreed=121 mismatched=0 nonzero_sign_flip=121 nonzero_induced_SUSY=11
+by momentum axis {1: 110, 0: 11}; minimum E=-30169/36, maximum E=2717/3
+CPU seconds 2.774
+
+--- stderr ---
+

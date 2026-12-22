@@ -1,0 +1,6 @@
+PASS dH = E (off shell)
+PASS dZ = gFF/2  (ST 4.13)
+PASS dK = gFF/2 mod E  (ST 4.14)
+PASS Z-K = g H  (ST 4.15)
+PASS A H = d(a H) + a E + R H (off shell; note eq. 3)
+PASS sign of aE is +, as stated (deg a = 3)

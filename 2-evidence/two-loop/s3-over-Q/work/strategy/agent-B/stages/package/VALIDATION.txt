@@ -1,0 +1,3 @@
+package driver against the symbolic program of S1 (prime 67108859):
+  S3 configurations:   160 compared, 160 equal
+  Ward configurations: 60 compared, 60 equal   (106 s)

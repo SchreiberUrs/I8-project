@@ -1,0 +1,52 @@
+{
+  "A22_grouped_orbits": 38,
+  "by_boson_mask": [
+    [
+      97,
+      32
+    ],
+    [
+      119,
+      4
+    ],
+    [
+      127,
+      2
+    ]
+  ],
+  "decoded_shard_sha256": [
+    [
+      97,
+      "a1f304c1e9397afb5f03bb620129ec2a80c11e06d0ef7248845a0108c8a70c2c"
+    ],
+    [
+      119,
+      "b482fe061a82d89b98ad08e4085da134f2cecb7fb41df8ff0db916cbf0899556"
+    ],
+    [
+      127,
+      "e0add3f50d7d3f79fb0b557b6caa78f15fcc1183154974c1df0ecbfa66300239"
+    ]
+  ],
+  "full_action_and_theta_over_pi": "-96460957313829898274835868945811517261266667215320109996348058397607023899909493677799375/3566929844887462437409840343225323331155345928377344",
+  "independent_old_full_mark_orbits": [
+    "203688618443890238733015021967101461594681806939852142333984375/9050362377069820482663859872",
+    "55158834923539652957176625393178696805086129597810821533203125/3016787459023273494221286624"
+  ],
+  "masks": [
+    97,
+    119,
+    127
+  ],
+  "nonzero_integrated_orbits": 38,
+  "raw_constituent_nonzeros": {
+    "nonzero_CS": 32,
+    "nonzero_Maxwell": 38
+  },
+  "scope": "For each specified nonempty mask the full bosonic CC Hessian (Maxwell plus Chern-Simons) is at an exterior end of the same long line as both physical Pauli switches. Other bosonic marks distribute freely between the two fully dressed spinor switches. All short physical and commuting FP species, all path roles, orientations, and the common scalar periods are included.",
+  "six_labelled_Maxwell_and_CS_over_pi": [
+    "55843654768041852208220016339414579139503606964989776882266225047380226991352757707145625/10837026438460172335880591320563048315142110025452",
+    "16437654004619741855004985089888679066760034174239632377625657569948579053220625/418908259915731908344018578082951318364496"
+  ],
+  "six_labelled_total_over_pi": "96460957313829898274835868945811517261266667215320109996348058397607023899909493677799375/18577759608788866861509585120965225683100760043632"
+}

@@ -1,0 +1,69 @@
+\section{Audits and independent checks}\label{app:audits}
+
+\subsection{The strategy audit}
+A fresh auditor agent, distinct from the agents that produced the work, audited the theorist memo against a written brief (\ev{work/audit-two-loop-strategy/BRIEF-audit-two-loop-strategy.md}). It reviewed the memo at its 05:38 UTC version of 19 November and later loop evidence through A12 notes 7--10 and B9 notes 1--7. Its verdicts are:
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{50mm}>{\raggedright\arraybackslash}p{30mm}>{\raggedright\arraybackslash}p{68mm}@{}}\toprule
+Item & Verdict & Used here\\\midrule\endhead
+\bottomrule\endfoot
+P1 finite ten-plane criterion & (a) verified & Theorem~\ref{thm:criterion}\\
+P2 guaranteed nine-plane detector & (a) verified & Theorem~\ref{thm:detector}; full adjoint and its cost still to be assembled\\
+P3 ten-plane separation & (a) verified & Theorem~\ref{thm:tenplane}\\
+P4 strict Schwinger identity & (a) in the stated prescription & Theorem~\ref{thm:schwinger}; physical ghost-one tensor needs further calculation\\
+P5 two-torus nine-plane zero & (a) as an implication & Theorem~\ref{thm:torus}, conditional\\
+P6 circle/IIA prediction & (c) gap for the actual class & Prediction~\ref{pred:circle}, conditional\\
+P7 overview correction and seven-field data & (b) verified with corrections & Remark~\ref{rem:wardPreserving}; Theorem~\ref{thm:fill}\\
+\end{longtable}}
+
+The audit found no error requiring a change to a released claim. Its ``Judgment for a paper'' is the guide used throughout this draft. It recommends publishing as proved, in the stated mathematical or regulated category: the sixteen-slot relative criterion; the eleven-slot relative nine-plane detector and its existence and transpose proofs; the positive-even homogeneous binary separation; the strict-source identity and scalar reduction in its named prescription; and the exact seven-field ranks and fills on their named reads. The five quartic numbers are checked perturbative or classical coefficients. The torus statement may be stated as a theorem with the compactification and subtraction hypotheses in its statement. It lists as conditional physical predictions: the pure absolute nine-plane zero; the nonzero protected ten-plane component; the full absolute ten-plane equality; and the one-circle classical nine-plane zero. It asks to withhold: a numerical value for the full pure-CJS two-loop anomaly; full eleven-dimensional cancellation or its exclusion; absolute classical nine-plane nonvanishing from the released row; global seven-wave membership from ten reads; \(\chi_9=0\); and an end-to-end measured cost for the full-source adjoint.
+
+Content hashes recorded by the audit: memo \texttt{e2256824\ldots f48a4f9}, supporting proofs \texttt{2c391439\ldots f3ca7e7b}, input manifest \texttt{07c75a78\ldots dfad7a}, recorded checks \texttt{51055660\ldots d52b2d}. The audit report itself has SHA-256 beginning \texttt{db26777c} according to the steering log.
+
+
+\subsection{Audit G3b: detector, eight-plane component, price, four-particle test}
+A fresh auditor agent checked Theorem~\ref{thm:detector}'s explicit rows, the B9.3 component, the price and the four-particle test (\ev{work/audit-paper3-g3b/AUDIT-paper3-g3b.md}). Verdicts: explicit rows (b), verified with corrections; B9.3 (b), the factorization holds on reflection-invariant cochains; price (b), structural claims verified, every forecast an estimate under a stated algorithm; four-particle test (a), a consistency check only; wording (b). The audit recomputed the upper momentum point, the Gram-support table, the angular multipliers, the Clifford ranks and all quoted price arithmetic, and found no error affecting a released claim.
+
+\subsection{The circle/IIA chain: normalizations and step status}\label{app:circlesteps}
+This subsection collects the material behind \S\ref{sec:circle}. With the common Einstein residue divided out, the four-graviton coefficients of the five matched pairs are:
+
+{\small
+\begin{center}
+\begin{tabular}{@{}lll@{}}\toprule
+Pair & String amplitude & Common eleven-dimensional units\\\midrule
+\(U_6,\ V_{6,0}\) & \(2\zeta(3)\eta^3\) & \(\zeta(3)\lP^9/(32R^3)\)\\
+\(bS_{1,H},\ V_{6,1}\) & \(4\zeta(2)\eta^3q\) & \(\pi^2\lP^6/96\)\\
+\(U_{10},\ V_{10,2}\) & \(\tfrac43\zeta(4)\eta^5q^2\sigma_2\) & \(\pi^4\lP^9R\,\sigma_2/69120\)\\
+\(U_{12},\ V_{12,3}\) & \(\tfrac49\zeta(6)\eta^6q^3stu\) & \(\pi^6\lP^9R^3stu/8709120\)\\
+\(b^2S_{2,H},\ V_{12,2}\) & \(\tfrac{24}5\zeta(2)^2\eta^6q^2stu\) & \(\pi^4\lP^{12}stu/30720\)\\\bottomrule
+\end{tabular}
+\end{center}}
+\noindent Here \(\eta=\alpha'/4\), \(q=g_s^2\) counts genus, and \(\sigma_2=s^2+t^2+u^2\). The compact entries follow from the three box simplexes, whose constant, quadratic and cubic moments sum to \(1/2,\ \sigma_2/720,\ stu/2016\) \cite{RussoTseytlin1997}; the string entries are perturbative amplitude results \cite{DHokerGutperlePhong2005,DGPR2015,GomezMafra2013}. The ratio \(c_{12,2}/c_{6,1}^2=3/10\) agrees with the released classical calibration \cite{I8OrderTwo}. The strategy audit rechecked these numbers and the invariant ratios \(\eta c_{10,2}/c_{6,1}^2=1/30\) and \(\eta^3c_{12,3}/c_{6,1}^3=1/630\). It notes two possible sources of circular normalization: a zero-winding ultraviolet term fixed by imposing nine-dimensional T-duality \cite{GreenGutperleVanhove1997}, and a cutoff counterterm fixed by requiring IIA/IIB equality \cite{GreenKwonVanhove1999}. A duality-selected finite term cannot supply a second measurement of \(b\).
+
+\medskip
+The strategy audit's status of each step of the chain (P6) is:
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{55mm}>{\raggedright\arraybackslash}p{95mm}@{}}\toprule
+Step & Status (strategy audit, P6)\\\midrule\endhead
+\bottomrule\endfoot
+Circle spectrum and power counting & theorem in the compact model\\
+Equality of compact and uncompactified local breakings & standard locality/QAP input, with a scheme-specific comparison still required\\
+Two scale definitions, five quartic coefficients, physical \(b\) & algebra and independently testable perturbative amplitudes, plus one external branch input\\
+String master equation & standard perturbative string input\\
+Forward transfer of sources and measure & free algebra verified; common interacting regulator and subtraction are additional physical inputs\\
+Ward rigidity of lower interactions & theorem for regular local Bose-symmetric interactions in the specified maximal-multiplet category\\
+Rational-period separation & Ap\'ery's theorem; its application to quantum tensors is an additional premise\\
+Seven-wave scalar transport & algebra verified; application to the two physical Wilson differences is an additional matching premise\\
+Determination above six waves & conditional mathematical uniqueness\\
+\end{longtable}}
+
+\subsection{Other checks}
+\begin{itemize}
+\item \emph{Worker-to-worker audit (A8).} Track A audited track B's argument that the nonsoft seven-field pilot is blind (NOTE-B-0005-13): verdict (b), verified with two qualifications (Proposition~\ref{prop:blind}). This is not an external audit.
+\item \emph{Cross-track confirmations.} Track B independently recomputed the Gate~A2 normalization (B2) and the \(3111\), \(3321\) seven-field entries and fill (B6). Track A and track B independently found the \((3,3,3,0)\) read movable (A10, B notes). Track B's explicit relative functional (B8) coincides with the projector row of Theorem~\ref{thm:detector} in observation coordinates (audit G3b).
+\item \emph{Controller replays.} The loop controller replayed the four-point conversion, the rank-two full-superspace projection, the 540 Gram checks and the ten-point cut census of B1, and the arithmetic of B2.
+\item \emph{Six-particle check and follow-up.} A fresh agent, not otherwise involved, carried out the falsification test of \S\ref{sec:sixparticle} and the independent normalization; the offline replay was reproduced on the project computer. These are single-agent results.
+\item \emph{Order-two explicit coefficients.} Released separately and audited; not used here except through the released order-two paper.
+\end{itemize}
+No result in this paper has been reviewed by human experts.

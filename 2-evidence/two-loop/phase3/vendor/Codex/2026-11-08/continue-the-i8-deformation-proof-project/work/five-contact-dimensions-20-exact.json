@@ -1,0 +1,92 @@
+[
+ {
+  "nu": [
+   0,
+   0
+  ],
+  "ordinary_koszul": [
+   311,
+   660,
+   521,
+   190,
+   34,
+   3
+  ],
+  "ordinary_euler": 13
+ },
+ {
+  "nu": [
+   4,
+   0
+  ],
+  "ordinary_koszul": [
+   148,
+   200,
+   82,
+   12,
+   1,
+   0
+  ],
+  "ordinary_euler": 19
+ },
+ {
+  "nu": [
+   1,
+   1
+  ],
+  "ordinary_koszul": [
+   351,
+   909,
+   885,
+   386,
+   69,
+   3
+  ],
+  "ordinary_euler": 7
+ },
+ {
+  "nu": [
+   2,
+   2
+  ],
+  "ordinary_koszul": [
+   453,
+   855,
+   596,
+   200,
+   38,
+   4
+  ],
+  "ordinary_euler": 28
+ },
+ {
+  "nu": [
+   3,
+   3
+  ],
+  "ordinary_koszul": [
+   157,
+   328,
+   245,
+   73,
+   7,
+   0
+  ],
+  "ordinary_euler": 8
+ },
+ {
+  "nu": [
+   4,
+   4
+  ],
+  "ordinary_koszul": [
+   86,
+   91,
+   27,
+   3,
+   0,
+   0
+  ],
+  "ordinary_euler": 19
+ }
+]

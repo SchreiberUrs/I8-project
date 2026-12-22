@@ -1,0 +1,13 @@
+{
+  "prime": 1009,
+  "shape": [
+    214,
+    2400
+  ],
+  "rank": 214,
+  "nonzero_rows": 214,
+  "nonzero_detector_columns": 2244,
+  "named_witness": 900,
+  "seconds": 53.47,
+  "matrix_sha256": "4d2a0774adff73e630cefda70019cfaa19621d7adb7bcd9040a1f03dfbdb4a33"
+}

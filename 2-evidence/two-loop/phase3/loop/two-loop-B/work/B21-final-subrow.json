@@ -1,0 +1,471 @@
+{
+  "B19_reference": {
+    "fully_direct_reported_rounded": 6094980000000000.0,
+    "original_upper_direct": 520844129354831.4,
+    "scope": "B19 used the earlier support/weight and stationary insertion schedules and did not publish an independently timed complete final A22 hard-H row. Its 6.09498 and 6.08724 quadrillion totals are taken at the precision of REPORT-B-0019.",
+    "supplied_angular_reported_rounded": 6087240000000000.0
+  },
+  "all_word_counts_by_grade": [
+    [
+      784,
+      58973,
+      1368069,
+      13697010,
+      71827892,
+      215976164,
+      385098088,
+      401898000,
+      226558080,
+      53232480
+    ],
+    [
+      656,
+      55417,
+      1125606,
+      9415174,
+      39754564,
+      93770558,
+      129791744,
+      105683364,
+      47247072,
+      8995680
+    ],
+    [
+      0,
+      1,
+      311,
+      12957,
+      151232,
+      753970,
+      1893420,
+      2517900,
+      1693440,
+      453600
+    ]
+  ],
+  "coefficient_density_by_block": {
+    "diffeomorphism_FP": {
+      "basis": "coefficient of k squared and all linear coefficients",
+      "fraction": [
+        "790/15367",
+        "520/15367"
+      ],
+      "masks": 127,
+      "nonzero": [
+        790,
+        5720
+      ],
+      "possible": [
+        15367,
+        169037
+      ]
+    },
+    "directed_C_spin_ghost_cubic": {
+      "basis": "pure and paired C-ghost-ghost flux coefficients",
+      "fraction": [
+        "24983/2703360",
+        "40739/1351680"
+      ],
+      "masks": 128,
+      "nonzero": [
+        399728,
+        1303648
+      ],
+      "possible": [
+        43253760,
+        43253760
+      ]
+    },
+    "four_form_Maxwell_density": {
+      "basis": "all subsets and the full seven-boson subset",
+      "fraction": [
+        "85469/13939200",
+        "97/9075"
+      ],
+      "masks": 128,
+      "nonzero": [
+        85469,
+        1164
+      ],
+      "possible": [
+        13939200,
+        108900
+      ]
+    },
+    "local_SUSY_generator_and_spinor_FP": {
+      "basis": "positive-mask zeroth-order SUSY generator and flat gamma-trace ghost",
+      "fraction": [
+        "16861/715264",
+        "1825/65024"
+      ],
+      "masks": 127,
+      "nonzero": [
+        33722,
+        3650
+      ],
+      "possible": [
+        1430528,
+        130048
+      ]
+    },
+    "paired_CH_and_CC": {
+      "basis": "same polynomial directions on a background with both odd external particles",
+      "fraction": [
+        "85441/1393920",
+        "32605/766656",
+        "5463/212960",
+        "686837/38332800"
+      ],
+      "masks": 128,
+      "nonzero": [
+        85441,
+        652100,
+        983340,
+        4121022
+      ],
+      "possible": [
+        1393920,
+        15333120,
+        38332800,
+        229996800
+      ]
+    },
+    "paired_HH_five_metric_masks": {
+      "basis": "constant, linear and symmetric quadratic coefficients on precisely the centrally admissible masks",
+      "fraction": [
+        "881/6336",
+        "9283/85184",
+        "12959/191664"
+      ],
+      "masks": 32,
+      "nonzero": [
+        19382,
+        167094,
+        622032
+      ],
+      "possible": [
+        139392,
+        1533312,
+        9199872
+      ]
+    },
+    "physical_HCC_cubic": {
+      "basis": "paired and pure open Maxwell metric derivatives on all allowed two-end assignments, each with 66 metric and two 330-dimensional four-form slots",
+      "fraction": [
+        "28829/1277760",
+        "304121/41817600"
+      ],
+      "masks": 64,
+      "nonzero": [
+        10378440,
+        3345331
+      ],
+      "possible": [
+        459993600,
+        459993600
+      ]
+    },
+    "physical_H_C_RS_cubic": {
+      "basis": "one endpoint tensor per physical gravitino, 66 by 330 by 352; the trace direction is independently evaluated",
+      "fraction": [
+        "13582603/490659840",
+        "9401023/245329920"
+      ],
+      "masks": 128,
+      "nonzero": [
+        27165206,
+        37604092
+      ],
+      "possible": [
+        981319680,
+        981319680
+      ]
+    },
+    "pure_CH_and_CC": {
+      "basis": "CH constant and linear, CC linear and symmetric quadratic; HC is the reverse variational transpose",
+      "fraction": [
+        "2119/138303",
+        "14750/1521333",
+        "30956/3457575",
+        "138587/25355550"
+      ],
+      "masks": 127,
+      "nonzero": [
+        21190,
+        147500,
+        340516,
+        1247283
+      ],
+      "possible": [
+        1383030,
+        15213330,
+        38033325,
+        228199950
+      ]
+    },
+    "pure_HH": {
+      "basis": "constant, eleven lower momentum directions, 66 symmetric quadratic directions",
+      "fraction": [
+        "4745/184404",
+        "123737/6085332",
+        "150739/12170664"
+      ],
+      "masks": 127,
+      "nonzero": [
+        14235,
+        123737,
+        452217
+      ],
+      "possible": [
+        553212,
+        6085332,
+        36511992
+      ]
+    },
+    "pure_RS_RS": {
+      "basis": "constant, eleven linear coefficients, and a single separately evaluated reference momentum",
+      "fraction": [
+        "39009/1966976",
+        "38913/5409184",
+        "211219/3933952"
+      ],
+      "masks": 127,
+      "nonzero": [
+        312072,
+        1245216,
+        844876
+      ],
+      "possible": [
+        15735808,
+        173093888,
+        15735808
+      ]
+    },
+    "routed_pure_boson_Hessian": {
+      "basis": "one fixed routed momentum; order HH, CH, HC, CC",
+      "fraction": [
+        "11911/61468",
+        "43334/691515",
+        "175/2794",
+        "442051/3457575"
+      ],
+      "masks": 127,
+      "nonzero": [
+        107199,
+        86668,
+        86625,
+        442051
+      ],
+      "possible": [
+        553212,
+        1383030,
+        1383030,
+        3457575
+      ]
+    },
+    "single_spinor_form_RS": {
+      "basis": "one array per external gravitino, four-form slot before the exterior derivative, RS slot in Cartesian coordinates",
+      "fraction": [
+        "53827/1486848",
+        "16853/337920"
+      ],
+      "masks": 128,
+      "nonzero": [
+        538270,
+        741532
+      ],
+      "possible": [
+        14868480,
+        14868480
+      ]
+    },
+    "single_spinor_metric_RS": {
+      "basis": "constant and eleven linear coefficients for each of the two independent external gravitini",
+      "fraction": [
+        "11631/247808",
+        "407951/10903552",
+        "180409/2973696",
+        "829429/16355328"
+      ],
+      "masks": 128,
+      "nonzero": [
+        139572,
+        1223853,
+        180409,
+        1658858
+      ],
+      "possible": [
+        2973696,
+        32710656,
+        2973696,
+        32710656
+      ]
+    }
+  },
+  "conditional_compiled_survivors_in_measured_families": [
+    172,
+    47,
+    9689
+  ],
+  "distinct_timing_stages": {
+    "checkpointed_central_sum": 429.23029110004427,
+    "checkpointed_odd_sum": 1525.2625647999812,
+    "continuous_HCC_increment": 206.06398320000153,
+    "continuous_core": 3534.0906287999824
+  },
+  "forecast": {
+    "A22_compiled": 5314509573.306418,
+    "A22_selected_separate": 4932144367.898962,
+    "additional_classification_worker_seconds": 42.08645100001013,
+    "conditional_cell_if_every_row_admits_this_maximum": 926542534189438.8,
+    "conditional_project_if_new_cell_maximum_and_every_other_allocation_held": 4108439132890470.0,
+    "generic_A22_cell_cost": 993506500747727.4,
+    "generic_A22_direct_project": 4175403099448759.0,
+    "generic_rank_six_cell_rows": 201435,
+    "selected_change_worker_seconds": 332434614.4328871,
+    "selected_reduction_fraction": 0.06740163905106868,
+    "selected_representative_worker_seconds": 4599709753.466075,
+    "updated_compiled_charging_validation": 4711180106.081065,
+    "updated_separate_charging_setup": 4599709753.466075,
+    "updated_separate_graph_tariff": 4599704232.810567
+  },
+  "matched_full_sews": [
+    192,
+    48,
+    13269
+  ],
+  "matched_signed_components_over_pi": {
+    "all_measured_grouped": "-38448986467601916032091250379479949159622499322280917681182991971248249444040133179985348844786371802197992139376910334743626498327486439779301370900020239173721481088312339069603090375/61186445854009680905140036514368991064053829352753284709732663501893636591025091932084359898758450705828076588334538379306592297974094740488192",
+    "directed_FP": "-56524345275910607597184898940917617541039621472997704145769957520278319178513869635014792737729540153367284168570785856483530688888046783460181323884856396484375/2781681709915767198610647703184264980935978035840300345434673568344990668436744611198113332844169585108966335161180103816426651648",
+    "physical_HCC": "10379239934008271364857222806564883227720341094922382785502982763826964809254826349721235670749676454746708750288273006896486420114020397864295582197295875537109375/13390886370989856049125676152538205838459243102766097011743661131335187636428049639953708369738211723664093752985215848604658532352",
+    "physical_H_C_RS": "1125432690274876708111334472643654036850899367538472431365685119050405408003630675484004360622487823197704281564607753213970299261065075761083066016220638352987270041129191327394375/6457938626520914579144856461627895985321698748425001395873659804776240349331034234019210939633957279196861515816797289260972017432021543419904"
+  },
+  "matched_signed_total_over_pi": "-19680421573786408002008521466331733421670832240494198728932296187865874061020802465434085496589051821421090168980009658409289547089990520667279081480253567978831720008080788473007592158875/31327460277252956623431698695356923424795560628609681771383123712969541934604847069227192268164326761383975213227283650204975256562736507129954304",
+  "matched_speedup": 29.42729082189294,
+  "measured_from_waves_worker_seconds": 5694.647467900009,
+  "nonzero_full_sews": [
+    164,
+    42,
+    9675
+  ],
+  "original_A22_compiled_inventories": [
+    1369715540,
+    435839835,
+    7476831
+  ],
+  "original_A22_tariff_matched_seconds": 167578.0471660498,
+  "original_weight_inventory_after_subtracting_sewn_families": [
+    1369715348,
+    435839787,
+    7463562
+  ],
+  "scope": "A concrete supplied nine-wave product. Exact zeros outside the explicitly sewn families are disjoint from all counted sews. The unknown component of the compiled price retains archived event rates. The separate schedule uses independently checked single-particle Hessian supports and exact multiplicities for every bare stationary placement. The late HCC measurements are optional for this separate schedule. The two cell-wide counterfactuals require a common representative bound across the whole allocation, which the single site does not establish.",
+  "site": 6,
+  "site_zero_certificate": {
+    "all_additional_exact_zeros_outside_full_sews": [
+      120703326,
+      91150559,
+      739072
+    ],
+    "difference_from_two_weight_inventories": [
+      0,
+      0,
+      0
+    ],
+    "explicit_physical_component_paths_totals": [
+      1249012553,
+      344689628,
+      6734179
+    ],
+    "open_slot_screened_zeros": [
+      120702987,
+      91150207,
+      742652
+    ],
+    "original_independent_coordinate_program_seconds": 6.527865100011695,
+    "remaining_single_null_words_outside_full_sews": [
+      359,
+      353,
+      0
+    ],
+    "unresolved_contractions_by_class": [
+      1249012022,
+      344689228,
+      6724490
+    ]
+  },
+  "unmeasured_original_zero_mark_signatures": [
+    [
+      0,
+      "HHH",
+      64,
+      0
+    ],
+    [
+      0,
+      "HHC",
+      80,
+      0
+    ],
+    [
+      0,
+      "HHS",
+      0,
+      128
+    ],
+    [
+      0,
+      "HSS",
+      128,
+      0
+    ],
+    [
+      0,
+      "CSS",
+      64,
+      0
+    ],
+    [
+      0,
+      "SSS",
+      0,
+      128
+    ],
+    [
+      1,
+      "Hvw",
+      0,
+      128
+    ],
+    [
+      1,
+      "Hwv",
+      0,
+      128
+    ],
+    [
+      1,
+      "Hww",
+      128,
+      0
+    ],
+    [
+      1,
+      "Svw",
+      64,
+      0
+    ],
+    [
+      1,
+      "Swv",
+      64,
+      0
+    ],
+    [
+      1,
+      "Sww",
+      0,
+      96
+    ]
+  ]
+}

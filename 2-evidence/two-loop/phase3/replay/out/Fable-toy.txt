@@ -1,0 +1,31 @@
+$ cd work/fable/toy-model/scripts && bash run_all.sh
+# exit 0, 66.5 s
+--- stdout ---
+== 01_masters
+
+ALL CHECKS PASSED
+== 02_modelA_sqed3
+   (d-3) U -> (-2 eps) * (-M**2*e**2) /(64 pi^2 eps) = M**2*e**2/(32*pi**2)
+   i.e.  V_2[CDR] = e^4 v^2/(32 pi^2) = e^4 |phi|^2/(16 pi^2),  independent of xi;   V_2[DRED] = 0.
+== 03_modelA_integrand_check
+n = 6 : all 7 diagram integrands agree exactly with brute-force matrices/index sums (max |diff| = 0)
+PASS
+== 04_modelA_projected
+
+   compare:  CDR  V_2 = (1/2) e^4 v^2/(16 pi^2);   DRED  V_2 = 0.
+== 05_modelB_csmatter
+    Removable by the finite local counterterm  - defect * |phi|^6-type term;  N1 and N2 differ from each other.
+  * CYC: m_chi = 0, one-loop data not matched: inadmissible (toy analogue of the unprojected prescription).
+== 06_modelB_integrand_check
+7 two-loop integrands and the modulino self-energy integrand vs brute force (Pauli matrices, explicit eps): all agree exactly
+PASS
+== 07_modelA_sector
+   c phi phib, c A A     = odd under charge conjugation: excluded
+
+== 08_free_module_check
+   n=3  w=0: 0 (1,1)   w=1/2: 0 (2,2)   w=1: 0 (0,0)   w=3/2: 0 (0,0)   w=2: 0 (0,0)
+   -> nonzero classes exist on shell (e.g. n=1, w=0: Delta_a = eps_ab psi_b): PASS
+all logs written to ../outputs/
+
+--- stderr ---
+

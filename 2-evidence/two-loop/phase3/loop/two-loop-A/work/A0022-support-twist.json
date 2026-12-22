@@ -1,0 +1,94 @@
+{
+  "source": "A0022-support",
+  "per_arity": {
+    "4": {
+      "arity": 4,
+      "old_total": 2,
+      "new_total": 2,
+      "zero_jet_full": 2,
+      "three_plane_restriction_kernel_with_jets": 0,
+      "three_plane_intrinsic": 2,
+      "above_three": 2,
+      "above_four": 2,
+      "above_five": 2,
+      "positive_jets": 0
+    },
+    "5": {
+      "arity": 5,
+      "old_total": 7,
+      "new_total": 7,
+      "zero_jet_full": 11,
+      "three_plane_restriction_kernel_with_jets": 2,
+      "three_plane_intrinsic": 8,
+      "above_three": 7,
+      "above_four": 6,
+      "above_five": 6,
+      "positive_jets": 0
+    },
+    "6": {
+      "arity": 6,
+      "old_total": 214,
+      "new_total": 214,
+      "zero_jet_full": 208,
+      "three_plane_restriction_kernel_with_jets": 66,
+      "three_plane_intrinsic": 155,
+      "above_three": 129,
+      "above_four": 85,
+      "above_five": 83,
+      "positive_jets": 6
+    },
+    "7": {
+      "arity": 7,
+      "old_total": 4629,
+      "new_total": 4201,
+      "zero_jet_full": 4119,
+      "three_plane_restriction_kernel_with_jets": 2104,
+      "three_plane_intrinsic": 2097,
+      "above_three": 2755,
+      "above_four": 1335,
+      "above_five": 1143,
+      "positive_jets": 449
+    },
+    "8": {
+      "arity": 8,
+      "old_total": 137062,
+      "new_total": 133365,
+      "zero_jet_full": 117259,
+      "three_plane_restriction_kernel_with_jets": 56747,
+      "three_plane_intrinsic": 76618,
+      "above_three": 65688,
+      "above_four": 28796,
+      "above_five": 18058,
+      "positive_jets": 17224
+    },
+    "9": {
+      "arity": 9,
+      "old_total": 3291078,
+      "new_total": 2629334,
+      "zero_jet_full": 2852006,
+      "three_plane_restriction_kernel_with_jets": 1130745,
+      "three_plane_intrinsic": 1498589,
+      "above_three": 1242470,
+      "above_four": 527324,
+      "above_five": 252293,
+      "positive_jets": 391367
+    }
+  },
+  "total": 2767124,
+  "above_three": 1311052,
+  "cumulative": [
+    2767124,
+    1311052,
+    557549,
+    269739,
+    4483,
+    0
+  ],
+  "rank_bins": [
+    1456072,
+    753503,
+    287810,
+    265256,
+    4483
+  ]
+}

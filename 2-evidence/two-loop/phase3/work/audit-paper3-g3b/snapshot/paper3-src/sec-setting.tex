@@ -1,0 +1,38 @@
+\section{Setting and conventions}\label{sec:setting}
+
+\subsection{The local BV complex}
+We work in the category of the order-three paper \cite[\S1.1]{I8OrderThree}. Fields are the CJS coframe, three-form and Majorana gravitino, with the full tower of ghosts, reducibility parameters and antifields of the component BV formulation \cite{Michishita}. Coefficients are translation- and Lorentz-covariant local expressions on a contractible flat chart, with finite jet order at each field arity, modulo horizontal divergences. The free kinetic data, the asymptotic supercharges and the opposite-momentum kinetic residues are fixed. We write
+\[
+ s=(S_0,\,\cdot\,),\qquad sS_1=0,\qquad sS_2=-\tfrac12(S_1,S_1),\qquad O=(S_1,S_2),
+\]
+where \((\cdot,\cdot)\) is the BV antibracket. The Jacobi identity gives \(sO=0\). The \emph{initialized branch} is the order-two solution of \cite{I8OrderTwo} with its calibrated characteristic quintic; it is unique up to local field redefinitions in the variational sector. We use the positive Slavnov-curvature convention throughout.
+
+\paragraph{Weights.} The relative derivative weight of a local functional counts powers of \(\lP\). The deformation parameter \(\beta\) has weight six. The obstruction \(O\) has weight eighteen; as a density it has engineering weight twenty, the value used in all counting arguments below.
+
+\paragraph{Valence.} The \emph{total BV valence} of a monomial counts each differentiated field, ghost or antifield once. Let \(C_m\) be the truncation of the local complex at total valence at most \(m\), \(\pi_m\) the projection to it, and \(G_m=\ker(C_m\to C_{m-1})\). Since \(S_0\) starts at valence two, the differential preserves the valence filtration. A \emph{slot} is a single field, ghost or antifield entry; a \emph{physical wave} is a slot carrying a physical polarization. A coefficient with one supersymmetry ghost and \(n\) physical waves has \(n+1\) slots.
+
+\subsection{Matched quantum data}
+Write \(\Gh_1,\Gh_2\) for the one- and two-loop 1PI effective actions of pure CJS in a renormalization scheme, with sources retained. A scheme is \emph{admissible} in the sense used here if it satisfies a quantum action principle (QAP) for the full regularized local variation, including measure and source terms; if its vertices, traces and projections are regular in the regulator at fixed valence; and if subtractions separate ultraviolet from infrared and allow local pole lifts in the same tensor algebra (A4, \S U1). \emph{Matching} means that the physical lower couplings, lower Slavnov identities, source redefinitions, evanescent remnants and local BV category agree between two prescriptions, and that local changes of coordinates are transported to the next order. Mass-independent subtraction is assumed: no dimensionful spurion and no positive cutoff power enters a Wilson coefficient.
+
+\subsection{Planes, restriction and the two kinds of exactness}\label{sec:planes}
+For a linear subspace \(H\subset\mathbb C^{11}\) of momenta, \(r_H\) restricts a local cochain to momenta in \(H\). We write \(r_d\) when \(H\) is a fixed nondegenerate \(d\)-plane. Restriction keeps \emph{every} field, ghost, reducibility parameter, antifield and polarization of the eleven-dimensional multiplet; only momenta are restricted.
+
+\begin{definition}[absolute and relative tests]\label{def:absrel}
+Let \(Z\) be a closed restricted cochain.
+\begin{enumerate}
+\item \(Z\) is \emph{absolutely exact} on \(H\) if \(Z=s_HC\) for some regular local plane cochain \(C\), covariant under the stabilizer of \(H\) and allowed to depend on the fixed normal directions.
+\item \(Z\) is \emph{relatively exact} on \(H\) if \(Z=r_H(sC)\) for a single admissible \emph{ambient} eleven-dimensional local cochain \(C\), with the same coefficients at every kinematic point.
+\end{enumerate}
+\end{definition}
+
+Relative exactness implies absolute exactness, but not conversely. An absolutely exact class may have a plane primitive with no eleven-dimensional lift. This distinction allows a relative nonzero and an absolute zero to hold simultaneously (\S\ref{sec:absolute}, \S\ref{sec:torus}).
+
+\subsection{Couplings and units}
+We use \(2\kappa_{11}^2=(2\pi)^8\lP^9\), \(\hbar=1\) unless displayed. The characteristic coupling on the matched branch is
+\[
+ \beta=b\,(\hbar\kappa_{11}^2)^{2/3},
+\]
+with \(b\) a real constant fixed by matching the four-graviton \(R^4\) coefficient. In the common amplitude units of Appendix~\ref{app:conventions} the Einstein-normalized \(R^4\) coefficient is \(\pi^2\lP^6/96\). The absolute normalizations of the scalar condition are in \S\ref{sec:normalization}.
+
+\subsection{Sources and evidence}
+Results of the two loop tracks are cited as A1--A12 and B1--B8 for the reports \ev{loop/two-loop-A/outbox/REPORT-A-00nn.md} and \ev{loop/two-loop-B/outbox/REPORT-B-00nn.md}, and as notes by their file names. The theorist memo is \ev{work/two-loop-strategy/TWO-LOOP-STRATEGY.md} with derivations in \ev{TWO-LOOP-PROOFS.md}; its items are cited as S1--S4. The strategy audit is cited by its items P1--P7. The released two-loop analyses (Stage~1, Gate~A2, CHI9, CHI9-SEVEN, LIT-PHASE2) are in \ev{I8/2-evidence/two-loop/}.

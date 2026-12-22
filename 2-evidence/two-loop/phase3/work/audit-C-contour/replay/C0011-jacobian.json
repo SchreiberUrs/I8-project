@@ -1,0 +1,32 @@
+{
+ "prime": 1048573,
+ "results": {
+  "1": {
+   "fit": {
+    "degN": 15,
+    "degD": 0,
+    "order_at_0": 6,
+    "leading": 385567
+   },
+   "frame_in_R": true
+  },
+  "2": {
+   "fit": {
+    "degN": 15,
+    "degD": 0,
+    "order_at_0": 6,
+    "leading": 521627
+   },
+   "frame_in_R": true
+  },
+  "3": {
+   "fit": {
+    "degN": 15,
+    "degD": 0,
+    "order_at_0": 6,
+    "leading": 442945
+   },
+   "frame_in_R": true
+  }
+ }
+}

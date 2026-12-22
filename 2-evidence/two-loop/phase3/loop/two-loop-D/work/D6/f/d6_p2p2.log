@@ -1,0 +1,5 @@
+('A', 'B', None) nC 0 [P2P2] tau == 2^(1+nC) brute(a=0,b=1): True  tau 2.6s/pt  brute 7.0s/pt  C-kernel term pairs 2
+('x', 'y', None) nC 0 [P2P2] tau == 2^(1+nC) brute(a=0,b=1): True  tau 34.0s/pt  brute 14.6s/pt  C-kernel term pairs 60
+('A', 'C', None) nC 1 [P2P2] tau == 2^(1+nC) brute(a=0,b=1): True  tau 9.2s/pt  brute 7.2s/pt  C-kernel term pairs 12
+('C', 'x', None) nC 1 [P2P2] tau == 2^(1+nC) brute(a=0,b=1): True  tau 37.2s/pt  brute 11.0s/pt  C-kernel term pairs 48
+ALL AGREE

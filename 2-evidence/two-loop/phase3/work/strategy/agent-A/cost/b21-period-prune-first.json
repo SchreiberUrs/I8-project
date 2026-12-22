@@ -1,0 +1,213 @@
+{
+  "rows": [
+    {
+      "row": [
+        32,
+        83,
+        0,
+        0
+      ],
+      "nonzero_cartesian": 255,
+      "closed_cycles": 754975,
+      "integrated_num": "487737864243738768362901988782809594541678921612502821986021375949181829350742970773376000000000000",
+      "integrated_den": "105538156744578617562780411953233849808484685432278220800000",
+      "period_axes": 2025,
+      "nonzero_periods": 2025,
+      "active_nonzero_numerators": 255,
+      "right_rays": 8941,
+      "right_pairs": 9760,
+      "right_cycles": 160658,
+      "left_terms": 86140,
+      "wall_s": [
+        0.3798764,
+        0.3528769,
+        0.182248,
+        0.1855204,
+        0.2060216
+      ],
+      "cpu_s": [
+        0.34375,
+        0.3125,
+        0.15625,
+        0.171875,
+        0.171875
+      ]
+    },
+    {
+      "row": [
+        33,
+        76,
+        0,
+        0
+      ],
+      "nonzero_cartesian": 254,
+      "closed_cycles": 338133,
+      "integrated_num": "65056269815863608004498918551871788724648034341647899317655782293504000000000000",
+      "integrated_den": "29715923109473749304525504628897883147468800000",
+      "period_axes": 2025,
+      "nonzero_periods": 2025,
+      "active_nonzero_numerators": 254,
+      "right_rays": 5422,
+      "right_pairs": 18704,
+      "right_cycles": 76220,
+      "left_terms": 209345,
+      "wall_s": [
+        0.2264551,
+        0.2316207,
+        0.1309871,
+        0.2255489,
+        0.1480544
+      ],
+      "cpu_s": [
+        0.171875,
+        0.171875,
+        0.109375,
+        0.171875,
+        0.125
+      ]
+    },
+    {
+      "row": [
+        36,
+        67,
+        0,
+        0
+      ],
+      "nonzero_cartesian": 255,
+      "closed_cycles": 1028575,
+      "integrated_num": "-3588741653645776636295669735247663271916914276978473672555969930883891200000000000",
+      "integrated_den": "1340566769986033732513325230794750296064000000",
+      "period_axes": 2025,
+      "nonzero_periods": 2025,
+      "active_nonzero_numerators": 255,
+      "right_rays": 9340,
+      "right_pairs": 10224,
+      "right_cycles": 174401,
+      "left_terms": 125209,
+      "wall_s": [
+        0.5045753,
+        0.5250318,
+        0.2210629,
+        0.2093559,
+        0.2353571
+      ],
+      "cpu_s": [
+        0.40625,
+        0.4375,
+        0.15625,
+        0.15625,
+        0.1875
+      ]
+    },
+    {
+      "row": [
+        64,
+        28,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 256,
+      "closed_cycles": 1139545,
+      "integrated_num": "-1820647406598593861561451950193839948270734337821922505883246531367923200000000000",
+      "integrated_den": "889520161965663055361955327683859151060992000000",
+      "period_axes": 2025,
+      "nonzero_periods": 2025,
+      "active_nonzero_numerators": 256,
+      "right_rays": 16075,
+      "right_pairs": 20856,
+      "right_cycles": 271420,
+      "left_terms": 341802,
+      "wall_s": [
+        0.7896751,
+        0.7962812,
+        0.3765682,
+        0.4161833,
+        0.427516
+      ],
+      "cpu_s": [
+        0.703125,
+        0.6875,
+        0.3125,
+        0.34375,
+        0.34375
+      ]
+    },
+    {
+      "row": [
+        67,
+        28,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 256,
+      "closed_cycles": 2333285,
+      "integrated_num": "90382955086636456714283545851397130617827703576558077790695175129776000000000000",
+      "integrated_den": "2747037863583852669137794496219578368000000",
+      "period_axes": 2025,
+      "nonzero_periods": 2025,
+      "active_nonzero_numerators": 256,
+      "right_rays": 19175,
+      "right_pairs": 24588,
+      "right_cycles": 327284,
+      "left_terms": 668135,
+      "wall_s": [
+        1.6100692,
+        1.6259319,
+        0.6092391,
+        0.6500404,
+        0.6158802
+      ],
+      "cpu_s": [
+        1.453125,
+        1.390625,
+        0.5625,
+        0.53125,
+        0.546875
+      ]
+    },
+    {
+      "row": [
+        127,
+        0,
+        1,
+        0
+      ],
+      "nonzero_cartesian": 247,
+      "closed_cycles": 249664,
+      "integrated_num": "-40231166839771235219680104519908797799187850114993603125000000000000000",
+      "integrated_den": "42051040882007456395419285236660305920000",
+      "period_axes": 2025,
+      "nonzero_periods": 2025,
+      "active_nonzero_numerators": 247,
+      "right_rays": 5095,
+      "right_pairs": 9779,
+      "right_cycles": 93052,
+      "left_terms": 73934,
+      "wall_s": [
+        0.1157676,
+        0.1170754,
+        0.0509417,
+        0.0818277,
+        0.0690464
+      ],
+      "cpu_s": [
+        0.109375,
+        0.125,
+        0.046875,
+        0.046875,
+        0.078125
+      ]
+    }
+  ],
+  "methods": [
+    "full direct",
+    "period-aware direct",
+    "period-aware right",
+    "period-aware both",
+    "period-aware proportional right"
+  ],
+  "all_retained_cartesian_and_signed_archive_agree": true,
+  "native_cpu_s": 12.15625,
+  "elapsed_s": 15.470026900000448,
+  "prep_s": 1.4615816
+}

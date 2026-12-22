@@ -1,0 +1,14 @@
+{
+  "A0010_native.py": {
+    "sha256": "1a742cfa03a23b2d4316ac3847f5154d1fcb572f44b598f4c4b89617bdcef9fc",
+    "original": "loop/two-loop-A/work/A0010_native.py"
+  },
+  "A0010_jetllvm.dll": {
+    "sha256": "6bad1cd419fb4ceaab456aed98ce3142dcc442a663fd7d45c0a0fcc623a3d4a5",
+    "original": "loop/two-loop-A/work/A0010_jetllvm.dll"
+  },
+  "A0010_jetring.ll": {
+    "sha256": "381e628c855e3b5bfec34524662872af8355f3ae269b2b2f790aecf52fc95418",
+    "original": "loop/two-loop-A/work/A0010_jetring.ll"
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "checked": 252,
+ "nonzero_separate_gauge_variations": 198,
+ "inputs": {
+  "A0011_wall_normal_gauge.py": "6da6c5a137ea6a6db752657c1eb1f35cf8d98b1955954cfbae76728fcf8626cb",
+  "A0011_wall_normal_symbol.py": "6ddc419d818efce7cda9e8184da055fb04c2a84df88179d7d2df6fbe25351719",
+  "A0011-wall-normal-symbol.json": "93d2f21e220ddaaff3c00a7b85a77f7ec323ca8975ccb885d26e8f7195c09e36"
+ }
+}

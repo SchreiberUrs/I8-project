@@ -1,0 +1,45 @@
+{
+  "upper_rule_sha256": "d7a63fbca1a55482311e72a104dd992c6097e91c617d6b2bca00978ee6f7cdb0",
+  "controls": [
+    {
+      "row": 0,
+      "axis": 0,
+      "projectors": 2,
+      "angular_main_sums": [
+        "10350071875/5274752",
+        "10350071875/1318688",
+        "93150646875/5274752",
+        "10350071875/329672",
+        "258751796875/5274752",
+        "93150646875/1318688"
+      ],
+      "one_split_first_two": [
+        "-1480060278125/659344",
+        "-1480060278125/164836"
+      ],
+      "common_alternate_residue": "0",
+      "returned": "0",
+      "strict": "0"
+    },
+    {
+      "row": 0,
+      "axis": 0,
+      "projectors": 1,
+      "angular_main_sums": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "one_split_first_two": [
+        "0",
+        "0"
+      ],
+      "common_alternate_residue": "-2834401/1433600",
+      "returned": "0",
+      "strict": "0"
+    }
+  ]
+}

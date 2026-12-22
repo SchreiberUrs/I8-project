@@ -1,0 +1,15 @@
+neutral-neutral bracket and charged traces: 22008 stored integers, 0 mismatches (nonzero: actual 5017, left 5017, right 5017)
+charged-charged mergers: 2096 two-forms, 0 mismatches
+constants (g, u) compatible with the stored data, on 20 tests:
+   g =  1, u =  1:  neutral-neutral True, traces True, charged-charged True
+   g = -1, u =  1:  neutral-neutral True, traces False, charged-charged False
+   g =  1, u = -1:  neutral-neutral False, traces False, charged-charged True
+   g = -1, u = -1:  neutral-neutral False, traces True, charged-charged False
+   g =  2, u =  1:  neutral-neutral True, traces False, charged-charged False
+   g =  1, u =  2:  neutral-neutral False, traces False, charged-charged True
+   g =  2, u =  2:  neutral-neutral False, traces False, charged-charged False
+   g =  1, u =  3:  neutral-neutral False, traces False, charged-charged True
+
+real	0m16.300s
+user	0m15.664s
+sys	0m0.006s

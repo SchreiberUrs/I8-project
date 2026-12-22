@@ -1,0 +1,13 @@
+$ cd work/fable/5d-stage2 && bash run_all.sh
+# exit timeout, 170.0 s
+--- stdout ---
+== 10_conventions
+ALL CHECKS PASSED
+== 11_polarizations
+ALL CHECKS PASSED
+== 20_three_point_structures
+ALL CHECKS PASSED
+== 21_three_point_seeds
+
+--- stderr ---
+

@@ -1,0 +1,77 @@
+{
+  "denominator": 840,
+  "channels": [
+    "low k1 spinor",
+    "low k1 missing spin2",
+    "first k3 spinor",
+    "second k3 spinor",
+    "k2 spinor",
+    "h=8 norm"
+  ],
+  "rows": [
+    [
+      {
+        "count": 24,
+        "l2": 4233600,
+        "sha256_integer_pairs": "883bc78b8cbec56a6e68e0c9575db177c1eff8c9ae9ff59a9798724fde793b8f"
+      },
+      {
+        "count": 0,
+        "l2": 0,
+        "sha256_integer_pairs": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "count": 9016,
+        "l2": 38465280,
+        "sha256_integer_pairs": "034975b409f8e9e78eb9328f5ae74e9be45e360dbefd5e7eb85b28e5af3c3ffa"
+      },
+      {
+        "count": 9016,
+        "l2": 38465280,
+        "sha256_integer_pairs": "b4c6deb914a558e56e69a78f19e0ec5d417e123e400ca4b3902bf973533c5931"
+      },
+      {
+        "count": 1400,
+        "l2": 38371200,
+        "sha256_integer_pairs": "945f7251267efc2103ad92e2ae281f377a3c6b66deb7fea1affe455b887e74ec"
+      },
+      {
+        "count": 0,
+        "l2": 0,
+        "sha256_integer_pairs": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    [
+      {
+        "count": 24,
+        "l2": 38102400,
+        "sha256_integer_pairs": "ce888e4ee1201050faf348f3a51f7e97e5138a7f20209c433c396d67d0eff7c5"
+      },
+      {
+        "count": 40,
+        "l2": 316108800,
+        "sha256_integer_pairs": "a67f3d7f9004c676197c8a4c6369b26fcde21a4020f0a91ef5184ff8c749956c"
+      },
+      {
+        "count": 19048,
+        "l2": 5983173504,
+        "sha256_integer_pairs": "28175eda120b7e4e36cd20a851d630ab62ae2a7e91ef68a58b941b4c15fb0015"
+      },
+      {
+        "count": 19048,
+        "l2": 5983173504,
+        "sha256_integer_pairs": "9e1313b8f172dea0b20c21dd96828ab8081aadb05eeeb7ecd980a7b66bb0621f"
+      },
+      {
+        "count": 3800,
+        "l2": 3565860480,
+        "sha256_integer_pairs": "252293117733c5c934af9227832904f3e6278e31fed3a541826b35701f4424b0"
+      },
+      {
+        "count": 1200,
+        "l2": 8534937600,
+        "sha256_integer_pairs": "885d5efa9c04ba7926d1e14934c26eaaa728a9c39a18e2bba228721339df2089"
+      }
+    ]
+  ]
+}

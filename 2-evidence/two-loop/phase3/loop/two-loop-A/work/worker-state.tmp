@@ -1,0 +1,16 @@
+{
+  "track": "A",
+  "instruction": "INSTR-A-0007",
+  "status": "working",
+  "updated_utc": "2026-11-18T17:22:22Z",
+  "progress": "All 165 Hermite rows selected exactly. The complete two-mean screen sector has 78 surviving placements and took 11.31 CPU s.",
+  "next_step": "Time the full scalar reconstruction, count contracted numerator work and prepare the methods draft.",
+  "reports_written": [
+    "REPORT-A-0001",
+    "REPORT-A-0002",
+    "REPORT-A-0003",
+    "REPORT-A-0004",
+    "REPORT-A-0005",
+    "REPORT-A-0006"
+  ]
+}

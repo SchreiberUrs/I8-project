@@ -1,0 +1,23 @@
+{
+ "nine_plane_seed": 2,
+ "Sym2_dimension": 45,
+ "rank_11_vector_quadrics_on_U": 11,
+ "rank_55_bivector_quadrics_on_U": 45,
+ "rank_all_66_very_pure_quadrics_on_U": 45,
+ "C_restricted_Hilbert_function": [
+  1,
+  9,
+  0
+ ],
+ "A_Hilbert_function_from_A16": [
+  1,
+  9,
+  34,
+  66,
+  66,
+  34,
+  9,
+  1
+ ],
+ "consequence": "restriction-first annihilates every Cartan-supported coefficient of lambda-degree >= 2 (incl. C_6, dim 674817); only Koszul degree 7 (relative trace) reaches the socle of A"
+}

@@ -1,0 +1,15 @@
+B20_inputs.py exit=0 secs=.159893378
+B20_projectors.py exit=0 secs=.059877420
+B20_four_graviton.py exit=0 secs=.196067429
+B20_pauli.py exit=0 secs=3.682160302
+B20_source_bubble.py exit=0 secs=.362971170
+B20_cs_volume.py exit=0 secs=.869152376
+B20_cs_contact.py exit=0 secs=3.307372205
+B20_projected_cs.py exit=0 secs=.680736978
+B20_cs_evanescent.py exit=0 secs=.339466528
+B20_conditional.py exit=0 secs=.660499196
+B20_forest_bubbles.py exit=0 secs=.156766125
+B20_edge_collapse.py exit=0 secs=.601264737
+B20_wick_sources.py exit=0 secs=4.903542943
+B20_comparison_tests.py exit=0 secs=.063837578
+DONE

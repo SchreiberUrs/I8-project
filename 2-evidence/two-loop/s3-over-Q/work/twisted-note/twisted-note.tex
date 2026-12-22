@@ -1,0 +1,169 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,enumitem}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newcommand{\cA}{\widehat{A}_2}
+\newcommand{\lP}{\ell_P}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\Etenfive}{E(5|10)}
+
+\title[A two-loop question in twisted 11d supergravity]{A two-loop question about twisted eleven-dimensional supergravity}
+\author{Draft for discussion, 22 November 2026 (revised)}
+\date{}
+
+\begin{document}
+
+\begin{abstract}
+The $C\wedge I_8$ deformation of eleven-dimensional supergravity is classically obstructed at third order in the deformation parameter. This is the order $\lP^{18}$ of two-loop effects. Whether a two-loop supersymmetry anomaly cancels the obstruction is a sharp question, but it is very expensive in the component theory. We describe a reformulation in the minimal holomorphic twist on $\CC^5\times\RR$, in the model of Raghavendran--Saberi--Williams. It yields a finite \emph{necessary} test: the ten-leg two-loop obstruction of the twisted model, evaluated on 262 released test configurations and tested against 32 explicit linear conditions. Several classical checks of the dictionary have passed, each of which could have failed. To read the outcome physically, four identifications are needed. Two of them are open and are where we would value expert opinion: the classical twist at the interacting level, and the transport of the two-loop breaking under twisting. The note ends with specific questions.
+\end{abstract}
+
+\maketitle
+
+\section{The question}
+
+Let $S_0$ be the BV action of eleven-dimensional supergravity (CJS), on the initialized flat local BV branch of the I8 project \cite{I8}. Consider the deformation
+\[
+S \;=\; S_0 + \beta S_1 + \beta^2 S_2 + \dots,\qquad \beta\propto \lP^{6},
+\]
+where $S_1$ is the supersymmetric completion of $\int C\wedge I_8$ together with its $R^4$ partner, and $I_8\propto p_1^2-4p_2$. The released papers of \cite{I8} give a classical analysis in local BV cohomology. Their claim index lists each result with a status, and records that no claim has yet been reviewed by human experts. The results used here are:
+\begin{itemize}[leftmargin=*]
+\item $S_1$ and $S_2$ exist, and the second-order coefficient is fixed relative to the square of the first (claims O2-existence and O2-coefficient, \emph{verified}). On a strict plane the deformed Hamiltonian bracket $F(z)=z+a_1z^3+a_2z^5+\dots$ satisfies $10a_2=3a_1^2$, the ``$3/10$'' ratio (claim X-moyal-detection, \emph{derived}, exploratory).
+\item The deformation is obstructed at third order: $O=(S_1,S_2)$ defines a nonzero class $[O]$ in ghost-number-one local BV cohomology at relative weight $18$ (claim O3-theorem-I, \emph{audited} by an independent AI agent, under its stated axioms).
+\end{itemize}
+
+Since $\kappa_{11}^2\propto\lP^9$, the weight $\lP^{18}$ is exactly that of two-loop effects of pure supergravity. With mass-independent matching and no independent weight-nine coupling, write $\beta=b\,(\hbar\kappa_{11}^2)^{2/3}$ for a dimensionless constant $b$. The released claim T2-cancellation-condition (\emph{derived}) states the resulting cancellation condition in scalar form. In a draft not yet released, this is strengthened to a class equation: after the lower orders are matched in an admissible scheme (common BV coordinates, the same complete lower data including the nonlocal one-loop functional and sources), the obstruction is cancelled by a two-loop supersymmetry anomaly of pure supergravity if and only if
+\begin{equation}\label{eq:classeq}
+[\cA] \;=\; -\,b^3\,[O],\qquad \cA = s\widehat\Gamma_2+\tfrac12(\widehat\Gamma_1,\widehat\Gamma_1).
+\end{equation}
+
+Weight counting ($6n=6m+9L$ for order $n$, total insertion order $m$, and $L$ loops) shows that pure two-loop terms first meet the deformation at $n=3$. Moreover, an all-order formal assignment of breaking coefficients satisfies every weight balance and every formal master-equation and bracket consistency identity. So these identities alone cannot exclude a two-loop ``rescue''. Whether the actual loop integrals, together with a local quantum action principle, produce such a rescue is a separate question.
+
+\section{Why the component computation is out of reach}
+
+There is an explicit relative detector on a nine-plane: a finite linear functional that annihilates the restrictions of all admissible ambient changes after calibration, and is nonzero on $O$. There is also a conditional ``plane'' dimensional prescription, whose exact two-loop Ward tests pass so far; source-complete matching and some of its hypotheses remain open. A complete matched reading of the detector is forecast at $2$--$4\times10^{15}$ worker-seconds in the current draft. The best current implementation gives $1.8\times10^{15}$. Either way this is about six orders of magnitude beyond an assumed budget. Almost all of the cost lies in calibrating lower-order contributions.
+
+The pure-spinor formulation does not help at present either. The project's analysis finds that the printed smoothing of Cederwall--Karlsson \cite{CK}, their eq.~(3.7), is not BRST-covariant after the auxiliary integration. It also finds that their printed $b$-ghost, eq.~(2.30), does not square to zero at first degree in the barred fermionic variable. A non-strict square was already given by Berkovits--Guillen \cite{BG} for a related representative (their eq.~(3.21), \S4). None of this is a statement about the physical anomaly.
+
+\section{The twisted reformulation}
+
+\subsection{Why the twist is natural here}
+The released classical proof works with momenta in an isotropic five-plane $L\subset\CC^{11}$, in the splitting $\CC^{11}=L\oplus\CC e\oplus L^*$. It uses $SL(L)$-invariant tensors annihilated by ten supercharges, which span $\Lambda^2L$. On the relevant states it organizes the classical cubic vertex as a Lie superalgebra on Fourier modes with three operations:
+\begin{itemize}[leftmargin=*]
+\item the bracket of divergence-free vector fields;
+\item the Lie derivative of closed two-forms;
+\item a two-form/two-form bracket to vector fields, $i_Z\mathrm{vol}=W\wedge W'$.
+\end{itemize}
+This is $\Etenfive$. Here $W=\partial\gamma$ is a field strength, or $h\wedge a$ at nonzero momentum $h$. The link from the physical CJS cubic to this reduced structure is the released claim O3-transfer, which is AI-audited with stated remaining hypotheses. Reproducing the bracket from the released data is a consistency check, not an independent derivation.
+
+The global symmetry of the twisted model of \cite{RSW} on flat space is a central $L_\infty$ extension of $\Etenfive$; the field-strength formulation of \cite{HPR} has the unextended algebra. Our computations below use $\Etenfive$ without the extension. The form slot corresponds to the twisted field $\gamma$ and the vector slot to $\mu$.
+
+\subsection{The twisted model}
+In the potential model of \cite{RSW} the free differential includes a quadratic term $\beta\,\partial_\Omega\mu$, and the BF interaction depends on $\nu$ through a factor $(1-\nu)^{-1}$. The interactions relevant for the leading graphs below are the cubic terms $\mu^2\partial\gamma$ and $\gamma\,\partial\gamma\,\partial\gamma$; the latter is proposed as the twist of $C\wedge G\wedge G$. Conjecture~0.1 of \cite{RSW} identifies this model with the minimal twist of eleven-dimensional supergravity.
+
+Known results:
+\begin{itemize}[leftmargin=*]
+\item \cite{RSW}, Theorem~1.4: there is a gauge fixing with a finite, anomaly-free one-loop quantization on flat space.
+\item Wang--Williams \cite{WW}: for their class of topological--holomorphic theories on $\RR^{d'}\times\CC^d$, Theorem~1.1 gives finiteness, Proposition~3.23 gives the vanishing of odd-loop anomalies with one topological direction, and Proposition~3.21 gives the total-collapse anomaly integral for graphs without self-loops.
+\end{itemize}
+The model of \cite{RSW} lies outside the stated class of \cite{WW}: it has the extra quadratic term, is only $\mathbb Z/2$-graded, and depends non-polynomially on $\nu$. Applying those results to the ten-leg two-loop graphs below is therefore an assumption.
+
+The project's candidate for the leading term of the twist of $S_1$ is $\gamma\wedge c_4(\partial\partial\mu)$. For a complex bundle with $c_1=0$ one has $p_1^2-4p_2=-8c_4$. It was obtained using the component dictionary of Hahner--Paquette--Raghavendran \cite{HPR}; \cite{HPR} do not compute the twisted $C\wedge I_8$ interaction itself.
+
+\subsection{The twisted class equation}
+The relevant two-loop obstruction graphs are theta graphs with $12$ cubic vertices, $13$ internal edges (one carrying the marked BV kernel), and exactly ten external legs. The three path lengths sum to $13$, each at most six, so there are five shapes: $(1,6,6)$, $(2,5,6)$, $(3,4,6)$, $(3,5,5)$ and $(4,4,5)$. The released test configurations have nine form legs and one vector leg. They involve seven $\mu^2\partial\gamma$ vertices and five $\gamma\partial\gamma\partial\gamma$ vertices.
+
+Gradings line up:
+\begin{itemize}[leftmargin=*]
+\item Give the coupling of $\gamma\partial\gamma\partial\gamma$ degree $6$ in the $\mathbb Z$-grading of the BF part. Then the deformation parameter has degree $2$.
+\item Three gradings together allow exactly one relation, $b_{\rm tw}^3\propto\hbar^2g$. So third order meets two loops, and no other loop order.
+\item On the tests, both sides carry 27 holomorphic derivatives.
+\end{itemize}
+
+The equation to test is
+\begin{equation}\label{eq:twisted}
+A + b^3 P \;\in\; D(J),
+\end{equation}
+after stripping the common factors ($\hbar^2g^5A$ against $b_{\rm tw}^3g^4P$) and matching conventions. Here:
+\begin{itemize}[leftmargin=*]
+\item $A$ is the two-loop ten-leg obstruction of the holomorphic-gauge quantization, evaluated on the 262 released tests.
+\item $D(J)$ is the image of the released 430-dimensional space $J$ of admissible nine-leg changes under the classical attachment map.
+\item $P$ is the released ten-leg source. We propose, but have not shown, that $P$ equals the third-order obstruction of the twisted deformation.
+\end{itemize}
+On these tests the $419$ relative columns have rank $220$, and with eleven lifts the rank is $230$. So the cokernel of $D(J)$ is exactly $32$-dimensional, certified over $\mathbb Q$. The class of $P$ in it is nonzero, and the rows annihilating $P$ form a $31$-dimensional space. Thus \eqref{eq:twisted} amounts to 32 linear conditions: 31 that do not involve $b$, and one that fixes $b^3$ once units are fixed.
+
+\subsection{Consequences, if the premises of \S5 hold (and $b\neq0$)}
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Outcome in the cokernel of $D(J)$ & Consequence for \eqref{eq:classeq}\\
+\midrule
+$A\equiv -b^3P$ with the matched $b$ & necessary condition passed (no proof of cancellation)\\
+$A\equiv cP$, $c\neq -b^3$ & cancellation with the matched $b$ excluded\\
+$A\equiv 0$ & cancellation excluded\\
+$A$ not proportional to $P$ & cancellation excluded for every $b$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Classes may die under twisting, and a finite set of tests sees only part of a class. So the test can exclude cancellation but cannot establish it. No two-loop value of $A$ has been computed yet.
+
+\section{What has been checked}
+
+All twisted statements below are made in the $SL(5)$-invariant cochain complex of $\Etenfive$ on Fourier modes. We \emph{assume} that this reduced complex computes the relevant local cohomology of the model. The computations are exact over $\mathbb Q$ (the 32-dimensional cokernel, and the comparison with the released quintic) or modulo primes at random points (everything else). A full rank found modulo a prime is exact. A rank deficiency found this way is probabilistic. Each check could have failed.
+\begin{itemize}[leftmargin=*]
+\item \emph{First order.} The reduced complex has exactly one first-order class in the relevant sector: $12$ cochains, rank $11$. Its leading block is $\gamma\wedge c_4(\partial\partial\mu)$, which equals the released reduced quintic vertex in the one-form block, in the release's field units.
+  \begin{itemize}
+  \item Of $p_1^2$, $p_2$, $p_1^2-3p_2$ and $p_1^2-4p_2$, only the last matches.
+  \item $\gamma\wedge c_2^2$ is a cocycle of the vector-field algebra alone, but it does not extend to a first-order deformation of $\Etenfive$.
+  \end{itemize}
+\item \emph{Second order.} The spaces of positive seven-leg cochains have dimensions $67,585,497,31$ by form count, summing to $1180$. These are the released counts of the reduced model. The ten Ward equations, written with $\Etenfive$, have rank $1179$ on these coordinates (modulo one prime), the released count. In the one-form block the solution agrees up to scale with the second-order term of the twisted deformation; for the control $\gamma\wedge c_2^2$ there is no solution. On the plane Hamiltonian channel, with its scale fixed in the leading block, the second-order Jacobi condition $10a_2=3a_1^2$ holds (two random configurations, one prime). This is the relation that the release identifies with the ratio $3/10$; it is a consistency check, not an independent determination of that number. The second-order equation in the blocks with $3$, $5$ and $7$ forms is still to be checked.
+\item \emph{One loop.} The six-leg ambiguity space vanishes in the reduced complex (two primes). The vector-field sector contains three Chern--Simons-type classes, identified by count, and none of them extends. Independently, a reflection argument excludes natural counterterms in the reflection-compatible sector. Uniqueness of the full source-dependent one-loop quantization would need the reduced complex to be identified with the local cohomology, together with compatible symmetries.
+\item \emph{Cost of computing $A$.} A prototype evaluates one labelled term of shape $(1,6,6)$, with generic polarizations and vertices not yet normalized, in $0.14$--$0.17$\,s per test row and prime. Extrapolated to the $1.2\times10^7$ labelled terms, this is about $4$--$5\times10^8$ CPU-seconds per prime. With reductions that are designed but not yet implemented, the forecast is $10^2$--$10^3$ CPU-hours per prime. The computation is feasible if those gains are realized.
+\end{itemize}
+
+\section{The premises, and our questions}
+
+Reading \eqref{eq:twisted} physically needs:
+\begin{enumerate}[label=($\pi$\arabic*),start=0,leftmargin=*]
+\item \emph{The interacting classical twist.} Conjecture~0.1 of \cite{RSW}, as a local cyclic identification including the pairing, the field units and the deformation complex. Hahner--Saberi \cite{HS} construct the minimal pure-spinor interactions and defer the identification with the RSW model (their \S5.3.2); their maximal-twist result is stated in the pure-spinor description. At cubic order on the relevant states the project relies on the audited transfer claim O3-transfer.
+\item \emph{The classical dictionary.} The released reduced data are the twisted deformation problem: all lower blocks, the 430 upper directions, $D$, $P$, the soft and constant-mode conditions, and the physical normalization of $b$ and of the pairing. The checks of \S4 support this through second order in part. The remaining parts are not yet compared.
+\item \emph{Admissibility.} The allowed boundary image of the twisted theory on the tests agrees with $D(J)$. A soft-leg test of $A$ can be done inside the computation.
+\item[($\pi$3)] \emph{Transport of the two-loop breaking.} Expand the one-loop-restored, lower-matched CJS quantization on the ray of a square-zero supersymmetry ghost $Q$. Its first unsolved quantum-master-equation coefficient should map, under a compatible renormalized BV pushforward to the RSW model, to the two-loop obstruction class $[A]$ of the holomorphic-gauge quantization. In addition, $[O]$ should map to $[P]$ with the stated normalization; this also uses $\pi$1.
+\end{enumerate}
+
+$\pi$3 is the crux. In a separate scoping study we found that the step ``specialize to $Q$, then push forward'' is well defined at the level of local ghost bookkeeping. The open part is whether eliminating the $Q$-acyclic pairs of twisted CJS is a \emph{renormalized local} pushforward with the same one-loop data as the holomorphic gauge. That elimination is an algebraic, not an elliptic, contraction.
+
+An exact finite BV toy shows why this matters. Its two-loop obstruction is nonzero, and classical elimination of the auxiliary pairs alone predicts zero at a test point. The induced one-loop determinant supplies the correct value. In the auxiliary sector of ten-dimensional super-Yang--Mills, by contrast, the published couplings give a constant determinant. For CJS the corresponding question is the field and source dependence of the auxiliary Hessian in a specified polarization.
+
+There are results on twisting already supersymmetric observables \cite{ES} and on the perturbative equivalence of Hamiltonian and Lagrangian (BV) quantization, which integrates out the momenta as auxiliary fields \cite{BT}. Budzik--Kulp \cite{BK} compute loop corrections of supercharges in holomorphic twists. We know of no renormalized local comparison of the first unsolved master-equation coefficient with the lower data fixed on both sides, CJS and RSW.
+
+Unitarity cuts cannot test $\pi$3 directly. On the released momenta the regular, fully sewn ordinary maximal cuts vanish pointwise, while the twisted graphs need full rank. Contacts, pinches, measure and source terms all enter a renormalized comparison of classes.
+
+\medskip
+\noindent\textbf{Questions.}
+\begin{enumerate}[leftmargin=*]
+\item Is an explicit \emph{local cyclic} transfer available from the minimally ghost-shifted component CJS BV complex (with the three-form ghost tower, the antifields and the pairing) to the RSW \emph{potential} model? Does the transfer announced in \cite{HS} identify that model explicitly?
+\item Can the matched CJS action, including the antifield terms for on-shell closure, be extended through one loop over a minimal supersymmetry-ghost background so that its first quantum-master-equation defect specializes to the defect at $Q$? Which finite one-loop data must be fixed, and how are the zero-momentum ghost insertions of the nonlocal one-loop functional treated? This makes sense even if supersymmetry fails at two loops.
+\item Is there a renormalized BV pushforward for the algebraically contractible pairs of this twist? Is there a description of its contact terms and density? In a known polarization, do the auxiliary cycles cancel, reduce to a constant determinant, or induce a calculable local one-loop functional? (Compare \cite{Costello}, Thm.~11.3.1 and Cor.~11.3.2, for gauge-fixing homotopies on a fixed elliptic complex, and \cite{CMR}, Thm.~2.9, for finite-dimensional pushforwards.)
+\item Is the $SL(5)$-invariant cochain complex of $\Etenfive$, without the central extension, the right complex for local deformations and anomalies of the RSW model on flat space? Does it exhaust the one-loop ambiguities once the physical residual symmetries and sources are included?
+\item Do the finiteness and anomaly results of \cite{WW} apply to the ten-leg two-loop graphs of the RSW model, despite its quadratic term and $\mathbb Z/2$ grading? Has a signed two-loop obstruction been computed in a theory with one topological direction, for instance the hybrid Chern--Simons theory on $\RR\times\CC^2$ mentioned in \cite{WW}? Is there a structural reason for the 12-vertex ten-leg obstruction to vanish?
+\item Is there a normalized bulk local BV cocycle extending $\gamma\wedge c_4(\partial\partial\mu)$, together with a descent or pairing that fixes its coefficient relative to $C\wedge I_8$? This is the classical normalization needed in $\pi$1. Is M5-brane anomaly inflow the right place to look?
+\end{enumerate}
+
+\begin{thebibliography}{99}
+\bibitem{I8} nLab Materials, \emph{The I8 project}: papers and claim index (released 17 November 2026), \url{https://ncatlab.org/schreiber/show/The+I8+Project}.
+\bibitem{RSW} S.~Raghavendran, I.~Saberi, B.~R.~Williams, arXiv:2111.03049.
+\bibitem{HS} F.~Hahner, I.~Saberi, arXiv:2304.12371.
+\bibitem{HPR} F.~Hahner, N.~Paquette, S.~Raghavendran, arXiv:2506.02246.
+\bibitem{WW} M.~Wang, B.~R.~Williams, arXiv:2407.08667.
+\bibitem{Costello} K.~Costello, \emph{Renormalization and Effective Field Theory}, AMS (2011).
+\bibitem{CMR} A.~S.~Cattaneo, P.~Mnev, N.~Reshetikhin, arXiv:1507.01221.
+\bibitem{ES} C.~Elliott, P.~Safronov, arXiv:1805.10806.
+\bibitem{BT} I.~A.~Batalin, I.~V.~Tyutin, hep-th/9506203.
+\bibitem{BK} K.~Budzik, J.~Kulp, JHEP 08 (2026) 089, arXiv:2512.07771.
+\bibitem{CK} M.~Cederwall, A.~Karlsson, arXiv:1212.5175.
+\bibitem{BG} N.~Berkovits, M.~Guillen, arXiv:1703.05116.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,57 @@
+{
+  "IIA_charge_covariance": {
+    "Abelian_source_and_CS_charge": 0,
+    "bosonic_Hessian_at_base": [
+      [
+        "2",
+        "0",
+        "-1",
+        "-1"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "1",
+        "-2"
+      ],
+      [
+        "-1",
+        "0",
+        "-2",
+        "4"
+      ]
+    ],
+    "charges_in_twelfths": [
+      6,
+      -9,
+      -3,
+      -9
+    ],
+    "curvature_terms_checked": 5,
+    "exact_covariance_checks": 105
+  },
+  "radion_read": {
+    "Einstein_radion_characters": {
+      "ambient_D4R4_if_it_exists": "5/6",
+      "hard_U10": "3/2",
+      "restricted_ambient_O_and_A": "3/2",
+      "tree_D4R4": "-5/2"
+    },
+    "full_source_cutoff": 12,
+    "jet_projector_checks": 108,
+    "normalized_ambient_and_sphere_combination": [
+      "6/5",
+      "-1/5"
+    ],
+    "restored_cut_after_projection": "50781250/3",
+    "soft_difference_cut_in_K4_gE_gU_pi_to_minus4": "203125000/3",
+    "soft_odd_parent_mismatch_per_quartic": "2/3",
+    "two_soft_mismatch_per_quartic": "8/3"
+  }
+}

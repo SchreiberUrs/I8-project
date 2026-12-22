@@ -1,0 +1,46 @@
+{
+ "prime": 1048571,
+ "r1_fit": {
+  "rank": 5,
+  "null_space": [
+   {
+    "b0": "1",
+    "A1": "-2",
+    "A2": "2",
+    "b1b": "-1/2",
+    "b1c1": "-1/2",
+    "b1c2": "-1/2"
+   }
+  ]
+ },
+ "b0_b1_for_BG": {
+  "1": {
+   "0": {
+    "W_bg_nonzero": 32,
+    "kappa_W_bg": 0,
+    "bg_DD_equals_karlsson_b1a": true,
+    "rank_bgDD_karlssonDD": 1
+   },
+   "1": {
+    "W_bg_nonzero": 32,
+    "kappa_W_bg": 0,
+    "bg_DD_equals_karlsson_b1a": true,
+    "rank_bgDD_karlssonDD": 1
+   }
+  },
+  "2": {
+   "0": {
+    "W_bg_nonzero": 32,
+    "kappa_W_bg": 0,
+    "bg_DD_equals_karlsson_b1a": true,
+    "rank_bgDD_karlssonDD": 1
+   },
+   "1": {
+    "W_bg_nonzero": 32,
+    "kappa_W_bg": 0,
+    "bg_DD_equals_karlsson_b1a": true,
+    "rank_bgDD_karlssonDD": 1
+   }
+  }
+ }
+}

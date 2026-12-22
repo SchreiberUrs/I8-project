@@ -1,0 +1,61 @@
+# A common ordinary ten-dimensional insertion
+
+**Classical construction, conditional on the ordinary local source return and the stated classical sphere input.** The following coefficient formula specifies one representative of the entire five-start insertion through valence fourteen. It takes the ordinary CJS master action, the elementary massless tree amplitudes and the tree sphere disk integrals as inputs. It uses no higher-genus string Slavnov functional. The full matrix in this formula has not been generated. Explicit components below exercise the flux supersymmetry generator, the metric gauge generator and their antifields.
+
+## Chart and couplings
+
+Keep all fields of the \(y\)-independent eleven-dimensional ordinary minimal BV complex and their cotangent sources. Use Michishita's component master action, including the open-algebra and reducibility terms in §4. Use the sign of the diffeomorphism ghost for which \(sg=+\mathcal L_c g+\cdots\). On a formal chart put
+\[
+ ds_{11}^2=e^{-\phi/6}(\eta e^{h})_{\mu\nu}\,dx^\mu dx^\nu
+     +e^{4\phi/3}(dy+C_1)^2,\qquad A_{11}=C_3-B_2\wedge dy .
+\]
+Keep the coordinate spinors \(\psi_\mu,\psi_y\); their kinetic mixing can be inverted directly. The triangular coframe and its symmetric ten-dimensional square root fix the Lorentz slice. Equivalently append the 55 Lorentz angles and use the entire coframe master action before eliminating the algebraic pairs. Apply the cotangent lift \(X^*_a=\sum_i q_i^*\,\partial q^i/\partial X^a\), with graded transposes, to every field and ghost coordinate change. With derivative-dependent parameter redefinitions this is the formal differential adjoint. The split field strength is \(dC_3-C_1\wedge H_3+(dy+C_1)\wedge H_3,\ H_3=dB_2\). The abelian transformations include
+\(\delta C_1=d\lambda_0,\ \delta B_2=d\lambda_1,\ \delta C_3=d\lambda_2+\lambda_0H_3\).
+The \(\lambda_1,\lambda_2\) reducibility complexes come from \(\Lambda_2\leftarrow\Lambda_1\leftarrow\Lambda_0\) in eleven dimensions. The canonical action consequently contains \(C_3^*\lambda_0H_3\) as well as its diffeomorphism, reducibility and supersymmetry terms. For example at the flat point \(s_\epsilon\phi=(3i/8)\bar\epsilon\Gamma_y\psi_y\) in the original spinor normalization, from \(\phi=3\log G_{yy}/4\). Applying \(s_H\) includes this source, the flux term in \(s_H\psi_M\), and the higher-antifield terms for the open supersymmetry algebra. [Master action and transformations (2.3)–(2.9), §4](https://arxiv.org/html/1606.08171v2)
+
+Use common Einstein-pole normalization. At the reference background the two coefficients of \(\sigma_2\,stu\,M^{\rm Einstein}_4\) are
+\[
+ u_*=\frac{\pi^4\ell_P^9 R}{69120},\qquad v_*=\zeta(5)(\alpha'/4)^5,\qquad c=u_*/v_* .
+\]
+The normalized one-constant-scalar pure-graviton body is \(4u_*\,\phi\,\sigma_2{\cal K}_4\), where \({\cal K}_4=stu M_4^{\rm Einstein}\) with the chosen polarization normalization. A convenient quartic extension uses linearized curvatures in \(t_8t_8R^4\) and the symmetric Mandelstam polynomial. Choose this extension over the flat modulus family before differencing. Permitted local field redefinitions account for terms proportional to an Einstein or gauge equation; transport every source with those redefinitions. The benchmarks use \({\cal K}_4=t_8t_8\) on four factorized linearized field-strength pairs with the explicitly given stripped kinetic and curvature units. [Exact KK normalization](../../../work/two-loop-strategy/TWO-LOOP-PROOFS.md) · [Physical cut](B13-cut-and-radion.md)
+
+## Hard coefficient \(U\)
+
+Gauge fix the full periodic CJS Hessian in the chosen common prescription, retaining external BV sources. In the logarithm use only nonzero \(n\in\mathbb Z\); subtract the background-independent determinant. A de Donder graviton gauge, Lorenz form gauges through the tower, and a regular gauge-fixed Rarita–Schwinger inverse with FP and any Nielsen–Kallosh factors are required. The determinant of each actual nonminimal quadratic block is included with its statistics. At fixed formal valence take the weight-12 density part of
+\[
+ \frac{1}{2(2\pi R)}\sum_{n\ne 0}
+ \int \frac{d^{10}k}{(2\pi)^{10}}\sum_{j=1}^{14}
+ \frac{(-1)^{j+1}}j\operatorname{STr}\big[(P_n H_n)^j\big],\quad
+ H_n=S_{0,\mathrm{gf}}''(q,q^*;n)-P_n^{-1}.
+\]
+Momentum shifts from all ordered external attachments are understood. Trees used for physical matching below are ordinary zero-mode attachments *after* taking this heavy Wilson coefficient. Extracting fourteen external slots from \(H_n\) can call the known classical CJS action through sixteen slots. Pure-chart scheme transport and any lower local restorations are applied consistently.
+
+There is an explicit rational moment rule for every Taylor coefficient. Write each inverse as a numerator over powers of \(k^2+(n/R)^2\). For an even term with \(2r\) tangential indices and \(b\) compact momenta, homogeneous weight forces the final denominator exponent \(j=6+r+b/2\). Odd tangential tensors integrate to zero and terms odd in the KK charge cancel in the paired tower. The integral including the per-length tower equals
+\[
+ \frac{R\zeta(2)}{\pi(4\pi)^5}
+ \frac{(b/2)!}{2^r(5+r+b/2)!}\sum_{\text{pairings}}\delta_{i_1 i_2}\cdots\delta_{i_{2r-1}i_{2r}} .
+\]
+All remaining gamma, polarization and canonical factors multiply this moment. The formula follows by Gaussian integration and \(\Gamma(j-5-r)\) at positive integer argument; at this weight the sum is absolutely convergent. Continuation of a homogeneous output to the common Einstein chart supplies the character \(3/2\). [Hard two-antifield benchmark](B14_hard_sources.py) · [Hard supersymmetry-source benchmark](B14_susy_source.py)
+
+## Ordinary representative for \(U-cV_0\)
+
+The sphere input can be supplied at the physical tree level. In a KLT basis take left and right ten-dimensional SYM trees of opposite ten-dimensional chirality with the free polarization map fixed by the massless Einstein poles. Apply the ordinary KLT momentum kernel and the single-valued disk-integral matrix \(F_m\). Extract only the degree-five coefficient of its low-energy expansion. The closed single-valued projection sends the open primitive \(\zeta(5)\) to \(2\zeta(5)\) and removes the product containing \(\zeta(2)\). Fix the scale by the displayed four-point coefficient, including the \(\alpha'/4\) convention. The associator recursion truncated at degree five and the field-theory SYM trees specify the rational physical target for every mixture of NS and RR bosons and fermions. This operation uses classical string amplitudes and a matched classical field frame. [All-multiplicity disk recursion](https://arxiv.org/abs/1304.7304) · [Single-valued tree relations](https://arxiv.org/abs/1401.1218)
+
+Here is a finite coefficient formula that also specifies all the source and gauge entries. Use bases of integrated component jet polynomials at ghost zero and density weight 12. Eliminate total derivatives and impose statistics. Lorentz covariance can be enforced by generator rows. In the reference vacuum take columns \(e_j\) of valences \(5,\ldots,14\), including antifield and reducibility-ghost columns. For the separately normalized quartic and lower jets use the common on-shell-to-ordinary return: a difference of those jets at the reference vacuum is a local canonical variation, so it can be set to zero. Define
+\[
+ A e_j=\big(\pi_{\le14}(S_H,e_j),\
+     \pi_{\le14}{\cal T}(e_j),\
+     \{\mathcal L_{ab}e_j\},\ {\cal C}e_j\big),\qquad
+ b=\big(0,\ \pi_{\le14}[{\cal T}(U)-c\,{\cal A}^{\rm sphere}_{(5)}],\ 0,\ b_{\cal C}\big).
+\]
+Here \({\cal T}\) is the complete *linear-in-the-mark* massless tree map. Sum the ordinary trees with exactly one \(e_j\) and the unmarked CJS vertices. Use physical vector, form and both spin polarizations. A fully polynomial matrix is obtained by multiplying each amplitude by the product, over distinct tree channels, of the corresponding free kinetic determinants. Take coefficients on the dense conserved on-shell variety with the physical wave constraints. Multiplicity and the numerator functions are finite at every valence. Equivalently take independent exact evaluations until their row spaces agree with these coefficient rows. \({\cal C}\) is optional choice of representative. For the displayed graviton benchmark it specifies the pure-metric quartic extension of the constant-\(\phi\) derivative. This fixing is allowed by the four-wave Euler return in that sector. One may dispense with these extra rows and transport the sample by the resulting local canonical change.
+
+Order component indices, monomials, closure, physical and chart rows lexicographically. Take the first independent columns \(J\) of \(A\) and first independent rows \(I\) on them. The common-chart insertion is
+\[
+ \boxed{\quad W_{\le14}=\sum_{j\in J}e_j\big[(A_{I,J})^{-1}b_I\big]_j .\quad}
+\]
+All quantities in this expression are defined by the preceding pure-CJS, tree-string and finite polynomial rules. It is a representation by minors, not a numerical table of fourteen-field source kernels. Existence uses the ordinary classical sphere lift or existence of a regular CJS-coordinate deformation with the same tree data. If this classical existence is withheld the un-subtracted hard test \(\Phi J(U)\) is available. Any two solutions with these physical data differ through this jet by a local canonical variation. At the first unequal valence, their tree difference has no lower attachments after local removal of preceding differences. Its free cocycle has zero physical amplitudes; the ordinary free Euler and antighost resolution supplies a local canonical primitive. Induct through fourteen, keeping the higher nonlinear field/source transport. This argument excludes spurious finite solutions without asserting that every truncated source cochain extends arbitrarily. Component elimination can be performed a valence at a time. No quantum string effective action is required for the right-hand side. [Physical-to-ordinary return](../../../work/two-loop-strategy/TWO-LOOP-PROOFS.md) · [G1 matching caveat](../../../work/audit-paper3-g1/AUDIT-paper3-g1.md)
+
+**A checked supersymmetry-source entry of the hard input.** In the unredefined coordinate spinor basis project \(\psi_y^*\otimes\epsilon\) against a fixed tangent rank-three gamma blade \(uvw\) in the flux part of \(\widetilde D_y\epsilon\). Distinct rank-five blades have zero trace pairing with it. The projected source equals \(-E^\mu_uE^\nu_vE^\rho_w F_{y\mu\nu\rho}/6\) in a unit blade convention. Differentiating the inverse symmetric frame contributes \(+1/12\) in each of the three positions. In a Euclidean Clifford continuation the two such marks sew a graviton and a three-form. With \(uvw=012\), the squared numerator weights are \(1/16\) on the three distinguished tangent momenta, \(1/96\) on each of the seven other tangent momenta, and \(25/288\) on the compact momentum. At order \((P^2)^5\), transfer parallel to the blade gives \(-13/27371520\); transfer transverse to it gives \(89/191600640\), in the stripped moment units above. All 66 metric and 165 form components are included. An unshifted Wick expansion independently yields both coefficients. This is a genuine source contribution before the other hard diagrams and the common low-jet canonical normalization. For the separate two-metric-antifield control the 11D diagonal raw metric covector is a ten-dimensional Einstein metric covector together with \(\phi^*=-(\mathrm{tr}\,h_E^*)/6\) at the origin. [Supersymmetry receipt](B14-susy-source.json) · [Diffeomorphism receipt](B14-hard-sources.json)
+
+In the unrescaled spin chart the radion charges, in units of \(1/24\), are \(-1\) on \(\epsilon,\psi_\mu\), \(17\) on \(\psi_y\), \(12\) on \(B_2\), \(-18\) on the KK vector and internal diffeomorphism ghost, and \(-6\) on \(C_3\). The corresponding source weights have opposite sign. Thus, for example, the projected \(\psi_y^*\epsilon\,E^{-3}F_{yuvw}\) has charge zero in the classical action. An explicit exterior-algebra test switches to \(C'_3=C_3+C_1\wedge B_2\), where \(\delta C'_3=d\lambda'_2+F_2\wedge\lambda_1\), and checks the source pairing under the corresponding cotangent map. [Radion charges and gauge transport](B14_ordinary_chart.py)

@@ -1,0 +1,28 @@
+{
+  "gram": [
+    [
+      40,
+      10
+    ],
+    [
+      10,
+      24
+    ]
+  ],
+  "projections": {
+    "unit_holomorphic_divergence_delta_e_equals_minus_partial_c": {
+      "harmonic_coefficients": [
+        "-1/215",
+        "-7/86"
+      ],
+      "derivative_log_J": "-985271/22188"
+    },
+    "sum_C_bar_i_z_i_t": {
+      "harmonic_coefficients": [
+        "6/43",
+        "-5/86"
+      ],
+      "derivative_log_J": "7000985/155316"
+    }
+  }
+}

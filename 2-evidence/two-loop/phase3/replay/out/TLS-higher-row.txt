@@ -1,0 +1,9 @@
+$ cd work/two-loop-strategy && /usr/bin/python3 -B -X utf8 verify_higher_row.py
+# exit 0, 0.2 s
+--- stdout ---
+New complete row [28673, 20476, 19659, 37693, 53264, 21801, 16177, 56428, 23653]
+Five-column minor, residual, h0 adjustment modulo 65537 (28900, 15409, 12830)
+Five-soft pattern four Euler lower bound 2
+
+--- stderr ---
+

@@ -1,0 +1,2235 @@
+{
+  "status": "NON_GAUGE_CANDIDATE_WITH_EXACT_FINITE_CLOSURE",
+  "terms": [
+    {
+      "index": 54,
+      "coefficient": "1944",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 0,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "cdfg",
+            "f",
+            "abeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 55,
+      "coefficient": "336",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 1,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "acd",
+            "ce",
+            "bfgh",
+            "d",
+            "efgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 56,
+      "coefficient": "-180",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 2,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "abch",
+            "h",
+            "defg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 57,
+      "coefficient": "-180",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 3,
+        "gauge_pattern": {
+          "family": [
+            5,
+            0
+          ],
+          "blocks": [
+            "abcde",
+            "",
+            "ab",
+            "cfgh",
+            "f",
+            "degh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 58,
+      "coefficient": "144",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 4,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "abfg",
+            "d",
+            "cefg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 59,
+      "coefficient": "-2880",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 5,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "acd",
+            "ce",
+            "efgh",
+            "f",
+            "bdgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 60,
+      "coefficient": "-2880",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 6,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "acfg",
+            "f",
+            "bdeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 61,
+      "coefficient": "-4176",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 7,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "cdfg",
+            "a",
+            "befg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 62,
+      "coefficient": "-72",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 8,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "ac",
+            "bfgh",
+            "f",
+            "degh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 65,
+      "coefficient": "4896",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 11,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "cf",
+            "adgh",
+            "g",
+            "befh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 66,
+      "coefficient": "144",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 12,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "fh",
+            "abci",
+            "i",
+            "degh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 67,
+      "coefficient": "-96",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 13,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "gh",
+            "bcdi",
+            "g",
+            "efhi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 69,
+      "coefficient": "-70",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 15,
+        "gauge_pattern": {
+          "family": [
+            5,
+            0
+          ],
+          "blocks": [
+            "abcde",
+            "",
+            "fg",
+            "afgh",
+            "b",
+            "cdeh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 71,
+      "coefficient": "-120",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 17,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "ab",
+            "cfgh",
+            "d",
+            "efgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 72,
+      "coefficient": "96",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 18,
+        "gauge_pattern": {
+          "family": [
+            5,
+            0
+          ],
+          "blocks": [
+            "abcde",
+            "",
+            "fg",
+            "abch",
+            "d",
+            "efgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 73,
+      "coefficient": "7776",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 19,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "cf",
+            "adgh",
+            "e",
+            "bfgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 74,
+      "coefficient": "24",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 20,
+        "gauge_pattern": {
+          "family": [
+            2,
+            5
+          ],
+          "blocks": [
+            "ab",
+            "abcde",
+            "cd",
+            "fghi",
+            "f",
+            "eghi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 75,
+      "coefficient": "-678",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 21,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "defg",
+            "f",
+            "abcg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 76,
+      "coefficient": "-864",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 22,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "cdfh",
+            "h",
+            "abeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 77,
+      "coefficient": "-336",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 23,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "ah",
+            "bcdi",
+            "f",
+            "eghi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 78,
+      "coefficient": "576",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 24,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "defg",
+            "a",
+            "bcfg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 79,
+      "coefficient": "-3312",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 25,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "adfg",
+            "c",
+            "befg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 81,
+      "coefficient": "192",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 27,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "ah",
+            "bcdi",
+            "e",
+            "fghi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 82,
+      "coefficient": "24",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 28,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "hi",
+            "abcf",
+            "h",
+            "degi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 83,
+      "coefficient": "-216",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 29,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "ah",
+            "bcdi",
+            "h",
+            "efgi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 84,
+      "coefficient": "-3888",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 30,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "cf",
+            "adgh",
+            "b",
+            "efgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 85,
+      "coefficient": "360",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 31,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "abch",
+            "f",
+            "degh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 86,
+      "coefficient": "-384",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 32,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "acd",
+            "ce",
+            "efgh",
+            "b",
+            "dfgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 87,
+      "coefficient": "12",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 33,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "hi",
+            "abcf",
+            "g",
+            "dehi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 89,
+      "coefficient": "-12",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 35,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "hi",
+            "abcd",
+            "f",
+            "eghi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 90,
+      "coefficient": "105",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 36,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "cfgh",
+            "h",
+            "abde"
+          ]
+        }
+      }
+    },
+    {
+      "index": 92,
+      "coefficient": "1152",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 39,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "cdfh",
+            "a",
+            "begh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 93,
+      "coefficient": "576",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 40,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "cdfh",
+            "e",
+            "abgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 94,
+      "coefficient": "-24",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 42,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "cdeh",
+            "f",
+            "abgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 95,
+      "coefficient": "-288",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 43,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "abfh",
+            "h",
+            "cdeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 96,
+      "coefficient": "-288",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 44,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "abfh",
+            "c",
+            "degh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 97,
+      "coefficient": "84",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 53,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "cdeh",
+            "h",
+            "abfg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 102,
+      "coefficient": "-96",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 59,
+        "gauge_pattern": {
+          "family": [
+            5,
+            0
+          ],
+          "blocks": [
+            "abcde",
+            "",
+            "af",
+            "bcgh",
+            "g",
+            "defh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 105,
+      "coefficient": "2016",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 62,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "acfh",
+            "h",
+            "bdeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 107,
+      "coefficient": "384",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 64,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "bg",
+            "cdhi",
+            "h",
+            "efgi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 109,
+      "coefficient": "336",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 66,
+        "gauge_pattern": {
+          "family": [
+            5,
+            0
+          ],
+          "blocks": [
+            "abcde",
+            "",
+            "fg",
+            "abfh",
+            "h",
+            "cdeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 113,
+      "coefficient": "288",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 70,
+        "gauge_pattern": {
+          "family": [
+            5,
+            0
+          ],
+          "blocks": [
+            "abcde",
+            "",
+            "af",
+            "bcgh",
+            "d",
+            "efgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 117,
+      "coefficient": "-96",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 74,
+        "gauge_pattern": {
+          "family": [
+            5,
+            4
+          ],
+          "blocks": [
+            "abcde",
+            "afgh",
+            "bf",
+            "cgij",
+            "h",
+            "deij"
+          ]
+        }
+      }
+    },
+    {
+      "index": 118,
+      "coefficient": "132",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 75,
+        "gauge_pattern": {
+          "family": [
+            6,
+            1
+          ],
+          "blocks": [
+            "abcdef",
+            "g",
+            "hi",
+            "abgh",
+            "c",
+            "defi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 119,
+      "coefficient": "864",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 76,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "gh",
+            "bfgi",
+            "c",
+            "dehi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 120,
+      "coefficient": "-216",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 77,
+        "gauge_pattern": {
+          "family": [
+            6,
+            1
+          ],
+          "blocks": [
+            "abcdef",
+            "a",
+            "bg",
+            "cdhi",
+            "g",
+            "efhi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 122,
+      "coefficient": "216",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 79,
+        "gauge_pattern": {
+          "family": [
+            5,
+            4
+          ],
+          "blocks": [
+            "abcde",
+            "fghi",
+            "fg",
+            "abhj",
+            "c",
+            "deij"
+          ]
+        }
+      }
+    },
+    {
+      "index": 123,
+      "coefficient": "-192",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 80,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "bg",
+            "cghi",
+            "h",
+            "defi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 124,
+      "coefficient": "-576",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 81,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "af",
+            "cfgh",
+            "d",
+            "begh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 125,
+      "coefficient": "36",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 82,
+        "gauge_pattern": {
+          "family": [
+            6,
+            1
+          ],
+          "blocks": [
+            "abcdef",
+            "g",
+            "ah",
+            "bghi",
+            "c",
+            "defi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 130,
+      "coefficient": "16",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 87,
+        "gauge_pattern": {
+          "family": [
+            5,
+            4
+          ],
+          "blocks": [
+            "abcde",
+            "afgh",
+            "bi",
+            "fghj",
+            "i",
+            "cdej"
+          ]
+        }
+      }
+    },
+    {
+      "index": 132,
+      "coefficient": "384",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 89,
+        "gauge_pattern": {
+          "family": [
+            5,
+            4
+          ],
+          "blocks": [
+            "abcde",
+            "afgh",
+            "bf",
+            "cgij",
+            "d",
+            "ehij"
+          ]
+        }
+      }
+    },
+    {
+      "index": 135,
+      "coefficient": "70",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 94,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "gh",
+            "bghi",
+            "i",
+            "cdef"
+          ]
+        }
+      }
+    },
+    {
+      "index": 139,
+      "coefficient": "6",
+      "sector": "rho2DF",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 98,
+        "gauge_pattern": {
+          "family": [
+            2,
+            5
+          ],
+          "blocks": [
+            "ab",
+            "cdefg",
+            "hi",
+            "cdef",
+            "a",
+            "bghi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 151,
+      "coefficient": "1152",
+      "sector": "rho2DF",
+      "pattern": {
+        "family": [
+          5,
+          1,
+          1
+        ],
+        "blocks": [
+          "abcde",
+          "f",
+          "gh",
+          "g",
+          "af",
+          "b",
+          "cdeh"
+        ]
+      }
+    },
+    {
+      "index": 154,
+      "coefficient": "1728",
+      "sector": "rho2DF",
+      "pattern": {
+        "family": [
+          5,
+          1,
+          1
+        ],
+        "blocks": [
+          "abcde",
+          "f",
+          "ag",
+          "b",
+          "gh",
+          "f",
+          "cdeh"
+        ]
+      }
+    },
+    {
+      "index": 155,
+      "coefficient": "1152",
+      "sector": "rho2DF",
+      "pattern": {
+        "family": [
+          5,
+          1,
+          1
+        ],
+        "blocks": [
+          "abcde",
+          "f",
+          "ag",
+          "b",
+          "fh",
+          "h",
+          "cdeg"
+        ]
+      }
+    },
+    {
+      "index": 156,
+      "coefficient": "1728",
+      "sector": "rho2DF",
+      "pattern": {
+        "family": [
+          5,
+          1,
+          1
+        ],
+        "blocks": [
+          "abcde",
+          "a",
+          "bf",
+          "g",
+          "ch",
+          "h",
+          "defg"
+        ]
+      }
+    },
+    {
+      "index": 158,
+      "coefficient": "144",
+      "sector": "rho2DF",
+      "pattern": {
+        "family": [
+          5,
+          1,
+          1
+        ],
+        "blocks": [
+          "abcde",
+          "f",
+          "gh",
+          "a",
+          "fg",
+          "h",
+          "bcde"
+        ]
+      }
+    },
+    {
+      "index": 169,
+      "coefficient": "288",
+      "sector": "rho2DF",
+      "pattern": {
+        "family": [
+          5,
+          1,
+          1
+        ],
+        "blocks": [
+          "abcde",
+          "f",
+          "ag",
+          "f",
+          "gh",
+          "h",
+          "bcde"
+        ]
+      }
+    },
+    {
+      "index": 173,
+      "coefficient": "-5184",
+      "sector": "rho2DF",
+      "pattern": {
+        "family": [
+          5,
+          1,
+          1
+        ],
+        "blocks": [
+          "abcde",
+          "f",
+          "ag",
+          "b",
+          "gh",
+          "c",
+          "defh"
+        ]
+      }
+    },
+    {
+      "index": 224,
+      "coefficient": "-1152",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 0,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "cdfg",
+            "f",
+            "abeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 226,
+      "coefficient": "-288",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 2,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "abch",
+            "h",
+            "defg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 228,
+      "coefficient": "3456",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 4,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "abfg",
+            "d",
+            "cefg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 229,
+      "coefficient": "-1728",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 5,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "acd",
+            "ce",
+            "efgh",
+            "f",
+            "bdgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 230,
+      "coefficient": "-5760",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 6,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "acfg",
+            "f",
+            "bdeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 231,
+      "coefficient": "-2304",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 7,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "cdfg",
+            "a",
+            "befg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 235,
+      "coefficient": "-1152",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 11,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "cf",
+            "adgh",
+            "g",
+            "befh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 236,
+      "coefficient": "192",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 12,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "fh",
+            "abci",
+            "i",
+            "degh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 237,
+      "coefficient": "-768",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 13,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "gh",
+            "bcdi",
+            "g",
+            "efhi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 240,
+      "coefficient": "24",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 16,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "hi",
+            "abch",
+            "f",
+            "degi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 242,
+      "coefficient": "192",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 18,
+        "gauge_pattern": {
+          "family": [
+            5,
+            0
+          ],
+          "blocks": [
+            "abcde",
+            "",
+            "fg",
+            "abch",
+            "d",
+            "efgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 243,
+      "coefficient": "11520",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 19,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "cf",
+            "adgh",
+            "e",
+            "bfgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 245,
+      "coefficient": "-1728",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 21,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "defg",
+            "f",
+            "abcg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 246,
+      "coefficient": "-1152",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 22,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "cdfh",
+            "h",
+            "abeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 248,
+      "coefficient": "576",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 24,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "defg",
+            "a",
+            "bcfg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 249,
+      "coefficient": "-8640",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 25,
+        "gauge_pattern": {
+          "family": [
+            2,
+            1
+          ],
+          "blocks": [
+            "ab",
+            "c",
+            "de",
+            "adfg",
+            "c",
+            "befg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 252,
+      "coefficient": "-24",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 28,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "hi",
+            "abcf",
+            "h",
+            "degi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 254,
+      "coefficient": "-2304",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 30,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "cf",
+            "adgh",
+            "b",
+            "efgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 255,
+      "coefficient": "1728",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 31,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "abch",
+            "f",
+            "degh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 257,
+      "coefficient": "12",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 33,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "hi",
+            "abcf",
+            "g",
+            "dehi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 266,
+      "coefficient": "-576",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 42,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "cdeh",
+            "f",
+            "abgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 267,
+      "coefficient": "-768",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 43,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "abfh",
+            "h",
+            "cdeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 271,
+      "coefficient": "12",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 47,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "fg",
+            "hi",
+            "abch",
+            "i",
+            "defg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 274,
+      "coefficient": "192",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 50,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "gh",
+            "bcdi",
+            "i",
+            "efgh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 277,
+      "coefficient": "96",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 53,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "cdeh",
+            "h",
+            "abfg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 283,
+      "coefficient": "192",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 59,
+        "gauge_pattern": {
+          "family": [
+            5,
+            0
+          ],
+          "blocks": [
+            "abcde",
+            "",
+            "af",
+            "bcgh",
+            "g",
+            "defh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 286,
+      "coefficient": "3456",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 62,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "fg",
+            "acfh",
+            "h",
+            "bdeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 288,
+      "coefficient": "384",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 64,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "bg",
+            "cdhi",
+            "h",
+            "efgi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 290,
+      "coefficient": "768",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 66,
+        "gauge_pattern": {
+          "family": [
+            5,
+            0
+          ],
+          "blocks": [
+            "abcde",
+            "",
+            "fg",
+            "abfh",
+            "h",
+            "cdeg"
+          ]
+        }
+      }
+    },
+    {
+      "index": 291,
+      "coefficient": "-1152",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 67,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "gh",
+            "bcgi",
+            "d",
+            "efhi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 297,
+      "coefficient": "192",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 74,
+        "gauge_pattern": {
+          "family": [
+            5,
+            4
+          ],
+          "blocks": [
+            "abcde",
+            "afgh",
+            "bf",
+            "cgij",
+            "h",
+            "deij"
+          ]
+        }
+      }
+    },
+    {
+      "index": 302,
+      "coefficient": "384",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 80,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "bg",
+            "cghi",
+            "h",
+            "defi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 303,
+      "coefficient": "-576",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 81,
+        "gauge_pattern": {
+          "family": [
+            2,
+            3
+          ],
+          "blocks": [
+            "ab",
+            "cde",
+            "af",
+            "cfgh",
+            "d",
+            "begh"
+          ]
+        }
+      }
+    },
+    {
+      "index": 310,
+      "coefficient": "960",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 89,
+        "gauge_pattern": {
+          "family": [
+            5,
+            4
+          ],
+          "blocks": [
+            "abcde",
+            "afgh",
+            "bf",
+            "cgij",
+            "d",
+            "ehij"
+          ]
+        }
+      }
+    },
+    {
+      "index": 313,
+      "coefficient": "-576",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 92,
+        "gauge_pattern": {
+          "family": [
+            5,
+            2
+          ],
+          "blocks": [
+            "abcde",
+            "af",
+            "bg",
+            "cfhi",
+            "d",
+            "eghi"
+          ]
+        }
+      }
+    },
+    {
+      "index": 314,
+      "coefficient": "-576",
+      "sector": "FrhoDrho",
+      "pattern": {
+        "kind": "Q0_gauge_projection",
+        "index": 93,
+        "gauge_pattern": {
+          "family": [
+            5,
+            4
+          ],
+          "blocks": [
+            "abcde",
+            "fghi",
+            "af",
+            "bcgj",
+            "h",
+            "deij"
+          ]
+        }
+      }
+    }
+  ],
+  "support": 97,
+  "maximum_coefficient_bits": 14,
+  "reduction_order": "high_gamma_first",
+  "starting_kernel_column": 1,
+  "finite_closure_cases_per_sector": 100,
+  "finite_closure_equations": 800,
+  "gauge_rank": 42,
+  "augmented_witness_rank": 43,
+  "prime": 2147483629,
+  "universal_closure": "NOT_PROVED",
+  "actual_I8_coefficient": "NOT_DETERMINED",
+  "argument": "Isolate a non-gauge finite-kernel candidate; universal closure remains open.\n\nThe exact finite kernel has43 dimensions, while the certified full C1\ngauge image has42. Common evaluations identify the gauge subspace inside\nthat finite kernel. Reduction by this exact gauge image gives an explicit\ncandidate. Non-exactness is certified by a nonzero evaluation minor;\nclosure is checked on100 admissible cases per target sector, not proved\nas a universal tensor identity.\n",
+  "seconds": 10.552369594573975
+}

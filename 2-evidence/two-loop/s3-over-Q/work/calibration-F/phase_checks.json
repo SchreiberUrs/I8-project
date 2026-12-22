@@ -1,0 +1,49 @@
+{
+ "frame_det_d=0": [
+  0.0,
+  1.0
+ ],
+ "frame_det_d=1": [
+  -1.0,
+  0.0
+ ],
+ "frame_det_d=2": [
+  0.0,
+  -1.0
+ ],
+ "frame_det_d=3": [
+  1.0,
+  0.0
+ ],
+ "frame_det_d=5": [
+  -1.0,
+  0.0
+ ],
+ "db^dz / dx^dy": [
+  0.0,
+  1.0
+ ],
+ "P0": {
+  "RS": "-11*hbar**2*lambda**2/(8*omega**4)",
+  "graphs": "-11*hbar**2*lambda**2/(8*omega**4)",
+  "equal": true
+ },
+ "P1": {
+  "c1": "I*hbar",
+  "c3": "-I*hbar**3/4",
+  "c3/c1": "-hbar**2/4"
+ },
+ "P3": {
+  "loop": "(0.0 + 0.079577471545947667884j)",
+  "loop/tree physical": "(1.0 + 0.0j)",
+  "loop/tree real weight": "(0.0 + 1.0j)"
+ },
+ "P4": "4*pi**2/k**3 - pi**2/k**2 + 2 + O(k**(-4), (k, oo))",
+ "I8": {
+  "H2": "64",
+  "L_chain": "-1/972",
+  "target_chain": "-9/512",
+  "L_phys": "1/972",
+  "target_phys": "9/512"
+ }
+}

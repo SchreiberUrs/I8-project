@@ -1,0 +1,35 @@
+{
+  "background_masks": 128,
+  "exact_zero_scalar_residuals": 2883584,
+  "identity": "sum_{s+t=m} H_RS,s(k+P_t) D_SUSY,t(k) = 0 on the full bosonic classical background. H_RS is the un-gauge-fixed Euler Hessian with its CJS Pauli term. D_SUSY is the local spacetime gravitino variation in the symmetric vielbein gauge.",
+  "local_spinor_parameters": 32,
+  "routes": [
+    [
+      2,
+      -1,
+      1,
+      3,
+      2,
+      1,
+      2,
+      1,
+      -1,
+      3,
+      1
+    ],
+    [
+      1,
+      2,
+      -2,
+      1,
+      3,
+      -1,
+      2,
+      3,
+      -2,
+      1,
+      2
+    ]
+  ],
+  "vector_spinor_components": 352
+}

@@ -1,0 +1,67 @@
+{
+ "D1 printed = correct - 1/(N(N+2))": true,
+ "D1 printed at N=2": [
+  "-3/8",
+  "1/8"
+ ],
+ "D1 printed satisfies trace eqs (linearised)": [
+  "-1/N",
+  "-1/N"
+ ],
+ "N=2 (alpha_prime,beta_prime)": [
+  "-1/4",
+  "1/4"
+ ],
+ "Wishart E[uv]": "nu*(K11*K22*nu + 2*K12**2)",
+ "Wishart E[w^2]": "nu*(K11*K22 + K12**2*nu + K12**2)",
+ "alpha'(0)": "-2/(N*(N - 1)*(N + 2))",
+ "alpha(rho)": "rho*(N*rho + rho - 2)/(N*(N - 1)*(N + 2))",
+ "beta'(0)": "1/((N - 1)*(N + 2))",
+ "beta(rho)": "rho*(N - rho)/(N*(N - 1)*(N + 2))",
+ "correct satisfies linearised trace eqs": [
+  "0",
+  "0"
+ ],
+ "degree4_open_index": {
+  "2": {
+   "avg_then_wishart": [
+    "nu*(3*K11*K22*nu - 2*K11*K22 - 2*K12**2*nu + 4*K12**2)/8",
+    "-nu*(K11*K22*nu - 2*K11*K22 - 2*K12**2*nu)/8",
+    "-nu*(K11*K22*nu - 2*K11*K22 - 2*K12**2*nu)/8"
+   ],
+   "equal": true,
+   "projector_model": [
+    "nu*(3*K11*K22*nu - 2*K11*K22 - 2*K12**2*nu + 4*K12**2)/8",
+    "-nu*(K11*K22*nu - 2*K11*K22 - 2*K12**2*nu)/8",
+    "-nu*(K11*K22*nu - 2*K11*K22 - 2*K12**2*nu)/8"
+   ]
+  },
+  "3": {
+   "avg_then_wishart": [
+    "nu*(2*K11*K22*nu - K11*K22 - K12**2*nu + 3*K12**2)/15",
+    "-nu*(K11*K22*nu - 3*K11*K22 - 3*K12**2*nu - K12**2)/30",
+    "-nu*(K11*K22*nu - 3*K11*K22 - 3*K12**2*nu - K12**2)/30"
+   ],
+   "equal": true,
+   "projector_model": [
+    "nu*(2*K11*K22*nu - K11*K22 - K12**2*nu + 3*K12**2)/15",
+    "-nu*(K11*K22*nu - 3*K11*K22 - 3*K12**2*nu - K12**2)/30",
+    "-nu*(K11*K22*nu - 3*K11*K22 - 3*K12**2*nu - K12**2)/30"
+   ]
+  },
+  "4": {
+   "avg_then_wishart": [
+    "nu*(5*K11*K22*nu - 2*K11*K22 - 2*K12**2*nu + 8*K12**2)/72",
+    "-nu*(K11*K22*nu - 4*K11*K22 - 4*K12**2*nu - 2*K12**2)/72",
+    "-nu*(K11*K22*nu - 4*K11*K22 - 4*K12**2*nu - 2*K12**2)/72"
+   ],
+   "equal": true,
+   "projector_model": [
+    "nu*(5*K11*K22*nu - 2*K11*K22 - 2*K12**2*nu + 8*K12**2)/72",
+    "-nu*(K11*K22*nu - 4*K11*K22 - 4*K12**2*nu - 2*K12**2)/72",
+    "-nu*(K11*K22*nu - 4*K11*K22 - 4*K12**2*nu - 2*K12**2)/72"
+   ]
+  }
+ }
+}
+result sha256: 87cfbdc12573771c7743e38ee595a684915ebddbdf80690881ab9d247ca7e39f

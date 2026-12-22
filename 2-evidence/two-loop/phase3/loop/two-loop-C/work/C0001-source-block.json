@@ -1,0 +1,91 @@
+{
+ "common_shift_coefficients": {
+  "nonzero": 0,
+  "distributions": 5760,
+  "direction_triples": 90
+ },
+ "w_quotient_basis_unit_spinors": [
+  8,
+  16,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "interpolation_points": [
+  -11,
+  -10,
+  -9,
+  -8,
+  -7,
+  -6,
+  -5,
+  -4,
+  -3,
+  -2,
+  -1,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "check_point": 13,
+ "results": {
+  "None": {
+   "nonzero_alternating_components": 0,
+   "of": 84,
+   "lowest_normal_order": null,
+   "leading_components": {},
+   "leading_component_count": 0
+  },
+  "vertical": {
+   "nonzero_alternating_components": 3,
+   "of": 84,
+   "lowest_normal_order": 9,
+   "leading_components": {
+    "(4, 5, 7)": "1990656"
+   },
+   "leading_component_count": 1
+  },
+  "transverse_b": {
+   "nonzero_alternating_components": 0,
+   "of": 84,
+   "lowest_normal_order": null,
+   "leading_components": {},
+   "leading_component_count": 0
+  },
+  "generic": {
+   "nonzero_alternating_components": 74,
+   "of": 84,
+   "lowest_normal_order": 3,
+   "leading_components": {
+    "(4, 5, 7)": "-31850496",
+    "(5, 7, 8)": "29859840"
+   },
+   "leading_component_count": 2
+  }
+ },
+ "omega_dependence_check": [
+  {
+   "t": 2,
+   "unimodular_mixing_invariant": true,
+   "linear_in_each_vector": true
+  },
+  {
+   "t": -3,
+   "unimodular_mixing_invariant": true,
+   "linear_in_each_vector": true
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "seed": 7,
+ "kappa_is_half_norm2": 0.0,
+ "tau_star_over_eps": [
+  0.8696171724682855,
+  -1.485311722564475
+ ],
+ "1_alpha_eps_err": 4.918412874151583e-16,
+ "1_purity_all_orders": 7.605245022195042e-16,
+ "2_lam_prime_closed_form_err": 1.0325239583372456e-15,
+ "2_theta_shift_closed_form_err": 1.3755505110559595e-15,
+ "2_rho_squared": 3.780742163385255e-18,
+ "3_berezin_avg_vs_formula_rel_err": 1.4632375864950525e-15,
+ "3_size_of_nilpotent_part_rel": 0.5868018946846231,
+ "3_theta_shift_avg_is_zero": 0.0
+}

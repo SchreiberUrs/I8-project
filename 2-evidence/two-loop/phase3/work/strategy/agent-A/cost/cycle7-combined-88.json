@@ -1,0 +1,90 @@
+{
+  "memo": "88",
+  "original": 2367303399172610.5,
+  "lower_source": "cycle6-midhub-portfolio-88.json",
+  "lower_graphs": 1874228347093671.5,
+  "lower_shared_periods": 3306654384506.567,
+  "lower_ceiling": 2200867,
+  "small": {
+    "name": "one center / single-site-rule-0-cheap",
+    "upper": 33763546603521.113,
+    "upper_nodes": 64680,
+    "strict_products": 231,
+    "kind": "small",
+    "source": "single-site-rule-0-cheap.json",
+    "total": 1911298548081699.0,
+    "ceiling": 2265547
+  },
+  "alternative": {
+    "name": "one mixed singleton / ternary-upper-lines-0-cheap",
+    "upper": 16105067967579.922,
+    "upper_nodes": 29960,
+    "strict_products": 107,
+    "kind": "large",
+    "source": "ternary-upper-lines-0-cheap.json",
+    "total": 1893640069445758.0,
+    "ceiling": 2230827
+  },
+  "smallest_support": {
+    "name": "one mixed singleton / ternary-upper-lines-0-cheap",
+    "upper": 16105067967579.922,
+    "upper_nodes": 29960,
+    "strict_products": 107,
+    "kind": "large",
+    "source": "ternary-upper-lines-0-cheap.json",
+    "total": 1893640069445758.0,
+    "ceiling": 2230827
+  },
+  "offers": [
+    {
+      "name": "sixteen centered wave pairs",
+      "upper": 36943883710013.664,
+      "upper_nodes": 67852,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "passive-ghost-pure.json",
+      "total": 1914478885188191.8,
+      "ceiling": 2268719
+    },
+    {
+      "name": "sixteen centers with mixed singletons",
+      "upper": 25057145974380.53,
+      "upper_nodes": 44584,
+      "strict_products": 152,
+      "kind": "large",
+      "source": "passive-ghost-mixed.json",
+      "total": 1902592147452558.5,
+      "ceiling": 2245451
+    },
+    {
+      "name": "one center / single-site-rule-0-cheap",
+      "upper": 33763546603521.113,
+      "upper_nodes": 64680,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "single-site-rule-0-cheap.json",
+      "total": 1911298548081699.0,
+      "ceiling": 2265547
+    },
+    {
+      "name": "cost-ordered mix / single-site-rule-0-cheap",
+      "upper": 33784973552710.71,
+      "upper_nodes": 64704,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "single-site-rule-0-cheap.json",
+      "total": 1911319975030888.8,
+      "ceiling": 2265571
+    },
+    {
+      "name": "one mixed singleton / ternary-upper-lines-0-cheap",
+      "upper": 16105067967579.922,
+      "upper_nodes": 29960,
+      "strict_products": 107,
+      "kind": "large",
+      "source": "ternary-upper-lines-0-cheap.json",
+      "total": 1893640069445758.0,
+      "ceiling": 2230827
+    }
+  ]
+}

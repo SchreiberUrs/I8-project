@@ -1,0 +1,32 @@
+{
+  "grouped_nonzero": 243,
+  "grouped_orbits": 243,
+  "measured_stages": [
+    [
+      "five_metric_principal_variations",
+      "B21_pair_hh_spin.py kinetic"
+    ],
+    [
+      "off_shell_Einstein_variations",
+      "B21_pair_hh_einstein.py prepare"
+    ],
+    [
+      "explicit_bilinear_spin_variations",
+      "B21_pair_hh_spin.py spin"
+    ],
+    [
+      "full_paired_central_Hessian",
+      "B21_pair_hh_einstein.py assemble"
+    ],
+    [
+      "direct_two_metric_Taylor_and_Einstein_checks",
+      "B21_central_hh_check.py"
+    ],
+    [
+      "all_central_paired_HH_sews_and_controls",
+      "B21_central_hh.py"
+    ]
+  ],
+  "read_boundary": "All stages start from the physical waves, stationary trees, core Hessians and period banks already charged in the continuous core. The central HH calculation additionally reuses the separately timed metric-spin Hessian input and explicit metric-spin Hessian. Include that dependency whenever using the central timing.",
+  "signed_total_over_pi": "-207045067051603646634128539102349383758132140835576596238790332287188743978302726389849132586308657027856773161302001953125/48422451320625863534132863906430125750427647313113933191891918839182513898624069624948736"
+}

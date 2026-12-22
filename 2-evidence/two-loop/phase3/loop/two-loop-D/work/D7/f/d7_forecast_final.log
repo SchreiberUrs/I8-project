@@ -1,0 +1,9 @@
+A|B|None     (x6) deg 8 points  7330  total 0.122 s/pt, kernel 0.033 s/pt  -> 10763 s (kernel only 2906 s)
+A|C|None     (x2) deg 8 points  7330  total 0.409 s/pt, kernel 0.222 s/pt  -> 12049 s (kernel only 6544 s)
+C|A|None     (x2) deg 8 points  7330  total 0.231 s/pt, kernel 0.098 s/pt  -> 6803 s (kernel only 2877 s)
+C|C|(1, 2)   (x2) deg 8 points  7330  total 2.104 s/pt, kernel 0.917 s/pt  -> 61972 s (kernel only 26993 s)
+x|A|None     (x8) deg 6 points  1732  total 0.273 s/pt, kernel 0.147 s/pt  -> 7696 s (kernel only 4149 s)
+x|C|None     (x2) deg 6 points  1732  total 1.888 s/pt, kernel 0.944 s/pt  -> 13323 s (kernel only 6664 s)
+C|x|None     (x2) deg 6 points  1732  total 1.479 s/pt, kernel 0.874 s/pt  -> 10433 s (kernel only 6164 s)
+x|y|None     (x2) deg 4 points   300  total 1.245 s/pt, kernel 0.850 s/pt  -> 1654 s (kernel only 1129 s)
+gauge1 forecast, two primes + verification: 124693 s = 1.44 CPU-days;  kernel only: 57425 s = 0.66 CPU-days

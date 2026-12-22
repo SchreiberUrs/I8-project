@@ -1,0 +1,91 @@
+{
+  "seed": 2,
+  "stages": [
+    {
+      "degree": 1,
+      "full_columns": 9,
+      "old_relation_quotient": 9,
+      "new_independent_relations": 0,
+      "dimension": 9
+    },
+    {
+      "degree": 2,
+      "full_columns": 45,
+      "old_relation_quotient": 45,
+      "new_independent_relations": 11,
+      "dimension": 34
+    },
+    {
+      "degree": 3,
+      "full_columns": 165,
+      "old_relation_quotient": 105,
+      "new_independent_relations": 39,
+      "dimension": 66
+    },
+    {
+      "degree": 4,
+      "full_columns": 495,
+      "old_relation_quotient": 143,
+      "new_independent_relations": 77,
+      "dimension": 66
+    },
+    {
+      "degree": 5,
+      "full_columns": 1287,
+      "old_relation_quotient": 110,
+      "new_independent_relations": 76,
+      "dimension": 34
+    },
+    {
+      "degree": 6,
+      "full_columns": 3003,
+      "old_relation_quotient": 43,
+      "new_independent_relations": 34,
+      "dimension": 9
+    },
+    {
+      "degree": 7,
+      "full_columns": 6435,
+      "old_relation_quotient": 8,
+      "new_independent_relations": 7,
+      "dimension": 1
+    },
+    {
+      "degree": 8,
+      "full_columns": 12870,
+      "old_relation_quotient": 0,
+      "new_independent_relations": 0,
+      "dimension": 0
+    }
+  ],
+  "columns_as_32_bit_integers": [
+    771139903,
+    2642041024,
+    2617666008,
+    383499600,
+    1118115051,
+    2630388042,
+    1931898564,
+    647248653,
+    3339934401
+  ],
+  "full_degree_eight_rank_lower_bound_mod_two": 12870,
+  "top_product_pairing_ranks_mod_two": [
+    1,
+    9,
+    34,
+    66,
+    66,
+    34,
+    9,
+    1
+  ],
+  "usual_cone_Artinian_length": 220,
+  "reduced_theta_directions": 9,
+  "finite_complex_coefficient_dimension": 112640,
+  "top_trace_lambda_theta": [
+    7,
+    9
+  ],
+  "measured_two_loop_coefficients": 0
+}

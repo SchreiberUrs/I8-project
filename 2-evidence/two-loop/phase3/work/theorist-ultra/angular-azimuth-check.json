@@ -1,0 +1,31 @@
+{
+  "azimuth_pairs": 61,
+  "first_angle": "2*pi*t/61",
+  "second_angle": "2*pi*11*t/61",
+  "equal_weight": "1/61",
+  "tested_frequency_count": 221,
+  "minimum_alias_l1": 11,
+  "first_aliases": [
+    [
+      -6,
+      -5
+    ],
+    [
+      -5,
+      6
+    ],
+    [
+      5,
+      -6
+    ],
+    [
+      6,
+      5
+    ]
+  ],
+  "moment_matrix_rank_lower_bound": 61,
+  "latitude_orbits": 4,
+  "principal_latitude_choices_per_orbit": 4,
+  "frame_averaged_plane_ceiling": 976,
+  "rank_seven_cubature_sha256": "b35c93b503974fe0a7b07a3f0ebcef83df477798a6ba8222818c62842a996183"
+}

@@ -1,0 +1,17 @@
+{
+  "session_end_utc": "2026-11-20T15:14:33+00:00",
+  "session_start_utc": "2026-11-20T15:07:37+00:00",
+  "stage_seconds": {
+    "all_central_paired_HH_sews_and_controls": 29.6092622000142,
+    "direct_two_metric_Taylor_and_Einstein_checks": 8.040107000037096,
+    "explicit_bilinear_spin_variations": 274.7763030999922,
+    "five_metric_principal_variations": 13.01657370000612,
+    "full_paired_central_Hessian": 24.33848079998279,
+    "off_shell_Einstein_variations": 79.44956430001184
+  },
+  "stages_resumed_from_identical_archived_outputs": [
+    0
+  ],
+  "sum_successful_stage_seconds": 429.23029110004427,
+  "wall_seconds_this_session": 416.258489299973
+}

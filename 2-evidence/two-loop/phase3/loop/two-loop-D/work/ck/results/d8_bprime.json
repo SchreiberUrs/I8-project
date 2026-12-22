@@ -1,0 +1,87 @@
+{
+ "prime": 1048573,
+ "1": {
+  "0": {
+   "DD_anti_equal": false,
+   "DD_anti_opposite": false,
+   "DD_anti_ratio": [
+    "-1002/185",
+    "-1019/59",
+    "-1025/181",
+    "-1045/238"
+   ],
+   "trace_ck": "0",
+   "trace_k": "0",
+   "N_equal": false,
+   "N_opposite": false,
+   "N_ratio": [
+    "-1478/89",
+    "-153/334",
+    "-156/311",
+    "-1643/22"
+   ]
+  },
+  "1": {
+   "DD_anti_equal": false,
+   "DD_anti_opposite": false,
+   "DD_anti_ratio": [
+    "-1005/187",
+    "-1021/171",
+    "-103/168",
+    "-1039/228"
+   ],
+   "trace_ck": "0",
+   "trace_k": "0",
+   "N_equal": false,
+   "N_opposite": false,
+   "N_ratio": [
+    "-1259/339",
+    "-1689/325",
+    "-1883/197",
+    "-19/173"
+   ]
+  }
+ },
+ "2": {
+  "0": {
+   "DD_anti_equal": false,
+   "DD_anti_opposite": false,
+   "DD_anti_ratio": [
+    "-1007/138",
+    "-1009/157",
+    "-1032/307",
+    "-1090/157"
+   ],
+   "trace_ck": "0",
+   "trace_k": "0",
+   "N_equal": false,
+   "N_opposite": false,
+   "N_ratio": [
+    "-1079/109",
+    "-1367/169",
+    "-1416/133",
+    "-1477/93"
+   ]
+  },
+  "1": {
+   "DD_anti_equal": false,
+   "DD_anti_opposite": false,
+   "DD_anti_ratio": [
+    "-1001/228",
+    "-101/38",
+    "-1051/222",
+    "-1058/93"
+   ],
+   "trace_ck": "0",
+   "trace_k": "0",
+   "N_equal": false,
+   "N_opposite": false,
+   "N_ratio": [
+    "-1640/281",
+    "-2/3",
+    "-2046/313",
+    "-2479/70"
+   ]
+  }
+ }
+}

@@ -1,0 +1,5 @@
+start p1p1 gauge1 test 23:58:31
+start p1p1 gauge1 test 00:00:06
+x|y|None deg 4 points 300 index [1, 0, 0, 1, 1] terms 98 maxbits 24 primes 2 39s 00:00:45
+C|x|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 340 maxbits 24 primes 2 46s 00:00:52
+wrote d6_numer_p1p1_gauge1_test.json sha256: a270dd21dbe274e6e89d2f42c7b9c05fcd1f95df5ad6e7df54e2f516fd5d2bc7

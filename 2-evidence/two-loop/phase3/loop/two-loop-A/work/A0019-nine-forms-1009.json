@@ -1,0 +1,21 @@
+{
+  "prime": 1009,
+  "rows": [
+    {
+      "seed": 0,
+      "recipe": [
+        6,
+        5,
+        3,
+        0,
+        3
+      ],
+      "value": 218,
+      "nonzero_fixtures": 262
+    }
+  ],
+  "all_cs_comparisons": 14784,
+  "prepare_seconds": 2.903499300009571,
+  "seconds": 4.592816799995489,
+  "convention": "common eleven-volume orientation and exterior inner product factors stripped"
+}

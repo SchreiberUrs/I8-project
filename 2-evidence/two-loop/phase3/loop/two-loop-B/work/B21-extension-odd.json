@@ -1,0 +1,48 @@
+{
+  "grouped_nonzero": 1728,
+  "grouped_orbits": 2106,
+  "measured_stages": [
+    [
+      "all_metric_spinor_input",
+      "B21_metric_spin_inputs.py"
+    ],
+    [
+      "local_metric_spinor_derivatives",
+      "B21_metric_spin.py local"
+    ],
+    [
+      "full_metric_spinor_Hessian",
+      "B21_metric_spin.py build"
+    ],
+    [
+      "independent_metric_spinor_Euler_controls",
+      "B21_metric_spin_check.py"
+    ],
+    [
+      "odd_projected_periods",
+      "B21_odd_periods.py"
+    ],
+    [
+      "odd_pilot_sews",
+      "B21_odd_metric.py --masks 127,32 --rebuild"
+    ],
+    [
+      "independent_pilot_normalization",
+      "B21_odd_metric.py --masks 127,32 --aggregate --label odd-metric-pilot"
+    ],
+    [
+      "all_odd_sews",
+      "B21_odd_metric.py --masks all --rebuild"
+    ],
+    [
+      "sum_odd_sews",
+      "B21_odd_metric.py --aggregate"
+    ],
+    [
+      "dense_odd_controls",
+      "B21_odd_check.py"
+    ]
+  ],
+  "read_boundary": "All stages start from the physical waves, stationary trees, core Hessians and period banks already charged in the continuous core. The central HH calculation additionally reuses the separately timed metric-spin Hessian input and explicit metric-spin Hessian. Include that dependency whenever using the central timing.",
+  "signed_total_over_pi": "2164327844106634338781882090268702856941624811538989086709744723298738256898303460287040467263535651844487828590487574898384801664265851171698898069293395891397027812530875/59480877367472721099955402889567076090996900179440648593558316791496125329948189326552989979523110363128983541334870302571181408256"
+}

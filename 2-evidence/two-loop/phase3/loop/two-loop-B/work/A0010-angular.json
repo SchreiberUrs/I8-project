@@ -1,0 +1,53 @@
+{
+  "tested_channels": 224,
+  "root_checks": [
+    {
+      "leg": 3,
+      "nonconstant_channels": 45,
+      "soft_pair_roots": [
+        "87/134",
+        "10/49",
+        "2/5",
+        "99/293",
+        "-3/4",
+        "9/34"
+      ]
+    },
+    {
+      "leg": 4,
+      "nonconstant_channels": 45,
+      "soft_pair_roots": [
+        "-41/800",
+        "-177/3265",
+        "-2/7",
+        "-99/1783",
+        "-21/314",
+        "-88/1699"
+      ]
+    },
+    {
+      "leg": 5,
+      "nonconstant_channels": 45,
+      "soft_pair_roots": [
+        "-4/107",
+        "-28/37",
+        "3/22",
+        "-1/8",
+        "7/29",
+        "-35/4"
+      ]
+    },
+    {
+      "leg": 6,
+      "nonconstant_channels": 45,
+      "soft_pair_roots": [
+        "-81/344",
+        "-15/389",
+        "2/3",
+        "-45/517",
+        "264/1523",
+        "-15/26"
+      ]
+    }
+  ]
+}

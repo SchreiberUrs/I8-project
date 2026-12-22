@@ -1,0 +1,6 @@
+ambient (0, 0, 2, 0, 4, -2, 0) Thiele points needed 14 degrees 7 6 verified on 26 further points
+ambient (0, 1, 0, 0, 3, 0, -1) Thiele points needed 24 degrees 12 11 verified on 16 further points
+regmut (0, 0, 2, 0, 4, -2, 0) Thiele points needed 16 degrees 8 7 verified on 24 further points
+regmut (0, 1, 0, 0, 3, 0, -1) Thiele points needed 24 degrees 12 11 verified on 16 further points
+plane zero at all 40 points: True
+result sha256: 5ad30a6bea35689ed8a651aa3e5b0f155d08c8fdcb7fb5010632e4a377108738

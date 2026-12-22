@@ -1,0 +1,15 @@
+# Pulling the trace detector back to the actual sewn source
+
+At n>=3 the 17:01 detector can be evaluated directly on S, without constructing V0,V1 or an ordinary B2 for S. The following three TRANSPOSE solves always exist for every admissible (lambda,mu); they depend only on the homogeneous charge and CE maps. Use consistent commuting totalization signs and transpose with respect to ordinary graded-dual bases on each fixed degree.
+
+(1) At arity m0+2 solve d_sym,2^* L1 = tr^*lambda. Existence: lambda kills the image tr d_sym,3 by its Pfaffian equations. The symmetric row has H2=0 here by 15:56 (total -3, n>=3). Thus tr^*lambda annihilates ker d_sym,2. In finite dimensions this is exactly the image of the transpose.
+
+(2) At arity m0+1 solve d1^* L0 = delta^* L1. The right side annihilates im d_sym,2 because d_sym,2^* delta^* L1 = tr^* delta^*lambda=0. It therefore annihilates ker d1, since ambient H1=0 at this arity (total -2). Again the transpose solve exists.
+
+(3) At arity m0 solve Qvol^* F=delta^* L0, with F a functional on the physical source degree. We have d1^* delta^* L0=0 by (delta^*)^2=0 and the preceding solve. The invariant coinvariant/volume isomorphism of 15:56 identifies im d1=ker Qvol on the relevant invariant pieces. Thus F exists. All three solves can be performed on the invariant total tensors using exact reductive projections.
+
+Pairing each solve with Qvol V0=S, d1 V1=delta V0 and d_sym,2 B2=delta V1 gives
+    F(S) = L0(delta V0) = L1(delta V1) = lambda(tr B2).
+In particular the value is independent of every choice in these three dual solves; different pullbacks may act differently on unrelated cochains. The first Pluecker obstruction for an actual closed sewn source is zero precisely if every one of these F gives zero. This specifies a set of direct linear tests on the physical arity-m0 source with no arbitrary unphysical choice of lift in the reported scalar. The right hand side source is the lower-order sewing sum under the previous induction equations. Its evaluation is linear channel by channel and preserves symbolic c. It has not been evaluated for all orders, and the second harmonic obstruction and global/natural lift are still open.
+
+To test both levels without intermediate choices, the 17:00 augmented block map has transpose kernel given by Qvol^*F+delta^*L0=0, -d1^*L0+delta^*L1=0, -d2^*L1+delta^*L2=0, d3^*L2=0 (flip F sign if desired). Pair just F with S. These last equations use harmonic d2,d3 throughout, work for n>=2, and test simultaneous existence of all harmonic lifts by 16:54. The refined first-obstruction solves above recover the specific five-functional trace channel and prove its extension to F. Next use the exterior-charge form of these equations or the lower-order residue formula to evaluate the resulting F on the sewn S, not merely on a generic cochain. c symbolic. Next regular checkpoint 20:38:07 UTC.

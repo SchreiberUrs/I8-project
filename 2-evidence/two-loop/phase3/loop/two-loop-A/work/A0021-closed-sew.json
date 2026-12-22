@@ -1,0 +1,158 @@
+{
+  "rank": 8,
+  "full_ordinary_graph_family": "Two CJS cubic CS ends. A single alternating C/RS path carries all four external gravitini in every Grassmann-signed order, using the complete mixed Pauli Hessian. A second C path carries the four fixed metric waves in all ordered set partitions of the complete Maxwell Hessian. The third C path carries the complete one-metric Maxwell vertex on the fifth graviton.",
+  "first_loop_momenta": [
+    [
+      0,
+      3,
+      1,
+      -1,
+      3,
+      -3,
+      3,
+      3,
+      -2,
+      -3,
+      -2
+    ],
+    [
+      -2,
+      2,
+      -1,
+      2,
+      1,
+      1,
+      3,
+      1,
+      1,
+      3,
+      -1
+    ],
+    [
+      2,
+      -5,
+      0,
+      -1,
+      -4,
+      2,
+      -6,
+      -4,
+      1,
+      0,
+      3
+    ]
+  ],
+  "last_loop_momenta": [
+    [
+      -9,
+      -3,
+      4,
+      14,
+      3,
+      -12,
+      6,
+      -6,
+      -41,
+      -3,
+      -2
+    ],
+    [
+      7,
+      14,
+      -1,
+      -10,
+      1,
+      7,
+      6,
+      13,
+      25,
+      3,
+      -1
+    ],
+    [
+      2,
+      -11,
+      -3,
+      -4,
+      -4,
+      5,
+      -12,
+      -7,
+      16,
+      0,
+      3
+    ]
+  ],
+  "internal_masses_by_path": [
+    [
+      14,
+      8,
+      -16,
+      68,
+      1080,
+      1320,
+      2280,
+      2610,
+      -962,
+      -746,
+      -1664,
+      -1358,
+      -2110,
+      -1648,
+      -1582,
+      -1030
+    ],
+    [
+      17,
+      47,
+      113,
+      125,
+      -7,
+      -85,
+      -55,
+      -151,
+      41,
+      17,
+      119,
+      77,
+      -37,
+      -169,
+      -103,
+      -253
+    ],
+    [
+      75,
+      207
+    ]
+  ],
+  "compiled_updates": [
+    32,
+    57,
+    1
+  ],
+  "literal_nonzero_ordered_flags": [
+    24,
+    61,
+    1
+  ],
+  "summed_oriented_routings": 1464,
+  "CS_support": [
+    89040,
+    92400
+  ],
+  "nonzero_slices": [
+    164,
+    164
+  ],
+  "ordered_final_slice_hashes": [
+    "ba68c3646190b5d28150f6cbcf5428b0fd0d718bc59e5a0220b0529d972bbbda",
+    "439f0a6b06b2a63cf5326cfbf98186e7f0ed76f721520da7343b72bdf1e7f92c"
+  ],
+  "exact_stripped_integrand": "47720714380865984043400166685302152800343388562063368463378095239177/150938561705362097911560013414637914800393561975000000",
+  "reverse_full_contraction": "47720714380865984043400166685302152800343388562063368463378095239177/150938561705362097911560013414637914800393561975000000",
+  "spin_path_seconds": 0.9786658000084572,
+  "metric_paths_seconds": 1.2487822999828495,
+  "both_closed_sews_seconds": 22.797739100002218,
+  "seconds": 25.025187699997332,
+  "normalization": "Free form unit, full 1/81 RS numerator, unscaled alternating Pauli tensor of A12 and unit exterior CS endpoints. Common CJS coupling and parent graph factors stripped. This is a finite rational integrand at two routed momenta, before the UV integrations."
+}

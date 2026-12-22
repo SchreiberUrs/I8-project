@@ -1,0 +1,15 @@
+{
+ "invariant_degrees": 8,
+ "primal_cycles": 12,
+ "dual_dimension": 135,
+ "successive_charge_maxima": [
+  10,
+  10,
+  10,
+  10,
+  12,
+  20,
+  12,
+  0
+ ]
+}

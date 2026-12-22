@@ -1,0 +1,9 @@
+dim C^0(D0 = 16, R-neutral) = 87
+24 points: {'h0': 3, 'rank_grav_of_invariants': 3, 'rank_grav_of_C0': 4, 'rank_monomials': 15, 'rank_bose': 4, 'rank_bose_with_invariants': 4, 'rank_bose_with_C0': 4}
+48 points: {'h0': 3, 'rank_grav_of_invariants': 3, 'rank_grav_of_C0': 4, 'rank_monomials': 15, 'rank_bose': 4, 'rank_bose_with_invariants': 4, 'rank_bose_with_C0': 4}
+
+H^0 at momentum degree 8 (kernel of Q on C^0): 3
+four-graviton components of all antisymmetric tensors in C^0: rank 4 ; Bose-symmetric four-graviton contacts (script 41): 4
+four-graviton components of the supersymmetric contacts: rank 3
+they lie in the span of the Bose-symmetric contacts: True
+ALL CHECKS PASSED

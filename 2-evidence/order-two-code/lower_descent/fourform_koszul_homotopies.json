@@ -1,0 +1,517 @@
+{
+  "status": "CERTIFIED_FOURFORM_ALGEBRAIC_HOMOTOPIES",
+  "results": [
+    {
+      "primitive_bidegree": [
+        2,
+        2
+      ],
+      "domain_dimension": 29040,
+      "kernel_tau_dimension": 166,
+      "kappa_tau_spectrum": {
+        "0": 166,
+        "48": 165,
+        "64": 330,
+        "72": 517,
+        "88": 65,
+        "112": 3333,
+        "120": 4290,
+        "136": 11,
+        "144": 1430,
+        "160": 18304,
+        "216": 429
+      },
+      "H_coefficients_ascending": [
+        "1177909/11309760",
+        "-25881319/5428684800",
+        "59293441/469038366720",
+        "-48446759/22513841602560",
+        "26570869/1080664396922880",
+        "-8260613/43226575876915200",
+        "4931/4940180100218880",
+        "-29/8645315175383040",
+        "29/4426401369796116480",
+        "-1/177056054791844659200"
+      ],
+      "blocks": [
+        {
+          "weight": [
+            4,
+            4,
+            2,
+            2,
+            2
+          ],
+          "orbit": 320,
+          "dimension": 1,
+          "spectrum": {
+            "160": 1
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            4,
+            4,
+            2,
+            2,
+            0
+          ],
+          "orbit": 480,
+          "dimension": 1,
+          "spectrum": {
+            "160": 1
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            4,
+            4,
+            2,
+            0,
+            0
+          ],
+          "orbit": 240,
+          "dimension": 2,
+          "spectrum": {
+            "160": 2
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            4,
+            4,
+            0,
+            0,
+            0
+          ],
+          "orbit": 40,
+          "dimension": 4,
+          "spectrum": {
+            "160": 4
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            4,
+            2,
+            2,
+            2,
+            2
+          ],
+          "orbit": 160,
+          "dimension": 5,
+          "spectrum": {
+            "120": 1,
+            "160": 4
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            4,
+            2,
+            2,
+            2,
+            0
+          ],
+          "orbit": 320,
+          "dimension": 9,
+          "spectrum": {
+            "112": 1,
+            "120": 1,
+            "160": 7
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            4,
+            2,
+            2,
+            0,
+            0
+          ],
+          "orbit": 240,
+          "dimension": 14,
+          "spectrum": {
+            "112": 1,
+            "120": 2,
+            "144": 1,
+            "160": 10
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "orbit": 80,
+          "dimension": 24,
+          "spectrum": {
+            "112": 3,
+            "120": 3,
+            "144": 1,
+            "160": 16,
+            "216": 1
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "orbit": 10,
+          "dimension": 40,
+          "spectrum": {
+            "88": 1,
+            "112": 4,
+            "120": 6,
+            "144": 4,
+            "160": 24,
+            "216": 1
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "orbit": 32,
+          "dimension": 30,
+          "spectrum": {
+            "72": 1,
+            "112": 4,
+            "120": 5,
+            "160": 20
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "orbit": 80,
+          "dimension": 47,
+          "spectrum": {
+            "64": 1,
+            "72": 1,
+            "112": 5,
+            "120": 9,
+            "144": 3,
+            "160": 28
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            2,
+            2,
+            2,
+            0,
+            0
+          ],
+          "orbit": 80,
+          "dimension": 78,
+          "spectrum": {
+            "0": 1,
+            "48": 1,
+            "64": 1,
+            "72": 2,
+            "112": 12,
+            "120": 12,
+            "144": 3,
+            "160": 44,
+            "216": 2
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "orbit": 40,
+          "dimension": 124,
+          "spectrum": {
+            "0": 1,
+            "48": 1,
+            "64": 3,
+            "72": 4,
+            "88": 1,
+            "112": 16,
+            "120": 21,
+            "144": 11,
+            "160": 64,
+            "216": 2
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "orbit": 10,
+          "dimension": 200,
+          "spectrum": {
+            "0": 4,
+            "48": 4,
+            "64": 4,
+            "72": 7,
+            "88": 1,
+            "112": 32,
+            "120": 30,
+            "136": 1,
+            "144": 12,
+            "160": 96,
+            "216": 9
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "orbit": 1,
+          "dimension": 320,
+          "spectrum": {
+            "0": 6,
+            "48": 5,
+            "64": 10,
+            "72": 15,
+            "88": 5,
+            "112": 45,
+            "120": 50,
+            "136": 1,
+            "144": 30,
+            "160": 144,
+            "216": 9
+          },
+          "exact_annihilator_zero": true
+        }
+      ],
+      "seconds": 17.479562282562256,
+      "formula": "For r in im(tau), primitive=H(kappa*tau) kappa(r); H(x)=(1-product_nonzero_lambda(1-x/lambda))/x.",
+      "proof": "The exact diagonalizable operator has ker(kappa*tau) equal in dimension to ker(tau), hence equal. Its inverse on the complementary image gives tau*H(kappa*tau)*kappa(r)=r for every r in im(tau)."
+    },
+    {
+      "primitive_bidegree": [
+        3,
+        1
+      ],
+      "domain_dimension": 5280,
+      "kernel_tau_dimension": 0,
+      "kappa_tau_spectrum": {
+        "108": 32,
+        "152": 320,
+        "188": 1408,
+        "216": 3520
+      },
+      "H_coefficients_ascending": [
+        "829/32148",
+        "-10129/41663808",
+        "83/83327616",
+        "-1/666620928"
+      ],
+      "blocks": [
+        {
+          "weight": [
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "orbit": 320,
+          "dimension": 1,
+          "spectrum": {
+            "216": 1
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            3,
+            3,
+            1,
+            1,
+            1
+          ],
+          "orbit": 320,
+          "dimension": 4,
+          "spectrum": {
+            "188": 1,
+            "216": 3
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "orbit": 160,
+          "dimension": 14,
+          "spectrum": {
+            "152": 1,
+            "188": 4,
+            "216": 9
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "orbit": 32,
+          "dimension": 45,
+          "spectrum": {
+            "108": 1,
+            "152": 5,
+            "188": 14,
+            "216": 25
+          },
+          "exact_annihilator_zero": true
+        }
+      ],
+      "seconds": 0.054978370666503906,
+      "formula": "For r in im(tau), primitive=H(kappa*tau) kappa(r); H(x)=(1-product_nonzero_lambda(1-x/lambda))/x.",
+      "proof": "The exact diagonalizable operator has ker(kappa*tau) equal in dimension to ker(tau), hence equal. Its inverse on the complementary image gives tau*H(kappa*tau)*kappa(r)=r for every r in im(tau)."
+    },
+    {
+      "primitive_bidegree": [
+        4,
+        0
+      ],
+      "domain_dimension": 330,
+      "kernel_tau_dimension": 0,
+      "kappa_tau_spectrum": {
+        "256": 330
+      },
+      "H_coefficients_ascending": [
+        "1/256"
+      ],
+      "blocks": [
+        {
+          "weight": [
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "orbit": 80,
+          "dimension": 1,
+          "spectrum": {
+            "256": 1
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            2,
+            2,
+            2,
+            0,
+            0
+          ],
+          "orbit": 80,
+          "dimension": 1,
+          "spectrum": {
+            "256": 1
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "orbit": 40,
+          "dimension": 3,
+          "spectrum": {
+            "256": 3
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "orbit": 10,
+          "dimension": 4,
+          "spectrum": {
+            "256": 4
+          },
+          "exact_annihilator_zero": true
+        },
+        {
+          "weight": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "orbit": 1,
+          "dimension": 10,
+          "spectrum": {
+            "256": 10
+          },
+          "exact_annihilator_zero": true
+        }
+      ],
+      "seconds": 0.007129669189453125,
+      "formula": "For r in im(tau), primitive=H(kappa*tau) kappa(r); H(x)=(1-product_nonzero_lambda(1-x/lambda))/x.",
+      "proof": "The exact diagonalizable operator has ker(kappa*tau) equal in dimension to ker(tau), hence equal. Its inverse on the complementary image gives tau*H(kappa*tau)*kappa(r)=r for every r in im(tau)."
+    }
+  ],
+  "seconds": 17.55937623977661,
+  "scope": "Exact finite homotopies for the remaining algebraic four-form lifts.\n\nFor each primitive bidegree(p,q)=(2,2),(3,1),(4,0), diagonalize kappa*tau\nby exact dominant-weight blocks. Largest block320. Root guesses are\ncertified by integer annihilators and rational projector traces.\nThis does not assert that a physical source belongs to im(tau).\n",
+  "kernel_dimension_dependencies": "At(2,2), ker(tau) is im(tau from(3,0)) of dimension165 plus the membrane class of dimension1. At(3,1) and(4,0), H_tau^{p>2}=0 and the incoming spaces have negative spinor degree.",
+  "limits": "Algebraic right inverses only. They solve a source already in im(tau); they do not establish geometric source compatibility or full I8 consistency."
+}

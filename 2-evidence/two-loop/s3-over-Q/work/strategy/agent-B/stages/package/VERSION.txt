@@ -1,0 +1,31 @@
+I8 theta package (two-loop anomaly of the twisted model on the 262 released tests, stage S3)
+Version: 1.0
+Date:    2026-11-22T12:24Z
+Author:  strategy agent B
+
+SHA256 of SHA256SUMS:
+8515360d491d41927ed7b1f710fa219c81e91f1c36cb270dfe0bde88d0964983
+
+Check:   sha256sum SHA256SUMS         must print the number above
+         sha256sum -c SHA256SUMS      every line must end in OK
+SHA256SUMS lists the twelve other files of the package. VERSION.txt and SHA256SUMS are not listed in it.
+
+This is the version to be run. A changed package gets a new version number and a new VERSION.txt.
+The result file of "collect" records the version ("package_version").
+
+What the self-test covers (python3 i8theta.py selftest, about 3 minutes, must end with "package version 1.0; SELFTEST PASSED"):
+ 1. kernel    the compiled numerators against a direct numpy evaluation of the same vertex tensors at random points
+ 2. golden    complete results of five placements (S3 on all 262 tests, and the Ward sums) against stored values;
+              on the author's machine the driver agreed with an independent symbolic program on 160 + 60 configurations (VALIDATION.txt)
+ 3. orbit     independence of the presentation: all presentations of sampled graphs give the same signed result on all tests
+ 4. plan      the counts 32, 160, 320, 640, 960 of leg assignments with nonzero Jacobian
+ 5. skeleton  the anomaly vanishes to first order on linear vector fields, for three skeletons at generic momenta in which
+              all five shapes occur; the parts of the single shapes and the sum without the chart sign must not vanish.
+              This compares the five shapes with each other: relative signs, normalizations, chart sign, Jacobian orientation.
+What the self-test does not cover:
+ - the formula for the integral on single graphs (tested blind against an independent derivation on five graphs, one per shape:
+   work/twisted/shared/theta-tests/COMPARISON.md);
+ - the relative sign of the two orientations of the charged pair for the anomaly (assumed as for the released rows; the readout
+   tests both signs) and the overall sign of the anomaly (not visible to the 31 conditions);
+ - the readout, which has its own test: python3 readout.py --synthetic
+ - the premises pi0, pi2 (for the allowed finite changes) and pi3, which no computation in this package can test.

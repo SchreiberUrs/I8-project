@@ -1,0 +1,53 @@
+{
+  "file": "A0012-upper-payload-1.jsonl.gz",
+  "records": 8,
+  "raw_sha256": "b18caec108bd16c6f65eedd083f6ecaa5ab0dd3597eff4d5156dc06e7aee7e37",
+  "compressed_sha256": "0961f41584e66cd477dd30501a165788cda22593ed99fe0d38f7f5412d771fec",
+  "compressed_bytes": 116587,
+  "counts_by_current": {
+    "C,0": 8,
+    "C,1": 58,
+    "C,2": 202,
+    "C,3": 350,
+    "C,4": 278,
+    "H,1": 62,
+    "H,2": 138,
+    "H,3": 352,
+    "H,4": 274,
+    "S,0": 8,
+    "S,1": 26
+  },
+  "raw_rigid_by_anchored_boson_and_arity": {
+    "C,5": 442,
+    "C,6": 982,
+    "C,7": 844,
+    "C,8": 366,
+    "C,9": 84,
+    "C,10": 8,
+    "H,5": 434,
+    "H,6": 984,
+    "H,7": 676,
+    "H,8": 316,
+    "H,9": 62
+  },
+  "local_read_placements": {
+    "rigid": 5198,
+    "neutral compensators": 23270,
+    "charged boson compensator": 34,
+    "charged spin compensator vars": 1722
+  },
+  "checks": {
+    "boson conservation": 4064,
+    "spin conservation and inversion": 26
+  },
+  "seconds": 13.406190800014883,
+  "units": "BR conventions and K=Gamma[a,p,b], Pauli -D(F)/4. Charged-trace coefficient with Gate A2 common action normalization and six-generator convention factored out. Raw marked insertions plus optional first compensators.",
+  "record_schema": [
+    "public fixture",
+    "orientation",
+    "axis",
+    "charged-trace coefficient",
+    "boson currents",
+    "spin currents"
+  ]
+}

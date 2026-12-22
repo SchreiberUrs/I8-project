@@ -1,0 +1,19 @@
+consume.py sha256 e436cbfe8a56acc553a50e00f1db913149107739f6d29dd1357bc01b5f99d762; python 3.10.12
+input P        audit-twisted/replay/d9/d9-mixed-result.json  sha256 43c5cbcab5ae4b21580423c0cd0d0bc91894f0fb7bdf0cf9df32f9262cf14cfc
+input fixture  strategy/agent-B/checks/fixture-detector.json  sha256 08c9a80b0b864101cebc58f94f2969049c8a23cb437fff636a479bf8255a1801
+input ell      ../archive/Codex/I8-allorder/night-rank4/morning-affine-tests.json.gz  sha256 1df2491f218c6d0d03001a396a7a3fd64bc87dabf61d20bdae675cddcea75260
+P: 262 rationals, denominator LCM 10, max |P_r| = 2050952/5; N: 32 x 262 integers, max row L1 norm 2282 bits; N.P: 32 nonzero values; stored exact values on P reproduced for all 32 rows
+package detector 67108859: rank N mod p = 32, N.M_p = 0: True, P mod p = package column: True
+package detector 67108837: rank N mod p = 32, N.M_p = 0: True, P mod p = package column: True
+package detector 67108819: rank N mod p = 32, N.M_p = 0: True, P mod p = package column: True
+collection ../s3-run/results/s3_result.json sha256 9beaf6b80716324e283696a95e49efb1d59cd4374496b1645bd1646231b2ad4e
+collection ../s3-run-p2/results/s3_result.json sha256 51f11d90b7380ed9e1a757524f4df9b828124789dfe93e37bed9d5682afc8db9
+prime 67108859 (s3-run/results/s3_result.json, package 1.0, orientations [1, 2]): registered read A_2 = sum_s X_s[2]/4: c = 40501245 (mod p) at detector row 0; conditions failing: 0 of 31
+   both orientations present: N(X_1 + X_2) = 0 mod p: True (raw even sum zero on all rows: True); two-orientation read (X_2 - X_1)/8: c = 40501245, failing 0
+   frozen readout (readout.txt): c = 40501245 -> AGREES
+prime 67108837 (s3-run-p2/results/s3_result.json, package 1.1, orientations [2]): registered read A_2 = sum_s X_s[2]/4: c = 22413303 (mod p) at detector row 0; conditions failing: 0 of 31
+   frozen readout (READOUT-67108837.json): c = 22413303 -> AGREES
+modulus insufficient: product of 2 distinct primes = 4503597479886983 (52 bits) <= 2*bound (103 bits). Stopped after the modular checks.
+scalar c: CRT x = 2401332250017864 mod 4503597479886983; bounded reconstruction with |n|, d <= 47453121 (2B^2 < M): unique candidate 9/512
+VERDICT: modulus insufficient
+exit 0

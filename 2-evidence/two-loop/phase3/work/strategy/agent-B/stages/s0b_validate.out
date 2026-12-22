@@ -1,0 +1,18 @@
+V1. (c3, f) against the differential
+   type (1 forms, 3 vectors), degree  7: agreement for 3 of 3 cochains; controls passing (must be 0): wrong sign 0, rescaled 0
+   type (1 forms, 4 vectors), degree  8: agreement for 3 of 3 cochains; controls passing (must be 0): wrong sign 0, rescaled 0
+   type (2 forms, 3 vectors), degree 11: agreement for 3 of 3 cochains; controls passing (must be 0): wrong sign 0, rescaled 0
+   type (3 forms, 2 vectors), degree  9: agreement for 3 of 3 cochains; controls passing (must be 0): wrong sign 0, rescaled 0
+   type (0 forms, 6 vectors), degree 11: agreement for 3 of 3 cochains; controls passing (must be 0; without forms the sign control is empty): wrong sign 3, rescaled 0
+   type (2 forms, 4 vectors), degree 12: agreement for 3 of 3 cochains; controls passing (must be 0): wrong sign 0, rescaled 0
+   type (4 forms, 1 vectors), degree 12: agreement for 3 of 3 cochains; controls passing (must be 0): wrong sign 0, rescaled 0
+   type (3 forms, 4 vectors), degree 16: agreement for 3 of 3 cochains; controls passing (must be 0): wrong sign 0, rescaled 0
+   type (5 forms, 2 vectors), degree 17: agreement for 3 of 3 cochains; controls passing (must be 0): wrong sign 0, rescaled 0
+   V1 PASSED   (11 s)
+V2. B(c5, c5), one form, against the leading-block source of the night scripts
+   nonzero: True; equal: True; equal to twice or half (controls, must be False): False, False
+V3. (c3, c5) = 0 at six legs
+   block with 1 forms: (delta c5) = 0: True   [delta_V part alone nonzero: False]
+   block with 3 forms: (delta c5) = 0: True   [delta_V part alone nonzero: True]
+   block with 5 forms: (delta c5) = 0: True   [delta_V part alone nonzero: True]
+seconds: 11

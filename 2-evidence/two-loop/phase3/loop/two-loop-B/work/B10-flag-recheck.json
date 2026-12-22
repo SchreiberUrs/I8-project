@@ -1,0 +1,48 @@
+{
+  "results": {
+    "RS": {
+      "complete_flags": 1594,
+      "finite_open_nonzero_entries": 155682,
+      "original_full_matrix_sha256": "3fe55b8ced10a8cb40e9b496b26136d31a84cdcbdd9334c4a1a1c5ed1d7517fb",
+      "independent_second_direction_source_sha256": "8cf9c7dd1e615d0794c2f708b5fae79aaaf5cad19b3a7e2bf30406c452e1e8ff",
+      "second_direction_nonzero_subsets": [
+        1,
+        8,
+        26,
+        55,
+        69,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_independent_radial_orders": 21
+    },
+    "boson": {
+      "complete_flags": 1412,
+      "finite_open_nonzero_entries": 51419,
+      "original_full_matrix_sha256": "4490248fb8001f9c4c225a6300729d5d1990a1f01359a04ed4e8105a8e683e2e",
+      "independent_second_direction_source_sha256": "6a950238ea6753ecf24789d621102c61868753d3f7980766ff26c437275cd867",
+      "second_direction_nonzero_subsets": [
+        1,
+        8,
+        26,
+        44,
+        35,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_independent_radial_orders": 21
+    }
+  },
+  "inputs": {
+    "B10_flag_recheck.py": "54d163c8ba0429875c89397807f660ee80b9b482707fbb9812fac24a0731685f",
+    "B10-flag-packet-0.json": "50b7d514067e969fce02117bdeadac7681035a0bc3e416bdf1da6b6945157f72",
+    "B10_flag_packet.py": "75cb509009ae6f69e0d7a2553c58b88fe8814e31de3fd8910bce890fdf5cd178",
+    "B10-canonical-inverse.json": "e199ccfc1ac3fcd73dc5be055aa23580a98c1df22e751293cbfa475b9ab3a179",
+    "B10-ray-parametrix.json": "a6fc4c8096bedc62dd8177247c31f0c529188bcea35741beda4942621a5036cd",
+    "B10-fifth-probe.json": "94450f8d96ac2afbdbce04c5816dd253e857d5cd114049194366af8434334b7c"
+  }
+}

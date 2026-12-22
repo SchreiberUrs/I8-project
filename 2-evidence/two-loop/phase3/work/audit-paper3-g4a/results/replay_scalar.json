@@ -1,0 +1,7 @@
+{
+ "block": "scalar",
+ "rank": 38,
+ "seconds": 1.2,
+ "log": "Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.\nscalar spin 4 736 [(504, 12)]\nscalar spin 12 6132 [(268218, 144)]\nscalar 4D rank 19 33 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] lower equations 38\n",
+ "environment": "cloud workspace, Python 3.13.18, NumPy 2.5.3; inputs scratch/replay-inputs.tgz sha256 59d30df972fb271a3239fba2ce088c432d96b25380172f90c4971af6ad73f058; ARCH line patched in the copy only"
+}

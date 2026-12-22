@@ -1,0 +1,136 @@
+{
+ "data": [
+  {
+   "nu": [
+    2,
+    2,
+    2
+   ],
+   "degree": 2,
+   "monomials": 141,
+   "highest": 1,
+   "adjoint_rank": 0,
+   "residual": 1,
+   "certificate": []
+  },
+  {
+   "nu": [
+    3,
+    2,
+    1
+   ],
+   "degree": 2,
+   "monomials": 102,
+   "highest": 4,
+   "adjoint_rank": 4,
+   "residual": 0,
+   "certificate": [
+    [
+     "0",
+     "0",
+     "0",
+     "-3"
+    ],
+    [
+     "0",
+     "0",
+     "-3",
+     "3"
+    ],
+    [
+     "-3",
+     "-3",
+     "3",
+     "0"
+    ],
+    [
+     "0",
+     "-3",
+     "0",
+     "3"
+    ]
+   ]
+  },
+  {
+   "nu": [
+    3,
+    3
+   ],
+   "degree": 2,
+   "monomials": 38,
+   "highest": 1,
+   "adjoint_rank": 1,
+   "residual": 0,
+   "certificate": [
+    [
+     "-3"
+    ]
+   ]
+  },
+  {
+   "nu": [
+    4,
+    1,
+    1
+   ],
+   "degree": 2,
+   "monomials": 60,
+   "highest": 2,
+   "adjoint_rank": 2,
+   "residual": 0,
+   "certificate": [
+    [
+     "0",
+     "3"
+    ],
+    [
+     "-3",
+     "0"
+    ]
+   ]
+  },
+  {
+   "nu": [
+    4,
+    2
+   ],
+   "degree": 2,
+   "monomials": 31,
+   "highest": 2,
+   "adjoint_rank": 2,
+   "residual": 0,
+   "certificate": [
+    [
+     "0",
+     "3"
+    ],
+    [
+     "-3",
+     "-6"
+    ]
+   ]
+  },
+  {
+   "nu": [
+    5,
+    1
+   ],
+   "degree": 2,
+   "monomials": 15,
+   "highest": 1,
+   "adjoint_rank": 1,
+   "residual": 0,
+   "certificate": [
+    [
+     "3"
+    ]
+   ]
+  }
+ ],
+ "inputs": {
+  "B6-one-origin-grades.json": "878ba64165f5ed83e11f90353a577558233ef7b3313e9965b047a8368a4e287b",
+  "B6-levi-coefficients.json": "df3c0c5a14432ca50744fa0acbab86634a5211b050b9cf957d4f566084493cff",
+  "B6_euler_sparse.py": "f9b0485e12fdfe643eeecb968e978198e96e1f91b514ad861bfddd7bcec9dc63",
+  "B6_euler_levi.py": "126938a2abbb0b0f8eaadafa57e6c85074b80b904426a679d0d129dd9abc678d"
+ }
+}

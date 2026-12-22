@@ -1,0 +1,63 @@
+\section{Decisive tests and their cost}\label{sec:tests}
+
+\subsection{What a measurement has to deliver}
+A quantum read decides something only if it is taken on a row that annihilates all admissible boundaries, including those of lower-order changes, and has a known nonzero value on \(O\). For any such row \(f\) a complete report consists of the signed classical value \(f(O)\), the lower annihilator, the inventory of contracted kernels, and a single-worker benchmark. The cost of a row is \(\sum_gm_gt_g\) plus assembly, lower transport and pole lift, where \(m_g\) counts distinct topology--numerator--moment combinations in family \(g\) and \(t_g\) is its benchmark. For a finite catalog of kernels with response columns \(Q\), a paid subset \(S\) suffices precisely when \(o\notin\operatorname{im}[M\mid Q_{S^c}]\) \stL\ (TWO-LOOP-PROOFS, \S``What a quantum read costs'').
+
+\subsection{The seven-field pilot}\label{sec:pilot}
+\stL\ Before Proposition~\ref{prop:blind} was known, track A specified and priced the seven-field pilot (A5, A6). One sparse single-Gram component of a mixed seven-Hessian CJS graph in the compulsory lower normal block took 163.14 CPU-seconds. With ideal sharing and twelve logical processors one routing family needed 32.7 days, and the full source plausibly at least 65 days. An interval/Horner master reduced the isolated kernel by a factor of 435 (0.375 versus 163.14 CPU-seconds, same exact value), and a full degree-eight polynomial (165 Hermite conditions, exact, with an off-grid check) took 255 CPU-seconds, about a factor 105 at polynomial level against an extrapolated old schedule (A7). Completing-square terms are material: 78 of 91 placements are nonzero. Soft insertions are about 7.4 times cheaper than nonsoft ones on a matched product; the raw coordinate count, about \(6.7\times10^4\) per labelled numerator family, drives the cost (A9). Since the pilot is blind (Proposition~\ref{prop:blind}), no cluster time was requested for it.
+
+\subsection{Measuring the guaranteed detector}\label{sec:measure}
+Two prescriptions were proposed for the quantum read on the detector of Theorem~\ref{thm:detector}.
+\begin{enumerate}
+\item \emph{Strict eleven-dimensional proper time} (Theorem~\ref{thm:schwinger}): two theta source-tensor families, existing scalar residues.
+\item \emph{Unmarked normal-Wick prescription} \stL: compute the same strict ordinary ghost-zero graphs in two subtractions, an ambient one and one continuing the two normal loop vectors to \(\nu=2-2\epsilon\) after averaging their directions. Their difference is a specific plane primitive \(\mathcal B_\perp\), whose numerator is the residue of \(2\partial_\nu\mathcal W_\nu|_{\nu=2}\). Under the source, measure and subtraction comparison stated in the memo (S3), with complete one-loop matching that includes equality of the full nonlocal one-loop functional (audit G1), the required equation is
+\[
+ (f\,s_9)\,\mathcal B_\perp=-b^3 .
+\]
+For the seven- through ten-wave tests this uses at most 35, 41, 48 and 55 nonconstant normal-tensor multipliers and reuses the Route~U scalar residues. This prescription still requires an ordinary CJS source audit.
+\end{enumerate}
+Track A built the second route on the explicit row of Computation~\ref{comp:B8A12} (A12, \S A12.3). Any row with value one on \(O\) and zero on all restricted ambient boundaries can replace \(f\) here, because S3 identifies \(s_9\mathcal B_\perp\) with \(r_9\A\) modulo such boundaries and closed plane adjustments; different rows give different necessary conditions. Euler blindness permits ordinary external fields throughout; virtual physical fields and the directed Faddeev--Popov cycle both enter. The complete table of 2,415 unordered dimension-shifted residues \(R_D\) through \(D=55\), covering 801,735 ordered vacuum covariance kernels and 48 nonconstant normal multipliers, was evaluated exactly. A complete short-bubble cancellation, with four anisotropic coefficients summing to \(584/9-8/9-20-44=0\), removes 7,296,065,280 oriented physical and Faddeev--Popov words on the screened upper before any period integration; other graphs are still required.
+
+\subsection{The price}\label{sec:price}
+\begin{computation}[cost forecast for the direct measurement]\label{comp:price}
+\stL\ For the explicit row of Computation~\ref{comp:B8A12} at its fixed rank-five momentum point, the direct algorithm has the following single-worker costs (A12, \S A12.3).
+
+{\small
+\begin{center}
+\begin{tabular}{@{}lrr@{}}\toprule
+Stage & One worker, s & Kind\\\midrule
+Classical fixed upper payload & \(1.36\times10^3\) & measured\\
+Complete ordered vacuum table & \(4.55\times10^2\) & measured\\
+Lower classical tree currents and inverse & \(6.37\times10^{22}\) & extrapolated\\
+Lower primary variations & \(6.47\times10^{21}\) & extrapolated\\
+Remaining ten-field upper quantum words & \(8.02\times10^{13}\) & extrapolated\\
+Subleading upper quantum words & \(3.78\times10^{17}\) & extrapolated\\
+Lower quantum words, \(\sum_gm_gt_g\) & \(1.97\times10^{32}\) & extrapolated\\
+Lower sampling and classical/boundary matrix entries & \(6.92\times10^{36}\) & extrapolated\\
+Pole or degeneration lift & 0 & ---\\
+Total, including dense first-prime algebra & \(7.61\times10^{48}\) & extrapolated\\\bottomrule
+\end{tabular}
+\end{center}}
+
+The lower family has \(2.553\times10^{24}\) placements and, before pruning, about \(9.30\times10^{30}\) physical and \(5.15\times10^{30}\) directed Faddeev--Popov kernel occurrences. The interpolation dimensions sum to about \(9.46\times10^{19}\) local-primary and \(1.92\times10^{16}\) rigid rows; the complete lower calibration matrix has certified rank between \(1.1006088\times10^{19}\) and \(1.1006708\times10^{19}\). A single dense eight-byte square at the lower endpoint would occupy about \(9.7\times10^{38}\) bytes.
+\end{computation}
+
+\begin{remark}[how to read these numbers]
+The large entries are extrapolations of the specified implementations from measured kernels (for example 223.6 seconds for the complete 1,848-product physical word on the actual upper, 5.97 seconds for one rank-eight twelve-edge numerator at one loop point). They are not lower bounds on the cost of measuring this row: adjoint zeros, reuse between probes and the minimal support of this particular target are undetermined, and the rank bound applies to the complete calibration matrix, not to the target. Following the strategy audit, we do not quote an end-to-end measured cost. The bottleneck is the correction for lower-order data, not the top two-loop graphs. The conclusion is limited to the methods priced: the measurement cannot be carried out by this route on a single machine or on a \(10^3\)-core cluster. The bounded shortcut search of \S\ref{sec:shortcut} lowered the forecast for the quantum graphs by a factor of about 250 and did not change this conclusion.
+\end{remark}
+
+\subsection{A bounded attempt at a structural shortcut}\label{sec:shortcut}
+After the price above, one bounded attempt was authorized to change the cost by many orders of magnitude (INSTR-A-0013, issued 19 Nov 15:20Z, hard budget eight hours). Its two candidate mechanisms are a target-specific sparse lower calibration, obtained by moving the row \(f\) down through the classical recursion, and identities that sum whole graph families (background-field or heat-kernel evaluation of the local breaking on the needed lower jets, the strict Schwinger identity on generating functions, the plane primitive \(\mathcal B_\perp\), or the degeneration rows of a classical plane primitive from B-0009). A supporting result is already available: converting the calibrated row to simple-pole rows needs no additional full-size BV or counterterm solve, and splits into reusable rational blocks of rank at most 3,019 per representation for the A12 field support (NOTE-B-0009-35, \stL).
+
+\paragraph{Outcome.} Verdict (b) in the three-way form of the instruction: the attempt lowered the forecast for the quantum graphs by a factor of about 250, but the measurement remains out of reach with the priced methods (A13--A15). No full measurement was run, no anomaly value was obtained, and cancellation is neither established nor excluded. The structural steps below were independently checked \stAud{G3b}; the forecasts are single-agent extrapolations whose arithmetic was rechecked.
+\begin{itemize}
+\item \emph{Exact zeros.} In the strict CJS vertices used by both prescriptions of \S\ref{sec:measure}, an external three-form enters only through \(F=dC\) (the cubic Chern--Simons Hessian after integration by parts; the supersymmetry-ghost cycle through the flux). Hence every lower read with a two-form gauge parameter or a free pure-gauge three-form leaf vanishes on \(\mathcal B_\perp\) before any loop integral. This reduces the live lower coordinates of the A12 design from \(9.46\times10^{19}\) to at most \(3.20\times10^{18}\) (A13.1).
+\item \emph{A second normalized row.} Selecting the independent rows of the classical calibration with these zero-cost rows first gives another row with value one on \(O\) and zero on every restricted ambient boundary. It is an equally valid necessary test, with required value \(-b^3\), but on a general cochain it can differ from the A12 row. At most \(6.12\times10^{17}\) of its lower coordinates need a quantum read. The residual Ward block of the complete calibration has rank at least \(6.115\times10^{17}\); this rank bound does not bound the support of a solution adapted to the particular target (A13.1).
+\item \emph{Support of the right-hand side.} At the rank-five upper, the classical right-hand side vanishes on every ambient \(n\)-field monomial with more than \(10-n\) Gram factors or whose Gram graph cannot be covered by two slots. At nine fields 46 of 29,248,649,430 formal monomials survive. The rigid supersymmetry row still couples all thirty nine-field histograms, so the lower calibration does not shrink (A13.1).
+\item \emph{Angular summation.} On the zero-recoil rows of B9.3 the two-loop normal-Wick derivative multiplies transverse spin \(2j>0\) by \(2(-1)^{j+1}(2j-2)!!/(2j+1)!!\neq0\), so angular summation cannot annihilate an unknown component (A13.2). Further exact family sums were benchmarked by track A \stL; none evaluates the complete measurement.
+\item \emph{Forecast.} With the zero-recoil conversion of B9.3 and classical interpolation duals supplied, the cheapest graph forecast for the second row is \(7.70\times10^{29}\) worker-seconds (\(7.73\times10^{29}\) without B9.3; \(3.60\times10^{30}\) for the A12 row itself), about \(4.5\times10^{21}\) times a two-day allocation on \(10^3\) ideal cores. The classical calibration is priced separately: its largest ninth-valence block has rank \(1.13\times10^{17}\), one dense eight-byte square of which occupies \(1.0\times10^{35}\) bytes, and the best dense one-prime reference is \(1.10\times10^{43}\) worker-seconds. The worker-second figures are extrapolations of measured kernel rates under stated algorithms, not lower bounds; the memory figure is exact for the dense implementation \stL.
+\item \emph{The four-particle test checks consistency only.} At a conserved four-particle point in the fixed eight-plane with at least one nonzero \(p_i\cdot p_j\), the 32 diagonal supercharges span a maximal isotropic subspace of the 64-dimensional four-leg Clifford space. The supersymmetric Ward identities therefore leave a single line of four-particle tensors, and the transverse \(\mathrm{Spin}(3)\), which fixes the momenta, acts trivially on it. Every Ward-closed four-particle tensor thus has zero boost-weight \(-2\) component \stAud{G3b}. Under complete one-loop matching (including equality of the full nonlocal one-loop functional), plane Ward restoration at four fields (\S\ref{sec:456}) and the S3 comparison, both coefficients of the complete four-particle test vanish for every higher anomaly. The forecast 1.15 CPU-day four-particle measurement would therefore only test consistency: a reproducible nonzero would signal a failed premise or an incomplete assembly, and would not decide cancellation (A15; track B reached the same conclusion).
+\end{itemize}
+What could still change the verdict is a lower calibration adapted to this target with far smaller support than the complete calibration, or an identity acting on the calibrated sum directly. Neither has been found, and neither has been excluded.
+
+

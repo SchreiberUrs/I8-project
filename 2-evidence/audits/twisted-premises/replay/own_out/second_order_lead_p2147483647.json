@@ -1,0 +1,17 @@
+{
+ "prime": 2147483647,
+ "positive_dim_F1": 67,
+ "sampled": 2200,
+ "last_increase_at": 102,
+ "l_out_consistent": true,
+ "rank_deltaV_on_positive": 67,
+ "rank_with_O2[c4,c4]": 67,
+ "O2[c4,c4] nonzero": true,
+ "rank_with_O2[c2^2,c2^2]": 68,
+ "O2[c2^2,c2^2] nonzero": true,
+ "rank_with_O2[mixed]": 68,
+ "O2[mixed] nonzero": true,
+ "rank_with_both_controls": 69,
+ "solution_found": true,
+ "seconds": 32.0
+}

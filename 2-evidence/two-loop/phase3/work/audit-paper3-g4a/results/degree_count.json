@@ -1,0 +1,23 @@
+{
+ "scalar": {
+  "24": 19
+ },
+ "alternating": {
+  "triples:24": 78,
+  "cross:24": 18,
+  "double:24": 3,
+  "bridge:24": 27
+ },
+ "square": {
+  "4T:24": 54,
+  "Y2T2:24": 53,
+  "Y4:24": 54
+ },
+ "square_source": "work/two-loop/chi9-seven/work/source/seven-gram-angular-two-square.json",
+ "hook": {
+  "base:24": 117,
+  "hook-bridges:24": 87,
+  "hook-overlap:24": 24
+ },
+ "hook_total_recipes": 228
+}

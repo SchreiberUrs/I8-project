@@ -1,0 +1,1488 @@
+{
+  "two_fixed_minor_count": 130,
+  "exterior_minors": [
+    [
+      2,
+      1,
+      0,
+      1,
+      "1"
+    ],
+    [
+      2,
+      1,
+      1,
+      0,
+      "1"
+    ],
+    [
+      3,
+      1,
+      0,
+      1,
+      "1"
+    ],
+    [
+      3,
+      1,
+      0,
+      2,
+      "1"
+    ],
+    [
+      3,
+      1,
+      1,
+      0,
+      "1"
+    ],
+    [
+      3,
+      1,
+      1,
+      2,
+      "1"
+    ],
+    [
+      3,
+      1,
+      2,
+      0,
+      "1"
+    ],
+    [
+      3,
+      1,
+      2,
+      1,
+      "1"
+    ],
+    [
+      3,
+      2,
+      0,
+      1,
+      "2"
+    ],
+    [
+      3,
+      2,
+      0,
+      2,
+      "3"
+    ],
+    [
+      3,
+      2,
+      1,
+      0,
+      "-1"
+    ],
+    [
+      3,
+      2,
+      1,
+      2,
+      "3"
+    ],
+    [
+      3,
+      2,
+      2,
+      0,
+      "-1"
+    ],
+    [
+      3,
+      2,
+      2,
+      1,
+      "2"
+    ],
+    [
+      4,
+      1,
+      0,
+      1,
+      "1"
+    ],
+    [
+      4,
+      1,
+      0,
+      2,
+      "1"
+    ],
+    [
+      4,
+      1,
+      0,
+      3,
+      "1"
+    ],
+    [
+      4,
+      1,
+      1,
+      0,
+      "1"
+    ],
+    [
+      4,
+      1,
+      1,
+      2,
+      "1"
+    ],
+    [
+      4,
+      1,
+      1,
+      3,
+      "1"
+    ],
+    [
+      4,
+      1,
+      2,
+      0,
+      "1"
+    ],
+    [
+      4,
+      1,
+      2,
+      1,
+      "1"
+    ],
+    [
+      4,
+      1,
+      2,
+      3,
+      "1"
+    ],
+    [
+      4,
+      1,
+      3,
+      0,
+      "1"
+    ],
+    [
+      4,
+      1,
+      3,
+      1,
+      "1"
+    ],
+    [
+      4,
+      1,
+      3,
+      2,
+      "1"
+    ],
+    [
+      4,
+      2,
+      0,
+      1,
+      "-12"
+    ],
+    [
+      4,
+      2,
+      0,
+      2,
+      "18"
+    ],
+    [
+      4,
+      2,
+      0,
+      3,
+      "36"
+    ],
+    [
+      4,
+      2,
+      1,
+      0,
+      "6"
+    ],
+    [
+      4,
+      2,
+      1,
+      2,
+      "18"
+    ],
+    [
+      4,
+      2,
+      1,
+      3,
+      "36"
+    ],
+    [
+      4,
+      2,
+      2,
+      0,
+      "6"
+    ],
+    [
+      4,
+      2,
+      2,
+      1,
+      "-12"
+    ],
+    [
+      4,
+      2,
+      2,
+      3,
+      "36"
+    ],
+    [
+      4,
+      2,
+      3,
+      0,
+      "6"
+    ],
+    [
+      4,
+      2,
+      3,
+      1,
+      "-12"
+    ],
+    [
+      4,
+      2,
+      3,
+      2,
+      "18"
+    ],
+    [
+      4,
+      3,
+      0,
+      1,
+      "-12"
+    ],
+    [
+      4,
+      3,
+      0,
+      2,
+      "18"
+    ],
+    [
+      4,
+      3,
+      0,
+      3,
+      "36"
+    ],
+    [
+      4,
+      3,
+      1,
+      0,
+      "6"
+    ],
+    [
+      4,
+      3,
+      1,
+      2,
+      "18"
+    ],
+    [
+      4,
+      3,
+      1,
+      3,
+      "36"
+    ],
+    [
+      4,
+      3,
+      2,
+      0,
+      "6"
+    ],
+    [
+      4,
+      3,
+      2,
+      1,
+      "-12"
+    ],
+    [
+      4,
+      3,
+      2,
+      3,
+      "36"
+    ],
+    [
+      4,
+      3,
+      3,
+      0,
+      "6"
+    ],
+    [
+      4,
+      3,
+      3,
+      1,
+      "-12"
+    ],
+    [
+      4,
+      3,
+      3,
+      2,
+      "18"
+    ],
+    [
+      5,
+      1,
+      0,
+      1,
+      "1"
+    ],
+    [
+      5,
+      1,
+      0,
+      2,
+      "1"
+    ],
+    [
+      5,
+      1,
+      0,
+      3,
+      "1"
+    ],
+    [
+      5,
+      1,
+      0,
+      4,
+      "1"
+    ],
+    [
+      5,
+      1,
+      1,
+      0,
+      "1"
+    ],
+    [
+      5,
+      1,
+      1,
+      2,
+      "1"
+    ],
+    [
+      5,
+      1,
+      1,
+      3,
+      "1"
+    ],
+    [
+      5,
+      1,
+      1,
+      4,
+      "1"
+    ],
+    [
+      5,
+      1,
+      2,
+      0,
+      "1"
+    ],
+    [
+      5,
+      1,
+      2,
+      1,
+      "1"
+    ],
+    [
+      5,
+      1,
+      2,
+      3,
+      "1"
+    ],
+    [
+      5,
+      1,
+      2,
+      4,
+      "1"
+    ],
+    [
+      5,
+      1,
+      3,
+      0,
+      "1"
+    ],
+    [
+      5,
+      1,
+      3,
+      1,
+      "1"
+    ],
+    [
+      5,
+      1,
+      3,
+      2,
+      "1"
+    ],
+    [
+      5,
+      1,
+      3,
+      4,
+      "1"
+    ],
+    [
+      5,
+      1,
+      4,
+      0,
+      "1"
+    ],
+    [
+      5,
+      1,
+      4,
+      1,
+      "1"
+    ],
+    [
+      5,
+      1,
+      4,
+      2,
+      "1"
+    ],
+    [
+      5,
+      1,
+      4,
+      3,
+      "1"
+    ],
+    [
+      5,
+      2,
+      0,
+      1,
+      "200"
+    ],
+    [
+      5,
+      2,
+      0,
+      2,
+      "-300"
+    ],
+    [
+      5,
+      2,
+      0,
+      3,
+      "400"
+    ],
+    [
+      5,
+      2,
+      0,
+      4,
+      "1000"
+    ],
+    [
+      5,
+      2,
+      1,
+      0,
+      "-100"
+    ],
+    [
+      5,
+      2,
+      1,
+      2,
+      "-300"
+    ],
+    [
+      5,
+      2,
+      1,
+      3,
+      "400"
+    ],
+    [
+      5,
+      2,
+      1,
+      4,
+      "1000"
+    ],
+    [
+      5,
+      2,
+      2,
+      0,
+      "-100"
+    ],
+    [
+      5,
+      2,
+      2,
+      1,
+      "200"
+    ],
+    [
+      5,
+      2,
+      2,
+      3,
+      "400"
+    ],
+    [
+      5,
+      2,
+      2,
+      4,
+      "1000"
+    ],
+    [
+      5,
+      2,
+      3,
+      0,
+      "-100"
+    ],
+    [
+      5,
+      2,
+      3,
+      1,
+      "200"
+    ],
+    [
+      5,
+      2,
+      3,
+      2,
+      "-300"
+    ],
+    [
+      5,
+      2,
+      3,
+      4,
+      "1000"
+    ],
+    [
+      5,
+      2,
+      4,
+      0,
+      "-100"
+    ],
+    [
+      5,
+      2,
+      4,
+      1,
+      "200"
+    ],
+    [
+      5,
+      2,
+      4,
+      2,
+      "-300"
+    ],
+    [
+      5,
+      2,
+      4,
+      3,
+      "400"
+    ],
+    [
+      5,
+      3,
+      0,
+      1,
+      "40000"
+    ],
+    [
+      5,
+      3,
+      0,
+      2,
+      "90000"
+    ],
+    [
+      5,
+      3,
+      0,
+      3,
+      "160000"
+    ],
+    [
+      5,
+      3,
+      0,
+      4,
+      "1000000"
+    ],
+    [
+      5,
+      3,
+      1,
+      0,
+      "10000"
+    ],
+    [
+      5,
+      3,
+      1,
+      2,
+      "90000"
+    ],
+    [
+      5,
+      3,
+      1,
+      3,
+      "160000"
+    ],
+    [
+      5,
+      3,
+      1,
+      4,
+      "1000000"
+    ],
+    [
+      5,
+      3,
+      2,
+      0,
+      "10000"
+    ],
+    [
+      5,
+      3,
+      2,
+      1,
+      "40000"
+    ],
+    [
+      5,
+      3,
+      2,
+      3,
+      "160000"
+    ],
+    [
+      5,
+      3,
+      2,
+      4,
+      "1000000"
+    ],
+    [
+      5,
+      3,
+      3,
+      0,
+      "10000"
+    ],
+    [
+      5,
+      3,
+      3,
+      1,
+      "40000"
+    ],
+    [
+      5,
+      3,
+      3,
+      2,
+      "90000"
+    ],
+    [
+      5,
+      3,
+      3,
+      4,
+      "1000000"
+    ],
+    [
+      5,
+      3,
+      4,
+      0,
+      "10000"
+    ],
+    [
+      5,
+      3,
+      4,
+      1,
+      "40000"
+    ],
+    [
+      5,
+      3,
+      4,
+      2,
+      "90000"
+    ],
+    [
+      5,
+      3,
+      4,
+      3,
+      "160000"
+    ],
+    [
+      5,
+      4,
+      0,
+      1,
+      "200"
+    ],
+    [
+      5,
+      4,
+      0,
+      2,
+      "-300"
+    ],
+    [
+      5,
+      4,
+      0,
+      3,
+      "400"
+    ],
+    [
+      5,
+      4,
+      0,
+      4,
+      "1000"
+    ],
+    [
+      5,
+      4,
+      1,
+      0,
+      "-100"
+    ],
+    [
+      5,
+      4,
+      1,
+      2,
+      "-300"
+    ],
+    [
+      5,
+      4,
+      1,
+      3,
+      "400"
+    ],
+    [
+      5,
+      4,
+      1,
+      4,
+      "1000"
+    ],
+    [
+      5,
+      4,
+      2,
+      0,
+      "-100"
+    ],
+    [
+      5,
+      4,
+      2,
+      1,
+      "200"
+    ],
+    [
+      5,
+      4,
+      2,
+      3,
+      "400"
+    ],
+    [
+      5,
+      4,
+      2,
+      4,
+      "1000"
+    ],
+    [
+      5,
+      4,
+      3,
+      0,
+      "-100"
+    ],
+    [
+      5,
+      4,
+      3,
+      1,
+      "200"
+    ],
+    [
+      5,
+      4,
+      3,
+      2,
+      "-300"
+    ],
+    [
+      5,
+      4,
+      3,
+      4,
+      "1000"
+    ],
+    [
+      5,
+      4,
+      4,
+      0,
+      "-100"
+    ],
+    [
+      5,
+      4,
+      4,
+      1,
+      "200"
+    ],
+    [
+      5,
+      4,
+      4,
+      2,
+      "-300"
+    ],
+    [
+      5,
+      4,
+      4,
+      3,
+      "400"
+    ]
+  ],
+  "collinear_hard_pairs": [
+    {
+      "kind": "H",
+      "rank": 16,
+      "minor": "16777216",
+      "columns": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ]
+    },
+    {
+      "kind": "C",
+      "rank": 16,
+      "minor": "9130086859014144",
+      "columns": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ]
+    },
+    {
+      "kind": "S",
+      "rank": 16,
+      "minor": "304679870005248",
+      "columns": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ]
+    },
+    {
+      "kind": "x",
+      "rank": 16,
+      "minor": "304679870005248",
+      "columns": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ]
+    }
+  ],
+  "schedules": {
+    "4": {
+      "hard_bosons": {
+        "0": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 0,
+            "prescribed_large_group_slots": []
+          }
+        ],
+        "2": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "hard_gravitini": {
+        "2": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 0,
+            "prescribed_large_group_slots": []
+          }
+        ],
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "5": {
+      "hard_bosons": {
+        "0": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 0,
+            "prescribed_large_group_slots": []
+          }
+        ],
+        "2": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "hard_gravitini": {
+        "2": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 0,
+            "prescribed_large_group_slots": []
+          }
+        ],
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "6": {
+      "hard_bosons": {
+        "0": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 0,
+            "prescribed_large_group_slots": []
+          }
+        ],
+        "2": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              2,
+              3
+            ]
+          }
+        ],
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 4,
+            "prescribed_large_group_slots": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "hard_gravitini": {
+        "2": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 0,
+            "prescribed_large_group_slots": []
+          }
+        ],
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              2,
+              3
+            ]
+          }
+        ],
+        "6": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 4,
+            "prescribed_large_group_slots": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    "7": {
+      "hard_bosons": {
+        "0": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 0,
+            "prescribed_large_group_slots": []
+          }
+        ],
+        "2": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              2,
+              3
+            ]
+          }
+        ],
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 4,
+            "prescribed_large_group_slots": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "hard_gravitini": {
+        "2": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 0,
+            "prescribed_large_group_slots": []
+          }
+        ],
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              2,
+              3
+            ]
+          }
+        ],
+        "6": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 4,
+            "prescribed_large_group_slots": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    "8": {
+      "hard_bosons": {
+        "2": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              3,
+              4
+            ]
+          },
+          {
+            "other_in_small_group": 1,
+            "odd_in_large_group": 1,
+            "prescribed_large_group_slots": [
+              3
+            ]
+          }
+        ],
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 4,
+            "prescribed_large_group_slots": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "other_in_small_group": 1,
+            "odd_in_large_group": 3,
+            "prescribed_large_group_slots": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "hard_gravitini": {
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              3,
+              4
+            ]
+          },
+          {
+            "other_in_small_group": 1,
+            "odd_in_large_group": 1,
+            "prescribed_large_group_slots": [
+              3
+            ]
+          }
+        ],
+        "6": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 4,
+            "prescribed_large_group_slots": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "other_in_small_group": 1,
+            "odd_in_large_group": 3,
+            "prescribed_large_group_slots": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    "9": {
+      "hard_bosons": {
+        "2": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              4,
+              5
+            ]
+          },
+          {
+            "other_in_small_group": 1,
+            "odd_in_large_group": 1,
+            "prescribed_large_group_slots": [
+              4
+            ]
+          },
+          {
+            "other_in_small_group": 2,
+            "odd_in_large_group": 0,
+            "prescribed_large_group_slots": []
+          }
+        ],
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 4,
+            "prescribed_large_group_slots": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "other_in_small_group": 1,
+            "odd_in_large_group": 3,
+            "prescribed_large_group_slots": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "other_in_small_group": 2,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "hard_gravitini": {
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              4,
+              5
+            ]
+          },
+          {
+            "other_in_small_group": 1,
+            "odd_in_large_group": 1,
+            "prescribed_large_group_slots": [
+              4
+            ]
+          },
+          {
+            "other_in_small_group": 2,
+            "odd_in_large_group": 0,
+            "prescribed_large_group_slots": []
+          }
+        ],
+        "6": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 4,
+            "prescribed_large_group_slots": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "other_in_small_group": 1,
+            "odd_in_large_group": 3,
+            "prescribed_large_group_slots": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "other_in_small_group": 2,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    "10": {
+      "hard_bosons": {
+        "4": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 4,
+            "prescribed_large_group_slots": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "other_in_small_group": 1,
+            "odd_in_large_group": 3,
+            "prescribed_large_group_slots": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "other_in_small_group": 2,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              5,
+              6
+            ]
+          },
+          {
+            "other_in_small_group": 3,
+            "odd_in_large_group": 1,
+            "prescribed_large_group_slots": [
+              5
+            ]
+          }
+        ]
+      },
+      "hard_gravitini": {
+        "6": [
+          {
+            "other_in_small_group": 0,
+            "odd_in_large_group": 4,
+            "prescribed_large_group_slots": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "other_in_small_group": 1,
+            "odd_in_large_group": 3,
+            "prescribed_large_group_slots": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "other_in_small_group": 2,
+            "odd_in_large_group": 2,
+            "prescribed_large_group_slots": [
+              5,
+              6
+            ]
+          },
+          {
+            "other_in_small_group": 3,
+            "odd_in_large_group": 1,
+            "prescribed_large_group_slots": [
+              5
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "seconds": 0.042385300039313734
+}

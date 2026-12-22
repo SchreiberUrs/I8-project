@@ -1,0 +1,4 @@
+  sampled block F3V4 m=16 pos=True: sampled 4800 generators, last rank increase at 2698 -> dim = 585 (points 640)
+  F3 done in 119 s
+  sampled block F5V2 m=17 pos=True: sampled 3000 generators, last rank increase at 963 -> dim = 497 (points 560)
+  F5 done in 217 s

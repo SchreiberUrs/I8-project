@@ -1,0 +1,30 @@
+{
+ "prime": 1048573,
+ "cases": {
+  "plain": {
+   "order": 4,
+   "degree": 10,
+   "verified": true
+  },
+  "E1Theta_j0": {
+   "order": 4,
+   "degree": 10,
+   "verified": true
+  },
+  "E1Theta_j1": {
+   "order": 4,
+   "degree": 10,
+   "verified": true
+  },
+  "E1Theta_j3": {
+   "order": 4,
+   "degree": 10,
+   "verified": true
+  },
+  "TwoTheta": {
+   "order": 4,
+   "degree": 10,
+   "verified": true
+  }
+ }
+}

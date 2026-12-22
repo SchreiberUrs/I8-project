@@ -1,0 +1,90 @@
+{
+ "terms": {
+  "Q: lam D": {
+   "D": 1,
+   "ghost": 1,
+   "beta_plus_rho": 0
+  },
+  "Q: r d_lbar": {
+   "D": 1,
+   "ghost": 1,
+   "beta_plus_rho": 0
+  },
+  "Q: f d_g": {
+   "D": 1,
+   "ghost": 1,
+   "beta_plus_rho": 0
+  },
+  "Q: gbar d_fbar": {
+   "D": 1,
+   "ghost": 1,
+   "beta_plus_rho": 0
+  },
+  "Lambda1 = g W": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "Lambda2 = fbar Vbar": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "{Q,gW} > f d_lam (translation lambda -> lambda + eps f)": {
+   "D": 0,
+   "ghost": 0,
+   "beta_plus_rho": 0
+  },
+  "{Q,gW} > g [Q, d_lam] = g D": {
+   "D": 0,
+   "ghost": 0,
+   "beta_plus_rho": 0
+  },
+  "{Q,fbar Vbar} > gbar d_r": {
+   "D": 0,
+   "ghost": 0,
+   "beta_plus_rho": 0
+  },
+  "{Q,fbar Vbar} > fbar d_lbar": {
+   "D": 0,
+   "ghost": 0,
+   "beta_plus_rho": 0
+  },
+  "Gaussian {Q, fbar g} > fbar f": {
+   "D": 2,
+   "ghost": 0,
+   "beta_plus_rho": 1
+  },
+  "Gaussian {Q, fbar g} > gbar g": {
+   "D": 2,
+   "ghost": 0,
+   "beta_plus_rho": 1
+  },
+  "X > lam lbar": {
+   "D": 2,
+   "ghost": 0,
+   "beta_plus_rho": 1
+  },
+  "X > r theta": {
+   "D": 2,
+   "ghost": 0,
+   "beta_plus_rho": 1
+  },
+  "A tangent shift z * chart vector": {
+   "D": 0,
+   "ghost": 0,
+   "beta_plus_rho": 0
+  }
+ },
+ "Q_homogeneous_(1,1)": true,
+ "smoothing_generators_beta_rho_neutral": true,
+ "translation_terms_S2_invariant_(0,0)": true,
+ "Gaussian_X_like_(2,0)": true,
+ "f_sector_measure_weight": -7,
+ "f_sector_saturation": {
+  "D": 7,
+  "ghost": 7,
+  "beta_plus_rho": 0
+ },
+ "f_sector_joint_apex_exponent_shift": 0
+}

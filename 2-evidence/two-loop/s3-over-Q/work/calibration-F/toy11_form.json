@@ -1,0 +1,39 @@
+{
+ "m=1": {
+  "R_m / (32 kB kC prodT / U)": "1",
+  "eps": "-1",
+  "detA - U/(8 prodT)": "0"
+ },
+ "m=2": {
+  "R_m / (32 kB kC prodT / U)": "-1",
+  "eps": "-1",
+  "detA - U/(8 prodT)": "0"
+ },
+ "m=3": {
+  "R_m / (32 kB kC prodT / U)": "1",
+  "eps": "-1",
+  "detA - U/(8 prodT)": "0"
+ },
+ "m=4": {
+  "R_m / (32 kB kC prodT / U)": "-1",
+  "eps": "-1",
+  "detA - U/(8 prodT)": "0"
+ },
+ "m=5": {
+  "R_m / (32 kB kC prodT / U)": "1",
+  "eps": "-1",
+  "detA - U/(8 prodT)": "0"
+ },
+ "eps_values": [
+  "-1"
+ ],
+ "order_controls": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "seconds": 39.5
+}

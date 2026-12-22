@@ -1,0 +1,62 @@
+{
+ "prime": 1048573,
+ "t": 5,
+ "checks": [
+  {
+   "jx": 3,
+   "c": 5,
+   "factorized": 421488,
+   "engine": 421488,
+   "agree": true
+  },
+  {
+   "jx": 2,
+   "c": 6,
+   "factorized": 368159,
+   "engine": 368159,
+   "agree": true
+  },
+  {
+   "jx": 2,
+   "c": 1,
+   "factorized": 680754,
+   "engine": 680754,
+   "agree": true
+  },
+  {
+   "jx": 3,
+   "c": 2,
+   "factorized": 195359,
+   "engine": 195359,
+   "agree": true
+  },
+  {
+   "jx": 1,
+   "c": 3,
+   "factorized": 422004,
+   "engine": 422004,
+   "agree": true
+  },
+  {
+   "jx": 0,
+   "c": 1,
+   "factorized": 457843,
+   "engine": 457843,
+   "agree": true
+  },
+  {
+   "jx": 4,
+   "c": 1,
+   "factorized": 380604,
+   "engine": 380604,
+   "agree": true
+  },
+  {
+   "jx": 4,
+   "c": 3,
+   "factorized": 919112,
+   "engine": 919112,
+   "agree": true
+  }
+ ]
+}

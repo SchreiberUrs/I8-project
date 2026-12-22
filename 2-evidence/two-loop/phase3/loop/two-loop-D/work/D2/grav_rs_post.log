@@ -1,0 +1,6 @@
+gauge | plane = 0 | ambient = 41472*epsilon*(52*epsilon + 49)/((epsilon - 6)*(epsilon - 5)) | ambient/eps at 0 = 338688/5
+gauge | plane = 0 | ambient = -663552*epsilon*(4*epsilon - 77)/((epsilon - 6)*(epsilon - 5)) | ambient/eps at 0 = 8515584/5
+gauge | plane = 0 | ambient = 41472*epsilon*(4*epsilon - 77)/((epsilon - 6)*(epsilon - 5)) | ambient/eps at 0 = -532224/5
+gauge | plane = 0 | ambient = -41472*epsilon*(44*epsilon - 1839)/((epsilon - 6)*(epsilon - 5)) | ambient/eps at 0 = 12711168/5
+control-nongauge | plane = -103624704/5 | ambient = -9216*(3*epsilon**2 - 8036*epsilon + 67464)/((epsilon - 6)*(epsilon - 5)) | ambient/eps at 0 = -oo
+post sha256: c427a4fe022eb4f5ebc1f6c510a84a58bc6d6f342e9c62b230c9c330c89ae304

@@ -1,0 +1,15 @@
+{
+  "outbox/ALERT.md": "8450c2ca3d53b4deb8170033b8250857b82989425d464e01325d8d4ffbae2543",
+  "outbox/NOTE-B-0011-1.md": "4801cdcd65fe4de29a4b962a18e0459f1f285ab22ad7e92e5a964776c4f4d5ad",
+  "outbox/NOTE-B-0011-2.md": "4c9198145099c791e8f25e5d4f08d86c50d3d01688b7cb0f20839c9412c1a99d",
+  "outbox/NOTE-B-0011-3.md": "6cf7e9cfdc51f2a92ba0bdfd52240276f6dd056e0ae33f9e3ab459fdff5cb990",
+  "outbox/NOTE-B-0011-4.md": "1bdbd31522ed66560acdb88a9ce86e979feb372f89f48bf25be6b748d4ec2e56",
+  "outbox/NOTE-B-0011-5.md": "46490c827e8cd9f5844f68e6e02722b21b08ea8a0fcf4158bcb117d8ecb4041c",
+  "outbox/REPORT-B-0011.md": "63de373954744d489a84ce257b394037bcfd70e3d788c15f98e97538507e2d20",
+  "outbox/REPORT-B-0012.md": "2609875f73415cf6b941d9b4fa29b0a9a1aea05e2721172f9b6cdee0397092de",
+  "work/B11-Weyl-lift-check.log": "8172825534166d8ec16e14c0065fccccf15e4be458744552708068150b1c3898",
+  "work/B11-full-replay.log": "065231ec1bdbe93a10b920c44dc4ab3863a89a3317be2ccd6d184bac86f8b025",
+  "work/B11-manifest.json": "1b36431cd2b7ebf85c91795a9186f4a2a870bf7ec340b68184c977608abe90a3",
+  "work/B11-verification.json": "cc8179d75d94ed68f148e4454f609fa33b17551d52c960ff586b00be64e42f63",
+  "work/B5_fourspan_verify_heads.py": "14861603399438aa3571d2d12f6a2ce72f20cb0f812fa85dfd766bcd5354d8a0"
+}

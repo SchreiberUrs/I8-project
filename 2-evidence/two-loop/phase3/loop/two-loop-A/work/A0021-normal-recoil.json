@@ -1,0 +1,87 @@
+{
+  "rays": 9,
+  "ordinary_sites": 36,
+  "all_subset_mass_checks": 5388,
+  "rows": [
+    {
+      "arity": 6,
+      "normal_rank": 1,
+      "full_rank": 5,
+      "hard_seed": 137,
+      "mass_tests": 140,
+      "smallest_absolute_test_mass": "251390248394/41898375269"
+    },
+    {
+      "arity": 7,
+      "normal_rank": 1,
+      "full_rank": 5,
+      "hard_seed": 156,
+      "mass_tests": 224,
+      "smallest_absolute_test_mass": "942988150723791662/235747042505710763"
+    },
+    {
+      "arity": 7,
+      "normal_rank": 2,
+      "full_rank": 6,
+      "hard_seed": 156,
+      "mass_tests": 224,
+      "smallest_absolute_test_mass": "3752593268/938148377"
+    },
+    {
+      "arity": 8,
+      "normal_rank": 1,
+      "full_rank": 5,
+      "hard_seed": 157,
+      "mass_tests": 616,
+      "smallest_absolute_test_mass": "3778640189846895694/1889344283068388823"
+    },
+    {
+      "arity": 8,
+      "normal_rank": 2,
+      "full_rank": 6,
+      "hard_seed": 157,
+      "mass_tests": 616,
+      "smallest_absolute_test_mass": "610703516385809678/305348551065807075"
+    },
+    {
+      "arity": 8,
+      "normal_rank": 3,
+      "full_rank": 7,
+      "hard_seed": 157,
+      "mass_tests": 616,
+      "smallest_absolute_test_mass": "1888873827330812120/944672248508234601"
+    },
+    {
+      "arity": 9,
+      "normal_rank": 1,
+      "full_rank": 5,
+      "hard_seed": 399,
+      "mass_tests": 984,
+      "smallest_absolute_test_mass": "33505180/16752649"
+    },
+    {
+      "arity": 9,
+      "normal_rank": 2,
+      "full_rank": 6,
+      "hard_seed": 399,
+      "mass_tests": 984,
+      "smallest_absolute_test_mass": "67010723/33505298"
+    },
+    {
+      "arity": 9,
+      "normal_rank": 3,
+      "full_rank": 7,
+      "hard_seed": 399,
+      "mass_tests": 984,
+      "smallest_absolute_test_mass": "33492892/16752649"
+    }
+  ],
+  "rational_chart_sha256": "fcd1bc2a52cf6e8fba6427359bdf6b6ff5c1b81d44c4a2a4a3beceeb924b35b0",
+  "parameters": [
+    "-2/4093",
+    "-1/4093",
+    "1/4093",
+    "2/4093"
+  ],
+  "seconds": 0.27238690000376664
+}

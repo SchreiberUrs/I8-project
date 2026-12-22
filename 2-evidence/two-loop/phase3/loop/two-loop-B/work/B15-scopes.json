@@ -1,0 +1,35 @@
+{
+  "A19_lower_upper_total": [
+    1159760713675,
+    25635456,
+    1159786349131
+  ],
+  "A20_regular_lower_upper_total": [
+    6047371,
+    2749824,
+    8797195
+  ],
+  "chi9_zero_every_raw_normalization": 57243556239180340,
+  "chi9_zero_no_screened_total": 57243556239180340,
+  "direct_raw_all_normalizations": 182674697465703,
+  "graph_floor_divided_by_A19_graph_forecast": "91785685326478196186067396199163740731/53838922448180200000000000000000000000",
+  "hypothetical_sitewise_raw_simulator_uniform_width_at_least": 20765108,
+  "nonzero_screened_highest_susy_nine_raw": 181591218694205752684,
+  "nonzero_screened_highest_susy_ten_raw": 1942052825655645181,
+  "nonzero_screened_total": 1942052825655645182,
+  "rational_TT_witness": [
+    {
+      "contraction_with_h": 0,
+      "einstein_22": 0,
+      "p_squared": 0
+    },
+    {
+      "contraction_with_h": 6,
+      "einstein_22": 3,
+      "p_squared": 3
+    }
+  ],
+  "raw_floor_divided_by_A19_lower": "5892732176313/37411635925",
+  "raw_floor_divided_by_A19_total": "182674697465703/1159786349131",
+  "raw_floor_divided_by_A20_regular_total": "182674697465703/8797195"
+}

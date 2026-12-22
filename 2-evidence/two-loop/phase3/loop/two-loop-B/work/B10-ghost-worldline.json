@@ -1,0 +1,37 @@
+{
+  "by_metric_pairs": {
+    "0": [
+      "0",
+      "64/501401225325",
+      "2/300840735195",
+      "-1/45277033725"
+    ],
+    "1": [
+      "0",
+      "27448/1535190271700085",
+      "632704/38379756792502125",
+      "194/31076726147775"
+    ],
+    "2": [
+      "0",
+      "64/501401225325",
+      "2/300840735195",
+      "-1/45277033725"
+    ]
+  },
+  "one_external_order": [
+    "7/62386327575",
+    "2/49252363875",
+    "7/62386327575"
+  ],
+  "both_orders": "496/935794913625",
+  "four_vertex_units": "31/1212790208058000",
+  "commuting_trace_log_weight_minus_half": "-31/2425580416116000",
+  "units": "pi/epsilon; p^2=1; unit normalized geometric C propagator and four -slash(F)/12 vertices",
+  "inputs": {
+    "B10_ghost_worldline.py": "38178afa29a3af054ea37378820511bc0fdc82023f9ab61412f473d6fd698951",
+    "B10_ghost_sew.py": "898a4bf0c45d1f7db0251e855505254b30f847d0aa0bfa94f0ea15fedca7461a",
+    "B10-ghost-projective.json": "3a31bb94e1e156c5c14c616deaa37eea6b40614c5dfc24642eb4c56aa424f047",
+    "B10_angular_residue.py": "8fc3bc3dce0bd996aab19b00662d9cfa0b880d9bb2584f51dea8bd8aef76cac5"
+  }
+}

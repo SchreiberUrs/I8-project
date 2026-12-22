@@ -1,0 +1,254 @@
+{
+  "rows": {
+    "5": {
+      "bound": 8,
+      "previous": 8,
+      "sectors": [
+        {
+          "a": [
+            2
+          ],
+          "b": [
+            2
+          ],
+          "unreduced": 4,
+          "old": 4,
+          "twisted_trace": 4,
+          "eigenspaces": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "bound": 4
+        }
+      ]
+    },
+    "7": {
+      "bound": 2097,
+      "previous": 2663,
+      "sectors": [
+        {
+          "a": [
+            2,
+            2,
+            2
+          ],
+          "b": [
+            2,
+            2,
+            2
+          ],
+          "unreduced": 14,
+          "old": 14,
+          "twisted_trace": 14,
+          "eigenspaces": [
+            14,
+            0,
+            0,
+            0
+          ],
+          "bound": 14
+        },
+        {
+          "a": [
+            3,
+            2,
+            1
+          ],
+          "b": [
+            3,
+            2,
+            1
+          ],
+          "unreduced": 219,
+          "old": 150,
+          "twisted_trace": 47,
+          "eigenspaces": [
+            107,
+            26,
+            43,
+            43
+          ],
+          "bound": 107
+        },
+        {
+          "a": [
+            4,
+            2
+          ],
+          "b": [
+            4,
+            2
+          ],
+          "unreduced": 2179,
+          "old": 1213,
+          "twisted_trace": 87,
+          "eigenspaces": [
+            690,
+            443,
+            523,
+            523
+          ],
+          "bound": 690
+        }
+      ]
+    },
+    "9": {
+      "bound": 1498589,
+      "previous": 1923140,
+      "sectors": [
+        {
+          "a": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "b": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "unreduced": 22,
+          "old": 22,
+          "twisted_trace": 22,
+          "eigenspaces": [
+            22,
+            0,
+            0,
+            0
+          ],
+          "bound": 22
+        },
+        {
+          "a": [
+            3,
+            2,
+            2,
+            2,
+            1
+          ],
+          "b": [
+            3,
+            2,
+            2,
+            2,
+            1
+          ],
+          "unreduced": 864,
+          "old": 559,
+          "twisted_trace": 172,
+          "eigenspaces": [
+            386,
+            132,
+            173,
+            173
+          ],
+          "bound": 386
+        },
+        {
+          "a": [
+            3,
+            3,
+            2,
+            1,
+            1
+          ],
+          "b": [
+            3,
+            3,
+            2,
+            1,
+            1
+          ],
+          "unreduced": 5473,
+          "old": 3072,
+          "twisted_trace": 269,
+          "eigenspaces": [
+            1771,
+            1100,
+            1301,
+            1301
+          ],
+          "bound": 1771
+        },
+        {
+          "a": [
+            4,
+            2,
+            2,
+            2
+          ],
+          "b": [
+            4,
+            2,
+            2,
+            2
+          ],
+          "unreduced": 37922,
+          "old": 19803,
+          "twisted_trace": 838,
+          "eigenspaces": [
+            10532,
+            8848,
+            9271,
+            9271
+          ],
+          "bound": 10532
+        },
+        {
+          "a": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "b": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "unreduced": 779809,
+          "old": 393723,
+          "twisted_trace": 1929,
+          "eigenspaces": [
+            199253,
+            191616,
+            194470,
+            194470
+          ],
+          "bound": 199253
+        },
+        {
+          "a": [
+            4,
+            4,
+            2
+          ],
+          "b": [
+            4,
+            4,
+            2
+          ],
+          "unreduced": 878706,
+          "old": 443271,
+          "twisted_trace": 1362,
+          "eigenspaces": [
+            223935,
+            216099,
+            219336,
+            219336
+          ],
+          "bound": 223935
+        }
+      ]
+    }
+  },
+  "formula": "Odd source dimension only. Folded A_(2r) -> C_r at squared paired torus weights, with both central involution signs admitted in each Schur sector.",
+  "seconds": 1.1041621000040323
+}

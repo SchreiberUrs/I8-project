@@ -1,0 +1,4 @@
+plane2 {'sunset': '-9.825e-07', 'nested': '1.965e-06', 'same-line': '-3.197e-06', 'kite': '2.214e-06'} sum of group poles: 0
+plane10 {'sunset': '-9.825e-07', 'nested': '1.965e-06', 'same-line': '-3.197e-06', 'kite': '2.214e-06'} sum of group poles: 0
+ambient {'sunset': '-9.825e-07', 'nested': '1.965e-06', 'same-line': '-3.197e-06', 'kite': '2.214e-06'} sum of group poles: 0
+regmut {'sunset': '-9.825e-07', 'nested': '1.965e-06', 'same-line': '-3.197e-06', 'kite': '2.214e-06'} sum of group poles: 0

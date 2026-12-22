@@ -1,0 +1,13 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B14_replay.py
+# exit 1, 17.4 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B14_replay.py", line 125, in <module>
+    main()
+  File "<phase3>/loop/two-loop-B/work/B14_replay.py", line 117, in main
+    assert pin(ROOT/k)==both,k
+           ^^^^^^^^^^^^^^^^^
+AssertionError: loop/PROTOCOL.md
+

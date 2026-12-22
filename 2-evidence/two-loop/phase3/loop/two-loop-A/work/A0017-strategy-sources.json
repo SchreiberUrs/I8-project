@@ -1,0 +1,51 @@
+{
+  "versioned_PDFs": [
+    {
+      "arxiv": "hep-th/9310167v1",
+      "title": "Perturbative Gauge Anomalies in the Hamiltonian Formalism: A Cohomological Analysis",
+      "authors": [
+        "Barnich, G."
+      ],
+      "doi": "10.1142/S0217732394003890",
+      "abs_url": "https://arxiv.org/abs/hep-th/9310167v1",
+      "pdf_url": "https://arxiv.org/pdf/hep-th/9310167v1",
+      "pdf_sha256": "6ec5e309c5f519c6e8bc93852d5fb8cbaa6f6c5b31df6de3c348ebbbb2b7e397",
+      "pdf_bytes": 143769,
+      "pdf_pages": 9
+    },
+    {
+      "arxiv": "hep-th/9601124v1",
+      "title": "Isomorphisms between the Batalin-Vilkovisky antibracket and the Poisson bracket",
+      "authors": [
+        "Barnich, Glenn",
+        "Henneaux, Marc"
+      ],
+      "doi": "10.1063/1.531726",
+      "abs_url": "https://arxiv.org/abs/hep-th/9601124v1",
+      "pdf_url": "https://arxiv.org/pdf/hep-th/9601124v1",
+      "pdf_sha256": "76531152ed6972dfd259804734f5c5325a799d5bb495657bb51e76137e35b61b",
+      "pdf_bytes": 295725,
+      "pdf_pages": 37
+    }
+  ],
+  "publisher_abstract_metadata": {
+    "doi": "10.1103/physrevd.33.2801",
+    "title": [
+      "Hamiltonian formulation of eleven-dimensional supergravity"
+    ],
+    "authors": [
+      "Alvaro H. Diaz"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1986,
+          5,
+          15
+        ]
+      ]
+    },
+    "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.33.2801",
+    "metadata_url": "https://api.crossref.org/works/10.1103/PhysRevD.33.2801"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "fields": 4,
+  "tangent_rank": 2,
+  "momenta": [
+    [
+      1,
+      -2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      -5
+    ],
+    [
+      -6,
+      6
+    ]
+  ],
+  "sizes": [
+    1,
+    1,
+    2
+  ],
+  "bare_power": [
+    2,
+    3,
+    2
+  ],
+  "harmonic": [
+    2,
+    [
+      1,
+      2,
+      -1
+    ],
+    []
+  ],
+  "Taylor_degree": 2,
+  "subsets": 16,
+  "label_partitions": 12,
+  "size_bins": [
+    [
+      1,
+      1,
+      2
+    ]
+  ],
+  "ordered_graphs": 24,
+  "angular_terms": 3,
+  "Fourier_sews": 216,
+  "transformed_path_blocks": 84,
+  "pole": "2378/10395",
+  "subset_seconds": 0.0007850999827496707,
+  "Fourier_seconds": 0.0019930999842472374,
+  "measured_seconds": 0.002778199966996908,
+  "independent_control": {
+    "individual_order_and_projective_evaluations": 24,
+    "seconds": 0.0048368000134360045
+  },
+  "independent_pathwise_transform_seconds": 0.006681500002741814,
+  "scalar_joins": 180,
+  "universal_Fourier_keys": 15,
+  "scope": "All labelled orderings and assignments at the displayed path sizes with scalar potential sources and a polarized tensor numerator. A proof and benchmark of the heat-kernel contraction; the physical CJS Hessian carries additional state indices and vertices."
+}

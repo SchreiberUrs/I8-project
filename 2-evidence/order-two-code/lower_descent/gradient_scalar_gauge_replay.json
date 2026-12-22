@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "domain_columns": 104,
+  "image_rank": 67,
+  "seconds": 261.66985392570496,
+  "maximum_bound": 6732633600,
+  "scope": "Reproduces the saved lower rank witnesses. Completeness requires the independent character bounds."
+}

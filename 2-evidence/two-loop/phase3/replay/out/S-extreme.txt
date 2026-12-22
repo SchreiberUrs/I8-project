@@ -1,0 +1,44 @@
+$ cd work/audit-two-loop-strategy && /usr/bin/python3 -B -X utf8 audit_extreme.py
+# exit 0, 0.2 s
+--- stdout ---
+{
+  "field": "Q",
+  "gamma_wedge_rank": 352,
+  "rows_weight_dimension_rank_kernel": [
+    [
+      -2,
+      21,
+      7,
+      14
+    ],
+    [
+      -1,
+      84,
+      70,
+      14
+    ],
+    [
+      0,
+      120,
+      119,
+      1
+    ],
+    [
+      1,
+      84,
+      84,
+      0
+    ],
+    [
+      2,
+      21,
+      21,
+      0
+    ]
+  ],
+  "weight_zero_rank_with_N_squared": 120,
+  "Clifford_annihilator_dimension": 2
+}
+
+--- stderr ---
+

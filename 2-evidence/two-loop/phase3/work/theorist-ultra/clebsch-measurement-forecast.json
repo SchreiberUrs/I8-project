@@ -1,0 +1,126 @@
+{
+  "input_sha256": {
+    "clebsch-regular-detector.json": "da3cd93d9842a8134cb48a281bca176f28fa7501668e6f605aaae2ffcaa7776e",
+    "clebsch-pure-form-exact.json": "ef113b9e1df39ed107fef115022b22ee16a83ddba6f1ddf51cc4d21a43542900",
+    "clebsch-joint-nodal-exact.json": "afb287ce55a53f29c3e268e67df8e6ac542584f18a9bcf5fcbc34989d9af10fe",
+    "A0021-ranktwo-flow.json": "c9f063748b21166ee4e54cc481ab76adddb88801c652b05b1add34cad659f35f",
+    "A0021-price-pooled.json": "ef0de4ece9817df5337381d7ec9865d0c795b0a1382ee27283c2c965902e21cc",
+    "A0012-price.json": "7a70d5d269bc0e8f7129c47abd6ad6b5d0e572e73292833d91085864ba30991a",
+    "A0012-grouped-price.json": "4bd67d17034870b1421c8a19c54eeb9765bfe718c733f0fab92fae3434d01cb9"
+  },
+  "number_of_tables_per_margin": {
+    "1": 8,
+    "2": 8,
+    "4": 9,
+    "5": 12,
+    "6": 13,
+    "7": 16
+  },
+  "union_coefficient_keys_per_margin": {
+    "1": 2335,
+    "2": 1836,
+    "4": 3000,
+    "5": 3500,
+    "6": 4617,
+    "7": 6049
+  },
+  "rates": {
+    "packed": {
+      "ensemble_axis_species_observations": 856,
+      "elementary_product_occurrences": 10156,
+      "standalone_minmax": [
+        82922188180.62436,
+        120680950438.05972
+      ],
+      "standalone_mean": 105593543174.04051,
+      "estimated_seconds": {
+        "standalone_sum": 1072408024475555.4,
+        "pooled_full_labels": 996578659045067.4,
+        "pooled_stabilizer_free_model": 108832294474098.02
+      },
+      "amortized_full_labels": 98127083403.41348,
+      "pooled_cost_by_number_of_attached_neutrals": {
+        "0": 454104687033920.25,
+        "1": 523484565898113.1,
+        "2": 16158550441397.29,
+        "3": 2785932522426.2695,
+        "4": 41531488286.33899,
+        "5": 3358205524.024009,
+        "6": 33455400.895101063
+      }
+    },
+    "split": {
+      "ensemble_axis_species_observations": 1142,
+      "elementary_product_occurrences": 12722,
+      "standalone_minmax": [
+        82922188180.62436,
+        120680950438.05972
+      ],
+      "standalone_mean": 105072698067.53578,
+      "estimated_seconds": {
+        "standalone_sum": 1336734864815190.2,
+        "pooled_full_labels": 1242408208211255.0,
+        "pooled_stabilizer_free_model": 128345335066655.1
+      },
+      "amortized_full_labels": 97658246204.31183,
+      "pooled_cost_by_number_of_attached_neutrals": {
+        "0": 568838108354227.4,
+        "1": 650231930996386.9,
+        "2": 19875414894732.043,
+        "3": 3407672723207.9497,
+        "4": 50890777256.27429,
+        "5": 4148831172.6119313,
+        "6": 41634273.145230435
+      }
+    },
+    "legacy": {
+      "ensemble_axis_species_observations": 18624,
+      "elementary_product_occurrences": 202624,
+      "standalone_minmax": [
+        63949331215.69477,
+        120680950438.05972
+      ],
+      "standalone_mean": 91630696017.38974,
+      "estimated_seconds": {
+        "standalone_sum": 1.856657814982758e+16,
+        "pooled_full_labels": 1.7198765495550036e+16,
+        "pooled_stabilizer_free_model": 1622584379014186.0
+      },
+      "amortized_full_labels": 84880199263.41418,
+      "pooled_cost_by_number_of_attached_neutrals": {
+        "0": 8252287019372510.0,
+        "1": 8648485747733992.0,
+        "2": 252478164239343.84,
+        "3": 44780041967428.64,
+        "4": 677911771995.4141,
+        "5": 55962740299.29088,
+        "6": 647724353.347443
+      }
+    }
+  },
+  "lower_proxy": {
+    "readings": 2746742,
+    "compiled_per_product": 1328417448.744731,
+    "separate_per_product": 1875421863.4294739,
+    "shared_period_seconds": 5735420000000.0,
+    "compiled_seconds": 3648820000000000.0,
+    "separate_seconds": 5151300000000000.0
+  },
+  "conditional_complete_scenarios": {
+    "0.1": {
+      "lower_products": 274674,
+      "total_products": 287396,
+      "total_graph_and_period_cpu": 1607863750211255.0
+    },
+    "1": {
+      "lower_products": 2746742,
+      "total_products": 2759464,
+      "total_graph_and_period_cpu": 4896963628211255.0
+    },
+    "10": {
+      "lower_products": 27467420,
+      "total_products": 27480142,
+      "total_graph_and_period_cpu": 3.7787962408211256e+16
+    }
+  }
+}

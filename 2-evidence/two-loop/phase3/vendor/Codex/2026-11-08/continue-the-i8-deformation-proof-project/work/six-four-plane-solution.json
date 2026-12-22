@@ -1,0 +1,53 @@
+{
+ "frames": 6,
+ "equations": 6144,
+ "prime": 1009,
+ "selected_rows": [
+  0,
+  24,
+  1048,
+  25,
+  1049,
+  5,
+  121,
+  511,
+  9,
+  26,
+  31,
+  1024
+ ],
+ "selected_minor": 786,
+ "column_order": [
+  "seven contacts from six-lower-contact-14.json",
+  "MHV",
+  "Cayley in sum-of-squares basis",
+  "octic c",
+  "octic lambda^2",
+  "opposite MHV",
+  "opposite Cayley"
+ ],
+ "exact_joint_kernel": [
+  "0",
+  "0",
+  "-1/864",
+  "1/12960",
+  "-1/77760",
+  "-1/144",
+  "0",
+  "1",
+  "1/4",
+  "-1",
+  "-10/3",
+  "1",
+  "1/4"
+ ],
+ "contact_per_c": [
+  "0",
+  "0",
+  "-1/864",
+  "1/12960",
+  "-1/77760",
+  "-1/144",
+  "0"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "B8-angular-gram.json": "0974b6cb1b363ee15a96a213c0262135974e66389f91ad0293d36ac63c42640b",
+  "B8-longitudinal.json": "faa934ab65ac987ea1ebe3d26b832412121a100fa05e3804242b6da5d4665114",
+  "B8-nine-plane-check.json": "895c502ea7898528e0c46aefcf4ed77c09584f1621a1250308a88b5cf55ba3f3",
+  "B8-nine-plane-d9.json": "3d9b450adda4ef410cba9855207726f12ed495bf26a25913ff8776c2e26b0d18",
+  "B8-plane-reconstruct.json": "e19ebebe819070ba7059b8f4997e9167bde7f503436642763573d3fc7f640349",
+  "B8-relative-adjoint.json": "6176309a2e4c406d5e8eb326b2bdb73c2fbb514be82e6b863bcedb6a1210bae4",
+  "B8-upper-cost.json": "a2949ca12d7fa3aa631187740c2660433e9e47d25ba3c147321744e2bd887db4",
+  "B8-upper-replay.json": "359eb805810cc2854b084d4699610cb6e060135f9ec0803c02e371b804ff9cb5",
+  "B8_angular_gram.py": "d131df43ae0e7da11bda078240b6bcea91403c8e45169e8a8ee1090128dc9a72",
+  "B8_longitudinal.py": "7725e7ea8a186a3e58037d27b153cdc7e06099839e75777dc5dbece58989a187",
+  "B8_nine_plane_check.py": "01336b0cef7b6511b96957c7115785c16a61f6ce94cb2abfa05fd265cd7e2069",
+  "B8_nine_plane_d9.py": "6642f472713f17d63ded7392ca6b1de8f1504cf5660e5d2bf446e2d6b9f28d53",
+  "B8_plane_reconstruct.py": "b13065979aed10e6a7f6e000002419709cf34ed3e1ca160f69a008b979c18812",
+  "B8_relative_adjoint.py": "f7f6b5b3c4a727ec6756b852d60385280ac2e6d40623a215504603b0ad708fd8",
+  "B8_upper_cost.py": "c1a853eee5bda95aa138779e419e09c3ced7ba81f8c865ddb75a48af2200ca58",
+  "B8_upper_replay.py": "f712b7aeee5052ce643ea0ee7ec0477e91573afd409fef2ae563bcd95c0d1e1d",
+  "B8_verify.py": "7a04639ba169f7359ef0d134a7583e375c03ba3c8b890108bac2b7819f6956bb",
+  "D9-ordinary-ten-wave.zip": "a4d3649c7eb9e4678d8a3c737086c4b1f517c87d8d658075f2c136410dfac4be",
+  "order3-centered-separation.zip": "32f7c29126fba5b1ecacf816a117a83278af0cb06d000e59bfcbe4e9fbf88a83"
+}

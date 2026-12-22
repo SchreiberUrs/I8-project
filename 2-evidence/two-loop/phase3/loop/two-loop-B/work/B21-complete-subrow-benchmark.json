@@ -1,0 +1,70 @@
+{
+  "additional_stages": [
+    "B21_boson_hessian.py",
+    "B21_boson_inputs.py",
+    "B21_boson_symbol.py",
+    "B21_form.py",
+    "B21_cubic_frames.py",
+    "B21_pair_inputs.py",
+    "B21_pair_sources.py",
+    "B21_pair_solve.py",
+    "B21_ghost.py",
+    "B21_gauge_check.py",
+    "B21_mixed_check.py",
+    "B21_cartesian_check.py",
+    "B21_cubic.py --directions all",
+    "B21_cubic.py --aggregate",
+    "B21_cubic_check.py",
+    "B21_fp_periods.py",
+    "B21_fp_inputs.py",
+    "B21_fp_cubic.py",
+    "B21_fp_cubic_check.py",
+    "B21_pair_flux.py",
+    "B21_pair_geometry.py",
+    "B21_pair_form.py",
+    "B21_even_periods.py",
+    "B21_even_two.py",
+    "B21_three_form_periods.py",
+    "B21_three_form.py --masks all",
+    "B21_three_form.py --aggregate",
+    "B21_even_check.py --three",
+    "B21_extra_inventory.py",
+    "B21_three_form_periods.py --all-even",
+    "B21_coupled.py --masks all --rebuild",
+    "B21_coupled.py --aggregate",
+    "B21_coupled_check.py"
+  ],
+  "boundary": "The clock starts with the A22 rank-six wave generator, includes the complete grouped baseline and its common setup, rebuilds every other physical/FP/paired Hessian and sampled cubic geometry, and stops after the disjoint contractions, exact sums and independent Cartesian checks. Each native computation uses one thread. The clocks include interpreter/compiler launches, I/O and assertions. Pure common inputs are charged only once where the pipeline shares them. The program reruns the documented independent Euler check before using its reference tensors. The preparatory compiler/census smoke test precedes the full stopwatch, and all its scientific data are regenerated inside the timed path.",
+  "complete_grouped_by_family": [
+    1,
+    311,
+    3594,
+    2013,
+    2298,
+    2703
+  ],
+  "complete_physical_FP_grouped_orbits": [
+    128,
+    48,
+    10920
+  ],
+  "grouped_nonzero_by_family": [
+    0,
+    235,
+    2360,
+    1215,
+    1731,
+    2163
+  ],
+  "nonzero_physical_FP_grouped": [
+    108,
+    42,
+    7704
+  ],
+  "remaining_three_mark_grouped_orbits": 2349,
+  "signed_subrows_over_pi": {
+    "all_measured_grouped": "-20337687244576438126167340165950862820664624089551075118753848362094568169951810385375656070219818393170802541442694755932321852793999850604944480348984069025732930153374571960526093875/30593222927004840452570018257184495532026914676376642354866331750946818295512545966042179949379225352914038294167269189653296148987047370244096",
+    "directed_FP": "-56524345275910607597184898940917617541039621472997704145769957520278319178513869635014792737729540153367284168570785856483530688888046783460181323884856396484375/2781681709915767198610647703184264980935978035840300345434673568344990668436744611198113332844169585108966335161180103816426651648",
+    "physical_H_C_RS": "1125432690274876708111334472643654036850899367538472431365685119050405408003630675484004360622487823197704281564607753213970299261065075761083066016220638352987270041129191327394375/6457938626520914579144856461627895985321698748425001395873659804776240349331034234019210939633957279196861515816797289260972017432021543419904"
+  }
+}

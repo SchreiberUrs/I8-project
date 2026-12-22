@@ -1,0 +1,339 @@
+{
+  "start_utc": "2026-11-19T10:08:06.075146+00:00",
+  "end_utc": "2026-11-19T10:09:41.798730+00:00",
+  "python": "3.12.14",
+  "python_executable_sha256": "9165bc4b4bd49bf9942a5e7b42a171fd46a71b77ca77a1cf574a51657c1b7bb4",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "numpy": "2.3.5",
+  "single_worker": true,
+  "worker_writes": false,
+  "input_hash_algorithm": "SHA-256",
+  "relative_to": "<nLab-materials>",
+  "hash_count": 244,
+  "checks": [
+    {
+      "name": "audit_extreme.py",
+      "cpu_seconds": 0.125,
+      "stdout": "{\n  \"field\": \"Q\",\n  \"gamma_wedge_rank\": 352,\n  \"rows_weight_dimension_rank_kernel\": [\n    [\n      -2,\n      21,\n      7,\n      14\n    ],\n    [\n      -1,\n      84,\n      70,\n      14\n    ],\n    [\n      0,\n      120,\n      119,\n      1\n    ],\n    [\n      1,\n      84,\n      84,\n      0\n    ],\n    [\n      2,\n      21,\n      21,\n      0\n    ]\n  ],\n  \"weight_zero_rank_with_N_squared\": 120,\n  \"Clifford_annihilator_dimension\": 2\n}",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_extreme.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py"
+      ]
+    },
+    {
+      "name": "audit_periods.py",
+      "cpu_seconds": 0.109,
+      "stdout": "{\n  \"mark\": {\n    \"ordered_triples\": 2600,\n    \"marked_444_over_pi\": \"1/124740\"\n  },\n  \"double_boxes\": {\n    \"method\": \"augmented Gaussian determinant; two beta integrals\",\n    \"nonzero_F_monomials\": [\n      11,\n      8\n    ],\n    \"sextic_coefficients_over_pi\": [\n      \"73/46332000\",\n      \"-53/277992000\"\n    ],\n    \"seven_values\": [\n      \"73/23166000\",\n      \"3587/34749000\",\n      \"14411/11583000\",\n      \"13501/1782000\",\n      \"2154259/69498000\",\n      \"1134659/11583000\",\n      \"2994689/11583000\"\n    ]\n  },\n  \"physical_word\": {\n    \"ordered_scalar_weights\": 179,\n    \"nonzero\": 172,\n    \"residue_over_pi_before_action_weights\": \"377785431552/428862240625\"\n  },\n  \"circle\": {\n    \"coefficient_table_stripped\": [\n      \"1/32\",\n      \"1/96\",\n      \"1/69120\",\n      \"1/8709120\",\n      \"1/30720\"\n    ],\n    \"quartic_genus_invariants\": [\n      \"3/10\",\n      \"1/30\",\n      \"1/630\"\n    ],\n    \"Green_Wen_d3_over_pi_squared_d2\": \"-1/105\",\n    \"mu_supplied\": -2,\n    \"denominator\": 442368\n  },\n  \"torus\": {\n    \"weight_s_t_eigenvalue_difference_cusp_powers\": [\n      [\n        0,\n        \"-7/2\",\n        \"11/2\",\n        9,\n        [\n          -9,\n          -1,\n          1,\n          9\n        ]\n      ],\n      [\n        2,\n        \"-5/2\",\n        \"9/2\",\n        7,\n        [\n          -7,\n          -1,\n          1,\n          7\n        ]\n      ],\n      [\n        4,\n        \"-3/2\",\n        \"7/2\",\n        5,\n        [\n          -5,\n          -1,\n          1,\n          5\n        ]\n      ],\n      [\n        6,\n        \"-1/2\",\n        \"5/2\",\n        3,\n        [\n          -3,\n          -1,\n          1,\n          3\n        ]\n      ],\n      [\n        8,\n        \"1/2\",\n        \"3/2\",\n        1,\n        [\n          -1,\n          1\n        ]\n      ],\n      [\n        10,\n        \"3/2\",\n        \"1/2\",\n        -1,\n        [\n          -1,\n          1\n        ]\n      ],\n      [\n        12,\n        \"5/2\",\n        \"-1/2\",\n        -3,\n        [\n          -3,\n          -1,\n          1,\n          3\n        ]\n      ],\n      [\n        14,\n        \"7/2\",\n        \"-3/2\",\n        -5,\n        [\n          -5,\n          -1,\n          1,\n          5\n        ]\n      ],\n      [\n        16,\n        \"9/2\",\n        \"-5/2\",\n        -7,\n        [\n          -7,\n          -1,\n          1,\n          7\n        ]\n      ],\n      [\n        18,\n        \"11/2\",\n        \"-7/2\",\n        -9,\n        [\n          -9,\n          -1,\n          1,\n          9\n        ]\n      ]\n    ],\n    \"w6_scalar_product_cusp_constant_over_pi2_zeta3\": \"-2/135\",\n    \"w6_scalar_product_integral_finite_part\": 0,\n    \"weighted_seed_checks\": 330,\n    \"volume\": \"2*asin(1/2) = pi/3\"\n  },\n  \"arity_and_cost\": {\n    \"balanced_cuts\": [\n      [\n        6,\n        5,\n        12,\n        7\n      ],\n      [\n        12,\n        7,\n        6,\n        5\n      ]\n    ],\n    \"radial_residue_times_(4pi)^5\": \"1/24\",\n    \"one_evanescent_trace_factor\": \"-1/5\",\n    \"single_resolvent_joins\": 133694\n  }\n}",
+      "files": [
+        "I8-workspace/loop/two-loop-A/work/A0012-quartic-period-0.json",
+        "I8-workspace/work/audit-two-loop-strategy/audit_evidence.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_periods.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py"
+      ]
+    },
+    {
+      "name": "audit_evidence.py",
+      "cpu_seconds": 0.312,
+      "stdout": "{\n  \"tree\": {\n    \"relative_upper_columns_annihilated_Q\": 419,\n    \"other_upper_columns_annihilated_Q\": 11,\n    \"signed_read_Q\": \"-17781661454926528391063942639888281641843849611883865708047459923981045137611187929291067352737101720786401457965851293441500128448385439015628233608655622565642601113685672959837849548960697817402005579143263118837340230408938114187421774269078300543597908961807459912232871621416187309398251000874969344333999378731001478978911254205006817356951041985303450658912997381664036559562208810023709826830129842103491321711150525607212291988293270385922604739146358054449354632384826228724490950558643343134238364547129423244503163622374870931929216520957016309903834149189090531745754827256574333744603411787091220637830681087503382657289149907372668212068662341434565090192276911697471107576229658292986025193241768205950944506261691544690085227039217892480733673071527157426398948331397338364598744085789185190489354009352829644681524556291994925648403718022613729299456932695183930100035622596343359243260249391012224211862445789020057433627674678039959624589770771994759810812827914110876916107584519697717742471352778945957201811898655121879617684047275004054780335049205232969852792321983686240806891524488667090579819467433454475254659822841998030700225973337670684449881015189131578655916824674622736500847866347739635326763394931015488730458037944694585066788453867057844134890429248105322942742154345207374045980331376640\",\n    \"signed_read_sign\": -1,\n    \"signed_read_mod_1009\": 950,\n    \"normalized_target_three_primes\": [\n      38,\n      454,\n      50582\n    ],\n    \"support\": 231,\n    \"signed_read_ascii_sha256\": \"c406634df10698e96a124fabbbd43597836eec2ec05fb922325782b814a839b1\"\n  },\n  \"nine_read_ranks_Q\": [\n    4,\n    4\n  ],\n  \"nine_read_determining_det\": -2796970176000,\n  \"nine_read_fill\": [\n    \"0\",\n    \"1/42\",\n    \"1/252\",\n    \"1/63\",\n    \"0\",\n    \"-5/504\",\n    \"0\",\n    \"-1/63\"\n  ],\n  \"old_rational_target\": [\n    \"-36\",\n    \"-2640\",\n    \"-105/4\",\n    \"10665/4\",\n    \"8640\",\n    \"244755/8\",\n    \"104895/2\",\n    \"88\",\n    \"-320\"\n  ],\n  \"complete_higher\": {\n    \"row_mod_65537\": [\n      28673,\n      20476,\n      19659,\n      37693,\n      53264,\n      21801,\n      16177,\n      56428,\n      23653\n    ],\n    \"fifth_minor\": 28900,\n    \"residual_and_shift_mod_65537\": [\n      15409,\n      12830\n    ],\n    \"denominator_row_nonzero_mod_65537\": 28673,\n    \"ten_read_ranks_Q\": [\n      5,\n      5\n    ]\n  },\n  \"raised_mark_only_shift\": \"41/364\",\n  \"selector_masks\": {\n    \"empty_fourth_selector\": 12,\n    \"determinant_fourth_selector\": 12\n  }\n}",
+      "files": [
+        "I8-workspace/loop/two-loop-A/work/A0010-Q3330.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-collision-sum.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-residual.json",
+        "I8-workspace/loop/two-loop-A/work/A0010_Qinner.py",
+        "I8-workspace/loop/two-loop-A/work/A0010_Qtoric.py",
+        "I8-workspace/loop/two-loop-A/work/A0011-3210-ordinary-0.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-3210-ordinary-1.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-3210-ordinary-4.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-higher-3321-k1-B0-mark4.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-higher-3321-k1-B0-mark5.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-higher-3321-k1-B0-mark6.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-low-mhv.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-minB.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-nine.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-ten.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-wall-audit.json",
+        "I8-workspace/loop/two-loop-A/work/A0011_higher_blocks.py",
+        "I8-workspace/loop/two-loop-A/work/A0011_nine.py",
+        "I8-workspace/loop/two-loop-A/work/A0011_source_frame.py",
+        "I8-workspace/loop/two-loop-A/work/A0011_ten.py",
+        "I8-workspace/loop/two-loop-A/work/A0011_velocity_native.py",
+        "I8-workspace/loop/two-loop-A/work/A0011_velocity_poles.py",
+        "I8-workspace/loop/two-loop-A/work/A0011_velocity_source.py",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-Q-poles-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-rational-dual-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-rational-dual-peer-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-rational-reads-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-wall.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-Q-poles-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-coherent.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-r0-c0.npy",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-rational-dual-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-rational-reads-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-wall-correction.json",
+        "I8-workspace/loop/two-loop-B/work/B6_Q_orbit_project.py",
+        "I8-workspace/loop/two-loop-B/work/B6_orbit_native.dll",
+        "I8-workspace/loop/two-loop-B/work/B7-hard-flags.json",
+        "I8-workspace/loop/two-loop-B/work/B7-small-velocity.json",
+        "I8-workspace/work/audit-two-loop-strategy/audit_evidence.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8/2-evidence/provenance/collab/certificates/order3-centered-separation/order3-centered-separation.zip",
+        "I8/2-evidence/provenance/collab/certificates/order3-diagnostics/ordinary-transfer/D9-ordinary-ten-wave.zip"
+      ]
+    },
+    {
+      "name": "audit_kinematics.py",
+      "cpu_seconds": 0.062,
+      "stdout": "{\n  \"spectator_multiplicities\": {\n    \"IIA\": [\n      2,\n      7,\n      2\n    ],\n    \"IIB\": [\n      1,\n      15,\n      1\n    ]\n  },\n  \"six_particle_fixture\": {\n    \"independent_Mandelstam_coordinates\": 9,\n    \"perfect_matchings\": 15,\n    \"polynomial_hafnian_terms\": 58,\n    \"K_over_hafnian\": -6,\n    \"fixture_hafnian\": -47781576\n  },\n  \"four_hard\": {\n    \"S4_standard_tensor_invariants_through_4\": [\n      1,\n      0,\n      1,\n      1,\n      4\n    ],\n    \"form_frame_lower_bounds\": {\n      \"2,0,0,2\": 1,\n      \"2,0,1,1\": 6,\n      \"2,0,2,0\": 26,\n      \"3,1,0,0\": 28\n    }\n  }\n}",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_kinematics.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py"
+      ]
+    },
+    {
+      "name": "audit_ramond.py",
+      "cpu_seconds": 0.516,
+      "stdout": "{\n  \"dimension\": 10,\n  \"RR_quadratic_coefficients_all_even_and_odd_degrees\": 56320,\n  \"mixed_Euler_linear_coefficients\": 1210,\n  \"mixed_Noether_and_gauge_quadratic_coefficients\": 1210,\n  \"dilatino_denominator\": 8\n}",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_ramond.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py"
+      ]
+    },
+    {
+      "name": "audit_plane_contact.py",
+      "cpu_seconds": 0.156,
+      "stdout": "{\n  \"nine_plane_regular_contact\": true,\n  \"samples_epsilon_bosonic_rigid_mod65537\": [\n    [\n      1,\n      26608,\n      38929\n    ],\n    [\n      0,\n      43987,\n      21550\n    ]\n  ],\n  \"ordinary_factorization_roots_avoiding_Gram\": 501,\n  \"Gram_field_degree\": 9,\n  \"finite_Gram_residue_sum_equals_infinity_coefficient_Q\": true\n}",
+      "files": [
+        "I8-workspace/loop/two-loop-B/work/B9-contact-replay.json",
+        "I8-workspace/loop/two-loop-B/work/B9-plane-contact.json",
+        "I8-workspace/work/audit-two-loop-strategy/audit_evidence.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_plane_contact.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8/2-evidence/provenance/collab/certificates/order3-diagnostics/ordinary-transfer/D9-ordinary-ten-wave.zip"
+      ]
+    },
+    {
+      "name": "audit_plane_span.py",
+      "cpu_seconds": 0.578,
+      "stdout": "{\n  \"rows\": 262,\n  \"rational_rank_from_good_prime\": 262,\n  \"det_mod_65537\": 13632,\n  \"different_spectra_first_normal_trace_equalities_Q\": 14,\n  \"weighted_reference_mod_1009_65537\": [\n    267,\n    54029\n  ],\n  \"weighted_summands_checked\": 262,\n  \"released_mixed_equations_checked_mod_65537\": 262,\n  \"nonzero_modular_solution_entries\": 262\n}",
+      "files": [
+        "I8-workspace/loop/two-loop-B/work/A0010_3210_primitive.py",
+        "I8-workspace/loop/two-loop-B/work/A0010_fiveplane.py",
+        "I8-workspace/loop/two-loop-B/work/A0010_trace.py",
+        "I8-workspace/loop/two-loop-B/work/B6_compact_3321.py",
+        "I8-workspace/loop/two-loop-B/work/B7_3330_high.py",
+        "I8-workspace/loop/two-loop-B/work/B8_nine_plane_d9.py",
+        "I8-workspace/loop/two-loop-B/work/B9-contact-span.json",
+        "I8-workspace/loop/two-loop-B/work/B9-trace-all.json",
+        "I8-workspace/loop/two-loop-B/work/B9-trace-mixed.json",
+        "I8-workspace/loop/two-loop-B/work/B9-weighted-contact.json",
+        "I8-workspace/loop/two-loop-B/work/B9-weighted-fixed.json",
+        "I8-workspace/loop/two-loop-B/work/B9_contact_span.py",
+        "I8-workspace/loop/two-loop-B/work/B9_mixed_jet.py",
+        "I8-workspace/loop/two-loop-B/work/B9_plane_contact.py",
+        "I8-workspace/loop/two-loop-B/work/B9_weighted_contact.py",
+        "I8-workspace/loop/two-loop-B/work/physical_gravitino_cut.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit-plane-span.json.gz",
+        "I8-workspace/work/audit-two-loop-strategy/audit_evidence.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_plane_span.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8/2-evidence/provenance/collab/certificates/order3-centered-separation/order3-centered-separation.zip",
+        "I8/2-evidence/provenance/collab/certificates/order3-diagnostics/D2-audit.zip",
+        "I8/2-evidence/provenance/collab/certificates/order3-diagnostics/ordinary-transfer/D9-ordinary-ten-wave.zip",
+        "I8/2-evidence/two-loop/gateA/A2-clifford-lab.py"
+      ]
+    },
+    {
+      "name": "audit_higher_fill.py",
+      "cpu_seconds": 0.125,
+      "stdout": "{\n  \"roots_over_Q\": 90,\n  \"quartic_angular_remainders_zero_Q\": 3,\n  \"unraised_by_mark\": [\n    [\n      \"0\",\n      \"0\",\n      \"-114688\",\n      \"1390080\",\n      \"736128\",\n      \"274176\",\n      \"-695040\",\n      \"-1001472\",\n      \"226848/7\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"0\",\n      \"-114688\",\n      \"1390080\",\n      \"736128\",\n      \"274176\",\n      \"-695040\",\n      \"-1001472\",\n      \"226848/7\",\n      \"0\"\n    ],\n    [\n      \"16384\",\n      \"30720\",\n      \"1835008/5\",\n      \"-16923648/5\",\n      \"-2467584\",\n      \"709632/5\",\n      \"7752192/5\",\n      \"8461824/5\",\n      \"-73344\",\n      \"0\"\n    ]\n  ],\n  \"wall\": \"4096\",\n  \"full_row_Q\": [\n    \"-36864\",\n    \"282624\",\n    \"688128/5\",\n    \"-3022848/5\",\n    \"-995328\",\n    \"3451392/5\",\n    \"801792/5\",\n    \"-1552896/5\",\n    \"-31040/7\"\n  ],\n  \"sextic_fifth_minor_Q\": \"2877175684489700966400\",\n  \"residual_Q\": \"-4096/21\",\n  \"shift_Q\": \"1/189\",\n  \"v_double_star_Q\": [\n    \"1/189\",\n    \"1/42\",\n    \"1/252\",\n    \"1/63\",\n    \"0\",\n    \"-5/504\",\n    \"0\",\n    \"-1/63\"\n  ],\n  \"ten_equations_checked_Q\": 10,\n  \"ten_read_lower_augmented_ranks_Q\": [\n    5,\n    5\n  ]\n}",
+      "files": [
+        "I8-workspace/loop/two-loop-A/work/A0010-Q3330.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-collision-sum.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-residual.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-3210-ordinary-0.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-3210-ordinary-1.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-3210-ordinary-4.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-higher-3321-k1-B0-mark4.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-higher-3321-k1-B0-mark5.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-higher-3321-k1-B0-mark6.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-low-mhv.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-minB.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-nine.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-ten.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-wall-audit.json",
+        "I8-workspace/loop/two-loop-A/work/A0011_nine.py",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-Q-poles-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-rational-dual-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-rational-dual-peer-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-rational-reads-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-wall.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-Q-poles-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-rational-dual-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-rational-reads-0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-wall-correction.json",
+        "I8-workspace/work/audit-two-loop-strategy/audit-higher-roots.json",
+        "I8-workspace/work/audit-two-loop-strategy/audit_evidence.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_higher_fill.py",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py"
+      ]
+    },
+    {
+      "name": "verify_strategy.py",
+      "cpu_seconds": 0.141,
+      "stdout": "{\n  \"lower_image\": {\n    \"3321_first\": [\n      0,\n      4704,\n      0,\n      0\n    ],\n    \"3210_first\": [\n      0,\n      0,\n      12712,\n      0\n    ],\n    \"det_mod_65537\": 27504,\n    \"receipts_sha256\": [\n      \"d099e69c5fcc7e7cea3cde1b20369dd57f608d054d16117a565ce359b8151aa3\",\n      \"0b2779a38570f99344ccf60c8a20d7ae7ed794f8d652fe083528cfcf1e2cb203\"\n    ]\n  },\n  \"seven_rows\": {\n    \"field\": 65537,\n    \"four_minor\": 12604,\n    \"all_B_minor\": 27190,\n    \"full_reference_with_two_3111_labels\": [\n      88,\n      65217,\n      37587,\n      42988,\n      3900,\n      11021,\n      65501,\n      6018,\n      19679\n    ],\n    \"seven_row_fill_mod_p\": [\n      0,\n      57735,\n      44664,\n      26304,\n      41908,\n      0,\n      0,\n      0\n    ],\n    \"all_minimal_fill_mod_p\": {\n      \"numerator\": [\n        0,\n        12,\n        2,\n        8,\n        0,\n        -5,\n        0,\n        -8\n      ],\n      \"denominator\": 504\n    },\n    \"rational_3330_pieces\": [\n      0,\n      0,\n      -36\n    ]\n  },\n  \"nine_rational\": {\n    \"rational_minimal_ranks\": [\n      4,\n      4\n    ],\n    \"free_sextic_coordinates\": [\n      0,\n      5,\n      6,\n      7\n    ],\n    \"nullspace\": [\n      [\n        \"1\",\n        \"0\",\n        \"0\",\n        \"0\",\n        \"0\",\n        \"0\",\n        \"0\",\n        \"0\"\n      ],\n      [\n        \"0\",\n        \"0\",\n        \"219/64\",\n        \"0\",\n        \"0\",\n        \"1\",\n        \"0\",\n        \"0\"\n      ],\n      [\n        \"0\",\n        \"0\",\n        \"-337/224\",\n        \"2/7\",\n        \"2/7\",\n        \"0\",\n        \"1\",\n        \"0\"\n      ],\n      [\n        \"0\",\n        \"0\",\n        \"-337/448\",\n        \"8/7\",\n        \"-6/7\",\n        \"0\",\n        \"0\",\n        \"1\"\n      ]\n    ],\n    \"partial_raised_mark_h0_adjustment\": \"41/364\"\n  },\n  \"classical\": {\n    \"samples\": 262,\n    \"nonzero_coordinates\": 231,\n    \"residue_mod_1009\": 950,\n    \"conditional_loop_unit_targets\": {\n      \"1009\": 38,\n      \"1013\": 454,\n      \"65537\": 50582\n    },\n    \"signed_sha256\": \"c406634df10698e96a124fabbbd43597836eec2ec05fb922325782b814a839b1\"\n  },\n  \"Gram\": {\n    \"rank_one_lift_max_degree\": 12,\n    \"two_by_two_gram\": \"11\",\n    \"normalized_first_order_factor\": \"-1/2\",\n    \"toy_defect_over_pi\": \"1/2993760\"\n  }\n}",
+      "files": [
+        "I8-workspace/loop/two-loop-A/work/A0010-3210-GX-exchange-0.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-3210-GX-exchange-1.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-3210-GX-exchange-2.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-3210-GX-exchange-3.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-3210-all-lower-flag0.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-3210-all-lower-flag1.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-3210-all-lower-flag2.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-3210-all-lower-flag3.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-3210-extended-flag0.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-3330-reference-0.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-3330-reference-1.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-Q3330.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-contourcheck-1.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-contourcheck.json",
+        "I8-workspace/loop/two-loop-A/work/A0010-wallshift.json",
+        "I8-workspace/loop/two-loop-A/work/A0010_thin.py",
+        "I8-workspace/loop/two-loop-A/work/A0011-nine.json",
+        "I8-workspace/loop/two-loop-B/work/A0010_thin.py",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-all-flag0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3111-result-flag0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-GX-result-flag0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-full-flag0.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-global-minor.json",
+        "I8-workspace/loop/two-loop-B/work/B6-3321-thin-flag0.json",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_strategy.py",
+        "I8/2-evidence/order-three-code/certificates.zip"
+      ]
+    },
+    {
+      "name": "verify_higher_row.py",
+      "cpu_seconds": 0.062,
+      "stdout": "New complete row [28673, 20476, 19659, 37693, 53264, 21801, 16177, 56428, 23653]\nFive-column minor, residual, h0 adjustment modulo 65537 (28900, 15409, 12830)\nFive-soft pattern four Euler lower bound 2",
+      "files": [
+        "I8-workspace/loop/two-loop-A/work/A0011-higher-3321-k1-B0-mark4.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-higher-3321-k1-B0-mark5.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-higher-3321-k1-B0-mark6.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-low-mhv.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-nine.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-ten.json",
+        "I8-workspace/loop/two-loop-A/work/A0011-wall-audit.json",
+        "I8-workspace/loop/two-loop-B/work/B7-five-one-mark-4-check.json",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_higher_row.py"
+      ]
+    },
+    {
+      "name": "verify_extreme_stationary.py",
+      "cpu_seconds": 0.062,
+      "stdout": "weight -2: 21 columns, nullity <= 14\nweight -1: 84 columns, nullity <= 14\nweight +0: 120 columns, nullity <= 1\nweight zero: Ward and X^2 together are injective\nweight +1: 84 columns, nullity <= 0\nweight +2: 21 columns, nullity <= 0",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_extreme_stationary.py"
+      ]
+    },
+    {
+      "name": "verify_finite_bv_bounds.py",
+      "cpu_seconds": 0.172,
+      "stdout": "Degree 20 maximum normal order at ranks ten and nine (1, 2)\nDegree 21 maximum normal order at ranks ten and nine (1, 3)\nDegree 22 maximum normal order at ranks ten and nine (2, 4)\nTen-plane raw first directions at 16 and 17 slots 5 6\nNine-plane first and second directions at 16 slots 6 21\nFull-minor degree-one diagonal excluded. Truncated target starts at seven.\nOne-leg regularities [2, Fraction(3, 2), 1]",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_finite_bv_bounds.py"
+      ]
+    },
+    {
+      "name": "verify_detector_support.py",
+      "cpu_seconds": 1.406,
+      "stdout": "Four-pivot adjoint exact; two-family minimal bases: [('3210', '3321'), ('3210', '3330')]\n1009 relative rank 220 full nuisance rank 230 support 231 restricted rank 230 source read 950\n65537 relative rank 220 full nuisance rank 230 support 231 restricted rank 230 source read 62671",
+      "files": [
+        "I8-workspace/loop/two-loop-A/work/A0011-nine.json",
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_detector_support.py",
+        "I8/2-evidence/provenance/collab/certificates/order3-centered-separation/order3-centered-separation.zip",
+        "I8/2-evidence/provenance/collab/certificates/order3-diagnostics/ordinary-transfer/D9-ordinary-ten-wave.zip"
+      ]
+    },
+    {
+      "name": "verify_gram_boost.py",
+      "cpu_seconds": 0.203,
+      "stdout": "Every recoil coefficient through raw degree 20 reconstructed from 11 even or 10 odd samples.\nNull boosts agree at four codimensions on all weight triples and 16 sharp pole orders.\nTransposed null calibration gives z=-2 and target one in the determinant model.\nAll top rank-one normal residues agree through 18 pairs at four codimensions.",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_gram_boost.py"
+      ]
+    },
+    {
+      "name": "verify_schwinger_ward.py",
+      "cpu_seconds": 0.328,
+      "stdout": "Scalar denominator bound D<=69: 27965 ordered indices avoid all three archive primes.\nFull weight-20 Ward controls, coefficients in units of pi: line = 1/826081027200 endpoint = 1/11978174894400\nPath insertion vs collapsed power: 2600 ordered scalar tests in odd dimensions 3 through 31.\nAt D=11 all 55 ordered triples pass. Marked (4,4,4) = 1/124740 times pi.\nThe two resolvent laws hold at three unequal noncommuting examples and the first-order Dirac propagator cancels its kinetic weight.",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_schwinger_ward.py"
+      ]
+    },
+    {
+      "name": "verify_source_transfer.py",
+      "cpu_seconds": 0.109,
+      "stdout": "RR Clifford and exterior identities: 512\nRarita gauge, Noether and diagonalization checks; D-2 = 8",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_source_transfer.py"
+      ]
+    },
+    {
+      "name": "verify_circle_flags.py",
+      "cpu_seconds": 0.125,
+      "stdout": "Checked Bose flag summands 24\nCircle and genus coefficients after stripping the periods ('1/32', '1/69120', '1/8709120', '1/30720')\nTorus complement weights and Casimir differences [(0, 18, 9), (2, 16, 7), (4, 14, 5), (6, 12, 3), (8, 10, 1), (10, 8, -1), (12, 6, -3), (14, 4, -5), (16, 2, -7), (18, 0, -9)]\nTilted and untilted quadratic test (288, 160)",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_circle_flags.py"
+      ]
+    },
+    {
+      "name": "verify_six_wave_lift.py",
+      "cpu_seconds": 0.328,
+      "stdout": "relative frame sign 1 dimensions [2, 7, 2] Spin7 kernel 1\n  nonzero torus degrees [4, 8, 12] terms 224 basis [(9, '1'), (8, '1'), (7, '-1'), (6, '1'), (5, '1'), (4, '1'), (3, '-1'), (2, '1'), (0, '1')]\nrelative frame sign -1 dimensions [2, 7, 2] Spin7 kernel 1\n  nonzero torus degrees [4, 8, 12] terms 224 basis [(9, '1'), (8, '-1'), (7, '-1'), (6, '-1'), (5, '-1'), (4, '-1'), (3, '-1'), (2, '-1'), (0, '1')]\nFixture, hafnian, cubic ratio ([(3, 0), (0, 3), (3, 9), (-1, -8), (-4, -5), (-1, 1)], -47781576, Fraction(-6, 1))\nIIB [1, 15, 1] 1 2\n  IIB all-left and all-right scalar reads 0 0\n  IIB all-left and all-right scalar reads 1 1\nIIB [1, 15, 1] -1 2\n  IIB all-left and all-right scalar reads 0 0\n  IIB all-left and all-right scalar reads 1 1",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_six_wave_lift.py"
+      ]
+    },
+    {
+      "name": "verify_seven_scalar_gradient.py",
+      "cpu_seconds": 1.391,
+      "stdout": "Frame 1 q=2 demands genus 3 for a nonzero sextic\nForbidden 70 yields 17z+15/z and 15z+17/z, versus \u00b112\nFrame -1 q=2 demands genus 3 for a nonzero sextic\nForbidden 70 yields 17z+15/z and 15z+17/z, versus \u00b112",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/verify_seven_scalar_gradient.py",
+        "I8-workspace/work/two-loop-strategy/verify_six_wave_lift.py"
+      ]
+    },
+    {
+      "name": "verify_rank_four_identity.py",
+      "cpu_seconds": 77.141,
+      "stdout": "character (7, 6, 6, 6) [(9, 2), (1, 2)] [310, 316, 100, 8, 0] 86\ncharacter (7, 6, 6, 6) [(10, 2)] [47, 48, 13, 0, 0] 12\ncharacter (6, 6, 6, 6) [(9, 2), (1, 1)] [76, 70, 17, 0, 0] 23\ntrial 13 rank 10 pivot determinant 536\ntrial 36 rank 20 pivot determinant 774\ntrial 50 rank 30 pivot determinant 318\ntrial 71 rank 40 pivot determinant 340\ntrial 85 rank 50 pivot determinant 659\ntrial 88 rank 51 pivot determinant 192\naccepted trial and row pairs [(1, 1), (2, 2), (4, 4), (5, 5), (6, 8), (7, 10), (9, 12), (10, 14), (12, 16), (13, 17), (19, 20), (20, 21), (21, 24), (22, 25), (24, 28), (29, 29), (31, 32), (33, 33), (34, 37), (36, 42), (37, 46), (38, 49), (39, 53), (40, 57), (42, 61), (43, 65), (44, 180), (45, 182), (49, 184), (50, 185), (51, 188), (54, 189), (56, 192), (57, 193), (61, 196), (64, 197), (67, 200), (69, 202), (70, 205), (71, 206), (72, 208), (74, 209), (75, 212), (76, 213), (77, 216), (79, 220), (80, 224), (81, 228), (82, 238), (85, 240), (88, 244)]\nretained SHA-256 7c2c4f69621230c8cd6717947130ce4260cd408dc849fbb56b3b87dfa4639642\nflag 734 ranks 10 10\nflag 12317 ranks 10 10\nflag 50813 ranks 10 10\nflag 89204 ranks 10 10\nexact Ward identity on all interpolating rows; seconds 77.806",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8-workspace/work/two-loop-strategy/rank_four_basis.py",
+        "I8-workspace/work/two-loop-strategy/rank_four_symbols.py",
+        "I8-workspace/work/two-loop-strategy/verify_rank_four_identity.py"
+      ]
+    },
+    {
+      "name": "REPLAY-GATE-A2.py",
+      "cpu_seconds": 2.141,
+      "stdout": "{\n  \"scope\": \"Exact normalization in the explicit Gate A2 charge-volume convention; detector descent remains conditional on the truncated BV obstruction\",\n  \"clifford_checks\": 3872,\n  \"top_charge_checks\": 80,\n  \"exterior_basis_checks\": 144,\n  \"archive_unit_checks\": {\n    \"cubic_all_form\": \"-1\",\n    \"quintic_four_odd\": \"-1\",\n    \"source_sha256\": \"d9528f8324cbb377e3ce8ca6c1100147eef5aed9980122f321bc87f9abb1b41c\"\n  },\n  \"quintic_metric_read\": \"-2\",\n  \"quintic_project_oriented_metric_read\": \"2\",\n  \"characteristic_trace\": [\n    \"8\",\n    \"0\",\n    \"-1\",\n    \"-1/2\"\n  ],\n  \"cubic_metric_read\": \"4\",\n  \"einstein_cubic\": \"-1/2\",\n  \"cubic_cs_read\": \"-8\",\n  \"cs_action_read\": \"1\",\n  \"cubic_hcc_read\": \"8\",\n  \"hcc_action_read\": \"-1\",\n  \"fourpoint_pole\": {\n    \"s\": \"2\",\n    \"t8\": \"64\",\n    \"K4\": \"32\",\n    \"cubic_current_test\": \"-2\",\n    \"einstein_residue\": \"-8\",\n    \"reference_residue\": \"-8\",\n    \"t0\": \"1\"\n  },\n  \"lambda0\": \"1/2\",\n  \"t0\": \"1\",\n  \"k_over_kappa\": \"1/4\",\n  \"sigma\": \"1/2\",\n  \"g0\": \"-1/8\",\n  \"edge_read\": \"-8\",\n  \"reverse_edge_read\": \"-8\",\n  \"slope_conversion\": \"-1/4\",\n  \"xi\": \"2\",\n  \"mu\": \"-2\",\n  \"cancellation_ell11_18_coefficient\": \"1/28311552\",\n  \"cancellation_pi6_lp18_coefficient\": \"1/442368\",\n  \"cancellation_hbar2_kappa4_over_pi10_coefficient\": \"1/7247757312\",\n  \"source_sha256\": \"c406634df10698e96a124fabbbd43597836eec2ec05fb922325782b814a839b1\",\n  \"source_mod1009\": 950,\n  \"toy_bv\": {\n    \"scope\": \"Counterexample to the inference from reduced feasibility, NOT a CJS anomaly\",\n    \"S0\": \"y^2/2\",\n    \"S1\": \"x^4\",\n    \"S2\": \"x* c x^3\",\n    \"source\": \"4 c x^6\",\n    \"arity\": 7,\n    \"relative_weight\": 18,\n    \"cutoff\": 10,\n    \"source_space_dimension\": 4,\n    \"primitive_space_dimension\": 7,\n    \"differential_rank\": 3,\n    \"augmented_rank\": 4,\n    \"exact_dual\": \"coefficient of c x^6; kills y d/d(y*) B for every polynomial B\",\n    \"dual_source\": 4\n  },\n  \"hashes\": {\n    \"A2-clifford-lab.py\": \"298369dc2f6f48a52cf299d0b3fc49b68a2a2e3d25faacf8fc88974d16c325ff\",\n    \"REPLAY-GATE-A2.py\": \"9bc3d25215d01d60afa0ffe043c2ce2f4dd30f821f7d2563e47e7ea652f6164d\",\n    \"certificates.zip\": \"a66f69e48ab9fe05546e7998cf32c22e3d3c9725e9c08e6c3a89f4802d6c6edf\"\n  }\n}",
+      "files": [
+        "I8-workspace/work/audit-two-loop-strategy/audit_replay.py",
+        "I8/2-evidence/order-three-code/certificates.zip",
+        "I8/2-evidence/two-loop/gateA/A2-clifford-lab.py",
+        "I8/2-evidence/two-loop/gateA/REPLAY-GATE-A2.py"
+      ]
+    }
+  ]
+}

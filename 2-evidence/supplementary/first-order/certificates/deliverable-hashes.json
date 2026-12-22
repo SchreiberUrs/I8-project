@@ -1,0 +1,42 @@
+[
+  {
+    "path": "FIRST-ORDER.md",
+    "sha256": "224f5430e1991d9d4a74f54f574edfdfcd1ef45581b23ec83b567b77b2f5c2b0"
+  },
+  {
+    "path": "scripts\\verify_first_order.py",
+    "sha256": "f5f8e43c4a09732d9df22706991a3f71dd3c79d11b0152b0612ec679856419ea"
+  },
+  {
+    "path": "scripts\\verify_F5.py",
+    "sha256": "e1dcf04f2df9007ed71dae2ee7a39a7e38f8ec286a36bcc02ba2b1bfd1c3694c"
+  },
+  {
+    "path": "certificates\\first-order-exact.json",
+    "sha256": "41e25f841e36953364dc29eaf334032d440644f806c07c813dcf8247c5b3c7e4"
+  },
+  {
+    "path": "certificates\\F5-five-point-exact.json",
+    "sha256": "2e260550aa92b9b70d48a60f844666e03a5f4957fe1264ba7956ace1628b56a5"
+  },
+  {
+    "path": "certificates\\F5-append-receipt.json",
+    "sha256": "f7815ee3f54e1daa989815e189820f3db09f2a6bd12a4bf7a635abcfb07733c4"
+  },
+  {
+    "path": "inputs\\manifest.json",
+    "sha256": "55a4ba18b8f0529343e78ec3011a33e7990bd4d9f7059a10338ddb5bd182633d"
+  },
+  {
+    "path": "inputs\\F5-manifest.json",
+    "sha256": "e32b2e4e41d2bc060f4520caa17889dc6811923f9c941891ac9d3559a484dc9e"
+  },
+  {
+    "path": "handoffs\\completion.md",
+    "sha256": "44e128dcb92064b14388ef839966d1b3865d0b54be36ac667a26616713241a86"
+  },
+  {
+    "path": "handoffs\\F5-completion.md",
+    "sha256": "e8d197a695c576a33e7ea1598b004f586a94b198c7c73e9751b78c935136a422"
+  }
+]

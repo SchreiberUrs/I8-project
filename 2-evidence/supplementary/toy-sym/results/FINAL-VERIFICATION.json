@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "current_input_files": 48,
+  "current_manifest_sha256": "9a11a891dc3e4e44a7d110ccc4d00331dc13e077bf0025e4038b2f63f268c3f0",
+  "full_physical_replay": {
+    "mode": "full",
+    "exit_code": 0,
+    "elapsed_seconds": 1632.737,
+    "log": "results/replay-full.log"
+  },
+  "final_core_replay": {
+    "mode": "core",
+    "exit_code": 0,
+    "elapsed_seconds": 54.117,
+    "input_manifest_sha256": "9a11a891dc3e4e44a7d110ccc4d00331dc13e077bf0025e4038b2f63f268c3f0",
+    "log": "results/replay-core.log"
+  },
+  "changed_common_inputs_since_physical_launch": [
+    "scripts/replay.py"
+  ],
+  "added_inputs": [
+    "scripts/bosonic_projection.py",
+    "sources/0307211.pdf",
+    "sources/0307211.txt",
+    "sources/2105.05899.pdf",
+    "sources/2105.05899.txt"
+  ],
+  "explanation": "The only changed common script adds bosonic_projection.py to replay.py. All physical contraction and Ward-verification scripts and frozen tables are unchanged. The final core run executes the added certificate and verifies the final 48-file manifest."
+}

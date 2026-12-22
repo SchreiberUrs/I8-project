@@ -1,0 +1,39 @@
+    static void PairBatch(string[] args){
+        var watch=Stopwatch.StartNew();var proc=Process.GetCurrentProcess();
+        var left=Array.ConvertAll(File.ReadAllLines(args[7]),PhysicalSwitch);
+        var right=Array.ConvertAll(File.ReadAllLines(args[8]),PhysicalSwitch);
+        if(left.Length!=8||right.Length!=8)throw new Exception("two physical banks");
+        Equality(left[0],Odd[0,0,1]);Equality(right[0],Odd[1,0,1]);
+        var qr=Array.ConvertAll(Ext[1],x=>-x);var weights=Moment.At(Mom[127],qr)[0];
+        var a=Even[127,1];var baseDen=a.Den*Moment.Den;
+        foreach(int code in Moment.Codes[0])AllowedCR[code%121]=true;
+        var cum=new BigInteger[8,8];var basis=new Switch[]{right[1],right[2],right[3]};var env=new Envelope(basis);
+        var cpu=proc.TotalProcessorTime;watch.Restart();
+        for(int j=1;j<=3;j++){
+            var cache=new ScalarMemo();
+            for(int i=1;i<=3;i++)cum[i,j]=ContractScalar(a,left[i],right[j],1,weights,4,ref cache);
+        }
+        Console.WriteLine("GRID "+watch.Elapsed.TotalSeconds+" "+(proc.TotalProcessorTime-cpu).TotalSeconds);
+        cpu=proc.TotalProcessorTime;watch.Restart();
+        for(int i=1;i<=3;i++){
+            var v=Reverse(a,left[i],1,weights,env,basis);
+            for(int j=1;j<=3;j++)if(v[j-1]!=cum[i,j])throw new Exception("double small basis");
+        }
+        Console.WriteLine("REVERSE3 "+watch.Elapsed.TotalSeconds+" "+(proc.TotalProcessorTime-cpu).TotalSeconds);
+        for(int j=0;j<=7;j++){
+            if(j>=1&&j<=3)continue;
+            cpu=proc.TotalProcessorTime;watch.Restart();var cache=new ScalarMemo();
+            cum[j,j]=ContractScalar(a,left[j],right[j],1,weights,4,ref cache);
+            Console.WriteLine("DIRECT "+j+" "+watch.Elapsed.TotalSeconds+" "+(proc.TotalProcessorTime-cpu).TotalSeconds);
+        }
+        for(int i=0;i<=7;i++)for(int j=0;j<=7;j++)if((i>=1&&i<=3&&j>=1&&j<=3)||i==j)
+            Console.WriteLine("VALUE "+i+" "+j+" "+cum[i,j]+" "+baseDen*left[i].Den*right[j].Den);
+    }
+    static int Main(string[] a){
+        try{
+            System.Threading.Thread.CurrentThread.CurrentCulture=System.Globalization.CultureInfo.InvariantCulture;
+            Process.GetCurrentProcess().PriorityClass=ProcessPriorityClass.BelowNormal;
+            Cases=new int[][]{new int[]{127,0,0,1}};
+            var watch=Stopwatch.StartNew();Prepare(a);Console.WriteLine("PREP "+watch.Elapsed.TotalSeconds);PairBatch(a);return 0;
+        }catch(Exception e){Console.Error.WriteLine(e);return 1;}
+    }

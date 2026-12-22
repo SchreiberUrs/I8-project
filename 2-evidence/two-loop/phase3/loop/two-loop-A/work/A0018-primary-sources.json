@@ -1,0 +1,139 @@
+{
+  "versioned_pdfs": [
+    {
+      "arxiv": "hep-th/9310167v1",
+      "title": "Perturbative Gauge Anomalies in the Hamiltonian Formalism: A Cohomological Analysis",
+      "authors": [
+        "Barnich, G."
+      ],
+      "doi": "10.1142/S0217732394003890",
+      "abs_url": "https://arxiv.org/abs/hep-th/9310167v1",
+      "pdf_url": "https://arxiv.org/pdf/hep-th/9310167v1",
+      "pdf_sha256": "6ec5e309c5f519c6e8bc93852d5fb8cbaa6f6c5b31df6de3c348ebbbb2b7e397",
+      "pdf_bytes": 143769,
+      "pdf_pages": 9
+    },
+    {
+      "arxiv": "hep-th/9601124v1",
+      "title": "Isomorphisms between the Batalin-Vilkovisky antibracket and the Poisson bracket",
+      "authors": [
+        "Barnich, Glenn",
+        "Henneaux, Marc"
+      ],
+      "doi": "10.1063/1.531726",
+      "abs_url": "https://arxiv.org/abs/hep-th/9601124v1",
+      "pdf_url": "https://arxiv.org/pdf/hep-th/9601124v1",
+      "pdf_sha256": "76531152ed6972dfd259804734f5c5325a799d5bb495657bb51e76137e35b61b",
+      "pdf_bytes": 295725,
+      "pdf_pages": 37
+    },
+    {
+      "arxiv": "hep-th/0606105v1",
+      "title": "K(E10), Supergravity and Fermions",
+      "authors": [
+        "Damour, Thibault",
+        "Kleinschmidt, Axel",
+        "Nicolai, Hermann"
+      ],
+      "doi": "10.1088/1126-6708/2006/08/046",
+      "abs_url": "https://arxiv.org/abs/hep-th/0606105v1",
+      "pdf_url": "https://arxiv.org/pdf/hep-th/0606105v1",
+      "pdf_sha256": "4194169cd027011d523ddb98ad441c5deaf5daab1605336b855ee94dabe3cab1",
+      "pdf_bytes": 489495,
+      "pdf_pages": 50
+    },
+    {
+      "arxiv": "1008.1763v4",
+      "title": "Generalized Geometry and M theory",
+      "authors": [
+        "Berman, David S.",
+        "Perry, Malcolm J."
+      ],
+      "doi": "10.1007/JHEP06(2011)074",
+      "abs_url": "https://arxiv.org/abs/1008.1763v4",
+      "pdf_url": "https://arxiv.org/pdf/1008.1763v4",
+      "pdf_sha256": "2643e1eef8d816d14eaadb242c58aff87a5f1fb380b4c33c3861b28949286360",
+      "pdf_bytes": 265560,
+      "pdf_pages": 29
+    },
+    {
+      "arxiv": "1606.08171v2",
+      "title": "A Master Action for D=11 Supergravity in the Component Formulation",
+      "authors": [
+        "Michishita, Yoji"
+      ],
+      "doi": null,
+      "abs_url": "https://arxiv.org/abs/1606.08171v2",
+      "pdf_url": "https://arxiv.org/pdf/1606.08171v2",
+      "pdf_sha256": "966b5b5b0be92a69d51e44cefa18876c2ce56adb7e3242aef42f213756e9ef16",
+      "pdf_bytes": 274183,
+      "pdf_pages": 28
+    },
+    {
+      "arxiv": "hep-th/9405109v2",
+      "title": "Local BRST cohomology in the antifield formalism: I. General theorems",
+      "authors": [
+        "Barnich, G.",
+        "Brandt, F.",
+        "Henneaux, M."
+      ],
+      "doi": "10.1007/BF02099464",
+      "abs_url": "https://arxiv.org/abs/hep-th/9405109v2",
+      "pdf_url": "https://arxiv.org/pdf/hep-th/9405109v2",
+      "pdf_sha256": "3479b39f5f4cbf95eb1d04e2afb98b1a6c0b3fbdcb4f25f538b1a3dc658bf07f",
+      "pdf_bytes": 372259,
+      "pdf_pages": 49
+    }
+  ],
+  "diaz_bibliography": [
+    {
+      "doi": "10.1103/physrevd.33.2801",
+      "title": [
+        "Hamiltonian formulation of eleven-dimensional supergravity"
+      ],
+      "journal": [
+        "Physical Review D"
+      ],
+      "volume": "33",
+      "page": "2801-2808",
+      "author": [
+        "Alvaro H. Diaz"
+      ],
+      "published": [
+        [
+          1986,
+          5,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/PhysRevD.33.2801",
+      "crossref_url": "https://api.crossref.org/works/10.1103/PhysRevD.33.2801",
+      "metadata_sha256": "f0fb9823489634be7641fe875c5b4bb51709a9faa5b29e1a9b3a34e08ad74d4d"
+    },
+    {
+      "doi": "10.1103/physrevd.33.2809",
+      "title": [
+        "Constraint algebra in eleven-dimensional supergravity"
+      ],
+      "journal": [
+        "Physical Review D"
+      ],
+      "volume": "33",
+      "page": "2809-2812",
+      "author": [
+        "Alvaro H. Diaz"
+      ],
+      "published": [
+        [
+          1986,
+          5,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/PhysRevD.33.2809",
+      "crossref_url": "https://api.crossref.org/works/10.1103/PhysRevD.33.2809",
+      "metadata_sha256": "b1c2a58c0cecfe230ef23e4f625c76552942885f2843f8ceef5889e890340fdf"
+    }
+  ],
+  "diaz_access": "Publisher abstracts and bibliographic records; no full-text formula transcription. The formula-level CJS checks use the open sources above."
+}

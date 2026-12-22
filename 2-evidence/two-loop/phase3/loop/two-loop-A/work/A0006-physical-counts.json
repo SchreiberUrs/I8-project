@@ -1,0 +1,20 @@
+{
+  "0": {
+    "raw_weight": 17864570481744,
+    "spin7_scalar": 11075381,
+    "spin7_and_gl4_highest": 2864,
+    "weyl_summands": 20
+  },
+  "1": {
+    "raw_weight": 376115126650368,
+    "spin7_scalar": 92454384,
+    "spin7_and_gl4_highest": 16491,
+    "weyl_summands": 20
+  },
+  "2": {
+    "raw_weight": 4260064338847296,
+    "spin7_scalar": 386548622,
+    "spin7_and_gl4_highest": 45772,
+    "weyl_summands": 20
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "components": [
+  {
+   "weight": 0,
+   "fibre": 10,
+   "broken_rank": 7,
+   "invariant_sections": 10
+  },
+  {
+   "weight": 2,
+   "fibre": 4,
+   "broken_rank": 4,
+   "invariant_sections": 4
+  },
+  {
+   "weight": 4,
+   "fibre": 4,
+   "broken_rank": 3,
+   "invariant_sections": 10
+  },
+  {
+   "weight": 6,
+   "fibre": 1,
+   "broken_rank": 1,
+   "invariant_sections": 3
+  },
+  {
+   "weight": 8,
+   "fibre": 1,
+   "broken_rank": 0,
+   "invariant_sections": 6
+  }
+ ],
+ "upper": 119
+}

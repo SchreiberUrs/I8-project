@@ -1,0 +1,38 @@
+====================================================================================================
+Model A in the projected-interaction (HV/BM-type) continuation, scheme H
+====================================================================================================
+
+(i) pole-extraction rule vs full reduction (CDR integrands, D_s symbolic):
+   a: h-A-A sunset            sum of sunset coefficients = -M**2*e**2*(2*D_s + a**4 + 2*a**2 - 3)/2 rule: -M**2*e**2*(2*D_s + a**4 + 2*a**2 - 3)/2 OK
+   b: A-h-G sunset            sum of sunset coefficients = M**2*e**2*(2*a**2 - 1)/2     rule: M**2*e**2*(2*a**2 - 1)/2     OK
+   c: A-chi1-chi2 sunset      sum of sunset coefficients = M**2*e**2*(a - 1)*(a + 1)/2  rule: M**2*e**2*(a - 1)*(a + 1)/2  OK
+   d: h-lambda-chi1 sunset    sum of sunset coefficients = 2*M**2*e**2                  rule: 2*M**2*e**2                  OK
+   e: G-lambda-chi2 sunset    sum of sunset coefficients = -M**2*e**2*(a - 1)*(a + 1)/2 rule: -M**2*e**2*(a - 1)*(a + 1)/2 OK
+   f: h-ghost-ghost sunset    sum of sunset coefficients = M**2*a**4*e**2/2             rule: M**2*a**4*e**2/2             OK
+   h: figure-eight            sum of sunset coefficients = 0                            rule: 0                            OK
+   -> PASS
+
+(ii) evanescent averages (n = d-3):
+   <khat^2>          = x*(d - 3)/d    [= n x/d]
+   <khat.lhat>       = -(d - 3)*(x + y - z)/(2*d)    [= n k.l/d]
+   <khat^2 lhat^2>   = (d - 3)*(6*c**2 + d**2*x*y - 2*d*x*y - 5*x*y)/(d*(d - 1)*(d + 2))
+   <(khat^2)^2>      = x**2*(d - 3)*(d - 1)/(d*(d + 2))    [= n(n+2) x^2/(d(d+2))]
+   closed forms for <khat^2>, <(khat^2)^2>: PASS
+   n -> d reproduces the unprojected invariants and n -> 0 gives 0 (ranks 2,4,6): PASS
+
+(iii) scheme H: fermion diagrams with projected vertices
+   pole coefficients P (the UV pole of each diagram is e^2 M^2 P /(64 pi^2 eps)):
+   a: h-A-A sunset            P = -(a**4 + 2*a**2 + 2*d - 3)/2                                 [bosonic, D_s = d]
+   b: A-h-G sunset            P = (2*a**2 - 1)/2                                               [bosonic, D_s = d]
+   c: A-chi1-chi2 sunset      P = 3*(4*a**4*d**2 + 4*a**4*d - 48*a**4 + 5*a**2*d + 125*a**2 - 2*d**3 - 4*d**2 + 17*d - 101)/(4*d*(d - 1)*(d + 2)*(d + 4)) [projected fermions]
+   d: h-lambda-chi1 sunset    P = 3*(9*d - 7)/(d*(d - 1)*(d + 2))                              [projected fermions]
+   e: G-lambda-chi2 sunset    P = -3*(a**2*d + 2*a**2 - 5)/(2*d*(d + 2))                       [projected fermions]
+   f: h-ghost-ghost sunset    P = a**4/2                                                       [bosonic, D_s = d]
+   h: figure-eight            P = 0                                                            [bosonic, D_s = d]
+
+   total pole coefficient  P_H(d) = (d - 3)*(12*a**4*d + 48*a**4 - 6*a**2*d**2 - 48*a**2*d - 141*a**2 - 4*d**4 - 28*d**3 - 78*d**2 - 68*d + 253)/(4*d*(d - 1)*(d + 2)*(d + 4))
+   P_H(3) = 0 ;  dP_H/dd at d=3 = a**4/10 - 113*a**2/280 - 1733/840
+   V_2[H] = e^2 M^2 P_H(d) /(64 pi^2 eps) -> (-2 eps)(a**4/10 - 113*a**2/280 - 1733/840)/(4 eps) /(16 pi^2) * e^2 M^2
+          = (-a**4/20 + 113*a**2/560 + 1733/1680) * e^4 v^2/(16 pi^2) = (-a**4/10 + 113*a**2/280 + 1733/840) * e^4 |phi|^2/(16 pi^2)     (gauge-parameter independent: NO)
+
+   compare:  CDR  V_2 = (1/2) e^4 v^2/(16 pi^2);   DRED  V_2 = 0.

@@ -1,0 +1,16 @@
+start p1p2 control b 01:40:11
+x|B|None deg 6 points 1732 index [1, 0, 1, 1, 1] terms 515 maxbits 32 primes 2 387s 01:46:38
+y|x|None deg 4 points 300 index [0, 1, 1, 0, 1] terms 71 maxbits 24 primes 2 459s 01:47:50
+y|B|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 568 maxbits 32 primes 2 735s 01:52:26
+A|A|(2, 1) deg 8 points 7330 index [2, 1, 1, 0, 1] terms 1104 maxbits 39 primes 2 1289s 02:01:39
+B|x|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 569 maxbits 32 primes 2 1569s 02:06:20
+B|y|None deg 6 points 1732 index [1, 0, 1, 1, 1] terms 516 maxbits 32 primes 2 1838s 02:10:48
+B|A|None two-prime CRT failed verification: adding a third prime
+B|A|None deg 8 points 7330 index [1, 1, 1, 1, 1] terms 2323 maxbits 40 primes 3 2638s 02:24:08
+B|B|(2, 1) deg 8 points 7330 index [1, 0, 2, 1, 1] terms 1447 maxbits 39 primes 2 3158s 02:32:49
+B|C|None deg 8 points 7330 index [1, 1, 1, 1, 1] terms 1747 maxbits 32 primes 2 3535s 02:39:05
+C|x|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 368 maxbits 26 primes 2 3642s 02:40:53
+C|y|None deg 6 points 1732 index [1, 0, 1, 1, 1] terms 326 maxbits 25 primes 2 3753s 02:42:44
+C|B|None deg 8 points 7330 index [1, 1, 1, 1, 1] terms 1751 maxbits 32 primes 2 4128s 02:48:59
+C|C|(2, 1) deg 8 points 7330 index [0, 1, 1, 2, 1] terms 963 maxbits 26 primes 2 4246s 02:50:56
+wrote d6_numer_p1p2_control_b.json sha256: 89168c5e114641f89579c063e05f96bf4e235555d81109230572e426d32370f1

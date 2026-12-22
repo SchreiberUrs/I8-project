@@ -1,0 +1,20 @@
+shapes present: 166, 256, 346, 355, 445; orientations [1, 2]; hypotheses tested: 32; prime 67108859
+   eps -1  signs +166 +256 +346 +355 +445 : PASS, conditions satisfied 32 of 32; c = 40501245, b^3 = -c = 26607614 (mod p)
+   eps +1  signs +166 +256 +346 +355 +445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 +256 +346 +355 -445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 +256 +346 -355 +445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 +256 +346 -355 -445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 +256 -346 +355 +445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 +256 -346 +355 -445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 +256 -346 -355 +445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 +256 -346 -355 -445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 -256 +346 +355 +445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 -256 +346 +355 -445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 -256 +346 -355 +445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 -256 +346 -355 -445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 -256 -346 +355 +445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 -256 -346 +355 -445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 -256 -346 -355 +445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+   eps +1  signs +166 -256 -346 -355 -445 : PASS, conditions satisfied 32 of 32; c = 0, b^3 = -c = 0 (mod p)
+17 hypotheses pass: the signs are not identified by the conditions (a partial vector lies in D(J) + span(P)).
+summary written to READOUT-67108859.json

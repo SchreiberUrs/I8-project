@@ -1,0 +1,72 @@
+{
+  "prime": 65537,
+  "plus": [
+    0,
+    1
+  ],
+  "denominator_degree": 30,
+  "bound": 36,
+  "stations": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "nonzero_partials": 48,
+  "physical": 5775,
+  "routed": 42437,
+  "ratio": 16384,
+  "counts": [
+    576,
+    864,
+    864
+  ],
+  "topologies": [
+    30262,
+    3351,
+    8824
+  ],
+  "numerator_coefficients_sha256": "64987f1744a1ac8c13e75da21f09d2058b0f562674b69997568d9af4dc8ed3fb",
+  "seed": 51,
+  "inputs": {
+    "pentabox_single_forward.py": "c13cd54c1893225a160a7a5701899f264f9633164783b5d71d0fb0c3322c6727",
+    "pentabox_tree_pair.py": "515ebf4736e338adfd340f2c39f0b4f188925c36cf6de106d9b36ca6df864654",
+    "pentabox_tendim.py": "45fb4453db59c5a56fad9fce7e29a73b52ba4bcd5c0f7663e526dd0c9c473838"
+  }
+}

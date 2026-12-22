@@ -1,0 +1,36 @@
+{
+  "all_graph_cost_before_interpolation": 520844129354831.4,
+  "axis_relation": [
+    "H0",
+    "H1",
+    "-5/6 H1",
+    "H1"
+  ],
+  "cost_by_outer_before_interpolation": [
+    374452991819079.1,
+    146391137535752.28
+  ],
+  "counts_by_outer": [
+    127550808,
+    48651372
+  ],
+  "orientations": [
+    {
+      "entire_polynomial_tensor_entries": 162,
+      "orientation": 0,
+      "raw_tensor_entries": 40,
+      "trace_weight": "-2"
+    },
+    {
+      "entire_polynomial_tensor_entries": 198,
+      "orientation": 1,
+      "raw_tensor_entries": 34,
+      "trace_weight": "-1/128"
+    }
+  ],
+  "signed_bare_cost_preserved": {
+    "0,0,0,C,C": 42417957874398.37,
+    "1,0,0,C,H": 33113202885772.934
+  },
+  "total_raw": 176202180
+}

@@ -1,0 +1,19 @@
+{
+ "prime": 1048573,
+ "seed": 1,
+ "piece1": {
+  "delta": 0,
+  "nonzero": false,
+  "seconds": 61.0
+ },
+ "piece2": {
+  "delta": 0,
+  "nonzero": false,
+  "seconds": 55.1
+ },
+ "piece3": {
+  "delta": 0,
+  "nonzero": false,
+  "seconds": 56.1
+ }
+}

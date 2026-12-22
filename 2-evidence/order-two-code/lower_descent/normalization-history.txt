@@ -1,0 +1,51 @@
+# Provenance of the historical cubic normalization
+
+The three excerpts below identify the coefficients used by the historical exporter and by the source matrix. The hashes identify the complete original files, including their original line endings. The independent contractions of the exported nineteen-term table are in seven_cubic.py and confirm_signed_witness.py.
+
+i8-superspace-project-handoff/verification/package_certified_descent.py
+SHA-256 760ca3b1666b1e84717747126f82a29020b66b1b7468f6e491ae7913f46a10a9
+
+ 25  zt=[]
+ 26  for index,val in z['solution'].items():
+ 27      c=Fraction(val)/54
+ 28      zt.append({'catalog_index':int(index),'c':str(c),**z['patterns'][int(index)]})
+ 29  assert len(zt)==19
+ 30  (out/'cubic19.json').write_text(json.dumps({
+ 31   'formula':'z_a = -sum_i c_i Z_(i,a)/1296',
+ 32   'Z':'U_a^b times the contraction below, whose free output letter a is relabeled b.',
+ 33   'factor_order':'Six blocks: B^(p), F, gamma indices r on first sbar Gamma rho, two-form indices of first rho, gamma indices t on second sbar Gamma rho, two-form indices of second rho.',
+ 34   'conventions':'ranks=[p,r,t]. One inverse metric for each repeated vector index. Odd rho factors are ordered first then second. No extra factorials. The authoritative derivative is test_extended_cycles.maps, including its outer U.',
+ 35   'terms':zt},indent=2),encoding='utf-8')
+
+i8-superspace-project-handoff/verification/source_candidate.py
+SHA-256 820dbc0157728633221f2ba53a6af9fd65192e749ed9c9ea8089096bb2d0741a
+
+  8  cert=json.loads((root/'alternative_gradient_454.json').read_text())
+  9  selected={int(i):int(v)//54 for i,v in cert['solution'].items()}
+ 10  assert all(Fr(cert['solution'][str(i)])==54*c for i,c in selected.items())
+ 11  q.patterns=[cert['patterns'][i] for i in selected]
+ 12  q.scale=17280
+ 14  def cmap(ff):
+ 15      """Integer map = 320 * sum c_i QZ_i at fixed spinor (c_i from note)."""
+ 16      matrices=jet.matrices(ff,Fr(-1,2))
+ 17      assert not np.any(jet.gamma_trace(matrices))
+ 18      return cmap_bilinear(ff,matrices)
+ 19  
+ 20  def cmap_bilinear(ff,matrices):
+ 21      q.p.F=jet.flux_array(ff)
+ 22      D=matrices@e.s
+ 23      # q.maps rescales by q.scale, so give it the unscaled derivative.
+ 24      maps=q.maps(D.astype(object)/Fr(17280))
+ 25      bound=sum(abs(v)*int(np.max(np.abs(m))) for v,m in zip(selected.values(),maps))
+ 26      assert bound<2**52
+ 27      return sum((v*m for v,m in zip(selected.values(),maps)),np.zeros((11,1760),dtype=np.int64))
+ 28  
+
+i8-superspace-project-handoff/verification/audit_quartic_slice.py
+SHA-256 d03402152e5a5e1a7a8d188a82ec31abf0ae47948d42b78fe1609dc812c4f0dc
+
+ 31  rk,pr=rank(matrix);aug=np.column_stack([matrix,rhs]);ark,ar=rank(aug)
+ 32  coeff=np.array([Fr(t['coefficient']) for t in m.terms],dtype=object)
+ 33  fixedrhs=(c.cmap(ff).astype(object)/Fr(320)-c.source(ff))@lifts
+ 34  fixedres=der.reshape(90,-1).T.astype(object)@coeff-fixedrhs.reshape(-1)
+ 35  assert not np.any(fixedres)

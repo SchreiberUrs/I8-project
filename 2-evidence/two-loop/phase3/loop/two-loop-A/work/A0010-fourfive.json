@@ -1,0 +1,35 @@
+[
+  {
+    "side": [
+      0,
+      3,
+      4
+    ],
+    "flag": 0,
+    "raw_middle_over_stripped": "1",
+    "raw_extreme_over_stripped": "1",
+    "relative": "1"
+  },
+  {
+    "side": [
+      2,
+      3,
+      4
+    ],
+    "flag": 1,
+    "raw_middle_over_stripped": "1",
+    "raw_extreme_over_stripped": "1",
+    "relative": "1"
+  },
+  {
+    "side": [
+      1,
+      3,
+      6
+    ],
+    "flag": 0,
+    "raw_middle_over_stripped": "1",
+    "raw_extreme_over_stripped": "1",
+    "relative": "1"
+  }
+]

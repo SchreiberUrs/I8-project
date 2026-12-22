@@ -1,0 +1,409 @@
+[
+  {
+    "arxiv": "0912.1814v2",
+    "title": "Towards a manifestly supersymmetric action for 11-dimensional supergravity",
+    "authors": [
+      "Cederwall, Martin"
+    ],
+    "doi": "10.1007/JHEP01(2010)117",
+    "abs_url": "https://arxiv.org/abs/0912.1814v2",
+    "pdf_url": "https://arxiv.org/pdf/0912.1814v2",
+    "pdf_sha256": "49014aad218ef2a7a661ef6b6569907f499fb4a665429ef102b6ed0e556abafe",
+    "pdf_bytes": 308690,
+    "pdf_pages": 22
+  },
+  {
+    "arxiv": "1001.0112v1",
+    "title": "D=11 supergravity with manifest supersymmetry",
+    "authors": [
+      "Cederwall, Martin"
+    ],
+    "doi": "10.1142/S0217732310034407",
+    "abs_url": "https://arxiv.org/abs/1001.0112v1",
+    "pdf_url": "https://arxiv.org/pdf/1001.0112v1",
+    "pdf_sha256": "da008f693dea7ef80c1e75e0f6c3ff9ce29e87efab7f09fb35e03934f0f05826",
+    "pdf_bytes": 268417,
+    "pdf_pages": 14
+  },
+  {
+    "arxiv": "1212.5175v2",
+    "title": "Loop amplitudes in maximal supergravity with manifest supersymmetry",
+    "authors": [
+      "Cederwall, Martin",
+      "Karlsson, Anna"
+    ],
+    "doi": "10.1007/JHEP03(2013)114",
+    "abs_url": "https://arxiv.org/abs/1212.5175v2",
+    "pdf_url": "https://arxiv.org/pdf/1212.5175v2",
+    "pdf_sha256": "a9b623d1e5150dc9fdf581400be157c38fe06b839c4abf2734287136d530bc06",
+    "pdf_bytes": 596553,
+    "pdf_pages": 53
+  },
+  {
+    "arxiv": "1412.5983v3",
+    "title": "Ultraviolet divergences in maximal supergravity from a pure spinor point of view",
+    "authors": [
+      "Karlsson, Anna"
+    ],
+    "doi": "10.1007/JHEP04(2015)165",
+    "abs_url": "https://arxiv.org/abs/1412.5983v3",
+    "pdf_url": "https://arxiv.org/pdf/1412.5983v3",
+    "pdf_sha256": "3a0ead046ea13736d22aeea43b322a8306aa58cc95b68847e0560ce423284343",
+    "pdf_bytes": 397903,
+    "pdf_pages": 28
+  },
+  {
+    "arxiv": "1506.07505v2",
+    "title": "Pure spinor indications of ultraviolet finiteness in D=4 maximal supergravity",
+    "authors": [
+      "Karlsson, Anna"
+    ],
+    "doi": null,
+    "abs_url": "https://arxiv.org/abs/1506.07505v2",
+    "pdf_url": "https://arxiv.org/pdf/1506.07505v2",
+    "pdf_sha256": "c16c689ae51c766a5dbb628c43b69eab93fb22c464d2d53f61cbe1670b50c626",
+    "pdf_bytes": 387816,
+    "pdf_pages": 28
+  },
+  {
+    "arxiv": "hep-th/0609012v2",
+    "title": "Multiloop Superstring Amplitudes from Non-Minimal Pure Spinor Formalism",
+    "authors": [
+      "Berkovits, Nathan",
+      "Nekrasov, Nikita"
+    ],
+    "doi": "10.1088/1126-6708/2006/12/029",
+    "abs_url": "https://arxiv.org/abs/hep-th/0609012v2",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0609012v2",
+    "pdf_sha256": "1591f5daa8d40f4061932560660169bc856c6e943679a40d36e87829919678c3",
+    "pdf_bytes": 211002,
+    "pdf_pages": 24
+  },
+  {
+    "arxiv": "hep-th/0201151v4",
+    "title": "Towards Covariant Quantization of the Supermembrane",
+    "authors": [
+      "Berkovits, Nathan"
+    ],
+    "doi": "10.1088/1126-6708/2002/09/051",
+    "abs_url": "https://arxiv.org/abs/hep-th/0201151v4",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0201151v4",
+    "pdf_sha256": "04712555c7d830f777a3c0be5afe6fb6f7766e5c803f33d6290d6f3fe2080e49",
+    "pdf_bytes": 440212,
+    "pdf_pages": 52
+  },
+  {
+    "arxiv": "hep-th/0408171v3",
+    "title": "Covariant One-Loop Amplitudes in D=11",
+    "authors": [
+      "Anguelova, L.",
+      "Grassi, P. A.",
+      "Vanhove, P."
+    ],
+    "doi": "10.1016/j.nuclphysb.2004.09.024",
+    "abs_url": "https://arxiv.org/abs/hep-th/0408171v3",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0408171v3",
+    "pdf_sha256": "a0385e1b376e541fb129c4c99b794a9652d36a02a2c4248a40564f8588a2e108",
+    "pdf_bytes": 426574,
+    "pdf_pages": 43
+  },
+  {
+    "arxiv": "1004.2692v4",
+    "title": "5 loops in 24/5 dimensions",
+    "authors": [
+      "Bjornsson, Jonas",
+      "Green, Michael B."
+    ],
+    "doi": "10.1007/JHEP08(2010)132",
+    "abs_url": "https://arxiv.org/abs/1004.2692v4",
+    "pdf_url": "https://arxiv.org/pdf/1004.2692v4",
+    "pdf_sha256": "006ac75419f6ac766e9d203a2c5643d99a62914b76541b44ef848d7cc3b80ff8",
+    "pdf_bytes": 828857,
+    "pdf_pages": 25
+  },
+  {
+    "arxiv": "1009.5906v1",
+    "title": "Multi-loop amplitudes in maximally supersymmetric pure spinor field theory",
+    "authors": [
+      "Bjornsson, Jonas"
+    ],
+    "doi": "10.1007/JHEP01(2011)002",
+    "abs_url": "https://arxiv.org/abs/1009.5906v1",
+    "pdf_url": "https://arxiv.org/pdf/1009.5906v1",
+    "pdf_sha256": "8809b345e6e9af42878da15c1d35c0a8de14ada355074ef5a17a73ae0f9342fb",
+    "pdf_bytes": 1460602,
+    "pdf_pages": 65
+  },
+  {
+    "arxiv": "1705.06316v2",
+    "title": "On the equivalence of the 11D pure spinor and Brink-Schwarz-like superparticle cohomologies",
+    "authors": [
+      "Guillen, Max"
+    ],
+    "doi": "10.1103/PhysRevD.97.066002",
+    "abs_url": "https://arxiv.org/abs/1705.06316v2",
+    "pdf_url": "https://arxiv.org/pdf/1705.06316v2",
+    "pdf_sha256": "dbc59aecf4a3fff17c46f925b3eb06bd48d62df888dd4a74cd2e72f80faa2d01",
+    "pdf_bytes": 684984,
+    "pdf_pages": 25
+  },
+  {
+    "arxiv": "1804.06979v2",
+    "title": "Equations of motion from Cederwall's pure spinor superspace actions",
+    "authors": [
+      "Berkovits, Nathan",
+      "Guillen, Max"
+    ],
+    "doi": "10.1007/JHEP08(2018)033",
+    "abs_url": "https://arxiv.org/abs/1804.06979v2",
+    "pdf_url": "https://arxiv.org/pdf/1804.06979v2",
+    "pdf_sha256": "d2ae63109dedc826f65f6c55ce10763405c05ff26f8423049c71e7309fa3771c",
+    "pdf_bytes": 599772,
+    "pdf_pages": 21
+  },
+  {
+    "arxiv": "1905.03737v1",
+    "title": "Notes on the $D=11$ pure spinor superparticle",
+    "authors": [
+      "Berkovits, Nathan",
+      "Casali, Eduardo",
+      "Guillen, Max",
+      "Mason, Lionel"
+    ],
+    "doi": "10.1007/JHEP08(2019)178",
+    "abs_url": "https://arxiv.org/abs/1905.03737v1",
+    "pdf_url": "https://arxiv.org/pdf/1905.03737v1",
+    "pdf_sha256": "1c32e85bea8f69e2565a7c6f119b7e37c1ebe433ed87c7a354f5491eef8a71fe",
+    "pdf_bytes": 591586,
+    "pdf_pages": 14
+  },
+  {
+    "arxiv": "2212.13653v1",
+    "title": "Taming the 11D pure spinor b-ghost",
+    "authors": [
+      "Guillen, Max"
+    ],
+    "doi": "10.1007/JHEP03(2023)135",
+    "abs_url": "https://arxiv.org/abs/2212.13653v1",
+    "pdf_url": "https://arxiv.org/pdf/2212.13653v1",
+    "pdf_sha256": "6de69b95b45d9e0b9d558321d9ebe2b6c91a00e5b4e6b1bae0688709e37f155b",
+    "pdf_bytes": 183981,
+    "pdf_pages": 24
+  },
+  {
+    "arxiv": "2508.19744v2",
+    "title": "The 11D pure spinor ghost number zero vertex operator",
+    "authors": [
+      "Guillen, Max",
+      "Santos, Marcelo dos",
+      "Viana, Eggon"
+    ],
+    "doi": null,
+    "abs_url": "https://arxiv.org/abs/2508.19744v2",
+    "pdf_url": "https://arxiv.org/pdf/2508.19744v2",
+    "pdf_sha256": "e3b38dc34173a7a62c83152c3478d89c8e8d8df11eac5daf93df3520ea10df95",
+    "pdf_bytes": 313682,
+    "pdf_pages": 34
+  },
+  {
+    "arxiv": "2508.19748v2",
+    "title": "Tree-level 11D supergravity amplitudes from the pure spinor worldline",
+    "authors": [
+      "Guillen, Max",
+      "Santos, Marcelo dos",
+      "Viana, Eggon"
+    ],
+    "doi": null,
+    "abs_url": "https://arxiv.org/abs/2508.19748v2",
+    "pdf_url": "https://arxiv.org/pdf/2508.19748v2",
+    "pdf_sha256": "a0a6a3a4172601389d96ba951b2c86b42ee10f7e09198a1373a81965010e608f",
+    "pdf_bytes": 426847,
+    "pdf_pages": 47
+  },
+  {
+    "arxiv": "hep-th/0203015v1",
+    "title": "Revisiting Supergravity and Super Yang-Mills Renormalization",
+    "authors": [
+      "Stelle, K. S."
+    ],
+    "doi": null,
+    "abs_url": "https://arxiv.org/abs/hep-th/0203015v1",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0203015v1",
+    "pdf_sha256": "f18825f95dffd3e8377691f010f2c2aa1255c52c8ad1bc6e47b9dbd5ef6c9437",
+    "pdf_bytes": 74826,
+    "pdf_pages": 10
+  },
+  {
+    "arxiv": "0901.4661v2",
+    "title": "The ultra-violet question in maximally supersymmetric field theories",
+    "authors": [
+      "Bossard, G.",
+      "Howe, P. S.",
+      "Stelle, K. S."
+    ],
+    "doi": "10.1007/s10714-009-0775-0",
+    "abs_url": "https://arxiv.org/abs/0901.4661v2",
+    "pdf_url": "https://arxiv.org/pdf/0901.4661v2",
+    "pdf_sha256": "8224c6fb8583a3bfe35b3f6e2be3cfc02871cc35b82c8bc2bb50730827e6e5dc",
+    "pdf_bytes": 452150,
+    "pdf_pages": 58
+  },
+  {
+    "arxiv": "2304.12371v2",
+    "title": "Eleven-dimensional supergravity as a Calabi-Yau twofold",
+    "authors": [
+      "Hahner, Fabian",
+      "Saberi, Ingmar"
+    ],
+    "doi": null,
+    "abs_url": "https://arxiv.org/abs/2304.12371v2",
+    "pdf_url": "https://arxiv.org/pdf/2304.12371v2",
+    "pdf_sha256": "82dd7f5c7d12362837f4fa663a585f5551b6ef92a7dc4ae335c293160a7ac854",
+    "pdf_bytes": 736258,
+    "pdf_pages": 40
+  },
+  {
+    "arxiv": "1105.0127v3",
+    "title": "Geometry of a desingularization of eleven-dimensional gravitational spinors",
+    "authors": [
+      "Movshev, M. V."
+    ],
+    "doi": null,
+    "abs_url": "https://arxiv.org/abs/1105.0127v3",
+    "pdf_url": "https://arxiv.org/pdf/1105.0127v3",
+    "pdf_sha256": "803d1aa096db1405adcb94fdf5470f280e5fb19e591368f4e5ad18874f328ca7",
+    "pdf_bytes": 414000,
+    "pdf_pages": 46
+  },
+  {
+    "arxiv": "hep-th/0305129v2",
+    "title": "On higher-order corrections in M theory",
+    "authors": [
+      "Howe, P. S.",
+      "Tsimpis, D."
+    ],
+    "doi": "10.1088/1126-6708/2003/09/038",
+    "abs_url": "https://arxiv.org/abs/hep-th/0305129v2",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0305129v2",
+    "pdf_sha256": "437551d7423d80756c8936b88bf8e7ac42d659227aeecce9878e559d230a83c7",
+    "pdf_bytes": 246585,
+    "pdf_pages": 33
+  },
+  {
+    "arxiv": "1612.02021v2",
+    "title": "The action principle and the supersymmetrisation of Chern-Simons terms in eleven-dimensional supergravity",
+    "authors": [
+      "Souères, Bertrand",
+      "Tsimpis, Dimitrios"
+    ],
+    "doi": "10.1103/PhysRevD.95.026013",
+    "abs_url": "https://arxiv.org/abs/1612.02021v2",
+    "pdf_url": "https://arxiv.org/pdf/1612.02021v2",
+    "pdf_sha256": "231a4f66197c1d8c313a7d0083d41e5627cda41678042ee463e712e0733347a5",
+    "pdf_bytes": 411641,
+    "pdf_pages": 46
+  },
+  {
+    "arxiv": "2506.16391v3",
+    "title": "One loop in $D=11$ vs $D=10$: 4-point check",
+    "authors": [
+      "Aggarwal, Aviral",
+      "Chakrabarti, Subhroneel",
+      "Hsia, Steven Weilong",
+      "Kamal, Ahmed Rakin",
+      "Wulff, Linus"
+    ],
+    "doi": null,
+    "abs_url": "https://arxiv.org/abs/2506.16391v3",
+    "pdf_url": "https://arxiv.org/pdf/2506.16391v3",
+    "pdf_sha256": "1e5c397291e6f10cad2debfdd47ab5c172395d0df93233a02231b4b6158597ba",
+    "pdf_bytes": 464721,
+    "pdf_pages": 21
+  },
+  {
+    "arxiv": "hep-th/0503075v1",
+    "title": "The Character of Pure Spinors",
+    "authors": [
+      "Berkovits, Nathan",
+      "Nekrasov, Nikita"
+    ],
+    "doi": "10.1007/s11005-005-0009-7",
+    "abs_url": "https://arxiv.org/abs/hep-th/0503075v1",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0503075v1",
+    "pdf_sha256": "8744e1942d5073823b09fed470cbb2046c86781ba5c34a31c21cd433e176a509",
+    "pdf_bytes": 331409,
+    "pdf_pages": 42
+  },
+  {
+    "arxiv": "1703.05116v2",
+    "title": "Simplified D=11 Pure Spinor b Ghost",
+    "authors": [
+      "Berkovits, Nathan",
+      "Guillen, Max"
+    ],
+    "doi": "10.1007/JHEP07(2017)115",
+    "abs_url": "https://arxiv.org/abs/1703.05116v2",
+    "pdf_url": "https://arxiv.org/pdf/1703.05116v2",
+    "pdf_sha256": "d80fe492247f26b04159a473363121743b29a687ac7c9ece3d73bfe8f65b1e03",
+    "pdf_bytes": 746008,
+    "pdf_pages": 48
+  },
+  {
+    "arxiv": "hep-th/0211279v1",
+    "title": "Supersymmetry counterterms revisited",
+    "authors": [
+      "Howe, P. S.",
+      "Stelle, K. S."
+    ],
+    "doi": "10.1016/S0370-2693(02)03271-9",
+    "abs_url": "https://arxiv.org/abs/hep-th/0211279v1",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0211279v1",
+    "pdf_sha256": "3f0896a66391a72046d29c011c007b2c60086fdcb150e504631799921665a67c",
+    "pdf_bytes": 125986,
+    "pdf_pages": 10
+  },
+  {
+    "arxiv": "0901.4860v1",
+    "title": "On the uniqueness of D=11 interactions among a graviton, a massless gravitino and a three-form. IV: Putting things together",
+    "authors": [
+      "Cioroianu, E. M.",
+      "Diaconu, E.",
+      "Sararu, S. C."
+    ],
+    "doi": "10.1142/S0217751X08041256",
+    "abs_url": "https://arxiv.org/abs/0901.4860v1",
+    "pdf_url": "https://arxiv.org/pdf/0901.4860v1",
+    "pdf_sha256": "50610a992883dfacd8994c38e8fc84b7d5bd3bf7dea13add6818903d9dba6411",
+    "pdf_bytes": 431044,
+    "pdf_pages": 45
+  },
+  {
+    "arxiv": "2111.01162v2",
+    "title": "Perspectives on the pure spinor superfield formalism",
+    "authors": [
+      "Eager, Richard",
+      "Hahner, Fabian",
+      "Saberi, Ingmar",
+      "Williams, Brian R."
+    ],
+    "doi": "10.1016/j.geomphys.2022.104626",
+    "abs_url": "https://arxiv.org/abs/2111.01162v2",
+    "pdf_url": "https://arxiv.org/pdf/2111.01162v2",
+    "pdf_sha256": "29ea31c986e3d47a4fdf2e156cd4c7d3c41d1c6b8f819a5cbf29b39221b4f51f",
+    "pdf_bytes": 585415,
+    "pdf_pages": 66
+  },
+  {
+    "arxiv": "1606.08171v2",
+    "title": "A Master Action for D=11 Supergravity in the Component Formulation",
+    "authors": [
+      "Michishita, Yoji"
+    ],
+    "doi": null,
+    "abs_url": "https://arxiv.org/abs/1606.08171v2",
+    "pdf_url": "https://arxiv.org/pdf/1606.08171v2",
+    "pdf_sha256": "966b5b5b0be92a69d51e44cefa18876c2ce56adb7e3242aef42f213756e9ef16",
+    "pdf_bytes": 274183,
+    "pdf_pages": 28
+  }
+]

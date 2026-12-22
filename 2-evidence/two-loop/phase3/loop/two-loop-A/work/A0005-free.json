@@ -1,0 +1,34 @@
+{
+  "script_sha256": "784ff4f8e672b04fe3cf681358b7c7e0d4cab361b7d5f22e0725e9014954ced0",
+  "form": {
+    "block_sizes": [
+      120,
+      45,
+      45,
+      10,
+      10,
+      1,
+      1,
+      10,
+      10,
+      1,
+      1,
+      1,
+      1
+    ],
+    "component_count": 392,
+    "net_momentum_power": -84
+  },
+  "gravity": {
+    "source_tensors": 66,
+    "fp_vectors": 11,
+    "trace_dimension": 10,
+    "net_momentum_power": -44
+  },
+  "gravitino": {
+    "momentum_square": 6,
+    "rs_matrix_order": 352,
+    "inverse_denominator": 1944,
+    "net_momentum_power": 128
+  }
+}

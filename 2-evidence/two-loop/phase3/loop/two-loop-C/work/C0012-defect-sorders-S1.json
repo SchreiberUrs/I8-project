@@ -1,0 +1,21 @@
+{
+ "prime": 1048573,
+ "fams": [
+  "S1"
+ ],
+ "pinned": true,
+ "fits": {
+  "t5": {
+   "degN": 7,
+   "degD": 7,
+   "order_at_0": -4,
+   "leading": 270219
+  },
+  "t7": {
+   "degN": 7,
+   "degD": 7,
+   "order_at_0": -4,
+   "leading": 484101
+  }
+ }
+}

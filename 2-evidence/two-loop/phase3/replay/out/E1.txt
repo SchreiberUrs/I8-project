@@ -1,0 +1,7 @@
+$ cd loop/two-loop-E/work && <python3.12> -B -X utf8 E0001_replay.py
+# exit 0, 1.2 s
+--- stdout ---
+{"replay": "passed", "checks": ["E0001_cubic.py", "E0001_top_tensor.py", "E0001_domain.py"], "certificate_sha256": "98bb8e938275bdf97b8940b715a08efc9daa307aac32413f25b02e541480a2aa", "manifest_sha256": "440cbf85ab3849c9705a8fe1a51d86f52a8e973d1b6c7be116721c002ffdff42", "primary_sources": 16, "online_recheck": false}
+
+--- stderr ---
+

@@ -1,0 +1,34 @@
+(1) off shell:  (S_off, S_off) = 0      [S_off is linear in beta and linear in antifields]
+    order by order:  (S_off,0 , S_off,0) = 0,   (S_off,0 , S_def) = 0,   (S_def, S_def) = 0
+
+(2) auxiliary field:  F = F_0 + beta F_1 + ...,   F_0 = -(W' + J),   J = xi_1 psi2* - xi_2 psi1*
+    dS_off/dF at the solution, through beta^3: 0
+    number of monomials in F_0, F_1, F_2, F_3: 3, 19, 62, 146
+
+(3) on-shell BV action  S_red = S_0 + beta S_1 + beta^2 S_2 + beta^3 S_3 + O(beta^4)
+    S_0 = +1*xi2*psi2*x* +1*xi1*psi1*x* -1/2*psi2*^2*xi1^2 +1*psi1**psi2**xi1*xi2 -1/2*psi1*^2*xi2^2 +2*x*psi1*psi2 -1*x^2*psi2**xi1 +1*x^2*psi1**xi2 -1/2*x^4
+    number of monomials in S_1, S_2, S_3: 31, 89, 194   (the series does not terminate)
+    S_0 contains terms quadratic in antifields (the on-shell algebra is open): True
+
+(4) master equation of the on-shell theory, order by order:
+    beta^0 coefficient of (S_red, S_red): 0
+    beta^1 coefficient of (S_red, S_red): 0
+    beta^2 coefficient of (S_red, S_red): 0
+    beta^3 coefficient of (S_red, S_red): 0
+    s S_1 = (S_0, S_1) = 0
+    (S_1, S_1) = NONZERO (72 monomials);    (S_1, S_1) + 2 s S_2 = 0
+    O := (S_1, S_2) = NONZERO (170 monomials);    O + s S_3 = 0
+    four lowest-degree terms of O: -36*x^2*psi2*^5*xi1^5*xi2*psi2 -36*x^2*psi2*^5*xi1^6*psi1 +180*x^2*psi1**psi2*^4*xi1^4*xi2^2*psi2 +180*x^2*psi1**psi2*^4*xi1^5*xi2*psi1
+
+(5) branch ambiguity.  S_off' = S_off + beta^2 (7/3) F^6/6  (a second off-shell invariant):
+    (S_off', S_off') = 0;   auxiliary equation residual: 0
+    H_2 := S_2' - S_2 = NONZERO (28 monomials);   s H_2 = 0;   S_1' - S_1 = 0
+    change of the obstruction cochain (S_1, H_2) = NONZERO (72 monomials);   (S_1, H_2) + s (S_3' - S_3) = 0
+
+Reading.  Off shell the deformation stops at first order and nothing can be obstructed.  On shell the same theory
+has S_2, S_3, ... all nonzero; the cochains (S_1,S_1) and O = (S_1,S_2) are nonzero; and each is exact, with the
+primitive supplied by the elimination of the auxiliary field.  A different choice of S_2 changes the cochain O by
+(S_1,H_2) with s H_2 = 0; for H_2 born from an off-shell invariant the changed cochain is again exact (5).
+This is the structure claimed for five-dimensional minimal supergravity with the Weyl-squared invariant in
+REPORT-5d, T2.  The toy says nothing about an H_2 that has no off-shell origin.
+ALL CHECKS PASSED

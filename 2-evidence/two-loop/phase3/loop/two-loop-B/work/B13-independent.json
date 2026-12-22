@@ -1,0 +1,18 @@
+{
+  "BV_binary_sign_tests": 24,
+  "charge_configurations_checked_by_angular_recurrence": 377,
+  "dense_t8": -6400,
+  "distinct_internal_charges_counted": 13481,
+  "hard_Ehrhart_coefficients": [
+    "35/3",
+    "2500/189"
+  ],
+  "marked_mean_in_pi3_zeta3": "2/405",
+  "physical_samples_at_c_three_fifths": {
+    "1": "291238619/40000000",
+    "2": "18636958739/2560000000",
+    "3": "212285158939/29160000000",
+    "4": "1192755839219/163840000000",
+    "5": "4550000999579/625000000000"
+  }
+}

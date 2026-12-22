@@ -1,0 +1,177 @@
+{
+  "endpoint_pair": "CS / Pauli",
+  "marked": "C receives T(C,psi) from spinor",
+  "physical_plane_fields": "7 C, 3 psi, 1 epsilon",
+  "tensor_types_before_labeling": {
+    "0": 864,
+    "1": 2688,
+    "2": 5040,
+    "3": 7200,
+    "4": 8400,
+    "5": 8064,
+    "6": 6048,
+    "7": 2880
+  },
+  "boost_passed_types": {
+    "0": 789,
+    "1": 2572,
+    "2": 4898,
+    "3": 7032,
+    "4": 8206,
+    "5": 7844,
+    "6": 5802,
+    "7": 2649
+  },
+  "two_charge_orientations_and_form_label_factor": 10080,
+  "signed_tensor_word_keys_before_contractions": 415134720,
+  "retained_after_weight_necessary_test": 401103360,
+  "exact_ordered_momentum_keys_generic_before_pruning": 326177280,
+  "exact_ordered_momentum_keys_center_before_pruning": 148880160,
+  "number_of_distinct_spin_and_label_routings_on_each_center_key": {
+    "1": 14826240,
+    "2": 77837760,
+    "4": 51274080,
+    "8": 4942080
+  },
+  "independent_CS_endpoint_weight_options": 108,
+  "selected_templates": {
+    "0": [
+      [],
+      [],
+      [],
+      [
+        -3,
+        -5,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "1": [
+      [],
+      [],
+      [],
+      [
+        -3,
+        -5,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "2": [
+      [],
+      [],
+      [],
+      [
+        -3,
+        -5,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "3": [
+      [],
+      [],
+      [],
+      [
+        -3,
+        -5,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "4": [
+      [],
+      [],
+      [],
+      [
+        -3,
+        -5,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0
+      ]
+    ],
+    "5": [
+      [],
+      [],
+      [],
+      [
+        -3,
+        -5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    ],
+    "6": [
+      [],
+      [],
+      [],
+      [
+        -5,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -3,
+        0
+      ]
+    ],
+    "7": [
+      [],
+      [],
+      [],
+      [
+        0,
+        7,
+        -3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -5
+      ]
+    ]
+  },
+  "elapsed_seconds": 0.8923377000028268,
+  "scope": "one oriented source family; key counts distinguish ordered external routing and numerator vertex type. Passing a weight test does not assert a nonzero contraction."
+}

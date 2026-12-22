@@ -1,0 +1,22 @@
+{
+  "outcome": "c\u2033",
+  "decision": "undecided",
+  "source_a7_assembled": false,
+  "complete_J7_assembled": false,
+  "compatible_U7_assembled": false,
+  "local_Ward_BV_return_checked": false,
+  "detector_quotient_image_computed": false,
+  "retained_sextic_homogeneous_directions": 8,
+  "earlier_lower_choices": "Retained abstractly in L6; not normalized away.",
+  "forbidden_coordinate_upper_bound": 2234,
+  "contact_image_lower_bound": 762,
+  "remaining_condition_upper_bound": 1472,
+  "missing_effective_input": [
+    "Global regular Ward primitive or simultaneous complete principal-jet/contact construction",
+    "Common polynomial coefficient and angular/normal jet presentation",
+    "Compatible earlier lower-choice continuations and transferred maps",
+    "Resolved local Ward/BV return and detector observation matrix"
+  ],
+  "serious_rebuild_completed": true,
+  "classical_theorem_error_found": false
+}

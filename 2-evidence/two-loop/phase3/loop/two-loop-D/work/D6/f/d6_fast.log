@@ -1,0 +1,9 @@
+('x', 'y', None) p1p1 tau == numpy: True  p1p2 tau == numpy: True  times p1p2 numpy 6.25s tau 5.32s
+('A', 'B', None) p1p1 tau == numpy: True  p1p2 tau == numpy: True  times p1p2 numpy 7.13s tau 1.80s
+('A', 'C', None) p1p1 tau == numpy: True  p1p2 tau == numpy: True  times p1p2 numpy 2.63s tau 1.33s
+('x', 'A', None) p1p1 tau == numpy: True  p1p2 tau == numpy: True  times p1p2 numpy 6.64s tau 3.52s
+('C', 'C', (1, 2)) p1p1 tau == numpy: True  p1p2 tau == numpy: True  times p1p2 numpy 0.87s tau 0.33s
+('A', 'A', (1, 2)) p1p1 tau == numpy: True  p1p2 tau == numpy: True  times p1p2 numpy 1.45s tau 1.61s
+('C', 'y', None) p1p1 tau == numpy: True  p1p2 tau == numpy: True  times p1p2 numpy 2.60s tau 1.64s
+('B', 'x', None) p1p1 tau == numpy: True  p1p2 tau == numpy: True  times p1p2 numpy 6.71s tau 2.23s
+ALL AGREE

@@ -1,0 +1,3291 @@
+{
+  "stage": "pooled",
+  "phases": {
+    "4": {
+      "physical": 0.010523774777981387,
+      "FP": 0.0019904533292059794,
+      "common": 0.2997261594898873,
+      "machine_factor": 4.0938981997606225,
+      "unscaled": [
+        0.0025304000009782612,
+        0.0004459999909158796,
+        4.020001506432891e-05,
+        0.0030269999988377094,
+        0.07018589999643154
+      ]
+    },
+    "6": {
+      "physical": 0.010919111955371479,
+      "FP": 0.008651362715350972,
+      "common": 1.1070414554223547,
+      "machine_factor": 2.2109283583083403,
+      "unscaled": [
+        0.004791200015461072,
+        0.003765500005101785,
+        0.00014750001719221473,
+        0.04187869999441318,
+        0.4588346999953501
+      ]
+    },
+    "8": {
+      "physical": 0.14274063229468456,
+      "FP": 0.12496556464641423,
+      "common": 9.658742248266787,
+      "machine_factor": 3.5254001652180356,
+      "unscaled": [
+        0.038627700007054955,
+        0.033585700002731755,
+        0.0018614999717101455,
+        0.516494400013471,
+        2.223263299994869
+      ]
+    },
+    "10": {
+      "physical": 3.0039717574939564,
+      "FP": 2.537375531226667,
+      "common": 39.43620962859853,
+      "machine_factor": 3.572991354013446,
+      "unscaled": [
+        0.8273520999937318,
+        0.6967623000091407,
+        0.01339209999423474,
+        8.902045700000599,
+        2.135263300006045
+      ]
+    }
+  },
+  "all_species_blind_geometries": {
+    "2": [
+      2,
+      3,
+      2
+    ],
+    "3": [
+      4,
+      10,
+      15,
+      7
+    ],
+    "4": [
+      8,
+      33,
+      86,
+      94,
+      36
+    ],
+    "5": [
+      16,
+      106,
+      435,
+      825,
+      720,
+      240
+    ],
+    "6": [
+      32,
+      333,
+      2042,
+      5960,
+      8820,
+      6480,
+      1860
+    ],
+    "7": [
+      64,
+      1030,
+      9135,
+      38507,
+      85680,
+      104160,
+      65100,
+      16380
+    ],
+    "8": [
+      128,
+      3153,
+      39566,
+      231714,
+      726516,
+      1300320,
+      1328040,
+      720720,
+      161280
+    ],
+    "9": [
+      256,
+      9586,
+      167595,
+      1328845,
+      5639760,
+      13945680,
+      20701800,
+      18181800,
+      8709120,
+      1753920
+    ],
+    "10": [
+      512,
+      29013,
+      698882,
+      7367020,
+      41189940,
+      135218160,
+      273693420,
+      345945600,
+      266112000,
+      114004800,
+      20865600
+    ]
+  },
+  "units": {
+    "0,0,2": {
+      "seconds": 2.9421232226061678,
+      "orbits": [
+        46,
+        65,
+        1
+      ],
+      "word_only": 40.45645730092656,
+      "numerator": 0.6134731061855325,
+      "combined_bubble": 0.23056699999142438,
+      "geometry_packets": 7,
+      "period": 2.098083116429211,
+      "shared_products": 1
+    },
+    "0,2,0": {
+      "seconds": 2.989253286846794,
+      "orbits": [
+        35,
+        31,
+        2
+      ],
+      "word_only": 22.25118490040768,
+      "numerator": 0.4300361704347339,
+      "combined_bubble": 0.46113399998284876,
+      "geometry_packets": 7,
+      "period": 2.098083116429211,
+      "shared_products": 1
+    },
+    "1,1,0": {
+      "seconds": 2.7384861743647093,
+      "orbits": [
+        31,
+        42,
+        1
+      ],
+      "word_only": 26.477389600593597,
+      "numerator": 0.40983605794407413,
+      "combined_bubble": 0.23056699999142438,
+      "geometry_packets": 7,
+      "period": 2.098083116429211,
+      "shared_products": 1
+    },
+    "2,0,0": {
+      "seconds": 3.14509980492206,
+      "orbits": [
+        43,
+        67,
+        2
+      ],
+      "word_only": 41.04400370095391,
+      "numerator": 0.5858826885100002,
+      "combined_bubble": 0.46113399998284876,
+      "geometry_packets": 7,
+      "period": 2.098083116429211,
+      "shared_products": 1
+    },
+    "0,1,2": {
+      "seconds": 15.775375054191892,
+      "orbits": [
+        291,
+        271,
+        6
+      ],
+      "word_only": 188.88499370368663,
+      "numerator": 3.601831312607404,
+      "combined_bubble": 1.3834019999485463,
+      "geometry_packets": 36,
+      "period": 10.790141741635942,
+      "shared_products": 1
+    },
+    "0,3,0": {
+      "seconds": 14.097805334118622,
+      "orbits": [
+        197,
+        180,
+        9
+      ],
+      "word_only": 127.35611260239966,
+      "numerator": 2.4314652305194095,
+      "combined_bubble": 2.0751029999228194,
+      "geometry_packets": 32,
+      "period": 9.591237103676393,
+      "shared_products": 1
+    },
+    "1,0,2": {
+      "seconds": 16.318897071389237,
+      "orbits": [
+        322,
+        496,
+        5
+      ],
+      "word_only": 302.3195990071399,
+      "numerator": 4.375920329796172,
+      "combined_bubble": 1.152834999957122,
+      "geometry_packets": 36,
+      "period": 10.790141741635942,
+      "shared_products": 1
+    },
+    "1,2,0": {
+      "seconds": 15.644911284345227,
+      "orbits": [
+        238,
+        254,
+        8
+      ],
+      "word_only": 170.65334500349127,
+      "numerator": 3.010233542777889,
+      "combined_bubble": 1.844535999931395,
+      "geometry_packets": 36,
+      "period": 10.790141741635942,
+      "shared_products": 1
+    },
+    "2,1,0": {
+      "seconds": 14.477995202494302,
+      "orbits": [
+        200,
+        332,
+        4
+      ],
+      "word_only": 199.4114668047987,
+      "numerator": 2.7655854608926624,
+      "combined_bubble": 0.9222679999656975,
+      "geometry_packets": 36,
+      "period": 10.790141741635942,
+      "shared_products": 1
+    },
+    "3,0,0": {
+      "seconds": 16.123300199545476,
+      "orbits": [
+        263,
+        478,
+        7
+      ],
+      "word_only": 282.41342960693873,
+      "numerator": 3.719189457969563,
+      "combined_bubble": 1.6139689999399707,
+      "geometry_packets": 36,
+      "period": 10.790141741635942,
+      "shared_products": 1
+    },
+    "0,0,4": {
+      "seconds": 136.91503110694717,
+      "orbits": [
+        3924,
+        4127,
+        45
+      ],
+      "word_only": 2764.5499135573627,
+      "numerator": 49.50989311843204,
+      "combined_bubble": 10.375514999614097,
+      "geometry_packets": 257,
+      "period": 77.02962298890104,
+      "shared_products": 1
+    },
+    "0,2,2": {
+      "seconds": 112.6500241787279,
+      "orbits": [
+        2368,
+        1611,
+        39
+      ],
+      "word_only": 1250.9070623208536,
+      "numerator": 28.126918987610757,
+      "combined_bubble": 8.99211299966555,
+      "geometry_packets": 252,
+      "period": 75.5309921914516,
+      "shared_products": 1
+    },
+    "0,4,0": {
+      "seconds": 114.18639994389852,
+      "orbits": [
+        1965,
+        1386,
+        66
+      ],
+      "word_only": 1069.2640614177799,
+      "numerator": 23.43798575301291,
+      "combined_bubble": 15.21742199943401,
+      "geometry_packets": 252,
+      "period": 75.5309921914516,
+      "shared_products": 1
+    },
+    "1,1,2": {
+      "seconds": 118.66634180535499,
+      "orbits": [
+        2631,
+        2606,
+        38
+      ],
+      "word_only": 1778.4447362358915,
+      "numerator": 32.875172816779816,
+      "combined_bubble": 8.761545999674127,
+      "geometry_packets": 257,
+      "period": 77.02962298890104,
+      "shared_products": 1
+    },
+    "1,3,0": {
+      "seconds": 108.02439300552732,
+      "orbits": [
+        1777,
+        1821,
+        48
+      ],
+      "word_only": 1235.4110615249956,
+      "numerator": 22.32536329295701,
+      "combined_bubble": 11.06721599958837,
+      "geometry_packets": 249,
+      "period": 74.63181371298194,
+      "shared_products": 1
+    },
+    "2,0,2": {
+      "seconds": 122.31670672993499,
+      "orbits": [
+        2787,
+        4426,
+        31
+      ],
+      "word_only": 2677.354750063969,
+      "numerator": 38.13950674129979,
+      "combined_bubble": 7.147576999734156,
+      "geometry_packets": 257,
+      "period": 77.02962298890104,
+      "shared_products": 1
+    },
+    "2,2,0": {
+      "seconds": 113.92366455372822,
+      "orbits": [
+        2041,
+        2416,
+        46
+      ],
+      "word_only": 1571.8392792338273,
+      "numerator": 26.287959565221655,
+      "combined_bubble": 10.606081999605522,
+      "geometry_packets": 257,
+      "period": 77.02962298890104,
+      "shared_products": 1
+    },
+    "3,1,0": {
+      "seconds": 105.40922785499352,
+      "orbits": [
+        1642,
+        3028,
+        22
+      ],
+      "word_only": 1779.0667128441855,
+      "numerator": 23.307130866281142,
+      "combined_bubble": 5.072473999811336,
+      "geometry_packets": 257,
+      "period": 77.02962298890104,
+      "shared_products": 1
+    },
+    "4,0,0": {
+      "seconds": 115.73710851607171,
+      "orbits": [
+        2075,
+        4074,
+        38
+      ],
+      "word_only": 2368.7965526595945,
+      "numerator": 29.94593952749654,
+      "combined_bubble": 8.761545999674127,
+      "geometry_packets": 257,
+      "period": 77.02962298890104,
+      "shared_products": 1
+    },
+    "0,1,4": {
+      "seconds": 3769.246673169466,
+      "orbits": [
+        37560,
+        25376,
+        352
+      ],
+      "word_only": 267759.11234055343,
+      "numerator": 629.658825308499,
+      "combined_bubble": 553.5390079943463,
+      "geometry_packets": 2336,
+      "period": 2586.0488398666203,
+      "shared_products": 1
+    },
+    "0,3,2": {
+      "seconds": 3401.4306033107596,
+      "orbits": [
+        23495,
+        12039,
+        318
+      ],
+      "word_only": 149918.0361127533,
+      "numerator": 360.6982911215632,
+      "combined_bubble": 500.0721719948924,
+      "geometry_packets": 2295,
+      "period": 2540.660140194304,
+      "shared_products": 1
+    },
+    "0,5,0": {
+      "seconds": 3419.9242246933995,
+      "orbits": [
+        20170,
+        12570,
+        540
+      ],
+      "word_only": 139453.35059526638,
+      "numerator": 328.98611747180445,
+      "combined_bubble": 849.1791599913267,
+      "geometry_packets": 2025,
+      "period": 2241.7589472302684,
+      "shared_products": 1
+    },
+    "1,0,4": {
+      "seconds": 4004.350651415399,
+      "orbits": [
+        42034,
+        45228,
+        357
+      ],
+      "word_only": 377401.0935740208,
+      "numerator": 850.2577848219785,
+      "combined_bubble": 561.401777994266,
+      "geometry_packets": 2342,
+      "period": 2592.6910885991547,
+      "shared_products": 1
+    },
+    "1,2,2": {
+      "seconds": 3501.721880606603,
+      "orbits": [
+        25719,
+        18453,
+        305
+      ],
+      "word_only": 188426.01876290358,
+      "numerator": 440.47223656657053,
+      "combined_bubble": 479.6289699951012,
+      "geometry_packets": 2332,
+      "period": 2581.620674044931,
+      "shared_products": 1
+    },
+    "1,4,0": {
+      "seconds": 3676.2731756984304,
+      "orbits": [
+        20841,
+        16248,
+        462
+      ],
+      "word_only": 159012.59013785442,
+      "numerator": 368.1325536609196,
+      "combined_bubble": 726.5199479925795,
+      "geometry_packets": 2332,
+      "period": 2581.620674044931,
+      "shared_products": 1
+    },
+    "2,1,2": {
+      "seconds": 3594.8086577896497,
+      "orbits": [
+        27633,
+        28244,
+        290
+      ],
+      "word_only": 241306.3930141347,
+      "numerator": 546.0769091951529,
+      "combined_bubble": 456.04065999534214,
+      "geometry_packets": 2342,
+      "period": 2592.6910885991547,
+      "shared_products": 1
+    },
+    "2,3,0": {
+      "seconds": 3483.569891589328,
+      "orbits": [
+        18565,
+        20517,
+        336
+      ],
+      "word_only": 169468.39224596086,
+      "numerator": 380.2133222823274,
+      "combined_bubble": 528.3781439946033,
+      "geometry_packets": 2326,
+      "period": 2574.978425312397,
+      "shared_products": 1
+    },
+    "3,0,2": {
+      "seconds": 3659.4184958258516,
+      "orbits": [
+        28419,
+        45081,
+        233
+      ],
+      "word_only": 322194.55274153565,
+      "numerator": 700.3223252304392,
+      "combined_bubble": 366.40508199625765,
+      "geometry_packets": 2342,
+      "period": 2592.6910885991547,
+      "shared_products": 1
+    },
+    "3,2,0": {
+      "seconds": 3567.0659018140213,
+      "orbits": [
+        20762,
+        26075,
+        332
+      ],
+      "word_only": 203925.30382559064,
+      "numerator": 452.2868852201992,
+      "combined_bubble": 522.0879279946676,
+      "geometry_packets": 2342,
+      "period": 2592.6910885991547,
+      "shared_products": 1
+    },
+    "4,1,0": {
+      "seconds": 3285.1256522327853,
+      "orbits": [
+        16256,
+        31528,
+        154
+      ],
+      "word_only": 210874.2044687288,
+      "numerator": 450.2612476361042,
+      "combined_bubble": 242.17331599752652,
+      "geometry_packets": 2342,
+      "period": 2592.6910885991547,
+      "shared_products": 1
+    },
+    "5,0,0": {
+      "seconds": 3587.3145238942952,
+      "orbits": [
+        20119,
+        40315,
+        271
+      ],
+      "word_only": 267098.10769143153,
+      "numerator": 568.4613012994932,
+      "combined_bubble": 426.1621339956473,
+      "geometry_packets": 2342,
+      "period": 2592.6910885991547,
+      "shared_products": 1
+    },
+    "0,0,6": {
+      "seconds": 47222.78142800975,
+      "orbits": [
+        703800,
+        511135,
+        4365
+      ],
+      "word_only": 5178534.480491255,
+      "numerator": 12106.885275701366,
+      "combined_bubble": 6864.198209929891,
+      "geometry_packets": 25520,
+      "period": 28251.69794237849,
+      "shared_products": 1
+    },
+    "0,2,4": {
+      "seconds": 39611.37761434337,
+      "orbits": [
+        416277,
+        198700,
+        3288
+      ],
+      "word_only": 2584997.059355678,
+      "numerator": 6264.400938986411,
+      "combined_bubble": 5170.5575519471895,
+      "geometry_packets": 25452,
+      "period": 28176.41912340977,
+      "shared_products": 1
+    },
+    "0,4,2": {
+      "seconds": 35763.58252027436,
+      "orbits": [
+        269728,
+        109092,
+        3024
+      ],
+      "word_only": 1585486.7412902245,
+      "numerator": 3888.9846908415066,
+      "combined_bubble": 4755.40329595143,
+      "geometry_packets": 24497,
+      "period": 27119.194533481423,
+      "shared_products": 1
+    },
+    "0,6,0": {
+      "seconds": 39653.894529907724,
+      "orbits": [
+        268425,
+        134730,
+        5670
+      ],
+      "word_only": 1702978.141480294,
+      "numerator": 4096.560725259826,
+      "combined_bubble": 8916.38117990893,
+      "geometry_packets": 24065,
+      "period": 26640.952624738966,
+      "shared_products": 1
+    },
+    "1,1,4": {
+      "seconds": 41461.62150220642,
+      "orbits": [
+        467522,
+        324923,
+        3370
+      ],
+      "word_only": 3373180.9232001207,
+      "numerator": 7915.951787159169,
+      "combined_bubble": 5299.506979945872,
+      "geometry_packets": 25515,
+      "period": 28246.162735101378,
+      "shared_products": 1
+    },
+    "1,3,2": {
+      "seconds": 37358.35200474902,
+      "orbits": [
+        294513,
+        159168,
+        2964
+      ],
+      "word_only": 1915811.712820888,
+      "numerator": 4592.840519989304,
+      "combined_bubble": 4661.050055952393,
+      "geometry_packets": 25387,
+      "period": 28104.461428807317,
+      "shared_products": 1
+    },
+    "1,5,0": {
+      "seconds": 37858.62353382139,
+      "orbits": [
+        245185,
+        167910,
+        4560
+      ],
+      "word_only": 1761889.7195611303,
+      "numerator": 4129.852778312338,
+      "combined_bubble": 7170.846239926759,
+      "geometry_packets": 23990,
+      "period": 26557.92451558229,
+      "shared_products": 1
+    },
+    "2,0,4": {
+      "seconds": 43773.45615663666,
+      "orbits": [
+        509212,
+        550170,
+        3303
+      ],
+      "word_only": 4580810.290936436,
+      "numerator": 10319.863062123266,
+      "combined_bubble": 5194.145861946949,
+      "geometry_packets": 25527,
+      "period": 28259.447232566446,
+      "shared_products": 1
+    },
+    "2,2,2": {
+      "seconds": 38085.931223874395,
+      "orbits": [
+        314521,
+        233379,
+        2795
+      ],
+      "word_only": 2338483.673786634,
+      "numerator": 5453.336390461287,
+      "combined_bubble": 4395.288429955108,
+      "geometry_packets": 25507,
+      "period": 28237.306403458002,
+      "shared_products": 1
+    },
+    "2,4,0": {
+      "seconds": 39042.5959291329,
+      "orbits": [
+        250389,
+        209868,
+        3978
+      ],
+      "word_only": 1975722.6903841326,
+      "numerator": 4549.669713738787,
+      "combined_bubble": 6255.619811936107,
+      "geometry_packets": 25507,
+      "period": 28237.306403458002,
+      "shared_products": 1
+    },
+    "3,1,2": {
+      "seconds": 38907.40017041021,
+      "orbits": [
+        329551,
+        341157,
+        2606
+      ],
+      "word_only": 2896446.7021041857,
+      "numerator": 6549.8772138856175,
+      "combined_bubble": 4098.0757239581435,
+      "geometry_packets": 25527,
+      "period": 28259.447232566446,
+      "shared_products": 1
+    },
+    "3,3,0": {
+      "seconds": 37342.81959636556,
+      "orbits": [
+        220285,
+        256869,
+        2856
+      ],
+      "word_only": 2071121.5152953062,
+      "numerator": 4627.583466418495,
+      "combined_bubble": 4491.214223954128,
+      "geometry_packets": 25495,
+      "period": 28224.021905992933,
+      "shared_products": 1
+    },
+    "4,0,2": {
+      "seconds": 39613.36720611376,
+      "orbits": [
+        331903,
+        517037,
+        2071
+      ],
+      "word_only": 3718123.5469903806,
+      "numerator": 8097.16063958058,
+      "combined_bubble": 3256.7593339667364,
+      "geometry_packets": 25527,
+      "period": 28259.447232566446,
+      "shared_products": 1
+    },
+    "4,2,0": {
+      "seconds": 38159.764834891044,
+      "orbits": [
+        242259,
+        315471,
+        2878
+      ],
+      "word_only": 2429775.468697675,
+      "numerator": 5374.507190370825,
+      "combined_bubble": 4525.810411953775,
+      "geometry_packets": 25527,
+      "period": 28259.447232566446,
+      "shared_products": 1
+    },
+    "5,1,0": {
+      "seconds": 35553.36458167315,
+      "orbits": [
+        186466,
+        370360,
+        1306
+      ],
+      "word_only": 2458420.263023575,
+      "numerator": 5240.161825127684,
+      "combined_bubble": 2053.7555239790236,
+      "geometry_packets": 25527,
+      "period": 28259.447232566446,
+      "shared_products": 1
+    },
+    "6,0,0": {
+      "seconds": 38373.85333103323,
+      "orbits": [
+        228543,
+        454957,
+        2342
+      ],
+      "word_only": 3019072.343203022,
+      "numerator": 6431.484630504396,
+      "combined_bubble": 3682.9214679623838,
+      "geometry_packets": 25527,
+      "period": 28259.447232566446,
+      "shared_products": 1
+    },
+    "0,1,6": {
+      "seconds": 5120301.814199559,
+      "orbits": [
+        8712905,
+        4214795,
+        46350
+      ],
+      "word_only": 169887141.2219976,
+      "numerator": 1770389.805867402,
+      "combined_bubble": 259046.87769104785,
+      "geometry_packets": 320007,
+      "period": 3090865.13064111,
+      "shared_products": 1
+    },
+    "0,3,4": {
+      "seconds": 4246364.705684185,
+      "orbits": [
+        5238361,
+        1876380,
+        35316
+      ],
+      "word_only": 93068394.27898642,
+      "numerator": 982209.8475190549,
+      "combined_bubble": 197378.6306911984,
+      "geometry_packets": 317513,
+      "period": 3066776.2274739323,
+      "shared_products": 1
+    },
+    "0,5,2": {
+      "seconds": 3741772.4230870586,
+      "orbits": [
+        3547320,
+        1160850,
+        33630
+      ],
+      "word_only": 61557023.00881504,
+      "numerator": 651412.9754713704,
+      "combined_bubble": 187955.69572276028,
+      "geometry_packets": 300495,
+      "period": 2902403.751892928,
+      "shared_products": 1
+    },
+    "0,7,0": {
+      "seconds": 3815860.1243796945,
+      "orbits": [
+        3824100,
+        1649970,
+        66780
+      ],
+      "word_only": 72053093.85713843,
+      "numerator": 752043.8846577473,
+      "combined_bubble": 373228.7053335097,
+      "geometry_packets": 278565,
+      "period": 2690587.5343884374,
+      "shared_products": 1
+    },
+    "1,0,6": {
+      "seconds": 5677440.555306312,
+      "orbits": [
+        9855120,
+        7256395,
+        48795
+      ],
+      "word_only": 226628073.2452422,
+      "numerator": 2313525.558612409,
+      "combined_bubble": 272711.8100741031,
+      "geometry_packets": 320042,
+      "period": 3091203.186619799,
+      "shared_products": 1
+    },
+    "1,2,4": {
+      "seconds": 4497249.443970347,
+      "orbits": [
+        5887799,
+        2902850,
+        36660
+      ],
+      "word_only": 115589744.44550939,
+      "numerator": 1203184.441417855,
+      "combined_bubble": 204890.15180482878,
+      "geometry_packets": 319832,
+      "period": 3089174.850747663,
+      "shared_products": 1
+    },
+    "1,4,2": {
+      "seconds": 3978552.5694599096,
+      "orbits": [
+        3822214,
+        1630134,
+        32784
+      ],
+      "word_only": 71564157.30797099,
+      "numerator": 749295.8588849134,
+      "combined_bubble": 183227.46145034116,
+      "geometry_packets": 315365,
+      "period": 3046029.249124655,
+      "shared_products": 1
+    },
+    "1,6,0": {
+      "seconds": 4121294.903905613,
+      "orbits": [
+        3658755,
+        2014380,
+        56790
+      ],
+      "word_only": 74936015.04618947,
+      "numerator": 773981.1362237826,
+      "combined_bubble": 317395.30062728387,
+      "geometry_packets": 313697,
+      "period": 3029918.4670545463,
+      "shared_products": 1
+    },
+    "2,1,4": {
+      "seconds": 4786610.981840476,
+      "orbits": [
+        6455919,
+        4552651,
+        36690
+      ],
+      "word_only": 145702922.9350151,
+      "numerator": 1490446.56295633,
+      "combined_bubble": 205057.81968682946,
+      "geometry_packets": 320032,
+      "period": 3091106.5991973164,
+      "shared_products": 1
+    },
+    "2,3,2": {
+      "seconds": 4134738.4784471146,
+      "orbits": [
+        4088465,
+        2295030,
+        31680
+      ],
+      "word_only": 84170032.71634592,
+      "numerator": 870389.7990451475,
+      "combined_bubble": 177057.2833927162,
+      "geometry_packets": 319637,
+      "period": 3087291.396009251,
+      "shared_products": 1
+    },
+    "2,5,0": {
+      "seconds": 4059268.599655834,
+      "orbits": [
+        3323455,
+        2447130,
+        45720
+      ],
+      "word_only": 76590283.62008984,
+      "numerator": 780199.0503161105,
+      "combined_bubble": 255525.8521690336,
+      "geometry_packets": 313037,
+      "period": 3023543.69717069,
+      "shared_products": 1
+    },
+    "3,0,4": {
+      "seconds": 5190286.411054084,
+      "orbits": [
+        6880796,
+        7370243,
+        35025
+      ],
+      "word_only": 190159652.24383956,
+      "numerator": 1903195.7498070183,
+      "combined_bubble": 195752.25223579182,
+      "geometry_packets": 320056,
+      "period": 3091338.4090112746,
+      "shared_products": 1
+    },
+    "3,2,2": {
+      "seconds": 4271183.323637378,
+      "orbits": [
+        4279204,
+        3239863,
+        29441
+      ],
+      "word_only": 99684582.65376888,
+      "numerator": 1015687.5938499689,
+      "combined_bubble": 164543.67046606558,
+      "geometry_packets": 320016,
+      "period": 3090952.059321344,
+      "shared_products": 1
+    },
+    "3,4,0": {
+      "seconds": 4167482.3169512395,
+      "orbits": [
+        3361833,
+        2976510,
+        40206
+      ],
+      "word_only": 84384787.88870314,
+      "numerator": 851831.4209148347,
+      "combined_bubble": 224708.49545730895,
+      "geometry_packets": 320015,
+      "period": 3090942.400579096,
+      "shared_products": 1
+    },
+    "4,1,2": {
+      "seconds": 4439130.349684385,
+      "orbits": [
+        4396595,
+        4554637,
+        27026
+      ],
+      "word_only": 119387940.53121336,
+      "numerator": 1196745.534708099,
+      "combined_bubble": 151046.40596501098,
+      "geometry_packets": 320056,
+      "period": 3091338.4090112746,
+      "shared_products": 1
+    },
+    "4,3,0": {
+      "seconds": 4111201.6681937743,
+      "orbits": [
+        2926177,
+        3549615,
+        28488
+      ],
+      "word_only": 86699173.32643111,
+      "numerator": 861263.9979385447,
+      "combined_bubble": 159217.42074784404,
+      "geometry_packets": 319992,
+      "period": 3090720.249507386,
+      "shared_products": 1
+    },
+    "5,0,2": {
+      "seconds": 4658238.9527539555,
+      "orbits": [
+        4359077,
+        6606708,
+        21305
+      ],
+      "word_only": 147311741.48784584,
+      "numerator": 1447828.4028751987,
+      "combined_bubble": 119072.14086748165,
+      "geometry_packets": 320056,
+      "period": 3091338.4090112746,
+      "shared_products": 1
+    },
+    "5,2,0": {
+      "seconds": 4237510.150991452,
+      "orbits": [
+        3179868,
+        4237910,
+        29108
+      ],
+      "word_only": 99478578.65532114,
+      "numerator": 983489.1850043193,
+      "combined_bubble": 162682.55697585805,
+      "geometry_packets": 320056,
+      "period": 3091338.4090112746,
+      "shared_products": 1
+    },
+    "6,1,0": {
+      "seconds": 4115903.288314112,
+      "orbits": [
+        2418320,
+        4855336,
+        12994
+      ],
+      "word_only": 98222328.92142293,
+      "numerator": 951942.3306789438,
+      "combined_bubble": 72622.54862389376,
+      "geometry_packets": 320056,
+      "period": 3091338.4090112746,
+      "shared_products": 1
+    },
+    "7,0,0": {
+      "seconds": 4366056.879390255,
+      "orbits": [
+        2949543,
+        5773890,
+        23647
+      ],
+      "word_only": 117791273.76352572,
+      "numerator": 1142557.0568566453,
+      "combined_bubble": 132161.4135223346,
+      "geometry_packets": 320056,
+      "period": 3091338.4090112746,
+      "shared_products": 1
+    },
+    "0,0,8": {
+      "seconds": 90640142.91228497,
+      "orbits": [
+        206220595,
+        105318710,
+        799610
+      ],
+      "word_only": 4096355567.301111,
+      "numerator": 42597270.18546802,
+      "combined_bubble": 4468963.837552077,
+      "geometry_packets": 4511344,
+      "period": 43573908.88926488,
+      "shared_products": 1
+    },
+    "0,2,6": {
+      "seconds": 69082840.00025938,
+      "orbits": [
+        120329130,
+        41975580,
+        556580
+      ],
+      "word_only": 2120821847.6285,
+      "numerator": 22421358.155730028,
+      "combined_bubble": 3110686.325464583,
+      "geometry_packets": 4508951,
+      "period": 43550795.51906478,
+      "shared_products": 1
+    },
+    "0,4,4": {
+      "seconds": 58349913.138740145,
+      "orbits": [
+        73945908,
+        20760474,
+        431658
+      ],
+      "word_only": 1234045264.5451205,
+      "numerator": 13149430.019261776,
+      "combined_bubble": 2412506.0869549587,
+      "geometry_packets": 4429974,
+      "period": 42787977.03252341,
+      "shared_products": 1
+    },
+    "0,6,2": {
+      "seconds": 51163934.3877733,
+      "orbits": [
+        52381185,
+        14229630,
+        425610
+      ],
+      "word_only": 868229751.3471524,
+      "numerator": 9255137.214904401,
+      "combined_bubble": 2378704.241943622,
+      "geometry_packets": 4092675,
+      "period": 39530092.93092527,
+      "shared_products": 1
+    },
+    "0,8,0": {
+      "seconds": 55003652.86176233,
+      "orbits": [
+        63673050,
+        22939560,
+        919800
+      ],
+      "word_only": 1135829050.7840133,
+      "numerator": 11955386.485271363,
+      "combined_bubble": 5140697.262140794,
+      "geometry_packets": 3924690,
+      "period": 37907569.11435018,
+      "shared_products": 1
+    },
+    "1,1,6": {
+      "seconds": 74840994.52120318,
+      "orbits": [
+        136750090,
+        67460170,
+        593520
+      ],
+      "word_only": 2683781196.817157,
+      "numerator": 27949992.548148118,
+      "combined_bubble": 3317141.377501418,
+      "geometry_packets": 4511339,
+      "period": 43573860.59555364,
+      "shared_products": 1
+    },
+    "1,3,4": {
+      "seconds": 61641260.24604312,
+      "orbits": [
+        82864756,
+        30731838,
+        449436
+      ],
+      "word_only": 1486168142.676039,
+      "numerator": 15668589.154676886,
+      "combined_bubble": 2511866.0738285603,
+      "geometry_packets": 4499634,
+      "period": 43460805.017537676,
+      "shared_products": 1
+    },
+    "1,5,2": {
+      "seconds": 55086961.76998036,
+      "orbits": [
+        55937175,
+        19305750,
+        415950
+      ],
+      "word_only": 983907814.0760592,
+      "numerator": 10397061.677950934,
+      "combined_bubble": 2324715.1839394034,
+      "geometry_packets": 4386201,
+      "period": 42365184.908090025,
+      "shared_products": 1
+    },
+    "1,7,0": {
+      "seconds": 55600522.74133478,
+      "orbits": [
+        57780135,
+        27290970,
+        768600
+      ],
+      "word_only": 1120053177.186155,
+      "numerator": 11658004.479770584,
+      "combined_bubble": 4295651.1368573755,
+      "geometry_packets": 4104765,
+      "period": 39646867.12470682,
+      "shared_products": 1
+    },
+    "2,0,6": {
+      "seconds": 82562923.67965996,
+      "orbits": [
+        151409220,
+        111797905,
+        609285
+      ],
+      "word_only": 3485371773.1840057,
+      "numerator": 35583136.122656174,
+      "combined_bubble": 3405250.8494927743,
+      "geometry_packets": 4511409,
+      "period": 43574536.707511015,
+      "shared_products": 1
+    },
+    "2,2,4": {
+      "seconds": 64877307.30396518,
+      "orbits": [
+        91184415,
+        45916662,
+        457200
+      ],
+      "word_only": 1802826849.458281,
+      "numerator": 18753722.646029472,
+      "combined_bubble": 2555258.521690336,
+      "geometry_packets": 4510766,
+      "period": 43568326.13624538,
+      "shared_products": 1
+    },
+    "2,4,2": {
+      "seconds": 57370049.94554568,
+      "orbits": [
+        59297152,
+        26327022,
+        400824
+      ],
+      "word_only": 1124006287.24482,
+      "numerator": 11754084.13944259,
+      "combined_bubble": 2240177.0378346615,
+      "geometry_packets": 4490832,
+      "period": 43375788.76826843,
+      "shared_products": 1
+    },
+    "2,6,0": {
+      "seconds": 58739250.513924286,
+      "orbits": [
+        55078725,
+        32617080,
+        657450
+      ],
+      "word_only": 1158748613.397698,
+      "numerator": 11937983.851802316,
+      "combined_bubble": 3674441.6340448633,
+      "geometry_packets": 4465056,
+      "period": 43126825.0280771,
+      "shared_products": 1
+    },
+    "3,1,4": {
+      "seconds": 68745505.92750508,
+      "orbits": [
+        98007521,
+        69410139,
+        448678
+      ],
+      "word_only": 2215419781.090003,
+      "numerator": 22663532.729495674,
+      "combined_bubble": 2507629.6653433433,
+      "geometry_packets": 4511389,
+      "period": 43574343.53266605,
+      "shared_products": 1
+    },
+    "3,3,2": {
+      "seconds": 59085991.4626804,
+      "orbits": [
+        62327688,
+        35929872,
+        382296
+      ],
+      "word_only": 1295652115.6740296,
+      "numerator": 13386690.336739212,
+      "combined_bubble": 2136625.3539110427,
+      "geometry_packets": 4510181,
+      "period": 43562675.772030145,
+      "shared_products": 1
+    },
+    "3,5,0": {
+      "seconds": 58167515.337434016,
+      "orbits": [
+        49734925,
+        38780670,
+        526920
+      ],
+      "word_only": 1175208683.5914247,
+      "numerator": 11945442.965544973,
+      "combined_bubble": 2944918.6794599122,
+      "geometry_packets": 4480620,
+      "period": 43277153.69242913,
+      "shared_products": 1
+    },
+    "4,0,4": {
+      "seconds": 74063583.99836656,
+      "orbits": [
+        102621714,
+        107995647,
+        419535
+      ],
+      "word_only": 2808823527.2683063,
+      "numerator": 28144025.350234114,
+      "combined_bubble": 2344751.4958384847,
+      "geometry_packets": 4511437,
+      "period": 43574807.152293965,
+      "shared_products": 1
+    },
+    "4,2,2": {
+      "seconds": 60826730.938902244,
+      "orbits": [
+        64155627,
+        49083189,
+        350939
+      ],
+      "word_only": 1501071760.6946046,
+      "numerator": 15291323.191273605,
+      "combined_bubble": 1961373.2947145337,
+      "geometry_packets": 4511357,
+      "period": 43574034.452914104,
+      "shared_products": 1
+    },
+    "4,4,0": {
+      "seconds": 59057006.63186245,
+      "orbits": [
+        49896537,
+        46094970,
+        465354
+      ],
+      "word_only": 1278278953.9285226,
+      "numerator": 12882547.194104647,
+      "combined_bubble": 2600830.6520181205,
+      "geometry_packets": 4511315,
+      "period": 43573628.78573968,
+      "shared_products": 1
+    },
+    "5,1,2": {
+      "seconds": 62951919.93586749,
+      "orbits": [
+        64881641,
+        66720010,
+        318158
+      ],
+      "word_only": 1754542816.630207,
+      "numerator": 17598950.183521133,
+      "combined_bubble": 1778162.6000523926,
+      "geometry_packets": 4511437,
+      "period": 43574807.152293965,
+      "shared_products": 1
+    },
+    "5,3,0": {
+      "seconds": 58255623.617272034,
+      "orbits": [
+        43029217,
+        53765961,
+        325848
+      ],
+      "word_only": 1296127666.667913,
+      "numerator": 12860911.316847276,
+      "combined_bubble": 1821141.4671385665,
+      "geometry_packets": 4511309,
+      "period": 43573570.83328619,
+      "shared_products": 1
+    },
+    "6,0,2": {
+      "seconds": 65686680.63964732,
+      "orbits": [
+        63543377,
+        93213628,
+        249271
+      ],
+      "word_only": 2104185387.9211285,
+      "numerator": 20718715.46688032,
+      "combined_bubble": 1393158.0204730353,
+      "geometry_packets": 4511437,
+      "period": 43574807.152293965,
+      "shared_products": 1
+    },
+    "6,2,0": {
+      "seconds": 59901438.68793921,
+      "orbits": [
+        46330721,
+        62682914,
+        336406
+      ],
+      "word_only": 1461890925.403001,
+      "numerator": 14446482.151901243,
+      "combined_bubble": 1880149.383744005,
+      "geometry_packets": 4511437,
+      "period": 43574807.152293965,
+      "shared_products": 1
+    },
+    "7,1,0": {
+      "seconds": 58179759.65167347,
+      "orbits": [
+        34911922,
+        70362304,
+        148282
+      ],
+      "word_only": 1421481972.7400591,
+      "numerator": 13776214.870085359,
+      "combined_bubble": 828737.6292941523,
+      "geometry_packets": 4511437,
+      "period": 43574807.152293965,
+      "shared_products": 1
+    },
+    "8,0,0": {
+      "seconds": 61340647.94436747,
+      "orbits": [
+        42455155,
+        81466008,
+        272918
+      ],
+      "word_only": 1672331908.3620884,
+      "numerator": 16240521.358078137,
+      "combined_bubble": 1525319.4339953698,
+      "geometry_packets": 4511437,
+      "period": 43574807.152293965,
+      "shared_products": 1
+    },
+    "0,1,8": {
+      "seconds": 15075415261.581532,
+      "orbits": [
+        3115327740,
+        1105758710,
+        10637480
+      ],
+      "word_only": 121316198816.91058,
+      "numerator": 12164081640.49224,
+      "combined_bubble": 133783800.08103801,
+      "geometry_packets": 70431460,
+      "period": 2777549821.0082526,
+      "shared_products": 1
+    },
+    "0,3,6": {
+      "seconds": 9625985799.786375,
+      "orbits": [
+        1837835715,
+        488139450,
+        7479090
+      ],
+      "word_only": 66516260364.31983,
+      "numerator": 6759399679.030155,
+      "combined_bubble": 94061853.12198853,
+      "geometry_packets": 70304025,
+      "period": 2772524267.634232,
+      "shared_products": 1
+    },
+    "0,5,4": {
+      "seconds": 6902343584.927477,
+      "orbits": [
+        1158543990,
+        263476650,
+        5921880
+      ],
+      "word_only": 40580647140.274864,
+      "numerator": 4148772630.533933,
+      "combined_bubble": 74477377.16300265,
+      "geometry_packets": 67934865,
+      "period": 2679093577.2305417,
+      "shared_products": 1
+    },
+    "0,7,2": {
+      "seconds": 5618909607.481419,
+      "orbits": [
+        861718935,
+        197632890,
+        6080760
+      ],
+      "word_only": 30255996249.214413,
+      "numerator": 3090048202.8893814,
+      "combined_bubble": 76475554.37761319,
+      "geometry_packets": 62186145,
+      "period": 2452385850.2144246,
+      "shared_products": 1
+    },
+    "0,9,0": {
+      "seconds": 6738827033.817543,
+      "orbits": [
+        1148401800,
+        355962600,
+        14061600
+      ],
+      "word_only": 43254067955.2283,
+      "numerator": 4352977364.727049,
+      "combined_bubble": 176847738.67678475,
+      "geometry_packets": 56014560,
+      "period": 2209001930.41371,
+      "shared_products": 1
+    },
+    "1,0,8": {
+      "seconds": 18256905519.694572,
+      "orbits": [
+        3554070415,
+        1835797740,
+        11501910
+      ],
+      "word_only": 156119015038.00137,
+      "numerator": 15334435416.562038,
+      "combined_bubble": 144655428.54041484,
+      "geometry_packets": 70438176,
+      "period": 2777814674.5921183,
+      "shared_products": 1
+    },
+    "1,2,6": {
+      "seconds": 11056541684.419014,
+      "orbits": [
+        2091620325,
+        746792750,
+        8026920
+      ],
+      "word_only": 81597904885.98126,
+      "numerator": 8178062034.447804,
+      "combined_bubble": 100951716.05930029,
+      "geometry_packets": 70430905,
+      "period": 2777527933.9119086,
+      "shared_products": 1
+    },
+    "1,4,4": {
+      "seconds": 7670677271.179942,
+      "orbits": [
+        1292106144,
+        376086960,
+        6171906
+      ],
+      "word_only": 47791621921.248184,
+      "numerator": 4835724214.177841,
+      "combined_bubble": 77621865.18075325,
+      "geometry_packets": 69918768,
+      "period": 2757331191.821347,
+      "shared_products": 1
+    },
+    "1,6,2": {
+      "seconds": 6101691957.122017,
+      "orbits": [
+        908832105,
+        260239770,
+        5915790
+      ],
+      "word_only": 33502732537.495213,
+      "numerator": 3390432000.3738375,
+      "combined_bubble": 74400785.40043356,
+      "geometry_packets": 66863910,
+      "period": 2636859171.347746,
+      "shared_products": 1
+    },
+    "1,8,0": {
+      "seconds": 6977245513.99665,
+      "orbits": [
+        1056401850,
+        415356480,
+        12002760
+      ],
+      "word_only": 42490450790.494385,
+      "numerator": 4227316691.0528054,
+      "combined_bubble": 150954440.73790783,
+      "geometry_packets": 65903250,
+      "period": 2598974382.2059364,
+      "shared_products": 1
+    },
+    "2,1,6": {
+      "seconds": 12831321220.544863,
+      "orbits": [
+        2330336280,
+        1161781400,
+        8377980
+      ],
+      "word_only": 101081092221.27681,
+      "numerator": 9948140067.57779,
+      "combined_bubble": 105366872.7370519,
+      "geometry_packets": 70438166,
+      "period": 2777814280.230022,
+      "shared_products": 1
+    },
+    "2,3,4": {
+      "seconds": 8496625061.952972,
+      "orbits": [
+        1421360476,
+        540594126,
+        6317340
+      ],
+      "word_only": 56482635345.044395,
+      "numerator": 5641417034.759432,
+      "combined_bubble": 79450936.83879498,
+      "geometry_packets": 70386001,
+      "period": 2775757090.354746,
+      "shared_products": 1
+    },
+    "2,5,2": {
+      "seconds": 6571098449.61395,
+      "orbits": [
+        957474915,
+        344611650,
+        5725290
+      ],
+      "word_only": 37463641451.05594,
+      "numerator": 3750636771.654575,
+      "combined_bubble": 72004934.6993805,
+      "geometry_packets": 69693735,
+      "period": 2748456743.2599945,
+      "shared_products": 1
+    },
+    "2,7,0": {
+      "seconds": 6858223479.608274,
+      "orbits": [
+        955974285,
+        485778510,
+        10034640
+      ],
+      "word_only": 41832843818.46225,
+      "numerator": 4104322257.9002275,
+      "combined_bubble": 126202095.95178439,
+      "geometry_packets": 66631635,
+      "period": 2627699125.756263,
+      "shared_products": 1
+    },
+    "3,0,6": {
+      "seconds": 15214609327.859125,
+      "orbits": [
+        2533759695,
+        1860004755,
+        8421675
+      ],
+      "word_only": 128315886298.25113,
+      "numerator": 12330873117.358753,
+      "combined_bubble": 105916409.2010021,
+      "geometry_packets": 70438306,
+      "period": 2777819801.29937,
+      "shared_products": 1
+    },
+    "3,2,4": {
+      "seconds": 9457959926.639843,
+      "orbits": [
+        1535949645,
+        783026414,
+        6316140
+      ],
+      "word_only": 67167063578.48878,
+      "numerator": 6600781417.700631,
+      "combined_bubble": 79435844.86587495,
+      "geometry_packets": 70436350,
+      "period": 2777742664.073336,
+      "shared_products": 1
+    },
+    "3,4,2": {
+      "seconds": 7010099435.592518,
+      "orbits": [
+        1000447348,
+        457879188,
+        5456832
+      ],
+      "word_only": 42156945574.69237,
+      "numerator": 4167127026.1408625,
+      "combined_bubble": 68628633.97757842,
+      "geometry_packets": 70350163,
+      "period": 2774343775.4740763,
+      "shared_products": 1
+    },
+    "3,6,0": {
+      "seconds": 7045641439.648651,
+      "orbits": [
+        907468275,
+        570048210,
+        8594190
+      ],
+      "word_only": 43060157391.37762,
+      "numerator": 4172435448.5953197,
+      "combined_bubble": 108086068.95791636,
+      "geometry_packets": 70116270,
+      "period": 2765119922.0954146,
+      "shared_products": 1
+    },
+    "4,1,4": {
+      "seconds": 10637664013.934532,
+      "orbits": [
+        1623323973,
+        1145566145,
+        6098202
+      ],
+      "word_only": 80795242034.49582,
+      "numerator": 7783150873.879541,
+      "combined_bubble": 76694916.20400567,
+      "geometry_packets": 70438266,
+      "period": 2777818223.8509846,
+      "shared_products": 1
+    },
+    "4,3,2": {
+      "seconds": 7496883136.484332,
+      "orbits": [
+        1035896183,
+        607993020,
+        5144472
+      ],
+      "word_only": 47776673353.66192,
+      "numerator": 4654509489.532396,
+      "combined_bubble": 64700193.42649742,
+      "geometry_packets": 70434595,
+      "period": 2777673453.5254383,
+      "shared_products": 1
+    },
+    "4,5,0": {
+      "seconds": 6993688543.431509,
+      "orbits": [
+        814616935,
+        665197770,
+        6847560
+      ],
+      "word_only": 43380229966.308426,
+      "numerator": 4134942810.940834,
+      "combined_bubble": 86119325.07350545,
+      "geometry_packets": 70306615,
+      "period": 2772626407.41717,
+      "shared_products": 1
+    },
+    "5,0,4": {
+      "seconds": 12245185536.016026,
+      "orbits": [
+        1674847374,
+        1720532184,
+        5608257
+      ],
+      "word_only": 99974455689.03113,
+      "numerator": 9396830473.978495,
+      "combined_bubble": 70533052.31042333,
+      "geometry_packets": 70438362,
+      "period": 2777822009.727109,
+      "shared_products": 1
+    },
+    "5,2,2": {
+      "seconds": 8042824474.109322,
+      "orbits": [
+        1051411244,
+        807060293,
+        4674065
+      ],
+      "word_only": 54348271885.860146,
+      "numerator": 5206224722.170412,
+      "combined_bubble": 58784052.0053412,
+      "geometry_packets": 70438202,
+      "period": 2777815699.9335685,
+      "shared_products": 1
+    },
+    "5,4,0": {
+      "seconds": 7257968569.597805,
+      "orbits": [
+        811356501,
+        775060080,
+        6062862
+      ],
+      "word_only": 46670014617.17193,
+      "numerator": 4403910496.4857,
+      "combined_bubble": 76250457.6015111,
+      "geometry_packets": 70437997,
+      "period": 2777807615.5105944,
+      "shared_products": 1
+    },
+    "6,1,2": {
+      "seconds": 8686812140.85455,
+      "orbits": [
+        1049542273,
+        1065446806,
+        4194770
+      ],
+      "word_only": 62264794380.053444,
+      "numerator": 5856234001.756018,
+      "combined_bubble": 52756129.37142404,
+      "geometry_packets": 70438362,
+      "period": 2777822009.727109,
+      "shared_products": 1
+    },
+    "6,3,0": {
+      "seconds": 7166032421.59116,
+      "orbits": [
+        694048525,
+        886929255,
+        4201896
+      ],
+      "word_only": 46821264305.54774,
+      "numerator": 4335374756.996435,
+      "combined_bubble": 52845750.53728076,
+      "geometry_packets": 70438106,
+      "period": 2777811914.057444,
+      "shared_products": 1
+    },
+    "7,0,2": {
+      "seconds": 9532418051.81303,
+      "orbits": [
+        1017761899,
+        1440911447,
+        3270713
+      ],
+      "word_only": 72953350711.653,
+      "numerator": 6713461448.7316265,
+      "combined_bubble": 41134593.354295574,
+      "geometry_packets": 70438362,
+      "period": 2777822009.727109,
+      "shared_products": 1
+    },
+    "7,2,0": {
+      "seconds": 7632076241.686811,
+      "orbits": [
+        741744262,
+        1013281661,
+        4373132
+      ],
+      "word_only": 52055934162.16178,
+      "numerator": 4799254907.193312,
+      "combined_bubble": 54999324.7663911,
+      "geometry_packets": 70438362,
+      "period": 2777822009.727109,
+      "shared_products": 1
+    },
+    "8,1,0": {
+      "seconds": 7304890015.89668,
+      "orbits": [
+        554792816,
+        1117881976,
+        1908274
+      ],
+      "word_only": 50029131179.577484,
+      "numerator": 4503068323.226257,
+      "combined_bubble": 23999682.9433139,
+      "geometry_packets": 70438362,
+      "period": 2777822009.727109,
+      "shared_products": 1
+    },
+    "9,0,0": {
+      "seconds": 8056345800.624793,
+      "orbits": [
+        673247159,
+        1265694145,
+        3543631
+      ],
+      "word_only": 57921818290.88798,
+      "numerator": 5233956804.9889,
+      "combined_bubble": 44566985.90878374,
+      "geometry_packets": 70438362,
+      "period": 2777822009.727109,
+      "shared_products": 1
+    },
+    "0,10,0": {
+      "seconds": 126643950665.75333,
+      "orbits": [
+        23076985050,
+        6119631000,
+        240748200
+      ],
+      "word_only": 836764622233.1433,
+      "numerator": 84850413297.84644,
+      "combined_bubble": 3027804429.1194677,
+      "geometry_packets": 982998450,
+      "period": 38765732938.78744,
+      "shared_products": 1
+    },
+    "1,9,0": {
+      "seconds": 124632176378.09686,
+      "orbits": [
+        20753398260,
+        6999977880,
+        204755040
+      ],
+      "word_only": 798552568632.7966,
+      "numerator": 80104194836.90414,
+      "combined_bubble": 2575131265.7645364,
+      "geometry_packets": 1063815480,
+      "period": 41952850275.42817,
+      "shared_products": 1
+    }
+  },
+  "upper_batches": [
+    {
+      "0,10,0;8,2,0": {
+        "batches_of_231": 192,
+        "per_product": 75104101988.68445,
+        "word_only": 704955036561.2085,
+        "numerator": 72510507150.54192,
+        "combined_bubble": 2387856482.9973106,
+        "geometry_packets": 1205124947,
+        "period": 205738355.14521948,
+        "shared_products": 231
+      },
+      "0,9,0;7,2,0": {
+        "batches_of_231": 3072,
+        "per_product": 4086543882.0210056,
+        "word_only": 38465012580.55599,
+        "numerator": 3918905345.7373757,
+        "combined_bubble": 155613332.77831775,
+        "geometry_packets": 70438362,
+        "period": 12025203.50531216,
+        "shared_products": 231
+      },
+      "1,8,0;7,1,1": {
+        "batches_of_231": 3072,
+        "per_product": 3914942394.221474,
+        "word_only": 37284880779.15675,
+        "numerator": 3765717574.09756,
+        "combined_bubble": 137199616.61860237,
+        "geometry_packets": 70438362,
+        "period": 12025203.50531216,
+        "shared_products": 231
+      },
+      "0,8,0;6,2,0": {
+        "batches_of_231": 21504,
+        "per_product": 16365058.01778009,
+        "word_only": 1056147903.2111231,
+        "numerator": 11208758.481066186,
+        "combined_bubble": 4967664.007916095,
+        "geometry_packets": 4511437,
+        "period": 188635.52879780938,
+        "shared_products": 231
+      },
+      "1,7,0;6,1,1": {
+        "batches_of_231": 32256,
+        "per_product": 15062276.472468572,
+        "word_only": 1020788499.179646,
+        "numerator": 10730902.915198006,
+        "combined_bubble": 4142738.0284727574,
+        "geometry_packets": 4511437,
+        "period": 188635.52879780938,
+        "shared_products": 231
+      },
+      "0,7,0;5,2,0": {
+        "batches_of_231": 86016,
+        "per_product": 1104227.3916889066,
+        "word_only": 68503581.06294847,
+        "numerator": 719628.2835843781,
+        "combined_bubble": 371216.6907495016,
+        "geometry_packets": 320056,
+        "period": 13382.417355027163,
+        "shared_products": 231
+      },
+      "1,6,0;5,1,1": {
+        "batches_of_231": 150528,
+        "per_product": 1064624.1935772803,
+        "word_only": 70513860.28679678,
+        "numerator": 733846.4755949692,
+        "combined_bubble": 317395.30062728387,
+        "geometry_packets": 320056,
+        "period": 13382.417355027163,
+        "shared_products": 231
+      },
+      "0,6,0;4,2,0": {
+        "batches_of_231": 215040,
+        "per_product": 13028.553964117236,
+        "word_only": 1645946.0748880003,
+        "numerator": 3989.837514803256,
+        "combined_bubble": 8916.38117990893,
+        "geometry_packets": 25527,
+        "period": 122.33526940504956,
+        "shared_products": 231
+      },
+      "1,5,0;4,1,1": {
+        "batches_of_231": 403200,
+        "per_product": 11284.54327329681,
+        "word_only": 1687881.181784749,
+        "numerator": 3991.361763964999,
+        "combined_bubble": 7170.846239926759,
+        "geometry_packets": 25527,
+        "period": 122.33526940504956,
+        "shared_products": 231
+      },
+      "0,5,0;3,2,0": {
+        "batches_of_231": 344064,
+        "per_product": 1185.0806697772032,
+        "word_only": 137150.98603925452,
+        "numerator": 324.67773883955965,
+        "combined_bubble": 849.1791599913267,
+        "geometry_packets": 2342,
+        "period": 11.223770946316687,
+        "shared_products": 231
+      },
+      "1,4,0;3,1,1": {
+        "batches_of_231": 666624,
+        "per_product": 1100.3220977365606,
+        "word_only": 156044.48161383913,
+        "numerator": 362.5783787976643,
+        "combined_bubble": 726.5199479925795,
+        "geometry_packets": 2342,
+        "period": 11.223770946316687,
+        "shared_products": 231
+      },
+      "0,4,0;2,2,0": {
+        "batches_of_231": 344064,
+        "per_product": 38.988869323827444,
+        "word_only": 1069.2640614177799,
+        "numerator": 23.43798575301291,
+        "combined_bubble": 15.21742199943401,
+        "geometry_packets": 257,
+        "period": 0.33346157138052396,
+        "shared_products": 231
+      },
+      "2,6,0;6,0,2": {
+        "batches_of_231": 10752,
+        "per_product": 14749161.24193546,
+        "word_only": 1044675562.1236464,
+        "numerator": 10886084.079092788,
+        "combined_bubble": 3674441.6340448633,
+        "geometry_packets": 4511437,
+        "period": 188635.52879780938,
+        "shared_products": 231
+      },
+      "2,5,0;5,0,2": {
+        "batches_of_231": 64512,
+        "per_product": 997739.2369566843,
+        "word_only": 70947331.82452847,
+        "numerator": 728830.9674326235,
+        "combined_bubble": 255525.8521690336,
+        "geometry_packets": 320056,
+        "period": 13382.417355027163,
+        "shared_products": 231
+      },
+      "2,4,0;4,0,2": {
+        "batches_of_231": 188160,
+        "per_product": 10755.912547905658,
+        "word_only": 1883960.9801276599,
+        "numerator": 4377.9574665645005,
+        "combined_bubble": 6255.619811936107,
+        "geometry_packets": 25527,
+        "period": 122.33526940504956,
+        "shared_products": 231
+      },
+      "2,3,0;3,0,2": {
+        "batches_of_231": 322560,
+        "per_product": 913.0152661289815,
+        "word_only": 165834.53975394214,
+        "numerator": 373.4133511880615,
+        "combined_bubble": 528.3781439946033,
+        "geometry_packets": 2342,
+        "period": 11.223770946316687,
+        "shared_products": 231
+      },
+      "1,3,0;2,1,1": {
+        "batches_of_231": 666624,
+        "per_product": 33.7260408639259,
+        "word_only": 1235.4110615249956,
+        "numerator": 22.32536329295701,
+        "combined_bubble": 11.06721599958837,
+        "geometry_packets": 257,
+        "period": 0.33346157138052396,
+        "shared_products": 231
+      },
+      "2,2,0;2,0,2": {
+        "batches_of_231": 333312,
+        "per_product": 37.2275031362077,
+        "word_only": 1571.8392792338273,
+        "numerator": 26.287959565221655,
+        "combined_bubble": 10.606081999605522,
+        "geometry_packets": 257,
+        "period": 0.33346157138052396,
+        "shared_products": 231
+      },
+      "0,3,0;1,2,0": {
+        "batches_of_231": 193536,
+        "per_product": 4.553278800752341,
+        "word_only": 127.35611260239966,
+        "numerator": 2.4314652305194095,
+        "combined_bubble": 2.0751029999228194,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      },
+      "1,2,0;1,1,1": {
+        "batches_of_231": 365568,
+        "per_product": 4.901480113019396,
+        "word_only": 170.65334500349127,
+        "numerator": 3.010233542777889,
+        "combined_bubble": 1.844535999931395,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      },
+      "2,1,0;1,0,2": {
+        "batches_of_231": 172032,
+        "per_product": 3.7345640311684725,
+        "word_only": 199.4114668047987,
+        "numerator": 2.7655854608926624,
+        "combined_bubble": 0.9222679999656975,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      },
+      "0,2,0;0,2,0": {
+        "batches_of_231": 45696,
+        "per_product": 0.9002527813112157,
+        "word_only": 22.25118490040768,
+        "numerator": 0.4300361704347339,
+        "combined_bubble": 0.46113399998284876,
+        "geometry_packets": 7,
+        "period": 0.009082610893632949,
+        "shared_products": 231
+      },
+      "1,1,0;0,1,1": {
+        "batches_of_231": 80640,
+        "per_product": 0.6494856688291314,
+        "word_only": 26.477389600593597,
+        "numerator": 0.40983605794407413,
+        "combined_bubble": 0.23056699999142438,
+        "geometry_packets": 7,
+        "period": 0.009082610893632949,
+        "shared_products": 231
+      },
+      "2,0,0;0,0,2": {
+        "batches_of_231": 34944,
+        "per_product": 1.0560992993864822,
+        "word_only": 41.04400370095391,
+        "numerator": 0.5858826885100002,
+        "combined_bubble": 0.46113399998284876,
+        "geometry_packets": 7,
+        "period": 0.009082610893632949,
+        "shared_products": 231
+      },
+      "0,9,0;8,1,0": {
+        "batches_of_231": 192,
+        "per_product": 3448460797.5744305,
+        "word_only": 32370413819.467846,
+        "numerator": 3330326950.8630476,
+        "combined_bubble": 106108643.20607084,
+        "geometry_packets": 70438362,
+        "period": 12025203.50531216,
+        "shared_products": 231
+      },
+      "1,8,0;8,0,1": {
+        "batches_of_231": 192,
+        "per_product": 3320096841.2189612,
+        "word_only": 31382986190.762474,
+        "numerator": 3206304955.1166677,
+        "combined_bubble": 101766682.59698133,
+        "geometry_packets": 70438362,
+        "period": 12025203.50531216,
+        "shared_products": 231
+      },
+      "0,8,0;7,1,0": {
+        "batches_of_231": 1536,
+        "per_product": 14228625.252594544,
+        "word_only": 943301085.8967744,
+        "numerator": 10082357.037052726,
+        "combined_bubble": 3957632.6867440087,
+        "geometry_packets": 4511437,
+        "period": 188635.52879780938,
+        "shared_products": 231
+      },
+      "1,7,0;7,0,1": {
+        "batches_of_231": 1536,
+        "per_product": 12932678.481896665,
+        "word_only": 895690071.1797992,
+        "numerator": 9490615.370757695,
+        "combined_bubble": 3253427.58234116,
+        "geometry_packets": 4511437,
+        "period": 188635.52879780938,
+        "shared_products": 231
+      },
+      "0,7,0;6,1,0": {
+        "batches_of_231": 5376,
+        "per_product": 1025638.3103461922,
+        "word_only": 63528400.688944764,
+        "numerator": 671219.4210017856,
+        "combined_bubble": 341036.4719893795,
+        "geometry_packets": 320056,
+        "period": 13382.417355027163,
+        "shared_products": 231
+      },
+      "1,6,0;6,0,1": {
+        "batches_of_231": 5376,
+        "per_product": 1013211.8208633333,
+        "word_only": 65148738.87799851,
+        "numerator": 682434.1028810223,
+        "combined_bubble": 317395.30062728387,
+        "geometry_packets": 320056,
+        "period": 13382.417355027163,
+        "shared_products": 231
+      },
+      "0,6,0;5,1,0": {
+        "batches_of_231": 9792,
+        "per_product": 12886.485941806517,
+        "word_only": 1572682.0861596542,
+        "numerator": 3847.769492492536,
+        "combined_bubble": 8916.38117990893,
+        "geometry_packets": 25527,
+        "period": 122.33526940504956,
+        "shared_products": 231
+      },
+      "1,5,0;5,0,1": {
+        "batches_of_231": 9792,
+        "per_product": 11087.29444524122,
+        "word_only": 1587453.0583102903,
+        "numerator": 3794.11293590941,
+        "combined_bubble": 7170.846239926759,
+        "geometry_packets": 25527,
+        "period": 122.33526940504956,
+        "shared_products": 231
+      },
+      "0,6,0;generic": {
+        "batches_of_231": 25920,
+        "per_product": 13128.27070441005,
+        "word_only": 1702978.141480294,
+        "numerator": 4096.560725259826,
+        "combined_bubble": 8916.38117990893,
+        "geometry_packets": 24065,
+        "period": 115.32879924129422,
+        "shared_products": 231
+      },
+      "1,5,0;generic": {
+        "batches_of_231": 25920,
+        "per_product": 11415.668388436425,
+        "word_only": 1761889.7195611303,
+        "numerator": 4129.852778312338,
+        "combined_bubble": 7170.846239926759,
+        "geometry_packets": 23990,
+        "period": 114.96937019732593,
+        "shared_products": 231
+      },
+      "0,5,0;4,1,0": {
+        "batches_of_231": 9408,
+        "per_product": 1175.0623917528267,
+        "word_only": 131797.29496322694,
+        "numerator": 314.65946081518325,
+        "combined_bubble": 849.1791599913267,
+        "geometry_packets": 2342,
+        "period": 11.223770946316687,
+        "shared_products": 231
+      },
+      "1,4,0;4,0,1": {
+        "batches_of_231": 9408,
+        "per_product": 1087.3969618398262,
+        "word_only": 149137.38794580355,
+        "numerator": 349.6532429009299,
+        "combined_bubble": 726.5199479925795,
+        "geometry_packets": 2342,
+        "period": 11.223770946316687,
+        "shared_products": 231
+      },
+      "0,5,0;generic": {
+        "batches_of_231": 128832,
+        "per_product": 1187.8698616502752,
+        "word_only": 139453.35059526638,
+        "numerator": 328.98611747180445,
+        "combined_bubble": 849.1791599913267,
+        "geometry_packets": 2025,
+        "period": 9.70458418714402,
+        "shared_products": 231
+      },
+      "1,4,0;generic": {
+        "batches_of_231": 128832,
+        "per_product": 1105.8283487272868,
+        "word_only": 159012.59013785442,
+        "numerator": 368.1325536609196,
+        "combined_bubble": 726.5199479925795,
+        "geometry_packets": 2332,
+        "period": 11.17584707378758,
+        "shared_products": 231
+      },
+      "0,4,0;3,1,0": {
+        "batches_of_231": 4416,
+        "per_product": 38.82167124417414,
+        "word_only": 1029.1376058164751,
+        "numerator": 23.27078767335961,
+        "combined_bubble": 15.21742199943401,
+        "geometry_packets": 257,
+        "period": 0.33346157138052396,
+        "shared_products": 231
+      },
+      "1,3,0;3,0,1": {
+        "batches_of_231": 4416,
+        "per_product": 33.51107190437166,
+        "word_only": 1183.819904323318,
+        "numerator": 22.110394333402766,
+        "combined_bubble": 11.06721599958837,
+        "geometry_packets": 257,
+        "period": 0.33346157138052396,
+        "shared_products": 231
+      },
+      "0,4,0;generic": {
+        "batches_of_231": 232128,
+        "per_product": 38.982381744617705,
+        "word_only": 1069.2640614177799,
+        "numerator": 23.43798575301291,
+        "combined_bubble": 15.21742199943401,
+        "geometry_packets": 252,
+        "period": 0.32697399217078615,
+        "shared_products": 231
+      },
+      "1,3,0;generic": {
+        "batches_of_231": 232128,
+        "per_product": 33.71566073719032,
+        "word_only": 1235.4110615249956,
+        "numerator": 22.32536329295701,
+        "combined_bubble": 11.06721599958837,
+        "geometry_packets": 249,
+        "period": 0.3230814446449434,
+        "shared_products": 231
+      },
+      "0,3,0;generic": {
+        "batches_of_231": 203520,
+        "per_product": 4.548088737384551,
+        "word_only": 127.35611260239966,
+        "numerator": 2.4314652305194095,
+        "combined_bubble": 2.0751029999228194,
+        "geometry_packets": 32,
+        "period": 0.041520506942322045,
+        "shared_products": 231
+      },
+      "1,2,0;generic": {
+        "batches_of_231": 203520,
+        "per_product": 4.901480113019396,
+        "word_only": 170.65334500349127,
+        "numerator": 3.010233542777889,
+        "combined_bubble": 1.844535999931395,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      },
+      "0,3,0;2,1,0": {
+        "batches_of_231": 576,
+        "per_product": 4.553278800752341,
+        "word_only": 127.35611260239966,
+        "numerator": 2.4314652305194095,
+        "combined_bubble": 2.0751029999228194,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      },
+      "1,2,0;2,0,1": {
+        "batches_of_231": 576,
+        "per_product": 4.901480113019396,
+        "word_only": 170.65334500349127,
+        "numerator": 3.010233542777889,
+        "combined_bubble": 1.844535999931395,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      }
+    },
+    {
+      "1,9,0;8,1,1": {
+        "batches_of_231": 192,
+        "per_product": 69283324647.2062,
+        "word_only": 656709126911.1049,
+        "numerator": 67022222573.66192,
+        "combined_bubble": 2055363718.399076,
+        "geometry_packets": 1205124947,
+        "period": 205738355.14521948,
+        "shared_products": 231
+      },
+      "0,9,0;7,2,0": {
+        "batches_of_231": 1536,
+        "per_product": 4086543882.0210056,
+        "word_only": 38465012580.55599,
+        "numerator": 3918905345.7373757,
+        "combined_bubble": 155613332.77831775,
+        "geometry_packets": 70438362,
+        "period": 12025203.50531216,
+        "shared_products": 231
+      },
+      "0,8,0;6,2,0": {
+        "batches_of_231": 16128,
+        "per_product": 16365058.01778009,
+        "word_only": 1056147903.2111231,
+        "numerator": 11208758.481066186,
+        "combined_bubble": 4967664.007916095,
+        "geometry_packets": 4511437,
+        "period": 188635.52879780938,
+        "shared_products": 231
+      },
+      "1,7,0;6,1,1": {
+        "batches_of_231": 21504,
+        "per_product": 15062276.472468572,
+        "word_only": 1020788499.179646,
+        "numerator": 10730902.915198006,
+        "combined_bubble": 4142738.0284727574,
+        "geometry_packets": 4511437,
+        "period": 188635.52879780938,
+        "shared_products": 231
+      },
+      "0,7,0;5,2,0": {
+        "batches_of_231": 75264,
+        "per_product": 1104227.3916889066,
+        "word_only": 68503581.06294847,
+        "numerator": 719628.2835843781,
+        "combined_bubble": 371216.6907495016,
+        "geometry_packets": 320056,
+        "period": 13382.417355027163,
+        "shared_products": 231
+      },
+      "1,6,0;5,1,1": {
+        "batches_of_231": 118272,
+        "per_product": 1064624.1935772803,
+        "word_only": 70513860.28679678,
+        "numerator": 733846.4755949692,
+        "combined_bubble": 317395.30062728387,
+        "geometry_packets": 320056,
+        "period": 13382.417355027163,
+        "shared_products": 231
+      },
+      "0,6,0;4,2,0": {
+        "batches_of_231": 201600,
+        "per_product": 13028.553964117236,
+        "word_only": 1645946.0748880003,
+        "numerator": 3989.837514803256,
+        "combined_bubble": 8916.38117990893,
+        "geometry_packets": 25527,
+        "period": 122.33526940504956,
+        "shared_products": 231
+      },
+      "1,5,0;4,1,1": {
+        "batches_of_231": 349440,
+        "per_product": 11284.54327329681,
+        "word_only": 1687881.181784749,
+        "numerator": 3991.361763964999,
+        "combined_bubble": 7170.846239926759,
+        "geometry_packets": 25527,
+        "period": 122.33526940504956,
+        "shared_products": 231
+      },
+      "0,5,0;3,2,0": {
+        "batches_of_231": 333312,
+        "per_product": 1185.0806697772032,
+        "word_only": 137150.98603925452,
+        "numerator": 324.67773883955965,
+        "combined_bubble": 849.1791599913267,
+        "geometry_packets": 2342,
+        "period": 11.223770946316687,
+        "shared_products": 231
+      },
+      "1,4,0;3,1,1": {
+        "batches_of_231": 612864,
+        "per_product": 1100.3220977365606,
+        "word_only": 156044.48161383913,
+        "numerator": 362.5783787976643,
+        "combined_bubble": 726.5199479925795,
+        "geometry_packets": 2342,
+        "period": 11.223770946316687,
+        "shared_products": 231
+      },
+      "0,4,0;2,2,0": {
+        "batches_of_231": 338688,
+        "per_product": 38.988869323827444,
+        "word_only": 1069.2640614177799,
+        "numerator": 23.43798575301291,
+        "combined_bubble": 15.21742199943401,
+        "geometry_packets": 257,
+        "period": 0.33346157138052396,
+        "shared_products": 231
+      },
+      "1,8,0;7,1,1": {
+        "batches_of_231": 1536,
+        "per_product": 3914942394.221474,
+        "word_only": 37284880779.15675,
+        "numerator": 3765717574.09756,
+        "combined_bubble": 137199616.61860237,
+        "geometry_packets": 70438362,
+        "period": 12025203.50531216,
+        "shared_products": 231
+      },
+      "2,7,0;7,0,2": {
+        "batches_of_231": 1536,
+        "per_product": 3693053064.0831037,
+        "word_only": 35736909080.367035,
+        "numerator": 3568010112.1689363,
+        "combined_bubble": 113017748.40885563,
+        "geometry_packets": 70438362,
+        "period": 12025203.50531216,
+        "shared_products": 231
+      },
+      "2,5,0;5,0,2": {
+        "batches_of_231": 43008,
+        "per_product": 997739.2369566843,
+        "word_only": 70947331.82452847,
+        "numerator": 728830.9674326235,
+        "combined_bubble": 255525.8521690336,
+        "geometry_packets": 320056,
+        "period": 13382.417355027163,
+        "shared_products": 231
+      },
+      "2,4,0;4,0,2": {
+        "batches_of_231": 147840,
+        "per_product": 10755.912547905658,
+        "word_only": 1883960.9801276599,
+        "numerator": 4377.9574665645005,
+        "combined_bubble": 6255.619811936107,
+        "geometry_packets": 25527,
+        "period": 122.33526940504956,
+        "shared_products": 231
+      },
+      "2,3,0;3,0,2": {
+        "batches_of_231": 279552,
+        "per_product": 913.0152661289815,
+        "word_only": 165834.53975394214,
+        "numerator": 373.4133511880615,
+        "combined_bubble": 528.3781439946033,
+        "geometry_packets": 2342,
+        "period": 11.223770946316687,
+        "shared_products": 231
+      },
+      "1,3,0;2,1,1": {
+        "batches_of_231": 639744,
+        "per_product": 33.7260408639259,
+        "word_only": 1235.4110615249956,
+        "numerator": 22.32536329295701,
+        "combined_bubble": 11.06721599958837,
+        "geometry_packets": 257,
+        "period": 0.33346157138052396,
+        "shared_products": 231
+      },
+      "2,2,0;2,0,2": {
+        "batches_of_231": 301056,
+        "per_product": 37.2275031362077,
+        "word_only": 1571.8392792338273,
+        "numerator": 26.287959565221655,
+        "combined_bubble": 10.606081999605522,
+        "geometry_packets": 257,
+        "period": 0.33346157138052396,
+        "shared_products": 231
+      },
+      "0,3,0;1,2,0": {
+        "batches_of_231": 193536,
+        "per_product": 4.553278800752341,
+        "word_only": 127.35611260239966,
+        "numerator": 2.4314652305194095,
+        "combined_bubble": 2.0751029999228194,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      },
+      "1,2,0;1,1,1": {
+        "batches_of_231": 354816,
+        "per_product": 4.901480113019396,
+        "word_only": 170.65334500349127,
+        "numerator": 3.010233542777889,
+        "combined_bubble": 1.844535999931395,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      },
+      "2,6,0;6,0,2": {
+        "batches_of_231": 5376,
+        "per_product": 14749161.24193546,
+        "word_only": 1044675562.1236464,
+        "numerator": 10886084.079092788,
+        "combined_bubble": 3674441.6340448633,
+        "geometry_packets": 4511437,
+        "period": 188635.52879780938,
+        "shared_products": 231
+      },
+      "2,1,0;1,0,2": {
+        "batches_of_231": 172032,
+        "per_product": 3.7345640311684725,
+        "word_only": 199.4114668047987,
+        "numerator": 2.7655854608926624,
+        "combined_bubble": 0.9222679999656975,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      },
+      "0,2,0;0,2,0": {
+        "batches_of_231": 45696,
+        "per_product": 0.9002527813112157,
+        "word_only": 22.25118490040768,
+        "numerator": 0.4300361704347339,
+        "combined_bubble": 0.46113399998284876,
+        "geometry_packets": 7,
+        "period": 0.009082610893632949,
+        "shared_products": 231
+      },
+      "1,1,0;0,1,1": {
+        "batches_of_231": 80640,
+        "per_product": 0.6494856688291314,
+        "word_only": 26.477389600593597,
+        "numerator": 0.40983605794407413,
+        "combined_bubble": 0.23056699999142438,
+        "geometry_packets": 7,
+        "period": 0.009082610893632949,
+        "shared_products": 231
+      },
+      "2,0,0;0,0,2": {
+        "batches_of_231": 34944,
+        "per_product": 1.0560992993864822,
+        "word_only": 41.04400370095391,
+        "numerator": 0.5858826885100002,
+        "combined_bubble": 0.46113399998284876,
+        "geometry_packets": 7,
+        "period": 0.009082610893632949,
+        "shared_products": 231
+      },
+      "0,9,0;8,1,0": {
+        "batches_of_231": 192,
+        "per_product": 3448460797.5744305,
+        "word_only": 32370413819.467846,
+        "numerator": 3330326950.8630476,
+        "combined_bubble": 106108643.20607084,
+        "geometry_packets": 70438362,
+        "period": 12025203.50531216,
+        "shared_products": 231
+      },
+      "0,8,0;7,1,0": {
+        "batches_of_231": 1536,
+        "per_product": 14228625.252594544,
+        "word_only": 943301085.8967744,
+        "numerator": 10082357.037052726,
+        "combined_bubble": 3957632.6867440087,
+        "geometry_packets": 4511437,
+        "period": 188635.52879780938,
+        "shared_products": 231
+      },
+      "1,7,0;7,0,1": {
+        "batches_of_231": 1536,
+        "per_product": 12932678.481896665,
+        "word_only": 895690071.1797992,
+        "numerator": 9490615.370757695,
+        "combined_bubble": 3253427.58234116,
+        "geometry_packets": 4511437,
+        "period": 188635.52879780938,
+        "shared_products": 231
+      },
+      "0,7,0;6,1,0": {
+        "batches_of_231": 5376,
+        "per_product": 1025638.3103461922,
+        "word_only": 63528400.688944764,
+        "numerator": 671219.4210017856,
+        "combined_bubble": 341036.4719893795,
+        "geometry_packets": 320056,
+        "period": 13382.417355027163,
+        "shared_products": 231
+      },
+      "1,6,0;6,0,1": {
+        "batches_of_231": 5376,
+        "per_product": 1013211.8208633333,
+        "word_only": 65148738.87799851,
+        "numerator": 682434.1028810223,
+        "combined_bubble": 317395.30062728387,
+        "geometry_packets": 320056,
+        "period": 13382.417355027163,
+        "shared_products": 231
+      },
+      "0,6,0;5,1,0": {
+        "batches_of_231": 9792,
+        "per_product": 12886.485941806517,
+        "word_only": 1572682.0861596542,
+        "numerator": 3847.769492492536,
+        "combined_bubble": 8916.38117990893,
+        "geometry_packets": 25527,
+        "period": 122.33526940504956,
+        "shared_products": 231
+      },
+      "1,5,0;5,0,1": {
+        "batches_of_231": 9792,
+        "per_product": 11087.29444524122,
+        "word_only": 1587453.0583102903,
+        "numerator": 3794.11293590941,
+        "combined_bubble": 7170.846239926759,
+        "geometry_packets": 25527,
+        "period": 122.33526940504956,
+        "shared_products": 231
+      },
+      "0,6,0;generic": {
+        "batches_of_231": 25920,
+        "per_product": 13128.27070441005,
+        "word_only": 1702978.141480294,
+        "numerator": 4096.560725259826,
+        "combined_bubble": 8916.38117990893,
+        "geometry_packets": 24065,
+        "period": 115.32879924129422,
+        "shared_products": 231
+      },
+      "1,5,0;generic": {
+        "batches_of_231": 25920,
+        "per_product": 11415.668388436425,
+        "word_only": 1761889.7195611303,
+        "numerator": 4129.852778312338,
+        "combined_bubble": 7170.846239926759,
+        "geometry_packets": 23990,
+        "period": 114.96937019732593,
+        "shared_products": 231
+      },
+      "0,5,0;4,1,0": {
+        "batches_of_231": 9408,
+        "per_product": 1175.0623917528267,
+        "word_only": 131797.29496322694,
+        "numerator": 314.65946081518325,
+        "combined_bubble": 849.1791599913267,
+        "geometry_packets": 2342,
+        "period": 11.223770946316687,
+        "shared_products": 231
+      },
+      "1,4,0;4,0,1": {
+        "batches_of_231": 9408,
+        "per_product": 1087.3969618398262,
+        "word_only": 149137.38794580355,
+        "numerator": 349.6532429009299,
+        "combined_bubble": 726.5199479925795,
+        "geometry_packets": 2342,
+        "period": 11.223770946316687,
+        "shared_products": 231
+      },
+      "0,5,0;generic": {
+        "batches_of_231": 128832,
+        "per_product": 1187.8698616502752,
+        "word_only": 139453.35059526638,
+        "numerator": 328.98611747180445,
+        "combined_bubble": 849.1791599913267,
+        "geometry_packets": 2025,
+        "period": 9.70458418714402,
+        "shared_products": 231
+      },
+      "1,4,0;generic": {
+        "batches_of_231": 128832,
+        "per_product": 1105.8283487272868,
+        "word_only": 159012.59013785442,
+        "numerator": 368.1325536609196,
+        "combined_bubble": 726.5199479925795,
+        "geometry_packets": 2332,
+        "period": 11.17584707378758,
+        "shared_products": 231
+      },
+      "0,4,0;3,1,0": {
+        "batches_of_231": 4416,
+        "per_product": 38.82167124417414,
+        "word_only": 1029.1376058164751,
+        "numerator": 23.27078767335961,
+        "combined_bubble": 15.21742199943401,
+        "geometry_packets": 257,
+        "period": 0.33346157138052396,
+        "shared_products": 231
+      },
+      "1,3,0;3,0,1": {
+        "batches_of_231": 4416,
+        "per_product": 33.51107190437166,
+        "word_only": 1183.819904323318,
+        "numerator": 22.110394333402766,
+        "combined_bubble": 11.06721599958837,
+        "geometry_packets": 257,
+        "period": 0.33346157138052396,
+        "shared_products": 231
+      },
+      "0,4,0;generic": {
+        "batches_of_231": 232128,
+        "per_product": 38.982381744617705,
+        "word_only": 1069.2640614177799,
+        "numerator": 23.43798575301291,
+        "combined_bubble": 15.21742199943401,
+        "geometry_packets": 252,
+        "period": 0.32697399217078615,
+        "shared_products": 231
+      },
+      "1,3,0;generic": {
+        "batches_of_231": 232128,
+        "per_product": 33.71566073719032,
+        "word_only": 1235.4110615249956,
+        "numerator": 22.32536329295701,
+        "combined_bubble": 11.06721599958837,
+        "geometry_packets": 249,
+        "period": 0.3230814446449434,
+        "shared_products": 231
+      },
+      "0,3,0;generic": {
+        "batches_of_231": 203520,
+        "per_product": 4.548088737384551,
+        "word_only": 127.35611260239966,
+        "numerator": 2.4314652305194095,
+        "combined_bubble": 2.0751029999228194,
+        "geometry_packets": 32,
+        "period": 0.041520506942322045,
+        "shared_products": 231
+      },
+      "1,2,0;generic": {
+        "batches_of_231": 203520,
+        "per_product": 4.901480113019396,
+        "word_only": 170.65334500349127,
+        "numerator": 3.010233542777889,
+        "combined_bubble": 1.844535999931395,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      },
+      "0,3,0;2,1,0": {
+        "batches_of_231": 576,
+        "per_product": 4.553278800752341,
+        "word_only": 127.35611260239966,
+        "numerator": 2.4314652305194095,
+        "combined_bubble": 2.0751029999228194,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      },
+      "1,2,0;2,0,1": {
+        "batches_of_231": 576,
+        "per_product": 4.901480113019396,
+        "word_only": 170.65334500349127,
+        "numerator": 3.010233542777889,
+        "combined_bubble": 1.844535999931395,
+        "geometry_packets": 36,
+        "period": 0.046710570310112304,
+        "shared_products": 231
+      }
+    }
+  ],
+  "portfolio": {
+    "mode": "final_ct_weight",
+    "lower": 3432993,
+    "upper": 88704,
+    "total": 3521697,
+    "closed_caps": {
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 7,
+      "6": 214,
+      "7": 4629,
+      "8": 137062,
+      "9": 3291078
+    },
+    "upper_raw_lower_constituents": 2680590528,
+    "total_mixed_dictionary": 2684112225,
+    "strict_direct": 7.310965732620187e+16,
+    "upper_direct": 1.7230431725299108e+16,
+    "strict_direct_allocation": [
+      [
+        "5,0,4",
+        3432993,
+        [
+          4,
+          4,
+          -4,
+          -4,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    ],
+    "strict_terms": {
+      "largest_outer": [
+        "5,0,4",
+        3432993,
+        5.587922560090277e+16
+      ],
+      "largest_lower_cell": [
+        "5,0,4",
+        "5,0,4",
+        1,
+        3432993,
+        4.2037636228844264e+16
+      ],
+      "largest_upper_cell": [
+        "0,10,0",
+        "0,10,0",
+        44352,
+        3331017131402132.5
+      ],
+      "largest_tomography_cell": [
+        "0,0,2",
+        0.0
+      ],
+      "largest_inserted_histogram_aggregate": [
+        "5,0,4",
+        4.2037636228844264e+16
+      ]
+    },
+    "models": {
+      "ordinary,supplied_duals": {
+        "seconds": 7.309638141769816e+16,
+        "lower_direct": 5.5847567465144696e+16,
+        "upper_direct": 1.7230138284495218e+16,
+        "tomography_with_interpolation": 18675668058232.35,
+        "interpolation": 0.0,
+        "interpolated": {
+          "0,0,2": 8,
+          "0,2,0": 6,
+          "1,1,0": 0,
+          "2,0,0": 11,
+          "0,1,2": 14771,
+          "0,3,0": 1075,
+          "1,0,2": 11442,
+          "1,2,0": 4684,
+          "2,1,0": 0,
+          "3,0,0": 3040,
+          "0,0,4": 17069197,
+          "0,4,0": 1846976,
+          "1,1,2": 30725923,
+          "1,3,0": 2296112,
+          "2,0,2": 10407109,
+          "2,2,0": 4012101,
+          "3,1,0": 23384,
+          "4,0,0": 925637,
+          "0,5,0": 29194080,
+          "3,0,2": 4335094024,
+          "3,2,0": 576077059,
+          "4,1,0": 9076789,
+          "5,0,0": 172523972
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.58475674651447e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.2037636228844264e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,10,0",
+          44352,
+          3331017131402132.5
+        ],
+        "largest_tomography_cell": [
+          "3,0,2",
+          15863923252569.719
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.2037636228844264e+16
+        ]
+      },
+      "ordinary,one_prime": {
+        "seconds": 7.310495764985197e+16,
+        "lower_direct": 5.587346431554536e+16,
+        "upper_direct": 1.7230399528511582e+16,
+        "tomography_with_interpolation": 1093805795025.0774,
+        "interpolation": 1061688277743.0471,
+        "interpolated": {
+          "0,0,2": 8,
+          "0,2,0": 6,
+          "1,1,0": 0,
+          "2,0,0": 11,
+          "0,1,2": 14771,
+          "0,3,0": 1075,
+          "1,0,2": 11442,
+          "1,2,0": 4684,
+          "2,1,0": 0,
+          "3,0,0": 3040,
+          "0,4,0": 1846976,
+          "1,3,0": 2296112,
+          "2,0,2": 10407109,
+          "2,2,0": 4012101,
+          "3,1,0": 23384,
+          "4,0,0": 925637,
+          "4,1,0": 9076789
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.587346431554536e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.2037636228844264e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,10,0",
+          44352,
+          3331017131402132.5
+        ],
+        "largest_tomography_cell": [
+          "2,0,2",
+          612219386494.374
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.2037636228844264e+16
+        ]
+      },
+      "ordinary,rational_proxy": {
+        "seconds": 7.310913727465422e+16,
+        "lower_direct": 5.587869436719087e+16,
+        "upper_direct": 1.7230429254430334e+16,
+        "tomography_with_interpolation": 13653033031.728462,
+        "interpolation": 13542880326.737192,
+        "interpolated": {
+          "0,0,2": 8,
+          "0,2,0": 6,
+          "1,1,0": 0,
+          "2,0,0": 11,
+          "0,1,2": 14771,
+          "0,3,0": 1075,
+          "1,0,2": 11442,
+          "1,2,0": 4684,
+          "2,1,0": 0,
+          "3,0,0": 3040,
+          "3,1,0": 23384,
+          "4,0,0": 925637
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.587869436719086e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.2037636228844264e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,10,0",
+          44352,
+          3331017131402132.5
+        ],
+        "largest_tomography_cell": [
+          "4,0,0",
+          13649709669.421167
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.2037636228844264e+16
+        ]
+      },
+      "angular,supplied_duals": {
+        "seconds": 7.309381977217648e+16,
+        "lower_direct": 5.5847567465144696e+16,
+        "upper_direct": 1.7230138284495218e+16,
+        "tomography_with_interpolation": 16114022536559.71,
+        "interpolation": 0.0,
+        "interpolated": {
+          "0,0,2": 4,
+          "0,2,0": 4,
+          "1,1,0": 0,
+          "2,0,0": 6,
+          "0,1,2": 11949,
+          "0,3,0": 915,
+          "1,0,2": 7955,
+          "1,2,0": 3736,
+          "2,1,0": 0,
+          "3,0,0": 1923,
+          "0,0,4": 14528590,
+          "0,4,0": 1709235,
+          "1,1,2": 26747013,
+          "1,3,0": 2089059,
+          "2,0,2": 8243355,
+          "2,2,0": 3479607,
+          "3,1,0": 23384,
+          "4,0,0": 660320,
+          "0,5,0": 27807368,
+          "3,0,2": 3728983747,
+          "3,2,0": 518088380,
+          "4,1,0": 8972134,
+          "5,0,0": 136150135
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.58475674651447e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.2037636228844264e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,10,0",
+          44352,
+          3331017131402132.5
+        ],
+        "largest_tomography_cell": [
+          "3,0,2",
+          13645912094405.787
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.2037636228844264e+16
+        ]
+      },
+      "angular,one_prime": {
+        "seconds": 7.310462095037366e+16,
+        "lower_direct": 5.587346431554536e+16,
+        "upper_direct": 1.7230399528511582e+16,
+        "tomography_with_interpolation": 757106316720.5377,
+        "interpolation": 725726869693.2344,
+        "interpolated": {
+          "0,0,2": 4,
+          "0,2,0": 4,
+          "1,1,0": 0,
+          "2,0,0": 6,
+          "0,1,2": 11949,
+          "0,3,0": 915,
+          "1,0,2": 7955,
+          "1,2,0": 3736,
+          "2,1,0": 0,
+          "3,0,0": 1923,
+          "0,4,0": 1709235,
+          "1,3,0": 2089059,
+          "2,0,2": 8243355,
+          "2,2,0": 3479607,
+          "3,1,0": 23384,
+          "4,0,0": 660320,
+          "4,1,0": 8972134
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.587346431554536e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.2037636228844264e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,10,0",
+          44352,
+          3331017131402132.5
+        ],
+        "largest_tomography_cell": [
+          "4,1,0",
+          420946015975.4261
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.2037636228844264e+16
+        ]
+      },
+      "angular,rational_proxy": {
+        "seconds": 7.310912861753544e+16,
+        "lower_direct": 5.587869436719087e+16,
+        "upper_direct": 1.7230429254430334e+16,
+        "tomography_with_interpolation": 4995914239.164159,
+        "interpolation": 4916605108.919112,
+        "interpolated": {
+          "0,0,2": 4,
+          "0,2,0": 4,
+          "1,1,0": 0,
+          "2,0,0": 6,
+          "0,1,2": 11949,
+          "0,3,0": 915,
+          "1,0,2": 7955,
+          "1,2,0": 3736,
+          "2,1,0": 0,
+          "3,0,0": 1923,
+          "3,1,0": 23384,
+          "4,0,0": 660320
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.587869436719086e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.2037636228844264e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,10,0",
+          44352,
+          3331017131402132.5
+        ],
+        "largest_tomography_cell": [
+          "4,0,0",
+          4992771541.975089
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.2037636228844264e+16
+        ]
+      }
+    },
+    "eight_byte_square": 94283527504392,
+    "lower_one_prime_dense": 21929643446.94501,
+    "lower_rational_dense": 690872676249.2887
+  },
+  "seconds": 5.901962100004312
+}

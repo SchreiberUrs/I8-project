@@ -1,0 +1,20 @@
+{
+  "memo": "88",
+  "original": 2367303399172610.5,
+  "lower_graphs": 1909835608214060.8,
+  "lower_shared_periods": 3306654384506.567,
+  "lower_ceiling": 2200867,
+  "upper_common": 247310289414.90768,
+  "pure_upper": 36943883710013.664,
+  "pure_total": 1950086146308581.0,
+  "pure_upper_products": 231,
+  "pure_upper_elementary": 67852,
+  "pure_total_ceiling": 2268719,
+  "mixed_upper": 25057145974380.53,
+  "mixed_total": 1938199408572947.8,
+  "mixed_upper_products": 152,
+  "mixed_upper_elementary": 44584,
+  "mixed_total_ceiling": 2245451,
+  "lower_source": "cycle6-formpilot-portfolio-88.json",
+  "upper_source": "passive-ghost"
+}

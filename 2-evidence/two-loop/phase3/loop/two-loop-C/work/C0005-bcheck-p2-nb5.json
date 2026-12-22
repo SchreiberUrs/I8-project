@@ -1,0 +1,54 @@
+{
+ "prime": 1048571,
+ "nbase": 5,
+ "per_point": {
+  "1": {
+   "nonzero_rows_by_order": {
+    "r0": 0,
+    "r1": 15,
+    "r2": 11,
+    "r3": 5
+   },
+   "rank": 3,
+   "null_space": [
+    {
+     "c0": "1",
+     "c1": "-1",
+     "c2": "-1",
+     "c3": "1"
+    }
+   ]
+  },
+  "2": {
+   "nonzero_rows_by_order": {
+    "r0": 0,
+    "r1": 15,
+    "r2": 11,
+    "r3": 5
+   },
+   "rank": 3,
+   "null_space": [
+    {
+     "c0": "1",
+     "c1": "-1",
+     "c2": "-1",
+     "c3": "1"
+    }
+   ]
+  }
+ },
+ "joint": {
+  "rows": 62,
+  "rank": 3,
+  "null_space": [
+   {
+    "c0": "1",
+    "c1": "-1",
+    "c2": "-1",
+    "c3": "1"
+   }
+  ]
+ },
+ "expected": "(c0, c1, c2, c3) = (1, +-1, +-1, +-1) in the C0004 normalisation of CK b0..b3",
+ "seconds": 261.8
+}

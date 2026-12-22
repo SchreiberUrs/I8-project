@@ -1,0 +1,129 @@
+{
+  "rows": [
+    {
+      "coefficient_bits": 1,
+      "actual_input_bits": 5,
+      "scalar_wall_s": 0.3973971,
+      "scalar_cpu_s": 0.359375,
+      "deferred_application_s": 0.00024189999749069102,
+      "verified_nonzero": 6,
+      "answer_bits": [
+        285,
+        240,
+        172,
+        209,
+        192,
+        162
+      ]
+    },
+    {
+      "coefficient_bits": 1,
+      "actual_input_bits": 5,
+      "scalar_wall_s": 0.4069327,
+      "scalar_cpu_s": 0.34375,
+      "deferred_application_s": 0.0003775000004679896,
+      "verified_nonzero": 6,
+      "answer_bits": [
+        286,
+        238,
+        167,
+        213,
+        191,
+        164
+      ]
+    },
+    {
+      "coefficient_bits": 2,
+      "actual_input_bits": 7,
+      "scalar_wall_s": 0.4885453,
+      "scalar_cpu_s": 0.375,
+      "deferred_application_s": 0.00016400000095018186,
+      "verified_nonzero": 6,
+      "answer_bits": [
+        285,
+        244,
+        176,
+        201,
+        190,
+        165
+      ]
+    },
+    {
+      "coefficient_bits": 2659,
+      "actual_input_bits": 2664,
+      "scalar_wall_s": 2.2354613,
+      "scalar_cpu_s": 1.71875,
+      "deferred_application_s": 0.0002730000014707912,
+      "verified_nonzero": 6,
+      "answer_bits": [
+        2944,
+        2899,
+        2830,
+        2872,
+        2844,
+        2821
+      ]
+    },
+    {
+      "coefficient_bits": 7627,
+      "actual_input_bits": 7633,
+      "scalar_wall_s": 4.6721044,
+      "scalar_cpu_s": 3.78125,
+      "deferred_application_s": 0.00048039999819593504,
+      "verified_nonzero": 6,
+      "answer_bits": [
+        7912,
+        7871,
+        7802,
+        7842,
+        7813,
+        7785
+      ]
+    }
+  ],
+  "cases": [
+    [
+      40,
+      0,
+      1,
+      0
+    ],
+    [
+      44,
+      0,
+      1,
+      0
+    ],
+    [
+      60,
+      0,
+      1,
+      0
+    ],
+    [
+      74,
+      0,
+      1,
+      0
+    ],
+    [
+      105,
+      0,
+      1,
+      0
+    ],
+    [
+      123,
+      0,
+      1,
+      0
+    ]
+  ],
+  "preparation_s": 1.4630613,
+  "five_physical_wave_compilations_s": 0.1023516,
+  "two_basis_transposed_wall_s": 1.1255367,
+  "two_basis_transposed_cpu_s": 0.890625,
+  "archive_exact_matches": 30,
+  "native_cpu_s": 9.234375,
+  "python_cpu_s": 0.0625
+}

@@ -1,0 +1,32 @@
+{
+  "family": "physical CS^10 long C line, two Pauli endpoints, two bare complete RS numerators",
+  "weights": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    9,
+    -2,
+    -3,
+    -8,
+    -16
+  ],
+  "spin_invariants": [
+    "4525632",
+    "-6811776"
+  ],
+  "direct_sewn_trace": [
+    "495094301982720",
+    320,
+    464
+  ],
+  "strict_residue": "-38959034821928262646452191232/1077205",
+  "strict_reduced": "-38959034821928262646452191232/1077205",
+  "normal_projective_residue": "-2332670581929211964977070657765376/23876248825",
+  "projective_keys": 56,
+  "contributions": 41,
+  "setup_and_independent_matrix_seconds": 0.48921239998890087,
+  "remaining_exact_period_seconds": 0.0063452000031247735,
+  "convention": "full 11D physical internal lines, two RS numerators multiplied by 81, CS and Pauli action constants and signs stripped; p^2=1 and C norm^2=8; projective pi coefficient"
+}

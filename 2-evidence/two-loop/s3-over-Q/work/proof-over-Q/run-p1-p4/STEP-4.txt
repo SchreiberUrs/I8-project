@@ -1,0 +1,19 @@
+== frozen readout p2: /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/s3-run-p2/results/s3_result.json
+shapes present: 166, 256, 346, 355, 445; orientations [2]; hypotheses tested: 16; prime 67108837
+ONE ORIENTATION ONLY: read as A = +X[2]/4. Right only if the sum of the two orientations lies in D(J) (see the readout of a run with both).
+   eps -1  signs +166 +256 +346 +355 +445 : PASS, conditions satisfied 32 of 32; c = 22413303, b^3 = -c = 44695534 (mod p)
+exactly one hypothesis passes.
+summary written to /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/proof-over-Q/run-p1-p4/OUT-2.json
+== frozen readout p3: /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/s3-run-p345/s3_result_67108819.json
+shapes present: 166, 256, 346, 355, 445; orientations [2]; hypotheses tested: 16; prime 67108819
+ONE ORIENTATION ONLY: read as A = +X[2]/4. Right only if the sum of the two orientations lies in D(J) (see the readout of a run with both).
+   eps -1  signs +166 +256 +346 +355 +445 : PASS, conditions satisfied 32 of 32; c = 26869742, b^3 = -c = 40239077 (mod p)
+exactly one hypothesis passes.
+summary written to /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/proof-over-Q/run-p1-p4/OUT-3.json
+== frozen readout p4: /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/s3-run-p345/p4/s3_result_67108777.json
+Traceback (most recent call last):
+  File "/sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/strategy/agent-B/stages/package-v1.1/readout.py", line 130, in <module>
+    r = json.load(open(a[0])); assert r["mode"] == "s3"; setup(int(r["prime"])); summ = {}
+  File "/sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/strategy/agent-B/stages/package-v1.1/readout.py", line 48, in setup
+    assert os.path.exists(f), "no detector for the prime %d: make it with make_detector.py (needs python-flint and the release's certificates.zip)" % prime
+AssertionError: no detector for the prime 67108777: make it with make_detector.py (needs python-flint and the release's certificates.zip)

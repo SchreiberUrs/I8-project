@@ -1,0 +1,727 @@
+{
+  "rows": [
+    {
+      "rank": 3,
+      "level": 2,
+      "chart": "mixed",
+      "variant": "separate",
+      "front": "compiler-frontier",
+      "raw_max": 1232129278.4385939,
+      "reduced_max": 1232129278.4385939,
+      "frontier_size": 101,
+      "untested_tail": 1172197878.6146798,
+      "counts": {
+        "frontier_patterns_tested": 1,
+        "compatible_irrep_checks": 1,
+        "reduced_patterns": 0
+      },
+      "distinct_irrep_tuples": 1,
+      "frontier_witnesses": [
+        {
+          "index": 100252,
+          "outer": "3,2,4",
+          "soft_weights": [
+            [
+              -2,
+              0,
+              0
+            ],
+            [
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              1
+            ],
+            [
+              -1,
+              1,
+              -1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "price": 1232129278.4385939,
+          "spin_price": 1232129278.4385939,
+          "limiting_block": [
+            [
+              [
+                -2,
+                0,
+                0
+              ],
+              [
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                0,
+                1
+              ],
+              [
+                -1,
+                0,
+                1
+              ],
+              [
+                1,
+                1,
+                0
+              ]
+            ],
+            [
+              100252
+            ],
+            65536,
+            2
+          ]
+        }
+      ],
+      "exact_nonzero_minor_prime": 65537,
+      "certified_frontier_sha256": "315ca37ee69ef2c22e6fb90443a24e2fe58e8b2d2f366c78d5221462f0937326",
+      "seconds": 2.486113600025419
+    },
+    {
+      "rank": 3,
+      "level": 2,
+      "chart": "mixed",
+      "variant": "hybrid",
+      "front": "compiler-frontier",
+      "raw_max": 1131438246.7043405,
+      "reduced_max": 1131438246.7043405,
+      "frontier_size": 202,
+      "untested_tail": 1035287032.0214869,
+      "counts": {
+        "frontier_patterns_tested": 1,
+        "compatible_irrep_checks": 1,
+        "reduced_patterns": 0
+      },
+      "distinct_irrep_tuples": 1,
+      "frontier_witnesses": [
+        {
+          "index": 7983,
+          "outer": "2,7,0",
+          "soft_weights": [
+            [
+              -2,
+              0,
+              0
+            ],
+            [
+              -2,
+              0,
+              0
+            ],
+            [
+              -2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "price": 1131438246.7043405,
+          "spin_price": 1131438246.7043405,
+          "limiting_block": [
+            [
+              [
+                -2,
+                0,
+                0
+              ],
+              [
+                -2,
+                0,
+                0
+              ],
+              [
+                -2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ]
+            ],
+            [
+              7983
+            ],
+            1,
+            1
+          ]
+        }
+      ],
+      "exact_nonzero_minor_prime": 65537,
+      "certified_frontier_sha256": "d652cc57a9207e7e9ee568049b2ef3adc600686411916d3579b54adb4a88851f",
+      "seconds": 0.1563200000091456
+    },
+    {
+      "rank": 3,
+      "level": 2,
+      "chart": "metric",
+      "variant": "separate",
+      "front": "compiler-frontier",
+      "raw_max": 1526607047.4838853,
+      "reduced_max": 1526607047.4838853,
+      "frontier_size": 103,
+      "untested_tail": 1328322691.8991613,
+      "counts": {
+        "frontier_patterns_tested": 1,
+        "compatible_irrep_checks": 1,
+        "reduced_patterns": 0
+      },
+      "distinct_irrep_tuples": 1,
+      "frontier_witnesses": [
+        {
+          "index": 102654,
+          "outer": "5,0,4",
+          "soft_weights": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              1
+            ],
+            [
+              -1,
+              1,
+              -1
+            ],
+            [
+              -1,
+              1,
+              1
+            ]
+          ],
+          "price": 1526607047.4838853,
+          "spin_price": 1526607047.4838853,
+          "limiting_block": [
+            [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                -1,
+                0,
+                1
+              ],
+              [
+                -1,
+                0,
+                1
+              ],
+              [
+                -1,
+                1,
+                0
+              ],
+              [
+                -1,
+                1,
+                0
+              ]
+            ],
+            [
+              102654
+            ],
+            1,
+            4
+          ]
+        }
+      ],
+      "exact_nonzero_minor_prime": 65537,
+      "certified_frontier_sha256": "10bd5cbff4744ec500197f54bc5090fbee6042bd44a01ba7abd1b3cd5f37b42f",
+      "seconds": 2.3006575999897905
+    },
+    {
+      "rank": 3,
+      "level": 2,
+      "chart": "metric",
+      "variant": "hybrid",
+      "front": "compiler-frontier",
+      "raw_max": 723691919.9218507,
+      "reduced_max": 723691919.9218507,
+      "frontier_size": 1179,
+      "untested_tail": 715911729.827265,
+      "counts": {
+        "frontier_patterns_tested": 1,
+        "compatible_irrep_checks": 1,
+        "reduced_patterns": 0
+      },
+      "distinct_irrep_tuples": 1,
+      "frontier_witnesses": [
+        {
+          "index": 92213,
+          "outer": "4,1,4",
+          "soft_weights": [
+            [
+              -2,
+              -2,
+              -2
+            ],
+            [
+              -1,
+              -3,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              1
+            ],
+            [
+              -1,
+              3,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ]
+          ],
+          "price": 723691919.9218507,
+          "spin_price": 723691919.9218507,
+          "limiting_block": [
+            [
+              [
+                -2,
+                2,
+                0
+              ],
+              [
+                -1,
+                0,
+                1
+              ],
+              [
+                -1,
+                2,
+                1
+              ],
+              [
+                -1,
+                2,
+                1
+              ],
+              [
+                1,
+                2,
+                1
+              ]
+            ],
+            [
+              95280,
+              95280,
+              92213,
+              92244,
+              92244,
+              92213
+            ],
+            57346,
+            114
+          ]
+        }
+      ],
+      "exact_nonzero_minor_prime": 65537,
+      "certified_frontier_sha256": "47fb6c6f18fe9b89accf5c642c6e7dbb4a577a1e35769882fed8a41df89855f8",
+      "seconds": 0.07481010002084076
+    },
+    {
+      "rank": 4,
+      "level": 2,
+      "chart": "mixed",
+      "variant": "separate",
+      "front": "compiler-frontier",
+      "raw_max": 1320463955.1943228,
+      "reduced_max": 1320463955.1943228,
+      "frontier_size": 100,
+      "untested_tail": 1258469636.5400074,
+      "counts": {
+        "frontier_patterns_tested": 1,
+        "compatible_irrep_checks": 1,
+        "reduced_patterns": 0
+      },
+      "distinct_irrep_tuples": 1,
+      "frontier_witnesses": [
+        {
+          "index": 102651,
+          "outer": "3,2,4",
+          "soft_weights": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              1,
+              1
+            ],
+            [
+              -1,
+              1,
+              1
+            ]
+          ],
+          "price": 1320463955.1943228,
+          "spin_price": 1320463955.1943228,
+          "limiting_block": [
+            [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                -1,
+                0
+              ],
+              [
+                -1,
+                1,
+                0
+              ],
+              [
+                -1,
+                1,
+                0
+              ]
+            ],
+            [
+              102651
+            ],
+            1,
+            1
+          ]
+        }
+      ],
+      "exact_nonzero_minor_prime": 65537,
+      "certified_frontier_sha256": "f1230187b4c25dafa709c1ad536c287254b69dde9e0013be2535299f45713831",
+      "seconds": 2.2772824999992736
+    },
+    {
+      "rank": 4,
+      "level": 2,
+      "chart": "mixed",
+      "variant": "hybrid",
+      "front": "compiler-frontier",
+      "raw_max": 1188112064.5834684,
+      "reduced_max": 1188112064.5834684,
+      "frontier_size": 100,
+      "untested_tail": 1150174568.5810509,
+      "counts": {
+        "frontier_patterns_tested": 1,
+        "compatible_irrep_checks": 1,
+        "reduced_patterns": 0
+      },
+      "distinct_irrep_tuples": 1,
+      "frontier_witnesses": [
+        {
+          "index": 7983,
+          "outer": "2,7,0",
+          "soft_weights": [
+            [
+              -2,
+              0,
+              0
+            ],
+            [
+              -2,
+              0,
+              0
+            ],
+            [
+              -2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ],
+          "price": 1188112064.5834684,
+          "spin_price": 1188112064.5834684,
+          "limiting_block": [
+            [
+              [
+                -2,
+                0,
+                0
+              ],
+              [
+                -2,
+                0,
+                0
+              ],
+              [
+                -2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ]
+            ],
+            [
+              7983
+            ],
+            1,
+            1
+          ]
+        }
+      ],
+      "exact_nonzero_minor_prime": 65537,
+      "certified_frontier_sha256": "58e0128391637e0ccec4091d6dfa012d9d1fd35669a4bf6f6ba2769bfecf3219",
+      "seconds": 0.08189299999503419
+    },
+    {
+      "rank": 4,
+      "level": 2,
+      "chart": "metric",
+      "variant": "separate",
+      "front": "compiler-frontier",
+      "raw_max": 1618528786.5340824,
+      "reduced_max": 1618528786.5340824,
+      "frontier_size": 103,
+      "untested_tail": 1417426572.9207268,
+      "counts": {
+        "frontier_patterns_tested": 1,
+        "compatible_irrep_checks": 1,
+        "reduced_patterns": 0
+      },
+      "distinct_irrep_tuples": 1,
+      "frontier_witnesses": [
+        {
+          "index": 102654,
+          "outer": "5,0,4",
+          "soft_weights": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              1
+            ],
+            [
+              -1,
+              1,
+              -1
+            ],
+            [
+              -1,
+              1,
+              1
+            ]
+          ],
+          "price": 1618528786.5340824,
+          "spin_price": 1618528786.5340824,
+          "limiting_block": [
+            [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                -1,
+                0,
+                1
+              ],
+              [
+                -1,
+                0,
+                1
+              ],
+              [
+                -1,
+                1,
+                0
+              ],
+              [
+                -1,
+                1,
+                0
+              ]
+            ],
+            [
+              102654
+            ],
+            1,
+            4
+          ]
+        }
+      ],
+      "exact_nonzero_minor_prime": 65537,
+      "certified_frontier_sha256": "f91b8716e601a96d6ed3f0eb3ee191ba57e3600ac8c74f2870ba439cbee84992",
+      "seconds": 1.8028962999815121
+    },
+    {
+      "rank": 4,
+      "level": 2,
+      "chart": "metric",
+      "variant": "hybrid",
+      "front": "compiler-frontier",
+      "raw_max": 819062112.8287106,
+      "reduced_max": 819062112.8287106,
+      "frontier_size": 1179,
+      "untested_tail": 811077515.5066832,
+      "counts": {
+        "frontier_patterns_tested": 1,
+        "compatible_irrep_checks": 1,
+        "reduced_patterns": 0
+      },
+      "distinct_irrep_tuples": 1,
+      "frontier_witnesses": [
+        {
+          "index": 92213,
+          "outer": "4,1,4",
+          "soft_weights": [
+            [
+              -2,
+              -2,
+              -2
+            ],
+            [
+              -1,
+              -3,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              1
+            ],
+            [
+              -1,
+              3,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ]
+          ],
+          "price": 819062112.8287106,
+          "spin_price": 819062112.8287106,
+          "limiting_block": [
+            [
+              [
+                -2,
+                2,
+                0
+              ],
+              [
+                -1,
+                0,
+                1
+              ],
+              [
+                -1,
+                2,
+                1
+              ],
+              [
+                -1,
+                2,
+                1
+              ],
+              [
+                1,
+                2,
+                1
+              ]
+            ],
+            [
+              95280,
+              95280,
+              92213,
+              92244,
+              92244,
+              92213
+            ],
+            57346,
+            114
+          ]
+        }
+      ],
+      "exact_nonzero_minor_prime": 65537,
+      "certified_frontier_sha256": "d34255a2d37bf526bd34f6acfb069fdd455e6b87f575f3d93ec14a144c97fe0f",
+      "seconds": 0.09102270001312718
+    }
+  ],
+  "seconds": 9.333326900028624
+}

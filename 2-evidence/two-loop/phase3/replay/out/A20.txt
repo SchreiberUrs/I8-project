@@ -1,0 +1,14 @@
+$ cd loop/two-loop-A/work && <python3.12> -B -X utf8 A0020_verify.py
+# exit 1, 0.3 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-A/work/A0020_verify.py", line 107, in <module>
+    ans=replay(SETS[k]) if k in SETS else manifest() if k=='manifest' else check() if k=='check' else None
+                                                                           ^^^^^^^
+  File "<phase3>/loop/two-loop-A/work/A0020_verify.py", line 74, in check
+    f=manifest();assert f==data('manifest')
+                        ^^^^^^^^^^^^^^^^^^^
+AssertionError
+

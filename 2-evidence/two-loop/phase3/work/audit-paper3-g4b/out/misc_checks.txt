@@ -1,0 +1,4 @@
+(1) Gamma^{ij}(delta_jk - Gamma_j Gamma_k/9) = -delta_ik in d=10: True
+(2) s^6+t^6+u^6 = B/4+3D: True
+    438(s^6+t^6+u^6)-53 s^2t^2u^2 = 219/2 B + 1261 D: True
+(3) Psi(O_H)/Phi(O_H) = 1 ; Psi J(V0) coefficient = 0 ; Psi J(U)/Phi J(U) = 1

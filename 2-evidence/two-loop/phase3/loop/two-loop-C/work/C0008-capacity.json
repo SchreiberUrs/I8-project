@@ -1,0 +1,75 @@
+{
+ "prime": 1048573,
+ "line": "lambda = e0 + t e7, lbar = e31 + e24",
+ "results": [
+  {
+   "t": 3,
+   "U_rank": 23,
+   "U_plus_T_rank": 23,
+   "b0_verified_each": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "b0_verified_all": 5,
+   "b0_upperM_each": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "b0_upperM_all": 0,
+   "R1_family": 9,
+   "b1a_DD_directions": 9
+  },
+  {
+   "t": 7,
+   "U_rank": 23,
+   "U_plus_T_rank": 23,
+   "b0_verified_each": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "b0_verified_all": 5,
+   "b0_upperM_each": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "b0_upperM_all": 0,
+   "R1_family": 9,
+   "b1a_DD_directions": 9
+  },
+  {
+   "t": 12345,
+   "U_rank": 23,
+   "U_plus_T_rank": 23,
+   "b0_verified_each": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "b0_verified_all": 5,
+   "b0_upperM_each": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "b0_upperM_all": 0,
+   "R1_family": 9,
+   "b1a_DD_directions": 9
+  }
+ ]
+}

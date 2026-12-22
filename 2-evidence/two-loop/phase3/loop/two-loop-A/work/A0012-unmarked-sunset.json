@@ -1,0 +1,78 @@
+{
+  "tensor_basis": [
+    "r_squared k.l",
+    "r.k r.l"
+  ],
+  "alpha": [
+    297851904,
+    1536
+  ],
+  "beta": [
+    -572189184,
+    -5376
+  ],
+  "tests": [
+    [
+      [
+        1,
+        0
+      ],
+      [
+        297851904,
+        1536
+      ],
+      2.6223654999921564
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        -274337280,
+        -3840
+      ],
+      1.067429099988658
+    ],
+    [
+      [
+        3,
+        1
+      ],
+      [
+        321366528,
+        -768
+      ],
+      2.088879699993413
+    ],
+    [
+      [
+        10,
+        3
+      ],
+      [
+        1261951488,
+        -768
+      ],
+      2.4269734999979846
+    ]
+  ],
+  "rational_scalar_probes": [
+    "-1/79854499296000",
+    "61/4950978956352000"
+  ],
+  "scalar_keys": [
+    3,
+    3
+  ],
+  "residues_trace_H_one_per_endpoint": [
+    "-116991/1736454460",
+    "-1/5199909000"
+  ],
+  "families": [
+    "physical Pauli/Pauli with 81 times each RS numerator",
+    "commuting SUSY FP flux/flux with slash F units"
+  ],
+  "convention": "oriented colorless numerator, no loop/statistics/action/aut factors; p^2=1, coefficient of pi times normal derivative; conformal H full 11D polarization and tangent momentum",
+  "seconds": 8.22899299999699
+}

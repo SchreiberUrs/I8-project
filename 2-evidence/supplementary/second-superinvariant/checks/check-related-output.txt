@@ -1,0 +1,7 @@
+PASS first coefficient of 4.32 by Leibniz variation
+PASS minus three times 4.15 and the positive exact term
+PASS 4.8 minus twice 4.15 retains the magnetic Euler correction
+PASS full transgression at order zero with E0
+PASS full transgression at order one with both Euler residuals
+PASS 4.31, first twelve-form coefficient
+PASS trace normalization 192 (2*pi)^4 I8 = -X8

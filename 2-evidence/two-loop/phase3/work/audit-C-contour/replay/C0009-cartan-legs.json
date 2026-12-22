@@ -1,0 +1,15 @@
+{
+ "prime": 1048573,
+ "monomials": 5984,
+ "quadrics_nonzero": 66,
+ "generators": 2112,
+ "rank_I3": 1760,
+ "dim_cartan_ring_3": 4224,
+ "phi_components": 128,
+ "rank_phi": 128,
+ "rank_I3_plus_phi": 1760,
+ "phi_in_cartan_ideal": true,
+ "rank_pure_ideal_3": 352,
+ "phi_in_pure_ideal": false,
+ "seconds": 19.2
+}

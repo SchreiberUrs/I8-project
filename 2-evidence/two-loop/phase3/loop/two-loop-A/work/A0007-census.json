@@ -1,0 +1,485 @@
+{
+  "rows": [
+    {
+      "n": 4,
+      "physical_composition_groups": [
+        9,
+        6
+      ],
+      "routes": {
+        "(4, 0, 0)": 12,
+        "(3, 1, 0)": 12,
+        "(2, 2, 0)": 6,
+        "(2, 1, 1)": 6
+      },
+      "maximal_graphs": 36,
+      "all_contact_graphs": 257,
+      "balanced_skeleton": {
+        "shape": [
+          2,
+          1,
+          1
+        ],
+        "ordinary": {
+          "4h,0A,0psi": 41,
+          "3h,1A,0psi": 136,
+          "2h,2A,0psi": 237,
+          "1h,3A,0psi": 182,
+          "0h,4A,0psi": 58,
+          "2h,0A,2psi": 307,
+          "1h,1A,2psi": 582,
+          "0h,2A,2psi": 316,
+          "0h,0A,4psi": 76
+        },
+        "marked": {
+          "ghost_and_mark_contact": {
+            "placements": 6,
+            "nonempty": 6,
+            "flows": {
+              "3h,0A,1psi": 1202,
+              "2h,1A,1psi": 3444,
+              "1h,2A,1psi": 3614,
+              "0h,3A,1psi": 1342,
+              "1h,0A,3psi": 1670,
+              "0h,1A,3psi": 1646
+            }
+          },
+          "ghost_contact_other_mark": {
+            "placements": 30,
+            "nonempty": 30,
+            "flows": {
+              "3h,0A,1psi": 4724,
+              "2h,1A,1psi": 13708,
+              "1h,2A,1psi": 13856,
+              "0h,3A,1psi": 4828,
+              "1h,0A,3psi": 6112,
+              "0h,1A,3psi": 5918
+            }
+          },
+          "ghost_standalone_at_mark": {
+            "placements": 7,
+            "nonempty": 7,
+            "flows": {
+              "3h,0A,1psi": 1470,
+              "2h,1A,1psi": 4174,
+              "1h,2A,1psi": 4492,
+              "0h,3A,1psi": 1728,
+              "1h,0A,3psi": 2180,
+              "0h,1A,3psi": 2168
+            }
+          },
+          "ghost_standalone_other_mark": {
+            "placements": 42,
+            "nonempty": 42,
+            "flows": {
+              "3h,0A,1psi": 6860,
+              "2h,1A,1psi": 20108,
+              "1h,2A,1psi": 20936,
+              "0h,3A,1psi": 7592,
+              "1h,0A,3psi": 9524,
+              "0h,1A,3psi": 9360
+            }
+          }
+        }
+      }
+    },
+    {
+      "n": 5,
+      "physical_composition_groups": [
+        12,
+        9
+      ],
+      "routes": {
+        "(5, 0, 0)": 60,
+        "(4, 1, 0)": 60,
+        "(3, 2, 0)": 60,
+        "(3, 1, 1)": 30,
+        "(2, 2, 1)": 30
+      },
+      "maximal_graphs": 240,
+      "all_contact_graphs": 2342,
+      "balanced_skeleton": {
+        "shape": [
+          2,
+          2,
+          1
+        ],
+        "ordinary": {
+          "5h,0A,0psi": 41,
+          "4h,1A,0psi": 170,
+          "3h,2A,0psi": 398,
+          "2h,3A,0psi": 462,
+          "1h,4A,0psi": 297,
+          "0h,5A,0psi": 79,
+          "3h,0A,2psi": 514,
+          "2h,1A,2psi": 1458,
+          "1h,2A,2psi": 1586,
+          "0h,3A,2psi": 618,
+          "1h,0A,4psi": 387,
+          "0h,1A,4psi": 379
+        },
+        "marked": {
+          "ghost_and_mark_contact": {
+            "placements": 7,
+            "nonempty": 7,
+            "flows": {
+              "4h,0A,1psi": 1763,
+              "3h,1A,1psi": 6724,
+              "2h,2A,1psi": 10666,
+              "1h,3A,1psi": 8008,
+              "0h,4A,1psi": 2373,
+              "2h,0A,3psi": 4978,
+              "1h,1A,3psi": 9792,
+              "0h,2A,3psi": 5238,
+              "0h,0A,5psi": 735
+            }
+          },
+          "ghost_contact_other_mark": {
+            "placements": 42,
+            "nonempty": 42,
+            "flows": {
+              "4h,0A,1psi": 8286,
+              "3h,1A,1psi": 32012,
+              "2h,2A,1psi": 49004,
+              "1h,3A,1psi": 34696,
+              "0h,4A,1psi": 9486,
+              "2h,0A,3psi": 22004,
+              "1h,1A,3psi": 42600,
+              "0h,2A,3psi": 21528,
+              "0h,0A,5psi": 2960
+            }
+          },
+          "ghost_standalone_at_mark": {
+            "placements": 8,
+            "nonempty": 8,
+            "flows": {
+              "4h,0A,1psi": 2098,
+              "3h,1A,1psi": 7944,
+              "2h,2A,1psi": 12880,
+              "1h,3A,1psi": 9960,
+              "0h,4A,1psi": 3066,
+              "2h,0A,3psi": 6264,
+              "1h,1A,3psi": 12416,
+              "0h,2A,3psi": 6852,
+              "0h,0A,5psi": 998
+            }
+          },
+          "ghost_standalone_other_mark": {
+            "placements": 56,
+            "nonempty": 56,
+            "flows": {
+              "4h,0A,1psi": 11410,
+              "3h,1A,1psi": 44432,
+              "2h,2A,1psi": 69744,
+              "1h,3A,1psi": 51040,
+              "0h,4A,1psi": 14534,
+              "2h,0A,3psi": 32172,
+              "1h,1A,3psi": 62964,
+              "0h,2A,3psi": 32648,
+              "0h,0A,5psi": 4646
+            }
+          }
+        }
+      }
+    },
+    {
+      "n": 6,
+      "physical_composition_groups": [
+        16,
+        12
+      ],
+      "routes": {
+        "(6, 0, 0)": 360,
+        "(5, 1, 0)": 360,
+        "(4, 2, 0)": 360,
+        "(4, 1, 1)": 180,
+        "(3, 3, 0)": 180,
+        "(3, 2, 1)": 360,
+        "(2, 2, 2)": 60
+      },
+      "maximal_graphs": 1860,
+      "all_contact_graphs": 25527,
+      "balanced_skeleton": {
+        "shape": [
+          2,
+          2,
+          2
+        ],
+        "ordinary": {
+          "6h,0A,0psi": 41,
+          "5h,1A,0psi": 204,
+          "4h,2A,0psi": 597,
+          "3h,3A,0psi": 924,
+          "2h,4A,0psi": 891,
+          "1h,5A,0psi": 474,
+          "0h,6A,0psi": 110,
+          "4h,0A,2psi": 771,
+          "3h,1A,2psi": 2916,
+          "2h,2A,2psi": 4758,
+          "1h,3A,2psi": 3708,
+          "0h,4A,2psi": 1149,
+          "2h,0A,4psi": 1161,
+          "1h,1A,4psi": 2274,
+          "0h,2A,4psi": 1254,
+          "0h,0A,6psi": 127
+        },
+        "marked": {
+          "ghost_and_mark_contact": {
+            "placements": 8,
+            "nonempty": 8,
+            "flows": {
+              "5h,0A,1psi": 2424,
+              "4h,1A,1psi": 11544,
+              "3h,2A,1psi": 24504,
+              "2h,3A,1psi": 27732,
+              "1h,4A,1psi": 16536,
+              "0h,5A,1psi": 4110,
+              "3h,0A,3psi": 11504,
+              "2h,1A,3psi": 33924,
+              "1h,2A,3psi": 36444,
+              "0h,3A,3psi": 13912,
+              "1h,0A,5psi": 5172,
+              "0h,1A,5psi": 5250
+            }
+          },
+          "ghost_contact_other_mark": {
+            "placements": 56,
+            "nonempty": 56,
+            "flows": {
+              "5h,0A,1psi": 13248,
+              "4h,1A,1psi": 64008,
+              "3h,2A,1psi": 131460,
+              "2h,3A,1psi": 140784,
+              "1h,4A,1psi": 77796,
+              "0h,5A,1psi": 17658,
+              "3h,0A,3psi": 59712,
+              "2h,1A,3psi": 173616,
+              "1h,2A,3psi": 176640,
+              "0h,3A,3psi": 62112,
+              "1h,0A,5psi": 24720,
+              "0h,1A,5psi": 24012
+            }
+          },
+          "ghost_standalone_at_mark": {
+            "placements": 9,
+            "nonempty": 9,
+            "flows": {
+              "5h,0A,1psi": 2826,
+              "4h,1A,1psi": 13374,
+              "3h,2A,1psi": 28932,
+              "2h,3A,1psi": 33588,
+              "1h,4A,1psi": 20694,
+              "0h,5A,1psi": 5334,
+              "3h,0A,3psi": 14076,
+              "2h,1A,3psi": 41796,
+              "1h,2A,3psi": 46128,
+              "0h,3A,3psi": 18252,
+              "1h,0A,5psi": 6750,
+              "0h,1A,5psi": 6978
+            }
+          },
+          "ghost_standalone_other_mark": {
+            "placements": 72,
+            "nonempty": 72,
+            "flows": {
+              "5h,0A,1psi": 17532,
+              "4h,1A,1psi": 85260,
+              "3h,2A,1psi": 178920,
+              "2h,3A,1psi": 197052,
+              "1h,4A,1psi": 112680,
+              "0h,5A,1psi": 26628,
+              "3h,0A,3psi": 83196,
+              "2h,1A,3psi": 243972,
+              "1h,2A,3psi": 253596,
+              "0h,3A,3psi": 91896,
+              "1h,0A,5psi": 36612,
+              "0h,1A,5psi": 36000
+            }
+          }
+        }
+      }
+    },
+    {
+      "n": 7,
+      "physical_composition_groups": [
+        20,
+        16
+      ],
+      "routes": {
+        "(7, 0, 0)": 2520,
+        "(6, 1, 0)": 2520,
+        "(5, 2, 0)": 2520,
+        "(5, 1, 1)": 1260,
+        "(4, 3, 0)": 2520,
+        "(4, 2, 1)": 2520,
+        "(3, 3, 1)": 1260,
+        "(3, 2, 2)": 1260
+      },
+      "maximal_graphs": 16380,
+      "all_contact_graphs": 320056,
+      "balanced_skeleton": {
+        "shape": [
+          3,
+          2,
+          2
+        ],
+        "ordinary": {
+          "7h,0A,0psi": 41,
+          "6h,1A,0psi": 238,
+          "5h,2A,0psi": 843,
+          "4h,3A,0psi": 1643,
+          "3h,4A,0psi": 2119,
+          "2h,5A,0psi": 1691,
+          "1h,6A,0psi": 782,
+          "0h,7A,0psi": 159,
+          "5h,0A,2psi": 1085,
+          "4h,1A,2psi": 5133,
+          "3h,2A,2psi": 11198,
+          "2h,3A,2psi": 13106,
+          "1h,4A,2psi": 8119,
+          "0h,5A,2psi": 2099,
+          "3h,0A,4psi": 2725,
+          "2h,1A,4psi": 8075,
+          "1h,2A,4psi": 8934,
+          "0h,3A,4psi": 3539,
+          "1h,0A,6psi": 877,
+          "0h,1A,6psi": 911
+        },
+        "marked": {
+          "ghost_and_mark_contact": {
+            "placements": 9,
+            "nonempty": 9,
+            "flows": {
+              "6h,0A,1psi": 3199,
+              "5h,1A,1psi": 18282,
+              "4h,2A,1psi": 48819,
+              "3h,3A,1psi": 74160,
+              "2h,4A,1psi": 66699,
+              "1h,5A,1psi": 33296,
+              "0h,6A,1psi": 7144,
+              "4h,0A,3psi": 22971,
+              "3h,1A,3psi": 90696,
+              "2h,2A,3psi": 147086,
+              "1h,3A,3psi": 112852,
+              "0h,4A,3psi": 34029,
+              "2h,0A,5psi": 20821,
+              "1h,1A,5psi": 42664,
+              "0h,2A,5psi": 23620,
+              "0h,0A,7psi": 1563
+            }
+          },
+          "ghost_contact_other_mark": {
+            "placements": 72,
+            "nonempty": 72,
+            "flows": {
+              "6h,0A,1psi": 19984,
+              "5h,1A,1psi": 115592,
+              "4h,2A,1psi": 297900,
+              "3h,3A,1psi": 428148,
+              "2h,4A,1psi": 357760,
+              "1h,5A,1psi": 163728,
+              "0h,6A,1psi": 31906,
+              "4h,0A,3psi": 136724,
+              "3h,1A,3psi": 530424,
+              "2h,2A,3psi": 813496,
+              "1h,3A,3psi": 576128,
+              "0h,4A,3psi": 157556,
+              "2h,0A,5psi": 114690,
+              "1h,1A,5psi": 224462,
+              "0h,2A,5psi": 114644,
+              "0h,0A,7psi": 7730
+            }
+          },
+          "ghost_standalone_at_mark": {
+            "placements": 10,
+            "nonempty": 10,
+            "flows": {
+              "6h,0A,1psi": 3668,
+              "5h,1A,1psi": 20852,
+              "4h,2A,1psi": 56660,
+              "3h,3A,1psi": 88040,
+              "2h,4A,1psi": 81468,
+              "1h,5A,1psi": 41968,
+              "0h,6A,1psi": 9310,
+              "4h,0A,3psi": 27512,
+              "3h,1A,3psi": 109328,
+              "2h,2A,3psi": 181508,
+              "1h,3A,3psi": 143568,
+              "0h,4A,3psi": 44796,
+              "2h,0A,5psi": 26384,
+              "1h,1A,5psi": 54984,
+              "0h,2A,5psi": 31366,
+              "0h,0A,7psi": 2120
+            }
+          },
+          "ghost_standalone_other_mark": {
+            "placements": 90,
+            "nonempty": 90,
+            "flows": {
+              "6h,0A,1psi": 25632,
+              "5h,1A,1psi": 149096,
+              "4h,2A,1psi": 391768,
+              "3h,3A,1psi": 577212,
+              "2h,4A,1psi": 496940,
+              "1h,5A,1psi": 235416,
+              "0h,6A,1psi": 47698,
+              "4h,0A,3psi": 183540,
+              "3h,1A,3psi": 717532,
+              "2h,2A,3psi": 1121536,
+              "1h,3A,3psi": 815228,
+              "0h,4A,3psi": 230216,
+              "2h,0A,5psi": 162324,
+              "1h,1A,5psi": 321264,
+              "0h,2A,5psi": 167714,
+              "0h,0A,7psi": 11620
+            }
+          }
+        }
+      }
+    }
+  ],
+  "ordinary_Kphi_xi": [
+    {
+      "q": 0,
+      "K_h": 0,
+      "K_A": 0,
+      "K_psi": 1
+    },
+    {
+      "q": 1,
+      "K_h": 1,
+      "K_A": 1,
+      "K_psi": 2
+    },
+    {
+      "q": 2,
+      "K_h": 2,
+      "K_A": 2,
+      "K_psi": 4
+    },
+    {
+      "q": 3,
+      "K_h": 4,
+      "K_A": 4,
+      "K_psi": 6
+    },
+    {
+      "q": 4,
+      "K_h": 6,
+      "K_A": 6,
+      "K_psi": 9
+    },
+    {
+      "q": 5,
+      "K_h": 9,
+      "K_A": 9,
+      "K_psi": 12
+    },
+    {
+      "q": 6,
+      "K_h": 12,
+      "K_A": 12,
+      "K_psi": 16
+    }
+  ]
+}

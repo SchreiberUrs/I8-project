@@ -1,0 +1,9 @@
+{
+  "allocations": 2059,
+  "integrated_nonzero_weights_by_sector": [
+    3862722,
+    976519
+  ],
+  "order": "Pure boson subset 1..127, increasing submask on spinor 7, then first spinor 7 and 8, then Maxwell and CS. Local shift of last three-form momentum is minus the pure subset momentum. All moments include the scalar short covariance; relative CJS factors and 1/81 have yet to be applied.",
+  "payload_SHA256": "abfd6f483510973cfe1da9b46b6c0d5eb379486b5231aa66161753474d6c805a"
+}

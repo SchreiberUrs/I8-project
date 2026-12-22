@@ -1,0 +1,3 @@
+P8(M(+)-M^T) = -8 e4(M), traceless M: 30/30
+multilinear: e4 -> det(k.x) and P8 -> -8 det(k.x) on rank-one divergence-free pieces: 30/30
+control tr A^4 alone, ratio to det(k.x): 30 distinct values; control c=1/2: 30 distinct values

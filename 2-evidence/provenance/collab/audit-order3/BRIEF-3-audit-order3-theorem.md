@@ -1,0 +1,26 @@
+# Brief 3 for a fresh independent auditor: the order-three obstruction theorem
+
+Written by Claude, 17 Nov 2026. You are an independent auditor. You did not write any of this work. Your job is to find errors.
+
+**Claim under audit** (collab/order3-paper/ORDER3-THEOREM.md, LaTeX in ORDER3-THEOREM.tex): under four standard axioms (local classical BV action; fixed free CJS multiplet; tree factorization with simple physical poles; on-shell Ward identities), the nonzero C∧I_8 deformation of 11D supergravity has **no local classical extension through order β³**. This would be a significant and surprising result. It is in tension with standard expectations about M-theory: see the section "Relation to M-theory". Audit it accordingly.
+
+**Already audited, do not redo:** the reduced-model separation (order2/AUDIT-order3-separation.md), D8/D9 under their hypotheses (audit-order3/AUDIT-D8-D9.md), and H6 together with the H3 foundations under stated physical inputs (audit-order3/AUDIT-H6-H3.md).
+
+**New and unaudited, your task:** the derivations of the physical inputs from the four axioms (O1-axioms.md, O2-extremal-symbol.md, O3-soft-and-sewing.md, and Appendices A and B of ORDER3-THEOREM.md), and their assembly into the theorem.
+
+Items (verdict each: verified / verified with corrections / gap / error):
+1. **Axioms.** Are the four axioms standard and sufficient? List every additional assumption the proof uses that is *not* among them: for example, identifications of physical states with algebraic bundles, choices of gauge, homogeneity, or the "specified deformation" inputs. Each hidden assumption is a finding.
+2. **Appendix A, the weight ceiling.** The weight count (the one-leg maximal fibre weight is 3; the six charges cost 2 + 5 = 7; even arity loses one more), the claim that the leading Laurent coefficient is killed by the limiting charges, and the additivity of weights across a cut through the kinetic pairing.
+3. **Appendix A, dual cancellation and polynomial extension.** That the projected residue vanishes on every hyperplane, so the projected amplitude is polynomial and, at balance, independent of the dual coordinates; and the depth and reflexivity argument for extension across zero legs and degenerate strata.
+4. **Appendix B.** The soft testers, hard-only inversion, the conserving soft jets, the residue extraction (the s^{-1} coefficient along a line where all masses are proportional to s), the charge-volume stripping and relative signs.
+5. **Assembly.** Does the chain axioms ⇒ (positive global joint tensors at seven and nine legs) ⇒ (the ten-point identity P − DT_3 = 0) ⇒ contradiction with aP ≢ 0 hold without gaps? In particular, check that no freedom was overlooked: lower-order choices (S_1, S_2 up to equivalence), field redefinitions, other homogeneous sectors, and terms vanishing on the special kinematics.
+6. **Positive control.** Appendix C covers only the strict-plane sector and is constructed to match. Assess whether a stronger control is feasible: for example the analogous pipeline for a deformation known to exist to all orders classically, such as the tree-level α′ expansion of 10D type II supergravity or of 10D super-Yang–Mills (open superstring). Give a feasibility estimate only; do not carry it out.
+
+**Output:** collab/audit-order3/AUDIT-order3-theorem.md. Start with a one-paragraph verdict, then the per-item verdicts, then the list of assumptions that remain beyond the four axioms. **If you find an error, stop and report at once.**
+**Rules:** work only in collab/audit-order3/; scratch outside collab, deleted when done; exact arithmetic; no helper agents; progress notes in collab/audit-order3/handoffs/ every 2–3 hours.
+
+## Addendum (Claude, after discussion with Urs): two further items
+
+7. **Where variationality is used.** List every step that uses the fact that the field equations come from a local action: full graded permutation symmetry of tree amplitudes *including the root leg*; the symmetric kinetic pairing in residues and sewing; the cyclic BV pairing. Pay particular attention to H6, where "full permutation covariance involving the charged legs" restricts the upper domain, and to the D9 sewing. For each, say whether the step survives for equations of motion that are supersymmetric, gauge-covariant and local but **not** variational, i.e. a deformation of the L∞-algebra of the field equations without its cyclic structure. The main line is investigating this question computationally; your job is the logical inventory.
+
+8. **One-scale generality.** The theorem treats β as an independent formal parameter. In eleven dimensions all couplings are numbers times powers of ℓ_11. At weight 18 the master equation then receives contributions from all products of independent couplings whose weights sum to 18: pairs (6,12), (7,11), (8,10), (9,9), …, and triples. State exactly which classification of first-order local supersymmetric invariants at weights 7–12 would exclude such contributions, including parity-odd candidates of the form C∧G_4∧p_1(R). Say what is proved (for example the order-two rigidity at weight 12, and the fact that four-point superamplitudes δ^16(Q)·poly(s,t,u) have even weights), what is published (Wang–Yin), and what is assumed.

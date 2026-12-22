@@ -1,0 +1,6 @@
+{
+  "command": "B21_odd_metric.py --masks all --rebuild",
+  "end_utc": "2026-11-20T15:04:12+00:00",
+  "seconds": 1136.0282842000015,
+  "start_utc": "2026-11-20T14:45:16+00:00"
+}

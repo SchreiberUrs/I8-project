@@ -1,0 +1,404 @@
+{
+  "rank_lower_bound": 26,
+  "dimension_upper_bound": 26,
+  "patterns": [
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adei",
+        "fgjk",
+        "bhil",
+        "cjkl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "bdei",
+        "fjkl",
+        "cgij",
+        "ahkl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "bdij",
+        "efkl",
+        "gikl",
+        "achj"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "deij",
+        "bckl",
+        "fgkl",
+        "ahij"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "deij",
+        "bfik",
+        "aghl",
+        "cjkl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adij",
+        "bikl",
+        "cejk",
+        "fghl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "bdij",
+        "eikl",
+        "afgh",
+        "cjkl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "dijk",
+        "befl",
+        "acil",
+        "ghjk"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "abde",
+        "fijk",
+        "gijl",
+        "chkl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adei",
+        "bcjk",
+        "fjkl",
+        "ghil"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "bdij",
+        "ackl",
+        "eijk",
+        "fghl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "bdij",
+        "acek",
+        "ijkl",
+        "fghl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "bcij",
+        "adek",
+        "fgil",
+        "hjkl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "dijk",
+        "abef",
+        "ijkl",
+        "cghl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "dijk",
+        "aefi",
+        "bghl",
+        "cjkl"
+      ]
+    },
+    {
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "bghijk",
+        "ghij",
+        "aclm",
+        "dlmn",
+        "efkn"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "bdij",
+        "aefg",
+        "chkl",
+        "ijkl"
+      ]
+    },
+    {
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "dijk",
+        "befl",
+        "cijk",
+        "aghl"
+      ]
+    },
+    {
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "ghijkl",
+        "agmn",
+        "himn",
+        "bcdj",
+        "efkl"
+      ]
+    },
+    {
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "ghijkl",
+        "aghi",
+        "bjmn",
+        "cdmn",
+        "efkl"
+      ]
+    },
+    {
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "ghijkl",
+        "bcdm",
+        "ghmn",
+        "aijk",
+        "efln"
+      ]
+    },
+    {
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "ghijkl",
+        "bghm",
+        "acdn",
+        "ijkl",
+        "efmn"
+      ]
+    },
+    {
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "ghijkl",
+        "ghij",
+        "abmn",
+        "cdek",
+        "flmn"
+      ]
+    },
+    {
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "ghijkl",
+        "ghij",
+        "bckm",
+        "dlmn",
+        "aefn"
+      ]
+    },
+    {
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "ghijkl",
+        "bghm",
+        "cimn",
+        "ajkl",
+        "defn"
+      ]
+    },
+    {
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "ghijkl",
+        "bcdm",
+        "ghin",
+        "efjm",
+        "akln"
+      ]
+    }
+  ],
+  "prime": 2147483629,
+  "pivot_evaluation_rows": [
+    6,
+    8,
+    17,
+    19,
+    28,
+    30,
+    39,
+    41,
+    50,
+    52,
+    61,
+    63,
+    72,
+    74,
+    83,
+    85,
+    94,
+    96,
+    105,
+    107,
+    116,
+    118,
+    127,
+    129,
+    138,
+    140
+  ],
+  "fixture_seed": 81831,
+  "pattern_seed": 82512,
+  "input_sha256": "1580e36e309c4f9b1de8b2561dde4ce81e673516d5a142b8c2e86fec8850401c",
+  "max_intermediate_integer_bound": 12415099488,
+  "seconds": 386.0367774963379
+}

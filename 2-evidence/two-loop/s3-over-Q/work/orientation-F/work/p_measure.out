@@ -1,0 +1,2 @@
+E (Euclidean, weight exp(-S_E/hbar)): frame is Witt (e.f = 1, e.e = f.f = 0): True;  vol_hol / d^11x = 1j;  I = (1j) * integral of vol_hol * L;  its square: (-1+0j)
+M (Minkowski, weight exp(i S_M/hbar)): frame is Witt (e.f = 1, e.e = f.f = 0): True;  vol_hol / d^11x = (-1+0j);  I = ((-0-1j)) * integral of vol_hol * L;  its square: (-1+0j)

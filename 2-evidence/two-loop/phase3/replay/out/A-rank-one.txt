@@ -1,0 +1,10 @@
+$ cd work/strategy/agent-A && <python3.12> -B -X utf8 check_rank_one.py
+# exit 0, 0.0 s
+--- stdout ---
+r=1/64, r^2 times punctured sum lies in [4.928422223, 4.934558161]
+r=64, r^2 times punctured sum lies in [3.289807389, 3.289868478]
+256 shell identities passed; finite Mellin value pi^2/6 versus ordinary pi^2/2.
+CPU seconds: 0.020
+
+--- stderr ---
+

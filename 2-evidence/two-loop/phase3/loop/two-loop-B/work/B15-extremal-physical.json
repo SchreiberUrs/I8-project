@@ -1,0 +1,33 @@
+{
+  "Bose_terms": 362880,
+  "kinematics_and_frame_sha256": "4de0361aef2884bf54547c59116730e2e999372a7d5cf8aa6dc68fb5c23b9d62",
+  "pair_square_sum": "3586596/25",
+  "physical_external_weights": [
+    0,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+  ],
+  "primes": [
+    {
+      "nonzero_Bose_terms": 848,
+      "prime": 1009,
+      "value_on_full_regular_momenta": 464,
+      "value_on_highest_weight_projection": 464
+    },
+    {
+      "nonzero_Bose_terms": 848,
+      "prime": 65537,
+      "value_on_full_regular_momenta": 64924,
+      "value_on_highest_weight_projection": 64924
+    }
+  ],
+  "rational_trial": 0,
+  "regular_proper_splits": 246,
+  "total_boost_weight": 20
+}

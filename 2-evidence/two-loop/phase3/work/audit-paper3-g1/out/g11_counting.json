@@ -1,0 +1,44 @@
+{
+ "solutions_3L+2j=6": [
+  [
+   0,
+   3
+  ],
+  [
+   2,
+   0
+  ]
+ ],
+ "weight_check": true,
+ "one_loop_needs_j": "3/2",
+ "bracket_pairs_at_t6": [
+  [
+   "('1loop', 0)",
+   "('1loop', 0)"
+  ],
+  [
+   "('2loop', 0)",
+   "('tree', 0)"
+  ],
+  [
+   "('tree', 0)",
+   "('tree', 3)"
+  ],
+  [
+   "('tree', 1)",
+   "('tree', 2)"
+  ]
+ ],
+ "bracket_pairs_as_expected": true,
+ "one_loop_gamma_args_half_integral": true,
+ "one_loop_orders": {
+  "0": "1",
+  "1": "5/3",
+  "2": "7/3"
+ },
+ "A1_weights": [
+  15,
+  21
+ ],
+ "bubble_d11_coeff_of_pi^(3/2)": "1/6144"
+}

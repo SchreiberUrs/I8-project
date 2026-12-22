@@ -1,0 +1,26 @@
+PASS model: S0,S1,S2 with lower relations, O != 0, C != 0
+PASS relations: sS1 = 0, sS2 = -1/2(S1,S1)
+PASS t0 order-three equation sB18 + A2 + b^3 O = 0 (by construction)
+PASS t0 sR24 = sA21 + (S1,A2) (signs exact)
+PASS t0 control: sR24 != sA21 - (S1,A2) (wrong sign detected)
+PASS t0 WZ-consistent A21 = -(S1,B18) - b^3 C: sA21 + (S1,A2) = 0 and R24 = 0
+PASS t1 order-three equation sB18 + A2 + b^3 O = 0 (by construction)
+PASS t1 sR24 = sA21 + (S1,A2) (signs exact)
+PASS t1 control: sR24 != sA21 - (S1,A2) (wrong sign detected)
+PASS t1 WZ-consistent A21 = -(S1,B18) - b^3 C: sA21 + (S1,A2) = 0 and R24 = 0
+PASS t2 order-three equation sB18 + A2 + b^3 O = 0 (by construction)
+PASS t2 sR24 = sA21 + (S1,A2) (signs exact)
+PASS t2 control: sR24 != sA21 - (S1,A2) (wrong sign detected)
+PASS t2 WZ-consistent A21 = -(S1,B18) - b^3 C: sA21 + (S1,A2) = 0 and R24 = 0
+PASS ambiguity: H closed, nonzero
+PASS ambiguity: s(S1,H) = 0 for closed H
+PASS ambiguity: (S1,sK) = -s(S1,K) (exact for exact H = sK)
+PASS grade 8: 1/2(Gamma,Gamma)|_{q beta} = (S1,B18) + sB24 + b^3 C (cross term coefficient 1)
+PASS Z = u: ghost number 1
+PASS sZ = (S1,Z) = (S2,Z) = 0
+PASS (P, M2') = 0 at every order beta^0..beta^4
+PASS order-three value unchanged: M2'_0 = -b^3 O
+PASS 1/2(P,P) + q M2' at beta^4 = Z/b^3, i.e. q beta Z != 0 (order four violated)
+PASS Z not in im s + (S1, closed gh0) in the window (rank 140 -> 141)
+
+SUMMARY: 24/24 checks passed

@@ -1,0 +1,35 @@
+{
+  "pinned_inputs": 41,
+  "pinned_versioned_PDFs": 29,
+  "allowed_loop_and_beta_grades": [
+    [
+      0,
+      3
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "strict_opposite_doubled_volume_traces": [
+    32,
+    -32,
+    0
+  ],
+  "offline_generators_replayed": [
+    "geometry",
+    "residues",
+    "angular_face",
+    "cartan",
+    "cubic_face",
+    "finite_model",
+    "finite_koszul"
+  ],
+  "full_two_loop_measurements": 0,
+  "independent_uncompressed_Macaulay": {
+    "field": 2,
+    "rows": 33033,
+    "columns": 12870,
+    "direct_rank_lower_bound_over_Q": 12870
+  }
+}

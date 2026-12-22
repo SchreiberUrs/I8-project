@@ -1,0 +1,18 @@
+{
+  "identity_Q": 787,
+  "homogeneous_uppers": 430,
+  "normalized_reference_read": "1",
+  "binary_support": 231,
+  "parent_support": 357,
+  "common_support": 41,
+  "affine_support": 382,
+  "labels_available": 364,
+  "classical_source_sha256": "c406634df10698e96a124fabbbd43597836eec2ec05fb922325782b814a839b1",
+  "coefficients_sha256": "f628436991d450650fa006c3ced1f6379b885d9a0d5a0a90e6279bee8628495a",
+  "inputs": {
+    "order3-centered-separation.zip": "32f7c29126fba5b1ecacf816a117a83278af0cb06d000e59bfcbe4e9fbf88a83",
+    "gram-common-factor-6.npz": "843e29a825016ea413adae0d0580e306587a1f40e85cd34f15672a85bf15caac",
+    "gram-affine-ward-6.npz": "10630a3d84b3efe3e6fcd3192e47822844452776211e6e4dc59739434676f2b8"
+  },
+  "scope": "upper nine-leg graph coefficient model, not the ambient ghost-one adjoint"
+}

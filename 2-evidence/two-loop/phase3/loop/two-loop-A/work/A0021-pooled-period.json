@@ -1,0 +1,237 @@
+{
+  "rows": [
+    {
+      "valence": 4,
+      "tangent_rank": 3,
+      "coefficients": [
+        5,
+        -7
+      ],
+      "independent_physical_and_FP": [
+        [
+          "-11652198/350091625",
+          "-3566352453897/91923557976250"
+        ],
+        [
+          "-13392091/103977212625",
+          "218349614242/234542958176401875"
+        ]
+      ],
+      "strict_and_normal": [
+        "-17209769393/103977212625",
+        "-12999791393683049/67012273764686250"
+      ],
+      "raw_poly_sizes": [
+        [
+          225,
+          225,
+          80,
+          90
+        ],
+        [
+          292,
+          292,
+          109,
+          109
+        ]
+      ],
+      "merged_monomials": 378,
+      "Gaussian_output_slots": 5,
+      "Gaussian_terms": [
+        155,
+        186,
+        86,
+        176,
+        79
+      ],
+      "projective_keys": {
+        "dirichlet_recurrence_states": 10080,
+        "dirichlet_queries": 1060,
+        "projective_keys": 422
+      },
+      "numerator_seconds": [
+        0.0025304000009782612,
+        0.0004459999909158796
+      ],
+      "merge_seconds": 4.020001506432891e-05,
+      "Gaussian_seconds": 0.0030269999988377094,
+      "projective_seconds": 0.07018589999643154,
+      "seconds": 0.07622950000222772
+    },
+    {
+      "valence": 6,
+      "tangent_rank": 5,
+      "coefficients": [
+        5,
+        -7
+      ],
+      "independent_physical_and_FP": [
+        [
+          "140621365329/35469809375",
+          "1603529716526909/494973004487500"
+        ],
+        [
+          "25251871/592462750",
+          "1460166839555819/234542958176401875"
+        ]
+      ],
+      "strict_and_normal": [
+        "5263184673367/269570551250",
+        "797671918527260719/49377464879242500"
+      ],
+      "raw_poly_sizes": [
+        [
+          2591,
+          2591,
+          753,
+          763
+        ],
+        [
+          2713,
+          2713,
+          800,
+          800
+        ]
+      ],
+      "merged_monomials": 3503,
+      "Gaussian_output_slots": 5,
+      "Gaussian_terms": [
+        1935,
+        2124,
+        739,
+        1894,
+        640
+      ],
+      "projective_keys": {
+        "dirichlet_recurrence_states": 87192,
+        "dirichlet_queries": 7394,
+        "projective_keys": 462
+      },
+      "numerator_seconds": [
+        0.004791200015461072,
+        0.003765500005101785
+      ],
+      "merge_seconds": 0.00014750001719221473,
+      "Gaussian_seconds": 0.04187869999441318,
+      "projective_seconds": 0.4588346999953501,
+      "seconds": 0.5094176000275183
+    },
+    {
+      "valence": 8,
+      "tangent_rank": 6,
+      "coefficients": [
+        5,
+        -7
+      ],
+      "independent_physical_and_FP": [
+        [
+          "68032422603287/539141102500",
+          "2195998190667587671/3860789435002500"
+        ],
+        [
+          "-18074876738753/28073847408750",
+          "2914134237073010513/2345429581764018750"
+        ]
+      ],
+      "strict_and_normal": [
+        "13144711489967311/20685992827500",
+        "13299891128986572954143/4690859163528037500"
+      ],
+      "raw_poly_sizes": [
+        [
+          19461,
+          19461,
+          5867,
+          5484
+        ],
+        [
+          25116,
+          25116,
+          8234,
+          8234
+        ]
+      ],
+      "merged_monomials": 26108,
+      "Gaussian_output_slots": 5,
+      "Gaussian_terms": [
+        15275,
+        17367,
+        6236,
+        17175,
+        6183
+      ],
+      "projective_keys": {
+        "dirichlet_recurrence_states": 150200,
+        "dirichlet_queries": 26497,
+        "projective_keys": 483
+      },
+      "numerator_seconds": [
+        0.038627700007054955,
+        0.033585700002731755
+      ],
+      "merge_seconds": 0.0018614999717101455,
+      "Gaussian_seconds": 0.516494400013471,
+      "projective_seconds": 2.223263299994869,
+      "seconds": 2.813832599989837
+    },
+    {
+      "valence": 10,
+      "tangent_rank": 6,
+      "coefficients": [
+        5,
+        -7
+      ],
+      "independent_physical_and_FP": [
+        [
+          "132195667911330181/1155302362500",
+          "668129913808664280511/117468238387500"
+        ],
+        [
+          "-28723434086939857/266765065875",
+          "-143020318161362901814991/703628874529205625"
+        ]
+      ],
+      "strict_and_normal": [
+        "223328220571633869889/168443084452500",
+        "332197092699139657674929/11124567186232500"
+      ],
+      "raw_poly_sizes": [
+        [
+          90223,
+          90223,
+          33429,
+          31942
+        ],
+        [
+          111313,
+          111313,
+          45204,
+          45204
+        ]
+      ],
+      "merged_monomials": 111858,
+      "Gaussian_output_slots": 5,
+      "Gaussian_terms": [
+        61398,
+        66066,
+        29022,
+        66063,
+        29019
+      ],
+      "projective_keys": {
+        "dirichlet_recurrence_states": 117120,
+        "dirichlet_queries": 16979,
+        "projective_keys": 419
+      },
+      "numerator_seconds": [
+        0.8273520999937318,
+        0.6967623000091407
+      ],
+      "merge_seconds": 0.01339209999423474,
+      "Gaussian_seconds": 8.902045700000599,
+      "projective_seconds": 2.135263300006045,
+      "seconds": 12.574815500003751
+    }
+  ],
+  "scope": "Two different signed CJS/FP words on the same denominators. Independent complete historical integrators supply both rational values. Weighted common-slot sum is formed before either integration phase."
+}

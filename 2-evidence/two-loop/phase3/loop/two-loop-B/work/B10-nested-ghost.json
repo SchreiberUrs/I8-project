@@ -1,0 +1,21 @@
+{
+  "Haar_three_normal_multipole": "second transverse tensor moment of the two external fluxes",
+  "pair_records": 228,
+  "nonzero_pair_records": 173,
+  "rank_two_integrand_checks": 54,
+  "single_pair_unconstrained_difference": "-11264/3",
+  "one_order": [
+    "14/187158982725",
+    "4/147757091625",
+    "14/187158982725"
+  ],
+  "both_orders": "992/2807384740875",
+  "signed_four_vertex_units": "-31/3638370624174000",
+  "inputs": {
+    "B10_nested_ghost.py": "40b8fa52417424ff1be1b0b3ac258361c6788290f6a8ab4768ea01017f09ded8",
+    "B10-nested-quadrature.json": "005669879f7f9f5e23ab4405e7eb58f9b0f227e5068d3966deb2503c747a8580",
+    "B10-ghost-worldline.json": "a1dda5617d6aff00cf1ffc91dd29bacc2beec0a6e966602ddb28f0af8fd9951a",
+    "B10-ghost-projective.json": "3a31bb94e1e156c5c14c616deaa37eea6b40614c5dfc24642eb4c56aa424f047",
+    "B10_ghost_sew.py": "898a4bf0c45d1f7db0251e855505254b30f847d0aa0bfa94f0ea15fedca7461a"
+  }
+}

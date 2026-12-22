@@ -1,0 +1,19 @@
+{
+ "eps0_all_agree": true,
+ "ll_plane2": {
+  "(1, 0, 0)": "1"
+ },
+ "ll_plane10": {
+  "(1, 0, 0)": "1"
+ },
+ "ll_ambient": {
+  "(1, 0, 0)": "35/34"
+ },
+ "ll_regmut": {
+  "(1, 0, 0)": "69/68"
+ },
+ "consistent_with_d4": [
+  true,
+  1712
+ ]
+}

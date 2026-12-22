@@ -1,0 +1,16 @@
+s= -1
+  passes weight test, v,N (2, 4) required q 3 actual q [4]
+v,N (2, 6) qreq 7 sectors (side,tau,q):count {(0, (6, 6), 6): 8, (1, (6, 6), 6): 7}
+  passes weight test, v,N (3, 2) required q 0 actual q [2]
+  passes weight test, v,N (3, 3) required q 2 actual q [3]
+v,N (3, 5) qreq 6 sectors (side,tau,q):count {(0, (7, 7), 6): 7, (1, (7, 7), 6): 5}
+v,N (4, 4) qreq 5 sectors (side,tau,q):count {(0, (8, 8), 6): 5, (1, (8, 8), 6): 4}
+  passes weight test, v,N (5, 1) required q 0 actual q [3]
+v,N (5, 3) qreq 4 sectors (side,tau,q):count {(0, (9, 9), 6): 4, (1, (9, 9), 6): 3}
+v,N (6, 2) qreq 3 sectors (side,tau,q):count {(0, (10, 10), 6): 3, (1, (10, 10), 6): 2}
+v,N (7, 1) qreq 2 sectors (side,tau,q):count {(0, (11, 11), 6): 2, (1, (11, 11), 6): 1}
+v,N (8, 0) qreq 1 sectors (side,tau,q):count {(0, (12, 12), 6): 1, (1, (12, 12), 6): 1}
+kos(3,5,7)= 9 parts 69 43 43 26
+kos(3,5,6)= 8 parts 65 43 39 25
+multiplicity m(3,5,7)= 1
+partitions of 6 and 5: 7 5

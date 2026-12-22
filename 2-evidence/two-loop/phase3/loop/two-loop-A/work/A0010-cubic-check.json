@@ -1,0 +1,38 @@
+[
+  {
+    "frame": 137,
+    "opposite": false,
+    "negative": [
+      0,
+      1
+    ],
+    "helicity_control": "30385086164424828913914697095200000000/1058841"
+  },
+  {
+    "frame": 137,
+    "opposite": true,
+    "negative": [
+      0,
+      1
+    ],
+    "helicity_control": "30385086164424828913914697095200000000/1058841"
+  },
+  {
+    "frame": 137,
+    "opposite": false,
+    "negative": [
+      1,
+      5
+    ],
+    "helicity_control": "6052892856381346419978699145420800000000/117649"
+  },
+  {
+    "frame": 137,
+    "opposite": true,
+    "negative": [
+      1,
+      5
+    ],
+    "helicity_control": "6052892856381346419978699145420800000000/117649"
+  }
+]

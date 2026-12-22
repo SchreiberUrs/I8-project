@@ -1,0 +1,135 @@
+$ cd work/audit-paper3-g2/scripts && <python3.12> -B -X utf8 g25_linear.py ../out/g25_assemble.json
+# exit 0, 0.0 s
+--- stdout ---
+{
+ "paper_GX_column_matches": true,
+ "rank_D9": 4,
+ "rank_D9_GX": 4,
+ "vstar_fills_nine": true,
+ "Dh0_zero_on_nine": true,
+ "3111_B1_over_B0": [
+  "12/7"
+ ],
+ "3111_zero_pattern_equal": true,
+ "dim_left_kernel_D9": 5,
+ "left_kernel_on_GX": [
+  "0",
+  "0",
+  "0",
+  "0",
+  "0"
+ ],
+ "independent_reads": 8,
+ "genuine_membership_conditions_on_minimal_reads": 4,
+ "left_kernel_8_basis": [
+  [
+   "0",
+   "1",
+   "1",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "0",
+   "-1323/10",
+   "-441/10",
+   "0",
+   "-441/10",
+   "1",
+   "0",
+   "0"
+  ],
+  [
+   "4/9",
+   "0",
+   "0",
+   "0",
+   "-1/120",
+   "0",
+   "1",
+   "0"
+  ],
+  [
+   "-44/9",
+   "0",
+   "0",
+   "0",
+   "1/60",
+   "0",
+   "0",
+   "1"
+  ]
+ ],
+ "3210_a_plus_b_plus_c_on_all_columns": [
+  "0",
+  "0",
+  "0",
+  "0",
+  "0",
+  "0",
+  "0",
+  "0",
+  "0"
+ ],
+ "dim_ker_D9": 4,
+ "rank_D10": 5,
+ "rank_D10_GX": 5,
+ "F_residual_of_vstar": "-4096/21",
+ "F_Dh0": "-36864",
+ "shift": "1/189",
+ "vss": [
+  "1/189",
+  "1/42",
+  "1/252",
+  "1/63",
+  "0",
+  "-5/504",
+  "0",
+  "-1/63"
+ ],
+ "vss_equals_paper": true,
+ "vss_fills_ten": true,
+ "fifth_minor_rows_3330_3210abd_F_cols_h1h2h3h4h0": "2877175684489700966400",
+ "inv189_mod_65537": 12830,
+ "genuine_conditions_on_ten_reads": 4,
+ "tenth_read_imposes_new_condition": false,
+ "dim_ker_D10": 3,
+ "ker_D10_basis": [
+  [
+   "63/2",
+   "0",
+   "219/64",
+   "0",
+   "0",
+   "1",
+   "0",
+   "0"
+  ],
+  [
+   "-41/3",
+   "0",
+   "-337/224",
+   "2/7",
+   "2/7",
+   "0",
+   "1",
+   "0"
+  ],
+  [
+   "-41/6",
+   "0",
+   "-337/448",
+   "8/7",
+   "-6/7",
+   "0",
+   "0",
+   "1"
+  ]
+ ]
+}
+
+--- stderr ---
+

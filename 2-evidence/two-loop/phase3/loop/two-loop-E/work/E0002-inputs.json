@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "certificate_sha256": "cd4abb235cb81386e0c4d53b2bab2a96b92f656c582be5c1834472a15e825244",
+  "computational_inputs": {
+    "loop/two-loop-E/work/E0002_cutoff.py": "bad55744ab410f0d2c9958a1f8dbacbb35d3b315a00b0d854d48d54a62495c91",
+    "loop/two-loop-E/work/E0002_flag.py": "de3a0ff0034d0be77b03ce60a56e0413e88c3d37729297c5dbc5e633724eb304",
+    "loop/two-loop-E/work/E0002_pin.py": "74ddcf3661bd3d5bd10423c16b64c9f4067b63c4736ff70e1ed1df136deeee77",
+    "loop/two-loop-E/work/E0002_ghost.py": "6516c3b1ac56b1eeeb49e405d3744ede0e77a637a913886dd559b077e45ce675",
+    "loop/two-loop-E/work/E0002_ghost_jets.py": "9f850161fc5aa142e4418354a83a8a1cbdc003f3f73ac3cf12cb9525a728860a",
+    "loop/two-loop-E/work/E0002_replay.py": "ec2f0acdbd91ddb99514180aafc309d09eec17c745cc28f5d51ddfa1419c8ca1",
+    "loop/two-loop-E/work/E0001_replay.py": "ebdcb35b7763256fcac34e4b676f678c6aafb779d4fb0e67a7094de3ae588743",
+    "loop/two-loop-E/work/E0001_cubic.py": "49da836a7e29a890735258ad740fc8d11140ef1a8ff02315f3a13d3e4b6697ac",
+    "loop/two-loop-A/work/A0016_geometry.py": "efdad027b966a8953a94f17b93a26c373b8153bb57f8ad3169444a8b9b4de90d"
+  },
+  "context_at_capture": {
+    "loop/two-loop-E/inbox/INSTR-E-0002.md": "faefcd7c9a401599a1e08303d5b931c6d048d13b8a1bdc85aefac8c1e8609f40",
+    "loop/two-loop-E/outbox/REPORT-E-0001.md": "85b269cbbb2255e935d8872063abb28765f5f22357e1fc6f7c7f71afb3b090e6",
+    "work/paper3/src/sec-setting.tex": "91384d4d2a5f9f86075f1f1e56ddc07d1d46c0de45b6b284f45de651043f9861",
+    "work/paper3/src/sec-equation.tex": "586ec76af7d3b385d20f65de4698cb43dc174d4ce546725ac0a5b4844cda7a75",
+    "work/audit-C-contour/ALERT.md": "705529d3654febedcc1f1bc11a17fb10d78b3731052a61c599b344b2dd73c32c",
+    "work/audit-C-contour/AUDIT-C-contour.md": "6ad4deda29dc7079f1cdf56de64ee5dd59fbf2084e916e970d47d5dd58564208",
+    "loop/two-loop-E/outbox/NOTE-E-0002-1.md": "991e8ce58583e6029ce87bc1ea73f782fc2a7ff83106f972fcff037d34b42bac",
+    "loop/two-loop-E/outbox/NOTE-E-0002-2.md": "d0d4d681aa791f26b6b7b72130ab2a591bbe715201c0b9f08844019554ccaa11",
+    "loop/two-loop-E/outbox/NOTE-E-0002-3.md": "9ed30b7070fa88a3b3c607187913cb5a8b904402ff9f84e1292b41e9823e7fe1",
+    "loop/two-loop-E/outbox/NOTE-E-0002-4.md": "fc32812089ab65ebd3ab44ed3098c6bfed3188e87e9fcda89da532280d06ccb0",
+    "loop/two-loop-E/outbox/NOTE-E-0002-5.md": "ad376f1f07efb7dfdcffc22538478cce472f58ae58a156a6d54c8bc244a4a7f8",
+    "loop/two-loop-E/outbox/NOTE-E-0002-6.md": "5030c4c604e1d82c905c6becb6b1d4ed8841d92778cf80a6756da5d8c37660e7",
+    "loop/two-loop-C/outbox/REPORT-C-0001.md": "8b70b8bd17d69fb9cf61a2f658c3a3f8a00cebc29aa67e23f27ad6b372a1ab99",
+    "loop/two-loop-C/outbox/REPORT-C-0002.md": "14e0668456b9e6a3f9809508e3756b256ca15be43119e6d2539060f407cf0e3a",
+    "loop/two-loop-C/outbox/REPORT-C-0005.md": "9dafab77c8d30ddb9cacf06a2fc3e4000db0e0d2709a32c878fc7e14b4945914",
+    "loop/two-loop-C/outbox/NOTE-C-0012-1.md": "dfe5416a0c3eb43251971bd5d5d075f59098ec484ff20874575389dcbf4557ba",
+    "loop/two-loop-C/outbox/NOTE-C-0012-2.md": "b10bff8e264d1386b94b0b2d8a61cf4c61e19d700600d01d57bc0daf8b57116d"
+  },
+  "primary_sources": {
+    "pdf/1212.5175v2": {
+      "url": "https://arxiv.org/pdf/1212.5175v2",
+      "sha256": "a9b623d1e5150dc9fdf581400be157c38fe06b839c4abf2734287136d530bc06",
+      "bytes": 596553,
+      "scope": "Cederwall-Karlsson (2.25)-(2.36), (3.1)-(3.14), sections 3 and 4"
+    },
+    "pdf/0912.1814v2": {
+      "url": "https://arxiv.org/pdf/0912.1814v2",
+      "sha256": "49014aad218ef2a7a661ef6b6569907f499fb4a665429ef102b6ed0e556abafe",
+      "bytes": 308690,
+      "scope": "Cederwall (2.9)-(2.14), section 3.5, (4.4)-(4.5)"
+    },
+    "src/0912.1814v2": {
+      "url": "https://arxiv.org/src/0912.1814v2",
+      "sha256": "1a4d99fcc63d53199cfa5b280f7cf1159eab97689dbde018fe5dfaa36cb4cae3",
+      "bytes": 158459,
+      "scope": "versioned source, repeated j in (2.9); the displayed ghost lifts"
+    },
+    "pdf/hep-th/0201151v4": {
+      "url": "https://arxiv.org/pdf/hep-th/0201151v4",
+      "sha256": "04712555c7d830f777a3c0be5afe6fb6f7766e5c803f33d6290d6f3fe2080e49",
+      "bytes": 440212,
+      "scope": "Berkovits (4.21), (4.24)-(4.25)"
+    },
+    "pdf/1105.0127v3": {
+      "url": "https://arxiv.org/pdf/1105.0127v3",
+      "sha256": "803d1aa096db1405adcb94fdf5470f280e5fb19e591368f4e5ad18874f328ca7",
+      "bytes": 414000,
+      "scope": "Movshev (41), Corollaries 24,25,31 and Proposition 27"
+    },
+    "pdf/alg-geom/9508001v2": {
+      "url": "https://arxiv.org/pdf/alg-geom/9508001v2",
+      "sha256": "ca72ffd7a41b79ca07ec7cd819fbd4c1e55bb55a1fb4b43ae38f41b7a33d9155",
+      "bytes": 216246,
+      "scope": "Edidin-Graham section 4.1, Theorem 3"
+    },
+    "pdf/hep-th/0101101v1": {
+      "url": "https://arxiv.org/pdf/hep-th/0101101v1",
+      "sha256": "c794a232d5ad64b378ce64c4ff8880bbdc79b976c16f7dfc2584fd6f3906f2ba",
+      "bytes": 203712,
+      "scope": "Igarashi-Itoh-So, sections 2 and 3, pushforward conditional on UV QME"
+    },
+    "pdf/0705.3160v4": {
+      "url": "https://arxiv.org/pdf/0705.3160v4",
+      "sha256": "0e3f911ce8ad3c14b7d5feb8feb1a25aa05482d4d1a8023dba40770bfda9050e",
+      "bytes": 492578,
+      "scope": "Brennecke-Duetsch, Theorem 7"
+    }
+  }
+}

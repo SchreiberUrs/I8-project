@@ -1,0 +1,5 @@
+block a = 6, six legs (6 forms, 0 vectors), degree 14: dim C = 5; sampling [(106, 5), (211, 5), (310, 5), (412, 5)]   (148 s)
+  delta_V at seven legs: rank 5; dim ker delta_V = 0   (156 s)
+  no five-leg cochains with 6 forms
+  RESULT block a = 6:  dim H(delta_V) = 5 - 5 - 0 = 0
+  seconds: 156

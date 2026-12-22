@@ -1,0 +1,114 @@
+{
+ "degeneration": "p_i=(t s,t c); p_j=(s,b-t^2 c); fixed four spectators; merged momentum s wedge b",
+ "tester": "four equal Q-kernel rows, restrictions (v,0) at i and (0,0) at j; spectators O(t)",
+ "little_scale_at_zero": "diag(2,1/2); required equality at v=1 and v=2, sewn difference is 15 times each unit read",
+ "deductions": "No nonzero seed combination has an individually regular little-invariant pair numerator in this chart. Other pair channels also meet the boundary; the full sum is unconstrained by this argument.",
+ "two_frame_determinant": "-5624363979553128546858149244108124717056000000/7",
+ "frames": [
+  {
+   "seed": 132,
+   "kappa": "-33",
+   "constant_for_unit_tester": [
+    "-77223621210154559078400",
+    "6624385774148614348800"
+   ],
+   "cut_values": [
+    {
+     "t": "1",
+     "tester_scale": "1",
+     "residue": [
+      "-77223621210154559078400",
+      "6624385774148614348800"
+     ]
+    },
+    {
+     "t": "2",
+     "tester_scale": "1",
+     "residue": [
+      "-77223621210154559078400",
+      "6624385774148614348800"
+     ]
+    },
+    {
+     "t": "-1",
+     "tester_scale": "1",
+     "residue": [
+      "-77223621210154559078400",
+      "6624385774148614348800"
+     ]
+    },
+    {
+     "t": "1/3",
+     "tester_scale": "2",
+     "residue": [
+      "-1235577939362472945254400",
+      "105990172386377829580800"
+     ]
+    },
+    {
+     "t": "-2/5",
+     "tester_scale": "3",
+     "residue": [
+      "-6255113318022519285350400",
+      "536575247706037762252800"
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 137,
+   "kappa": "-39",
+   "constant_for_unit_tester": [
+    "-108883495765409738312908800/343",
+    "90363035277925874348851200/2401"
+   ],
+   "cut_values": [
+    {
+     "t": "1",
+     "tester_scale": "1",
+     "residue": [
+      "-108883495765409738312908800/343",
+      "90363035277925874348851200/2401"
+     ]
+    },
+    {
+     "t": "2",
+     "tester_scale": "1",
+     "residue": [
+      "-108883495765409738312908800/343",
+      "90363035277925874348851200/2401"
+     ]
+    },
+    {
+     "t": "-1",
+     "tester_scale": "1",
+     "residue": [
+      "-108883495765409738312908800/343",
+      "90363035277925874348851200/2401"
+     ]
+    },
+    {
+     "t": "1/3",
+     "tester_scale": "2",
+     "residue": [
+      "-1742135932246555813006540800/343",
+      "1445808564446813989581619200/2401"
+     ]
+    },
+    {
+     "t": "-2/5",
+     "tester_scale": "3",
+     "residue": [
+      "-8819563156998188803345612800/343",
+      "7319405857511995822256947200/2401"
+     ]
+    }
+   ]
+  }
+ ],
+ "sha256": {
+  "A0011_soft_pair_limit.py": "927c4a75c6d6093b1e8ab724f70608f011ad856ce9e0c4581739c710ddd6f0f3",
+  "A0011_quintic_cut.py": "a9e96ffd8d51ba192b3e0f558f23b78439fe59f3782b7f23e198da4c2e72ab1e",
+  "A0011-quintic-cut.json": "e583dded2ae77ffce01c2cd356872fa03c63aaa1d690306f2359c0decd80370c"
+ }
+}

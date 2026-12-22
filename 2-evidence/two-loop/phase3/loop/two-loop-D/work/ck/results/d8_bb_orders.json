@@ -1,0 +1,37 @@
+{
+ "prime": 1048573,
+ "line": "lambda(t) = e0 + t e7, lbar = e31 + e24 (C0004_poles.LinePoint)",
+ "shift": 8,
+ "npts": 26,
+ "nchk": 4,
+ "11": {
+  "V": {
+   "t_order": -1,
+   "fit_ok": true
+  },
+  "A": {
+   "t_order": -2,
+   "fit_ok": true
+  },
+  "u": {
+   "t_order": -1,
+   "fit_ok": true
+  },
+  "W": {
+   "t_order": -2,
+   "fit_ok": true
+  },
+  "VW": {
+   "t_order": -3,
+   "fit_ok": true
+  },
+  "VgW": {
+   "t_order": null,
+   "fit_ok": true
+  },
+  "kappaW_zero_all_t": true,
+  "kappaV_equals_c_ksq": true,
+  "kappaV_over_ksq": "-1/2",
+  "seconds": 5.5
+ }
+}

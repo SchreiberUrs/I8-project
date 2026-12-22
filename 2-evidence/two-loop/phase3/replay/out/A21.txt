@@ -1,0 +1,23 @@
+$ cd loop/two-loop-A/work && <python3.12> -B -X utf8 A0021_verify.py
+# exit 1, 0.2 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-A/work/A0021_verify.py", line 114, in <module>
+    z=replay(SETS[s]) if s in SETS else manifest() if s=='manifest' else check() if s=='check' else None
+                                                                         ^^^^^^^
+  File "<phase3>/loop/two-loop-A/work/A0021_verify.py", line 69, in check
+    f=manifest();assert f==data('manifest')
+      ^^^^^^^^^^
+  File "<phase3>/loop/two-loop-A/work/A0021_verify.py", line 67, in manifest
+    return {k:digest(TRACK/k) for k in sorted(refs)}
+              ^^^^^^^^^^^^^^^
+  File "<phase3>/loop/two-loop-A/work/A0019_verify.py", line 176, in digest
+    with path.open('rb') as stream:
+         ^^^^^^^^^^^^^^^
+  File "<python3.12>/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<phase3>/loop/two-loop-A/../two-loop-B/work/B10-flags-boson-0.bin.gz'
+

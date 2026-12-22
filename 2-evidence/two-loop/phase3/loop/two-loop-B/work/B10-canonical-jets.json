@@ -1,0 +1,520 @@
+{
+  "results": {
+    "RS": {
+      "radial_layers": [
+        {
+          "radial_degree": 1,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_matrix_entries": 8326
+        },
+        {
+          "radial_degree": 2,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            0,
+            0,
+            0
+          ],
+          "nonzero_matrix_entries": 31745
+        },
+        {
+          "radial_degree": 3,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            0,
+            0
+          ],
+          "nonzero_matrix_entries": 74528
+        },
+        {
+          "radial_degree": 4,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 123270
+        },
+        {
+          "radial_degree": 5,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 151041
+        },
+        {
+          "radial_degree": 6,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155529
+        },
+        {
+          "radial_degree": 7,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 8,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 9,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 10,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 11,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 12,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 13,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 14,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 15,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 16,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 17,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 18,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 19,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        },
+        {
+          "radial_degree": 20,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            55,
+            69,
+            0
+          ],
+          "nonzero_matrix_entries": 155682
+        }
+      ],
+      "first_order_at_each_flux_degree": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "order_twenty_matrices_sha256": "70286a96f8fe6a458ca94d39e4fcc06167aa859eaf05f67dbe95e67b9ca6f112",
+      "all_finite_matrix_entries_crosschecked": 155682,
+      "finite_reconstruction_sha256": "3fe55b8ced10a8cb40e9b496b26136d31a84cdcbdd9334c4a1a1c5ed1d7517fb"
+    },
+    "boson": {
+      "radial_layers": [
+        {
+          "radial_degree": 1,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_matrix_entries": 3130
+        },
+        {
+          "radial_degree": 2,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            0,
+            0,
+            0
+          ],
+          "nonzero_matrix_entries": 13623
+        },
+        {
+          "radial_degree": 3,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            0,
+            0
+          ],
+          "nonzero_matrix_entries": 30841
+        },
+        {
+          "radial_degree": 4,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            34,
+            0
+          ],
+          "nonzero_matrix_entries": 45048
+        },
+        {
+          "radial_degree": 5,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 50779
+        },
+        {
+          "radial_degree": 6,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51371
+        },
+        {
+          "radial_degree": 7,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 8,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 9,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 10,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 11,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 12,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 13,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 14,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 15,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 16,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 17,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 18,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 19,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        },
+        {
+          "radial_degree": 20,
+          "full_nonzero_subsets": [
+            0,
+            8,
+            26,
+            44,
+            35,
+            0
+          ],
+          "nonzero_matrix_entries": 51419
+        }
+      ],
+      "first_order_at_each_flux_degree": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "order_twenty_matrices_sha256": "e440209cdfaadd03bf5c3559fb66755616f3366bb503cdc3444f78674559c0a2",
+      "all_finite_matrix_entries_crosschecked": 51419,
+      "finite_reconstruction_sha256": "4490248fb8001f9c4c225a6300729d5d1990a1f01359a04ed4e8105a8e683e2e"
+    }
+  },
+  "inputs": {
+    "B10_canonical_jets.py": "67aae408b7ce7a1ac4fdafae159b816b802a52c65bab9cdd13b6b5ff3a085244",
+    "B10-canonical-inverse.json": "e199ccfc1ac3fcd73dc5be055aa23580a98c1df22e751293cbfa475b9ab3a179",
+    "B10-canonical-physical.json": "f13c48f29552de646d0ef36d4df37390b6159e87b72dca457df627b69427f2f0",
+    "B10-ray-parametrix.json": "a6fc4c8096bedc62dd8177247c31f0c529188bcea35741beda4942621a5036cd"
+  }
+}

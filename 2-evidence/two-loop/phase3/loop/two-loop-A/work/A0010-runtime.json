@@ -1,0 +1,22 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows",
+  "machine": "AMD64",
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "numpy": "2.3.5",
+  "sha256": {
+    "python": "9165bc4b4bd49bf9942a5e7b42a171fd46a71b77ca77a1cf574a51657c1b7bb4",
+    "native_jet": "6bad1cd419fb4ceaab456aed98ce3142dcc442a663fd7d45c0a0fcc623a3d4a5",
+    "flint.types.fmpz": "98c1791d1374d067e7af124a7e2235f787ac20a0c784d7e6effaad46c526a53d",
+    "flint.types.fmpq": "b480310ef0126c937170650dce5bc30442b0d6b3cb0560d2751edd93928ce15b",
+    "flint.types.fmpz_mpoly": "cc98e6373791ca6c802ae6d8a03990033f402da6e1ca909a30273b976428b721",
+    "flint.types.fmpq_mpoly": "5ee8fc039915ecbb1a1bca4be6a989e4dae5f446b38f0ed886c02509492ecd25",
+    "numpy._core._multiarray_umath": "34a4e336bc1d5f930866ff527e9f91a1ce290f43cb1e97314ed7acbafa41599b",
+    "libflint.24.0.0-9b2d98b6da8eded35def7bc3b288ff65.dll": "aac725ed1c5dbb74c57230dda97634a87d6475e46acd54b3849d16c134a23e57",
+    "libgcc_s_seh-1-ca70890bbc5723b6d0ea31e9c9cded2b.dll": "4661795a1debb1448f2ccfecc054fc369561f44c616ff3dfa25650327555037f",
+    "libgmp-10-b84ebdfad40b1a203ac4096a9c8425c2.dll": "b84ebdfad40b1a203ac4096a9c8425c288d88f1ebc71e052e048ada8a46975b0",
+    "libmpfr-6-681398cede0f6f27feb0cbd931b38241.dll": "dddd060671cc9adfd6e7c78b44b0daff3957abe9f4831212805aebf4cd7bff05",
+    "libwinpthread-1-f5042e8e3d21edce20c1bc99445f551b.dll": "f5042e8e3d21edce20c1bc99445f551b89212403164e9388d2c6f48d6d6bcb78"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "label": [
+    3,
+    3,
+    2,
+    1
+  ],
+  "basis": "Exact.start at 1000003; symmetrize each indicated scalar column by 1+(01) including graded sign",
+  "joint_cycles": [
+    [
+      1,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -2,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "dual_top_annihilators": [
+    [
+      -4,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "pairing": [
+    [
+      16,
+      0
+    ],
+    [
+      -88,
+      -48
+    ]
+  ],
+  "determinant": -768
+}

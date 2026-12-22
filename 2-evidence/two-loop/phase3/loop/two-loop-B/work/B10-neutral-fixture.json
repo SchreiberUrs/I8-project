@@ -1,0 +1,162 @@
+{
+  "row": 0,
+  "k": [
+    2,
+    -1,
+    3,
+    2,
+    1,
+    1,
+    2,
+    3,
+    4,
+    1,
+    5
+  ],
+  "kinetic_perturbations": [
+    "1/8",
+    "1/3"
+  ],
+  "results": {
+    "FP": {
+      "nonzero_subset_sources": [
+        1,
+        8,
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_nonzero_by_degree": {
+        "1": [
+          [
+            0
+          ],
+          6,
+          "-64/11"
+        ],
+        "2": [
+          [
+            0,
+            2
+          ],
+          13,
+          "256/407"
+        ]
+      },
+      "all_nonzero_vectors_sha256": "30ec2d2ec2ce713d42cac0d862cc510bab8e56cdc3be685d5e32753ce49f0727"
+    },
+    "RS": {
+      "nonzero_subset_sources": [
+        1,
+        8,
+        26,
+        55,
+        69,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_nonzero_by_degree": {
+        "1": [
+          [
+            0
+          ],
+          2,
+          "60"
+        ],
+        "2": [
+          [
+            0,
+            2
+          ],
+          5,
+          "480/481"
+        ],
+        "3": [
+          [
+            0,
+            1,
+            2
+          ],
+          31,
+          "4992/24827"
+        ],
+        "4": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          207,
+          "-40061952/51416717"
+        ]
+      },
+      "all_nonzero_vectors_sha256": "e85319b3e34fcae6c0b3c4f0a841660cbb3951826365ec3a8e873f4c5ea675d5"
+    },
+    "boson": {
+      "nonzero_subset_sources": [
+        1,
+        8,
+        26,
+        44,
+        35,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_nonzero_by_degree": {
+        "1": [
+          [
+            0
+          ],
+          0,
+          "192"
+        ],
+        "2": [
+          [
+            0,
+            2
+          ],
+          5,
+          "98688/5291"
+        ],
+        "3": [
+          [
+            0,
+            2,
+            4
+          ],
+          5,
+          "2463215616/598057603"
+        ],
+        "4": [
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          49,
+          "-1488404575051776/46546333921633"
+        ]
+      },
+      "all_nonzero_vectors_sha256": "afbc23a5741f835bc5a7e63cfe899e4454da8be1dd6889be4568db5924ea00f7"
+    }
+  },
+  "units": "Normalized homogeneous seed at k. CJS units for flux connections as specified in source; ordinary Fourier-symbol convention.",
+  "inputs": {
+    "B10_neutral_fixture.py": "c20b6a30b6e3acaa87fa4505a0551eb3c8f17a2afa364b6aa25891edb2c85e49",
+    "B10_neutral_inverse.py": "b8b79320af80b5860d471c76c2f564d3bf13d0f27ed3f08645cdfa28d60c81fb",
+    "B10-neutral-inverse.json": "771e94560522ac2eba36803be0ee1dcb386a55d1a6e1c5701905b48a1727a2f5",
+    "D9-ordinary-ten-wave.zip": "a4d3649c7eb9e4678d8a3c737086c4b1f517c87d8d658075f2c136410dfac4be",
+    "order3-centered-separation.zip": "32f7c29126fba5b1ecacf816a117a83278af0cb06d000e59bfcbe4e9fbf88a83",
+    "D2-audit.zip": "a8e33ba712707e702e066a89f388e53eb6df6483f5c804991374a006b2b72577"
+  }
+}

@@ -1,0 +1,23 @@
+# two-loop/phase3: evidence for the two-loop paper
+
+This folder holds the evidence cited by `../../../1-papers/I8-two-loop-paper.pdf` (claims `T2-*` in `../../CLAIMS.yaml`). It is a snapshot of the project workspace, packaged on 22 November 2026 by an AI packaging agent (Claude) from a written brief. All results here were produced by AI agents under human direction. **None has been reviewed by human experts.** A few are audited by one AI auditor agent each; most are single-agent results. Forecasts are forecasts, never costs or bounds. Conditional M-theory, IIA or string predictions are not evidence.
+
+## Layout
+The folder mirrors the workspace, so the paths printed in the paper resolve here unchanged:
+- `loop/two-loop-A/` … `two-loop-E/`: the worker tracks (`outbox/` reports and notes, `inbox/` numbered instructions, `work/` scripts, receipts and certificates); `loop/STEERING-curated.md`: the controller's steering log, curated and redacted (see its header); `loop/PROTOCOL.md`: the loop protocol (released verbatim because several replays pin its hash).
+- `work/audit-*`: the reports, scripts and inputs of the paper-3 audits (also copied to `../../audits/`); `work/two-loop-strategy/`, `work/theorist-ultra/`, `work/strategy/agent-A/`, `agent-B/`, `work/fable/`, `work/note9-check/`, `work/six-particle-check/`.
+- `vendor/Codex/`: copies of the private archive modules and data that the replays import (1,565 files, with `MANIFEST-sha256.txt` as produced); see `vendor/README.md`.
+- `replay/`: the replay driver and the record of the replays run at packaging.
+- `REDACTED-HASHES.tsv`: every file changed for this release, with its SHA-256 before and after.
+
+## Snapshot rule
+Cited folders are included with the files last modified up to 22 November 2026, 08:45Z. Explicitly cited files are included regardless of time; four of them are later versions, as they stood at packaging (about 11:00Z): `work/strategy/agent-A/STRATEGY-REPORT.md`, `work/strategy/agent-A/pi3/REPORT-pi3.md`, `work/strategy/agent-B/STRATEGY-REPORT.md`, and the paper's claim proposals `work/paper3/CLAIMS-additions.yaml` (merged into `../../CLAIMS.yaml`). These four files are flagged as later than the snapshot; they were kept in their current versions by decision of 22 November 2026. `work/paper3/CLAIMS-additions.yaml` was corrected once more after packaging (the status of the B4 image minor) and is copied in that version. Scripts and inputs that the cited replays import or load are included when they could be identified (including the agents' instruction files, which several verifiers hash).
+
+## Not included
+Private notes and correspondence; the controller's notes; state, heartbeat, wake-up and lock files; the workers' handoff folders; Windows binaries (`.exe`, `.dll`, `.lib`, `.obj`; their sources are included); virtual environments and third-party tools; third-party papers (PDF), which some replays pin by hash; heavy intermediate data of the worker tracks that no released script or report cites (in particular about 1.3 GB of native B9 outputs); the private two-gigabyte working tree behind `chi9-seven` (`work/two-loop/chi9-seven/work/`); private archive files outside `vendor/`. No file larger than 50 MB is included.
+
+## Redactions
+Absolute local paths were replaced by relative paths, by `vendor/Codex/…` where the target is vendored, or by `<private-archive>/…` where it is not released; the local user name and device name were replaced by `<user>` and `<device>`. Passages about private correspondence were replaced by `[redacted: private correspondence]`, and a few device or account remarks by `[redacted: device/account remark]`. Python scripts that loaded archive files by absolute Windows paths now locate `vendor/` relative to their own location. Personal names were not changed. Because redacted files differ from their recorded hashes, replays that pin input hashes stop at those files; `REDACTED-HASHES.tsv` gives the original hashes for comparison.
+
+## Replays
+To run the cited replays, copy this folder to a directory named `I8-workspace` placed next to a copy of the release folder `I8/` (several scripts reach the release by relative paths such as `../../../../I8/…`). Use Python 3.12 with `numpy`, `sympy`, `scipy`, `mpmath`, `python-flint==0.9.0` and `pypdf`, and run `python3 replay/run_replays.py` from the copied folder. The packaging run (22 November 2026, Linux, Python 3.12.16, NumPy 2.5.5, a per-replay limit of about three minutes) is recorded in `replay/results.jsonl`, with full outputs in `replay/out/`: 86 replays, 58 passed, 26 stopped (mostly at input-hash pins, or on files that are not released), 2 exceeded the time limit. The record lists the reason for each.

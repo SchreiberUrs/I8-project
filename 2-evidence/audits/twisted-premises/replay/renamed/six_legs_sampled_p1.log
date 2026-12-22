@@ -1,0 +1,67 @@
+  block F0V6 m=11 pos=False: monomials 2228, generators 2228 -> dim = 9 (evaluation points 40)
+  sampled block F2V4 m=12 pos=False: sampled 1787 generators, last rank increase at 104 -> dim = 83 (points 160)
+  sampled block F4V2 m=13 pos=False: sampled 1800 generators, last rank increase at 236 -> dim = 70 (points 160)
+  sampled block F6V0 m=14 pos=False: sampled 1800 generators, last rank increase at 7 -> dim = 5 (points 40)
+t 52.0
+  block F0V5 m=10 pos=False: monomials 85, generators 85 -> dim = 0 (evaluation points 40)
+  block F2V3 m=11 pos=False: monomials 618, generators 3343 -> dim = 3 (evaluation points 40)
+  block F4V1 m=12 pos=False: monomials 1374, generators 45122 -> dim = 1 (evaluation points 40)
+t 54.4
+0 {'cochains': 9, 'rank_deltaV': 6, 'deltaV_cocycles': 3, 'deltaV_coboundaries': 0, 'H_deltaV': 3} 54.6
+2 {'cochains': 83, 'rank_deltaV': 80, 'deltaV_cocycles': 3, 'deltaV_coboundaries': 3, 'H_deltaV': 0} 55.9
+4 {'cochains': 70, 'rank_deltaV': 69, 'deltaV_cocycles': 1, 'deltaV_coboundaries': 1, 'H_deltaV': 0} 58.9
+6 {'cochains': 5, 'rank_deltaV': 5, 'deltaV_cocycles': 0, 'deltaV_coboundaries': 0, 'H_deltaV': 0} 59.7
+{"prime": 2147483647, "six_leg_dims": {"0": 9, "2": 83, "4": 70, "6": 5}, "gauge_dims": {"0": 0, "2": 3, "4": 1}, "blocks": {"0": {"cochains": 9, "rank_deltaV": 6, "deltaV_cocycles": 3, "deltaV_coboundaries": 0, "H_deltaV": 3}, "2": {"cochains": 83, "rank_deltaV": 80, "deltaV_cocycles": 3, "deltaV_coboundaries": 3, "H_deltaV": 0}, "4": {"cochains": 70, "rank_deltaV": 69, "deltaV_cocycles": 1, "deltaV_coboundaries": 1, "H_deltaV": 0}, "6": {"cochains": 5, "rank_deltaV": 5, "deltaV_cocycles": 0, "deltaV_coboundaries": 0, "H_deltaV": 0}}, "stacked_cochains": 167, "stacked_rank": 163, "stacked_cocycles": 4, "stacked_coboundaries": 4, "H": 0}
+{
+ "prime": 2147483647,
+ "six_leg_dims": {
+  "0": 9,
+  "2": 83,
+  "4": 70,
+  "6": 5
+ },
+ "gauge_dims": {
+  "0": 0,
+  "2": 3,
+  "4": 1
+ },
+ "blocks": {
+  "0": {
+   "cochains": 9,
+   "rank_deltaV": 6,
+   "deltaV_cocycles": 3,
+   "deltaV_coboundaries": 0,
+   "H_deltaV": 3
+  },
+  "2": {
+   "cochains": 83,
+   "rank_deltaV": 80,
+   "deltaV_cocycles": 3,
+   "deltaV_coboundaries": 3,
+   "H_deltaV": 0
+  },
+  "4": {
+   "cochains": 70,
+   "rank_deltaV": 69,
+   "deltaV_cocycles": 1,
+   "deltaV_coboundaries": 1,
+   "H_deltaV": 0
+  },
+  "6": {
+   "cochains": 5,
+   "rank_deltaV": 5,
+   "deltaV_cocycles": 0,
+   "deltaV_coboundaries": 0,
+   "H_deltaV": 0
+  }
+ },
+ "stacked_cochains": 167,
+ "stacked_rank": 163,
+ "stacked_cocycles": 4,
+ "stacked_coboundaries": 4,
+ "H": 0,
+ "CS_classes": 3,
+ "rank_deltaV_block2_at_pts": 80,
+ "rank_with_deltaF_of_CS": 83,
+ "seconds": 70.3
+}

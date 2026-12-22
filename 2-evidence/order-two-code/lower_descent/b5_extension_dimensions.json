@@ -1,0 +1,94 @@
+{
+  "scope": "Further exact character checks: torsion target and memo's jet sectors.",
+  "spaces": {
+    "z_general": {
+      "dimension": 156,
+      "split": [
+        0,
+        24,
+        106,
+        26
+      ]
+    },
+    "k16_F2W": {
+      "dimension": 30,
+      "split": [
+        0,
+        3,
+        24,
+        3
+      ]
+    },
+    "k16_F2DF": {
+      "dimension": 66,
+      "split": [
+        0,
+        14,
+        40,
+        12
+      ]
+    },
+    "k07_F2rho": {
+      "dimension": 3,
+      "split": [
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    "k07_Wrho": {
+      "dimension": 1,
+      "split": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "k07_DFrho": {
+      "dimension": 0,
+      "split": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "unwanted_rho3": {
+      "dimension": 65,
+      "split": [
+        0,
+        0,
+        28,
+        37
+      ]
+    },
+    "unwanted_FW_rho": {
+      "dimension": 87,
+      "split": [
+        0,
+        0,
+        35,
+        52
+      ]
+    },
+    "unwanted_FDF_rho": {
+      "dimension": 166,
+      "split": [
+        0,
+        5,
+        78,
+        83
+      ]
+    }
+  },
+  "H1_total_degree_6": {
+    "(4, 2, 0, 0, 0)": 429,
+    "(4, 2, 2, 2, 2)": 4290
+  },
+  "H1_total_degree_6_dimension": 4719,
+  "cycle_m15_F2rho_dimension": 31,
+  "cycle_z_Frho2_dimension": 62,
+  "seconds": 0.7677836418151855
+}

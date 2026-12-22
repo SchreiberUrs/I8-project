@@ -1,0 +1,47 @@
+{
+ "pivot_labels": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   2
+  ]
+ ],
+ "checked_minors": 756,
+ "nonzero": 747,
+ "shapes": {
+  "one_origin_21": [
+   9,
+   9,
+   2,
+   1
+  ],
+  "two_origin_3": [
+   8,
+   8,
+   3
+  ],
+  "two_origin_21": [
+   8,
+   8,
+   2,
+   1
+  ],
+  "one_origin_det2": [
+   8,
+   8,
+   2,
+   2,
+   2
+  ],
+  "two_origin_killing": [
+   9,
+   9
+  ]
+ },
+ "inputs": {
+  "B7_frame_transition.py": "690745e2056ad97e731db8925caa61b1ff70cce2f02ab87cdbeafff809d8b4b1"
+ }
+}

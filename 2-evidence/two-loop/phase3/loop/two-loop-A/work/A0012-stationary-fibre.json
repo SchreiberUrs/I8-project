@@ -1,0 +1,40 @@
+{
+  "null_ker_E_gauge_physical": {
+    "metric": [
+      55,
+      11,
+      44
+    ],
+    "form": [
+      129,
+      45,
+      84
+    ],
+    "spinor": [
+      160,
+      32,
+      128
+    ]
+  },
+  "nonnull_ker_E_gauge_physical": {
+    "metric": [
+      11,
+      11,
+      0
+    ],
+    "form": [
+      45,
+      45,
+      0
+    ],
+    "spinor": [
+      32,
+      32,
+      0
+    ]
+  },
+  "codim_origin": 11,
+  "max_resolution_length": 4,
+  "depth_origin_lower": 7,
+  "primary_ghost_eliminates_momentum_conservation_between_physical_slots": true
+}

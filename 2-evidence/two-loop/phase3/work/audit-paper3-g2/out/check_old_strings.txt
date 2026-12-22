@@ -1,0 +1,21 @@
+OK   sec-intro.tex :: single agent (A2); implied by item 9
+OK   sec-classical.tex :: The guaranteed detector of \S\ref{sec:detector} implies a stronger, relative version of th
+OK   sec-seven.tex :: \stL\ The invariant polynomial ghost-one Ward cohomology at relative weight eighteen, in t
+OK   sec-seven.tex :: Evidence: B4. This lower bound applies both to a general candidate anomaly and to \([O]\).
+OK   sec-seven.tex :: \emph{Status.} The upper bound is \stL\ (B5), under the archive's stationary/physical comp
+OK   sec-seven.tex :: A sequence of sharper upper bounds (\(\le756,102,33,13\)) was put on hold by track B itsel
+OK   sec-intro.tex :: lower bound: strategy audit, P7, under the stationary transfer; upper bound: single agent 
+OK   sec-seven.tex :: Given Proposition~\ref{prop:blind}, every consistent seven-field class, including that of 
+OK   sec-seven.tex :: The independent arithmetic used fresh flags at the prime 1013 (minors 443 and 283) and an 
+OK   main.tex :: The first possible detector has seven physical fields, and on all ten seven-field reads co
+OK   sec-intro.tex :: No candidate anomaly exists at four, five or six physical fields. At seven, every complete
+OK   sec-intro.tex :: One rational lower change fills all nine minimal and the first higher seven-field read: \(
+OK   sec-seven.tex :: one \(3330\), four \(3210\) flags, two proportional \(3111\) and two \(3321\)
+OK   sec-seven.tex :: The minimal reads have rank four on the one-origin space, so three directions are unseen t
+OK   sec-seven.tex :: All seven-field reads computed completely so far are blind: \(O\) is removable on them by 
+OK   app-evidence.tex :: \ev{A0011_nine.py}, \ev{A0011_ten.py}; \ev{verify_strategy.py}, \ev{verify_higher_row.py};
+OK   sec-intro.tex :: \item Cancellation \(\Rightarrow\) \(f(r_9\pi_{11}\A)=-b^3\) on the guaranteed detector (T
+OK   sec-intro.tex :: single agent (B4)
+OK   app-evidence.tex :: per report
+OK   sec-intro.tex :: strategy audit, P7 (verified with corrections)
+ALL FOUND 20

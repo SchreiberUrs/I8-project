@@ -1,0 +1,18 @@
+# D-type correspondence test · size checkpoint
+
+All figures count invariant independent top-translation chains. The conserved dimensions follow from the two-momentum Koszul character. The analytic zero-image test is already decided and needs no large run.
+
+| n | largest independent source block sum | largest conserved plane group of chains | scale of largest one-byte explicit basis |
+|---|---:|---:|---:|
+| 7 | 4,281 | 551 | under 3 MB |
+| 8 | 19,930 | 2,295 | 46 MB |
+| 9 | 84,952 | 10,008 | about 0.83 GB |
+| 10 | 378,681 | 39,419 | about 14.3 GB at the largest relevant product |
+
+At n=9,k=10 the symbolic profile elimination estimates a largest front of 538–838 million entries and roughly 26–38 trillion scalar operations for two simple orderings. At n=10,k=9 alone the corresponding estimates are 1.55–2.52 billion entries and 139–193 trillion scalar operations. Actual fill and times depend on pivots. A complete dense pass is outside this formulation-and-small-computation budget and the 5 GB project disk limit. A subset of edge ranks, capped-profile certificates, or a smaller algebraic reduction can be tested independently. The weight-26 full reduction is in progress, with individual middle-degree pilot times around 4–7 minutes. At weight 30 an uncapped k=9 reduction might take roughly 0.5–2 hours with the current ordering and hardware, so preference goes to bounded subproblems. No such full middle pass has been launched at this checkpoint.
+
+**Projected-rank update, 09:58 UTC.** A matrix-free translation projection completed n=9,k=9 in 22 minutes on the first implementation (15 minutes constructing the operators and 6.4 minutes applying and verifying the sample columns). At n=10,k=9 the two adjoint profile patterns each have at most 342,009,462 block entries, compared with 77,491,005 at n=9,k=9. Centered signed bytes and sparse multiplication avoid the dense translation elimination. Allow 30–95 minutes for this single boundary with 1,540 sample columns and stop it within the three-hour overall budget. At n=9 the middle independent patterns are 227,483,100 and 281,383,804 block entries for k=10,11 before compression, with 2,714 and about 4,879 image columns potentially needed. A full sequence can take hours. The current tests already decide the D-image span. Only launch a bounded middle witness if resources permit.
+
+At 10:09 the sparse translation sampler has passed the independent weight-22 control. The remaining weight-30 upper-middle boundary at k=12 has 143,807,671 possible profile entries in each translation direction before deleting zeros. A compressed witness with about 5,140 projected columns and 13,500 coordinate probes is estimated at 25–90 minutes including construction and final finite-field elimination. At k=11 the corresponding estimate is 35–110 minutes. Limit simultaneous work by available memory and stop at the review handoff even if the full higher Betti numbers remain undetermined.
+
+**Weight-34 upper edge, 10:20 UTC.** At k=14 the independent domain is 54,087 and each of the two translation stencils has at most 169,979,587 profile entries before sparsification. The rank needed to eliminate the degree-fourteen group is 8,945. With about 8,960 sampled columns, 32,000 raw coordinate probes, and a final projection to 9,024 rows, storage for the final rank input is about 81 MB in bytes, up to 650 MB in binary64. Based on the weight-30 samplers, allow 20–80 minutes including operator construction and serial rank verification. Middle k=11,12 at weight 34 have over 3.09 and 2.81 billion profile entries per translator before sparsification, and need many more image columns. Their full eliminations do not fit the formulation-and-small-computation time box.

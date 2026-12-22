@@ -1,0 +1,44 @@
+$ cd loop/two-loop-A/work && <python3.12> -B -X utf8 A0010_Q3330.py
+# exit 0, 0.2 s
+--- stdout ---
+{
+  "field": "Q",
+  "flag": [
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      -3
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      -1,
+      2
+    ]
+  ],
+  "angular_attachments": 54,
+  "physical_internal_splits": 540,
+  "regular_polynomial": "0",
+  "ordered_inner_exchange": "0",
+  "oriented_outer_wall": "-36",
+  "fixed_GX": "-36",
+  "homogeneous": [
+    "0",
+    "-1512",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "fixed_minus_h1_over_42": "0"
+}
+
+--- stderr ---
+

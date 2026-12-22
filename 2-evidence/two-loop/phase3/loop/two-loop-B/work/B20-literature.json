@@ -1,0 +1,26 @@
+{
+  "https://arxiv.org/pdf/0806.4600v2": {
+    "bytes": 317625,
+    "sha256": "91759fc24f31a276df90949c1a40a75ae77750b76a2616010b8daec8b4857697"
+  },
+  "https://arxiv.org/pdf/0901.2038v2": {
+    "bytes": 469135,
+    "sha256": "aa1e2341a3a0802e1da8ed6bca2e480da7ce879fd85c7d42eb24f1de04d4cb15"
+  },
+  "https://arxiv.org/pdf/1112.1180v1": {
+    "bytes": 657934,
+    "sha256": "4a64417dc2adb4476895aebd8565b60f4488f66515f4fefcda216d8010711d6e"
+  },
+  "https://arxiv.org/pdf/1606.08171v2": {
+    "bytes": 274183,
+    "sha256": "966b5b5b0be92a69d51e44cefa18876c2ce56adb7e3242aef42f213756e9ef16"
+  },
+  "https://arxiv.org/pdf/hep-ph/0503129v3": {
+    "bytes": 227040,
+    "sha256": "d9ece0ebe6f58c1b977bc9cfb6d92951b0e73f2e1e5ba54aa4967e743a322415"
+  },
+  "https://arxiv.org/pdf/hep-th/9802162v2": {
+    "bytes": 656029,
+    "sha256": "33ce05e674af3264599514a2e835b4e502a64e1d5512133be67c6610c89f887c"
+  }
+}

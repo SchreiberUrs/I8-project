@@ -1,0 +1,15 @@
+{
+  "A22_grouped_orbits": 2,
+  "archived_rank_six_nine_wave_grouped_tariff_per_orbit": 12.576644100015983,
+  "coverage": "Two reversal orbits among 7,476,831 grouped compiled ceilings. On this reading A22 selects the less expensive separate-symbol implementation at its rank-six maximum.",
+  "full_graph_row_tariff": 4932144367.898962,
+  "labelled_twelve_placements_over_pi": "184582561607254598802272449073318776004970097866642303466796875/754196864755818373555321656",
+  "oriented_marks_per_fixed_path": 4,
+  "original_raw_site_SHA256": "9691f3b2c83069862be8abf47de6a3f2267569e47f4dc41f62be099dab513f1a",
+  "physical_path_roles": 3,
+  "signed_orbits_over_pi": [
+    "203688618443890238733015021967101461594681806939852142333984375/9050362377069820482663859872",
+    "55158834923539652957176625393178696805086129597810821533203125/3016787459023273494221286624"
+  ],
+  "two_orbit_tariff": 25.153288200031966
+}

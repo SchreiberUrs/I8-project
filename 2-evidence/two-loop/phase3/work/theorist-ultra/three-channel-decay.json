@@ -1,0 +1,46 @@
+{
+  "interpolation_points": 77,
+  "dimension": 11,
+  "rank_checks": [
+    {
+      "rank": 0,
+      "polynomial_degree_in_r_one_minus_r_at_most": 7,
+      "value_at_one_third": "-23347007/108462116125883520"
+    },
+    {
+      "rank": 2,
+      "polynomial_degree_in_r_one_minus_r_at_most": 8,
+      "value_at_one_third": "6697921127/1244602782544513392000"
+    },
+    {
+      "rank": 4,
+      "polynomial_degree_in_r_one_minus_r_at_most": 9,
+      "value_at_one_third": "-59422476791/117778726474475530464000"
+    },
+    {
+      "rank": 6,
+      "polynomial_degree_in_r_one_minus_r_at_most": 10,
+      "value_at_one_third": "3810473183663/69208921107792266710291200"
+    },
+    {
+      "rank": 8,
+      "polynomial_degree_in_r_one_minus_r_at_most": 11,
+      "value_at_one_third": "-19826377305871/2897283177346777976683390464"
+    },
+    {
+      "rank": 10,
+      "polynomial_degree_in_r_one_minus_r_at_most": 12,
+      "value_at_one_third": "598585665503460847/638488780207796196611602173504000"
+    },
+    {
+      "rank": 12,
+      "polynomial_degree_in_r_one_minus_r_at_most": 13,
+      "value_at_one_third": "-7277239942504008491/52613133901538530746761244037440000"
+    }
+  ],
+  "input_sha256": {
+    "three_channel_decay.py": "6d8580a2c838fb9b121cb3bf808776e6aa86d7c96baeda224dc377a96f092c37",
+    "rooted_compact_cuts.py": "f99d2f073b9f57c2cc38c237fbf2c9e9127f9e1d40a659b4fab231d01ddd653f",
+    "ward_single_cut.py": "beb4f90633e9e4f34e4943b20a307e134d679a9389e92b21259ebdeeb0a43e0e"
+  }
+}

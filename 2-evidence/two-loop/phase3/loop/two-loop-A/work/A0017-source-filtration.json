@@ -1,0 +1,75 @@
+{
+  "restriction": "one general spinor and four limiting smooth-cone tangents",
+  "generator_identity": "2 Y^a(n) Z_ab(v) = - B_ab (v gamma^a n)",
+  "physical_three_form_cases": [
+    {
+      "seed": 17,
+      "null_momentum_modes": [
+        0,
+        5
+      ],
+      "three_form": [
+        1,
+        3,
+        4
+      ],
+      "normal_line_polynomial": [
+        "0",
+        "168",
+        "-24",
+        "-768",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "first_nonzero_order": 1
+    },
+    {
+      "seed": 91,
+      "null_momentum_modes": [
+        2,
+        7
+      ],
+      "three_form": [
+        1,
+        4,
+        8
+      ],
+      "normal_line_polynomial": [
+        "0",
+        "-456",
+        "744",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "first_nonzero_order": 1
+    },
+    {
+      "seed": 531,
+      "null_momentum_modes": [
+        3,
+        8
+      ],
+      "three_form": [
+        2,
+        4,
+        6
+      ],
+      "normal_line_polynomial": [
+        "0",
+        "864",
+        "-4728",
+        "-144",
+        "-864",
+        "0",
+        "0",
+        "0"
+      ],
+      "first_nonzero_order": 1
+    }
+  ]
+}

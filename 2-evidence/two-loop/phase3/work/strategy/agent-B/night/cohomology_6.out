@@ -1,0 +1,10 @@
+cochains:
+   6 legs, 0 forms, degree 11: dim 9  (sampled 445)
+   6 legs, 2 forms, degree 12: dim 83  (sampled 548)
+   6 legs, 4 forms, degree 13: dim 70  (sampled 443)
+   6 legs, 6 forms, degree 14: dim 5  (sampled 402)
+gauge parameters:
+   5 legs, 0 forms, degree 10: dim 0  (sampled 0)
+   5 legs, 2 forms, degree 11: dim 3  (sampled 249)
+   5 legs, 4 forms, degree 12: dim 1  (sampled 316)
+total: dim C = 167, rank delta = 163, cocycles 4, coboundaries 4  ->  dim H = 0    (441 s)

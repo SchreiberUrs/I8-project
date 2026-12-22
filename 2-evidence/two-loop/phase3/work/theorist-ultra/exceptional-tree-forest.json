@@ -1,0 +1,88 @@
+{
+  "checks": [
+    {
+      "n": 4,
+      "left": 0,
+      "prime": 65521,
+      "big_binary_trees": 945,
+      "removed": 387,
+      "compatible_forests": 40,
+      "max_pole": 4,
+      "finite": 63830
+    },
+    {
+      "n": 4,
+      "left": 0,
+      "prime": 65537,
+      "big_binary_trees": 945,
+      "removed": 387,
+      "compatible_forests": 40,
+      "max_pole": 4,
+      "finite": 26529
+    },
+    {
+      "n": 4,
+      "left": 1,
+      "prime": 65521,
+      "big_binary_trees": 105,
+      "removed": 21,
+      "compatible_forests": 4,
+      "max_pole": 1,
+      "finite": 62026
+    },
+    {
+      "n": 4,
+      "left": 1,
+      "prime": 65537,
+      "big_binary_trees": 105,
+      "removed": 21,
+      "compatible_forests": 4,
+      "max_pole": 1,
+      "finite": 59242
+    },
+    {
+      "n": 5,
+      "left": 0,
+      "prime": 65521,
+      "big_binary_trees": 10395,
+      "removed": 3285,
+      "compatible_forests": 48,
+      "max_pole": 4,
+      "finite": 57277
+    },
+    {
+      "n": 5,
+      "left": 0,
+      "prime": 65537,
+      "big_binary_trees": 10395,
+      "removed": 3285,
+      "compatible_forests": 48,
+      "max_pole": 4,
+      "finite": 44035
+    },
+    {
+      "n": 5,
+      "left": 1,
+      "prime": 65521,
+      "big_binary_trees": 945,
+      "removed": 135,
+      "compatible_forests": 4,
+      "max_pole": 1,
+      "finite": 57080
+    },
+    {
+      "n": 5,
+      "left": 1,
+      "prime": 65537,
+      "big_binary_trees": 945,
+      "removed": 135,
+      "compatible_forests": 4,
+      "max_pole": 1,
+      "finite": 7390
+    }
+  ],
+  "inputs": {
+    "exceptional_tree_forest.py": "83c271f59dcdd5039a96758fd0b8df9fca9b46743c05cddf0c2ee1160f857397",
+    "three_cut_susy.py": "11e5dc9f2b2c31ad5c1a396b3f9af2efa6469221faae2c256e29fb3a20b04583"
+  }
+}

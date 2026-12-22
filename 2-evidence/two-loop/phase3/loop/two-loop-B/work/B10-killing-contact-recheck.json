@@ -1,0 +1,34 @@
+{
+  "results": {
+    "1009": {
+      "original": 12,
+      "all_products_sha256": "3e593d5a26ef36797c04f7bc93c0b1c2a43385c5c7a1af31931c9e7a3c115592",
+      "matchings": 3360,
+      "independent_rotated_samples": 8,
+      "Haar": 874
+    },
+    "1013": {
+      "original": 645,
+      "all_products_sha256": "108fb9b19df112ece0e1c9ae88b9b13055df3eb0c6a2f5045455b2d59919197c",
+      "matchings": 3360,
+      "independent_rotated_samples": 8,
+      "Haar": 161
+    },
+    "65537": {
+      "original": 18411,
+      "all_products_sha256": "d21f0ccc19c24a3a03d3afe4d0dbf6a58519712434b0a42049e7c4c7361c975f",
+      "matchings": 3360,
+      "independent_rotated_samples": 8,
+      "Haar": 24472
+    }
+  },
+  "inputs": {
+    "B10_killing_contact_recheck.py": "2ecc182a9ed365d073d90bd9cf9bc08703cacb605545179fc7aca8dc47128403",
+    "B10-killing-contact.json": "fd4b43cfc1165429dbb240d3f9ff6830aef988a0cb42afa049d2db0ee977bf5d",
+    "B10-killing-haar.json": "7e7f9052d0e61f80d4f46831f287acc588bee3d6ff667981f36c0e8fccbf7161",
+    "B10_adapted_contact.py": "e5923db4328ac4052025024d16d34cdeae22f891c07f3d6f1ad2c695f8c8c825",
+    "D9-ordinary-ten-wave.zip": "a4d3649c7eb9e4678d8a3c737086c4b1f517c87d8d658075f2c136410dfac4be",
+    "order3-centered-separation.zip": "32f7c29126fba5b1ecacf816a117a83278af0cb06d000e59bfcbe4e9fbf88a83",
+    "D2-audit.zip": "a8e33ba712707e702e066a89f388e53eb6df6483f5c804991374a006b2b72577"
+  }
+}

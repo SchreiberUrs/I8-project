@@ -1,0 +1,9 @@
+legs (2 forms, 3 vectors), degree 11: delta_V delta_V f = 0 for 4 of 4 random symmetrized monomials
+legs (2 forms, 4 vectors), degree 12: delta_V delta_V f = 0 for 4 of 4 random symmetrized monomials
+legs (4 forms, 1 vectors), degree 12: delta_V delta_V f = 0 for 4 of 4 random symmetrized monomials
+legs (0 forms, 6 vectors), degree 11: delta_V delta_V f = 0 for 4 of 4 random symmetrized monomials
+(monomials with delta_V f = 0 already, for which the check is empty: 2)
+
+real	1m14.652s
+user	1m12.065s
+sys	0m0.032s

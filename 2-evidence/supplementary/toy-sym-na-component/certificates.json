@@ -1,0 +1,23 @@
+{
+  "scripts": {
+    "scripts/census.py": "c3e32f8e190665ba0bd15e7485aebede4281f316d4b5e74a17ba8bcb352e7204",
+    "scripts/component.py": "5b8297c857c40a615cd65d262c719fa3b16e813c6e930a272b7e2d2ada005bf5",
+    "scripts/component_controls.py": "27fa98b09bd70e8bbd571524f1fff2f49c8787fc5346c51aab4ee251f114c52e",
+    "scripts/cubic_control.py": "56373f3dcd5eaa3704ab396b4be7687156efc25970962729eb0c4c657cd47568",
+    "scripts/linear.py": "5958be734f87e38c30f6346b428dfb7f2537f42ea58a3ed5b77c4b5418c010ce",
+    "scripts/regularity.py": "f2fd8a0a2948a424728a445cf4058c1560556b921f43d1e10a9388537947087e",
+    "scripts/soft_chart.py": "43b17f8d3e07eb99a9a4c36e8c4dc42214abded0762620f15d7e09482eea29df",
+    "scripts/spaces.py": "5b263d0898729d8a7b25c12d3f210babc6a57e28fb74610d59c4e1a00b3d2361",
+    "scripts/symbols.py": "d9ce52c99e47a76d217ab94920b1380672658999adff3548ec49a81986e973e6"
+  },
+  "results": {
+    "results/component-controls.json": "6b0bf8b9880304dc130920c44205f9a02558342f45c5718ad2edf345d860f3ab",
+    "results/component-sewing-initial.json": "98749b4cd957dcd0f3c6b35a52927eb2097559cb72480a4d12e99e0ad95d170e",
+    "results/cubic-calibration.json": "eb2ffbf38a5a293f1e7e944930846dff825fcfe924f3fe629c52af65fbd8cd75",
+    "results/initial-attachment.json": "aa30f5e8e3b3c1f1d19654b4d4549baab7e198b6453c7fd0be4dc92a71cc1e83",
+    "results/regularity-soft-root.json": "9d2bdb2787ef6a87f0d1b6e65b9a682c89959bdabaf705804ba2b4bbd880766b",
+    "results/source-census.json": "b971fbe8c6ae2814c287dddefc05f6626ee9dce6d59980b23e1cbd067064dc44",
+    "results/spaces.json": "608ddbc5928da36096c9e6136f89b4a57c8e032d51512a65636953a3900dc938",
+    "results/zero-leg-chart.json": "56ef569165f0f7cbccc17e2c0098077a44ee4234412e13f1b4d5f73e53420dd0"
+  }
+}

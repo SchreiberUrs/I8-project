@@ -1,0 +1,99 @@
+{
+  "normalization": "log det(G_alt) minus log det(G_main), Haar probability on both S2",
+  "explicit_integral_checks": 289,
+  "maximum_angular_spin_per_sphere": 16,
+  "ten_threeform_types": [
+    {
+      "self_dual": 1,
+      "anti_self_dual": 1,
+      "multiplier": "-1",
+      "inverse": "-1"
+    },
+    {
+      "self_dual": 1,
+      "anti_self_dual": 3,
+      "multiplier": "1/9",
+      "inverse": "9"
+    },
+    {
+      "self_dual": 1,
+      "anti_self_dual": 5,
+      "multiplier": "1/90",
+      "inverse": "90"
+    },
+    {
+      "self_dual": 1,
+      "anti_self_dual": 7,
+      "multiplier": "1/350",
+      "inverse": "350"
+    },
+    {
+      "self_dual": 1,
+      "anti_self_dual": 9,
+      "multiplier": "1/945",
+      "inverse": "945"
+    },
+    {
+      "self_dual": 3,
+      "anti_self_dual": 1,
+      "multiplier": "1/9",
+      "inverse": "9"
+    },
+    {
+      "self_dual": 3,
+      "anti_self_dual": 3,
+      "multiplier": "-1/6",
+      "inverse": "-6"
+    },
+    {
+      "self_dual": 3,
+      "anti_self_dual": 5,
+      "multiplier": "1/30",
+      "inverse": "30"
+    },
+    {
+      "self_dual": 3,
+      "anti_self_dual": 7,
+      "multiplier": "1/225",
+      "inverse": "225"
+    },
+    {
+      "self_dual": 5,
+      "anti_self_dual": 1,
+      "multiplier": "1/90",
+      "inverse": "90"
+    },
+    {
+      "self_dual": 5,
+      "anti_self_dual": 3,
+      "multiplier": "1/30",
+      "inverse": "30"
+    },
+    {
+      "self_dual": 5,
+      "anti_self_dual": 5,
+      "multiplier": "-1/15",
+      "inverse": "-15"
+    },
+    {
+      "self_dual": 7,
+      "anti_self_dual": 1,
+      "multiplier": "1/350",
+      "inverse": "350"
+    },
+    {
+      "self_dual": 7,
+      "anti_self_dual": 3,
+      "multiplier": "1/225",
+      "inverse": "225"
+    },
+    {
+      "self_dual": 9,
+      "anti_self_dual": 1,
+      "multiplier": "1/945",
+      "inverse": "945"
+    }
+  ],
+  "unordered_spectrum_count": 9,
+  "matched_upper_sha256": "d7a63fbca1a55482311e72a104dd992c6097e91c617d6b2bca00978ee6f7cdb0"
+}

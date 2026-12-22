@@ -1,0 +1,13 @@
+$ cd work/audit-two-loop-strategy && <python3.12> -B -X utf8 audit_ramond.py
+# exit 0, 0.5 s
+--- stdout ---
+{
+  "dimension": 10,
+  "RR_quadratic_coefficients_all_even_and_odd_degrees": 56320,
+  "mixed_Euler_linear_coefficients": 1210,
+  "mixed_Noether_and_gauge_quadratic_coefficients": 1210,
+  "dilatino_denominator": 8
+}
+
+--- stderr ---
+

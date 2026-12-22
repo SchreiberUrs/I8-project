@@ -1,0 +1,38 @@
+{
+  "identity": "The marked free field contracts with an external mean or with one of the differentiated interaction or source legs. Odd means remain exterior variables.",
+  "inputs": {
+    "form-inverse": [
+      "c31e416b0a2727211181bc4dc21f273b7ef09f269faba316f824cbceb9221bec",
+      "1a9841f477c609a70960a6202606e4629c74bb1cad35cf3c0e1dbf958889e4c5"
+    ],
+    "free": [
+      "784ff4f8e672b04fe3cf681358b7c7e0d4cab361b7d5f22e0725e9014954ced0",
+      "5bbe818eaa9e59e6723769d91072654fc02b7b2e09cf5d409004396159213b4a"
+    ],
+    "open-vertices": [
+      "98157db26d60eff4be3bc858e8d0b298c44e90a9eabfa4436e406556d9ad463c",
+      "b17ac3afcc8fa2254934c4cbbd5c107afedf0d09f55dff4820817be45c608f00"
+    ],
+    "projected-wick": [
+      "3fd9910c8305530801e84564f1f81ff886c2cb4441f2003fa1a451c23d21a8da",
+      "c1e079e6faa5cf7a5bf3c42f8da5939f3994a5cd1c99af72983c9f54dd43f46f"
+    ],
+    "reducible-sources": [
+      "970253cc424d07c9ed5e79c3f58b9019c2dee0c9d5f79cbc85cb742fac2e3b86",
+      "ae43bb42d2ac3d7e2e51bca6b6fc1ad689f3b3bfd9e10a6552ded5beb9abce9b"
+    ],
+    "source-sewing": [
+      "573869269797afd21380e0819306931279d2a5bb07a68f36cf8cb6d3f2d1b578",
+      "17d0ad4aa72340d551f7b28977e114ce628735bed2c8af91c49f1ab4bc7dce25"
+    ]
+  },
+  "nonzero_tests": [
+    1280,
+    2352
+  ],
+  "rooted_tests": [
+    1344,
+    2688
+  ],
+  "scope": "The finite tests cover rooted bosonic and Grassmann signs and six original CJS inverse/source fixtures. The general diagram identity follows by the marked-leg bijection at arbitrary valence."
+}

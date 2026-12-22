@@ -1,0 +1,4 @@
+S_7 on S_(8, 8, 1, 1)(standard 6-dim): dim=277992, trivial mult=41, sign mult=65
+S_7 on S_(9, 9, 2, 2, 1, 1)(standard 6-dim): dim=277992, trivial mult=65, sign mult=41
+S_8 on S_(9, 9, 1, 1)(standard 7-dim): dim=6831825, trivial mult=195, sign mult=119
+S_8 on S_(10, 10, 2, 2, 1, 1)(standard 7-dim): dim=35135100, trivial mult=789, sign mult=877

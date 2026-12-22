@@ -1,0 +1,11 @@
+Witt permutation 20 inversions, tau=-i dV_E=+dV_L
+32 spin states and 1024 bilinear pairs, Majorana, positive norm and spin lift OK
+master phase families, dual and gauge signs OK
+branch 1 loop ratio 1 two-loop ratio 1, real-volume coefficient -1
+branch -1 loop ratio -1 two-loop ratio 1, real-volume coefficient -1
+sunset C * pi^10 1/1732417478354534400 traceless ratio 11/87 trace covariance in metric units -22/9
+imaginary Ward coefficient modulus / |t e nu^2 C| 275/609
+two density 2 vertices, output density 20 x,T symbol q^10 p.x
+two density 8 vertices, output density 32 x,T symbol q^16 p.x
+two density 14 vertices, output density 44 x,T symbol q^22 p.x
+All finite checks pass

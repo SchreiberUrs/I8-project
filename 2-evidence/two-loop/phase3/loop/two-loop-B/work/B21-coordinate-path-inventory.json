@@ -1,0 +1,98 @@
+{
+  "HCC_null_masks": [
+    111,
+    119,
+    123,
+    125,
+    126,
+    127
+  ],
+  "additional_zeros_over_two_slot_weights": [
+    0,
+    0,
+    0
+  ],
+  "all_null_word_counts": [
+    367,
+    358,
+    11
+  ],
+  "central_HH": 243,
+  "definition": "Propagate exact Python integer bitsets of 66, 165 or 352 Cartesian components through each measured polynomial Hessian and the actual free numerator. At unknown vertices retain all weight-allowed coordinates. The independent three-path graph product and all physical and ghost Burnside quotients first reproduce the archived weight-only result exactly. Every new physical path count is bounded separately by its parent species/mask count. All measured low-grade words are checked forward and backward, and the single-null-transfer inclusion/exclusion is repeated on the same coordinate path program.",
+  "explicit_grouped_word_checks_SHA256": "1d35203557faef1fd5c6da66c827fff7692ba3c471e96c29d5fff84a63469f13",
+  "extra_null_words": [
+    359,
+    353,
+    0
+  ],
+  "grouped_one_two_three": [
+    1,
+    245,
+    9443
+  ],
+  "intersection_with_final_explicit_sews": [
+    8,
+    5,
+    11
+  ],
+  "measured_free_FP": 47,
+  "measured_free_physical": 110,
+  "null_subsets_inclusion_exclusion": [
+    [
+      11,
+      11,
+      1
+    ],
+    [
+      39,
+      28,
+      1
+    ],
+    [
+      54,
+      45,
+      2
+    ],
+    [
+      54,
+      45,
+      2
+    ],
+    [
+      54,
+      45,
+      2
+    ],
+    [
+      54,
+      45,
+      2
+    ],
+    [
+      52,
+      51,
+      3
+    ],
+    [
+      52,
+      51,
+      3
+    ],
+    [
+      48,
+      68,
+      2
+    ],
+    [
+      48,
+      68,
+      2
+    ]
+  ],
+  "odd_metric": 1728,
+  "physical_FP_grouped_totals": [
+    1249012553,
+    344689628,
+    6734179
+  ]
+}

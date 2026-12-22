@@ -1,0 +1,42 @@
+{
+ "normalization": 7,
+ "verified_against_second_Q_implementation": 3,
+ "homogeneous": [
+  [
+   "0",
+   "672",
+   "0",
+   "3024",
+   "2268",
+   "0",
+   "-1512",
+   "-1512"
+  ],
+  [
+   "0",
+   "-7392",
+   "0",
+   "-6048",
+   "-4536",
+   "0",
+   "3024",
+   "3024"
+  ]
+ ],
+ "GX_polynomial": [
+  "72",
+  "-144"
+ ],
+ "GX_wall": [
+  "16",
+  "-176"
+ ],
+ "GX": [
+  "88",
+  "-320"
+ ],
+ "inputs": {
+  "B6-3321-rational-dual-0.json": "f402685c7e7efb76c196274d77b98ef10f34c42c63b56e9dbf053cb071fb1e97",
+  "B6-3321-Q-poles-0.json": "09daaea06c4a24402b91e1d886ff968dbafb17992d6f7b321e77d34fdf30ea8c"
+ }
+}

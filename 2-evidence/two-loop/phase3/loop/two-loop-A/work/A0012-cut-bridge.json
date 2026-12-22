@@ -1,0 +1,27 @@
+{
+  "common_null_covector": [
+    1,
+    1,
+    1,
+    1,
+    -11
+  ],
+  "regular_cut_recoil_pairs": 5511,
+  "sampled_root": 0,
+  "full_rational_columns": [
+    120,
+    55,
+    320
+  ],
+  "physical_and_gauge_by_species": [
+    84,
+    36,
+    44,
+    11,
+    128,
+    16
+  ],
+  "physical_sum": 256,
+  "free_gauge_remainder_sum": 63,
+  "assumptions": "one closed classical daughter, simple de Donder/form/RS numerator, full 11D kinetic state pairing"
+}

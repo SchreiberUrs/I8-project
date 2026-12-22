@@ -1,0 +1,66 @@
+{
+ "prime": 1048573,
+ "s": 2,
+ "t0": 5,
+ "rank_U": 23,
+ "k_e^2": 928699,
+ "slot0": {
+  "V_e": {
+   "in_spanU": false,
+   "nonzero": 32
+  },
+  "AgV_CK": {
+   "in_spanU": true,
+   "nonzero": 26
+  },
+  "AgV_BG": {
+   "in_spanU": true,
+   "nonzero": 0
+  },
+  "dAgV": {
+   "in_spanU": true,
+   "nonzero": 26
+  },
+  "u_dV": {
+   "in_spanU": true,
+   "nonzero": 26
+  },
+  "W_CK": {
+   "in_spanU": true,
+   "nonzero": 26
+  }
+ },
+ "slot1": {
+  "V_e": {
+   "in_spanU": false,
+   "nonzero": 32
+  },
+  "AgV_CK": {
+   "in_spanU": true,
+   "nonzero": 0
+  },
+  "AgV_BG": {
+   "in_spanU": true,
+   "nonzero": 0
+  },
+  "dAgV": {
+   "in_spanU": true,
+   "nonzero": 0
+  },
+  "u_dV": {
+   "in_spanU": false,
+   "nonzero": 32
+  },
+  "W_CK": {
+   "in_spanU": false,
+   "nonzero": 32
+  }
+ },
+ "delta2_slots01": {
+  "in_spanU": true,
+  "nonzero": 14,
+  "tangent": true,
+  "kappa": 0,
+  "seconds": 71.4
+ }
+}

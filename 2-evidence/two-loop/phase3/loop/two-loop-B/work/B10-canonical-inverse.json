@@ -1,0 +1,67 @@
+{
+  "results": {
+    "RS": {
+      "dimension": 352,
+      "full_nonzero_subsets": [
+        0,
+        8,
+        26,
+        55,
+        69,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_nonzero_matrix_entries_by_degree": [
+        0,
+        11442,
+        40811,
+        76428,
+        27001,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonzero_terms_in_surviving_subset_equations": 486,
+      "full_matrix_sha256": "3fe55b8ced10a8cb40e9b496b26136d31a84cdcbdd9334c4a1a1c5ed1d7517fb",
+      "unrotated_all_subset_source_sha256": "e85319b3e34fcae6c0b3c4f0a841660cbb3951826365ec3a8e873f4c5ea675d5"
+    },
+    "boson": {
+      "dimension": 231,
+      "full_nonzero_subsets": [
+        0,
+        8,
+        26,
+        44,
+        35,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_nonzero_matrix_entries_by_degree": [
+        0,
+        3546,
+        14689,
+        24080,
+        9104,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonzero_terms_in_surviving_subset_equations": 666,
+      "full_matrix_sha256": "4490248fb8001f9c4c225a6300729d5d1990a1f01359a04ed4e8105a8e683e2e",
+      "unrotated_all_subset_source_sha256": "afbc23a5741f835bc5a7e63cfe899e4454da8be1dd6889be4568db5924ea00f7"
+    }
+  },
+  "point": "full open matrices of G(k)G0(k)^-1, all 256 neutral subsets, fixture 0, as in B10 neutral fixture",
+  "inputs": {
+    "B10_canonical_inverse.py": "07c4ccac4359ab6f10e09bc8cb19a1f46b1910c8e4aae756aa2ba475a46b086d",
+    "B10-canonical-physical.json": "f13c48f29552de646d0ef36d4df37390b6159e87b72dca457df627b69427f2f0",
+    "B10-neutral-fixture.json": "682fda0c5794f9c2f337c20f2fa3a0ded515ffafa519836a293367bd5d6b6a91",
+    "B10-ray-parametrix.json": "a6fc4c8096bedc62dd8177247c31f0c529188bcea35741beda4942621a5036cd"
+  }
+}

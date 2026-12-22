@@ -1,0 +1,884 @@
+{
+  "E0004_uv.py": {
+    "quadratic_projection_samples": [
+      0,
+      0,
+      1,
+      6
+    ],
+    "ordinary_cubic": [
+      {
+        "j": 4,
+        "lines": 7,
+        "loop_R": 8,
+        "total_differential_order": 22,
+        "required_normal_D": 18,
+        "duplicate_cost": 2,
+        "hard_degree": 2,
+        "even_integrated_degree": 2,
+        "offset_from_2d": -12
+      },
+      {
+        "j": 5,
+        "lines": 8,
+        "loop_R": 9,
+        "total_differential_order": 25,
+        "required_normal_D": 18,
+        "duplicate_cost": 3,
+        "hard_degree": 4,
+        "even_integrated_degree": 4,
+        "offset_from_2d": -12
+      },
+      {
+        "j": 6,
+        "lines": 9,
+        "loop_R": 10,
+        "total_differential_order": 28,
+        "required_normal_D": 18,
+        "duplicate_cost": 3,
+        "hard_degree": 7,
+        "even_integrated_degree": 6,
+        "offset_from_2d": -12
+      },
+      {
+        "j": 7,
+        "lines": 10,
+        "loop_R": 11,
+        "total_differential_order": 31,
+        "required_normal_D": 18,
+        "duplicate_cost": 4,
+        "hard_degree": 9,
+        "even_integrated_degree": 8,
+        "offset_from_2d": -12
+      },
+      {
+        "j": 8,
+        "lines": 11,
+        "loop_R": 12,
+        "total_differential_order": 34,
+        "required_normal_D": 18,
+        "duplicate_cost": 4,
+        "hard_degree": 12,
+        "even_integrated_degree": 12,
+        "offset_from_2d": -10
+      }
+    ],
+    "four_point_minimal_r11": [
+      [
+        3,
+        8,
+        4
+      ]
+    ],
+    "minimal_sector_hard_momenta": 0,
+    "one_extra_different_b_and_den": {
+      "j": 4,
+      "lines": 7,
+      "loop_R": 8,
+      "total_differential_order": 24,
+      "required_normal_D": 18,
+      "duplicate_cost": 2,
+      "hard_degree": 4,
+      "even_integrated_degree": 4,
+      "offset_from_2d": -12
+    },
+    "scalar_control": {
+      "d": 11,
+      "line_powers": [
+        2,
+        5,
+        5
+      ],
+      "overall_UV_degree": -2,
+      "subgraph_UV_degrees": [
+        -3,
+        -3,
+        -9
+      ],
+      "exact_integral": "pi^12/(2016*p^2)",
+      "coefficient": "1/2016",
+      "derivation": "two convergent Euler beta integrals; unnormalised d^11k d^11l"
+    },
+    "toy_order_witness": {
+      "(1, 0, 0, 1)": {
+        "2": 1
+      },
+      "(0, 1, 1, 0)": {},
+      "(1, 1, 1, 1)": {
+        "2": 1
+      },
+      "(1, 0, 1, 0)": {},
+      "(0, 1, 0, 1)": {}
+    }
+  },
+  "E0004_faces.py": {
+    "saturated_two_power_candidates": [
+      {
+        "b": {
+          "b0": 2,
+          "b1DD": 3,
+          "b2ND": 2
+        },
+        "R": {
+          "R1": 8
+        },
+        "N_hits": 2,
+        "DD_hits": 0
+      },
+      {
+        "b": {
+          "b0": 1,
+          "b1DD": 5,
+          "b2ND": 1
+        },
+        "R": {
+          "R1": 8
+        },
+        "N_hits": 1,
+        "DD_hits": 1
+      },
+      {
+        "b": {
+          "b0": 1,
+          "b1DD": 4,
+          "b1Np": 1,
+          "b2ND": 1
+        },
+        "R": {
+          "R1": 8
+        },
+        "N_hits": 2,
+        "DD_hits": 0
+      },
+      {
+        "b": {
+          "b0": 1,
+          "b1DD": 4,
+          "b2ND": 2
+        },
+        "R": {
+          "R0": 1,
+          "R1": 7
+        },
+        "N_hits": 2,
+        "DD_hits": 0
+      },
+      {
+        "b": {
+          "b1DD": 7
+        },
+        "R": {
+          "R1": 8
+        },
+        "N_hits": 0,
+        "DD_hits": 2
+      },
+      {
+        "b": {
+          "b1DD": 6,
+          "b1Np": 1
+        },
+        "R": {
+          "R1": 8
+        },
+        "N_hits": 1,
+        "DD_hits": 1
+      },
+      {
+        "b": {
+          "b1DD": 6,
+          "b2ND": 1
+        },
+        "R": {
+          "R0": 1,
+          "R1": 7
+        },
+        "N_hits": 1,
+        "DD_hits": 1
+      },
+      {
+        "b": {
+          "b1DD": 5,
+          "b1Np": 2
+        },
+        "R": {
+          "R1": 8
+        },
+        "N_hits": 2,
+        "DD_hits": 0
+      },
+      {
+        "b": {
+          "b1DD": 5,
+          "b1Np": 1,
+          "b2ND": 1
+        },
+        "R": {
+          "R0": 1,
+          "R1": 7
+        },
+        "N_hits": 2,
+        "DD_hits": 0
+      },
+      {
+        "b": {
+          "b1DD": 5,
+          "b2ND": 2
+        },
+        "R": {
+          "R0": 2,
+          "R1": 6
+        },
+        "N_hits": 2,
+        "DD_hits": 0
+      }
+    ],
+    "quad_requires_effective_internal_r": 15,
+    "external_T_max_original_D": 17,
+    "schwinger_test": {
+      "H": "309/11",
+      "mixed_covariance": "-1/44",
+      "scalar_log_coefficient": "3038873787/117128",
+      "quadratic_log_coefficient": "27349864083/25768160",
+      "scaling_degrees": [
+        8,
+        10
+      ]
+    },
+    "hard_cycles": {
+      "(3, 3, 1)": {
+        "hard_edges": [
+          4,
+          4,
+          6
+        ],
+        "ordinary_11d_subdegrees_at_h2": [
+          5,
+          5,
+          1
+        ],
+        "doubled_line_hard_11d_at_h4": [
+          5,
+          5,
+          1
+        ],
+        "doubled_line_soft_11d_at_h4": [
+          7,
+          7,
+          3
+        ]
+      },
+      "(3, 2, 2)": {
+        "hard_edges": [
+          4,
+          5,
+          5
+        ],
+        "ordinary_11d_subdegrees_at_h2": [
+          5,
+          3,
+          3
+        ],
+        "doubled_line_hard_11d_at_h4": [
+          5,
+          3,
+          3
+        ],
+        "doubled_line_soft_11d_at_h4": [
+          7,
+          5,
+          5
+        ]
+      },
+      "(4, 2, 1)": {
+        "hard_edges": [
+          3,
+          5,
+          6
+        ],
+        "ordinary_11d_subdegrees_at_h2": [
+          7,
+          3,
+          1
+        ],
+        "doubled_line_hard_11d_at_h4": [
+          7,
+          3,
+          1
+        ],
+        "doubled_line_soft_11d_at_h4": [
+          9,
+          5,
+          3
+        ]
+      },
+      "(5, 1, 1)": {
+        "hard_edges": [
+          2,
+          6,
+          6
+        ],
+        "ordinary_11d_subdegrees_at_h2": [
+          9,
+          1,
+          1
+        ],
+        "doubled_line_hard_11d_at_h4": [
+          9,
+          1,
+          1
+        ],
+        "doubled_line_soft_11d_at_h4": [
+          11,
+          3,
+          3
+        ]
+      }
+    }
+  },
+  "E0004_plucker.py": {
+    "eta": "128",
+    "barred_tangents": 23,
+    "rank_projective_plucker": 15,
+    "kernel": 8,
+    "active_tangent_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "null_plane_pivots": [
+      3,
+      4
+    ],
+    "arbitrary_five_form_dimension": 462,
+    "three_form_nonzero_coefficient_counts": [
+      336,
+      336,
+      336,
+      336,
+      336,
+      336,
+      336,
+      168,
+      336,
+      336,
+      336,
+      336,
+      336,
+      336,
+      168
+    ],
+    "null_plane_contractions_zero": 30,
+    "off_plane_control": {
+      "tangent": 0,
+      "axis": 0,
+      "free_indices": [
+        1,
+        2
+      ],
+      "five_form": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "coefficient": "-384"
+    },
+    "hard_two_effective_internal_r": 15,
+    "external_slots_forced_to_R0": 4,
+    "degree_two_multisets": 10,
+    "excluded_one_based_rows": [
+      4,
+      9,
+      10
+    ],
+    "remaining_multisets_before_full_projection": 7
+  },
+  "E0004_fierz.py": [
+    {
+      "output_axis": 0,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 960,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    },
+    {
+      "output_axis": 1,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 960,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    },
+    {
+      "output_axis": 2,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 960,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    },
+    {
+      "output_axis": 3,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 960,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    },
+    {
+      "output_axis": 4,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 960,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    },
+    {
+      "output_axis": 5,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 960,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    },
+    {
+      "output_axis": 6,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 960,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    },
+    {
+      "output_axis": 7,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 960,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    },
+    {
+      "output_axis": 8,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 960,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    },
+    {
+      "output_axis": 9,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 960,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    },
+    {
+      "output_axis": 10,
+      "spinor_dimension": 32,
+      "all_ambient_coefficients": true,
+      "monomials_in_union": 4832,
+      "syzygy_quartic_monomials": 600,
+      "raw_qV_coefficients": [
+        -16,
+        -20
+      ],
+      "lift_coefficients": [
+        -1,
+        -10
+      ],
+      "corrected_F_coefficient": 16,
+      "f_M": 0
+    }
+  ],
+  "E0004_rotation.py": [
+    {
+      "seed": 912,
+      "spin_subspace": 5,
+      "rotation": [
+        0,
+        10
+      ],
+      "all_commuting_subspace_coefficients": true,
+      "f_constraint_used_in_first_identity": false,
+      "vector_correction_three_theta_components": 110,
+      "wave_four_theta_components": 5,
+      "syzygy_satisfied": true,
+      "regular_U": "16*(xi^a+(theta Gamma^aij theta) A_ij/4)"
+    },
+    {
+      "seed": 417,
+      "spin_subspace": 6,
+      "rotation": [
+        5,
+        10
+      ],
+      "all_commuting_subspace_coefficients": true,
+      "f_constraint_used_in_first_identity": false,
+      "vector_correction_three_theta_components": 220,
+      "wave_four_theta_components": 15,
+      "syzygy_satisfied": true,
+      "regular_U": "16*(xi^a+(theta Gamma^aij theta) A_ij/4)"
+    }
+  ],
+  "E0004_barred.py": [
+    {
+      "eta": "32",
+      "translation": 3,
+      "barred_basis": 23,
+      "unit_translation_projection": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0",
+        "16",
+        "0"
+      ],
+      "three_nonzero_r1_terms": [
+        [
+          0,
+          4,
+          "2",
+          "8",
+          "-10"
+        ],
+        [
+          1,
+          4,
+          "2",
+          "-8",
+          "6"
+        ]
+      ],
+      "r2_independent_pairs_checked": 6,
+      "live_r2_translation_pairs": [
+        [
+          1,
+          13,
+          "-6"
+        ],
+        [
+          3,
+          14,
+          "-8"
+        ]
+      ]
+    },
+    {
+      "eta": "128",
+      "translation": 3,
+      "barred_basis": 23,
+      "unit_translation_projection": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "32",
+        "0",
+        "0",
+        "0",
+        "0",
+        "32",
+        "0"
+      ],
+      "three_nonzero_r1_terms": [
+        [
+          0,
+          4,
+          "4",
+          "16",
+          "-20"
+        ],
+        [
+          1,
+          4,
+          "1",
+          "-4",
+          "3"
+        ]
+      ],
+      "r2_independent_pairs_checked": 6,
+      "live_r2_translation_pairs": [
+        [
+          1,
+          13,
+          "-3"
+        ],
+        [
+          3,
+          14,
+          "-8"
+        ]
+      ]
+    }
+  ],
+  "E0004_h0.py": [
+    {
+      "t": 2,
+      "tilted": false,
+      "rotation": [
+        0,
+        10
+      ],
+      "theta_slot_pairs": 4,
+      "first_nontrivial": null
+    },
+    {
+      "t": 2,
+      "tilted": true,
+      "rotation": [
+        0,
+        10
+      ],
+      "theta_slot_pairs": 4,
+      "first_nontrivial": {
+        "index": 0,
+        "R0Psi": "635904/390625",
+        "qH0": "12804096/390625",
+        "eight_Phi": "-21504/625",
+        "reversed_scalar_residual": "-1271808/390625"
+      }
+    },
+    {
+      "t": 1,
+      "tilted": true,
+      "rotation": [
+        5,
+        10
+      ],
+      "theta_slot_pairs": 4,
+      "first_nontrivial": {
+        "index": 0,
+        "R0Psi": "-317952/390625",
+        "qH0": "-189762048/390625",
+        "eight_Phi": "304128/625",
+        "reversed_scalar_residual": "635904/390625"
+      }
+    }
+  ],
+  "E0004_trace.py": {
+    "chart": [
+      {
+        "t": 1,
+        "s": 1,
+        "eta": "32",
+        "nonzero_W_components": 4,
+        "first_t2_R1_vector": "1/32"
+      },
+      {
+        "t": 2,
+        "s": 3,
+        "eta": "192",
+        "nonzero_W_components": 4,
+        "first_t2_R1_vector": "1/32"
+      },
+      {
+        "t": -2,
+        "s": 5,
+        "eta": "-320",
+        "nonzero_W_components": 4,
+        "first_t2_R1_vector": "1/32"
+      }
+    ],
+    "source_h11": 11,
+    "dual_bidegree": [
+      6,
+      8
+    ],
+    "canonical_source": {
+      "t": 2,
+      "r_slots": [
+        0,
+        1,
+        13
+      ],
+      "r_form": "8",
+      "theta_seed": 884,
+      "tangent_T_units": "E0003 s3_vector",
+      "theta4_rows": [
+        [
+          0,
+          10,
+          "456",
+          "-168",
+          "312"
+        ],
+        [
+          3,
+          4,
+          "-196",
+          "69",
+          "-265/2"
+        ],
+        [
+          0,
+          5,
+          "-104",
+          "112",
+          "-108"
+        ]
+      ]
+    },
+    "normal_modulus_shell_lower_bounds": {
+      "binary_P": 2,
+      "T_source": 1,
+      "cyclic_R2": 1
+    },
+    "T_source_bidegree_floor": [
+      -2,
+      -2
+    ],
+    "cyclic_apex_shell_exponents": [
+      46,
+      44,
+      42,
+      40,
+      38
+    ],
+    "transgression_coefficients": [
+      "-1",
+      "-1",
+      "1"
+    ],
+    "worst_component_orders": [
+      -2,
+      -2,
+      1
+    ],
+    "worst_product_hol_order": -3,
+    "pre_volume_selected_minus5_bar0": "0",
+    "flag_integral_of_ghost_residue": "0",
+    "apex_shell_exponents": [
+      44,
+      42,
+      40,
+      38
+    ],
+    "positive_control": "1",
+    "null_control": "0",
+    "nonzero_null_summands": 10,
+    "bulk_degree": 220,
+    "regular_rows": [
+      "-1/20",
+      "-1/80",
+      "-1/16"
+    ],
+    "raw_two_leg_scale": 64,
+    "raw_rows": [
+      "-16/5",
+      "-4/5",
+      "-4"
+    ],
+    "jets": 1331
+  }
+}

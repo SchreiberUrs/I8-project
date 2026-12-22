@@ -1,0 +1,60 @@
+consume.py sha256 e436cbfe8a56acc553a50e00f1db913149107739f6d29dd1357bc01b5f99d762; python 3.10.12
+input P        audit-twisted/replay/d9/d9-mixed-result.json  sha256 43c5cbcab5ae4b21580423c0cd0d0bc91894f0fb7bdf0cf9df32f9262cf14cfc
+input fixture  strategy/agent-B/checks/fixture-detector.json  sha256 08c9a80b0b864101cebc58f94f2969049c8a23cb437fff636a479bf8255a1801
+input ell      ../archive/Codex/I8-allorder/night-rank4/morning-affine-tests.json.gz  sha256 1df2491f218c6d0d03001a396a7a3fd64bc87dabf61d20bdae675cddcea75260
+P: 262 rationals, denominator LCM 10, max |P_r| = 2050952/5; N: 32 x 262 integers, max row L1 norm 2282 bits; N.P: 32 nonzero values; stored exact values on P reproduced for all 32 rows
+package detector 67108859: rank N mod p = 32, N.M_p = 0: True, P mod p = package column: True
+package detector 67108837: rank N mod p = 32, N.M_p = 0: True, P mod p = package column: True
+package detector 67108819: rank N mod p = 32, N.M_p = 0: True, P mod p = package column: True
+== T1: the first prime from work/s3-run/results/s3_result.json
+  s3_result.json sha256 9beaf6b80716324e283696a95e49efb1d59cd4374496b1645bd1646231b2ad4e; readout.txt sha256 7e771d8b33c082a0b9065757ab37b836067a3864e62a9982741c043c72448eb5
+    prime 67108859 (p1, package 1.0, orientations [1, 2]): registered read A_2 = sum_s X_s[2]/4: c = 40501245 (mod p) at detector row 0; conditions failing: 0 of 31
+       both orientations present: N(X_1 + X_2) = 0 mod p: True (raw even sum zero on all rows: True); two-orientation read (X_2 - X_1)/8: c = 40501245, failing 0
+       frozen readout (readout.txt): c = 40501245 -> AGREES
+    modulus insufficient: product of 1 distinct primes = 67108859 (26 bits) <= 2*bound (127 bits). Stopped after the modular checks.
+  [p1 registered read] ok
+== T2: synthetic rational vectors with known denominators inside the bound, reduced at 5-7 random primes
+  [planted c = 9/512 at 5 primes [61983197, 65476511, 65972471, 66612869, 66648223]] ok
+  [planted c = -1/3 at 6 primes [60283121, 64017601, 64754023, 65482253, 65783983, 66510397]] ok
+  [planted c = 72 at 7 primes [60619733, 61030709, 61689569, 61804681, 65208127, 66603269, 66834847]] ok
+  [planted c = 0 at 5 primes [60804607, 61318883, 61711319, 63108377, 66175981]] ok
+  [planted c = -7/2048 at 5 primes [61610929, 63531361, 64873463, 64985113, 65812171]] ok
+  [random rational vector 0 (proportionality must fail at the first prime)] failed loudly as required: prime 60628049: 31 of the 31 conditions fail for the registered read (first failing detector row 1)
+  [random vector 0: CRT lift of D_X X_2 recovers all 262 integers exactly] ok
+  [random rational vector 1 (proportionality must fail at the first prime)] failed loudly as required: prime 62016223: 31 of the 31 conditions fail for the registered read (first failing detector row 1)
+  [random vector 1: CRT lift of D_X X_2 recovers all 262 integers exactly] ok
+  [random rational vector 2 (proportionality must fail at the first prime)] failed loudly as required: prime 62561327: 31 of the 31 conditions fail for the registered read (first failing detector row 1)
+  [random vector 2: CRT lift of D_X X_2 recovers all 262 integers exactly] ok
+  [9/512 P plus 1/D_X at row 17] failed loudly as required: prime 60018151: 31 of the 31 conditions fail for the registered read (first failing detector row 1)
+  [9/512 P plus 1/D_X at row 17, modular gate off (exact path)] failed loudly as required: exact projection: 31 of the 31 conditions fail (first failing detector row 1)
+  [random rational vector, modular gate off (exact path)] failed loudly as required: exact projection: 31 of the 31 conditions fail (first failing detector row 1)
+  [9/512 P, modular gate off: exact path gives 9/512 and 31 conditions] ok
+== T3: corrupted inputs
+  [flipped residue (p1, shape 346, orientation 2, row 100)] failed loudly as required: prime 67108859: 31 of the 31 conditions fail for the registered read (first failing detector row 1)
+  [p1 residues labelled with the prime 67108837 (expected 9/512 there)] failed loudly as required: prime 67108837: 31 of the 31 conditions fail for the registered read (first failing detector row 1)
+  [composite 'prime' 67108863] failed loudly as required: comp: 67108863 is not prime
+  [prime outside the package range (2^26 + 15)] failed loudly as required: big: prime 67108879 outside the package range (6e7, 2^26)
+  [missing shape 445] failed loudly as required: miss: shapes ['166', '256', '346', '355'], expected exactly ['166', '256', '346', '355', '445']
+  [collection marked incomplete] failed loudly as required: inc: collection not complete
+  [declared orientations [1] only] failed loudly as required: o1: orientation 2 not in the collection (orientations [1])
+  [orientations swapped (orientation-1 data in the orientation-2 slot)] failed loudly as required: prime 67108859: c = 26607614 differs from the frozen readout's c = 40501245
+  [orientation-2-only file with a nonzero orientation-1 slot] failed loudly as required: junk: orientation 1 is not declared but per_shape[166][0] is nonzero
+  [residue out of range] failed loudly as required: range: per_shape[256][1] has an entry that is not a residue modulo 67108859
+  [five synthetic primes, one residue flipped at the third prime] failed loudly as required: prime 62213141: 31 of the 31 conditions fail for the registered read (first failing detector row 1)
+  [a prime supplied twice with different residues] failed loudly as required: prime 62213141 supplied twice with different orientation-2 residues (dup)
+  [frozen/expected residue disagrees at one prime] failed loudly as required: prime 61642501: c = 55261539 differs from the expected residue 55261540
+  [missing frozen readout] failed loudly as required: prime 61642501: no frozen readout supplied (use --frozen 61642501=FILE, or --no-frozen)
+== T4: the bound edge
+  [values +-(M-1)/2 at M = product of 5 primes: centred lift exact] ok
+  [declared bound (M-1)/2: M > 2 bound, lift and projection run] ok
+  [declared bound (M+1)/2: modulus insufficient] ok
+  [declared bound = max |D_X X_2| exactly] ok
+  [declared bound = max |D_X X_2| - 1 (a lifted value exceeds the declared bound)] failed loudly as required: row 75: the centred lift -448747519954716841098240000 exceeds the declared bound 448747519954716841098239999: inputs inconsistent with the bound
+  [four primes with the default orientation-2 bound (104 bits vs 127): modulus insufficient] ok
+  five smallest primes above 6e7: product 130 bits; > 2 * default bound: True
+  [five smallest primes above 6e7 with the default bound: lifted, c = 9/512] ok
+== T5: two-prime scalar reconstruction (Addendum 05 numbers)
+  x = 2401332250017864 mod 4503597479886983, B = 47453121, candidate 9/512, 512x - 9 = 273 M: True -> ok
+  control: residues of 72 at both primes reconstruct to 72 -> ok
+== self-test summary: 39 of 39 checks as required
+exit 0

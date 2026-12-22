@@ -1,0 +1,68 @@
+{
+  "affine_patch": "four independent (1,x_i)",
+  "checks": [
+    {
+      "hard": 0,
+      "family": 0,
+      "cleared_numerator_terms": 4,
+      "equal": true
+    },
+    {
+      "hard": 0,
+      "family": 1,
+      "cleared_numerator_terms": 2,
+      "equal": true
+    },
+    {
+      "hard": 0,
+      "family": 2,
+      "cleared_numerator_terms": 2,
+      "equal": true
+    },
+    {
+      "hard": 1,
+      "family": 0,
+      "cleared_numerator_terms": 4,
+      "equal": true
+    },
+    {
+      "hard": 1,
+      "family": 1,
+      "cleared_numerator_terms": 2,
+      "equal": true
+    },
+    {
+      "hard": 1,
+      "family": 2,
+      "cleared_numerator_terms": 2,
+      "equal": true
+    },
+    {
+      "hard": 2,
+      "family": 0,
+      "cleared_numerator_terms": 160,
+      "equal": true
+    },
+    {
+      "hard": 2,
+      "family": 1,
+      "cleared_numerator_terms": 100,
+      "equal": true
+    },
+    {
+      "hard": 2,
+      "family": 2,
+      "cleared_numerator_terms": 100,
+      "equal": true
+    }
+  ],
+  "family_coefficients": [
+    -1344,
+    504,
+    -9324
+  ],
+  "sum_over_hard_times_P0Y": -12852,
+  "stripped_coefficient_of_I4": -4284,
+  "oriented_coefficient_of_I4": 4284,
+  "residual_a_plus_b_plus_c": 0
+}

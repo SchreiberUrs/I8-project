@@ -1,0 +1,20 @@
+9beaf6b80716324e283696a95e49efb1d59cd4374496b1645bd1646231b2ad4e  /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/s3-run/results/s3_result.json
+51f11d90b7380ed9e1a757524f4df9b828124789dfe93e37bed9d5682afc8db9  /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/s3-run-p2/results/s3_result.json
+87db15558f88429a9461f96f98b6972a89a92af0da9ca618d9730a442427e610  /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/s3-run-p345/s3_result_67108819.json
+ea30962e1a1aecd73d0223f7c9fa384ca8cdcc25094e3f59942e6033eea6db7d  /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/s3-run-p345/p4/s3_result_67108777.json
+S3-67108819-o2.tar.gz: OK
+s3_result_67108819.json: OK
+RUN-INFO-67108819.json: OK
+COLLECT-67108819.txt: OK
+READOUT-67108819.json: OK
+READOUT-67108819.txt: OK
+S3-67108777-o2.tar.gz: OK
+s3_result_67108777.json: OK
+RUN-INFO-67108777.json: OK
+COLLECT-67108777.txt: OK
+READOUT-67108777.json: OK
+READOUT-67108777.txt: OK
+s3: 6720 of 6720 units present; 967680 canonical placements; 177.7 CPU-hours
+s3: 6720 of 6720 units present; 967680 canonical placements; 176.9 CPU-hours
+{"mode": "s3", "prime": 67108819, "package_version": "1.1", "orientations": [2]}
+{"mode": "s3", "prime": 67108777, "package_version": "1.1", "orientations": [2]}

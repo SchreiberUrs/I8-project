@@ -1,0 +1,3 @@
+records compared: raw 121 dyads 229 cubics 3 mismatches 0
+all 285 dyad records satisfy len = 16-h: True
+raw lengths [12, 13, 14, 15]

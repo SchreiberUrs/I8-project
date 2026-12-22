@@ -1,0 +1,15 @@
+panel 1383 1394 max bits 29
+panel bytes hash 5192ec4899f364d6b398f278356a5b909cc18122299662e12014b0c79e2b6b9f
+unit square 1383 modulus 1009 inverse verified
+kernel 1394 11 max bits 4266
+kernel bytes hash 7db3d33535ea6ee62d983bf77ba85e52857fa49599ee7d11419302c548d535d2
+old panel check 1672 10 mod 1009
+free diagonal bits 4260 4253 4261 4261 4256 4260 4261 4257 4257 4258 4258
+exact product zero 15213 entries
+two lifts at 1103,1393 mod 1009
+909 0
+309 1
+strict coordinates divided by 8640 mod 1009
+609 299
+227 39
+normalized strict determinant mod 1009 274

@@ -1,0 +1,26 @@
+{
+  "differentiated_marked_pole_Euler_block": {
+    "extra_radion_derivative_on_same_read": "4456448/81081",
+    "finite_extra_from_continuing_sD_on_antifield": "-1114112/81081",
+    "finite_tangential_tensor_contribution": "7935524864/521756235",
+    "one_soft_W_extra_from_sD": "-4456448/81081",
+    "physical_E22_cut_mean": "10731520/3861",
+    "physical_cut_d_dD": "991940608/4969107",
+    "scope": "free Euler term from the marked source bubble and its pole counterpart, positive Euler sign",
+    "single_profile_free_Euler_pole": "-8585216/81081",
+    "sum_over_residual_Eii_cut_mean": "-27852800/3861"
+  },
+  "finite_lower_bracket_block": {
+    "d_mean_dD": "303464448/15625",
+    "extra_radion_derivative_finite": "-8580497408/78125",
+    "marked_current_B33_minus_B44_profile_coefficient": "2427715584/15625",
+    "one_explicit_soft_W_finite": "8580497408/78125",
+    "ordinary_source_scalar_loop_mean_D10": "708083712/3125",
+    "projected_one_soft_finite": "3217686528/78125",
+    "scope": "one source term of (Gamma1,W) after the chosen pure lower MS subtraction; local finite restoration and other diagrams enter the full bracket",
+    "single_profile_MSbar_finite_at_mu_squared_equal_4": "2145124352/78125",
+    "single_profile_bracket_pole_and_scale_log_coefficient": "134873088/15625",
+    "squared_invariant_sum_sigma2": "672/25",
+    "tensor_evanescent_finite": "-115605504/78125"
+  }
+}

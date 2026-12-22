@@ -1,0 +1,14 @@
+$ cd loop/two-loop-A/work && <python3.12> -B -X utf8 A0017_verify.py replay
+# exit 1, 0.1 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-A/work/A0017_verify.py", line 117, in <module>
+    answer=online() if mode=='sources' else digest_map() if mode=='manifest' else check(mode=='replay')
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "<phase3>/loop/two-loop-A/work/A0017_verify.py", line 74, in check
+    assert hashes==data('A0017-manifest.json')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+

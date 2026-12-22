@@ -1,0 +1,20 @@
+{
+ "prime": 1048571,
+ "rank": 4,
+ "pivots": [
+  "b0",
+  "X1_DD",
+  "X1_Nd",
+  "X2_DD"
+ ],
+ "null_space": [
+  {
+   "b0": "1",
+   "X1_DD": "-1",
+   "X1_Nd": "-1/2",
+   "X2_DD": "-2/7",
+   "X2_Nd": "-1/7"
+  }
+ ],
+ "reading": "printed 2/7 is forced (X2/X1 = 2/7 in both D and N parts); the N-part relative to the DgD part is 1/2 of the printed -24, the same factor 2 as in Karlsson b1 (D normalisation nu=1 here, nu=2 in CK); b1/b0 = -1 as for Karlsson"
+}

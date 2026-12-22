@@ -1,0 +1,6 @@
+shapes: B 262x419, G 262x787, a 262 (nonzero 231)
+prime 1000003: rank B = 220, rank G = 262, rank [B|G] = 262; 262 - rank B = 42
+prime 2147483647: rank B = 220, rank G = 262, rank [B|G] = 262; 262 - rank B = 42
+a.B exact zeros: 419 of 419
+left kernel of D(J) on the 262 tests: dimension between 31 and 42 (lifts not included)
+seconds: 32.7

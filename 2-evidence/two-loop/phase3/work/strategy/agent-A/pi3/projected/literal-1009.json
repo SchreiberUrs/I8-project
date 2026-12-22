@@ -1,0 +1,29 @@
+[
+  {
+    "row": 0,
+    "orientations": [
+      552,
+      457
+    ],
+    "signed": 138,
+    "wrong_unsigned": 0
+  },
+  {
+    "row": 1,
+    "orientations": [
+      554,
+      455
+    ],
+    "signed": 643,
+    "wrong_unsigned": 0
+  },
+  {
+    "row": 131,
+    "orientations": [
+      92,
+      917
+    ],
+    "signed": 23,
+    "wrong_unsigned": 0
+  }
+]

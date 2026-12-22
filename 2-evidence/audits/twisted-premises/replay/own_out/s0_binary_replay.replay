@@ -1,0 +1,12 @@
+row 0  (1 s)
+row 40  (14 s)
+row 80  (28 s)
+row 120  (44 s)
+row 160  (58 s)
+row 200  (72 s)
+row 240  (87 s)
+entries: 206194; equal to binary_matrix of d9-fixed-inputs: 206194; different: 0
+nonzero entries: neutral-neutral part 204414, neutral-charged part 204018, sum 202641
+the two parts equal the packet's d9-upper-attachments.bin separately: True True
+pairs (p, q) whose d_pq was recomputed from E(5,10): 7336
+seconds: 95

@@ -1,0 +1,231 @@
+Input hashes passed: 48
+0 plus ['2624476256640', '10497905026560', '41991620106240', '0']
+0 mhv ['41835144960', '78092270592', '133872463872', '89248309248']
+0 scalar2 ['-3445247232', '-13780988928', '-55123955712', '0']
+0 scalar4 ['-47183472', '3764768', '10141824', '-257484416']
+1 plus ['28596592926720', '114386371706880', '457545486827520', '0']
+1 mhv ['1742360094720', '3252405510144', '5575552303104', '3717034868736']
+1 scalar2 ['-30567720960', '-122270883840', '-489083535360', '0']
+1 scalar4 ['-51170112', '56548352', '177020928', '-356500480']
+pivots [0, 1, 2] rref [[Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(16, 3)], [Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(-2, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(1, 1), Fraction(1, 6)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]]
+{
+  "primitive_rows": [
+    [
+      1,
+      4,
+      16,
+      0
+    ],
+    [
+      15,
+      28,
+      48,
+      32
+    ],
+    [
+      -1,
+      -4,
+      -16,
+      0
+    ],
+    [
+      -60183,
+      4802,
+      12936,
+      -328424
+    ],
+    [
+      1,
+      4,
+      16,
+      0
+    ],
+    [
+      15,
+      28,
+      48,
+      32
+    ],
+    [
+      -1,
+      -4,
+      -16,
+      0
+    ],
+    [
+      -333,
+      368,
+      1152,
+      -2320
+    ]
+  ],
+  "selected_rows": [
+    [
+      1,
+      4,
+      16,
+      0
+    ],
+    [
+      15,
+      28,
+      48,
+      32
+    ],
+    [
+      -60183,
+      4802,
+      12936,
+      -328424
+    ]
+  ],
+  "selected_determinant": "15914880",
+  "independent_matrix_contact_checks": 24,
+  "independent_offshell_current_checks": 60,
+  "extra_frames": [
+    [
+      3,
+      "mhv",
+      "0"
+    ],
+    [
+      4,
+      "scalar4",
+      "0"
+    ],
+    [
+      7,
+      "plus",
+      "0"
+    ]
+  ],
+  "permutation_and_gauge_checks": "passed",
+  "wrong_order2_x_plus_one_residual": "-47183472",
+  "K4_MHV_normalization": "16"
+}
+{
+  "determinant_coefficients_by_beta_order": {
+    "0": {
+      "1,0,0,0": "1/4"
+    },
+    "1": {
+      "0,1,0,0": "1/8",
+      "2,0,0,0": "-1/32"
+    },
+    "2": {
+      "0,0,1,0": "1/12",
+      "1,1,0,0": "-1/32",
+      "3,0,0,0": "1/384"
+    },
+    "3": {
+      "0,0,0,1": "1/16",
+      "1,0,1,0": "-1/48",
+      "0,2,0,0": "-1/128",
+      "2,1,0,0": "1/256",
+      "4,0,0,0": "-1/6144"
+    }
+  },
+  "sixfield_ward_equals_bi": [
+    "16/3",
+    "-2",
+    "1/6"
+  ],
+  "bosonic_trace_dimensions": [
+    2,
+    3,
+    5
+  ],
+  "fourpoint_sigma2_sigma3_exponents": {
+    "1": [
+      [
+        0,
+        0
+      ]
+    ],
+    "2": [
+      [
+        1,
+        0
+      ]
+    ],
+    "3": [
+      [
+        2,
+        0
+      ]
+    ]
+  },
+  "eightpoint_mixed_trees": 56,
+  "eightpoint_three_quartic_trees": 280,
+  "eightpoint_even_state_components": 2147483648,
+  "eightpoint_ward_rows_per_generic_point_upper": 34359738368,
+  "raw_contraction_generator_bounds_by_fermion_pairs": [
+    2147145,
+    330714384,
+    175518661824,
+    178248049858560,
+    289062991006863360
+  ],
+  "raw_contraction_bound_sum": 289241414908245273,
+  "fourdimensional_SU4_Ward_function_counts": {
+    "4": [
+      1
+    ],
+    "6": [
+      1,
+      5,
+      1
+    ],
+    "8": [
+      1,
+      35,
+      105,
+      35,
+      1
+    ]
+  }
+}
+Pure-spinor check: 11550 exact six-form zeros; 3200 Clifford relations; tangent dimension 11
+Projection 5 rank 8 full after samples 95
+Projection 6 rank 128 full after samples 439
+Projection 7 rank 2048 full after samples 3880
+Bosonic projection certificate passed, seconds 0.63
+{
+  "MHV_contact_rank": 3,
+  "fourpoint_normalization_checks": 168,
+  "Plucker_control": {
+    "dimension": 105,
+    "plane_rank_mod_1009": 105,
+    "independent_determinant_checks": 15
+  },
+  "physical_regenerated": false,
+  "scope": "finite bosonic Ward image; not full 10D local contact completion",
+  "NMHV": {
+    "zero_reduced_rows": 105,
+    "rows": 105,
+    "Ward_image_rank": 35,
+    "joint_rank": 35,
+    "BI_augmented_rank": 35,
+    "coefficient_constraints": {}
+  },
+  "N2MHV": {
+    "zero_reduced_rows": 0,
+    "rows": 150,
+    "Ward_image_rank": 105,
+    "joint_rank": 107,
+    "BI_augmented_rank": 105,
+    "coefficient_constraints": {
+      "0": [
+        "1",
+        "0",
+        "2"
+      ],
+      "1": [
+        "0",
+        "1",
+        "-1/12"
+      ]
+    }
+  }
+}
+core passed

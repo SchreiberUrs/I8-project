@@ -1,0 +1,42 @@
+{
+  "outgoing_rank_lower_bound": 9,
+  "outgoing_minor_rows": [
+    6,
+    8,
+    17,
+    19,
+    28,
+    30,
+    39,
+    50,
+    52
+  ],
+  "outgoing_minor_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9,
+    13
+  ],
+  "outgoing_determinant_mod_prime": 759310035,
+  "prime": 2147483629,
+  "incoming_rank_lower_bound": 8,
+  "incoming_minor_rows": [
+    6,
+    8,
+    17,
+    19,
+    28,
+    30,
+    39,
+    41
+  ],
+  "incoming_determinant_mod_prime": 1421011723,
+  "max_integer_bound": 3681911439360,
+  "seconds": 242.3883454799652,
+  "middle_dimension": 17
+}

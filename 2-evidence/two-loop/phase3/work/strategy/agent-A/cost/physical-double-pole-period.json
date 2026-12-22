@@ -1,0 +1,469 @@
+{
+  "rows": [
+    {
+      "center": 0,
+      "recoil": 0,
+      "hard_axis": 0,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          2,
+          2
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "pole": "-3365/6053",
+      "double": "-907203899866434420504672879615/33388482883938150215799655462151686927464392",
+      "single": "669340204203961829458538159748757698015/33863634985105902967462939500312676352431446550528",
+      "raw_target": "-6684189269745683588334090777676608907754625373/40602418333036779664268328960",
+      "real_principal_at_target": "992102662923844470619765541210549631/27972604481336447189379596481342042253784442880",
+      "regular_degree": 8,
+      "regular_points": 17,
+      "period_audit": {
+        "further_neutral_indices": [
+          1,
+          2
+        ],
+        "period_at_pole": "343775621809815552/143760121907464971286789981119745",
+        "pole_mass_squares": [
+          "840/6053",
+          "2856/6053",
+          "0"
+        ],
+        "slopes": [
+          "696105/32",
+          "-151291/32",
+          "0"
+        ],
+        "integrated_family": "scalar short bubble followed by shifted triangle, h=b=c=0"
+      },
+      "actual_degree_regular_cpu_s": 0.25,
+      "actual_degree_regular_wall_s": 0.26622349999524886,
+      "regular_wall_s": 1.0772710000019288,
+      "jet_plus_target_wall_s": 0.1313536000016029,
+      "regular_cpu_s": 0.875,
+      "jet_plus_target_cpu_s": 0.09375
+    },
+    {
+      "center": 0,
+      "recoil": 0,
+      "hard_axis": 1,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          0,
+          2
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "pole": "-3365/6053",
+      "double": "-433546932455016359473102472325/66776965767876300431599310924303373854928784",
+      "single": "319873395985363347614190646650974444325/67727269970211805934925879000625352704862893101056",
+      "raw_target": "-13416191186952839137997131948124738771719060703/341060313997508949179853963264",
+      "real_principal_at_target": "94823901496546015412083577349566721/11189041792534578875751838592536816901513777152",
+      "regular_degree": 8,
+      "regular_points": 17,
+      "period_audit": {
+        "further_neutral_indices": [
+          1,
+          2
+        ],
+        "period_at_pole": "343775621809815552/143760121907464971286789981119745",
+        "pole_mass_squares": [
+          "840/6053",
+          "2856/6053",
+          "0"
+        ],
+        "slopes": [
+          "696105/32",
+          "-151291/32",
+          "0"
+        ],
+        "integrated_family": "scalar short bubble followed by shifted triangle, h=b=c=0"
+      },
+      "actual_degree_regular_cpu_s": 0.234375,
+      "actual_degree_regular_wall_s": 0.2907663000005414,
+      "regular_wall_s": 0.49533749999682186,
+      "jet_plus_target_wall_s": 0.06502689999615541,
+      "regular_cpu_s": 0.453125,
+      "jet_plus_target_cpu_s": 0.0625
+    },
+    {
+      "center": 0,
+      "recoil": 1,
+      "hard_axis": 0,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pole": "-6053/3365",
+      "double": "-16508039489099889428956961934/190367085267032588246073285631992048828125",
+      "single": "-3328153613144478969603773416245022887/173653826873025922407201993071706420372050000000",
+      "raw_target": "-57119619737611273057818421994298216128471432773519/632493303674418775550259961528320",
+      "real_principal_at_target": "-4039197281208700500137532889934259443079/378155684690630848328457298577924210406255506000000",
+      "regular_degree": 8,
+      "regular_points": 17,
+      "period_audit": {
+        "further_neutral_indices": [
+          1,
+          2
+        ],
+        "period_at_pole": "-343775621809815552/2359061130390194667794362890625",
+        "pole_mass_squares": [
+          "-168/673",
+          "-2856/3365",
+          "0"
+        ],
+        "slopes": [
+          "386985/32",
+          "-84091/32",
+          "0"
+        ],
+        "integrated_family": "scalar short bubble followed by shifted triangle, h=b=c=0"
+      },
+      "actual_degree_regular_cpu_s": 0.15625,
+      "actual_degree_regular_wall_s": 0.164590300002601,
+      "regular_wall_s": 0.7522357999987435,
+      "jet_plus_target_wall_s": 0.07065720000537112,
+      "regular_cpu_s": 0.640625,
+      "jet_plus_target_cpu_s": 0.046875
+    },
+    {
+      "center": 0,
+      "recoil": 1,
+      "hard_axis": 1,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          2,
+          2
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "pole": "-6053/3365",
+      "double": "633362399949046372356687138819/152293668213626070596858628505593639062500",
+      "single": "255381913910749098550405400928777740259/277846122996841475851523188914730272595280000000",
+      "raw_target": "2512175805240963726277938811400099103607933727/580034547614811138060976128",
+      "real_principal_at_target": "8459418129932831860632031173135867/16513885467865763795038525344114726454400000",
+      "regular_degree": 8,
+      "regular_points": 17,
+      "period_audit": {
+        "further_neutral_indices": [
+          1,
+          2
+        ],
+        "period_at_pole": "-343775621809815552/2359061130390194667794362890625",
+        "pole_mass_squares": [
+          "-168/673",
+          "-2856/3365",
+          "0"
+        ],
+        "slopes": [
+          "386985/32",
+          "-84091/32",
+          "0"
+        ],
+        "integrated_family": "scalar short bubble followed by shifted triangle, h=b=c=0"
+      },
+      "actual_degree_regular_cpu_s": 0.171875,
+      "actual_degree_regular_wall_s": 0.17213050000282237,
+      "regular_wall_s": 0.33086069999990286,
+      "jet_plus_target_wall_s": 0.04331419999653008,
+      "regular_cpu_s": 0.328125,
+      "jet_plus_target_cpu_s": 0.046875
+    },
+    {
+      "center": 1,
+      "recoil": 0,
+      "hard_axis": 0,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          0,
+          9
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pole": "-1",
+      "double": "-3778269948/21434413",
+      "single": "-642830992047/107172065",
+      "raw_target": "-566801082288747/101803520",
+      "real_principal_at_target": "-2679037821/433895",
+      "regular_degree": 9,
+      "regular_points": 17,
+      "period_audit": {
+        "further_neutral_indices": [
+          1,
+          2
+        ],
+        "period_at_pole": "2653599744/5311735",
+        "pole_mass_squares": [
+          "24",
+          "144",
+          "0"
+        ],
+        "slopes": [
+          "30",
+          "726",
+          "0"
+        ],
+        "integrated_family": "scalar short bubble followed by shifted triangle, h=b=c=0"
+      },
+      "actual_degree_regular_cpu_s": 0.25,
+      "actual_degree_regular_wall_s": 0.2976340000022901,
+      "regular_wall_s": 0.5230032000035862,
+      "jet_plus_target_wall_s": 0.06268750000162981,
+      "regular_cpu_s": 0.515625,
+      "jet_plus_target_cpu_s": 0.046875
+    },
+    {
+      "center": 1,
+      "recoil": 0,
+      "hard_axis": 1,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          0,
+          9
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pole": "-1",
+      "double": "6192164637/214344130",
+      "single": "851181695433/857376520",
+      "raw_target": "2330182227187071/1140199424",
+      "real_principal_at_target": "875950353981/857376520",
+      "regular_degree": 9,
+      "regular_points": 17,
+      "period_audit": {
+        "further_neutral_indices": [
+          1,
+          2
+        ],
+        "period_at_pole": "2653599744/5311735",
+        "pole_mass_squares": [
+          "24",
+          "144",
+          "0"
+        ],
+        "slopes": [
+          "30",
+          "726",
+          "0"
+        ],
+        "integrated_family": "scalar short bubble followed by shifted triangle, h=b=c=0"
+      },
+      "actual_degree_regular_cpu_s": 0.28125,
+      "actual_degree_regular_wall_s": 0.29164489999675425,
+      "regular_wall_s": 0.4939356999966549,
+      "jet_plus_target_wall_s": 0.062150400000973605,
+      "regular_cpu_s": 0.484375,
+      "jet_plus_target_cpu_s": 0.0625
+    },
+    {
+      "center": 1,
+      "recoil": 1,
+      "hard_axis": 0,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        2,
+        2
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pole": "-1",
+      "double": "2378910708/235543",
+      "single": "-498778493256/1177715",
+      "raw_target": "87662407973277213/150747520",
+      "real_principal_at_target": "-486883939716/1177715",
+      "regular_degree": 8,
+      "regular_points": 17,
+      "period_audit": {
+        "further_neutral_indices": [
+          1,
+          2
+        ],
+        "period_at_pole": "-2653599744/5311735",
+        "pole_mass_squares": [
+          "-24",
+          "-144",
+          "0"
+        ],
+        "slopes": [
+          "54",
+          "870",
+          "0"
+        ],
+        "integrated_family": "scalar short bubble followed by shifted triangle, h=b=c=0"
+      },
+      "actual_degree_regular_cpu_s": 0.21875,
+      "actual_degree_regular_wall_s": 0.2189074000052642,
+      "regular_wall_s": 0.34832319999986794,
+      "jet_plus_target_wall_s": 0.047820299994782545,
+      "regular_cpu_s": 0.328125,
+      "jet_plus_target_cpu_s": 0.046875
+    },
+    {
+      "center": 1,
+      "recoil": 1,
+      "hard_axis": 1,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          0,
+          9
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pole": "-1",
+      "double": "-93290616/3062059",
+      "single": "2773916226/2187185",
+      "raw_target": "-8976324999442329/3919435520",
+      "real_principal_at_target": "18950960502/15310295",
+      "regular_degree": 9,
+      "regular_points": 17,
+      "period_audit": {
+        "further_neutral_indices": [
+          1,
+          2
+        ],
+        "period_at_pole": "-2653599744/5311735",
+        "pole_mass_squares": [
+          "-24",
+          "-144",
+          "0"
+        ],
+        "slopes": [
+          "54",
+          "870",
+          "0"
+        ],
+        "integrated_family": "scalar short bubble followed by shifted triangle, h=b=c=0"
+      },
+      "actual_degree_regular_cpu_s": 0.234375,
+      "actual_degree_regular_wall_s": 0.2745987000016612,
+      "regular_wall_s": 0.4537754000048153,
+      "jet_plus_target_wall_s": 0.06336320000264095,
+      "regular_cpu_s": 0.390625,
+      "jet_plus_target_cpu_s": 0.0625
+    }
+  ],
+  "cpu_s": 7.953125
+}

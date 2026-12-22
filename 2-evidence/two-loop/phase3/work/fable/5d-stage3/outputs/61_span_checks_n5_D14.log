@@ -1,0 +1,16 @@
+n = 5, D0 = 14, R-charge 0
+(a) convention independence
+  ghost None (0, 0, 1, 2, 2): monomials 48 / 48, rank A = 8, rank B = 8, rank [A | B] = 8   same space
+  ghost None (0, 1, 1, 1, 2): monomials 584 / 584, rank A = 42, rank B = 42, rank [A | B] = 42   same space
+  ghost None (1, 1, 1, 1, 1): monomials 6360 / 6360, rank A = 4, rank B = 4, rank [A | B] = 4   same space
+  ghost 0    (0, 0, 2, 2, 2): monomials 240 / 240, rank A = 15, rank B = 15, rank [A | B] = 15   same space
+  ghost 0    (0, 1, 1, 2, 2): monomials 2681 / 2681, rank A = 239, rank B = 239, rank [A | B] = 239   same space
+  ghost 0    (1, 1, 1, 1, 2): monomials 27966 / 27966, rank A = 157, rank B = 157, rank [A | B] = 157   same space
+  ghost 1    (0, 0, 0, 2, 2): monomials 240 / 240, rank A = 15, rank B = 15, rank [A | B] = 15   same space
+  ghost 1    (0, 0, 1, 1, 2): monomials 2681 / 2681, rank A = 239, rank B = 239, rank [A | B] = 239   same space
+  ghost 1    (0, 1, 1, 1, 1): monomials 27966 / 27966, rank A = 157, rank B = 157, rank [A | B] = 157   same space
+(b) orbit reduction against the full monomial list (ghost eps_1 patterns)
+  ghost 0    (0, 0, 2, 2, 2): 240 monomials, rank reduced = 15, rank full = 15, rank [reduced | full] = 15   same space
+  ghost 0    (0, 1, 1, 2, 2): 2681 monomials, rank reduced = 239, rank full = 239, rank [reduced | full] = 239   same space
+  ghost 0    (1, 1, 1, 1, 2): 27966 monomials, rank reduced = 157, rank full = 157, rank [reduced | full] = 157   same space
+ALL CHECKS PASSED

@@ -1,0 +1,38 @@
+{
+  "seeds": [
+    85,
+    114,
+    153
+  ],
+  "matrix": [
+    [
+      "130855015651348818767931367873314816000",
+      "-200212684615265956453209341952000",
+      "4678279695800216624972018221056000"
+    ],
+    [
+      "-200212684615265956453209341952000",
+      "112194990583340782042189135872000",
+      "-336751037700250776939528192000"
+    ],
+    [
+      "4678279695800216624972018221056000",
+      "-336751037700250776939528192000",
+      "15191041169753728003591438860288000"
+    ]
+  ],
+  "determinant": "223020808434570262795107389214034791986212357928480516928627900860640122796189057287113320431616000000000",
+  "signed_spin_block": "charge conjugation B(e12,e345) normalized to 1; Koszul exchange cancels its antisymmetry",
+  "normalization": "one common contraction description per metric pairing and 19 derivative-slot assignments, integral 3-form determinant units, sum over simultaneous-order-relative permutations",
+  "controls": 40,
+  "nonzero_controls": 39,
+  "per_entry_seconds": [
+    0.8125642999948468,
+    0.8096537999808788,
+    1.0054117999970913,
+    2.5454565999971237,
+    2.8955580000183545,
+    2.931389000004856
+  ],
+  "time": 11.15407079999568
+}

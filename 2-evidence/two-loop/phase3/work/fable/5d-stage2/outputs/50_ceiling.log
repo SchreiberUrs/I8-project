@@ -1,0 +1,44 @@
+(1) one-leg fibre weights in five dimensions (16 states), from the on-shell superfield
+    weight     2 : 1 state(s)   graviton/vector
+    weight   3/2 : 2 state(s)   gravitino(1), gravitino(2)
+    weight     1 : 2 state(s)   graviton/vector
+    weight   1/2 : 2 state(s)   gravitino(1), gravitino(2)
+    weight     0 : 2 state(s)   graviton/vector
+    weight  -1/2 : 2 state(s)   gravitino(1), gravitino(2)
+    weight    -1 : 2 state(s)   graviton/vector
+    weight  -3/2 : 2 state(s)   gravitino(1), gravitino(2)
+    weight    -2 : 1 state(s)   graviton/vector
+    maximal one-leg weight: 2, top space of dimension 1 (in D = 11: weight 3, top space of dimension 8)
+
+(2) supercharges
+    D = 11: charges by degree k: k=0: weight 3, 1 param., rank 0 on a leg, k=1: weight 2, 5 param., rank 1 on a leg, k=2: weight 1, 10 param., rank 4 on a leg, k=3: weight 0, 10 param., rank 6 on a leg, k=4: weight -1, 5 param., rank 4 on a leg, k=5: weight -2, 1 param., rank 1 on a leg
+            negative-weight charges independent on two legs: 6, total cost 7  ->  ceiling  w <= 3 m - 7
+            residue of a proper channel: w <= 3 (m+2) - 2*7 = 3 m - 8
+            ceiling minus residue bound = 1  ->  residues cannot reach the extremal weight: the extremal coefficient is polynomial
+    D = 5 : charges by degree k: k=0: weight 3/2, 2 param., rank 0 on a leg, k=1: weight 1/2, 4 param., rank 2 on a leg, k=2: weight -1/2, 2 param., rank 2 on a leg
+            negative-weight charges independent on two legs: 2, total cost 1  ->  ceiling  w <= 2 m - 1
+            residue of a proper channel: w <= 2 (m+2) - 2*1 = 2 m + 2
+            ceiling minus residue bound = -3  ->  residues are NOT excluded at the extremal weight
+
+(3) check of the five-dimensional ceiling at m = 3 against script 20:
+    largest fibre weight of a supersymmetric three-point structure: 5 = 2*3 - 1;  a covariant structure of weight 6 exists and is not supersymmetric.
+
+(4) balance.  On the plane a polynomial contact of momentum degree d is supported on fibre weight w = d.
+    D = 11:  d_j = 2 + 6 j = 3 m - 7  has the solutions m = 2 j + 3: (j, m) = (0,3), (1,5), (2,7), (3,9).
+             The ten-leg identity pairs (3,9) and (5,7); a ten-leg contact has no residue.
+    D = 5 :  d_j = 2 + 2 j, ceiling 2 m - 1 (odd).  d_j = ceiling has no solution.
+             Curvature-built contacts visible on the plane: 2 + 2 j <= 2 m - 1 and m <= 2 + 2 j (two spinors per leg at least):
+               order j = 1 (degree 4): valences m = [3, 4]
+               order j = 2 (degree 6): valences m = [4, 5, 6]
+               order j = 3 (degree 8): valences m = [5, 6, 7, 8]
+
+Reading.  In eleven dimensions six charges cost seven units of weight, more than the six units that two internal top
+states can contribute, so the extremal coefficient is free of poles, exists at exactly one valence per order, and the
+ten-leg identity closes on finitely many tensors.  In five dimensions two charges cost one unit, the two internal top
+states contribute four, the extremal coefficient has poles, and at each order contacts of several valences are visible
+on the plane.  The map D of Theorem I therefore has no counterpart defined by the same construction.  The object that
+replaces it at lowest valence is the full (not plane-projected) five-point Ward identity at order three: the unknown
+is the five-point contact of S_3 together with its four-point part, the source is the sum of S_1 S_1 S_1 and S_1 S_2
+exchanges, and the space of obstructions is the Ward cohomology H^1 at five points and degree eight (script 40
+computes its four-point analogue).
+ALL CHECKS PASSED

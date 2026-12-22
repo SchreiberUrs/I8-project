@@ -1,0 +1,1 @@
+{"kind": "bare", "new": 2538, "strict_normal": 66838, "coverage": 66838, "expected": 66838, "additional_first_coverage": 0, "improved_over_prior_exterior": 2076, "native_cpu_s": 49.890625, "python_cpu_s": 1.484375, "elapsed_s": 62.92677199999889, "source": "bare-c4281761d614d7.jsonl"}

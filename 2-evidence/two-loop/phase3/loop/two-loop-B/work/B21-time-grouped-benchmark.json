@@ -1,0 +1,28 @@
+{
+  "stages_seconds": {
+    "A22_word_filter": 3.3007322000339627,
+    "all_exterior_orbits": 214.9591615999816,
+    "all_middle_orbits": 666.6032930999645,
+    "complete_mixed_Hessians": 24.793200199957937,
+    "coordinate_maps_and_reference_polynomial": 7.183251800015569,
+    "curved_spin_Hessian_input": 7.305222199996933,
+    "exterior_bosonic_Hessian": 11.481792700011283,
+    "exterior_tensor_periods": 81.19096010003705,
+    "full_curved_spin_Hessian": 15.549029899993911,
+    "literal_two_orbit_reference": 14.067353699996602,
+    "metric_frames_and_flat_mixed_kernel": 11.928862200002186,
+    "middle_tensor_periods": 2.0927675000275485,
+    "physical_waves_and_bosonic_trees": 19.56294999999227,
+    "reference_periods": 2.594204999972135,
+    "scalar_triangle_independent_period_checks": 2.1128993000020273,
+    "short_constituent_numerators": 5.903037399984896,
+    "signed_short_physical_and_FP_sum": 2.9592009999905713,
+    "stationary_spinor_currents": 27.383481400029268,
+    "sum_exterior": 2.186340400017798,
+    "sum_middle": 2.60920399997849,
+    "two_switch_signed_integrals": 4.233029800001532,
+    "two_switch_traces": 5.639442300016526
+  },
+  "three_contraction_stages_seconds": 887.2018969999626,
+  "wall_seconds": 1135.6924414999667
+}

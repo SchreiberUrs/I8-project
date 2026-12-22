@@ -1,0 +1,49 @@
+{
+  "prime": 1009,
+  "prepared_seconds": 3.037390100012999,
+  "rows": [
+    {
+      "seed": 0,
+      "recipe": [
+        6,
+        [
+          3,
+          6,
+          0,
+          2
+        ],
+        5,
+        4,
+        [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      ],
+      "value": 598,
+      "by_merged_neutral": [
+        318,
+        456,
+        376,
+        3,
+        492,
+        586,
+        990,
+        404
+      ],
+      "seconds": 1.183825699990848
+    }
+  ],
+  "seconds": 4.22234710000339,
+  "metric_packet_nonzeros": 75696,
+  "normalization": "common epsilon, antisymmetric component and Bose factors stripped; a unit change cannot affect nonvanishing over Q"
+}

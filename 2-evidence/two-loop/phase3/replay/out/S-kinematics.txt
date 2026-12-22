@@ -1,0 +1,42 @@
+$ cd work/audit-two-loop-strategy && <python3.12> -B -X utf8 audit_kinematics.py
+# exit 0, 0.0 s
+--- stdout ---
+{
+  "spectator_multiplicities": {
+    "IIA": [
+      2,
+      7,
+      2
+    ],
+    "IIB": [
+      1,
+      15,
+      1
+    ]
+  },
+  "six_particle_fixture": {
+    "independent_Mandelstam_coordinates": 9,
+    "perfect_matchings": 15,
+    "polynomial_hafnian_terms": 58,
+    "K_over_hafnian": -6,
+    "fixture_hafnian": -47781576
+  },
+  "four_hard": {
+    "S4_standard_tensor_invariants_through_4": [
+      1,
+      0,
+      1,
+      1,
+      4
+    ],
+    "form_frame_lower_bounds": {
+      "2,0,0,2": 1,
+      "2,0,1,1": 6,
+      "2,0,2,0": 26,
+      "3,1,0,0": 28
+    }
+  }
+}
+
+--- stderr ---
+

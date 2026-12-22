@@ -1,0 +1,13 @@
+positive cochains with 1 forms: dim 67   (24 s)
+positive cochains with 3 forms: dim 585   (96 s)
+positive cochains with 5 forms: dim 497   (252 s)
+Ward equations on 0 forms and 7 vectors: 160 points   (262 s)
+Ward equations on 2 forms and 5 vectors: 720 points   (338 s)
+Ward equations on 4 forms and 3 vectors: 720 points   (518 s)
+A. Ward system: 1600 equations, 1149 unknowns (blocks with 1, 3, 5 forms), rank 1148, nullity 1   (531 s)
+   equations with no forms alone, on the block with one form: rank 65 of 67
+B. delta_V c7 = -O2[c4*c4]: solved, unique
+B. delta_V c7 = -O2[c2sq*c2sq]: no solution
+C. one-form block of the Ward solutions: rank 1; with the E(5,10) solution appended: rank 1  ->  the E(5,10) solution lies in the span of the Ward solutions
+   control, a random vector appended: rank 2
+seconds: 597

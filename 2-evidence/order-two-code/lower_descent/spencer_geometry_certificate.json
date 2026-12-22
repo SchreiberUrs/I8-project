@@ -1,0 +1,120 @@
+{
+  "status": "CERTIFIED_SPENCER_SYMBOL_COMPATIBILITY_MAPS",
+  "membrane": {
+    "tau_M_zero_coefficientwise": true,
+    "all_55_Lorentz_actions_zero_coefficientwise": true,
+    "Euler_action_factor": 6,
+    "nonzero_polynomial_coefficients": 320
+  },
+  "cohomology": [
+    {
+      "homogeneity": 2,
+      "C2": 40909,
+      "C3": 255376,
+      "C4": 575960,
+      "rank_D2": 39974,
+      "rank_D3": 214885,
+      "H3_dimension": 517,
+      "certificate": "Positive ranks bound H3 above; independent Euler classes and H_tau^(2,4)=M*A2 bound it below. The membrane-action map is an isomorphism."
+    },
+    {
+      "homogeneity": 3,
+      "C2": 21120,
+      "C3": 534336,
+      "rank_D2": 21120,
+      "rank_D3": 504064,
+      "H3_dimension": 9152,
+      "irreps": [
+        {
+          "highest_weight": [
+            3,
+            3,
+            3,
+            3,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 5280
+        },
+        {
+          "highest_weight": [
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 3520
+        },
+        {
+          "highest_weight": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 320
+        },
+        {
+          "highest_weight": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 32
+        }
+      ],
+      "all_D_squared_zero": true
+    },
+    {
+      "homogeneity": 4,
+      "C2": 3025,
+      "C3": 377575,
+      "rank_D2": 3025,
+      "rank_D3": 374550,
+      "H3_dimension": 0,
+      "irreps": [],
+      "all_D_squared_zero": true
+    },
+    {
+      "homogeneity": 5,
+      "C2": 0,
+      "C3": 102080,
+      "rank_D2": 0,
+      "rank_D3": 102080,
+      "H3_dimension": 0,
+      "irreps": [],
+      "all_D_squared_zero": true
+    },
+    {
+      "homogeneity": 6,
+      "C2": 0,
+      "C3": 9075,
+      "rank_D2": 0,
+      "rank_D3": 9075,
+      "H3_dimension": 0,
+      "irreps": [],
+      "all_D_squared_zero": true
+    }
+  ],
+  "flux_derivative": {
+    "status": "CERTIFIED_SPINOR_FLUX_DERIVATIVE_SURJECTIVITY",
+    "augmented_rank": 30272,
+    "boundary_rank": 21120,
+    "obstruction_dimension": 9152,
+    "spinor_flux_derivative_dimension": 10560,
+    "kernel_dimension_mod_boundaries": 1408,
+    "all_flux_cocycles_coefficient_verified": true,
+    "seconds": 13.391221523284912,
+    "scope": "Algebraic compatibility at internal homogeneity3. It prescribes the spinor derivative of the four-flux modulo the1408 gravitino-strength module. It does not alone certify formal integrability of the full nonlinear system."
+  },
+  "higher_homogeneity": "C3 vanishes for d>6 by exterior degree.",
+  "seconds": 0.8728301525115967,
+  "limits": "These are exact algebraic symbol statements. The coupled first-order reconstruction, field interpretation, and absence of differential obstructions must be justified in the accompanying proof; do not infer them from a dimension count alone."
+}

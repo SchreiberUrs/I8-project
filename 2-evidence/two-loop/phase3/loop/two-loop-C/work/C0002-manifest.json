@@ -1,0 +1,35 @@
+{
+ "track": "C",
+ "instruction": "INSTR-C-0002",
+ "environment": {
+  "python": "3.13.18",
+  "python_flint": "0.9.0",
+  "numpy": "2.5.3",
+  "sympy": "1.14.0",
+  "where": "Claude cloud sandbox, one process; scripts import track A modules read-only from ../../two-loop-A/work"
+ },
+ "track_C_files": {
+  "C0002_degrees.py": "8c561396d293534b1b74b6af7ef34b74b5ff8963aaa41baf3e8d37530e0ce7a0",
+  "C0002-degrees.json": "78693a54c44f44624a83a8f71e5c62e6c13c38ea44c3ada9a56a6c3c5ea3ec49",
+  "C0002_kernels.py": "9671aa7a7f9ef985473d99edd7a0fc4c2d1b2c9be83895bab18cbacb5f26f576",
+  "C0002-kernels.json": "a2053b9619b2e6e5874c480c87edf4158054f4ac3f6bccd652b53870f6597119",
+  "C0002_gravitino.py": "48950bde80fdfc30c2d31cd3baaa1ec04c17e79ced03aee703bddbe86b68c89d",
+  "C0002-gravitino.json": "e6c9918b732b16229b205a0d9c5ed1e26af484f1f1c83efa99bbb7b5fe34ce56"
+ },
+ "track_A_inputs_read_only": {
+  "A0017_physical_cut.py": "64a6d448a5190a24fc8dfd18ea6daa37637e0dcbf56817431d56d966e4e9fbb1",
+  "physical_gravitino_cut.py": "213c8a7958cd557666a42d9329719185aa7258dec4b39d0917481631f7940905",
+  "A0016_geometry.py": "efdad027b966a8953a94f17b93a26c373b8153bb57f8ad3169444a8b9b4de90d",
+  "A0016_finite_model.py": "0b1683c97b74682c9db84d8d822893aa08bde09c7658cd68405198c33123ab89"
+ },
+ "replays": {
+  "C0002_degrees": "python -B C0002_degrees.py (<1 s, pure Python)",
+  "C0002_kernels": "python -B C0002_kernels.py (~65 s; numpy int64; A0017_physical_cut needs python-flint)",
+  "C0002_gravitino": "python -B C0002_gravitino.py (~4 min; imports C0002_kernels; python-flint for ranks mod p)"
+ },
+ "literature_metadata": [
+  "Karlsson arXiv:1412.5983 v3 eq. 4.4a-c, footnotes 1, 19 (b2, b3 signs); [dr] ~ lbar^7 d_r^23",
+  "Cederwall-Karlsson arXiv:1212.5175 v2 sec. 3: loop variables (3.9), lambda^7 d^9D^I (3.13), regulator {Q,chi}, chi=-k(NS+N_ab S^ab), eta smoothing (3.7)",
+  "Ben-Shahar-Guillen arXiv:2305.19898 v1: HS-like gauge, recursions (4.18)-(4.20), U^(3) expansion (4.30)-(4.32) (formulas not extracted)"
+ ]
+}

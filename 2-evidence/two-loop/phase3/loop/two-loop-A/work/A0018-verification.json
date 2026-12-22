@@ -1,0 +1,12 @@
+{
+  "verified_pins": 91,
+  "replayed_exact_scripts": 10,
+  "verified_versioned_pdfs": 6,
+  "Diaz_bibliographic_records": 2,
+  "normalized_classical_row": "1",
+  "screened_raw_upper": "0",
+  "screened_source_placements": 6543582,
+  "matched_quantum_row": null,
+  "total_replay_child_cpu_seconds": 14.485,
+  "manifest_sha256": "f5dc56ed3a55c6379f0dac6e7e5819821a7f949ab2eb0dfa985591bac92ed0ad"
+}

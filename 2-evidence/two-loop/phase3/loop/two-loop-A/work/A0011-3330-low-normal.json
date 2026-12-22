@@ -1,0 +1,152 @@
+{
+ "prime": 65537,
+ "hard_rays": [
+  [
+   4,
+   -3
+  ],
+  [
+   4,
+   -4
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   -1,
+   2
+  ]
+ ],
+ "longitudinal_and_normal": [
+  [
+   15984,
+   32303
+  ],
+  [
+   0,
+   34204
+  ]
+ ],
+ "total": [
+  15984,
+  970
+ ],
+ "contours": [
+  [
+   {
+    "emitter": 0,
+    "values": [
+     [
+      0,
+      39394
+     ],
+     [
+      0,
+      17494
+     ]
+    ]
+   },
+   {
+    "emitter": 1,
+    "values": [
+     [
+      0,
+      4606
+     ],
+     [
+      0,
+      2516
+     ]
+    ]
+   },
+   {
+    "emitter": 2,
+    "values": [
+     [
+      0,
+      37632
+     ],
+     [
+      0,
+      14194
+     ]
+    ]
+   },
+   {
+    "emitter": 4,
+    "values": [
+     [
+      15984,
+      16208
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "emitter": 0,
+    "values": [
+     [
+      0,
+      39394
+     ],
+     [
+      0,
+      17494
+     ]
+    ]
+   },
+   {
+    "emitter": 1,
+    "values": [
+     [
+      0,
+      4606
+     ],
+     [
+      0,
+      2516
+     ]
+    ]
+   },
+   {
+    "emitter": 2,
+    "values": [
+     [
+      0,
+      37632
+     ],
+     [
+      0,
+      14194
+     ]
+    ]
+   },
+   {
+    "emitter": 4,
+    "values": [
+     [
+      15984,
+      16208
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   }
+  ]
+ ],
+ "sha256": {
+  "A0011_3330_low_normal.py": "b2c7990fe1a96a268f2ed0b8ddfa25c8e483d78884292c2b5af870ecd0a96c38",
+  "A0011-3330-low-y.json": "f1df4e8faae1ade622b393d00c0be2280a5c9a42fbdce45a8a0eca3e636a62d3",
+  "A0011-normal-metric.json": "9410876bd97e221e7e89e0bd4590eb494cf44f05d8ded1f421a0246f09f76a15",
+  "A0011_normal_radial.py": "c9b838c52e1207918d13afa95e39279e88da8a4dfa268bc444bf8cd0b9c035de",
+  "B7-3330-high.json": "07d423e165333a5cb10070c93af314bbdd0d59f36586dc32a7dfcc04d02fb793"
+ }
+}

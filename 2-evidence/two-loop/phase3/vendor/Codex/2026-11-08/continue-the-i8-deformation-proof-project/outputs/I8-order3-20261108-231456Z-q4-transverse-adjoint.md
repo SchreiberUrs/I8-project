@@ -1,0 +1,9 @@
+# Seven-field order-three transfer through horizontal degree four
+
+Assume the audited order-two lift, the physical detector orientation of 23:02:10 UTC and the CE normalization of 23:09:25. Keep c symbolic. The six-field obstruction vanishes. The seven-field class remains open.
+
+At tau=sigma=0 the rational transpose of -d_h H_x at q4 applied to the combined 582-term q5 functional has 13,931 nonzero entries. Of these 13,781 read quadratic x Taylor coefficients and 150 read one x coefficient with one tangential y derivative. Here x=(z,b) has 25 slots; y has 20. Each JSON entry is [40-bit physical spin state, 4-generator CE mask, sorted x indices with repetitions, y derivative index or -1, rational weight]. Taylor coefficients use ordinary powers without factorials. The contraction denominator on an input monomial is degree_x+25-occupied_Koszul_slots. Includes the spin, CE, b*d_z, z*d_y and b*d_y terms. This is the transverse contribution; the top residual tau primitive still contributes through the -2 hook of 23:09:25.
+
+From the project workspace run work/seven_terminal_q4_x_adjoint.py to rebuild work/seven-terminal-q4-x-adjoint.json. work/seven_terminal_q4_x_check.py independently pushes selected inputs forward through the contraction, spin action, CE differential and coordinate anchors. All 1,150 exact rational readings matched including 500 zero controls and every mixed derivative. The JSON was reopened after writing.
+
+Next compute the global polynomial q4 residual primitive contribution by factoring the combined hook covector through the residual Koszul differential on the unrestricted highest polynomial domain. The 23:13:23 handoff records null charts for the alternative physical source calculation. Next fixed checkpoint 2026-11-09 00:38:07 UTC. Workspace work/ contains the reusable evidence and outputs/ the handoffs.

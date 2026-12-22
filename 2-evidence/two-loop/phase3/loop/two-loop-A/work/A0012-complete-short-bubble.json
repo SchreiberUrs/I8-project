@@ -1,0 +1,35 @@
+{
+  "transverse_containing_k": [
+    "0",
+    "416",
+    "36578304",
+    "512"
+  ],
+  "transverse_orthogonal_to_k": [
+    "-320",
+    "64",
+    "-72410112",
+    "-512"
+  ],
+  "raw_anisotropy": [
+    "20",
+    "22",
+    "6811776",
+    "64"
+  ],
+  "local_anisotropy": {
+    "CS": "20",
+    "metric_form": "22",
+    "Majorana": "584/9",
+    "FP": "4/9"
+  },
+  "relative_bubble_terms_in_Majorana_sign": [
+    "584/9",
+    "-8/9",
+    "-20",
+    "-44"
+  ],
+  "summed_anisotropy": "0",
+  "ratio_to_physical_RS": "0",
+  "scope": "unmarked theta, bare ends and short lines, external C at each end of the short bubble. Majorana loop determinant sign is the common unit; two mixed metric/form assignments and complex commuting FP weight accounted for. Long C line and its external couplings common."
+}

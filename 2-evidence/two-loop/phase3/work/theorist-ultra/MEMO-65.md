@@ -1,0 +1,38 @@
+# Three hard gravitons suffice at every calibrated nine-field weight
+
+21 November 2026, 00:55 UTC. At each of the five lower angular weights one can use only bosonic products containing **one graviton of doubled normal charge \(+4\) and two gravitons of charge \(-4\)**. Fix the first positive-negative pair. The second negative graviton can occupy any of the seven remaining slots, with all six others bosonic. This family determines the first homogeneous nine-field Ward tensor. At weights six, eight and ten one specified third slot already suffices. All three prescribed gravitons have extremal metric dyad polarizations. The largest rank-six cell now costs \(4.19143\times10^9\) forecast worker-seconds per product, with limiting species \(3H\,6C\).
+
+## Exterior dictionary and its finite verification
+
+Keep the two opposite hard metrics in Memo 61. The spinor coordinates identify their conditional Ward space with \((z\wedge\Lambda W)^{\otimes8}\), where \(W\) is the zero-sum five-space on the first six residual slots, with zero component at the seventh. A diagonal change on the seventh external coordinate, which preserves every occupation and parity, allows \(z=(1,1,1,1,1,1,1)\). An occupied slot in all eight flavours is the negative extremal metric. Empty in all eight gives the positive extremal metric. The doubled normal weight of a leg with \(d\) occupied flavours is \(4-d\). Thus on a weight-\(-w\) tensor the total original occupation is \(36+2w\), and the total \(W\)-degree after both hard pivots and the eight mandatory \(z\)'s is \(D=20+2w\).
+
+Put \(U=\mathbb C^8\) for the flavour space. Before adjoining the eight \(z\)'s the source is \(\Lambda^D(W\otimes U)\). The exterior Cauchy identity decomposes it as
+\[
+ \bigoplus_{\nu\subset (8^5),\ |\nu|=D}
+                    \mathbb S_\nu W\otimes\mathbb S_{\nu^{\mathsf T}}U .
+\]
+Adjoining one \(z\) for each flavour tensors the \(GL(U)\) action by its determinant. The leg occupations, their parities, and the condition that some remaining leg is completely occupied commute with \(GL(U)\). Consequently the kernel splits by these inequivalent \(GL(U)\) types. Inside each type it is enough to test the multiplicity space \(\mathbb S_\nu W\) on one highest-weight flavour line. The actual spin group need not include \(GL(U)\). This auxiliary symmetry is a property of the finite coefficient map at the rank witness. Use boxes of the complementary partition \(\lambda=(8-\nu_5,\ldots,8-\nu_1)\) to index the computation. Its size is \(20-2w\).
+
+Let \(h_1,\ldots,h_8\) be the eight column heights of \(\nu\), padding with zeros. On the highest flavour line, take a single five-row flag \(F\) in \(W\) and in factor \(i\) wedge its first \(h_i\) rows. These Cartan flag vectors span \(\mathbb S_\nu W\). An output coordinate is given by subsets \(J_i\) of the seven residual slots with \(|J_i|=1+h_i\). Its matrix coefficient is
+\[
+                \prod_{i=1}^8\det[\,z; F_{1:h_i}\,]_{J_i}.
+\]
+All seven legs are bosons precisely when their coordinate multiplicities are even, or \(\triangle_i J_i=\varnothing\). A negative graviton is present whenever \(\bigcap_iJ_i\ne\varnothing\). The replay samples exactly those outputs. Independent raw bosonic states at the other legs can be expanded in pure physical metric and three-form states of their indicated normal charges. Classical row selection can use that union of pure products directly.
+
+The group \(S_6\) permutes the six spatial slots and preserves the requested family. For sampled evaluations \(L_i\) and coherent flag vectors \(v_j\), compute all 720 values \(L_i(gv_j)\). Each \(L_i\) is a linear combination of allowed elementary coordinates; its translates also belong to the allowed span. For an irreducible matrix representation \(D_\tau\) of \(S_6\), take the rectangular block with entries
+\[
+            \sum_{g\in S_6}D_\tau(g)_{ab}\, L_i(gv_j)
+                 \quad\text{(row \((i,a)\), column \((j,b)\)).}
+\]
+Schur orthogonality bounds its rank by the multiplicity \(m_\tau\) of \(\tau\) in \(\mathbb S_\nu W\). More precisely it factors through that multiplicity space via the \(\tau\) components of the sampled covectors and vectors. Thus rank \(m_\tau\) proves full coverage of the multiplicity on both sides. The replay uses the standard-tableau seminormal transposition matrices and checks their squares and braid relations. It computes the multiplicities separately: on a permutation with cycle lengths \(c_j\) the complete functions of \(W\) have generating series \((1-t)/\prod_j(1-t^{c_j})\). Jacobi-Trudi followed by the exact character inner product gives each \(m_\tau\); their dimension-weighted sum also agrees with the Weyl dimension.
+
+All blocks attained their full multiplicity modulo 65521 for **all 127 partitions**: respectively 63, 40, 18, 5 and 1 at weights two, four, six, eight and ten. The largest multiplicity space \(\mathbb S_\nu W\) has dimension 47,520 before the \(S_6\) split. The actual entries are integer flag minors and rational seminormal matrices with invertible denominators, so nonzero modular minors lift. All binary64 dot products in the group transform have integer operands and absolute sum below \(720(65521-1)^2<2^{53}\); the modular ranks themselves use FLINT. The rank persists at generic regular momenta in each calibrated rank through seven. Nonvanishing is tested on the conserving rank-three simplex, whose repeated lines are used only in the proof.
+
+[Coordinate and orbit replay](ward_three_graviton_orbits.py), [group representations and characters](ward_simplex_six_group.py), [weight two](ward-three-graviton-orbits-16-all-65521.json), [weight four](ward-three-graviton-orbits-12-all-65521.json), [weight six](ward-three-graviton-orbits-8-all-65521.json), [weight eight](ward-three-graviton-orbits-4-all-65521.json). For weights six, eight and ten an independent compression against sign matrices verifies a single fixed third negative graviton on the seventh slot. On a six-coordinate sign \(D_s\) this uses exterior powers of \(P_WD_s|_W\) on the filled chart and the complementary flag minors on the empty chart. The separate filled-chart ranks are full on all 24 relevant partitions. [Independent replay](ward_three_gravitons.py), [weight-six table](ward-three-gravitons-degree-8-65521.json), [weight-eight table](ward-three-gravitons-degree-4-65521.json), [weight-ten scalar](ward-three-gravitons-degree-0-65521.json).
+
+## Consequence for the forecast
+
+There are 519 eligible nine-leg normal charge profiles. The recalculation added 280 profiles to each graph counter. The three-metric family improves both rank-six and rank-seven ordinary allocations at weights two, four and six. The three rank-six tariffs are respectively \(4.19143,\ 4.04328,\ 3.79532\) billion worker-seconds, all limited by \(3H\,6C\). For weight two, 201,435 products use the revised rank-six tariff. Relative to Memo 64 the forecast saves **\(1.86570\times10^{14}\)** worker-seconds.
+
+The new lower graph estimate is **\(3.452748842981540\times10^{15}\)**. Including \(5.73542\times10^{12}\) shared lower period seconds and Memo 59's upper graph tariff gives **\(3.5564569738077395\times10^{15}\) worker-seconds**. The capacity remains 2,746,742 lower plus 65,276 upper products. These are transferred graph and period rates. They price classical detector dictionaries; determining the matched quantum anomaly still requires the one-loop matching and the quantum readings. [Normal graph prices](simplex-three-metrics-price.json), [allocation replay](simplex_dictionary_allocation.py), [complete cell receipt](simplex-three-metrics-proved-price.json).
+

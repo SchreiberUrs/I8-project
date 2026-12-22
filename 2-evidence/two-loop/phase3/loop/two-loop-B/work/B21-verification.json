@@ -1,0 +1,59 @@
+{
+  "Python": "3.12.14",
+  "continuous_stopwatch_receipt": "d2e620b56a1d68058289613aa75299b204c461cce7a711a10c29a9a4325b6dd0",
+  "earlier_spinor_ghost_sign": "The exploratory unsuffixed ghost-operators archive predates the full local CJS Ward identity. The cjs-suffixed archive and current generator are used in this calculation.",
+  "inherited_A22_entries": 315,
+  "inherited_A22_manifest_sha256": "73236b7c71de33aa480525edb1876863060b6e867fdc6a32529bbbe589f9fe9f",
+  "manifest_sha256": "c9f6f777de3bc18fa753de1fc337a8ebb3b83c83481c22b28573316cd8081d59",
+  "matched_compiled_event_counts": [
+    192,
+    48,
+    13269
+  ],
+  "nonzero_counts": [
+    164,
+    42,
+    9675
+  ],
+  "packages": {
+    "numpy": "2.3.5",
+    "python-flint": "0.9.0",
+    "scipy": "1.17.1"
+  },
+  "pinned_local_entries": 1293,
+  "quick_recomputed": [
+    "B21_two_switch.py",
+    "B21_three_periods.py",
+    "B21_even_periods.py",
+    "B21_fp_periods.py",
+    "B21_outer.py --aggregate",
+    "B21_center.py --aggregate",
+    "B21_cubic.py --aggregate",
+    "B21_three_form.py --aggregate",
+    "B21_coupled.py --aggregate",
+    "B21_extra_inventory.py",
+    "B21_graded_inventory.py",
+    "B21_density.py",
+    "B21_price.py",
+    "B21_spectator.py inventory",
+    "B21_spectator.py check",
+    "B21_separate_site.py",
+    "B21_separate_check.py",
+    "B21_odd_metric.py --aggregate",
+    "B21_central_hh.py",
+    "B21_free_spectrum.py",
+    "B21_weight_pairs.py",
+    "B21_compiled_site.py",
+    "B21_spectator.py check --measured",
+    "B21_bare_site.py",
+    "B21_null_channels.py",
+    "B21_hcc_inputs.py",
+    "B21_hcc.py --aggregate",
+    "B21_hcc_check.py",
+    "B21_coordinate_paths.py extract",
+    "B21_path_tables.py",
+    "B21_component_flow.py",
+    "B21_spectator.py check --component",
+    "B21_final_subrow.py"
+  ]
+}

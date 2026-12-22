@@ -1,0 +1,104 @@
+{
+  "results": {
+    "0": {
+      "RS": {
+        "complete_charged_subset_values": 2032,
+        "nonzero_subsets": 26,
+        "exact_nonzero_field_components": 266,
+        "nonzero_by_neutral_degree": {
+          "1": 26,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        }
+      },
+      "boson": {
+        "complete_charged_subset_values": 2032,
+        "nonzero_subsets": 894,
+        "exact_nonzero_field_components": 27978,
+        "nonzero_by_neutral_degree": {
+          "1": 62,
+          "2": 202,
+          "3": 352,
+          "4": 278
+        }
+      }
+    },
+    "164": {
+      "RS": {
+        "complete_charged_subset_values": 2032,
+        "nonzero_subsets": 24,
+        "exact_nonzero_field_components": 208,
+        "nonzero_by_neutral_degree": {
+          "1": 24,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        }
+      },
+      "boson": {
+        "complete_charged_subset_values": 2032,
+        "nonzero_subsets": 566,
+        "exact_nonzero_field_components": 11472,
+        "nonzero_by_neutral_degree": {
+          "1": 52,
+          "2": 140,
+          "3": 222,
+          "4": 152
+        }
+      }
+    },
+    "91": {
+      "RS": {
+        "complete_charged_subset_values": 2032,
+        "nonzero_subsets": 28,
+        "exact_nonzero_field_components": 345,
+        "nonzero_by_neutral_degree": {
+          "1": 28,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        }
+      },
+      "boson": {
+        "complete_charged_subset_values": 2032,
+        "nonzero_subsets": 904,
+        "exact_nonzero_field_components": 32374,
+        "nonzero_by_neutral_degree": {
+          "1": 64,
+          "2": 208,
+          "3": 352,
+          "4": 280
+        }
+      }
+    }
+  },
+  "all_1848_archived_maximum_neutral_degree": {
+    "C": 4,
+    "H": 4,
+    "S": 1
+  },
+  "archived_histogram": {
+    "('C', 0)": 1848,
+    "('C', 1)": 12746,
+    "('C', 2)": 44120,
+    "('C', 3)": 73906,
+    "('C', 4)": 60754,
+    "('H', 1)": 13732,
+    "('H', 2)": 30184,
+    "('H', 3)": 76066,
+    "('H', 4)": 58458,
+    "('S', 0)": 1848,
+    "('S', 1)": 6080
+  },
+  "inputs": {
+    "B10_upper_branches.py": "94915b0b31538caddfc1475c3adb6e8c601fc8d43d431d15ca3c55e956434715",
+    "B10-neutral-library.json": "42df1ccf478149423a2996430a2d538197c52408020d6957963785cff43f8f37",
+    "B10-moving-frame.json": "f790bb89c27f5e786d0a2eb159f5f0ed8d7b55cab27d89511176b3354c017ba0",
+    "B10-flag-recheck.json": "73389f6997eece9b8940d01e9cd4c9933692091827546fd0412d434c4266c6e1",
+    "A0012-upper-payload-231.jsonl.gz": "4a6459c76a471d7b873e6eeeeb9f29d4ca604f0116f95934ef6c7254f36f9373",
+    "B10-flag-packet-0.json": "50b7d514067e969fce02117bdeadac7681035a0bc3e416bdf1da6b6945157f72",
+    "B10-flag-packet-164.json": "d09f33ddd56cbc4604ca288856e0d02e0f4560db92c7df735eedcc630b272ae6",
+    "B10-flag-packet-91.json": "9ca5f9b653aea809e86cd5f136e3f45aa83962dff9a6f4285561d7bf02aa404a"
+  }
+}

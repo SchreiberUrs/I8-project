@@ -1,0 +1,26 @@
+== shared package manifest
+run_all.py: OK
+selftest.py: OK
+theta_kernel.c: OK
+== rebuild detector for 67108777
+rank over Q of D(J) on the 262 tests: 230; detector dimension 32
+P = G.c equals physical_rows of d9-mixed-result.json on all 262 tests: True
+released row kills D(J): True; its value on P modulo p: 19236014
+source: certificates.zip, SHA256 a66f69e48ab9fe05546e7998cf32c22e3d3c9725e9c08e6c3a89f4802d6c6edf   (40 s)
+exit 0
+5b92be1110839693ce57326d11661d7876875d55bf94cef098ddf2035a77ba6e  /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/proof-over-Q/run-p1-p4/p4-readout/detector_67108777.npz
+045c17f67679ae88b9b6533cd7e6bc3665f0cf7187cc9b894335c77427c0e120  /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/s3-run-p345/staging/package-v1.1/detector_67108777.npz
+== array comparison with the runner's sealed staging detector
+keys ['M', 'P', 'prime', 'released_row'] same keys True
+all arrays equal True
+== readout with the shared package code and the rebuilt detector
+shapes present: 166, 256, 346, 355, 445; orientations [2]; hypotheses tested: 16; prime 67108777
+ONE ORIENTATION ONLY: read as A = +X[2]/4. Right only if the sum of the two orientations lies in D(J) (see the readout of a run with both).
+   eps -1  signs +166 +256 +346 +355 +445 : PASS, conditions satisfied 32 of 32; c = 20840421, b^3 = -c = 46268356 (mod p)
+exactly one hypothesis passes.
+summary written to /sessions/rcw-01ujesnodykyjr33neurldsv/mnt/nLab materials/I8-workspace/work/proof-over-Q/run-p1-p4/OUT-4.json
+exit 0
+== compare with the runner's frozen readout F4
+{'prime': True, 'complete': True, 'passing_hypotheses': True, 'eps': True, 'signs': True, 'c': True, 'package_version': True}
+c 20840421 20840421
+done

@@ -1,0 +1,17 @@
+{
+ "prime": 1200061,
+ "degree": 1,
+ "subset": null,
+ "total": 1,
+ "nonzero_blocks": {
+  "(-1, 0, 0, 0, 2)": {
+   "H": 1,
+   "X": 8,
+   "Y": 32,
+   "I_next": 8,
+   "I_n": 0
+  }
+ },
+ "blocks": 153,
+ "seconds": 0.0
+}

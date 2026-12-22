@@ -1,0 +1,241 @@
+# Claim index for the I8 project. Paths are relative to this folder (2-evidence/).
+release: "2026-11-17"
+status_vocabulary:
+  audited: "proved; every finite step a replayable certificate; rechecked by an independent AI auditor agent (audit report listed). Audits may import named inputs, see each report's assumption list."
+  verified: "proved; key computations independently rebuilt by a second AI agent, without a separate audit report"
+  proved: "proved by the producing agent; independent audit pending"
+  derived: "derived by one agent as analysis or a conditional statement; not audited"
+  conditional: "proved under stated hypotheses"
+  open: "not established"
+human_review: "No claim has yet been reviewed by human experts."
+
+claims:
+  - id: O1-first-order
+    statement: "The C∧I_8 / R^4 first-order deformation exists as a local supersymmetric BV deformation, and its GSS superspace form (Bianchi identities with βI_8) is equivalent to its equations of motion modulo β²."
+    status: proved
+    paper: ["order-two paper, section 'The eight-derivative superspace theorem'"]
+    evidence: [order-two-code/README.md, provenance/collab/order2/ORDER2-PROOF.md]
+    audits: []
+    depends_on: []
+    note: "The paper gives a self-contained proof. Earlier first-order runs, which had their own internal audits, are not part of this release."
+
+  - id: O1-superspace-rigidity
+    statement: "First-order rigidity in superspace, without an action. Every flat, natural first-order I₈-type constitutive law (Definition 2.2 of the overview, consistent modulo β²) is equivalent under natural redefinitions (Definition 2.4) to λ times the standard law; with the Bianchi source fixed to dG₇ = ½G₄² + βX₈, λ = 1. Proof: the component image is a non-variational L∞ deformation, which is one-dimensional by a marked-leg extension of the R5 argument plus the F2/F3 Ward and soft steps; natural injectivity follows from exact field-number complexes for the low seven-form slot (N=2: 14→17→18, cohomology 0; N=3: 31→101→195, cohomology 1, detected by the R⁴ quartet; N=4: 0→26→202, cohomology 0). Removes the at-least-quartic hypothesis of Howe–Tsimpis for these laws. By-product: the Bianchi sources tr R⁴ and (tr R²)² separately are obstructed; only tr R⁴ − ¼(tr R²)² (X₈) is admissible."
+    status: audited
+    paper: []
+    evidence: [supplementary/torsion-class/TORSION-CLASS.md, supplementary/torsion-class/scripts/replay_rank_witnesses.py, supplementary/torsion-class/scripts/verify_source_obstruction.py]
+    audits: [audits/AUDIT-torsion-class.md]
+    depends_on: [O1-first-order, O2-superspace, X-first-order-shift]
+    note: "Independently audited (audits/AUDIT-torsion-class.md, verdict: verified with corrections not affecting the claim). Corrections: A1, no finite last component arity (the induction stabilizes coefficientwise); A2, the cubic class is also detected directly by an independent two-flux calculation (576xy³ versus 192xy³ from quartic primitives); T4, the curvature unit in the certificate is six times the named one, which preserves a + 4b = 0. Imports the Howe–Tsimpis G_(0,4)=0 reconstruction, the Barnich–Brandt–Henneaux characteristic-cohomology bound, and existence of a flat unit-source standard law. Scope: flat natural first-order laws. The X₈ selection is plausibly known in the superspace literature (compare Howe, hep-th/0408177)."
+
+  - id: O2-existence
+    statement: "There is a local S_2 with {S,S} = 0 mod β³ extending the first-order deformation."
+    status: verified
+    paper: ["order-two paper, variational construction and component theorem"]
+    evidence: [order-two-code/README.md, provenance/collab/order2/ORDER2-PROOF.md, provenance/collab/order2/DEPENDENCIES.md]
+    audits: []
+    depends_on: [O1-first-order]
+
+  - id: O2-coefficient
+    statement: "The D^6R^4 coefficient is forced: 10ct = 3λ², i.e. 3/10 times the square of the R^4 coefficient. A pure D^6R^4 deformation without the I_8 term is obstructed at six points."
+    status: verified
+    external_check: "Agrees with the value predicted via string theory and its conjectured dualities (Green–Vanhove hep-th/0510027; tabulated in Chester–Pufu–Yin arXiv:1804.00949 eq. (1.3)): (1/(15·2^15)) / (1/(3·2^7))² = 3/10."
+    paper: ["order-two paper, 'Physical determination at a regular point'"]
+    evidence: [order-two-code/read_regular_ward.py, order-two-code/README.md, provenance/collab/order2/LIT-CHECK-order2.md]
+    audits: []
+    depends_on: [O2-existence]
+
+  - id: O2-five-point
+    statement: "At fixed complete quartic seed the five-wave amplitude is unique."
+    status: verified
+    paper: ["order-two paper, 'Five-wave exclusion at fixed quartic seed'"]
+    evidence: [provenance/collab/order2/ORDER2-PROOF.md]
+    audits: []
+    depends_on: [O2-existence]
+
+  - id: O2-rigidity
+    statement: "H^11(T_N, d) vanishes at weight three for N = 6..14 (equivalently, no polynomial supersymmetric six- to fourteen-point contact at fourteen derivatives); hence the order-two action is unique up to local field redefinitions in the fixed asymptotic and lower-field sector."
+    status: audited
+    paper: ["order-two paper, 'Higher-factor rigidity'"]
+    evidence: [order-two-code/replays/rigidity-exact.zip, provenance/collab/order2/RIGIDITY-order2.md, provenance/collab/order2/REVIEW-TARGETS.md]
+    audits: [audits/AUDIT-rigidity.md]
+    depends_on: [O2-existence, O2-five-point]
+    note: "Audit verdict: R1 verified with a correction to the historical note RIGIDITY-order2.md (2N−6−p should be 2N−6−2p; the paper has the correct formula); R2–R6 verified under the listed physical, geometric and classical inputs."
+
+  - id: O2-classical-isomorphism
+    statement: "At β = 0 the prolonged superspace equation ideal (torsion constraint, Bianchi identities, classical constitutive laws, odd normal gauge) equals the prolonged CJS Euler ideal, on arbitrary coefficient superalgebras including nilpotents."
+    status: audited
+    paper: ["order-two paper, appendices 'Classical algebra' and 'Construction and inverse of the superspace realization'"]
+    evidence: [provenance/collab/order2/SUPERSPACE-ORDER2-WORK.md]
+    audits: [audits/AUDIT-superspace.md]
+    depends_on: []
+
+  - id: O2-superspace
+    statement: "There is a choice of seventeen natural constitutive families, defined by finite constructive recipes with selected components evaluated explicitly, for which dG_4 = 0, dG_7 = ½G_4G_4 + βI_8 are equivalent to the corrected Euler equations over K[β]/(β³); both universal algebras are flat. Uniqueness of the action holds in the variational sector (O2-rigidity); arbitrary constitutive laws are not classified."
+    status: audited
+    paper: ["order-two paper, Theorem 1"]
+    evidence: [order-two-code/README.md]
+    audits: [audits/AUDIT-superspace.md]
+    depends_on: [O1-first-order, O2-existence, O2-classical-isomorphism]
+
+  - id: O2-duality-implied
+    statement: "The bosonic slot of G_7 (the deformed duality G_7 = ⋆G_4 + O(β)) is not independent data: together with ρ_{1,1} it is uniquely determined by the remaining slots through the (3,2) component of the G_4-Bianchi identity and the (6,2) component of the G_7-Bianchi identity. The classical joint linear map has full column rank 11594."
+    status: proved
+    paper: ["order-two paper, section 'The four-form, the torsion hooks and dimension one', and the remark 'the magnetic dual is implied' after the proof of the superspace theorem", "overview, Remark 2.3"]
+    evidence: [order-two-code/classical/check_joint_kernel.py, order-two-code/classical/joint-kernel-certificate.json]
+    audits: []
+    depends_on: [O2-superspace]
+    note: "Rank certificate over Z[i] mod 101 (full column rank mod p implies full column rank in characteristic zero); replayed by Claude on 17 Nov 2026: 1024 blocks, joint rank 11594 = number of columns. The order-by-order linearization involves only the classical map, so uniqueness holds at each order. Classical case: GSS24 Lemma 3.3(iii)."
+
+  - id: O2-explicit-leading
+    statement: "Explicit leading order-two coefficients for unit anomaly (I₈ = tr_V R⁴ − ¼(tr_V R²)², coefficient one; t₀ = −i/8, c₀ = i/8), at leading cubic field degree: the coefficient of the literal 19-term cubic seven-form tensor is −c₀⁴/24 = −1/98304 (the historical standalone export is too small by exactly 54); the connecting coefficient is r = 1/108, so the 97-term four-spinor cochain has coefficient u = i/1327104; the torsion-hook reads (seed 83001, null frame) are 9736i/8019 (429) and −53392i/891 (4290). Dimension one, at deformation order one on W_A W_B ∇W_C (seed 100084): identity-Clifford coefficient of H on E₂ = 477992125567/73635960006, K = (G₇)₇,₀ = 0, four-form residual read 4180172i/4403889 (direct), seven-form residual read 64i (inferred from Bianchi compatibility)."
+    status: audited
+    paper: ["order-two paper, section 'Leading corrections and their normalization', paragraph 'Certified values for unit anomaly'"]
+    evidence: [supplementary/order2-explicit/README.md, supplementary/order2-explicit/ORDER2-EXPLICIT.md, supplementary/order2-explicit/public-core.zip, supplementary/order2-explicit/fww-polynomials.zip, supplementary/order2-explicit/READER.md]
+    audits: [audits/AUDIT-order2-explicit.md]
+    depends_on: [O2-superspace]
+    note: "Universal identities certified by evaluation maps whose rank on a nonsingular minor equals the independently computed character dimension (quartic compatibility 202; first lifts 40/88/31; source sectors 14/54/88/70/170/218; gauge domain 223), with exact rational zeros on those rows. Audit verdicts: C1 (factor 54), C3 (hooks), C4 (dimension one) verified; C2 (r, u) verified with provenance corrections only (the final identity was checked against the v2 gauge fit in every sector; the public gradient receipt covers 104 of the 110 parameters, the fresh replay all 110). The hook values are reads of hook-valued polynomials in the stated frame and cochain gauge. Open: direct differentiation of the dimension-one seven-form residual; a mixed-torsion example at deformation order two."
+
+  - id: O3-reduced-separation
+    statement: "In the reduced rank-five model, an integer functional annihilates every allowed upper correction and pairs to a nonzero integer with the sewn lower source (950 mod 1009; a second, earlier witness gives 945 mod 1009)."
+    status: audited
+    paper: ["order-three paper, §2"]
+    evidence: [order-three-code/README.md, provenance/collab/certificates/order3-centered-separation/README-separation.md]
+    audits: [audits/AUDIT-order3-separation.md]
+    depends_on: [O2-existence, O2-coefficient]
+
+  - id: O3-transfer
+    statement: "The physical seven- and nine-leg extremal symbols of a hypothetical order-three solution are positive (D8), and the ten-point Ward identity reduces to the reduced-model equation P − DT_3 = 0 (D9)."
+    status: audited
+    paper: ["order-three paper, §2 and appendices"]
+    evidence: [provenance/collab/certificates/order3-diagnostics/ordinary-transfer/D8.md, provenance/collab/certificates/order3-diagnostics/ordinary-transfer/D9.md]
+    audits: [audits/AUDIT-D8-D9.md]
+    depends_on: [O3-reduced-separation]
+
+  - id: O3-upper-domain
+    statement: "The space of nine-leg upper tensors of stripped degree 17 that are positive, conserved, SL(L)-invariant, fully graded-permutation covariant and annihilated by all ten Ward operators has dimension exactly 430, spanned by the 419 relative contacts and eleven upper lifts; the separating functional annihilates its classical binary image (H6)."
+    status: audited
+    paper: ["order-three paper, §2.3"]
+    evidence: [provenance/collab/certificates/order3-H6/H6.md]
+    audits: [audits/AUDIT-H6-H3.md]
+    depends_on: [O3-reduced-separation]
+
+  - id: O3-theorem-I
+    statement: "Theorem I (with an action): under four standard axioms there is no local classical BV extension S_0 + βS_1 + β²S_2 + β³S_3 of the initialized C∧I_8 deformation."
+    status: audited
+    paper: ["order-three paper, Theorem I and §1.1"]
+    evidence: [provenance/collab/order3-paper/ORDER3-THEOREM.md, order-three-code/README.md]
+    audits: [audits/AUDIT-order3-theorem.md]
+    depends_on: [O2-existence, O2-coefficient, O3-reduced-separation, O3-transfer, O3-upper-domain]
+
+  - id: O3-theorem-II
+    statement: "Theorem II (without an action): no extension through β³ of the local resolved equations of motion, even if non-variational; the additional input is the unprojected Einstein divergence identity seen by an outgoing soft graviton."
+    status: audited
+    paper: ["order-three paper, Theorem II and §3"]
+    evidence: [provenance/collab/order3-onshell/ONSHELL-ORDER3.md]
+    audits: [audits/AUDIT-onshell-and-classification.md]
+    depends_on: [O3-theorem-I]
+
+  - id: O3-classification
+    statement: "Through relative weight ℓ^9, both parities, the only nontrivial first-order deformation is the R^4 / C∧I_8 line; the parity-odd C∧G_4∧p_1 is a local field redefinition (G_4 → G_4 + b p_1) with forced p_1² companion; the (9,9) channel vanishes."
+    status: audited
+    paper: ["order-three paper, §4"]
+    evidence: [provenance/collab/classification/CLASSIFICATION.md, supplementary/first-order/FIRST-ORDER.md]
+    audits: [audits/AUDIT-onshell-and-classification.md]
+    depends_on: [O2-rigidity]
+    note: "Imports the degree-fourteen six-point vanishing of O2-rigidity, which has its own audit (audits/AUDIT-rigidity.md)."
+
+  - id: O3-theorem-III
+    statement: "Theorem III (one Planck length): no ordinary local classical solution through ℓ^18 when all couplings ℓ^r × (local term) are admitted; without an action, under the coefficientwise hypotheses stated in the paper."
+    status: audited
+    paper: ["order-three paper, Theorem III"]
+    audits: [audits/AUDIT-onshell-and-classification.md]
+    depends_on: [O3-theorem-I, O3-theorem-II, O3-classification]
+
+  - id: O3-theorem-IV
+    statement: "Theorem IV (superspace): no natural I_8-constitutive law in the homogeneous covariant category is flat over K[β]/(β⁴); a flat system would reduce to a component deformation excluded by Theorem II. An extension of a flat order-two law first fails at β³; arbitrary lower laws may fail at β."
+    status: audited
+    paper: ["order-three paper, Theorem IV and §5"]
+    evidence: [provenance/collab/superspace-order3/SUPERSPACE-ORDER3.md]
+    audits: [audits/AUDIT-superspace.md]
+    depends_on: [O2-classical-isomorphism, O3-theorem-II]
+
+  - id: T2-cancellation-condition
+    statement: "Conditional on the classical obstruction being removable through total BV valence ten (χ₉ = 0), a two-loop supersymmetry anomaly 𝒜₂ of pure 11D supergravity cancels the order-three obstruction only if q₂ = Λℜ(𝒜₂) = (π⁶ℓ_P¹⁸/442368)·Λ(P_unit), with absolute normalization μ = −2."
+    status: derived
+    paper: ["overview, §3.6 'Outlook'"]
+    evidence: [two-loop/README.md, two-loop/gateA/GATE-A2.md, two-loop/TWO-LOOP-STAGE1.md, two-loop/chi9/CHI9.md, two-loop/chi9-seven/CHI9-SEVEN.md, two-loop/LIT-PHASE2.md]
+    audits: []
+    depends_on: [O3-theorem-I]
+
+  - id: X-first-order-shift
+    statement: "Supplementary to O3-classification. (i) Independent short proof that every first-order deformation at relative weight ℓ⁶ is a multiple of the R⁴/C∧I₈ class modulo local BV equivalence: the four-point Ward space is one-dimensional, and a four-hard-leg momentum shift with soft suppression excludes supersymmetric polynomial contacts with five or more fields at eight derivatives. (ii) Consequence: the two R⁴ candidates of Hyakutake–Ogushi (hep-th/0508204, hep-th/0601092) cannot both complete to supersymmetric deformations in 11D; their difference has nonzero five-point contacts (96 for five gravitons and 96 for C plus four gravitons, in the stated normalization). (iii) Control: in 10D IIA the argument fails exactly through the soft dilaton (nonzero constant soft coefficient), consistent with the two known IIA invariants."
+    status: proved
+    paper: []
+    evidence: [supplementary/first-order/FIRST-ORDER.md, supplementary/first-order/scripts/verify_first_order.py, supplementary/first-order/scripts/verify_F5.py]
+    audits: []
+    depends_on: [O1-first-order]
+    note: "Not independently audited; both replay scripts pass in the release layout. Does not close open-torsion-class (arbitrary spinorial classes). The absolute normalization λ₀ is left symbolic."
+
+  - id: X-toy-born-infeld
+    statement: "Method test on 10D abelian super-Maxwell theory with the supersymmetric F⁴ deformation (all-order answer known: supersymmetric Born–Infeld). The order-two six-field Ward extraction forces the coefficient ct/a² = 16/3 of T₆ (with −2 T₄T₂ + 1/6 T₂³), matching the Born–Infeld expansion exactly; the only order-two freedom in the ordinary on-shell problem is the independent D⁴F⁴ seed. A necessary eight-field Ward system forces the five F⁸ coefficients to their Born–Infeld values."
+    status: proved
+    paper: []
+    evidence: [supplementary/toy-sym/TOYSYM.md, supplementary/toy-sym/scripts/replay.py]
+    audits: []
+    depends_on: []
+    note: "Not independently audited; the core replay passes in the release layout (Claude, 18 Nov 2026). Validates the order-two forced-coefficient method. Does NOT exercise the 11D order-three obstruction pipeline: the abelian theory has no cubic vertex. Order-three existence is imported from the known supersymmetric Born–Infeld / D9-brane action and a published pure-spinor BV representative (Cederwall–Karlsson), whose key Clifford identity is replayed."
+
+  - id: X-toy-sym-na
+    statement: "Method test with a cubic vertex: non-abelian 10D super-Yang–Mills (formal single-trace U(N)) with the supersymmetric F⁴ deformation. Order two: the six-gluon Ward extraction determines all 19 coefficients of the Koerber–Sevrin order-α'⁴ representative and reproduces them exactly (the derivative-free F⁶ part is symmetrized trace; the full contact needs commutator terms). Order three: the obstruction of the pure F⁴ branch vanishes; the classical cubic-attachment complex is exact in the source sector Ω³Δ⁹Ψ⁷ (22+140=162), also on a totally isotropic five-plane (22+138=160), with a rational primitive map."
+    status: proved
+    paper: []
+    evidence: [supplementary/toy-sym-na/TOYSYM-NA.md, supplementary/toy-sym-na/scripts/replay.py]
+    audits: []
+    depends_on: []
+    note: "Not independently audited; hash and core replays pass in the release layout (Claude, 18 Nov 2026). Order three uses the pure-spinor presentation of Chang–Lin–Wang–Yin (lower BV representative imported), not the 11D component pipeline; CLWY's own all-order argument gives the same conclusion. Shows that the cubic-attachment test on isotropic five-planes returns 'unobstructed' where existence is known."
+
+  - id: X-toy-sym-na-component
+    statement: "The component order-three pipeline of the 11D paper (extremal upper space, classical cubic attachment, transverse-pole extraction, soft-root constraint, separator search on totally isotropic five-plane momenta) ported to the pure-F⁴ branch of non-abelian 10D SYM: cyclic upper dimension 2 (marked 14), attachment rank 2 into a 26-dimensional residue space, annihilator dimension 24, no separating functional. The projected lower source is identically zero by degree counting."
+    status: proved
+    paper: []
+    evidence: [supplementary/toy-sym-na-component/TOYSYM-NA-COMPONENT.md, supplementary/toy-sym-na-component/replay.py]
+    audits: []
+    depends_on: []
+    note: "Not independently audited. Cold replay content-identical (Claude, 18 Nov 2026). Degenerate as a positive control: with zero source the attachment equation is solved by zero, so it checks that the ported pipeline runs consistently but is not a nontrivial cancellation."
+
+  - id: H-isotropic-support
+    statement: "Historical all-order strategy: polynomial rigid Ward cohomology is annihilated by the determinant primitive and supported on totally isotropic momenta."
+    status: proved
+    paper: ["overview, §4.3"]
+    evidence: [provenance/collab/STATUS.md]
+    audits: []
+    depends_on: []
+
+  - id: H-rank-five-strategy
+    statement: "Historical all-order strategy: rank-five extremal recursion and source-specific vanishing away from the origin on the strict plane/flux family."
+    status: conditional
+    paper: ["overview, §4.5"]
+    evidence: [provenance/collab/certificates/rank5-uniform-theorem.md]
+    audits: [audits/AUDIT-rank5.md]
+    depends_on: [H-isotropic-support]
+    note: "Superseded by the order-three obstruction."
+
+  - id: X-moyal-detection
+    statement: "Exploratory, not load-bearing. (i) On the strict plane the Moyal series p_n = (6p_1)^n/(2n+1)! satisfies the order-two and order-three Jacobi conditions (10p_2 = 3p_1^2, 7p_3 = p_1p_2); the order-three obstruction is invisible there. (ii) There is an exact rational functional F on the 262 ten-point tests that annihilates all 430 admissible upper directions and reads the fourteen-coordinate lower trial space as 4·a_13, the second Moyal coefficient; on the physical lower current it gives 3/10. (iii) Since the second-order current is unique, the obstruction is a nonzero ternary bracket l_3(h,h,h) in a minimal L∞ model, with no indeterminacy."
+    status: derived
+    paper: ["overview, §3.6 'Outlook' (remark on the strict-plane Moyal sector)"]
+    evidence: [exploratory/moyal/MOYAL.md, exploratory/moyal/moyal-exact.zip, exploratory/moyal/BRIEF-moyal.md]
+    audits: []
+    depends_on: [O3-upper-domain, O3-theorem-I]
+    note: "Central certificate replayed by Claude (verify_detector.py passes). Caveat: given the ranks, every lower linear form vanishing on the one-dimensional kernel is detectable; reading a_13 (hence 3/10) is a natural normalization, not a derivation that 3/10 causes the obstruction. Several candidate explanations are refuted with exact counterexamples (MOYAL.md, candidate ledger). A short invariant construction of F remains open."
+
+open:
+  - {id: open-human-review, item: "Review of all claims by human experts, in particular the order-three obstruction."}
+  - {id: open-normalization, item: "Explicit evaluation of the full positive-order coefficient arrays beyond the leading ones; direct differentiation of the dimension-one seven-form residual; a mixed-torsion example at deformation order two. The leading cubic four-spinor normalization (factor 54, u = i/1327104) and the two torsion-hook reads are settled: claim O2-explicit-leading. See the order-two paper, 'Open points'."}
+  - {id: open-arbitrary-laws, item: "Classification of arbitrary constitutive laws at order two, beyond the variational sector (geometric converse). The first-order case is proved: claim O1-superspace-rigidity."}
+  - {id: open-positive-control, item: "An independently constructed deformation known to exist through order three, on which the ten-particle pipeline must give zero. Partial: X-toy-born-infeld and X-toy-sym-na validate the order-two method (Born–Infeld; Koerber–Sevrin) and show the cubic-attachment test on isotropic five-planes returning \"unobstructed\" for non-abelian SYM, in a pure-spinor presentation. The component pipeline itself, ported to non-abelian SYM (X-toy-sym-na-component), runs without a false positive, but there the projected lower source vanishes identically, so the test is degenerate. Still open: a positive control in which the component pipeline cancels a nonzero lower source at order three."}
+  - {id: open-chi9, item: "Decide χ₉, or the restricted condition sufficient for the two-loop detector. Two analyses (two-loop/chi9/CHI9.md; two-loop/chi9-seven/CHI9-SEVEN.md) reduce it to explicit polynomial Ward/BV lifting problems; the seven-field system J₇u + U₇h = a₇ (at most 2,234 coordinates, at most 1,472 conditions) remains undecided because the archived regular Ward primitive is not serialized. Needed only if the two-loop anomaly class is nonzero."}
+  - {id: open-two-loop, item: "Does pure 11D supergravity have a two-loop supersymmetry anomaly satisfying T2-cancellation-condition?"}
+  - {id: open-conceptual, item: "A conceptual explanation of the order-three obstruction. Exploratory results in exploratory/moyal/MOYAL.md (claim X-moyal-detection): the obstruction is invisible on the strict plane and is read off-plane by an exact functional normalized by the second Moyal coefficient; a short invariant (graph-level or representation-theoretic) construction of that functional is open."}
+  - {id: open-global, item: "Global/flux-quantization (Hypothesis H) version of the corrected theory, and what M-theory does at order ℓ_P^18."}

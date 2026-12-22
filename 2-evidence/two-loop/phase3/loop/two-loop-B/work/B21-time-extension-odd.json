@@ -1,0 +1,27 @@
+{
+  "session_end_utc": "2026-11-20T15:04:24+00:00",
+  "session_start_utc": "2026-11-20T14:45:16+00:00",
+  "stage_seconds": {
+    "all_metric_spinor_input": 13.4042027000105,
+    "all_odd_sews": 1136.0282842000015,
+    "dense_odd_controls": 7.7016542999772355,
+    "full_metric_spinor_Hessian": 86.51714690000517,
+    "independent_metric_spinor_Euler_controls": 11.63603370002238,
+    "independent_pilot_normalization": 2.6687600999721326,
+    "local_metric_spinor_derivatives": 78.54762479994679,
+    "odd_pilot_sews": 183.08989559998736,
+    "odd_projected_periods": 2.0569601000170223,
+    "sum_odd_sews": 3.612002400041092
+  },
+  "stages_resumed_from_identical_archived_outputs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "sum_successful_stage_seconds": 1525.2625647999812,
+  "wall_seconds_this_session": 1147.4028374999762
+}

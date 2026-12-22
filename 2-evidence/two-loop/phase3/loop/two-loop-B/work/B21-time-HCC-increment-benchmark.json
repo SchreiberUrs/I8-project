@@ -1,0 +1,16 @@
+{
+  "classification_stages_seconds": 31.88786529994104,
+  "physical_stages_seconds": 174.1729082999518,
+  "stage_seconds": {
+    "B21_compiled_site.py": 8.76864070002921,
+    "B21_graded_inventory.py": 3.6658876999863423,
+    "B21_hcc.py": 142.64344959997106,
+    "B21_hcc.py --aggregate": 2.7226946000009775,
+    "B21_hcc_check.py": 24.85128619999159,
+    "B21_hcc_inputs.py": 3.955477899988182,
+    "B21_separate_site.py": 5.45155319996411,
+    "B21_spectator.py inventory": 5.336969700001646,
+    "B21_weight_pairs.py": 8.664813999959733
+  },
+  "wall_seconds": 206.06398320000153
+}

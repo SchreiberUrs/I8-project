@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "certificate_sha256": "52ac9b0acbe9e525d88a15ecb7072642c7828c39092aba8ea61df69441811bff",
+  "computational_inputs": {
+    "loop/two-loop-E/work/E0003_inputs/A0016_geometry.py": "efdad027b966a8953a94f17b93a26c373b8153bb57f8ad3169444a8b9b4de90d",
+    "loop/two-loop-E/work/E0003_inputs/physical_gravitino_cut.py": "213c8a7958cd557666a42d9329719185aa7258dec4b39d0917481631f7940905",
+    "loop/two-loop-E/work/E0003_inputs/C0003_superfields.py": "8428039b471496dc8dd9f09598267ad9de375da55022c096c8d41499fffecd00",
+    "loop/two-loop-E/work/E0003_inputs/C0004_Tcheck.py": "00b37ebf8293d0f23b5c3503eb3b214970e4157dfc71f34d6f879c8e009dd8bc",
+    "loop/two-loop-E/work/E0003_inputs/C0006-phi-rational.json": "5dc36edd24519817ed9d47443ff7d22dc1c7e6064bd29e78b34e3b8931bb1bc3",
+    "loop/two-loop-E/work/E0003_inputs/C0011_contour.py": "65e8479e994225284fd38a241264747ffe739a7b755092995fb641819586c97b",
+    "loop/two-loop-E/work/E0004_uv.py": "72249064fc9159e712f22618d2dc26cf9e0a0ebeedea00e5cc9d297ee09ede84",
+    "loop/two-loop-E/work/E0004_faces.py": "4b1a865c7783665a80780afccfa436bdfa1be3f450ab9eaff0049d6b81300229",
+    "loop/two-loop-E/work/E0004_plucker.py": "19353ff07484c3cadc11cbfd9bbccdeeab4ff9acbaa728caaf7a1a5c37ce07c0",
+    "loop/two-loop-E/work/E0004_fierz.py": "553df4359d17e9a1ec138bced2c2d05f98b8e82b2363f291c41a9deacb1faf40",
+    "loop/two-loop-E/work/E0004_rotation.py": "17c2d754c259ad5cc0e0a3a09fe123d592564e864c9c3f96574bd5f9bd5af619",
+    "loop/two-loop-E/work/E0004_barred.py": "fe04e0fd3346e17d00c864a3df36324db031152c29ac3a47a1fc0cc91ba4fe1e",
+    "loop/two-loop-E/work/E0004_h0.py": "ce01821d6f1a4cd5e902b355aebef701db03a5a67cf74a48c8ff0963382e6aba",
+    "loop/two-loop-E/work/E0004_trace.py": "a30df86c420d476bda5fb49577a2ddee39d0f92424cb231d060f9bd561b09344",
+    "loop/two-loop-E/work/E0004_replay.py": "61689a1035d180b0f20167bc19e194a3467ab0a81bd92658413f8f5bbdd8301f",
+    "loop/two-loop-E/work/E0001_cubic.py": "49da836a7e29a890735258ad740fc8d11140ef1a8ff02315f3a13d3e4b6697ac",
+    "loop/two-loop-E/work/E0001_replay.py": "ebdcb35b7763256fcac34e4b676f678c6aafb779d4fb0e67a7094de3ae588743",
+    "loop/two-loop-E/work/E0002_replay.py": "ec2f0acdbd91ddb99514180aafc309d09eec17c745cc28f5d51ddfa1419c8ca1",
+    "loop/two-loop-E/work/E0002_pin.py": "74ddcf3661bd3d5bd10423c16b64c9f4067b63c4736ff70e1ed1df136deeee77",
+    "loop/two-loop-E/work/E0002_flag.py": "de3a0ff0034d0be77b03ce60a56e0413e88c3d37729297c5dbc5e633724eb304",
+    "loop/two-loop-E/work/E0002_ghost.py": "6516c3b1ac56b1eeeb49e405d3744ede0e77a637a913886dd559b077e45ce675",
+    "loop/two-loop-E/work/E0002_ghost_jets.py": "9f850161fc5aa142e4418354a83a8a1cbdc003f3f73ac3cf12cb9525a728860a",
+    "loop/two-loop-E/work/E0003_contact.py": "7d2171fc1b1aa279f97ed889b71cbce0c966878d0ca96312930c4157ff3276d5",
+    "loop/two-loop-E/work/E0003_engine.py": "fe82398c5f9f689c99d2f15bfffa8fccfeb6636d4a954eb6de7dfc62225aea67",
+    "loop/two-loop-E/work/E0003_r3.py": "18a9c54e0da24b3d883925a0da36f69ec7e9c9a60225668dd44a5c9b2c50047f",
+    "loop/two-loop-E/work/E0003_sources.py": "4386b19f065cb5512f021bfdc009e2003efc978765b2b68b820456ca5dbf5713",
+    "loop/two-loop-E/work/E0003_sewn.py": "f0aed5bf586a27f6bf2da6eaad417c38f2943da09e52242b5b8662a2ed9d79e6",
+    "loop/two-loop-E/work/E0003_replay.py": "cc57ac15517512e0ba7ba354e47992b5a0762005de26dd35b28c5fb093cc1aa6"
+  },
+  "frozen_originals_at_capture": {
+    "loop/two-loop-A/work/A0016_geometry.py": "efdad027b966a8953a94f17b93a26c373b8153bb57f8ad3169444a8b9b4de90d",
+    "loop/two-loop-A/work/physical_gravitino_cut.py": "213c8a7958cd557666a42d9329719185aa7258dec4b39d0917481631f7940905",
+    "loop/two-loop-C/work/C0003_superfields.py": "8428039b471496dc8dd9f09598267ad9de375da55022c096c8d41499fffecd00",
+    "loop/two-loop-C/work/C0004_Tcheck.py": "00b37ebf8293d0f23b5c3503eb3b214970e4157dfc71f34d6f879c8e009dd8bc",
+    "loop/two-loop-C/work/C0006-phi-rational.json": "5dc36edd24519817ed9d47443ff7d22dc1c7e6064bd29e78b34e3b8931bb1bc3",
+    "loop/two-loop-C/work/C0011_contour.py": "65e8479e994225284fd38a241264747ffe739a7b755092995fb641819586c97b"
+  },
+  "context_at_capture": {
+    "loop/two-loop-E/inbox/INSTR-E-0004.md": "6f8a53c42db99695e156468af9696680585267e7d89c606f1dcde1ecb4612c26",
+    "loop/two-loop-E/outbox/REPORT-E-0002.md": "3d175b61f8ff7cfcfa66d7ebbf3f3fa22133ae3702d4273fbf636763f4719be6",
+    "loop/two-loop-E/outbox/REPORT-E-0003.md": "a55ca9099a3ff3794f18f64ef097d37f91ed1034ac98e41834b1d49d4ac8fca3",
+    "loop/two-loop-C/outbox/REPORT-C-0004.md": "c295c6fdfbf30790e01142495116b4f401a1bed874e965ed9158fed8e3d975c8",
+    "loop/two-loop-C/outbox/REPORT-C-0006.md": "acaebfb1e39c3321ba423bdc40727d83f09e9cc1d13c4b8d870c38fa9e2d2aea",
+    "work/fable/ck-measure/fable-ck-measure/REPORT-ck-measure.md": "dfe21dd98d0015947a5d2d8cf4779fa3d104c3ebd6acc2b90c8e04f193f11918",
+    "work/paper3/src/sec-setting.tex": "91384d4d2a5f9f86075f1f1e56ddc07d1d46c0de45b6b284f45de651043f9861",
+    "work/paper3/src/sec-equation.tex": "586ec76af7d3b385d20f65de4698cb43dc174d4ce546725ac0a5b4844cda7a75",
+    "loop/two-loop-E/outbox/NOTE-E-0002-3.md": "9ed30b7070fa88a3b3c607187913cb5a8b904402ff9f84e1292b41e9823e7fe1",
+    "loop/two-loop-E/outbox/NOTE-E-0002-5.md": "ad376f1f07efb7dfdcffc22538478cce472f58ae58a156a6d54c8bc244a4a7f8",
+    "loop/two-loop-E/outbox/NOTE-E-0004-1.md": "eef92ecd28ca39d551fe9690a5e2312aca327861140f0bde82d992195adac77f",
+    "loop/two-loop-E/outbox/NOTE-E-0004-2.md": "f4544aceb1a0c16d1534ba985f9cdd315074a69087c33005f7cf95895e26f58a",
+    "loop/two-loop-E/outbox/NOTE-E-0004-3.md": "66bd73cf9c0077a7a297938aebeeda6519f78a713484db95c8804b0976f8d56d",
+    "loop/two-loop-E/outbox/NOTE-E-0004-4.md": "4d1bc163173dcf6abfbeb70d168a955dff387d721fa85908543a21a2bc024276",
+    "loop/two-loop-E/outbox/NOTE-E-0004-5.md": "a1aa023115cecd342b409e6641806232024a7fb17c145c13c5afd30f3d6b171a"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "python_flint": "0.9.0",
+    "numpy": "2.3.5"
+  },
+  "primary_sources": {
+    "pdf/1212.5175v2": {
+      "url": "https://arxiv.org/pdf/1212.5175v2",
+      "sha256": "a9b623d1e5150dc9fdf581400be157c38fe06b839c4abf2734287136d530bc06",
+      "bytes": 596553,
+      "scope": "(2.29)-(2.36), \u00a7\u00a73.3-3.4 and 4; cubic graph and r-conversion counts"
+    },
+    "src/1212.5175v2": {
+      "url": "https://arxiv.org/src/1212.5175v2",
+      "sha256": "ee8f84e038b5c57d27da9a95f3b0f82dce1e2de580e06ee4aaf66c085df4d5db",
+      "bytes": 175954,
+      "scope": "shared-chain splitting, footnote 20, regulator, exact b (2.30) and L (2.31)"
+    },
+    "pdf/1412.5983v3": {
+      "url": "https://arxiv.org/pdf/1412.5983v3",
+      "sha256": "3a0ead046ea13736d22aeea43b322a8306aa58cc95b68847e0560ce423284343",
+      "bytes": 397903,
+      "scope": "\u00a7\u00a73.1,4.1-4.3, (4.11), final regularized bound and Appendix C"
+    },
+    "src/1412.5983v3": {
+      "url": "https://arxiv.org/src/1412.5983v3",
+      "sha256": "cc7067fb505d3ac8d2545253d76242fec198d667c9f6198cf37d4c8e6dc945fc",
+      "bytes": 151147,
+      "scope": "outer derivatives and the distinct unconverted and converted bounds"
+    },
+    "pdf/0912.1814v2": {
+      "url": "https://arxiv.org/pdf/0912.1814v2",
+      "sha256": "49014aad218ef2a7a661ef6b6569907f499fb4a665429ef102b6ed0e556abafe",
+      "bytes": 308690,
+      "scope": "vector shift, printed Killing branch and pole homotopy, \u00a7\u00a73-4"
+    },
+    "src/0912.1814v2": {
+      "url": "https://arxiv.org/src/0912.1814v2",
+      "sha256": "1a4d99fcc63d53199cfa5b280f7cf1159eab97689dbde018fe5dfaa36cb4cae3",
+      "bytes": 158459,
+      "scope": "compare printed r0 ghost primitive and derivative of the dual source"
+    },
+    "pdf/1001.0112v1": {
+      "url": "https://arxiv.org/pdf/1001.0112v1",
+      "sha256": "da008f693dea7ef80c1e75e0f6c3ff9ce29e87efab7f09fb35e03934f0f05826",
+      "bytes": 268417,
+      "scope": "canonical source, (3.5)-(3.11); Appendix A barred derivative of the vector"
+    },
+    "src/1001.0112v1": {
+      "url": "https://arxiv.org/src/1001.0112v1",
+      "sha256": "3a336bb229123da15da64c121f7620af6f3fd4e8a76377b1cbdbd8956b1dd525",
+      "bytes": 152439,
+      "scope": "compare last expression in (A.6) and first explicit R2 gamma expression"
+    },
+    "pdf/1105.0127v3": {
+      "url": "https://arxiv.org/pdf/1105.0127v3",
+      "sha256": "803d1aa096db1405adcb94fdf5470f280e5fb19e591368f4e5ad18874f328ca7",
+      "bytes": 414000,
+      "scope": "projective resolution and exceptional flag; canonical volume divisor"
+    },
+    "pdf/hep-th/0201151v4": {
+      "url": "https://arxiv.org/pdf/hep-th/0201151v4",
+      "sha256": "04712555c7d830f777a3c0be5afe6fb6f7766e5c803f33d6290d6f3fe2080e49",
+      "bytes": 440212,
+      "scope": "polynomial zero-mode cohomology, duality, (4.21) and (4.24)-(4.25)"
+    },
+    "pdf/hep-th/9802162v2": {
+      "url": "https://arxiv.org/pdf/hep-th/9802162v2",
+      "sha256": "33ce05e674af3264599514a2e835b4e502a64e1d5512133be67c6610c89f887c",
+      "bytes": 656029,
+      "scope": "field-theory unitarity computation of the two-loop four-particle amplitude"
+    }
+  },
+  "other_source": "https://doi.org/10.1103/PhysRev.118.838"
+}

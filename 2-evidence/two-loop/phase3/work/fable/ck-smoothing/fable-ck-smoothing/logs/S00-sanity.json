@@ -1,0 +1,32 @@
+{
+ "clifford_err": 0.0,
+ "C_antisym_err": 1.5134144389579668e-13,
+ "C_unitary_err": 1.0871506194906874e-13,
+ "Cgam_sym_err": 1.493699638553047e-13,
+ "Cgam2_sym_err": 1.476686704239106e-13,
+ "e0_pure": 4.654565166638559e-16,
+ "e0_two": 4.38980661697327e-15,
+ "e31_pure": 0.0,
+ "cc_e0_is_e31_overlap": 0.9999999999999964,
+ "generic_pure_resid": 1.3508677693506515e-12,
+ "rank_gen": 9,
+ "rank_cartan": 6,
+ "rank_N_generic": 2,
+ "N_null_NN": 1.8749713606747085e-12,
+ "dim_tangent_generic": 23,
+ "dim_zariski_tangent_cartan": 26,
+ "cc_pure": 1.2396900429684506e-12,
+ "pairing_is_hermitian": 2.6645352591003757e-15,
+ "pure_noncartan_e0_plus_ek": [
+  7,
+  11,
+  13,
+  14,
+  19,
+  21,
+  22,
+  25,
+  26,
+  28
+ ]
+}

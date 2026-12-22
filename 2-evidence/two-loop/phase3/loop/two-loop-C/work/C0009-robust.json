@@ -1,0 +1,260 @@
+{
+ "LAMV1": {
+  "cfg": {
+   "LAMV": 1
+  },
+  "info": {},
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   306847
+  ],
+  "withB_leading": [
+   -4,
+   1048323
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 63.7
+ },
+ "LAMV3": {
+  "cfg": {
+   "LAMV": 3
+  },
+  "info": {},
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   376348
+  ],
+  "withB_leading": [
+   -4,
+   521053
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 65.8
+ },
+ "LAMV4": {
+  "cfg": {
+   "LAMV": 4
+  },
+  "info": {},
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   75197
+  ],
+  "withB_leading": [
+   -4,
+   27844
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 64.6
+ },
+ "LAM2": {
+  "cfg": {
+   "LSEED": 5151
+  },
+  "info": {},
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   744403
+  ],
+  "withB_leading": [
+   -4,
+   279919
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 64.8
+ },
+ "LAM3": {
+  "cfg": {
+   "LSEED": 6262,
+   "LSTAR": 4242
+  },
+  "info": {},
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   932399
+  ],
+  "withB_leading": [
+   -4,
+   588634
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 68.4
+ },
+ "ASET3": {
+  "cfg": {
+   "ASET": [
+    7,
+    11,
+    16,
+    22
+   ]
+  },
+  "info": {},
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   729879
+  ],
+  "withB_leading": [
+   -4,
+   312135
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 66.6
+ },
+ "LB3": {
+  "cfg": {
+   "LBSEED": 31337
+  },
+  "info": {},
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   156449
+  ],
+  "withB_leading": [
+   -4,
+   199953
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 66.2
+ },
+ "NORM1": {
+  "cfg": {
+   "OSEED": 101,
+   "LBSEED": 2718
+  },
+  "info": {
+   "dimW": 5,
+   "dim_parabolic": 40
+  },
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   1024954
+  ],
+  "withB_leading": [
+   -4,
+   1016770
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 69.9
+ },
+ "NORM2": {
+  "cfg": {
+   "OSEED": 202,
+   "LBSEED": 1618
+  },
+  "info": {
+   "dimW": 5,
+   "dim_parabolic": 40
+  },
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   736340
+  ],
+  "withB_leading": [
+   -4,
+   378839
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 68.3
+ },
+ "NORM3": {
+  "cfg": {
+   "OSEED": 303,
+   "LBSEED": 1414
+  },
+  "info": {
+   "dimW": 5,
+   "dim_parabolic": 40
+  },
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   390589
+  ],
+  "withB_leading": [
+   -4,
+   20571
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 70.7
+ }
+}

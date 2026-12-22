@@ -1,0 +1,3 @@
+gauge propagator = K^{-1}: checked;  fermion propagators = K_F^{-1}: checked
+7 two-loop integrands and the modulino self-energy integrand vs brute force (Pauli matrices, explicit eps): all agree exactly
+PASS

@@ -1,0 +1,83 @@
+{
+  "direct_graph_worker_seconds": 7848067710501588.0,
+  "dominant_cell": {
+    "bare_per_row": 624732276.9855554,
+    "cell": 1764930530979615.5,
+    "chart": "mixed",
+    "insertion_per_row": 624732276.9855554,
+    "largest_inserted": "3,2,4",
+    "occurrences": 1,
+    "outer": "3,2,4",
+    "rank": 4,
+    "rows": 2825099,
+    "weights": [
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        -4,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        -2,
+        -2,
+        -2
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        1
+      ]
+    ],
+    "whole_per_row": 1428667339.6085985
+  },
+  "forecast_fractional_saving": 0.05880881307813135,
+  "fully_integrated_Pauli_family_residues": [
+    "-986270340232922592503275383734272/37431796545",
+    "663615045442987958674139381410223557/71869049366400",
+    "122356694143630237041853890737611699856583/985858016"
+  ],
+  "independent_single_metric_original_nine_updates": 2533624465487414990865879475886012,
+  "independently_recombined_Pauli_partitions": 288,
+  "prior_A21_worker_seconds": 8331749812905439.0,
+  "raw_upper": 176202180,
+  "selected_graph_worker_seconds": 7841769495544527.0,
+  "upper_taylor_ring_lengths": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    7,
+    7
+  ]
+}

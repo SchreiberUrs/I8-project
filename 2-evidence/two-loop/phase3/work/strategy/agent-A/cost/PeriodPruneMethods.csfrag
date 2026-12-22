@@ -1,0 +1,102 @@
+    sealed class Ray : IEquatable<Ray> {
+        internal int[] Axis; internal BigInteger[] Values; internal int Hash;
+        internal Dictionary<int,BigInteger> Left = new Dictionary<int,BigInteger>();
+        public bool Equals(Ray x) {
+            if(x==null || x.Hash!=Hash || x.Axis.Length!=Axis.Length)return false;
+            for(int i=0;i<Axis.Length;i++)if(Axis[i]!=x.Axis[i] || Values[i]!=x.Values[i])return false;
+            return true;
+        }
+        public override bool Equals(object x){return Equals(x as Ray);}
+        public override int GetHashCode(){return Hash;}
+    }
+    sealed class WeightedRay {
+        internal Ray Key; internal BigInteger Scale;
+    }
+    static int RayCount,UsedPairs,ActivePeriods;
+    static WeightedRay CompressRight(RightPair pair,Dictionary<Ray,Ray> bank) {
+        if(pair.Axis.Length==0)return new WeightedRay();
+        BigInteger g=BigInteger.Abs(pair.Value[0]);
+        for(int j=1;j<pair.Value.Length && !g.IsOne;j++)g=BigInteger.GreatestCommonDivisor(g,BigInteger.Abs(pair.Value[j]));
+        if(pair.Value[0].Sign<0)g=-g;
+        var v=new BigInteger[pair.Value.Length];int hash=486187739;
+        for(int j=0;j<v.Length;j++){
+            v[j]=pair.Value[j]/g;
+            unchecked {hash=31*(31*hash+pair.Axis[j])+v[j].GetHashCode();}
+        }
+        var newKey=new Ray{Axis=pair.Axis,Values=v,Hash=hash};Ray ray;
+        if(!bank.TryGetValue(newKey,out ray)){ray=newKey;bank.Add(ray,ray);}
+        return new WeightedRay{Key=ray,Scale=g};
+    }
+    static BigInteger[] Clustered(Block a, Switch b, Switch c,int field) {
+        var dc=B21Coupled.D[1];var df=B21Coupled.D[field];
+        var sc=B21Coupled.S[1];var sf=B21Coupled.S[field];
+        var cells=new WeightedRay[N*Sdim];var bank=new Dictionary<Ray,Ray>();
+        var result=new BigInteger[Moment.Codes[0].Length];
+        RightBuilds=0;RightCycles=0;UsedPairs=0;
+        for(int i=0;i<df.Length;i++)foreach(var g in a.ByRow[i]){
+            int col=dc[g.Col],sg=sf[i]*sc[g.Col];
+            if(c.ByCol[col].Count==0)continue;
+            foreach(var h in b.ByCol[df[i]]){
+                int key=Sdim*col+h.Row;WeightedRay item=cells[key];
+                foreach(var at in g.Terms){
+                    if((PossibleB[at.Axis]&h.AxisMask)==0)continue;
+                    foreach(var bt in h.Terms){
+                        int ab=12*at.Axis+bt.Axis;if(PossibleC[ab]==0)continue;
+                        if(item==null){item=CompressRight(MakeRight(c,col,h.Row),bank);cells[key]=item;}
+                        if(item.Key==null)continue;
+                        var left=item.Key.Left;BigInteger prior;left.TryGetValue(ab,out prior);
+                        left[ab]=prior+sg*item.Scale*at.Value*bt.Value;UsedPairs++;
+                    }
+                }
+            }
+        }
+        RayCount=bank.Count;
+        foreach(var r in bank.Keys)foreach(var x in r.Left){
+            if(x.Value.IsZero)continue;int off=121*x.Key;
+            for(int j=0;j<r.Axis.Length;j++){
+                int ix=Map[off+r.Axis[j]];if(ix>=0)result[ix]-=x.Value*r.Values[j];
+            }
+        }
+        return result;
+    }
+    static void ResetMap(BigInteger[] weights,bool restricted) {
+        for(int i=0;i<Map.Length;i++)Map[i]=-1;
+        Array.Clear(PossibleB,0,PossibleB.Length);Array.Clear(PossibleC,0,PossibleC.Length);
+        Array.Clear(PossibleR,0,PossibleR.Length);Array.Clear(AllowedCR,0,AllowedCR.Length);
+        ActivePeriods=0;
+        for(int i=0;i<weights.Length;i++){
+            if(restricted && weights[i].IsZero)continue;
+            int code=Moment.Codes[0][i],ab=code/121,abc=code/11;
+            Map[code]=i;PossibleB[ab/12]|=1<<(ab%12);PossibleC[ab]|=1<<(abc%11);
+            PossibleR[abc]|=1<<(code%11);AllowedCR[code%121]=true;ActivePeriods++;
+        }
+    }
+    static void Bench(int[] item){
+        int v=item[0],mask=item[1],leg=item[2],field=item[3];
+        int lm=leg==0?mask:127^v^mask,rm=127^v^lm;
+        var a=Even[v,field];var b=Odd[leg,lm,field];var c=Odd[1-leg,rm,1];
+        var p=Mom[v];var P=new int[11];for(int i=0;i<11;i++)P[i]=-Ext[1-leg][i]-Mom[rm][i];
+        var weights=Moment.At(p,P)[0];var times=new double[5];var cpus=new double[5];
+        var proc=Process.GetCurrentProcess();BigInteger[] reference=null;long cycles=0,tmp=0;
+        int nz=0,needed=0;BigInteger total=0;RayCount=0;
+        for(int method=0;method<5;method++){
+            B21Mixed.Control();var timer=Stopwatch.StartNew();var tick=proc.TotalProcessorTime;
+            ResetMap(weights,method>0);
+            BigInteger[] got;
+            if(method==0){got=Direct(a,b,c,field,out cycles);}
+            else if(method==1){got=Direct(a,b,c,field,out tmp);if(tmp!=cycles)throw new Exception("cycle count");}
+            else if(method==2||method==3){got=Joined(a,b,c,field,method==3);}
+            else {got=Clustered(a,b,c,field);}
+            BigInteger sum=0;for(int i=0;i<got.Length;i++)if(!weights[i].IsZero && !got[i].IsZero)sum+=weights[i]*got[i];
+            times[method]=timer.Elapsed.TotalSeconds;cpus[method]=(proc.TotalProcessorTime-tick).TotalSeconds;
+            if(method==0){
+                reference=got;total=sum;for(int i=0;i<got.Length;i++)if(!got[i].IsZero){nz++;if(!weights[i].IsZero)needed++;}
+            }else{
+                if(sum!=total)throw new Exception("signed period mismatch");
+                for(int i=0;i<got.Length;i++)if(!weights[i].IsZero && reference[i]!=got[i])throw new Exception("active Cartesian "+i);
+            }
+        }
+        var den=a.Den*b.Den*c.Den*(field==0?9:1)*Moment.Den;
+        Console.WriteLine("PRUNE "+String.Join(" ",item)+" "+nz+" "+cycles+" "+total+" "+den+" "+weights.Length+" "+ActivePeriods+" "+needed+
+            " "+RayCount+" "+RightBuilds+" "+RightCycles+" "+UsedPairs+" "+String.Join(" ",times)+" "+String.Join(" ",cpus));
+    }

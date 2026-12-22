@@ -1,0 +1,82 @@
+{
+ "gauge_lambda_valuations": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  14,
+  14
+ ],
+ "gauge_lbar_rank": 9,
+ "zero_mode_orders": {
+  "c0=1,c2=1": {
+   "U_valuations_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "U_order": 7,
+   "detB_order": 7,
+   "Dberezin_const_c_minus_7": 0,
+   "Dberezin_lambda_g3": "det identically 0 (these 9 vectors are degenerate modulo T_lambda)",
+   "Dberezin_lambda_g1": "det identically 0 (these 9 vectors are degenerate modulo T_lambda)"
+  },
+  "c0=1,c2=2": {
+   "U_valuations_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "U_order": 7,
+   "detB_order": 7,
+   "Dberezin_const_c_minus_7": 0,
+   "Dberezin_lambda_g3": "det identically 0 (these 9 vectors are degenerate modulo T_lambda)",
+   "Dberezin_lambda_g1": "det identically 0 (these 9 vectors are degenerate modulo T_lambda)"
+  },
+  "c0=3,c2=1": {
+   "U_valuations_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "U_order": 7,
+   "detB_order": 7,
+   "Dberezin_const_c_minus_7": 0,
+   "Dberezin_lambda_g3": "det identically 0 (these 9 vectors are degenerate modulo T_lambda)",
+   "Dberezin_lambda_g1": "det identically 0 (these 9 vectors are degenerate modulo T_lambda)"
+  }
+ },
+ "normal_saturation_spans": {
+  "lambda g^a D  (G^a lambda)": {
+   "rank_with_T_lambda_generic": 25,
+   "normal_directions_reached": 2
+  },
+  "lambda g^abc D  (R1, b-type)": {
+   "rank_with_T_lambda_generic": 32,
+   "normal_directions_reached": 9
+  },
+  "lambda g^ab g^i D  (b0)": {
+   "rank_with_T_lambda_generic": 32,
+   "normal_directions_reached": 9
+  }
+ },
+ "prime": 1048571,
+ "seconds": 1.4
+}

@@ -1,0 +1,18 @@
+{
+  "pinned_files": 315,
+  "replayed": 72,
+  "child_cpu_seconds": 642.877,
+  "support": 2746742,
+  "fixed_parity_exterior_ranks": 3091,
+  "two_fixed_minors": 130,
+  "direct_forecast": 4175403099448759.0,
+  "separate_direct_forecast": 5677883118327679.0,
+  "largest_cell": {
+    "rank": 6,
+    "external": "5H 2C 2psi",
+    "rows": 201435,
+    "worker_seconds": 993506500747727.4
+  },
+  "manifest_sha256": "73236b7c71de33aa480525edb1876863060b6e867fdc6a32529bbbe589f9fe9f",
+  "matched_anomaly_value": null
+}

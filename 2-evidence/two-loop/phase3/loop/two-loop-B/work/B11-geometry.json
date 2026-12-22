@@ -1,0 +1,58 @@
+{
+  "leading_by_angle": {
+    "2": 2231,
+    "4": 384,
+    "6": 19
+  },
+  "leading_high": 403,
+  "leading_two": 2231,
+  "positive_raw_by_jet": [
+    4,
+    3,
+    0
+  ],
+  "high_220_matrix": [
+    [
+      "13/32",
+      "-9/80"
+    ],
+    [
+      "1/4",
+      "-3/10"
+    ]
+  ],
+  "high_220_minor": "-3/32",
+  "physical_cartan_reads": {
+    "scalar_angular_six": {
+      "mask": 3355443,
+      "rational_value": "5/32"
+    },
+    "sym_400_angular_four": {
+      "mask": 3343167,
+      "rational_value": "3/8"
+    },
+    "hook_422_angular_two_eight": {
+      "mask": 831,
+      "rational_value": "3/4"
+    },
+    "hook_422_angular_two_twelve": {
+      "mask": 197631,
+      "rational_value": "1/2"
+    },
+    "square_440_angular_two_twelve": {
+      "mask": 3146751,
+      "rational_value": "3/4"
+    }
+  },
+  "hook_and_square_gram_generator_identities": 12,
+  "inputs": {
+    "B11_geometry.py": "2f827263ec2ca9880d463b9f4f487aed3fb929fdebbea46f5f2c30dba7fa2b6f",
+    "B11_fibre.py": "064c34ed50235eef02cdd0a4a2a3a11b98b1a5f7bba822eb64b04513b2d68ecf",
+    "B11_hook_exact.py": "26317c379dc52bcecc233aeedffa25016788cd07cf6dfaf778cae5232ee9ce1f",
+    "seven-gram-leading-exact.json": "17d06eb0a090de85705b8f9bf753ae703ca2165fa3c44ba447e57daf8f64283f",
+    "seven-gram-even-fourier.json": "32c175f7d8f7775a79242499b26021fe77aed39ed9d5b2cf3762dc66156e2fb2",
+    "seven-gram-obstruction-types.json": "98e5b353a899ff9de921b564f5926aad27007ceb689548d7bff7a792d1d9d03f",
+    "seven-gram-chiral-recoupling.json": "4c28e418bc401f6122377b95d1da7cb5ea13368d99baca085d971cb79c3c5e53",
+    "chiral-bases.json": "abaf5cac675e74f5cf12e36543bbc2a126f1a4216f1230c8fa48e961ea2ad49c"
+  }
+}

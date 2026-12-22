@@ -1,0 +1,13 @@
+{
+  "n": 4,
+  "rank": 3,
+  "strict": "7768132/1071910537425",
+  "normal": "373700546423/301555231941088125",
+  "counts": {
+    "dirichlet_recurrence_states": 10080,
+    "dirichlet_queries": 868,
+    "projective_keys": 297
+  },
+  "seconds": 0.23056699999142438,
+  "scope": "complete bare short bubble, oriented physical long C with n CS background insertions; all four virtual channels and their relative action/statistics weights included, common long factors stripped. Strict kinetic pinches are checked separately and are not applied to the normal derivative."
+}

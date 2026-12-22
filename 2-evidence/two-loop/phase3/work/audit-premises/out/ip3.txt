@@ -1,0 +1,33 @@
+{
+ "plane": [
+  {
+   "edge": 1,
+   "identity_holds": true
+  },
+  {
+   "edge": 2,
+   "identity_holds": true
+  },
+  {
+   "edge": 3,
+   "identity_holds": true
+  }
+ ],
+ "ambient": [
+  {
+   "edge": 1,
+   "identity_holds": true
+  },
+  {
+   "edge": 2,
+   "identity_holds": true
+  },
+  {
+   "edge": 3,
+   "identity_holds": true
+  }
+ ],
+ "control_plane_numerators_with_ambient_scalar_factor_nonzero": true,
+ "plane_at_nu2_equals_ambient_at_eps0": true
+}
+result sha256: a4d2fe93025ae2707f3d464add993ba518172aae2a67295143e44ab1bc3a3630

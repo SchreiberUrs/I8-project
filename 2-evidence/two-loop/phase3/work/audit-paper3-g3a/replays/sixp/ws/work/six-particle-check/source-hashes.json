@@ -1,0 +1,72 @@
+{
+  "sources/Green-Wen.pdf": {
+    "url": "https://arxiv.org/pdf/1904.13394v2",
+    "sha256": "eb6988f536ddde3b7dfb57bae7b788b97e8f0b572c63b2999ebe787319cb2340",
+    "bytes": 702828
+  },
+  "sources/compact-box.pdf": {
+    "url": "https://arxiv.org/pdf/hep-th/9707134v3",
+    "sha256": "f9b022c0f4e6509aa40fa8de9218a8e8a21c968da2d060c2512aceb74fd64c2b",
+    "bytes": 209287
+  },
+  "sources/two-loop-four-point.pdf": {
+    "url": "https://arxiv.org/pdf/1405.6226v2",
+    "sha256": "9231c7eaa108070b7dff92c26e81f422ee9c08edfbe16387ecbe31e5248e6f46",
+    "bytes": 594889
+  },
+  "sources/three-loop-four-point.pdf": {
+    "url": "https://arxiv.org/pdf/1308.6567v3",
+    "sha256": "0f20ce2c75ad1c8c163c7a5c2e48367755ace8f0cf22ebe876a129e25d1b085a",
+    "bytes": 271757
+  },
+  "sources/soft-backgrounds.pdf": {
+    "url": "https://arxiv.org/pdf/1505.05861v2",
+    "sha256": "e890b1e129e9dbf6fbc66a5d60605e42c16b6e0f8717b20a8f4579b28fe3bf15",
+    "bytes": 706293
+  },
+  "sources/six-point-numerators.pdf": {
+    "url": "https://arxiv.org/pdf/2211.00638",
+    "sha256": "6b4c898e6abd5aca5afdfe9f22b27f3f61c0d5e2ae4a77065f84614036e38838",
+    "bytes": 1109987
+  },
+  "sources/four-dimensional-sewing.pdf": {
+    "url": "https://arxiv.org/pdf/1009.1643",
+    "sha256": "08a9733faf36edf9c215bda19375af3e0abb779365cb807deaa95367d7592a94",
+    "bytes": 516836
+  },
+  "sources/KLT-expansion.pdf": {
+    "url": "https://arxiv.org/pdf/1205.1516v3",
+    "sha256": "eb22f81f8394672c772f1078cd5c220d5c0c5cf5b6311000bd5d397bfe243611",
+    "bytes": 409721
+  },
+  "sources/soft-graviton.pdf": {
+    "url": "https://arxiv.org/pdf/1404.4091",
+    "sha256": "215211ba09eea1c2e75d33fd471d8cb94787763b00f5116c116dbf945e0be786",
+    "bytes": 227444
+  },
+  "sources/chiral-splitting.pdf": {
+    "url": "https://arxiv.org/pdf/hep-th/0501196",
+    "sha256": "c5ab75548676447c2daeeae040d1467cf733638a66fe48d3eaad60e9485eb2d8",
+    "bytes": 326579
+  },
+  "sources/general-genus-splitting.pdf": {
+    "url": "https://arxiv.org/pdf/2203.09099",
+    "sha256": "a8e520292e23cf79fc81fbeea7d9bbe785c1d9d44b4c63bcae2b9753df9eedcc",
+    "bytes": 561142
+  },
+  "sources/five-dimensional-R-symmetry.pdf": {
+    "url": "https://arxiv.org/pdf/hep-th/0412173",
+    "sha256": "ad929371edfec3954dba24bb62836d5707be7abdebf4e21c75c8679661dd91b8",
+    "bytes": 374061
+  },
+  "five-disk-matrices.txt": {
+    "url": "https://wwwth.mpp.mpg.de/members/stieberg/mzv/matrices/5ptz2z9",
+    "sha256": "b4d85801be3671f166bfcd9d775599e497ce4980c150c93e5f4cd9294d904ca7",
+    "bytes": 56144
+  },
+  "six-disk-matrices.txt": {
+    "url": "https://wwwth.mpp.mpg.de/members/stieberg/mzv/matrices/6ptP2P6",
+    "sha256": "255d474309283d2ebeff0f2baa213d216f01967f36b8e7f825ca1beb440c3c1c",
+    "bytes": 3478635
+  }
+}

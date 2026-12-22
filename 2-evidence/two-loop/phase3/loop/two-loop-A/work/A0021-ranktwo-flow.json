@@ -1,0 +1,2361 @@
+{
+  "tariff": "flow",
+  "upper_single_charge_products": 88704,
+  "upper_tree_placements": 519184512,
+  "original_chart_bare_products_after_interpolation": 3696,
+  "per_outer_raw": [
+    {
+      "0,10,0": 44352,
+      "0,4,0": 18627840,
+      "0,5,0": 37255680,
+      "0,6,0": 34151040,
+      "0,7,0": 17385984,
+      "0,8,0": 4967424,
+      "0,9,0": 709632,
+      "1,3,0": 18627840,
+      "1,4,0": 49674240,
+      "1,5,0": 46569600,
+      "1,6,0": 24837120,
+      "1,7,0": 6209280,
+      "1,8,0": 709632,
+      "2,3,0": 12418560,
+      "2,4,0": 12418560,
+      "2,5,0": 7451136,
+      "2,6,0": 2483712
+    },
+    {
+      "0,4,0": 18627840,
+      "0,5,0": 37255680,
+      "0,6,0": 31046400,
+      "0,7,0": 14902272,
+      "0,8,0": 3725568,
+      "0,9,0": 354816,
+      "1,3,0": 18627840,
+      "1,4,0": 37255680,
+      "1,5,0": 34151040,
+      "1,6,0": 17385984,
+      "1,7,0": 3725568,
+      "1,8,0": 354816,
+      "1,9,0": 44352,
+      "2,4,0": 3104640,
+      "2,5,0": 2483712,
+      "2,6,0": 1241856,
+      "2,7,0": 354816
+    }
+  ],
+  "lower_complete": 3432993,
+  "leading": {
+    "0": {
+      "reordered_signed_single_chart": 42417957874398.37,
+      "straight_12_slopes": 1866180611923116.5,
+      "corrected_signed_bins": {
+        "12": {
+          "physical": 62661755520,
+          "FP": 8473662720,
+          "previous_physical": 62755862400,
+          "previous_FP": 8473662720,
+          "removal_relative_to_note4": [
+            94106880,
+            0
+          ],
+          "bare_intersection": [
+            456261120,
+            228130560
+          ],
+          "oriented_ghost_before_signed_weights": {
+            "0": 5737132800,
+            "1": 2683860480,
+            "2": 277240320,
+            "3": 6773760
+          },
+          "seconds": 15928215685301.621
+        },
+        "13": {
+          "physical": 102445136640,
+          "FP": 15853731840,
+          "previous_physical": 102644962560,
+          "previous_FP": 15884974080,
+          "removal_relative_to_note4": [
+            199825920,
+            31242240
+          ],
+          "bare_intersection": [
+            2361139200,
+            1180569600
+          ],
+          "oriented_ghost_before_signed_weights": {
+            "0": 9039582720,
+            "1": 6338304000,
+            "2": 1009290240,
+            "3": 70640640,
+            "4": 2903040
+          },
+          "seconds": 26489742189096.746
+        }
+      }
+    },
+    "1": {
+      "reordered_signed_single_chart": 33113202885772.934,
+      "straight_12_slopes": 1512619673129746.8,
+      "corrected_signed_bins": {
+        "12": {
+          "physical": 61989822720,
+          "FP": 9826827264,
+          "previous_physical": 62143683840,
+          "previous_FP": 9839683584,
+          "removal_relative_to_note4": [
+            153861120,
+            12856320
+          ],
+          "bare_intersection": [
+            586414080,
+            293207040
+          ],
+          "oriented_ghost_before_signed_weights": {
+            "0": 6317498880,
+            "1": 3412523520,
+            "2": 386588160,
+            "3": 9192960
+          },
+          "seconds": 16107155563103.047
+        },
+        "13": {
+          "physical": 64589495040,
+          "FP": 11230822656,
+          "previous_physical": 64754968320,
+          "previous_FP": 11266281216,
+          "removal_relative_to_note4": [
+            165473280,
+            35458560
+          ],
+          "bare_intersection": [
+            1460229120,
+            730114560
+          ],
+          "oriented_ghost_before_signed_weights": {
+            "0": 6173314560,
+            "1": 4618252800,
+            "2": 828334080,
+            "3": 66286080,
+            "4": 2903040
+          },
+          "seconds": 17006047322669.887
+        }
+      }
+    }
+  },
+  "raw_upper_costs": [
+    {
+      "0,10,0": 42417957874398.37,
+      "0,4,0": 677893870.7347511,
+      "0,5,0": 42845576501.81801,
+      "0,6,0": 420386309406.0157,
+      "0,7,0": 16022106021349.03,
+      "0,8,0": 58818344359968.12,
+      "0,9,0": 1913916958169399.2,
+      "1,3,0": 565952355.6803082,
+      "1,4,0": 49377321807.49802,
+      "1,5,0": 471103529333.8839,
+      "1,6,0": 19797909868019.223,
+      "1,7,0": 62101594095013.266,
+      "1,8,0": 1586434492089444.0,
+      "2,3,0": 9440450933.583782,
+      "2,4,0": 102983814336.14062,
+      "2,5,0": 4877260476753.379,
+      "2,6,0": 20282110593206.914
+    },
+    {
+      "0,4,0": 677893870.7347511,
+      "0,5,0": 42845576501.81801,
+      "0,6,0": 382169372187.287,
+      "0,7,0": 13733233732584.883,
+      "0,8,0": 44113758269976.086,
+      "0,9,0": 956958479084699.6,
+      "1,3,0": 565952355.6803082,
+      "1,4,0": 37032991355.62351,
+      "1,5,0": 345475921511.5149,
+      "1,6,0": 13858536907613.455,
+      "1,7,0": 37260956457007.95,
+      "1,8,0": 793217246044722.0,
+      "1,9,0": 33113202885772.934,
+      "2,4,0": 25745953584.035156,
+      "2,5,0": 1625753492251.1262,
+      "2,6,0": 10141055296603.457,
+      "2,7,0": 634771772245300.5
+    }
+  ],
+  "raw_upper_detail": {
+    "0,0,0,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        3,
+        -1
+      ],
+      "local_hist": "0,10,0",
+      "subtree_partitions": 1,
+      "bins": [
+        [
+          12,
+          5535825120,
+          966067200,
+          24171840,
+          114004800
+        ],
+        [
+          13,
+          6511317120,
+          958487040,
+          53827200,
+          20865600
+        ]
+      ],
+      "per_product": 42076583061.03708,
+      "single_word_orbit_cost": 397024635730.93115,
+      "total": 42417957874398.37
+    },
+    "0,0,1,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        3,
+        -2
+      ],
+      "local_hist": "0,9,0",
+      "subtree_partitions": 8,
+      "bins": [
+        [
+          11,
+          322376040,
+          75015360,
+          1879920,
+          8709120
+        ],
+        [
+          12,
+          412730640,
+          82877760,
+          4989600,
+          1753920
+        ]
+      ],
+      "per_product": 2697055598.0697026,
+      "single_word_orbit_cost": 25501351679.52813,
+      "total": 956958479084699.6
+    },
+    "0,0,1,C,H": {
+      "outgoing_max_full_five_plane_weights": [
+        3,
+        -2
+      ],
+      "local_hist": "1,8,0",
+      "subtree_partitions": 8,
+      "bins": [
+        [
+          11,
+          327845700,
+          93534840,
+          2661120,
+          8709120
+        ],
+        [
+          12,
+          262342080,
+          59623200,
+          3084480,
+          1753920
+        ]
+      ],
+      "per_product": 2235573497.3753214,
+      "single_word_orbit_cost": 21291468106.07403,
+      "total": 793217246044722.0
+    },
+    "0,0,2,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        3,
+        -3
+      ],
+      "local_hist": "0,8,0",
+      "subtree_partitions": 28,
+      "bins": [
+        [
+          10,
+          19715040,
+          5970600,
+          144720,
+          720720
+        ],
+        [
+          11,
+          27398160,
+          7398000,
+          465120,
+          161280
+        ]
+      ],
+      "per_product": 11840814.14430661,
+      "single_word_orbit_cost": 790079508.9797349,
+      "total": 14704586089992.03
+    },
+    "0,1,0,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -1
+      ],
+      "local_hist": "0,9,0",
+      "subtree_partitions": 8,
+      "bins": [
+        [
+          11,
+          322376040,
+          75015360,
+          1879920,
+          8709120
+        ],
+        [
+          12,
+          412730640,
+          82877760,
+          4989600,
+          1753920
+        ]
+      ],
+      "per_product": 2697055598.0697026,
+      "single_word_orbit_cost": 25501351679.52813,
+      "total": 956958479084699.6
+    },
+    "0,1,0,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -1
+      ],
+      "local_hist": "1,8,0",
+      "subtree_partitions": 8,
+      "bins": [
+        [
+          11,
+          327845700,
+          93534840,
+          2661120,
+          8709120
+        ],
+        [
+          12,
+          262342080,
+          59623200,
+          3084480,
+          1753920
+        ]
+      ],
+      "per_product": 2235573497.3753214,
+      "single_word_orbit_cost": 21291468106.07403,
+      "total": 793217246044722.0
+    },
+    "0,1,1,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -2
+      ],
+      "local_hist": "0,8,0",
+      "subtree_partitions": 56,
+      "bins": [
+        [
+          10,
+          19715040,
+          5970600,
+          144720,
+          720720
+        ],
+        [
+          11,
+          27398160,
+          7398000,
+          465120,
+          161280
+        ]
+      ],
+      "per_product": 11840814.14430661,
+      "single_word_orbit_cost": 790079508.9797349,
+      "total": 29409172179984.06
+    },
+    "0,1,1,C,H": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -2
+      ],
+      "local_hist": "1,7,0",
+      "subtree_partitions": 56,
+      "bins": [
+        [
+          10,
+          20720340,
+          7985880,
+          216720,
+          720720
+        ],
+        [
+          11,
+          17556120,
+          5490720,
+          287280,
+          161280
+        ]
+      ],
+      "per_product": 10001416.282566298,
+      "single_word_orbit_cost": 678178270.5101798,
+      "total": 24840637638005.305
+    },
+    "0,1,1,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -2
+      ],
+      "local_hist": "1,7,0",
+      "subtree_partitions": 56,
+      "bins": [
+        [
+          10,
+          20720340,
+          7985880,
+          216720,
+          720720
+        ],
+        [
+          11,
+          17556120,
+          5490720,
+          287280,
+          161280
+        ]
+      ],
+      "per_product": 10001416.282566298,
+      "single_word_orbit_cost": 678178270.5101798,
+      "total": 24840637638005.305
+    },
+    "0,1,1,H,H": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -2
+      ],
+      "local_hist": "2,6,0",
+      "subtree_partitions": 56,
+      "bins": [
+        [
+          10,
+          18914580,
+          8726400,
+          215640,
+          720720
+        ],
+        [
+          11,
+          11374200,
+          4129920,
+          177840,
+          161280
+        ]
+      ],
+      "per_product": 8166047.671069317,
+      "single_word_orbit_cost": 566998149.2011607,
+      "total": 20282110593206.914
+    },
+    "0,1,2,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -3
+      ],
+      "local_hist": "0,7,0",
+      "subtree_partitions": 168,
+      "bins": [
+        [
+          9,
+          1266420,
+          490080,
+          11160,
+          65100
+        ],
+        [
+          10,
+          1925700,
+          683160,
+          45360,
+          16380
+        ]
+      ],
+      "per_product": 921553.0177267522,
+      "single_word_orbit_cost": 57322298.488517284,
+      "total": 6866616866292.441
+    },
+    "0,1,2,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -3
+      ],
+      "local_hist": "1,6,0",
+      "subtree_partitions": 168,
+      "bins": [
+        [
+          9,
+          1413180,
+          711660,
+          18300,
+          65100
+        ],
+        [
+          10,
+          1249680,
+          523800,
+          28080,
+          16380
+        ]
+      ],
+      "per_product": 797109.7239945381,
+      "single_word_orbit_cost": 51371466.748227924,
+      "total": 5939372960405.767
+    },
+    "0,2,0,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -1
+      ],
+      "local_hist": "0,8,0",
+      "subtree_partitions": 28,
+      "bins": [
+        [
+          10,
+          19715040,
+          5970600,
+          144720,
+          720720
+        ],
+        [
+          11,
+          27398160,
+          7398000,
+          465120,
+          161280
+        ]
+      ],
+      "per_product": 11840814.14430661,
+      "single_word_orbit_cost": 790079508.9797349,
+      "total": 14704586089992.03
+    },
+    "0,2,0,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -1
+      ],
+      "local_hist": "1,7,0",
+      "subtree_partitions": 28,
+      "bins": [
+        [
+          10,
+          20720340,
+          7985880,
+          216720,
+          720720
+        ],
+        [
+          11,
+          17556120,
+          5490720,
+          287280,
+          161280
+        ]
+      ],
+      "per_product": 10001416.282566298,
+      "single_word_orbit_cost": 678178270.5101798,
+      "total": 12420318819002.652
+    },
+    "0,2,1,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -2
+      ],
+      "local_hist": "0,7,0",
+      "subtree_partitions": 168,
+      "bins": [
+        [
+          9,
+          1266420,
+          490080,
+          11160,
+          65100
+        ],
+        [
+          10,
+          1925700,
+          683160,
+          45360,
+          16380
+        ]
+      ],
+      "per_product": 921553.0177267522,
+      "single_word_orbit_cost": 57322298.488517284,
+      "total": 6866616866292.441
+    },
+    "0,2,1,C,H": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -2
+      ],
+      "local_hist": "1,6,0",
+      "subtree_partitions": 168,
+      "bins": [
+        [
+          9,
+          1413180,
+          711660,
+          18300,
+          65100
+        ],
+        [
+          10,
+          1249680,
+          523800,
+          28080,
+          16380
+        ]
+      ],
+      "per_product": 797109.7239945381,
+      "single_word_orbit_cost": 51371466.748227924,
+      "total": 5939372960405.767
+    },
+    "0,2,1,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -2
+      ],
+      "local_hist": "1,6,0",
+      "subtree_partitions": 168,
+      "bins": [
+        [
+          9,
+          1413180,
+          711660,
+          18300,
+          65100
+        ],
+        [
+          10,
+          1249680,
+          523800,
+          28080,
+          16380
+        ]
+      ],
+      "per_product": 797109.7239945381,
+      "single_word_orbit_cost": 51371466.748227924,
+      "total": 5939372960405.767
+    },
+    "0,2,1,H,H": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -2
+      ],
+      "local_hist": "2,5,0",
+      "subtree_partitions": 168,
+      "bins": [
+        [
+          9,
+          1302840,
+          813720,
+          17760,
+          65100
+        ],
+        [
+          10,
+          817440,
+          408000,
+          17280,
+          16380
+        ]
+      ],
+      "per_product": 654566.02546959,
+      "single_word_orbit_cost": 44191343.72564772,
+      "total": 4877260476753.379
+    },
+    "0,2,2,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -3
+      ],
+      "local_hist": "0,6,0",
+      "subtree_partitions": 420,
+      "bins": [
+        [
+          8,
+          88560,
+          42240,
+          900,
+          6480
+        ],
+        [
+          9,
+          145020,
+          66912,
+          4680,
+          1860
+        ]
+      ],
+      "per_product": 12309.61954324131,
+      "single_word_orbit_cost": 1445531.6087962284,
+      "total": 229301623312.3722
+    },
+    "0,2,2,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -3
+      ],
+      "local_hist": "1,5,0",
+      "subtree_partitions": 420,
+      "bins": [
+        [
+          8,
+          101760,
+          67044,
+          1500,
+          6480
+        ],
+        [
+          9,
+          94980,
+          53184,
+          2880,
+          1860
+        ]
+      ],
+      "per_product": 10116.117152259927,
+      "single_word_orbit_cost": 1347837.8863285559,
+      "total": 188441411733.55356
+    },
+    "0,3,0,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -1
+      ],
+      "local_hist": "0,7,0",
+      "subtree_partitions": 56,
+      "bins": [
+        [
+          9,
+          1266420,
+          490080,
+          11160,
+          65100
+        ],
+        [
+          10,
+          1925700,
+          683160,
+          45360,
+          16380
+        ]
+      ],
+      "per_product": 921553.0177267522,
+      "single_word_orbit_cost": 57322298.488517284,
+      "total": 2288872288764.147
+    },
+    "0,3,0,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -1
+      ],
+      "local_hist": "1,6,0",
+      "subtree_partitions": 56,
+      "bins": [
+        [
+          9,
+          1413180,
+          711660,
+          18300,
+          65100
+        ],
+        [
+          10,
+          1249680,
+          523800,
+          28080,
+          16380
+        ]
+      ],
+      "per_product": 797109.7239945381,
+      "single_word_orbit_cost": 51371466.748227924,
+      "total": 1979790986801.922
+    },
+    "0,3,1,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -2
+      ],
+      "local_hist": "0,6,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          8,
+          88560,
+          42240,
+          900,
+          6480
+        ],
+        [
+          9,
+          145020,
+          66912,
+          4680,
+          1860
+        ]
+      ],
+      "per_product": 12309.61954324131,
+      "single_word_orbit_cost": 1445531.6087962284,
+      "total": 152867748874.9148
+    },
+    "0,3,1,C,H": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -2
+      ],
+      "local_hist": "1,5,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          8,
+          101760,
+          67044,
+          1500,
+          6480
+        ],
+        [
+          9,
+          94980,
+          53184,
+          2880,
+          1860
+        ]
+      ],
+      "per_product": 10116.117152259927,
+      "single_word_orbit_cost": 1347837.8863285559,
+      "total": 125627607822.36903
+    },
+    "0,3,1,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -2
+      ],
+      "local_hist": "1,5,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          8,
+          101760,
+          67044,
+          1500,
+          6480
+        ],
+        [
+          9,
+          94980,
+          53184,
+          2880,
+          1860
+        ]
+      ],
+      "per_product": 10116.117152259927,
+      "single_word_orbit_cost": 1347837.8863285559,
+      "total": 125627607822.36903
+    },
+    "0,3,1,H,H": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -2
+      ],
+      "local_hist": "2,4,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          8,
+          100902,
+          80964,
+          1620,
+          6480
+        ],
+        [
+          9,
+          63816,
+          43416,
+          1800,
+          1860
+        ]
+      ],
+      "per_product": 8292.733967234577,
+      "single_word_orbit_cost": 1237737.0671757087,
+      "total": 102983814336.14062
+    },
+    "0,3,2,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -3
+      ],
+      "local_hist": "0,5,0",
+      "subtree_partitions": 560,
+      "bins": [
+        [
+          7,
+          6540,
+          3918,
+          60,
+          720
+        ],
+        [
+          8,
+          11850,
+          7116,
+          480,
+          240
+        ]
+      ],
+      "per_product": 1150.0414568145852,
+      "single_word_orbit_cost": 125248.82517323195,
+      "total": 28563717667.87867
+    },
+    "0,3,2,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -3
+      ],
+      "local_hist": "1,4,0",
+      "subtree_partitions": 560,
+      "bins": [
+        [
+          7,
+          8520,
+          6966,
+          144,
+          720
+        ],
+        [
+          8,
+          7962,
+          5892,
+          300,
+          240
+        ]
+      ],
+      "per_product": 994.0226927980784,
+      "single_word_orbit_cost": 125916.56451927923,
+      "total": 24688660903.74901
+    },
+    "0,4,0,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -1
+      ],
+      "local_hist": "0,6,0",
+      "subtree_partitions": 70,
+      "bins": [
+        [
+          8,
+          88560,
+          42240,
+          900,
+          6480
+        ],
+        [
+          9,
+          145020,
+          66912,
+          4680,
+          1860
+        ]
+      ],
+      "per_product": 12309.61954324131,
+      "single_word_orbit_cost": 1445531.6087962284,
+      "total": 38216937218.7287
+    },
+    "0,4,0,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -1
+      ],
+      "local_hist": "1,5,0",
+      "subtree_partitions": 70,
+      "bins": [
+        [
+          8,
+          101760,
+          67044,
+          1500,
+          6480
+        ],
+        [
+          9,
+          94980,
+          53184,
+          2880,
+          1860
+        ]
+      ],
+      "per_product": 10116.117152259927,
+      "single_word_orbit_cost": 1347837.8863285559,
+      "total": 31406901955.59226
+    },
+    "0,4,1,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -2
+      ],
+      "local_hist": "0,5,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          7,
+          6540,
+          3918,
+          60,
+          720
+        ],
+        [
+          8,
+          11850,
+          7116,
+          480,
+          240
+        ]
+      ],
+      "per_product": 1150.0414568145852,
+      "single_word_orbit_cost": 125248.82517323195,
+      "total": 14281858833.939335
+    },
+    "0,4,1,C,H": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -2
+      ],
+      "local_hist": "1,4,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          7,
+          8520,
+          6966,
+          144,
+          720
+        ],
+        [
+          8,
+          7962,
+          5892,
+          300,
+          240
+        ]
+      ],
+      "per_product": 994.0226927980784,
+      "single_word_orbit_cost": 125916.56451927923,
+      "total": 12344330451.874504
+    },
+    "0,4,1,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -2
+      ],
+      "local_hist": "1,4,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          7,
+          8520,
+          6966,
+          144,
+          720
+        ],
+        [
+          8,
+          7962,
+          5892,
+          300,
+          240
+        ]
+      ],
+      "per_product": 994.0226927980784,
+      "single_word_orbit_cost": 125916.56451927923,
+      "total": 12344330451.874504
+    },
+    "0,4,1,H,H": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -2
+      ],
+      "local_hist": "2,3,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          7,
+          8025,
+          8772,
+          132,
+          720
+        ],
+        [
+          8,
+          5325,
+          5004,
+          180,
+          240
+        ]
+      ],
+      "per_product": 760.1888571286672,
+      "single_word_orbit_cost": 117454.56634530699,
+      "total": 9440450933.583782
+    },
+    "0,4,2,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -3
+      ],
+      "local_hist": "0,4,0",
+      "subtree_partitions": 420,
+      "bins": [
+        [
+          6,
+          618,
+          414,
+          6,
+          94
+        ],
+        [
+          7,
+          1134,
+          876,
+          60,
+          36
+        ]
+      ],
+      "per_product": 36.391437264586294,
+      "single_word_orbit_cost": 980.9179746166337,
+      "total": 677893870.7347511
+    },
+    "0,4,2,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -3
+      ],
+      "local_hist": "1,3,0",
+      "subtree_partitions": 420,
+      "bins": [
+        [
+          6,
+          763,
+          816,
+          12,
+          94
+        ],
+        [
+          7,
+          759,
+          756,
+          36,
+          36
+        ]
+      ],
+      "per_product": 30.382070904641022,
+      "single_word_orbit_cost": 1065.599728421541,
+      "total": 565952355.6803082
+    },
+    "1,0,0,C,H": {
+      "outgoing_max_full_five_plane_weights": [
+        3,
+        -1
+      ],
+      "local_hist": "1,9,0",
+      "subtree_partitions": 1,
+      "bins": [
+        [
+          12,
+          5440044960,
+          1128617280,
+          33042240,
+          114004800
+        ],
+        [
+          13,
+          4109253120,
+          669352320,
+          33264000,
+          20865600
+        ]
+      ],
+      "per_product": 34104880797.478058,
+      "single_word_orbit_cost": 323171077242.7258,
+      "total": 33113202885772.934
+    },
+    "1,0,1,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        3,
+        -2
+      ],
+      "local_hist": "0,9,0",
+      "subtree_partitions": 8,
+      "bins": [
+        [
+          11,
+          322376040,
+          75015360,
+          1879920,
+          8709120
+        ],
+        [
+          12,
+          412730640,
+          82877760,
+          4989600,
+          1753920
+        ]
+      ],
+      "per_product": 2697055598.0697026,
+      "single_word_orbit_cost": 25501351679.52813,
+      "total": 956958479084699.6
+    },
+    "1,0,2,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        3,
+        -3
+      ],
+      "local_hist": "0,8,0",
+      "subtree_partitions": 28,
+      "bins": [
+        [
+          10,
+          19715040,
+          5970600,
+          144720,
+          720720
+        ],
+        [
+          11,
+          27398160,
+          7398000,
+          465120,
+          161280
+        ]
+      ],
+      "per_product": 11840814.14430661,
+      "single_word_orbit_cost": 790079508.9797349,
+      "total": 14704586089992.03
+    },
+    "1,1,0,C,H": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -1
+      ],
+      "local_hist": "1,8,0",
+      "subtree_partitions": 8,
+      "bins": [
+        [
+          11,
+          327845700,
+          93534840,
+          2661120,
+          8709120
+        ],
+        [
+          12,
+          262342080,
+          59623200,
+          3084480,
+          1753920
+        ]
+      ],
+      "per_product": 2235573497.3753214,
+      "single_word_orbit_cost": 21291468106.07403,
+      "total": 793217246044722.0
+    },
+    "1,1,0,H,H": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -1
+      ],
+      "local_hist": "2,7,0",
+      "subtree_partitions": 8,
+      "bins": [
+        [
+          11,
+          289389240,
+          97705440,
+          2555280,
+          8709120
+        ],
+        [
+          12,
+          167794200,
+          43293600,
+          1905120,
+          1753920
+        ]
+      ],
+      "per_product": 1789016764.3096719,
+      "single_word_orbit_cost": 17183365994.332596,
+      "total": 634771772245300.5
+    },
+    "1,1,1,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -2
+      ],
+      "local_hist": "0,8,0",
+      "subtree_partitions": 56,
+      "bins": [
+        [
+          10,
+          19715040,
+          5970600,
+          144720,
+          720720
+        ],
+        [
+          11,
+          27398160,
+          7398000,
+          465120,
+          161280
+        ]
+      ],
+      "per_product": 11840814.14430661,
+      "single_word_orbit_cost": 790079508.9797349,
+      "total": 29409172179984.06
+    },
+    "1,1,1,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -2
+      ],
+      "local_hist": "1,7,0",
+      "subtree_partitions": 56,
+      "bins": [
+        [
+          10,
+          20720340,
+          7985880,
+          216720,
+          720720
+        ],
+        [
+          11,
+          17556120,
+          5490720,
+          287280,
+          161280
+        ]
+      ],
+      "per_product": 10001416.282566298,
+      "single_word_orbit_cost": 678178270.5101798,
+      "total": 24840637638005.305
+    },
+    "1,1,2,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -3
+      ],
+      "local_hist": "0,7,0",
+      "subtree_partitions": 168,
+      "bins": [
+        [
+          9,
+          1266420,
+          490080,
+          11160,
+          65100
+        ],
+        [
+          10,
+          1925700,
+          683160,
+          45360,
+          16380
+        ]
+      ],
+      "per_product": 921553.0177267522,
+      "single_word_orbit_cost": 57322298.488517284,
+      "total": 6866616866292.441
+    },
+    "1,1,2,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        2,
+        -3
+      ],
+      "local_hist": "1,6,0",
+      "subtree_partitions": 168,
+      "bins": [
+        [
+          9,
+          1413180,
+          711660,
+          18300,
+          65100
+        ],
+        [
+          10,
+          1249680,
+          523800,
+          28080,
+          16380
+        ]
+      ],
+      "per_product": 797109.7239945381,
+      "single_word_orbit_cost": 51371466.748227924,
+      "total": 5939372960405.767
+    },
+    "1,2,0,C,H": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -1
+      ],
+      "local_hist": "1,7,0",
+      "subtree_partitions": 28,
+      "bins": [
+        [
+          10,
+          20720340,
+          7985880,
+          216720,
+          720720
+        ],
+        [
+          11,
+          17556120,
+          5490720,
+          287280,
+          161280
+        ]
+      ],
+      "per_product": 10001416.282566298,
+      "single_word_orbit_cost": 678178270.5101798,
+      "total": 12420318819002.652
+    },
+    "1,2,0,H,H": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -1
+      ],
+      "local_hist": "2,6,0",
+      "subtree_partitions": 28,
+      "bins": [
+        [
+          10,
+          18914580,
+          8726400,
+          215640,
+          720720
+        ],
+        [
+          11,
+          11374200,
+          4129920,
+          177840,
+          161280
+        ]
+      ],
+      "per_product": 8166047.671069317,
+      "single_word_orbit_cost": 566998149.2011607,
+      "total": 10141055296603.457
+    },
+    "1,2,1,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -2
+      ],
+      "local_hist": "0,7,0",
+      "subtree_partitions": 168,
+      "bins": [
+        [
+          9,
+          1266420,
+          490080,
+          11160,
+          65100
+        ],
+        [
+          10,
+          1925700,
+          683160,
+          45360,
+          16380
+        ]
+      ],
+      "per_product": 921553.0177267522,
+      "single_word_orbit_cost": 57322298.488517284,
+      "total": 6866616866292.441
+    },
+    "1,2,1,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -2
+      ],
+      "local_hist": "1,6,0",
+      "subtree_partitions": 168,
+      "bins": [
+        [
+          9,
+          1413180,
+          711660,
+          18300,
+          65100
+        ],
+        [
+          10,
+          1249680,
+          523800,
+          28080,
+          16380
+        ]
+      ],
+      "per_product": 797109.7239945381,
+      "single_word_orbit_cost": 51371466.748227924,
+      "total": 5939372960405.767
+    },
+    "1,2,2,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -3
+      ],
+      "local_hist": "0,6,0",
+      "subtree_partitions": 420,
+      "bins": [
+        [
+          8,
+          88560,
+          42240,
+          900,
+          6480
+        ],
+        [
+          9,
+          145020,
+          66912,
+          4680,
+          1860
+        ]
+      ],
+      "per_product": 12309.61954324131,
+      "single_word_orbit_cost": 1445531.6087962284,
+      "total": 229301623312.3722
+    },
+    "1,2,2,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        1,
+        -3
+      ],
+      "local_hist": "1,5,0",
+      "subtree_partitions": 420,
+      "bins": [
+        [
+          8,
+          101760,
+          67044,
+          1500,
+          6480
+        ],
+        [
+          9,
+          94980,
+          53184,
+          2880,
+          1860
+        ]
+      ],
+      "per_product": 10116.117152259927,
+      "single_word_orbit_cost": 1347837.8863285559,
+      "total": 188441411733.55356
+    },
+    "1,3,0,C,H": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -1
+      ],
+      "local_hist": "1,6,0",
+      "subtree_partitions": 56,
+      "bins": [
+        [
+          9,
+          1413180,
+          711660,
+          18300,
+          65100
+        ],
+        [
+          10,
+          1249680,
+          523800,
+          28080,
+          16380
+        ]
+      ],
+      "per_product": 797109.7239945381,
+      "single_word_orbit_cost": 51371466.748227924,
+      "total": 1979790986801.922
+    },
+    "1,3,0,H,H": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -1
+      ],
+      "local_hist": "2,5,0",
+      "subtree_partitions": 56,
+      "bins": [
+        [
+          9,
+          1302840,
+          813720,
+          17760,
+          65100
+        ],
+        [
+          10,
+          817440,
+          408000,
+          17280,
+          16380
+        ]
+      ],
+      "per_product": 654566.02546959,
+      "single_word_orbit_cost": 44191343.72564772,
+      "total": 1625753492251.1262
+    },
+    "1,3,1,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -2
+      ],
+      "local_hist": "0,6,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          8,
+          88560,
+          42240,
+          900,
+          6480
+        ],
+        [
+          9,
+          145020,
+          66912,
+          4680,
+          1860
+        ]
+      ],
+      "per_product": 12309.61954324131,
+      "single_word_orbit_cost": 1445531.6087962284,
+      "total": 152867748874.9148
+    },
+    "1,3,1,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -2
+      ],
+      "local_hist": "1,5,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          8,
+          101760,
+          67044,
+          1500,
+          6480
+        ],
+        [
+          9,
+          94980,
+          53184,
+          2880,
+          1860
+        ]
+      ],
+      "per_product": 10116.117152259927,
+      "single_word_orbit_cost": 1347837.8863285559,
+      "total": 125627607822.36903
+    },
+    "1,3,2,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -3
+      ],
+      "local_hist": "0,5,0",
+      "subtree_partitions": 560,
+      "bins": [
+        [
+          7,
+          6540,
+          3918,
+          60,
+          720
+        ],
+        [
+          8,
+          11850,
+          7116,
+          480,
+          240
+        ]
+      ],
+      "per_product": 1150.0414568145852,
+      "single_word_orbit_cost": 125248.82517323195,
+      "total": 28563717667.87867
+    },
+    "1,3,2,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        0,
+        -3
+      ],
+      "local_hist": "1,4,0",
+      "subtree_partitions": 560,
+      "bins": [
+        [
+          7,
+          8520,
+          6966,
+          144,
+          720
+        ],
+        [
+          8,
+          7962,
+          5892,
+          300,
+          240
+        ]
+      ],
+      "per_product": 994.0226927980784,
+      "single_word_orbit_cost": 125916.56451927923,
+      "total": 24688660903.74901
+    },
+    "1,4,0,C,H": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -1
+      ],
+      "local_hist": "1,5,0",
+      "subtree_partitions": 70,
+      "bins": [
+        [
+          8,
+          101760,
+          67044,
+          1500,
+          6480
+        ],
+        [
+          9,
+          94980,
+          53184,
+          2880,
+          1860
+        ]
+      ],
+      "per_product": 10116.117152259927,
+      "single_word_orbit_cost": 1347837.8863285559,
+      "total": 31406901955.59226
+    },
+    "1,4,0,H,H": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -1
+      ],
+      "local_hist": "2,4,0",
+      "subtree_partitions": 70,
+      "bins": [
+        [
+          8,
+          100902,
+          80964,
+          1620,
+          6480
+        ],
+        [
+          9,
+          63816,
+          43416,
+          1800,
+          1860
+        ]
+      ],
+      "per_product": 8292.733967234577,
+      "single_word_orbit_cost": 1237737.0671757087,
+      "total": 25745953584.035156
+    },
+    "1,4,1,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -2
+      ],
+      "local_hist": "0,5,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          7,
+          6540,
+          3918,
+          60,
+          720
+        ],
+        [
+          8,
+          11850,
+          7116,
+          480,
+          240
+        ]
+      ],
+      "per_product": 1150.0414568145852,
+      "single_word_orbit_cost": 125248.82517323195,
+      "total": 14281858833.939335
+    },
+    "1,4,1,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -2
+      ],
+      "local_hist": "1,4,0",
+      "subtree_partitions": 280,
+      "bins": [
+        [
+          7,
+          8520,
+          6966,
+          144,
+          720
+        ],
+        [
+          8,
+          7962,
+          5892,
+          300,
+          240
+        ]
+      ],
+      "per_product": 994.0226927980784,
+      "single_word_orbit_cost": 125916.56451927923,
+      "total": 12344330451.874504
+    },
+    "1,4,2,C,C": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -3
+      ],
+      "local_hist": "0,4,0",
+      "subtree_partitions": 420,
+      "bins": [
+        [
+          6,
+          618,
+          414,
+          6,
+          94
+        ],
+        [
+          7,
+          1134,
+          876,
+          60,
+          36
+        ]
+      ],
+      "per_product": 36.391437264586294,
+      "single_word_orbit_cost": 980.9179746166337,
+      "total": 677893870.7347511
+    },
+    "1,4,2,H,C": {
+      "outgoing_max_full_five_plane_weights": [
+        -1,
+        -3
+      ],
+      "local_hist": "1,3,0",
+      "subtree_partitions": 420,
+      "bins": [
+        [
+          6,
+          763,
+          816,
+          12,
+          94
+        ],
+        [
+          7,
+          759,
+          756,
+          36,
+          36
+        ]
+      ],
+      "per_product": 30.382070904641022,
+      "single_word_orbit_cost": 1065.599728421541,
+      "total": 565952355.6803082
+    }
+  },
+  "portfolio": {
+    "mode": "final_ct_weight",
+    "lower": 3432993,
+    "closed_caps": {
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 7,
+      "6": 214,
+      "7": 4629,
+      "8": 137062,
+      "9": 3291078
+    },
+    "strict_direct": 6.150293163170968e+16,
+    "upper_direct": 6265394622473996.0,
+    "strict_direct_allocation": [
+      [
+        "5,0,4",
+        3432993,
+        [
+          4,
+          4,
+          -4,
+          -4,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    ],
+    "strict_terms": {
+      "largest_outer": [
+        "5,0,4",
+        3432993,
+        5.523753700923569e+16
+      ],
+      "largest_lower_cell": [
+        "5,0,4",
+        "5,0,4",
+        1,
+        3432993,
+        4.139594763717718e+16
+      ],
+      "largest_upper_cell": [
+        "0,10,0",
+        "0,9,0",
+        709632,
+        1913916958169399.2
+      ],
+      "largest_tomography_cell": [
+        "0,0,2",
+        0.0
+      ],
+      "largest_inserted_histogram_aggregate": [
+        "5,0,4",
+        4.139594763717718e+16
+      ]
+    },
+    "models": {
+      "ordinary,supplied_duals": {
+        "seconds": 6.1489846834760824e+16,
+        "lower_direct": 5.520587887347762e+16,
+        "upper_direct": 6265392134781543.0,
+        "tomography_with_interpolation": 18575826501667.574,
+        "interpolation": 0.0,
+        "interpolated": {
+          "0,0,2": 8,
+          "0,2,0": 6,
+          "1,1,0": 0,
+          "2,0,0": 11,
+          "0,1,2": 14771,
+          "1,0,2": 11442,
+          "1,2,0": 4684,
+          "2,1,0": 0,
+          "3,0,0": 3040,
+          "0,0,4": 17069197,
+          "0,4,0": 1846976,
+          "1,1,2": 30725923,
+          "1,3,0": 2296112,
+          "2,0,2": 10407109,
+          "2,2,0": 4012101,
+          "3,1,0": 23384,
+          "4,0,0": 925637,
+          "3,0,2": 4335094024,
+          "3,2,0": 576077059,
+          "4,1,0": 9076789,
+          "5,0,0": 172523972
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.5205878873477624e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.139594763717718e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,9,0",
+          709632,
+          1913916958169399.2
+        ],
+        "largest_tomography_cell": [
+          "3,0,2",
+          15863923252569.719
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.139594763717718e+16
+        ]
+      },
+      "ordinary,one_prime": {
+        "seconds": 6.149825371681825e+16,
+        "lower_direct": 5.523177572387828e+16,
+        "upper_direct": 6265394622473996.0,
+        "tomography_with_interpolation": 1083370465974.802,
+        "interpolation": 1051711899493.2078,
+        "interpolated": {
+          "0,0,2": 8,
+          "0,2,0": 6,
+          "1,1,0": 0,
+          "2,0,0": 11,
+          "0,1,2": 14771,
+          "1,0,2": 11442,
+          "1,2,0": 4684,
+          "2,1,0": 0,
+          "3,0,0": 3040,
+          "2,0,2": 10407109,
+          "2,2,0": 4012101,
+          "3,1,0": 23384,
+          "4,0,0": 925637,
+          "4,1,0": 9076789
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.523177572387828e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.139594763717718e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,9,0",
+          709632,
+          1913916958169399.2
+        ],
+        "largest_tomography_cell": [
+          "2,0,2",
+          612219386494.374
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.139594763717718e+16
+        ]
+      },
+      "ordinary,rational_proxy": {
+        "seconds": 6.150241405101565e+16,
+        "lower_direct": 5.523700577552379e+16,
+        "upper_direct": 6265394622473996.0,
+        "tomography_with_interpolation": 13653017855.374601,
+        "interpolation": 13542880305.524067,
+        "interpolated": {
+          "0,0,2": 8,
+          "0,2,0": 6,
+          "1,1,0": 0,
+          "2,0,0": 11,
+          "0,1,2": 14771,
+          "1,0,2": 11442,
+          "1,2,0": 4684,
+          "2,1,0": 0,
+          "3,0,0": 3040,
+          "3,1,0": 23384,
+          "4,0,0": 925637
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.5237005775523784e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.139594763717718e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,9,0",
+          709632,
+          1913916958169399.2
+        ],
+        "largest_tomography_cell": [
+          "4,0,0",
+          13649709669.421167
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.139594763717718e+16
+        ]
+      },
+      "angular,supplied_duals": {
+        "seconds": 6.148728993169138e+16,
+        "lower_direct": 5.520587887347762e+16,
+        "upper_direct": 6265392134781543.0,
+        "tomography_with_interpolation": 16018923432212.055,
+        "interpolation": 0.0,
+        "interpolated": {
+          "0,0,2": 4,
+          "0,2,0": 4,
+          "1,1,0": 0,
+          "2,0,0": 6,
+          "0,1,2": 11949,
+          "1,0,2": 7955,
+          "1,2,0": 3736,
+          "2,1,0": 0,
+          "3,0,0": 1923,
+          "0,0,4": 14528590,
+          "0,4,0": 1709235,
+          "1,1,2": 26747013,
+          "1,3,0": 2089059,
+          "2,0,2": 8243355,
+          "2,2,0": 3479607,
+          "3,1,0": 23384,
+          "4,0,0": 660320,
+          "3,0,2": 3728983747,
+          "3,2,0": 518088380,
+          "4,1,0": 8972134,
+          "5,0,0": 136150135
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.5205878873477624e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.139594763717718e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,9,0",
+          709632,
+          1913916958169399.2
+        ],
+        "largest_tomography_cell": [
+          "3,0,2",
+          13645912094405.787
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.139594763717718e+16
+        ]
+      },
+      "angular,one_prime": {
+        "seconds": 6.149791938368252e+16,
+        "lower_direct": 5.523177572387828e+16,
+        "upper_direct": 6265394622473996.0,
+        "tomography_with_interpolation": 749037330250.7117,
+        "interpolation": 718078736844.636,
+        "interpolated": {
+          "0,0,2": 4,
+          "0,2,0": 4,
+          "1,1,0": 0,
+          "2,0,0": 6,
+          "0,1,2": 11949,
+          "1,0,2": 7955,
+          "1,2,0": 3736,
+          "2,1,0": 0,
+          "3,0,0": 1923,
+          "2,0,2": 8243355,
+          "2,2,0": 3479607,
+          "3,1,0": 23384,
+          "4,0,0": 660320,
+          "4,1,0": 8972134
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.523177572387828e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.139594763717718e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,9,0",
+          709632,
+          1913916958169399.2
+        ],
+        "largest_tomography_cell": [
+          "4,1,0",
+          420946015975.4261
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.139594763717718e+16
+        ]
+      },
+      "angular,rational_proxy": {
+        "seconds": 6.150240539389912e+16,
+        "lower_direct": 5.523700577552379e+16,
+        "upper_direct": 6265394622473996.0,
+        "tomography_with_interpolation": 4995901326.591229,
+        "interpolation": 4916605095.838063,
+        "interpolated": {
+          "0,0,2": 4,
+          "0,2,0": 4,
+          "1,1,0": 0,
+          "2,0,0": 6,
+          "0,1,2": 11949,
+          "1,0,2": 7955,
+          "1,2,0": 3736,
+          "2,1,0": 0,
+          "3,0,0": 1923,
+          "3,1,0": 23384,
+          "4,0,0": 660320
+        },
+        "worst_allocation": [
+          [
+            "5,0,4",
+            3432993,
+            [
+              4,
+              4,
+              -4,
+              -4,
+              0,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "largest_outer": [
+          "5,0,4",
+          3432993,
+          5.5237005775523784e+16
+        ],
+        "largest_lower_cell": [
+          "5,0,4",
+          "5,0,4",
+          1,
+          3432993,
+          4.139594763717718e+16
+        ],
+        "largest_upper_cell": [
+          "0,10,0",
+          "0,9,0",
+          709632,
+          1913916958169399.2
+        ],
+        "largest_tomography_cell": [
+          "4,0,0",
+          4992771541.975089
+        ],
+        "largest_inserted_histogram_aggregate": [
+          "5,0,4",
+          4.139594763717718e+16
+        ]
+      }
+    },
+    "eight_byte_square": 94283527504392,
+    "lower_one_prime_dense": 21929643446.94501,
+    "lower_rational_dense": 690872676249.2887
+  },
+  "seconds": 4.584602499991888
+}

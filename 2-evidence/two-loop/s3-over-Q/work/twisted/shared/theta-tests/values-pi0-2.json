@@ -1,0 +1,46 @@
+{
+  "prime": 67108859,
+  "normalization": "The (2*pi*i)^(-10) holomorphic factor and the common coupling/loop factors are removed. Positive radial orientation on the total-collapse face. Unit mixed propagator, fully polarized labelled vertices, no symmetry factor.",
+  "determinants": "The independently integrated holomorphic current Jacobian uses the integer cycle basis Z. The shared README prescribes D=243 D_Z. integral_I is the scalar moment in this cycle basis, weight_W_Z its independently normalized signed weight. weight_W is sigma*chart*D*integral_I as defined by the README. To divide the independent weight by the larger D, use integral_with_D_stripped.",
+  "cases": [
+    {
+      "name": "case-256",
+      "shape": [
+        2,
+        5,
+        6
+      ],
+      "numerator_check": 51373348,
+      "integral_I": 35099083,
+      "jacobian_D_Z": 67106171,
+      "jacobian_D": 66455675,
+      "wick_sign_sigma": 1,
+      "chart_sign": 1,
+      "weight_W_Z": 8720650,
+      "weight_W": 38743321,
+      "integral_with_D_stripped": 10362662,
+      "scalar_integral_numerator_1": 11174277,
+      "scalar_integral_exact": "1/1140480"
+    },
+    {
+      "name": "case-355",
+      "shape": [
+        3,
+        5,
+        5
+      ],
+      "numerator_check": 65601041,
+      "integral_I": 16906481,
+      "jacobian_D_Z": 2227,
+      "jacobian_D": 541161,
+      "wick_sign_sigma": 1,
+      "chart_sign": 1,
+      "weight_W_Z": 2663288,
+      "weight_W": 43199253,
+      "integral_with_D_stripped": 34590592,
+      "scalar_integral_numerator_1": 18371283,
+      "scalar_integral_exact": "1/3193344"
+    }
+  ],
+  "inputs_sha256": "99b1756022c9bb53c1cdde04070f76f39eb6490b56e87045ad8a44048ac1c506"
+}

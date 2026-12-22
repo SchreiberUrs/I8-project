@@ -1,0 +1,4 @@
+moment method value modulo 67108859: 22751266
+one-off setup (index tables, shared by all terms): 0.26 s
+per term: first call 0.139 s, then 0.173 s on average over 3 repeats
+brute-force reference: 22751266  agreement: True

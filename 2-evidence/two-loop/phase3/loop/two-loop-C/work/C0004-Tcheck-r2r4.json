@@ -1,0 +1,25 @@
+{
+ "prime": 1048573,
+ "points": [
+  {
+   "seed": 1,
+   "r2_R1R1": "0",
+   "r2_R2R0": "0",
+   "r2_total_zero": true,
+   "r4_ratios": [
+    "-3"
+   ],
+   "r4_lhs_outside_rhs": 0
+  },
+  {
+   "seed": 2,
+   "r2_R1R1": "0",
+   "r2_R2R0": "0",
+   "r2_total_zero": true,
+   "r4_ratios": [
+    "-3"
+   ],
+   "r4_lhs_outside_rhs": 0
+  }
+ ]
+}

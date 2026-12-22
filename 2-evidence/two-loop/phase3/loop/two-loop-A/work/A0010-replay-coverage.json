@@ -1,0 +1,13 @@
+{
+  "original_sources": 396,
+  "original_receipts": 63,
+  "arithmetic_cases": 29,
+  "revised_sources_outside_static_case_dependencies": [
+    "A0010_Qinner.py",
+    "A0010_Qtoric.py",
+    "A0010_manifest.py"
+  ],
+  "unchanged_case_dependency_scripts": 75,
+  "prior_result_files_with_hash_change": 0,
+  "recomputed_modular_attachment_records": 588
+}

@@ -1,0 +1,133 @@
+{
+  "five_exact_rows": true,
+  "B": {
+    "3321": {
+      "contacts": 54,
+      "ordered_partitions": 540,
+      "duplicate_Q_agreements": 0,
+      "homogeneous": [
+        [
+          "0",
+          "672",
+          "0",
+          "3024",
+          "2268",
+          "0",
+          "-1512",
+          "-1512"
+        ],
+        [
+          "0",
+          "-7392",
+          "0",
+          "-6048",
+          "-4536",
+          "0",
+          "3024",
+          "3024"
+        ]
+      ],
+      "polynomial": [
+        "72",
+        "-144"
+      ],
+      "exchange": [
+        "0",
+        "0"
+      ],
+      "wall": [
+        "16",
+        "-176"
+      ],
+      "fixed": [
+        "88",
+        "-320"
+      ],
+      "restoration": [
+        "88",
+        "-320"
+      ],
+      "residual": [
+        "0",
+        "0"
+      ],
+      "inputs": {
+        "B6-3321-rational-dual-0.json": "f402685c7e7efb76c196274d77b98ef10f34c42c63b56e9dbf053cb071fb1e97",
+        "B6-3321-Q-poles-0.json": "09daaea06c4a24402b91e1d886ff968dbafb17992d6f7b321e77d34fdf30ea8c",
+        "B6-3321-rational-reads-0.json": "69ec09d809c3b933b5d04a5f676484a594904c7ed7280f56676c9b09a0ec6e24",
+        "B6-3321-wall-correction.json": "f34ff7805563b121fa3bd6b9d99c468b485630c6a77b22bfbff13459ccd6d391"
+      }
+    },
+    "3111": {
+      "contacts": 48,
+      "ordered_partitions": 480,
+      "duplicate_Q_agreements": 12,
+      "homogeneous": [
+        [
+          "0",
+          "0",
+          "1778112/5",
+          "2944998/5",
+          "-194481/2",
+          "-6084477/5",
+          "1972593/5",
+          "-2444904/5"
+        ],
+        [
+          "0",
+          "0",
+          "3048192/5",
+          "5048568/5",
+          "-166698",
+          "-10430532/5",
+          "3381588/5",
+          "-4191264/5"
+        ]
+      ],
+      "polynomial": [
+        "652435/8",
+        "390271/2"
+      ],
+      "exchange": [
+        "-50960",
+        "-142688"
+      ],
+      "wall": [
+        "0",
+        "0"
+      ],
+      "fixed": [
+        "244755/8",
+        "104895/2"
+      ],
+      "restoration": [
+        "244755/8",
+        "104895/2"
+      ],
+      "residual": [
+        "0",
+        "0"
+      ],
+      "inputs": {
+        "B6-3111-rational-dual-0.json": "98407757fa560b08afd10ed8c5d300c97cb997422678330e2b8bb6751729d011",
+        "B6-3111-Q-poles-0.json": "f3d8a72e5d5f125d2b63055a12c1ca09dfaf10167f25b3e7ac2e0c033b1393c1",
+        "B6-3111-rational-reads-0.json": "a7318d56d15ae0b9559495ba9e8c7d21784e805582a60f9b766f1d72ca805d36",
+        "B6-3111-rational-dual-peer-0.json": "2c66b15ea658766fe9a867aad36f9f2c1ad19233fe2426112475b0b8e4289463",
+        "B6-3111-wall.json": "f693f12a5339ceaa13bd73989158941a117b0ef3d35b76443d12a86923fb5224"
+      }
+    }
+  },
+  "fixed_3330": "-36",
+  "fill_3330": "-36",
+  "mixed": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ]
+}

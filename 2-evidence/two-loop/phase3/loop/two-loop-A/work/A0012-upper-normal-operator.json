@@ -1,0 +1,33 @@
+{
+  "exact_checks": 182,
+  "sample_coefficients": [
+    [
+      0,
+      "0",
+      "7/2"
+    ],
+    [
+      1,
+      "5/2",
+      "27/8"
+    ],
+    [
+      2,
+      "-25/16",
+      "-45/16"
+    ],
+    [
+      6,
+      "-3125/55296",
+      "-1875/14336"
+    ],
+    [
+      11,
+      "1953125/35969826816",
+      "390625/2906652672"
+    ]
+  ],
+  "max_expanded_r": 12,
+  "seconds": 0.05108079998171888,
+  "formula": "strict exp(Q) times sum_{r>=1} (-1)^{r+1}/r! [T^r/r - 2 det(M) T^{r-2}] modulo fourth degree in the second normal source; omit determinant at r=1. M is the two-by-two normal-axis source covariance divided by two. T=trace M."
+}

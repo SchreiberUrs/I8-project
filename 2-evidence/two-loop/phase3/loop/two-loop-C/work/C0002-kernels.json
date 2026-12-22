@@ -1,0 +1,927 @@
+{
+ "variants": [
+  {
+   "lambdabar": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "normal_line_vector": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "r_subspace_dimension": 23,
+   "eta_values": {
+    "0": 0,
+    "1": 32,
+    "2": 64,
+    "3": 96
+   },
+   "eta_order_at_t0": 1,
+   "eta_coefficients": [
+    "0",
+    "32",
+    "0"
+   ],
+   "terms": {
+    "b0": {
+     "eta_power": 1,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 11,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": 0,
+      "r": 0
+     }
+    },
+    "R0": {
+     "eta_power": 1,
+     "numerator_lambda_degree": 0,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 8,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": 0,
+      "r": 0
+     }
+    },
+    "b1a": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 2,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 18,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "R1": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 20,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -3,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "b1b": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 66,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "b1c": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 23,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "T": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 1,
+     "holomorphic_Cartan_pole_order": 3,
+     "scaling_exponents": {
+      "lambda": -5,
+      "lambdabar": -4,
+      "r": 0
+     }
+    },
+    "b2a": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 4,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 41,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "b2b": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 4,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 64,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "R2": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 102,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -3,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "b3": {
+     "eta_power": 4,
+     "numerator_lambda_degree": 6,
+     "numerator_order_at_t0": 2,
+     "nonzero_leading_entries": 118,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -3,
+      "r": 3
+     }
+    }
+   }
+  },
+  {
+   "lambdabar": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "normal_line_vector": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "r_subspace_dimension": 23,
+   "eta_values": {
+    "0": 0,
+    "1": 32,
+    "2": 64,
+    "3": 96
+   },
+   "eta_order_at_t0": 1,
+   "eta_coefficients": [
+    "0",
+    "32",
+    "0"
+   ],
+   "terms": {
+    "b0": {
+     "eta_power": 1,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 11,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": 0,
+      "r": 0
+     }
+    },
+    "R0": {
+     "eta_power": 1,
+     "numerator_lambda_degree": 0,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 8,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": 0,
+      "r": 0
+     }
+    },
+    "b1a": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 2,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 18,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "R1": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 20,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -3,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "b1b": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 66,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "b1c": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 23,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "T": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 1,
+     "holomorphic_Cartan_pole_order": 3,
+     "scaling_exponents": {
+      "lambda": -5,
+      "lambdabar": -4,
+      "r": 0
+     }
+    },
+    "b2a": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 4,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 43,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "b2b": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 4,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 65,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "R2": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 104,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -3,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "b3": {
+     "eta_power": 4,
+     "numerator_lambda_degree": 6,
+     "numerator_order_at_t0": 2,
+     "nonzero_leading_entries": 114,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -3,
+      "r": 3
+     }
+    }
+   }
+  },
+  {
+   "lambdabar": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "normal_line_vector": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "r_subspace_dimension": 23,
+   "eta_values": {
+    "0": 0,
+    "1": 32,
+    "2": 64,
+    "3": 96
+   },
+   "eta_order_at_t0": 1,
+   "eta_coefficients": [
+    "0",
+    "32",
+    "0"
+   ],
+   "terms": {
+    "b0": {
+     "eta_power": 1,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 11,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": 0,
+      "r": 0
+     }
+    },
+    "R0": {
+     "eta_power": 1,
+     "numerator_lambda_degree": 0,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 16,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": 0,
+      "r": 0
+     }
+    },
+    "b1a": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 2,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 30,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "R1": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 52,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -3,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "b1b": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 132,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "b1c": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 41,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "T": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 1,
+     "holomorphic_Cartan_pole_order": 3,
+     "scaling_exponents": {
+      "lambda": -5,
+      "lambdabar": -4,
+      "r": 0
+     }
+    },
+    "b2a": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 4,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 42,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "b2b": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 4,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 64,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "R2": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 182,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -3,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "b3": {
+     "eta_power": 4,
+     "numerator_lambda_degree": 6,
+     "numerator_order_at_t0": 2,
+     "nonzero_leading_entries": 122,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -3,
+      "r": 3
+     }
+    }
+   }
+  },
+  {
+   "lambdabar": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "normal_line_vector": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "r_subspace_dimension": 23,
+   "eta_values": {
+    "0": 0,
+    "1": 32,
+    "2": 64,
+    "3": 96
+   },
+   "eta_order_at_t0": 1,
+   "eta_coefficients": [
+    "0",
+    "32",
+    "0"
+   ],
+   "terms": {
+    "b0": {
+     "eta_power": 1,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 11,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": 0,
+      "r": 0
+     }
+    },
+    "R0": {
+     "eta_power": 1,
+     "numerator_lambda_degree": 0,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 16,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": 0,
+      "r": 0
+     }
+    },
+    "b1a": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 2,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 30,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "R1": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 52,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -3,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "b1b": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 132,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "b1c": {
+     "eta_power": 2,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 41,
+     "holomorphic_Cartan_pole_order": 1,
+     "scaling_exponents": {
+      "lambda": -1,
+      "lambdabar": -1,
+      "r": 1
+     }
+    },
+    "T": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 1,
+     "numerator_order_at_t0": 0,
+     "nonzero_leading_entries": 1,
+     "holomorphic_Cartan_pole_order": 3,
+     "scaling_exponents": {
+      "lambda": -5,
+      "lambdabar": -4,
+      "r": 0
+     }
+    },
+    "b2a": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 4,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 42,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "b2b": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 4,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 64,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "R2": {
+     "eta_power": 3,
+     "numerator_lambda_degree": 3,
+     "numerator_order_at_t0": 1,
+     "nonzero_leading_entries": 182,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -3,
+      "lambdabar": -2,
+      "r": 2
+     }
+    },
+    "b3": {
+     "eta_power": 4,
+     "numerator_lambda_degree": 6,
+     "numerator_order_at_t0": 2,
+     "nonzero_leading_entries": 122,
+     "holomorphic_Cartan_pole_order": 2,
+     "scaling_exponents": {
+      "lambda": -2,
+      "lambdabar": -3,
+      "r": 3
+     }
+    }
+   }
+  }
+ ],
+ "pole_orders_over_variants": {
+  "b0": [
+   1
+  ],
+  "R0": [
+   1
+  ],
+  "b1a": [
+   2
+  ],
+  "R1": [
+   2
+  ],
+  "b1b": [
+   1
+  ],
+  "b1c": [
+   1
+  ],
+  "T": [
+   3
+  ],
+  "b2a": [
+   2
+  ],
+  "b2b": [
+   2
+  ],
+  "R2": [
+   2
+  ],
+  "b3": [
+   2
+  ]
+ },
+ "N_preserves_cartan_ideal": {
+  "N_eta_at_t0_max": 0,
+  "N_eta_at_t1_max": 64,
+  "N_B_at_t0_max": 0,
+  "N_B_at_t1_max": 2
+ },
+ "one_loop_corner_budget": {
+  "max_corner_pole": 5,
+  "min_r_at_max": 3,
+  "example": [
+   "b1a",
+   "R1",
+   "R1"
+  ],
+  "pentagon_max_pole": 25,
+  "pentagon_r_at_max": 15,
+  "taylor_degrees_needed": 21,
+  "A17_bound_pole": 45,
+  "A17_taylor_degrees": 41
+ }
+}

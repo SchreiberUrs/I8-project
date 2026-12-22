@@ -1,0 +1,118 @@
+{
+  "method": "public wave inputs, integer Gram determinants and exact rational Cayley interpolation",
+  "original": "3/1408",
+  "price": 2749824,
+  "proper_channels_proved_nonzero_over_Q": 186372,
+  "rational_reconstructed": "3/1408",
+  "rational_regular_products": 744,
+  "slopes": [
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "3/1408",
+        "3/1408"
+      ],
+      "root": 1,
+      "site_values_sha256": "78bf88c8ab4d6da65d0e52599fc9b78e1571337c349cad81cbaca2ae4ef570d6"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "3/5632",
+        "3/1408"
+      ],
+      "root": 2,
+      "site_values_sha256": "061634964c202f01514c0db2c12d0ed8c669d9a0a9be59ac8b98a0ab6bc853b6"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "1/4224",
+        "3/1408"
+      ],
+      "root": 3,
+      "site_values_sha256": "bc27d8b1be564e9e6bba04e821db9df1552368f5b84e99ed77b1fb93aa46b002"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "3/22528",
+        "3/1408"
+      ],
+      "root": 4,
+      "site_values_sha256": "89f605fc447a7e1e5c1388945e1ce22a9d794b1f89e95919faeab4305f2effd0"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "3/35200",
+        "3/1408"
+      ],
+      "root": 5,
+      "site_values_sha256": "66f0fb85b8d4e7e9fbb93c74dcc6c2497ea8213ac3616742dce25af6dd886de7"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "1/16896",
+        "3/1408"
+      ],
+      "root": 6,
+      "site_values_sha256": "2e4261bcaa7c60faf646de169243aaced7288d3ddabdd9efdf11eece5d4b9bbc"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "3/68992",
+        "3/1408"
+      ],
+      "root": 7,
+      "site_values_sha256": "87551e2fc99c46ba71718d2063a96a1b146ff952da636709fd04d13416d041be"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "3/90112",
+        "3/1408"
+      ],
+      "root": 8,
+      "site_values_sha256": "db26862ce33703f80f87c2adf4e331a8538e1e0c1e3af803da7f88facf67d15a"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "1/38016",
+        "3/1408"
+      ],
+      "root": 9,
+      "site_values_sha256": "9bbf2dd55c40b39ada9c6fd41f96aaccf3821070c6bd6628787d1dc60e6715ac"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "3/140800",
+        "3/1408"
+      ],
+      "root": 10,
+      "site_values_sha256": "eb3d71473827365a40f0de2244797d1b5efa8e8070f76221c987b19da4233ed3"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "3/170368",
+        "3/1408"
+      ],
+      "root": 11,
+      "site_values_sha256": "addc9c7b9aaa8aa2fd08dcd20889c29f6292e878891b2baef9fa57d51bf51d91"
+    },
+    {
+      "exact_channel_tests": 15531,
+      "rational_centres": [
+        "1/67584",
+        "3/1408"
+      ],
+      "root": 12,
+      "site_values_sha256": "0e6f4e805925a073063682044d0e2b8b4730a800966841ca9992cf10f761a135"
+    }
+  ]
+}

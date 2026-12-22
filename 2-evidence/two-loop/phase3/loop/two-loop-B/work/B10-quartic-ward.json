@@ -1,0 +1,100 @@
+{
+  "assumptions": "full S3 plane BV cochain comparison, matched lower data and ordinary stationary Ward transfer",
+  "full_positive_spin_coefficients": [
+    0,
+    0
+  ],
+  "remaining_signed_polynomial": [
+    "23717/39371740087680",
+    "141289411/5659687637604000"
+  ],
+  "records": [
+    {
+      "s_t_u": [
+        36,
+        12,
+        -48
+      ],
+      "single_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "diagonal_rank": 32,
+      "joint_four_wave_Ward_lines": 1,
+      "remaining_signed_family_prediction": "175848812885311488/296231375"
+    },
+    {
+      "s_t_u": [
+        -4,
+        2,
+        2
+      ],
+      "single_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "diagonal_rank": 32,
+      "joint_four_wave_Ward_lines": 1,
+      "remaining_signed_family_prediction": "23800146176/2807384740875"
+    },
+    {
+      "s_t_u": [
+        192,
+        96,
+        -288
+      ],
+      "single_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "diagonal_rank": 32,
+      "joint_four_wave_Ward_lines": 1,
+      "remaining_signed_family_prediction": "128045800668797722788102144/3851007875"
+    },
+    {
+      "s_t_u": [
+        288,
+        -576,
+        288
+      ],
+      "single_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "diagonal_rank": 32,
+      "joint_four_wave_Ward_lines": 1,
+      "remaining_signed_family_prediction": "125163303462209278340071686144/3851007875"
+    },
+    {
+      "s_t_u": [
+        6720,
+        -12600,
+        5880
+      ],
+      "single_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "diagonal_rank": 32,
+      "joint_four_wave_Ward_lines": 1,
+      "remaining_signed_family_prediction": "1935579102902126940137697312768000000000/2369851"
+    }
+  ],
+  "inputs": {
+    "B10_quartic_ward.py": "8ef40cf52a979a4ec311c30b8d416bcb914b5a65213db34e974e53ccc251999f",
+    "A0013-quartic-shape.json": "2d79f5dfe8bd4a5d63398e30b266e3f27a7c49e19744f9eef9a56821854bd1ef",
+    "REPORT-A-0012.md": "f25166920370cf4a3a58dcad4ec314b88d03868eb7ed50ce2c5e1d1beb76e552",
+    "NOTE-B-0009-34.md": "01288055cad60a6c0fe5099932a986c6d83ca7748ef3d922723f05329258bd28",
+    "TWO-LOOP-PROOFS.md": "2c391439af2d3dbf538657d4b4d916542035e412bd54de8e266a4d4df3ca7e7b"
+  }
+}

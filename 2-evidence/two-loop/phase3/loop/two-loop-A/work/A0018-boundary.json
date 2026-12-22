@@ -1,0 +1,45 @@
+{
+  "density_identities": 48,
+  "genuine_nonzero_integrated_components": {
+    "conservation": 48,
+    "multiplier_alpha": 48,
+    "multiplier_beta": 48,
+    "ordinary_boundary": 48
+  },
+  "examples_order_time_row_alpha_beta_lifted_ordinary": [
+    [
+      0,
+      -26,
+      54,
+      22,
+      -50,
+      -50
+    ],
+    [
+      2,
+      302,
+      -190,
+      184,
+      -296,
+      -296
+    ],
+    [
+      9,
+      -3141664,
+      -1032172,
+      10453010,
+      -6279174,
+      -6279174
+    ],
+    [
+      18,
+      274892586964,
+      -274888392676,
+      2473885958140,
+      -2473890152428,
+      -2473890152428
+    ]
+  ],
+  "density_difference": "d_t(f(partial_1^j q) c_beta)",
+  "normalized_obstruction_check": "Independent released normalization is in A0018-detector.json."
+}

@@ -1,0 +1,9 @@
+# R4 handoff — established with finite checks in the homogeneous target
+
+Use four graviton inputs in an external eight-metric, a flat internal three-space and the internal volume component of the three-form as output. At β=0 the product Ricci-flat perturbiner with F=ψ=0 is consistent. In the β coefficient the unknown purely external duality correction is a natural metric seven-form of weight seven. Paired orientation tensors reduce to metrics; a lone eleven-dimensional orientation has no internal three indices available. Every curvature exposes at most two skew indices by the algebraic Bianchi identity. Saturating seven requires all derivatives and two indices of every curvature, forcing an antisymmetrized innermost derivative, zero by the differential Bianchi identity (a split curvature pair is first converted to a form pair). The order-one internal axion equation is therefore the classical scalar operator on the classical gravitational background sourced solely by the external X₈. Its first source has four waves. Correction of the metric multiplies the zero classical flux. No action was used.
+
+The integer replay verify_axion.py sums all 24 words and obtains (8,0,+8) and (0,32,−8) for tr R⁴, (tr R²)² and X₈ in the audit's stripped units. The amplitude on this product has a polynomial four-graviton read, so specialization can follow the generic tree construction. Root equality identifies this read in the unique balanced even line. The scale grading follows from the target's engineering weights; locality alone would not impose those weights.
+
+## Strategy reflection
+
+The direct output equation avoids an inverse-variationality assumption. Preserve the distinction between the calibration of the balanced line and a numerical conversion to an independently normalized four-point coupling.

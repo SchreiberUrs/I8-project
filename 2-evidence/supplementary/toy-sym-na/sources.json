@@ -1,0 +1,51 @@
+[
+  {
+    "arxiv": "hep-th/0208044",
+    "url": "https://arxiv.org/pdf/hep-th/0208044",
+    "download_sha256": "808513bbb2f1454b56f847373034257d8bd68b5e3157acf237082fc5852d7167",
+    "pages": 12,
+    "pdf_saved": false
+  },
+  {
+    "arxiv": "hep-th/0105274",
+    "url": "https://arxiv.org/pdf/hep-th/0105274",
+    "download_sha256": "529f4eef554f665d6513f9238052528d35fbe97565fdab039b4e0540a1c7fb5f",
+    "pages": 26,
+    "pdf_saved": false
+  },
+  {
+    "arxiv": "hep-th/0208121",
+    "url": "https://arxiv.org/pdf/hep-th/0208121",
+    "download_sha256": "94aaf55973e4e48b341b09f0a5f1952993d24d0c2782103a6c479d8e4ec32550",
+    "pages": 41,
+    "pdf_saved": false
+  },
+  {
+    "arxiv": "hep-th/0205150",
+    "url": "https://arxiv.org/pdf/hep-th/0205150",
+    "download_sha256": "5a2f400f716ad5d1abf840bd9d1936ad209fce17106667a608600a5a4ef822f0",
+    "pages": 15,
+    "pdf_saved": false
+  },
+  {
+    "arxiv": "1004.3466",
+    "url": "https://arxiv.org/pdf/1004.3466",
+    "download_sha256": "e5f65292a40ee11a3a22420186511121707d60faa0aa49210e2d6ed470c63dd1",
+    "pages": 27,
+    "pdf_saved": false
+  },
+  {
+    "arxiv": "1403.0709",
+    "url": "https://arxiv.org/pdf/1403.0709",
+    "download_sha256": "7f5f1ebe56f59cfe1b5b73375cfd30a23b4f7545057eb0a706a5aefd344ea681",
+    "pages": 37,
+    "pdf_saved": false
+  },
+  {
+    "arxiv": "1012.3142",
+    "url": "https://arxiv.org/pdf/1012.3142",
+    "download_sha256": "fb48ea7b61d04fa4100b2462da15ffda7435a0e6a64c1132ae51a52ec9ea1601",
+    "pages": 20,
+    "pdf_saved": false
+  }
+]

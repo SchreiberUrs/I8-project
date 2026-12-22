@@ -1,0 +1,139 @@
+sealed class Envelope {
+        internal int[] Mask=new int[N*Sdim];
+        internal List<int>[] ByCol=new List<int>[N];
+        internal int Slots;
+        internal Envelope(Switch[] basis){
+            for(int col=0;col<N;col++)ByCol[col]=new List<int>();
+            foreach(var sw in basis)for(int col=0;col<N;col++)foreach(var g in sw.ByCol[col]){
+                int k=col*Sdim+g.Row;
+                if(Mask[k]==0)ByCol[col].Add(g.Row);
+                foreach(var t in g.Terms){
+                    int bit=1<<t.Axis;if((bit&Mask[k])==0)Slots++;Mask[k]|=bit;
+                }
+            }
+        }
+    }
+    static Switch PhysicalSwitch(string line){
+        var ar=Array.ConvertAll(line.Split(' '),BigInteger.Parse);if(ar.Length!=Sdim)throw new Exception("physical wave dimension");
+        var m=new M(1);var r=new List<B21Mixed.Entry>();
+        for(int i=0;i<Sdim;i++)if(!ar[i].IsZero)r.Add(new B21Mixed.Entry(i,ar[i]));
+        m.Rows[0]=r.ToArray();m.Count=r.Count;return FormSwitch(B21Mixed.Flat(m));
+    }
+    static void Equality(Switch a,Switch b){
+        if(a.Count!=b.Count||a.Den!=b.Den)throw new Exception("original right size or normalization");
+        for(int col=0;col<N;col++)foreach(var g in a.ByCol[col]){
+            var h=b.Cell[col*Sdim+g.Row];if(h==null||h.AxisMask!=g.AxisMask||g.Terms.Length!=h.Terms.Length)throw new Exception("original right support");
+            foreach(var t in g.Terms){
+                bool ok=false;foreach(var u in h.Terms)if(t.Axis==u.Axis&&t.Value==u.Value)ok=true;
+                if(!ok)throw new Exception("original right coefficient");
+            }
+        }
+    }
+    static Dictionary<int,BigInteger>[] LeftBank(Block a,Switch b,int field){
+        var dc=B21Coupled.D[1];var df=B21Coupled.D[field];var sc=B21Coupled.S[1];var sf=B21Coupled.S[field];
+        var z=new Dictionary<int,BigInteger>[N*Sdim];
+        for(int i=0;i<df.Length;i++)foreach(var g in a.ByRow[i]){
+            int col=dc[g.Col],sign=sc[g.Col]*sf[i];
+            foreach(var h in b.ByCol[df[i]]){
+                int k=col*Sdim+h.Row;
+                foreach(var at in g.Terms){
+                    if((PossibleB[at.Axis]&h.AxisMask)==0)continue;
+                    foreach(var bt in h.Terms){
+                        int ab=12*at.Axis+bt.Axis;if(PossibleC[ab]==0)continue;
+                        if(z[k]==null)z[k]=new Dictionary<int,BigInteger>();
+                        BigInteger val;z[k].TryGetValue(ab,out val);z[k][ab]=val+sign*at.Value*bt.Value;
+                    }
+                }
+            }
+        }
+        return z;
+    }
+    static void Scatter(Dictionary<int,BigInteger> left,BigInteger[] w,BigInteger[] cache,bool[] got,Group rg,
+                        int mask,int target,BigInteger[] ans){
+        for(int ct=0;mask!=0;ct++,mask>>=1)if((mask&1)!=0){
+            BigInteger sum=0;
+            foreach(var rt in rg.Terms){
+                int cr=11*ct+rt.Axis;
+                if(!got[cr]){
+                    BigInteger v=0;
+                    foreach(var z in left){
+                        int ix=Map[121*z.Key+cr];if(ix>=0&&!z.Value.IsZero)v+=z.Value*w[ix];
+                    }
+                    cache[cr]=v;got[cr]=true;
+                }
+                if(!cache[cr].IsZero)sum+=rt.Value*cache[cr];
+            }
+            ans[target+ct]-=sum;
+        }
+    }
+    static BigInteger[] Reverse(Block a,Switch b,int field,BigInteger[] weights,Envelope env,Switch[] bank){
+        BigInteger gcd=WeightGcd(weights);var w=Array.ConvertAll(weights,x=>x/gcd);
+        var left=LeftBank(a,b,field);var ans=new BigInteger[N*Sdim*11];
+        var v=new BigInteger[121];var seen=new bool[121];
+        for(int k=0;k<left.Length;k++){
+            var l=left[k];if(l==null)continue;int col=k/Sdim,u=k%Sdim;
+            Array.Clear(seen,0,121);var target=env.ByCol[col];
+            if(R[u].Length<=target.Count){foreach(var r in R[u]){
+                int t=col*Sdim+r.Col;int mask=env.Mask[t];if(mask!=0)Scatter(l,w,v,seen,r,mask,11*t,ans);
+            }}else{foreach(int q in target){
+                var r=Rlookup[u*Sdim+q];int t=col*Sdim+q;if(r!=null)Scatter(l,w,v,seen,r,env.Mask[t],11*t,ans);
+            }}
+        }
+        var values=new BigInteger[bank.Length];
+        for(int s=0;s<bank.Length;s++){
+            var sw=bank[s];BigInteger num=0;
+            for(int col=0;col<N;col++)foreach(var g in sw.ByCol[col]){
+                int t=11*(col*Sdim+g.Row);
+                foreach(var ct in g.Terms)if(!ans[t+ct.Axis].IsZero)num+=ct.Value*ans[t+ct.Axis];
+            }
+            values[s]=num*gcd;
+        }
+        return values;
+    }
+    static void Batch(string[] args){
+        var setup=Stopwatch.StartNew();int leg=Cases[0][2];var text=File.ReadAllLines(args[7]);
+        int d=(text.Length-1)/2;string mode=args[8];var bank=new Switch[d];var original=PhysicalSwitch(text[0]);
+        Equality(original,Odd[1-leg,0,1]);
+        for(int i=0;i<d;i++)bank[i]=PhysicalSwitch(text[1+i+(mode=="mixed"?d:0)]);
+        var env=new Envelope(bank);var scalar=new BigInteger[Cases.Length,d];var adj=new BigInteger[Cases.Length,d];
+        var weights=new BigInteger[Cases.Length][];var aa=new Block[Cases.Length];var bb=new Switch[Cases.Length];var golden=new BigInteger[Cases.Length];
+        foreach(int code in Moment.Codes[0])AllowedCR[code%121]=true;
+        for(int j=0;j<Cases.Length;j++){
+            var row=Cases[j];int mask=row[1],f=row[3],v=row[0];int lm=leg==0?mask:127^v^mask,rm=127^v^lm;
+            if(row[2]!=leg||rm!=0)throw new Exception("requires one bare right wave");
+            aa[j]=Even[v,f];bb[j]=Odd[leg,lm,f];int[] P=Array.ConvertAll(Ext[1-leg],x=>-x);
+            weights[j]=Moment.At(Mom[v],P)[0];long cy;int nz=0;BigInteger sum=0;
+            var direct=Direct(aa[j],bb[j],original,f,out cy);
+            for(int k=0;k<direct.Length;k++)if(!direct[k].IsZero){nz++;sum+=direct[k]*weights[j][k];}
+            golden[j]=sum;var den=aa[j].Den*bb[j].Den*original.Den*(f==0?9:1)*Moment.Den;
+            Console.WriteLine("ORIGINAL "+String.Join(" ",row)+" "+nz+" "+cy+" "+sum+" "+den);
+        }
+        Console.WriteLine("SETUP "+d+" "+env.Slots+" "+setup.Elapsed.TotalSeconds);
+        var proc=Process.GetCurrentProcess();var tim=Stopwatch.StartNew();var cpu=proc.TotalProcessorTime;
+        for(int s=0;s<d;s++){
+            B21Mixed.Control();var cache=new ScalarMemo();
+            for(int j=0;j<Cases.Length;j++)scalar[j,s]=ContractScalar(aa[j],bb[j],bank[s],Cases[j][3],weights[j],4,ref cache);
+        }
+        Console.WriteLine("SEQUENTIAL "+tim.Elapsed.TotalSeconds+" "+(proc.TotalProcessorTime-cpu).TotalSeconds);
+        tim.Restart();cpu=proc.TotalProcessorTime;
+        for(int j=0;j<Cases.Length;j++){
+            B21Mixed.Control();var values=Reverse(aa[j],bb[j],Cases[j][3],weights[j],env,bank);
+            for(int s=0;s<d;s++)adj[j,s]=values[s];
+        }
+        Console.WriteLine("REVERSE "+tim.Elapsed.TotalSeconds+" "+(proc.TotalProcessorTime-cpu).TotalSeconds);
+        for(int j=0;j<Cases.Length;j++){
+            var den=aa[j].Den*bb[j].Den*(Cases[j][3]==0?9:1)*Moment.Den;
+            for(int s=0;s<d;s++){
+                if(scalar[j,s]!=adj[j,s])throw new Exception("new physical integral "+j+" "+s);
+                Console.WriteLine("VALUE "+j+" "+s+" "+adj[j,s]+" "+den*bank[s].Den);
+            }
+        }
+    }
+    static int Main(string[] a){
+        try{
+            System.Threading.Thread.CurrentThread.CurrentCulture=System.Globalization.CultureInfo.InvariantCulture;
+            Process.GetCurrentProcess().PriorityClass=ProcessPriorityClass.BelowNormal;
+            Cases=Array.ConvertAll(a[6].Split(';'),s=>Array.ConvertAll(s.Split(','),int.Parse));
+            var watch=Stopwatch.StartNew();Prepare(a);Console.WriteLine("PREP "+watch.Elapsed.TotalSeconds);Batch(a);return 0;
+        }catch(Exception e){Console.Error.WriteLine(e);return 1;}
+    }

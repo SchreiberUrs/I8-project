@@ -1,0 +1,29 @@
+(A) spin algebra and trace obstruction in D = 5
+    Clifford relations {gamma^a, gamma^b} = 2 delta^{ab}: PASS
+    gamma^1 gamma^2 gamma^3 gamma^4 gamma^5 = (-1) * 1: PASS
+    tr(gamma^a gamma^b gamma^c gamma^d gamma^e) = -4 * epsilon^{abcde} on all 120 orderings of distinct indices: PASS
+    sum_f gamma_f gamma^{[n]} gamma^f = (-1)^n (5 - 2n) gamma^{[n]} for n = 0..5, all index sets: PASS
+    d-dimensional anticommuting gammas + cyclic trace, n = D = 5:  (-2*(d - 5)) * tr gamma^{[5]} = 0
+    d-dimensional anticommuting gammas + cyclic trace, n = D = 11:  (-2*(d - 11)) * tr gamma^{[11]} = 0
+    => in D = 5, as in D = 11, the trace that carries the epsilon tensor has no cyclic anticommuting continuation.
+
+(B) isotropic planes in C^5
+    L = span(e1 + i e2, e3 + i e4) is isotropic: PASS
+    dim L^perp = 3 and L^perp = L + <e5>: PASS
+    (x k1 + y k2 + z e5)^2 = z^2, so no isotropic 3-plane contains L (maximal isotropic dimension 2): PASS
+    Gram determinant of L + L* = span(k1, k2, k1*, k2*): 16 (nondegenerate 4-plane); normal line <e5>
+    consequence: n null momenta with all k_i.k_j = 0 span at most 2 dimensions; in D = 11 the bound is 5.
+
+(C) the characteristic cubic of A ^ tr(R ^ R) on the isotropic plane
+    sample value M = 1958887/18
+    same with the e5-component of the vector polarization removed: M = 0
+    gauge invariance in all three legs on 6 random kinematic points: PASS
+    nonzero on 6 of them: PASS
+    A ^ F ^ F vertex eps(a1, k2, a2, k3, a3) on the same kind of point: value -3200/9, gauge invariant: PASS
+
+Reading.  (A) the five-dimensional theory has the same trace obstruction as the eleven-dimensional one, with
+tr gamma^{[5]} in place of tr Gamma^{[11]}.  (B) the isotropic plane has dimension 2 instead of 5, the
+nondegenerate plane L + L* has dimension 4 instead of 10, and there is again exactly one normal direction.
+(C) the deformation has a nonvanishing three-point seed on the plane (in D = 11 the characteristic vertex is a
+quintic), and the epsilon tensor is saturated only if one polarization points along the normal direction.
+ALL CHECKS PASSED

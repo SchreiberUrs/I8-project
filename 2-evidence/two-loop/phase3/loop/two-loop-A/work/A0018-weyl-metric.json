@@ -1,0 +1,23 @@
+{
+  "physical_block": "Pgrav^3(H_DeWitt,S_p), S_p generating the ordinary variation of g",
+  "dimensions": [
+    2,
+    3,
+    4,
+    6,
+    10
+  ],
+  "nontrivial_tensor_tests": 5,
+  "tracefree_read": "0",
+  "canonical_metric_pairs": 55,
+  "ordered_metric_triples": 166375,
+  "d10_trace_coefficient": "-309/8",
+  "minus_one_24": "103/64",
+  "all_dimension_formula": "-3*(2*d^3-15*d+4)/(16*(d-1)) times tr(U)",
+  "gaussian_coefficient_times_4pi_to_10": "1/52069313721600",
+  "finite_raw_transfer_times_4pi_to_10": "103/3332436078182400",
+  "G1_source": null,
+  "matched_detector_value": null,
+  "one_tensor_cpu_seconds": 0.0781,
+  "all_tests_cpu_seconds": 0.25
+}

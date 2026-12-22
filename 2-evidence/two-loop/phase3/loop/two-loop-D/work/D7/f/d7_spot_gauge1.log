@@ -1,0 +1,6 @@
+p2p2 gauge1 x|y|None fused == reference == stored polynomial at 2 fresh points mod 1048357 : True
+p2p2 gauge1 C|C|(1, 2) fused == reference == stored polynomial at 2 fresh points mod 1048357 : True
+p2p2 gauge1 C|x|None fused == reference == stored polynomial at 2 fresh points mod 1048357 : True
+p2p2 gauge1 A|A|(1, 2) fused == reference == stored polynomial at 2 fresh points mod 1048357 : True
+p2p2 gauge1 B|C|None fused == reference == stored polynomial at 2 fresh points mod 1048357 : True
+ALL AGREE

@@ -1,0 +1,119 @@
+$ cd work/strategy/agent-A/falsify && <python3.12> -B -X utf8 check_orders.py
+# exit 0, 0.0 s
+--- stdout ---
+{
+  "identities_verified": 4,
+  "orders": [
+    {
+      "order": 4,
+      "normalized_degree": 26,
+      "sectors": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "incidences": [
+        {
+          "external": 11,
+          "loops": 2,
+          "quartic": 1,
+          "cubic": 11,
+          "internal": 13
+        },
+        {
+          "external": 12,
+          "loops": 2,
+          "quartic": 1,
+          "cubic": 12,
+          "internal": 14
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "normalized_degree": 32,
+      "sectors": [
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "incidences": [
+        {
+          "external": 13,
+          "loops": 2,
+          "quartic": 2,
+          "cubic": 11,
+          "internal": 14
+        },
+        {
+          "external": 14,
+          "loops": 2,
+          "quartic": 2,
+          "cubic": 12,
+          "internal": 15
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "normalized_degree": 38,
+      "sectors": [
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "incidences": [
+        {
+          "external": 15,
+          "loops": 2,
+          "quartic": 3,
+          "cubic": 11,
+          "internal": 15
+        },
+        {
+          "external": 16,
+          "loops": 2,
+          "quartic": 3,
+          "cubic": 12,
+          "internal": 16
+        },
+        {
+          "external": 15,
+          "loops": 4,
+          "quartic": 0,
+          "cubic": 21,
+          "internal": 24
+        },
+        {
+          "external": 16,
+          "loops": 4,
+          "quartic": 0,
+          "cubic": 22,
+          "internal": 25
+        }
+      ]
+    }
+  ]
+}
+
+--- stderr ---
+

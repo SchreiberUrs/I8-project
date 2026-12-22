@@ -1,0 +1,294 @@
+{
+ "inputs": {
+  "A0010_gxwall.py": "6dafd8f47d3df063484d0fb47419af7ff85b3d865c373c14f0a616f48d9f0008",
+  "A0010-gxwall.json": "2d3cc54fe14984cc6be60ad42f84658b73cfd597c2cbf1c8a6364340d2da14ca"
+ },
+ "exponents": {
+  "3": 2,
+  "4": 0,
+  "5": 2,
+  "6": 2
+ },
+ "excluded": [
+  [
+   [
+    0,
+    1,
+    2
+   ],
+   "radial numerator degree at least eleven, quadratic wall"
+  ],
+  [
+   [
+    0,
+    1,
+    3
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    0,
+    1,
+    4
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    0,
+    1,
+    5
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    0,
+    1,
+    6
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    0,
+    2,
+    3
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    0,
+    2,
+    4
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    0,
+    2,
+    5
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    0,
+    2,
+    6
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    0,
+    3,
+    4
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    0,
+    3,
+    5
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    0,
+    3,
+    6
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    0,
+    4,
+    5
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    0,
+    4,
+    6
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    0,
+    5,
+    6
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    1,
+    2,
+    3
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    1,
+    2,
+    4
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    1,
+    2,
+    5
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    1,
+    2,
+    6
+   ],
+   "isolated quartic soft leg needs degree three"
+  ],
+  [
+   [
+    1,
+    3,
+    4
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    1,
+    3,
+    5
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    1,
+    3,
+    6
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    1,
+    4,
+    5
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    1,
+    4,
+    6
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    1,
+    5,
+    6
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    2,
+    3,
+    4
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    2,
+    3,
+    5
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    2,
+    3,
+    6
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    2,
+    4,
+    5
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    2,
+    4,
+    6
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    2,
+    5,
+    6
+   ],
+   "quartic soft pair needs total degree three"
+  ],
+  [
+   [
+    3,
+    4,
+    5
+   ],
+   "radial numerator degree at least eleven, quadratic wall"
+  ],
+  [
+   [
+    3,
+    4,
+    6
+   ],
+   "radial numerator degree at least eleven, quadratic wall"
+  ],
+  [
+   [
+    3,
+    5,
+    6
+   ],
+   "radial numerator degree at least eleven, quadratic wall"
+  ],
+  [
+   [
+    4,
+    5,
+    6
+   ],
+   "radial numerator degree at least eleven, quadratic wall"
+  ]
+ ]
+}

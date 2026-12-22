@@ -1,0 +1,94 @@
+{
+ "prime": 16777213,
+ "points": 6,
+ "candidates": [
+  "b0",
+  "A13MP",
+  "A31MP",
+  "A22MP",
+  "A22xMP",
+  "T11MP",
+  "T20MP",
+  "T02MP",
+  "N1MP",
+  "N7MP",
+  "N8MP",
+  "N3MP",
+  "N6MP",
+  "A13PM",
+  "A31PM",
+  "A22PM",
+  "A22xPM",
+  "T11PM",
+  "T20PM",
+  "T02PM",
+  "N1PM",
+  "N7PM",
+  "N8PM",
+  "N3PM",
+  "N6PM"
+ ],
+ "rows": 192,
+ "rank": 6,
+ "b0_is_pivot": true,
+ "identically_zero_candidates": [
+  "A22MP",
+  "A22xMP",
+  "T20MP",
+  "T02MP",
+  "N7MP",
+  "A22PM",
+  "A22xPM",
+  "T20PM",
+  "T02PM",
+  "N7PM"
+ ],
+ "relations": [
+  {
+   "A13MP": "1",
+   "A31MP": "1"
+  },
+  {
+   "A13MP": "1",
+   "A13PM": "1"
+  },
+  {
+   "A13MP": "-1",
+   "A31PM": "1"
+  },
+  {
+   "T11MP": "1",
+   "T11PM": "1"
+  },
+  {
+   "N1MP": "1",
+   "N1PM": "1"
+  },
+  {
+   "N8MP": "1",
+   "N8PM": "1"
+  },
+  {
+   "N3MP": "-1",
+   "N3PM": "1"
+  }
+ ],
+ "b1_solutions_with_b0_coefficient_1": [
+  {
+   "b0": "1",
+   "A13MP": "-2",
+   "N1MP": "-2",
+   "N8MP": "-2/3",
+   "N6MP": "2/3"
+  },
+  {
+   "b0": "1",
+   "A13MP": "-2",
+   "N1MP": "-2",
+   "N8MP": "-2/3",
+   "N6PM": "-2/3"
+  }
+ ],
+ "reading": "b1 = -eta^-2 L1 (l g^a D)(l g^bcd D) - eta^-2 L1 (l g^abc_ij l) N^di d^j - 1/3 eta^-2 L1 (l g^abc_ij l) N^ij d^d + 2/3 eta^-2 (MP)_ad (l g^ad_ijk l) N^ij d^k, L1 = MP - PM",
+ "runtime_s": 1.6
+}

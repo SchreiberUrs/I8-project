@@ -1,0 +1,17 @@
+# Tangential first-jet formula for the regular five- and six-field complementary trace
+
+Order three with the audited order-two lift. The six-field global sector is settled, the seven-field (8,1) stationary value is open. Keep lambda c symbolic. The 21:31 handoff gives the mixed-trace source; 21:36 and 21:44 give the calibrated cubic and quartic endpoint factors and their first traces.
+
+Fix a seven-wave end A. In its complementary flavour space (dimension 27 for the five-field body, 36 for the sextic), write q for the norm, e for the transverse weight of the lower amplitude, L=[Delta,Q], and d=4e+2n-8. For any homogeneous cut function f the trace of its harmonic lift, restricted to the cut, is represented by
+    T_e(f) = (L F - 4 Q Delta F/d)/(d+4) on q=0
+for any homogeneous ambient extension F; this follows from N=F-q Delta F/d modulo q² and [L,q]=4Q. The formula is independent of extension, even for rational f on a transverse open. It need not equal a harmonic polynomial for a rational input.
+
+For the *closed* full lower amplitude f=A5_R, A5_D or A6_mixed this simplifies to (L F-4 (QF/q))/d. Use a fixed null direction l with dq(l) a unit. F(X)=f(X-q(X)l/dq_X(l)) is a degree-e extension; QF/q = Q(l)f/dq_X(l) on shell. Thus only the genuine on-shell first jet of the full lower amplitude is needed, with states in a fixed hard light-cone basis. This local computation agrees on different choices of l.
+
+For each physical lower pole splitting the remaining flavours into B,C, its prescribed numerator N is separately harmonic, factoring as the calibrated lower vertices with independent block Ward equations Q_i N=q_i K_i. These equalities hold as ambient polynomials for harmonic lifts of the closed factors. The matched denominator is m_B=s_B q_B and q=q_B+q_C. Put d_i=4e_i+2n_i-4. Direct substitution into the intrinsic trace formula gives
+    T_e(N/m_B) = ((d_B-4) K_B + (d_C-4) K_C)/(d m_B) on q=0.
+Here K_B includes the C factor and conversely, with the graded tensor convention, and d=d_B+d_C-8. Indeed Delta(N/q_B)=-(d_B-4)N/q_B², L(N/q_B)=LN/q_B-4Q_B N/q_B². The apparent double pole cancels. Therefore the trace of the required regular complementary remainder equals T_e(full amplitude) minus the sum of these explicit simple fractions, including couplings and labelled multiplicities. The result extends polynomially on the cut by regularity of the subtracted remainder. This determines its harmonic trace in the ambient complementary block. It avoids reconstructing a separate unknown contact. Off the individual B,C cones the harmonic extensions of their factors/traces must still be evaluated; the on-shell values alone at an unrelated point are insufficient.
+
+The weights are 3/13 and 10/13 for cubic times R4 at five fields, 3/17 and 14/17 for cubic times D6R4, and 5/12 and 7/12 for R4 times D6R4 at six fields, ordered by the displayed factors. work/seven_fused_simple_trace.py verifies the coefficients directly at all labelled degree/dimension types, reopening seven-fused-simple-trace.json. The check is algebraic; the numerical physical remainder has yet to be evaluated.
+
+**Next.** Extract first derivatives of the actual lower Ward body in its five independent five-wave mass coordinates (nine for six waves), transport the frame derivatives and subtract the weighted pole terms. The 21:23 polarization correction is mandatory. Fixed checkpoint origin 2026-11-07 20:38:07 UTC; next fixed checkpoint 2026-11-09 00:38:07 UTC.

@@ -1,0 +1,150 @@
+{
+  "arithmetic": "exact integers, rational coefficients and specified formal periods",
+  "certificates": {
+    "B13-cusp.json": [
+      3084,
+      "56953de5c76d5e6f69f77334f93627dba3d0f5b9d0e16f77eca01448521da768"
+    ],
+    "B13-independent.json": [
+      493,
+      "a3a5b1d78499f425eaffbb677df9cdb3baa85ab0dc4b0bfdd55c0ae67525be31"
+    ],
+    "B13-modular.json": [
+      2959,
+      "16a301eca19e60e4b604b76a39bfd4ef30a4d54b747e034b79bcf4b1b7f3899b"
+    ],
+    "B13-radion.json": [
+      1098,
+      "1939b697966dc25be245b8e56a1fde895e02012293560b55d6880e1fb74b64d6"
+    ],
+    "B13-routing.json": [
+      2514,
+      "0c0ff5a4c03da3235561cb69dd466161a6b75bbdcfcd8aa3f22c5326a1e94b69"
+    ],
+    "B13-soft_cut.json": [
+      2392,
+      "ba31b099b614c95b543afc2b49df23de8863fa610dd78a92de844a4af166b4ae"
+    ],
+    "B13-twists.json": [
+      3033,
+      "f635f7fd8f24c303cf832b5a2ff7bd17928c6bfd6463656aa1d0cc4901cd23c1"
+    ]
+  },
+  "command": "python -B B13_replay.py",
+  "external_check": "python -B B13_replay.py --online",
+  "project_inputs": {
+    "loop/PROTOCOL.md": [
+      4197,
+      "4f2b58975ccfa56bd040af069cffd8d3a362385432ce2dad0c6c5dba98d8b70b"
+    ],
+    "loop/two-loop-B/inbox/INSTR-B-0013.md": [
+      2845,
+      "c19532d2d499a12a8ca49add1a46e2581a570d5ba999987027d2003ac695e035"
+    ],
+    "loop/two-loop-B/outbox/NOTE-B-0013-1.md": [
+      2620,
+      "56f028e5f87562a46015f68c86cdb8ad8df5a0872ccd23789bbe90555d4fa776"
+    ],
+    "loop/two-loop-B/outbox/NOTE-B-0013-2.md": [
+      2535,
+      "766707d4884d2f2ab618a8f69fedc94c8557e7039c99bc969a69754d3ca5563e"
+    ],
+    "loop/two-loop-B/outbox/NOTE-B-0013-3.md": [
+      2480,
+      "b394b656fa24fe96fc54cea588ececc2b87f09d73e686564b7d1c1674a03ff56"
+    ],
+    "loop/two-loop-B/outbox/NOTE-B-0013-4.md": [
+      3194,
+      "d13ed75efcd660a1d423b58406accbbcf1cd130bd730cd2a4d9c9f1c29acb8de"
+    ],
+    "loop/two-loop-B/outbox/REPORT-B-0009.md": [
+      23454,
+      "1ea1a96c8436e67835c43973e6d71c9197d5c738f5384b60432791b792ee6721"
+    ],
+    "loop/two-loop-B/outbox/REPORT-B-0010.md": [
+      15114,
+      "38c7e58a602ae763ab905c0a68ad88cad70a318334b8c639d3d92d7f2ce40181"
+    ],
+    "work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md": [
+      68120,
+      "db26777ce894cec1e53ef21a377fcc315fab5e976a661cc917c1986300272aaa"
+    ],
+    "work/audit-two-loop-strategy/audit_periods.py": [
+      11169,
+      "52330ff8028481c1a7d74a3344cb344b91bd155ce017d893585fce51b490eab7"
+    ],
+    "work/two-loop-strategy/TWO-LOOP-PROOFS.md": [
+      347876,
+      "2c391439af2d3dbf538657d4b4d916542035e412bd54de8e266a4d4df3ca7e7b"
+    ],
+    "work/two-loop-strategy/TWO-LOOP-STRATEGY.md": [
+      52531,
+      "e22568244746587de96d0ce5537a6403b39b12419d4e1f49fc3bfbdb9f48a4f9"
+    ],
+    "work/two-loop-strategy/verify_circle_flags.py": [
+      6081,
+      "f1ca5683813838632ee7d3fdd812b031f1140139c6b6775b00899106d4c33ecc"
+    ]
+  },
+  "reference_size_and_SHA256": {
+    "https://arxiv.org/pdf/0801.0322v1": [
+      559506,
+      "b3e9c8f10444ba6f98400710c723cb44004cfd90ff80ec47b4f3e4e5777bd680"
+    ],
+    "https://arxiv.org/pdf/2110.06237v2": [
+      1107862,
+      "2dc7c5fddf0fe32dba5400f3b6e6109e7e03fa86db1250aa9c877f0a69532a50"
+    ],
+    "https://arxiv.org/pdf/hep-th/9707134v3": [
+      209287,
+      "f9b022c0f4e6509aa40fa8de9218a8e8a21c968da2d060c2512aceb74fd64c2b"
+    ],
+    "https://people.mpim-bonn.mpg.de/zagier/files/rankin-selberg/fulltext.pdf": [
+      797019,
+      "40185aae600eebeca965d39de504c5468179fdfdb7db19fae0f03b1f66a640b1"
+    ]
+  },
+  "schema": "B13-1",
+  "source_files": {
+    "B13-cut-and-radion.md": [
+      10468,
+      "c4fac204159a94b2dbbf0db8b8109d1113dd9fc4a8f8bddeac699be2d39a8ec8"
+    ],
+    "B13-mathematics.md": [
+      10425,
+      "fda0b6fda2cd3edc05db669eb3953171cb57d2b6ba34c36ed8f09bf62db8d72b"
+    ],
+    "B13_cusp.py": [
+      6584,
+      "49e0467ec32a0f836e1e47ba879692f7e848a84dce8e8d77c8adc3d7d4e4d131"
+    ],
+    "B13_independent.py": [
+      4127,
+      "147576dbb149d11e96c4be85b79106e3522b40ba6017751df76d60377651b612"
+    ],
+    "B13_modular.py": [
+      4018,
+      "cc4dfd7584671fe3582f761736bdf53b90dca40488122813fd346d223a01d522"
+    ],
+    "B13_radion.py": [
+      4668,
+      "fc2b2bfc5e8d70959be050e5034e107c756a7798fa616625022d4c8a99e52c94"
+    ],
+    "B13_replay.py": [
+      4299,
+      "2e48fa211069fe4fab3d8efb2af8cea2698dd43ba28fecbceb1e03e04ff9c3db"
+    ],
+    "B13_routing.py": [
+      5452,
+      "14eab8610489be105ec0e3a548283aa209d51fd308637899c4bf3be8eb60d971"
+    ],
+    "B13_soft_cut.py": [
+      4576,
+      "b49a9a89434d74afffcf80db1b8f77522469954a6b53d062a070040834d59d14"
+    ],
+    "B13_twists.py": [
+      5534,
+      "3ba0c588a306248a6a773e9f1e8fcff7883906530d91d46b6844d6561e0a7a7d"
+    ]
+  }
+}

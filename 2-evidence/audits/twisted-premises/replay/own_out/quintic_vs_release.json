@@ -1,0 +1,74 @@
+{
+ "F1V4 out-leg 0 (form)": {
+  "distinct_ratios": 1,
+  "ratio_mod_p": [
+   1216907400
+  ],
+  "both_zero": 0,
+  "ratio_over_F1V4form": "1/1"
+ },
+ "F1V4 out-leg 1 (vector)": {
+  "distinct_ratios": 1,
+  "ratio_mod_p": [
+   930576247
+  ],
+  "both_zero": 0,
+  "ratio_over_F1V4form": "-1/1"
+ },
+ "F1V4 out-leg 4 (vector)": {
+  "distinct_ratios": 1,
+  "ratio_mod_p": [
+   1216907400
+  ],
+  "both_zero": 0,
+  "ratio_over_F1V4form": "1/1"
+ },
+ "F3V2 out-leg 0 (form)": {
+  "distinct_ratios": 1,
+  "ratio_mod_p": [
+   930576247
+  ],
+  "both_zero": 0,
+  "ratio_over_F1V4form": "-1/1"
+ },
+ "F3V2 out-leg 2 (form)": {
+  "distinct_ratios": 1,
+  "ratio_mod_p": [
+   930576247
+  ],
+  "both_zero": 0,
+  "ratio_over_F1V4form": "-1/1"
+ },
+ "F3V2 out-leg 3 (vector)": {
+  "distinct_ratios": 1,
+  "ratio_mod_p": [
+   1216907400
+  ],
+  "both_zero": 0,
+  "ratio_over_F1V4form": "1/1"
+ },
+ "F3V2 out-leg 4 (vector)": {
+  "distinct_ratios": 1,
+  "ratio_mod_p": [
+   930576247
+  ],
+  "both_zero": 0,
+  "ratio_over_F1V4form": "-1/1"
+ },
+ "F5V0 out-leg 0 (form)": {
+  "distinct_ratios": 1,
+  "ratio_mod_p": [
+   1216907400
+  ],
+  "both_zero": 0,
+  "ratio_over_F1V4form": "1/1"
+ },
+ "F5V0 out-leg 4 (form)": {
+  "distinct_ratios": 1,
+  "ratio_mod_p": [
+   1216907400
+  ],
+  "both_zero": 0,
+  "ratio_over_F1V4form": "1/1"
+ }
+}

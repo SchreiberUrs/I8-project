@@ -1,0 +1,228 @@
+{
+  "status": "CERTIFIED_QUINTIC_POLYNOMIAL_KOSZUL_HOMOTOPY",
+  "KV_domain_dimension": 65824,
+  "KV_kernel_dimension": 2080,
+  "ideal_rank": 63744,
+  "quotient_dimension": 313248,
+  "KV_eigenvalues": {
+    "0": 2080,
+    "24": 5280,
+    "36": 5632,
+    "64": 3552,
+    "88": 47200,
+    "108": 320,
+    "160": 1760
+  },
+  "P0_coefficients_ascending": [
+    "1",
+    "-10639/95040",
+    "11851/2488320",
+    "-32491/328458240",
+    "623/583925760",
+    "-1/175177728",
+    "1/84085309440"
+  ],
+  "H_coefficients_ascending": [
+    "10639/95040",
+    "-11851/2488320",
+    "32491/328458240",
+    "-623/583925760",
+    "1/175177728",
+    "-1/84085309440"
+  ],
+  "blocks": [
+    {
+      "weight": [
+        5,
+        3,
+        3,
+        3,
+        3
+      ],
+      "orbit": 160,
+      "dimension": 1,
+      "twice_KV_spectrum": {
+        "176": 1
+      },
+      "distinct_root_polynomial_zero_exact": true
+    },
+    {
+      "weight": [
+        5,
+        3,
+        3,
+        3,
+        1
+      ],
+      "orbit": 640,
+      "dimension": 1,
+      "twice_KV_spectrum": {
+        "176": 1
+      },
+      "distinct_root_polynomial_zero_exact": true
+    },
+    {
+      "weight": [
+        5,
+        3,
+        3,
+        1,
+        1
+      ],
+      "orbit": 960,
+      "dimension": 2,
+      "twice_KV_spectrum": {
+        "176": 2
+      },
+      "distinct_root_polynomial_zero_exact": true
+    },
+    {
+      "weight": [
+        5,
+        3,
+        1,
+        1,
+        1
+      ],
+      "orbit": 640,
+      "dimension": 5,
+      "twice_KV_spectrum": {
+        "176": 5
+      },
+      "distinct_root_polynomial_zero_exact": true
+    },
+    {
+      "weight": [
+        5,
+        1,
+        1,
+        1,
+        1
+      ],
+      "orbit": 160,
+      "dimension": 14,
+      "twice_KV_spectrum": {
+        "176": 13,
+        "320": 1
+      },
+      "distinct_root_polynomial_zero_exact": true
+    },
+    {
+      "weight": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "orbit": 32,
+      "dimension": 6,
+      "twice_KV_spectrum": {
+        "72": 1,
+        "176": 5
+      },
+      "distinct_root_polynomial_zero_exact": true
+    },
+    {
+      "weight": [
+        3,
+        3,
+        3,
+        3,
+        1
+      ],
+      "orbit": 160,
+      "dimension": 11,
+      "twice_KV_spectrum": {
+        "48": 1,
+        "72": 1,
+        "176": 9
+      },
+      "distinct_root_polynomial_zero_exact": true
+    },
+    {
+      "weight": [
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "orbit": 320,
+      "dimension": 23,
+      "twice_KV_spectrum": {
+        "48": 2,
+        "72": 2,
+        "128": 1,
+        "176": 18
+      },
+      "distinct_root_polynomial_zero_exact": true
+    },
+    {
+      "weight": [
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "orbit": 320,
+      "dimension": 54,
+      "twice_KV_spectrum": {
+        "0": 1,
+        "48": 5,
+        "72": 5,
+        "128": 3,
+        "176": 39,
+        "320": 1
+      },
+      "distinct_root_polynomial_zero_exact": true
+    },
+    {
+      "weight": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "orbit": 160,
+      "dimension": 131,
+      "twice_KV_spectrum": {
+        "0": 6,
+        "48": 12,
+        "72": 13,
+        "128": 9,
+        "176": 85,
+        "216": 1,
+        "320": 5
+      },
+      "distinct_root_polynomial_zero_exact": true
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "orbit": 32,
+      "dimension": 316,
+      "twice_KV_spectrum": {
+        "0": 25,
+        "48": 30,
+        "72": 35,
+        "128": 26,
+        "176": 180,
+        "216": 5,
+        "320": 15
+      },
+      "distinct_root_polynomial_zero_exact": true
+    }
+  ],
+  "seconds": 6.597091913223267,
+  "formula": "For scalar quintic r in ideal(v), g=kappa H(N) r solves tau g=r exactly as polynomials, N=sum v^a kappa_a, H(x)=(1-P0(x))/x.",
+  "proof": "The exact kernel dimension of KV equals ker V from the pure-spinor free resolution. Distinct-root annihilator implies ker(KV)=ker(V) and diagonalizability. Hence VK is invertible on im V with inverse H(N).",
+  "scope": "Exact scalar quintic harmonic splitting and polynomial Koszul lift.\n\nK V acts on V tensor Sym^3 S (65824 dimensions). Dominant weight\nblocks have size at most316. Floating roots only propose candidates;\narbitrary-precision annihilating polynomials and exact traces certify\nall eigenvalues and multiplicities. No floating rank is used.\n"
+}

@@ -1,0 +1,33 @@
+\section{Evidence map and replay}\label{app:evidence}
+Paths are relative to the private workspace \ev{I8-workspace/}, except those beginning with \ev{I8/}, which refer to the public release. Before release the cited workspace files must be copied into the evidence archive and the paths updated (see \ev{work/paper3/NOTES-for-Urs.md}).
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{39mm}>{\raggedright\arraybackslash}p{66mm}>{\raggedright\arraybackslash}p{43mm}@{}}\toprule
+Result & Evidence & Replay\\\midrule\endhead
+\bottomrule\endfoot
+\([O]\ne0\) (Thm.~\ref{thm:Onotzero}) & \ev{I8/1-papers/I8-order-three-paper.pdf}; \ev{I8/2-evidence/audits/AUDIT-order3-theorem.md} & \ev{I8/2-evidence/order-three-code/replay.py}\\
+Counting, class equation, scheme independence (\S\ref{sec:equation}) & \ev{I8/2-evidence/two-loop/TWO-LOOP-STAGE1.md}; \ev{loop/two-loop-A/outbox/REPORT-A-0001.md}, \ev{REPORT-A-0003.md}; \ev{work/two-loop-strategy/TWO-LOOP-STRATEGY.md} S1 & arguments; no finite replay\\
+Finite-jet lemma (Lem.~\ref{lem:finitejet}) & \ev{REPORT-A-0002.md}; \ev{NOTE-A-0002-1.md} & argument plus released separator\\
+Normalization (Prop.~\ref{prop:gateA2}) & \ev{I8/2-evidence/two-loop/gateA/GATE-A2.md}; \ev{loop/two-loop-B/outbox/REPORT-B-0002.md} & \ev{I8/2-evidence/two-loop/gateA/REPLAY-GATE-A2.py}\\
+\(\chi_9\) (\S\ref{sec:chi9}) & \ev{I8/2-evidence/two-loop/chi9/CHI9.md}; \ev{chi9-seven/CHI9-SEVEN.md} & released receipts\\
+Ten-plane separation, 16-slot criterion, nine-plane detector (Thms.~\ref{thm:tenplane}--\ref{thm:detector}) & \ev{work/two-loop-strategy/TWO-LOOP-PROOFS.md}; \ev{work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md} P1--P3 & \ev{work/audit-two-loop-strategy/audit_replay.py} (\ev{audit_extreme.py}, \ev{audit_evidence.py})\\
+Explicit relative functionals (Comp.~\ref{comp:B8A12}) & \ev{REPORT-B-0008.md}; \ev{REPORT-A-0012.md} \S A12.2; NOTES A-0012-20..25 & \ev{loop/two-loop-A/work/A0012_verify_receipts.py}; B8 replay per report\\
+Absolute nine-plane (\S\ref{sec:absolute}) & NOTES B-0009-1..35 (interim) & \ev{audit_plane_contact.py}, \ev{audit_plane_span.py}; B9 scripts per note\\
+Pole completion (Prop.~\ref{prop:pole}) & \ev{REPORT-B-0001.md} & per report\\
+Trace obstruction (Prop.~\ref{prop:trace}) & \ev{REPORT-B-0003.md}; \ev{REPORT-A-0003.md}; NOTES B-0003-1..5, A-0003-2 & per reports\\
+Route U and calibration (Prop.~\ref{prop:routeU}) & \ev{REPORT-A-0004.md}, \ev{REPORT-A-0005.md}; \ev{loop/two-loop-A/outbox/DRAFT-route-U-methods.md} & per reports; \ev{audit_periods.py}\\
+Route G (Prop.~\ref{prop:routeG}) & \ev{REPORT-A-0004.md} & argument\\
+Strict Schwinger identity (Thm.~\ref{thm:schwinger}) & TWO-LOOP-PROOFS; audit P4; \ev{REPORT-A-0012.md} \S A12.1 & \ev{audit_periods.py}; \ev{A0012-schwinger-check.json}\\
+4, 5, 6 fields (Prop.~\ref{prop:456}) & \ev{REPORT-B-0004.md} & per report\\
+Blind pilot (Prop.~\ref{prop:blind}) & \ev{NOTE-B-0005-13.md}; \ev{REPORT-A-0008.md}; \ev{work/A0008-cut-audit.md} (track A) & \ev{work/A0008_inputs/}\\
+Seven-field bounds, fills (Prop.~\ref{prop:sevenbounds}, Thm.~\ref{thm:fill}) & \ev{REPORT-B-0005.md}, \ev{-0006.md}; \ev{REPORT-A-0010.md}, \ev{-0011.md}; audit P7 & \ev{A0011_nine.py}, \ev{A0011_ten.py}; \ev{verify_strategy.py}, \ev{verify_higher_row.py}; \ev{audit_higher_fill.py}\\
+Completeness (\S\ref{sec:completeness}) & \ev{REPORT-B-0007.md}; NOTES B-0007-17..36 & per notes\\
+Cost (\S\ref{sec:tests}) & \ev{REPORT-A-0006.md} to \ev{-0009.md}; \ev{REPORT-A-0012.md} \S A12.3 & \ev{A0012-price.json}, \ev{A0012-grouped-price.json}\\
+M-theory prediction (Pred.~\ref{pred:M}) & \ev{REPORT-A-0003.md} & argument\\
+Torus, circle chain (Thm.~\ref{thm:torus}, Pred.~\ref{pred:circle}) & TWO-LOOP-STRATEGY S2; TWO-LOOP-PROOFS; audit P5, P6 & \ev{verify_circle_flags.py}, \ev{verify_torus_mean.py}, \ev{audit_periods.py}, \ev{audit_ramond.py}, \ev{audit_kinematics.py}\\
+Six-particle check (Comp.~\ref{comp:six}) & \ev{work/six-particle-check/SIX-PARTICLE-CHECK.md}, \ev{FOLLOWUP-NORMALIZATION.md} & \ev{replay.py}, \ev{replay_followup.py}\\
+\end{longtable}}
+
+\paragraph{Replay of the strategy audit.} From \ev{work/audit-two-loop-strategy/}, \ev{python -B -X utf8 audit_replay.py} verifies every pinned input and runs eight audit programs, twelve memo replays and the released Gate~A2 checker. The recorded pass (19 November, Python 3.12.14, NumPy 2.3.5) ran all 21 checks successfully in 95.7 seconds and verified 244 input hashes. Regenerating the 90 rational higher contact roots and the 262-column plane-boundary matrix requires the python-flint runtime named in the audit.
+
+\paragraph{Arithmetic rechecked for this draft.} We recomputed: \(442368=96^3/2\); \(160875\cdot442368=71165952000\); \(160875\cdot950\equiv38\bmod1009\); \(48\cdot5791500=277992000\); \(\tfrac{219}2B+1261D=438(s^6+t^6+u^6)-53s^2t^2u^2\) under \(s+t+u=0\); \(v_*\) in lowest terms; \((-4096/21)/(-36864)=1/189\) and \(189^{-1}\equiv12830\bmod65537\); \(c_{12,2}/c_{6,1}^2=3/10\); the six-particle differences and \(105(B_3-P_3)+\pi^2(B_2-P_2)=0\). No other computation was redone.

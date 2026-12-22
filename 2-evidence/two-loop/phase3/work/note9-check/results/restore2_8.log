@@ -1,0 +1,7 @@
+symmetric setup 6
+symmetric columns 500 12
+alternating setup 18
+alternating columns 300 19
+scalar setup 19
+scalar columns 100 19
+{"seed": 89801, "H_columns": 900, "coords": 99, "rank_H": 45, "rank_H_first_half": [45, 45, 45], "rank_H_plus_hook": 45, "hook_in_span": true, "hook_terms": 99}

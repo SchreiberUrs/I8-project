@@ -1,0 +1,30 @@
+{
+  "CPU_ns": 93750000,
+  "action_through_nine_fields": 60456180906559571230593,
+  "action_through_ten_fields": 9278976459968987115752643,
+  "all_ordinary_plus_directed_soft_joins": 1608192076923170443521015249555,
+  "all_ordinary_plus_directed_soft_terminals": 27271906207171262932237715303,
+  "dense_no_sharing_matrix_CPU_days": {
+    "165": "16372836759680154401145165187471353/320000000000",
+    "352": "299881494501821997273300060869374023/640000000000",
+    "583": "369288550997172472215936835083/163840"
+  },
+  "largest_eleven_label_583_product_CPU_hours": "2072257/460800",
+  "one_eight_byte_word_per_coefficient_bytes": 74231811679751896926021144,
+  "scope": "reference dense massive trace only, excluding local lower transport and calibration",
+  "stationary_recoil": {
+    "bare_nonlinear_Euler_constant": 1,
+    "dressed_linear_Euler_constant": -1,
+    "identity": "P^2 bar(h)=-T for transverse scalar stress in nine-dimensional Einstein frame",
+    "marked_metric_response": "-1/(2t)",
+    "primary_momentum_squared": "2t^2",
+    "proper_two_body_masses": [
+      "2t",
+      "2t+2t^2",
+      "-4t"
+    ],
+    "regular_rational_parameters_checked": 19,
+    "sum_of_constant_terms": 0,
+    "t_denominator": 13
+  }
+}

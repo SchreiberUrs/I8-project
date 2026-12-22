@@ -1,0 +1,77 @@
+{
+  "independent_small_counts": {
+    "1": 4,
+    "2": 13,
+    "3": 62,
+    "4": 410,
+    "5": 3499
+  },
+  "counts": {
+    "1": {
+      "one_loop": 1,
+      "marked_one_loop": 2,
+      "unordered_one_loop_bracket_pairs": 0,
+      "bracket_pairs_without_bare_tadpoles": 0
+    },
+    "2": {
+      "one_loop": 2,
+      "marked_one_loop": 5,
+      "unordered_one_loop_bracket_pairs": 4,
+      "bracket_pairs_without_bare_tadpoles": 1
+    },
+    "3": {
+      "one_loop": 5,
+      "marked_one_loop": 17,
+      "unordered_one_loop_bracket_pairs": 30,
+      "bracket_pairs_without_bare_tadpoles": 12
+    },
+    "4": {
+      "one_loop": 17,
+      "marked_one_loop": 83,
+      "unordered_one_loop_bracket_pairs": 211,
+      "bracket_pairs_without_bare_tadpoles": 112
+    },
+    "5": {
+      "one_loop": 83,
+      "marked_one_loop": 557,
+      "unordered_one_loop_bracket_pairs": 1680,
+      "bracket_pairs_without_bare_tadpoles": 1050
+    },
+    "6": {
+      "one_loop": 557,
+      "marked_one_loop": 4715,
+      "unordered_one_loop_bracket_pairs": 15799,
+      "bracket_pairs_without_bare_tadpoles": 10816
+    },
+    "7": {
+      "one_loop": 4715,
+      "marked_one_loop": 47357,
+      "unordered_one_loop_bracket_pairs": 173880,
+      "bracket_pairs_without_bare_tadpoles": 125622
+    },
+    "8": {
+      "one_loop": 47357,
+      "marked_one_loop": 545963,
+      "unordered_one_loop_bracket_pairs": 2189191,
+      "bracket_pairs_without_bare_tadpoles": 1640332
+    },
+    "9": {
+      "one_loop": 545963,
+      "marked_one_loop": 7087517,
+      "unordered_one_loop_bracket_pairs": 30909720,
+      "bracket_pairs_without_bare_tadpoles": 23813130
+    },
+    "10": {
+      "one_loop": 7087517,
+      "marked_one_loop": 102248075,
+      "unordered_one_loop_bracket_pairs": 482474119,
+      "bracket_pairs_without_bare_tadpoles": 380198056
+    },
+    "11": {
+      "one_loop": 102248075,
+      "marked_one_loop": 1622633597,
+      "unordered_one_loop_bracket_pairs": 8240389080,
+      "bracket_pairs_without_bare_tadpoles": 6617669982
+    }
+  }
+}

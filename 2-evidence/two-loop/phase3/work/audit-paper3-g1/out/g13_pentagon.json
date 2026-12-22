@@ -1,0 +1,46 @@
+{
+ "refA_irrep_sign+1": {
+  "trace": "-129850124217090048",
+  "volume_scalar": 1,
+  "statesum_ranks": [
+   128,
+   128,
+   128,
+   128,
+   128
+  ]
+ },
+ "refA_irrep_sign-1": {
+  "trace": "129850124217090048",
+  "volume_scalar": -1,
+  "statesum_ranks": [
+   128,
+   128,
+   128,
+   128,
+   128
+  ]
+ },
+ "refB_irrep_sign+1": {
+  "trace": "-129850124217090048",
+  "volume_scalar": 1,
+  "statesum_ranks": [
+   128,
+   128,
+   128,
+   128,
+   128
+  ]
+ },
+ "refB_irrep_sign-1": {
+  "trace": "129850124217090048",
+  "volume_scalar": -1,
+  "statesum_ranks": [
+   128,
+   128,
+   128,
+   128,
+   128
+  ]
+ }
+}

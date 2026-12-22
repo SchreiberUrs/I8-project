@@ -1,0 +1,10 @@
+PASS  A(m) -> -m/(4 pi) at d=3
+   I(M,0,0) exact in d:  (M^2)^(d-3) G(2-d/2) G(d/2-1)^2 G(3-d) / ((4pi)^d G(d/2))
+   Laurent expansion    : (-2*epsilon*(log(M**2/mu**2) - 1) + 1)/(4*epsilon)  /(16 pi^2)
+PASS  I(M,0,0) = [1/(4 eps) + 1/2 + ln(mu/M)]/(16 pi^2) + O(eps)
+PASS  I(m1,m2,m3)-I(M,0,0) = ln(M/(m1+m2+m3))/(16 pi^2)   [numeric -0.00487059217549 vs -0.00487059217549]
+PASS  reduction engine vs numerical integration (finite integrand with numerator)  [-0.000134165239695 vs -0.000134165239695]
+PASS  T(3,0;m) = 1/(32 pi m^3)
+PASS  T(1,1;m) = -m^2 A(m) (exact in d)
+
+ALL CHECKS PASSED

@@ -1,0 +1,6 @@
+chains                                                     2.1 ms
+numerator coefficient table (depends on polarizations)     83.4 ms
+moment generating functions                                6.4 ms
+pair table K (momenta only)                                17.7 ms
+final pairing                                              29.4 ms
+total 139.0 ms

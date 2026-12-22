@@ -1,0 +1,120 @@
+{
+ "1": {
+  "dimT": 23,
+  "dimK": 9,
+  "projector": true,
+  "dP_leibniz": true,
+  "b2_tangency_defect": 0,
+  "b2_gauge_invariance_alone": {
+   "rank": 4,
+   "null_space": [
+    {
+     "T1": "1",
+     "T2": "2/7",
+     "T3": "-9/7",
+     "T4": "1/3",
+     "T5": "3"
+    }
+   ]
+  },
+  "b2_normal_rank": 0,
+  "r3_ambient_omega": {
+   "rank": 2,
+   "null_space": [
+    {
+     "b2": "1",
+     "U1": "-1/18",
+     "U2": "-1/2"
+    }
+   ]
+  },
+  "r3_W": {
+   "rank": 2,
+   "null_space": [
+    {
+     "b2": "1",
+     "U1": "-1/18",
+     "U2": "-1/2"
+    }
+   ]
+  },
+  "r2_W": {
+   "rank": 5,
+   "null_space": [
+    {
+     "b1": "1",
+     "T1": "1/6",
+     "T2": "1/21",
+     "T3": "-3/14",
+     "T4": "1/18",
+     "T5": "1/2"
+    }
+   ]
+  }
+ },
+ "2": {
+  "dimT": 23,
+  "dimK": 9,
+  "projector": true,
+  "dP_leibniz": true,
+  "b2_tangency_defect": 0,
+  "b2_gauge_invariance_alone": {
+   "rank": 4,
+   "null_space": [
+    {
+     "T1": "1",
+     "T2": "2/7",
+     "T3": "-9/7",
+     "T4": "1/3",
+     "T5": "3"
+    }
+   ]
+  },
+  "b2_normal_rank": 0,
+  "r3_ambient_omega": {
+   "rank": 2,
+   "null_space": [
+    {
+     "b2": "1",
+     "U1": "-1/18",
+     "U2": "-1/2"
+    }
+   ]
+  },
+  "r3_W": {
+   "rank": 2,
+   "null_space": [
+    {
+     "b2": "1",
+     "U1": "-1/18",
+     "U2": "-1/2"
+    }
+   ]
+  },
+  "r2_W": {
+   "rank": 5,
+   "null_space": [
+    {
+     "b1": "1",
+     "T1": "1/6",
+     "T2": "1/21",
+     "T3": "-3/14",
+     "T4": "1/18",
+     "T5": "1/2"
+    }
+   ]
+  }
+ },
+ "solution_used": {
+  "b1": "1",
+  "T1": "1/6",
+  "T2": "1/21",
+  "T3": "-3/14",
+  "T4": "1/18",
+  "T5": "1/2",
+  "U1": "-1/18",
+  "U2": "-1/2"
+ },
+ "prime": 1048573,
+ "seconds": 17.1
+}

@@ -1,0 +1,131 @@
+{
+  "basis": [
+    "Gamma^b rho_ab",
+    "Gamma_a{}^{bc} rho_bc"
+  ],
+  "results": [
+    {
+      "free_index": 0,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    },
+    {
+      "free_index": 1,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    },
+    {
+      "free_index": 2,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    },
+    {
+      "free_index": 3,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    },
+    {
+      "free_index": 4,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    },
+    {
+      "free_index": 5,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    },
+    {
+      "free_index": 6,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    },
+    {
+      "free_index": 7,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    },
+    {
+      "free_index": 8,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    },
+    {
+      "free_index": 9,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    },
+    {
+      "free_index": 10,
+      "Gamma_c_times_32Q_ca": [
+        "-261/2",
+        "-31/12"
+      ],
+      "Gamma_a_times_32Q_ca": [
+        "43/2",
+        "53/12"
+      ]
+    }
+  ],
+  "assumptions": "rho is antisymmetric only; no gamma-trace constraint",
+  "status": "PASS: exact full operator equality for all eleven free indices"
+}

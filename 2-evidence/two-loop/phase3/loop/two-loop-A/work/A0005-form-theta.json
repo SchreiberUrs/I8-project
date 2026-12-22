@@ -1,0 +1,15 @@
+{
+  "script_sha256": "a7c3b79348c19224918e1ec1b7c8d08116f806635113fb1dee801cfa866f478c",
+  "exterior_trace_controls": [
+    9219840,
+    11415040
+  ],
+  "same_edge_over_pi": "-49/399272496480",
+  "different_edges_over_pi": "7/70459852320",
+  "uv_taylor_laurent_terms": [
+    106,
+    1259
+  ],
+  "summed_six_plus_six_over_pi": "-7/49909062060",
+  "euclidean_minus_1_over_12_times_sum": "7/598908744720"
+}

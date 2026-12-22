@@ -1,0 +1,71 @@
+\contentsline {section}{\numberline {1}Introduction}{4}{section.1}%
+\contentsline {subsection}{\numberline {1.1}The question}{4}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}What this paper does}{4}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Status of the results}{5}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}What is not claimed}{7}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Logical map}{8}{subsection.1.5}%
+\contentsline {subsection}{\numberline {1.6}Relation to the literature}{8}{subsection.1.6}%
+\contentsline {subsection}{\numberline {1.7}Organization}{8}{subsection.1.7}%
+\contentsline {section}{\numberline {2}Setting and conventions}{8}{section.2}%
+\contentsline {subsection}{\numberline {2.1}The local BV complex}{8}{subsection.2.1}%
+\contentsline {paragraph}{Weights.}{9}{section*.2}%
+\contentsline {paragraph}{Valence.}{9}{section*.3}%
+\contentsline {subsection}{\numberline {2.2}Matched quantum data}{9}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Planes, restriction and the two kinds of exactness}{9}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Couplings and units}{10}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Sources and evidence}{10}{subsection.2.5}%
+\contentsline {section}{\numberline {3}The cancellation equation}{10}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Counting}{10}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}The class equation}{10}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Valence descent}{11}{subsection.3.3}%
+\contentsline {section}{\numberline {4}The classical side}{12}{section.4}%
+\contentsline {subsection}{\numberline {4.1}The obstruction is a nonzero class}{12}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}The finite-jet refinement}{12}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Normalization of the scalar condition}{13}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}The classical restoration condition \(\chi _9\)}{13}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Separation on a ten-plane}{13}{subsection.4.5}%
+\contentsline {subsection}{\numberline {4.6}A complete finite criterion}{14}{subsection.4.6}%
+\contentsline {subsection}{\numberline {4.7}A guaranteed detector on a nine-plane}{15}{subsection.4.7}%
+\contentsline {subsection}{\numberline {4.8}The absolute nine-plane class}{16}{subsection.4.8}%
+\contentsline {paragraph}{Interim notes since the strategy audit.}{17}{section*.4}%
+\contentsline {section}{\numberline {5}The anomaly side: structure}{17}{section.5}%
+\contentsline {subsection}{\numberline {5.1}The two-loop pole completes supersymmetrically}{18}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}An odd-dimensional trace obstruction}{18}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Route U: the breaking from overall two-loop poles}{19}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}No characteristic-class formula}{19}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}A strict Schwinger Ward identity}{20}{subsection.5.5}%
+\contentsline {section}{\numberline {6}Lowest valence}{20}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Four, five and six fields}{21}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}The seven-field rigid group}{21}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Blind charts}{21}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}The minimal reads and a common lower fill}{22}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}Completeness of the seven-field tests is open}{23}{subsection.6.5}%
+\contentsline {subsection}{\numberline {6.6}Interpretation}{23}{subsection.6.6}%
+\contentsline {section}{\numberline {7}Decisive tests and their cost}{23}{section.7}%
+\contentsline {subsection}{\numberline {7.1}What a measurement has to deliver}{23}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}The seven-field pilot}{24}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Measuring the guaranteed detector}{24}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}The price}{24}{subsection.7.4}%
+\contentsline {subsection}{\numberline {7.5}A bounded attempt at a structural shortcut}{25}{subsection.7.5}%
+\contentsline {paragraph}{Outcome.}{25}{section*.6}%
+\contentsline {section}{\numberline {8}Conditional predictions}{27}{section.8}%
+\contentsline {subsection}{\numberline {8.1}What M-theory consistency would imply}{27}{subsection.8.1}%
+\contentsline {paragraph}{Reading.}{27}{section*.7}%
+\contentsline {paragraph}{Ways the implication can fail.}{27}{section*.8}%
+\contentsline {subsection}{\numberline {8.2}A two-torus prediction on nine-planes}{28}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}The circle and type IIA chain}{29}{subsection.8.3}%
+\contentsline {paragraph}{Audit verdict.}{29}{section*.9}%
+\contentsline {subsection}{\numberline {8.4}Falsification tests}{30}{subsection.8.4}%
+\contentsline {subsection}{\numberline {8.5}The six-particle check}{30}{subsection.8.5}%
+\contentsline {paragraph}{What the pass means.}{30}{section*.10}%
+\contentsline {section}{\numberline {9}What remains}{31}{section.9}%
+\contentsline {section}{\numberline {A}Evidence map and replay}{32}{appendix.A}%
+\contentsline {paragraph}{Replay of the strategy audit.}{33}{section*.11}%
+\contentsline {paragraph}{Arithmetic rechecked for this draft.}{33}{section*.12}%
+\contentsline {section}{\numberline {B}Conventions and normalizations}{33}{appendix.B}%
+\contentsline {section}{\numberline {C}Audits and independent checks}{34}{appendix.C}%
+\contentsline {subsection}{\numberline {C.1}The strategy audit}{34}{subsection.C.1}%
+\contentsline {subsection}{\numberline {C.2}Audit G3b: detector, eight-plane component, price, four-particle test}{35}{subsection.C.2}%
+\contentsline {subsection}{\numberline {C.3}The circle/IIA chain: normalizations and step status}{35}{subsection.C.3}%
+\contentsline {subsection}{\numberline {C.4}Other checks}{36}{subsection.C.4}%
+\contentsline {section}{Provenance and status}{36}{section*.13}%

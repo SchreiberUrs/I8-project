@@ -1,0 +1,20 @@
+  sampled block F1V6 m=15 pos=False: sampled 3600 generators, last rank increase at 925 -> dim = 770 (points 820)
+{'prime': 2147483647, 'dim_full': 770, 'sampled': 3600, 'last_increase_at': 925} 210
+{'prime': 2147483647, 'dim_full': 770, 'sampled': 3600, 'last_increase_at': 925, 'rank_deltaV': 741, 'deltaV_cocycles': 29} 1271
+  sampled block F1V5 m=14 pos=False: sampled 2100 generators, last rank increase at 89 -> dim = 29 (points 80)
+{
+ "prime": 2147483647,
+ "dim_full": 770,
+ "sampled": 3600,
+ "last_increase_at": 925,
+ "rank_deltaV": 741,
+ "deltaV_cocycles": 29,
+ "in_image[c4,c4]": true,
+ "in_image[c2^2,c2^2]": false,
+ "in_image[mixed]": false,
+ "rank_with_both_controls": 743,
+ "gauge_dim": 29,
+ "rank_deltaV_gauge": 29,
+ "H_deltaV_seven_legs_one_form": 0,
+ "seconds": 1312.2
+}

@@ -1,0 +1,52 @@
+{
+  "verdict": "(a) rigidity proved",
+  "scope": "Flat first-order natural I8-type constitutive laws modulo beta squared",
+  "prime": 2147483629,
+  "free_complexes": [
+    {
+      "N": 2,
+      "dimensions": [
+        14,
+        17,
+        18
+      ],
+      "ranks": [
+        8,
+        9
+      ],
+      "cohomology": 0
+    },
+    {
+      "N": 3,
+      "dimensions": [
+        31,
+        101,
+        195
+      ],
+      "ranks": [
+        27,
+        73
+      ],
+      "cohomology": 1
+    },
+    {
+      "N": 4,
+      "dimensions": [
+        0,
+        26,
+        202
+      ],
+      "ranks": [
+        0,
+        26
+      ],
+      "cohomology": 0
+    }
+  ],
+  "cubic_detection": "Known nonzero standard quartet plus the low-degree four-form reconstruction, proved in TORSION-CLASS.md",
+  "nonlinear_144_dimensional_differential_computed": false,
+  "reason_not_needed": "Finite field-number induction and component detection of the only graded cubic class",
+  "T1": "Flatness and proper local resolution; ordinary characteristic-cohomology primitive for body potential changes",
+  "T2": "Marked-leg R5 plus rooted Ward and shift arguments",
+  "T3": "Certified graded ranks, standard cubic detection, membrane module, and natural G04=0 reconstruction"
+}

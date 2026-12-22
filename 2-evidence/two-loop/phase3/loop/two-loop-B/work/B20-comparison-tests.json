@@ -1,0 +1,34 @@
+{
+  "cut_free_test": "(stu)^4/(s^2+t^2+u^2)^3 is crossing symmetric, homogeneous of degree six, has zero residue at each physical four-point factorization, and has an unphysical complex pole.",
+  "maxwell_symbol_checks": [
+    [
+      7,
+      11
+    ],
+    [
+      14,
+      11
+    ],
+    [
+      15,
+      11
+    ]
+  ],
+  "off_shell_example": "In free Maxwell theory add hbar^2 times integral A*_mu f(-Box) partial^mu c with f(z)=z^9 log(z/mu^2). It has zero physical particle amplitudes and equal full lower data. The Maxwell Noether identity gives sD=0. It changes an off-shell antifield-ghost kernel nonlocally and violates the local extension hypothesis.",
+  "source_kernel_tenth_derivative": "362880/z",
+  "spurious_divisor": {
+    "minimal_polynomial": [
+      1,
+      1,
+      1
+    ],
+    "s2_plus_t2_plus_u2_at_divisor": [
+      0,
+      0
+    ],
+    "stu_at_divisor": [
+      1,
+      0
+    ]
+  }
+}

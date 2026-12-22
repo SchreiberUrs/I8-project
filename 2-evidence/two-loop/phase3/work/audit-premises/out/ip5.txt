@@ -1,0 +1,17 @@
+{
+ "CS: A-P == (A-M)+(M-P)": true,
+ "CS receipt rows additive": true,
+ "CS receipt weighted totals = quoted": true,
+ "CS weighted total = -(same+different)/2 (receipt convention)": true,
+ "CS common pole 7/598908744720": true,
+ "(eps-5)(eps-6) == (D-1)(D+1)/4": true,
+ "D2 gauge rows vanish at eps=0": true,
+ "D2 N=10 control: ambient(0) == plane == -103624704/5": true,
+ "D2 N=9 control: plane(0) == ambient(0) == -18432*75339/30": true,
+ "D2 mutation: ambient(0) == plane == -182919168/5": true,
+ "QED3 ambient -> 2pi/5": true,
+ "QED3 N=1 H -> -2pi/9": true,
+ "QED3 N=1 normal -> 10pi/9": true
+}
+ALL OK: True
+result sha256: fd3bb1c2169e8f0e03a49c99b7785bdc843ec366af7f96cc3244fe5812ec8bcc

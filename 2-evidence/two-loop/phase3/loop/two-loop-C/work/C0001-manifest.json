@@ -1,0 +1,59 @@
+{
+ "track": "C",
+ "instruction": "INSTR-C-0001",
+ "environment": {
+  "python": "3.13.18",
+  "python_flint": "0.9.0",
+  "numpy": "2.5.3",
+  "sympy": "1.14.0",
+  "where": "Claude cloud sandbox (single process); scripts import track A modules read-only from ../../two-loop-A/work"
+ },
+ "track_C_files": {
+  "C0001_line_complex.py": "f8482ae757f89f07790b808288b5bc7925f02b0a39153bda5508a115651d3c31",
+  "C0001-line-complex.json": "ff3115e74964f157842c3385913149a62a706b5692ef2c00a85b44fe0f855ef8",
+  "C0001_projection_order.py": "6be4b17a9c11f8df917fa0659e731ebbddbd238db0699e669d10117f779b6c55",
+  "C0001-projection-order.json": "dd5ad7ef9049d406e86fa5241a7855b3ad6cab1d2e4a76894181a3b409c1e7d2",
+  "C0001_joint_corner.py": "d99949a4438c11383f24d64bb15aaef8912ef31b4e5482838d0a7d0548485b38",
+  "C0001-joint-corner.json": "61227b5d3bed3f80214695572701df1aa564a6c544f8278bd8ca747c88821778",
+  "C0001_source_block.py": "ade4f28d1fcbe632e96e280745ddb47a498123e3b0e003168d35354ae4c3f6aa",
+  "C0001-source-block.json": "b095625b81f65c746a8a7ad47d9d5adbf9e41a5a66c177343614451f7beb75e8"
+ },
+ "track_A_inputs_read_only": {
+  "physical_gravitino_cut.py": "213c8a7958cd557666a42d9329719185aa7258dec4b39d0917481631f7940905",
+  "A0017_physical_cut.py": "64a6d448a5190a24fc8dfd18ea6daa37637e0dcbf56817431d56d966e4e9fbb1",
+  "A0016_geometry.py": "efdad027b966a8953a94f17b93a26c373b8153bb57f8ad3169444a8b9b4de90d",
+  "A0016_finite_model.py": "0b1683c97b74682c9db84d8d822893aa08bde09c7658cd68405198c33123ab89",
+  "A0017_source_filtration.py": "9ecd6e04975056ac3a9492db9b953ffb099ba4dab3d86813d35d4585b7eb3d6f",
+  "A0017_loop_measure.py": "17865224d2983eb0c6975cfee178596483633e4c281778cca3443301395d0df3",
+  "A0016_angular_face.py": "e3765f2af806fc483c4a9c7531eba95b44d4ff5dd562f365d4ccce8fc205e435",
+  "A0016_residues.py": "701d4eb3c4b269bfd7bb1e4742678ff5ecc4c075f43e485a386af4d01193f74a",
+  "A0017_cut_sewing.py": "2fbce9a45efc5ce58e328e6429ac2089428dd2b6208dc93900df05fbb7d6db88",
+  "A0017_independent_shifts.py": "b40c37bf7c379e76715565465cc8bef54c8b2282a9f3d9376afcc812184c8820",
+  "A0017_horizontal_shifts.py": "4bee9b54fc22666132e31a49f705bd7fd6ac90ca413284fdc55b3948301030fc",
+  "A0016_cartan.py": "04b21c5e16202464bda6c92c3376cc7576cba23f876a5a97b7f058aa6e888f29",
+  "A0017_cyclic_extension.py": "01c1aca6615cdca98f8b7b8cf3f9a579195ffdf76dbb94fac62e6e50b0f6cb57",
+  "A0017_component_budget.py": "ce193a5a585717502102577c066a2655198c66514ce870a460460914c12c87b9",
+  "A0017_primary_budget.py": "29c966658b5095b34302d08ec7881790cd93acb88129766dd36e85a161130e20",
+  "A0017_theta_jet.py": "62b3cefcf1084ab8bac62ee6ffc3e60054d912f21048486239ca49897c4e9525"
+ },
+ "track_A_receipts_replayed_identical": {
+  "A0017-cut-sewing.json": "822aa6efefbadbc20c71e310496479d427158106fc9962241a8df5a0135f3e26",
+  "A0017-physical-cut.json": "cc2ac2c083c0b0f94f491aeae19f26687a920e54c89e40e7d7db8811cf519a6a",
+  "A0016-cartan.json": "aaa1b72f08b1b02714b4ec4475308f0ab1696fe1641b8ee85356f42a7e6d888f",
+  "A0016-finite-model.json": "59a3d7de1430228bc766b4a99301ff62ea8d965edad0f5a71d86ec1ab479a84e",
+  "A0017-cyclic-extension.json": "154a20e6f71f637b99fe2a077e7737f818043e1a53906b9337f3d8fef712a5ba",
+  "A0017-source-filtration.json": "c074bd6f89bf42f949b22aefab819cf5bf412129d113e010e8b37052282dae64",
+  "A0017-horizontal-shifts.json": "004717b82daaed0918a24fd1a076835dcf2467372d155637074dd29701a6f960",
+  "A0017-component-budget.json": "726d8b0844222a910d7ff70f6f32eea9b11b48e849f54669965f528f8276922c",
+  "A0017-primary-budget.json": "e30e1544f1932ce2abb92a1ce656718aac0c138cd2255d2eaf9a29a935563683",
+  "A0017-theta-jet.json": "66b7d8b5a15cc8355ad2879ce2a666ca3098444df61426a63838f5a9630db995",
+  "A0017-independent-shifts.json": "b80c47d5f53c6341cce00bf361cfa168f68989e79c95e92b11c5260b26ded61f"
+ },
+ "replays": {
+  "C0001_line_complex": "python -B C0001_line_complex.py > C0001-line-complex.json   (~35 s; needs python-flint)",
+  "C0001_projection_order": "python -B C0001_projection_order.py   (<1 s; pure Python)",
+  "C0001_joint_corner": "python -B C0001_joint_corner.py   (<1 s; sympy)",
+  "C0001_source_block": "python -B C0001_source_block.py   (~85 s; numpy object ints; includes omega-dependence check)",
+  "A17_replays": "A0017_cut_sewing, A0017_cyclic_extension, A0016_cartan, A0016_finite_model, A0017_source_filtration, A0017_horizontal_shifts, A0017_component_budget, A0017_primary_budget, A0017_theta_jet, A0017_independent_shifts: outputs identical to A's receipts"
+ }
+}

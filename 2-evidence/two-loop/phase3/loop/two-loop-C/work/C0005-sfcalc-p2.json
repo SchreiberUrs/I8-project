@@ -1,0 +1,43 @@
+{
+ "prime": 1048571,
+ "per_point": {
+  "1": {
+   "rows": 55,
+   "rank": 3,
+   "null_space": [
+    {
+     "R0": "1",
+     "R1": "-1",
+     "K1": "-4/3",
+     "K2": "8/9"
+    }
+   ]
+  },
+  "2": {
+   "rows": 35,
+   "rank": 3,
+   "null_space": [
+    {
+     "R0": "1",
+     "R1": "-1",
+     "K1": "-4/3",
+     "K2": "8/9"
+    }
+   ]
+  }
+ },
+ "joint": {
+  "rows": 90,
+  "rank": 3,
+  "null_space": [
+   {
+    "R0": "1",
+    "R1": "-1",
+    "K1": "-4/3",
+    "K2": "8/9"
+   }
+  ]
+ },
+ "expected_operator_level": "C0003: (R0, R1, K1, K2) = (1, -1, 4/3, -8/9) in its slot conventions",
+ "seconds": 32.6
+}

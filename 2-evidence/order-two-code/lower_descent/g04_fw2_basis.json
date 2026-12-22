@@ -1,0 +1,171 @@
+{
+  "dimension_bound": 14,
+  "rank": 10,
+  "patterns": [
+    {
+      "family": [
+        2,
+        2
+      ],
+      "blocks": [
+        "ab",
+        "cd",
+        "cefg",
+        "eh",
+        "af",
+        "bg",
+        "dh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        2
+      ],
+      "blocks": [
+        "ab",
+        "cd",
+        "acef",
+        "eg",
+        "dh",
+        "bf",
+        "gh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        5
+      ],
+      "blocks": [
+        "abcde",
+        "afghi",
+        "fghi",
+        "bc",
+        "jk",
+        "dj",
+        "ek"
+      ]
+    },
+    {
+      "family": [
+        5,
+        5
+      ],
+      "blocks": [
+        "abcde",
+        "abcfg",
+        "hijk",
+        "dh",
+        "fi",
+        "jk",
+        "eg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        2
+      ],
+      "blocks": [
+        "ab",
+        "cd",
+        "cefg",
+        "ae",
+        "bh",
+        "fg",
+        "dh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        2
+      ],
+      "blocks": [
+        "ab",
+        "cd",
+        "acef",
+        "dg",
+        "bh",
+        "eg",
+        "fh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        5
+      ],
+      "blocks": [
+        "abcde",
+        "abcfg",
+        "fghi",
+        "hj",
+        "dk",
+        "ik",
+        "ej"
+      ]
+    },
+    {
+      "family": [
+        2,
+        6
+      ],
+      "blocks": [
+        "ab",
+        "cdefgh",
+        "cdij",
+        "ae",
+        "bf",
+        "gh",
+        "ij"
+      ]
+    },
+    {
+      "family": [
+        2,
+        6
+      ],
+      "blocks": [
+        "ab",
+        "cdefgh",
+        "cdef",
+        "ai",
+        "gj",
+        "hj",
+        "bi"
+      ]
+    },
+    {
+      "family": [
+        2,
+        6
+      ],
+      "blocks": [
+        "ab",
+        "cdefgh",
+        "cdef",
+        "gi",
+        "hj",
+        "aj",
+        "bi"
+      ]
+    }
+  ],
+  "prime": 2147483629,
+  "pivot_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "seconds": 241.25428867340088,
+  "maximum_bound": 688712640
+}

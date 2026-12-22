@@ -1,0 +1,88 @@
+\section{Lowest valence}\label{sec:seven}
+The detector of \S\ref{sec:detector} works at eleven slots. A detector at fewer fields would be much cheaper. This section reports the search for one.
+
+\subsection{Four, five and six fields}\label{sec:456}
+\begin{proposition}\label{prop:456}
+\stL\ The invariant polynomial ghost-one Ward cohomology at relative weight eighteen, in the supersymmetry-leading sector, vanishes at four, five and six physical fields. Seven physical fields (total valence eight with the supersymmetry ghost) is the first possible lower-point detector.
+\end{proposition}
+
+{\small
+\begin{center}
+\begin{tabular}{@{}r>{\raggedright\arraybackslash}p{40mm}>{\raggedright\arraybackslash}p{95mm}@{}}\toprule
+Fields & Ward quotient at \(W=20\) & Determining equality\\\midrule
+4 & 0 & degree-six Laurent gluing has zero cokernel; finite read 79/79\\
+5 & 0 & one angular-two fibre type; four Bose coefficient functions, correction rank 4\\
+6 & 0 & leading Gram coefficient: dimension and adjustment rank 83; first derivative: 1 and 1\\
+7 & open globally & nonsoft rank-two chart: six scalar dimensions at auxiliary grade zero\\\bottomrule
+\end{tabular}
+\end{center}}
+
+Evidence: B4. This lower bound applies both to a general candidate anomaly and to \([O]\). Together with the released ten-field read, the first physical read of \([O]\) lies between seven and ten physical fields.
+
+\subsection{The seven-field rigid group}\label{sec:sevenbounds}
+Let \(H^1_{\rm rigid}(7)\) be the rigid seven-field group in the stationary transfer, and \(L_7\) the image of compatible lower-order changes (Proposition~\ref{prop:liftingstep}). The obstruction is visible at seven fields modulo lower changes only if its residual is nonzero in \(H^1_{\rm rigid}(7)/L_7\).
+
+\begin{proposition}\label{prop:sevenbounds}
+\(5\le\dim H^1_{\rm rigid}(7)\le1472\), and \(\dim L_7\ge5\).
+\end{proposition}
+\emph{Status.} The upper bound is \stL\ (B5): for every regular invariant seven-field cocycle, restriction to a fixed nondegenerate six-plane admits a regular primitive, and multiplying once by the six-momentum Gram determinant gives a global primitive; the exponent one is sharp. The lower bound comes from the exact rank five of the sextic lower-change columns on ten reads (\S\ref{sec:fill}); the strategy audit verified it, with the qualification that it holds in the receiving rigid group when the stationary transfer applies (P7). If the classical source itself survived modulo all compatible lower changes at seven fields, it would contribute a sixth direction. The known global rigid classes are all lower-change transports. In particular \(\dim(H^1_{\rm rigid}(7)/L_7)\) can be anywhere between zero and \(1467\) on present knowledge.
+
+\begin{remark}[a failed simplification]
+An earlier expectation that the rigid seven-field group is one dimensional was refuted (B5, B6, A10). A sequence of improved upper bounds (\(\le756,102,33,13\)) was withdrawn by track B itself after it found an inconsistent rank count; this self-correction is recorded in the steering log.
+\end{remark}
+
+\subsection{Blind charts}\label{sec:blind}
+\begin{proposition}[nonsoft pilot is blind]\label{prop:blind}
+\stLA{A8, verdict ``verified with qualifications''} Under the relative BV transfer, physical factorization, matched lower amplitudes and the normalized one-particle action used in B4, the eight-field Wess--Zumino equation forces every Wess--Zumino-consistent seven-field breaking to have zero read on all 41 sections of the nonsoft rank-two chart. The obstruction also reads zero there. The originally planned seven-field pilot (six harmonic reads) factors through these sections and is therefore a consistency check, not a discriminating test.
+\end{proposition}
+The two qualifications recorded by track A are that closing a connected marked tree uses the external one-particle normalization in addition to ghost counting, and that faithfulness is a statement on the projective pure-ghost family rather than at a single spinor. The independent arithmetic used fresh flags at the prime 1013 (minors 443 and 283) and an integer evaluation of a full matrix element (A8). This is a worker-to-worker audit.
+
+Given Proposition~\ref{prop:blind}, every consistent seven-field class, including that of \(O\), is supported on soft or collinear loci (NOTE-B-0005-14, \stL). Several soft candidates were examined and eliminated, which taught a general lesson:
+
+\begin{remark}[detectors must annihilate lower changes]\label{rem:lowerchanges}
+A candidate read is a detector of \([O]\) only if it annihilates the image \((Dh_{<7})_7\) of compatible lower-restoration changes, not merely regular free boundaries. For example, the four-soft \((3,3,3,0)\) read of the initialized source is \(-36\) over \(\Q\), but the compatible sextic change \(h_1\) shifts it by \(-1512\); after subtracting \(h_1/42\) with its transported tails it is \(0\) exactly. A labelled four-soft line read zero for every compatible restoration (A9), and the \((3,3,0,0)\) minimal line is Bose-forbidden (B5). \stL
+\end{remark}
+
+\subsection{The minimal reads and a common lower fill}\label{sec:fill}
+The complete list of minimal four-origin seven-field reads has nine named evaluations in eight reduced coordinates: one \(3330\), four \(3210\) flags, two proportional \(3111\) and two \(3321\) (B5, NOTE-B-0005-31). Let \(h_0,\dots,h_7\) be the eight compatible homogeneous sextic lower changes of the archived basis, \(D\) the induced map on reads and \(GX\) the read of the initialized source.
+
+\begin{theorem}[minimal reads are blind]\label{thm:fill}
+\stAud{P7, verdict (b): verified with corrections} In row order \(3330\), \(3210(a,b,c,d)\), \(3111(B_0,B_1)\), \(3321(B_0,B_1)\), the exact source column is
+\[
+ GX=\bigl(-36,\,-2640,\,-\tfrac{105}4,\,\tfrac{10665}4,\,8640,\,\tfrac{244755}8,\,\tfrac{104895}2,\,88,\,-320\bigr).
+\]
+The sextic columns have rank four over \(\Q\) on these nine reads, and adjoining \(GX\) leaves the rank four. In the basis \(h_0,\dots,h_7\) the change
+\[
+ v_*=\tfrac1{504}(0,12,2,8,0,-5,0,-8)
+\]
+satisfies \(Dv_*=GX\) on all nine reads. Adjoining the first complete higher read \(F\) (the raised-\(k_1\) \(3321\,B_0\) flag) raises both the homogeneous and the augmented rank to five, and
+\[
+ v_{**}=v_*+\tfrac1{189}h_0=\bigl(\tfrac1{189},\tfrac1{42},\tfrac1{252},\tfrac1{63},0,-\tfrac5{504},0,-\tfrac1{63}\bigr)
+\]
+satisfies \(Dv_{**}=GX\) on all ten reads, with zero residual in all ten rational equations.
+\end{theorem}
+\begin{proof}[Sketch and checks]
+Track A computed the nine rational reads, including the collinear \(3210\) contact \(+1256/15\) that cancels its inner exchange, and the higher row \(F\) (A10, A11; NOTE-A-0011-12, -17). Track B independently obtained the \(3111\) and \(3321\) entries and the fill on them (B6). The theorist rebuilt the matrix, its kernel and the higher row (\ev{verify_strategy.py}, \ev{verify_higher_row.py}). The strategy audit reconstructed the matrices from the source receipts, evaluated all 90 higher contact roots with the archived rational evaluator, checked all 810 entries against their modular counterparts, and found
+\[
+ F=\bigl(-36864,\,282624,\,\tfrac{688128}5,\,-\tfrac{3022848}5,\,-995328,\,\tfrac{3451392}5,\,\tfrac{801792}5,\,-\tfrac{1552896}5\ \big|\ -\tfrac{31040}7\bigr),
+\]
+with \(F(GX-Dv_*)=-4096/21\) and \(F(Dh_0)=-36864\), hence the shift \(1/189\). The fifth minor on rows \((3330,3210a,b,d,F)\) and columns \((h_1,h_2,h_3,h_4,h_0)\) is \(2877175684489700966400\). The memo's modular coefficient \(12830\bmod65537\) is the image of \(1/189\); we checked \(189^{-1}\equiv12830\bmod65537\).
+\end{proof}
+
+The audit's corrections concern exposition, not the ranks: \(-2796970176000\) is the determinant of the four flag interpolation coordinates, the fraction \(41/364\) belongs only to the raised-low partial equation, and a phase error in the translation of the two quintic sources (corrected in NOTE-A-0011-8, NOTE-B-0007-13) does not affect the signed controls and sextic columns used in the fill.
+
+\begin{remark}[scope]
+Theorem~\ref{thm:fill} says that \emph{this family of reads} cannot detect \([O]\): on it, the obstruction lies in the image of one rational lower change. The exact rank including the two quintic continuations can be larger, and admitting them preserves membership on these reads. No global fill, no value of \(\chi_9\) and no quantum read follows. Global membership \([O]_7\in L_7\) would require all remaining components and compatible lower columns.
+\end{remark}
+
+\subsection{Completeness of the seven-field tests is open}\label{sec:completeness}
+\stL\ The minimal reads are not a complete set of seven-field tests (B7):
+\begin{itemize}
+\item The regular one-origin \([21]\) and two-origin \([3]\oplus[21]\) longitudinal spaces have dimensions 7 and \(5+3\), with determining orders seven and four. The minimal reads have rank four on the one-origin space, so three directions are unseen there.
+\item At total boost four the five physical Bose sectors have local \(H^1\) intervals \(5\), \(36\)--\(77\), \(21\)--\(74\), \(99\)--\(401\) and \(28\)--\(174\), with sum at least 189. Restricting at most ten global lower columns leaves formal codimension at least 179, provided a common restriction map is used. These are local results with no claimed global multiplicity.
+\item Derived punctured-shell \(H^1\) agrees with the global group by an origin-depth calculation. Even after every nonzero stalk vanishes, the remaining kernel is a \v{C}ech \(H^1\) of ordinary supersymmetric contacts on the puncture.
+\end{itemize}
+A full local saturation with one common lower choice would give a restricted equality, and, if restriction is injective on the Wess--Zumino-consistent difference, \([O]_7\in L_7\) in rigid stationary cohomology. Even that would not settle removability through ten fields.
+
+\subsection{Interpretation}
+On present evidence the first discriminating read lies between seven and ten physical fields. All seven-field reads computed completely so far are blind: \(O\) is removable on them by one explicit rational sextic change. Whether some untested seven-field read can see \([O]\) modulo lower changes is open. If none can, the first discriminating read has at least eight physical fields, at higher cost. The strategy memo bounds the size of a certificate for a seven-field rank gap: at most six additional scalar reads and eleven in total, or four and nine for sextics alone (TWO-LOOP-STRATEGY, S3).

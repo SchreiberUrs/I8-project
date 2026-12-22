@@ -1,0 +1,75 @@
+{
+  "source_consistency_minor": 283,
+  "source_fibre_rank": 6,
+  "dimensions": [
+    [
+      40,
+      184,
+      410
+    ],
+    [
+      40,
+      188,
+      436
+    ],
+    [
+      40,
+      192,
+      462
+    ]
+  ],
+  "ranks": [
+    [
+      34,
+      149
+    ],
+    [
+      34,
+      153
+    ],
+    [
+      34,
+      157
+    ]
+  ],
+  "relative_kernel_by_deficit": [
+    0,
+    0,
+    7,
+    0
+  ],
+  "independent_small_leg": {
+    "rank": 7,
+    "spinor_norm": 20,
+    "gram_determinant": "1280000000"
+  },
+  "tate_middle": [
+    1,
+    1,
+    1
+  ],
+  "transition_ranks": [
+    1,
+    1
+  ],
+  "source_restriction": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "soft_obstruction_coordinate": "0",
+  "replay": [
+    "Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.",
+    "projected quotient kernels d=0,1,2,3: 0,0,7,0; other small-leg generic rank 7",
+    "Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.",
+    "extra slots 0 dims [40, 184, 410] Q ranks [34, 149] H 1",
+    "Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.",
+    "extra slots 1 dims [40, 188, 436] Q ranks [34, 153] H 1",
+    "Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.",
+    "extra slots 2 dims [40, 192, 462] Q ranks [34, 157] H 1"
+  ],
+  "B_input_sha256": "c563e05851c26074aad03e23dffb1171a3bfee8858ab7248da02e316c1ed2b1e"
+}

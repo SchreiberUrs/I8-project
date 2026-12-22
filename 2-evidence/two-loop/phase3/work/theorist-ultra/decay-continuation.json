@@ -1,0 +1,37 @@
+{
+  "cases": 5412,
+  "channels": 246,
+  "real_nodes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "first_three_virtual_squares": [
+    "52939375/42",
+    "622565375/84",
+    "406337625/14"
+  ],
+  "signed_target_period_tensors_sha256": "d72e6b012045658813843a5ea3b44c75a8de30adff9de04c60a3479bdb355cbb",
+  "source_sha256": {
+    "decay_continuation.py": "f0b295152f39b97761d7b7184c9c93fd8d976f0f84f6c65a5f71f27d6c22ccdd",
+    "B21-site.json": "9691f3b2c83069862be8abf47de6a3f2267569e47f4dc41f62be099dab513f1a"
+  }
+}

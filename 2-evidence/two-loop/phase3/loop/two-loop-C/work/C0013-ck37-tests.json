@@ -1,0 +1,193 @@
+{
+ "winding": [
+  {
+   "trial": 0,
+   "reading": "C",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 46.61387116386614
+  },
+  {
+   "trial": 0,
+   "reading": "R",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 255.4646641452729
+  },
+  {
+   "trial": 1,
+   "reading": "C",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 68.895041699214
+  },
+  {
+   "trial": 1,
+   "reading": "R",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 61.31168677646713
+  },
+  {
+   "trial": 2,
+   "reading": "C",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 53.55270047333266
+  },
+  {
+   "trial": 2,
+   "reading": "R",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 258.5866219421675
+  },
+  {
+   "trial": 3,
+   "reading": "C",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 28.79333256103878
+  },
+  {
+   "trial": 3,
+   "reading": "R",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 55.51083915815115
+  },
+  {
+   "trial": 4,
+   "reading": "C",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 49.68976395608038
+  },
+  {
+   "trial": 4,
+   "reading": "R",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 286.9898254100316
+  },
+  {
+   "trial": 5,
+   "reading": "C",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 30.223071348048027
+  },
+  {
+   "trial": 5,
+   "reading": "R",
+   "winding_unit_circle": 0,
+   "min_abs_eta_on_circle": 289.25480164845175
+  }
+ ],
+ "continuity": [
+  {
+   "line": "e7",
+   "t": 0.001,
+   "purity": 0.0,
+   "b0_mean": [
+    0.46052582838008227,
+    0.2978730820623175
+   ],
+   "b0_se": 0.0894197225748439,
+   "R0_mean": [
+    -0.005277165620829731,
+    -0.00017454731412177793
+   ],
+   "R0_se": 0.011027460951117795,
+   "b0_median_abs_diff_vs_first": null
+  },
+  {
+   "line": "e7",
+   "t": 1e-05,
+   "purity": 0.0,
+   "b0_mean": [
+    0.4614544303090385,
+    0.2964566957648703
+   ],
+   "b0_se": 0.08932224823963678,
+   "R0_mean": [
+    -0.005414367075932947,
+    -2.7799521101239846e-05
+   ],
+   "R0_se": 0.011021261530053695,
+   "b0_median_abs_diff_vs_first": null
+  },
+  {
+   "line": "Ue7",
+   "t": 0.001,
+   "purity": 4.021875541503258e-24,
+   "b0_mean": [
+    0.4600194865408568,
+    0.297747747286272
+   ],
+   "b0_se": 0.08943097150746576,
+   "R0_mean": [
+    -0.005289030796966982,
+    -0.00020117039598656206
+   ],
+   "R0_se": 0.011026485460179628,
+   "b0_median_abs_diff_vs_first": null
+  },
+  {
+   "line": "Ue7",
+   "t": 1e-05,
+   "purity": 3.8054178424815016e-28,
+   "b0_mean": [
+    0.461449372406303,
+    0.2964554473539277
+   ],
+   "b0_se": 0.08932235944837141,
+   "R0_mean": [
+    -0.005414486741761941,
+    -2.806575347666307e-05
+   ],
+   "R0_se": 0.011021251537069227,
+   "b0_median_abs_diff_vs_first": null
+  }
+ ],
+ "paired_differences": {
+  "b0 e7: t=1e-3 vs 1e-5": {
+   "mean_abs": 0.0016936504025497773,
+   "se": 0.0007240256881699031,
+   "frac_samples_changed": 1.0
+  },
+  "b0 at t=1e-5: e7 vs Ue7": {
+   "mean_abs": 5.209693845417116e-06,
+   "se": 9.954302198391901e-07,
+   "frac_samples_changed": 0.764
+  },
+  "R0 e7: t=1e-3 vs 1e-5": {
+   "mean_abs": 0.0002008958786009271,
+   "se": 8.528254115293682e-05,
+   "frac_samples_changed": 1.0
+  },
+  "R0 at t=1e-5: e7 vs Ue7": {
+   "mean_abs": 2.9188968524476343e-07,
+   "se": 4.907222199980954e-08,
+   "frac_samples_changed": 0.578
+  }
+ },
+ "apex": [
+  {
+   "scale": 1.0,
+   "unsmoothed_b0": 2.2808317670533134,
+   "unsmoothed_R0": 0.5625433543737266,
+   "smoothed_b0": 0.6499819779105794,
+   "smoothed_b0_se": 0.07029408878700905,
+   "smoothed_R0": 0.047013635904399435,
+   "smoothed_R0_se": 0.008446665238966086
+  },
+  {
+   "scale": 0.01,
+   "unsmoothed_b0": 228.0831767053314,
+   "unsmoothed_R0": 5625.4335437372665,
+   "smoothed_b0": 1.2327458839628442,
+   "smoothed_b0_se": 0.14523786719675627,
+   "smoothed_R0": 0.023638984439555193,
+   "smoothed_R0_se": 0.026379713343672243
+  },
+  {
+   "scale": 0.0001,
+   "unsmoothed_b0": 22808.317670533124,
+   "unsmoothed_R0": 56254335.437372655,
+   "smoothed_b0": 1.2535854117669094,
+   "smoothed_b0_se": 0.154789628484491,
+   "smoothed_R0": 0.024255891224808205,
+   "smoothed_R0_se": 0.027165962068833087
+  }
+ ]
+}

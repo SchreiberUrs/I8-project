@@ -1,0 +1,2 @@
+Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.
+verified 41 by 41 determinant 778, both permutation checks, and area Jacobi

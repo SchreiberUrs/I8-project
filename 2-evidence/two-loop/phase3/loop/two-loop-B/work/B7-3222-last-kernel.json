@@ -1,0 +1,13 @@
+{
+ "ghost0": 22,
+ "ghost1": 139,
+ "incoming_rank": 22,
+ "outgoing_rank": 117,
+ "H1": 0,
+ "inputs": {
+  "B7_3222_last_kernel.py": "db1ca59b64f107c8c2950a28a4a11c6b7fa067eeb7c1cda32cdfe2eb891464ee",
+  "B5_soft_tate_maps.py": "1fb2519b4e4e8d1a49f2b6319223367f3edf3de90cd727bfa882f618bc583a0f",
+  "B5_soft_clifford_modules.py": "61e0ea2b9e9b1eceaec1aec27674f20773069f7d65ef92b96adf11fb7223cab5",
+  "B5_soft_mixed_shift.py": "a913bf5c41de2fad8f6beae718d17673cbf86fafef00a6b7124a5bc1060c59d6"
+ }
+}

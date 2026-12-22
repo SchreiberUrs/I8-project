@@ -1,0 +1,44 @@
+$ cd work/audit-premises && bash replay_all.sh ../..
+# exit 1, 0.1 s
+--- stdout ---
+scratch tree: <vm-home>/tmp/tmp.bLS8UPv01O
+loop/PROTOCOL.md: FAILED
+loop/STEERING.md: FAILED open or read
+loop/two-loop-B/work/B19-pauli-endpoints-4-full.bin.gz: FAILED open or read
+loop/two-loop-B/work/B19-pauli-endpoints-8-full.bin.gz: FAILED open or read
+loop/two-loop-B/work/B4-certificate.json: FAILED
+loop/two-loop-D/handoffs/HANDOFF-D-0001-final.md: FAILED open or read
+loop/two-loop-D/handoffs/HANDOFF-D-0002-final.md: FAILED open or read
+loop/two-loop-D/work/D2/SHA256SUMS.txt: FAILED
+loop/two-loop-D/work/D2/THEORY-D2.md: FAILED
+loop/two-loop-D/work/SHA256SUMS.txt: FAILED
+loop/two-loop-D/work/THEORY-D1.md: FAILED
+loop/two-loop-D/work/normal_wishart.out: FAILED open or read
+loop/two-loop-D/work/qed3_twoloop.out: FAILED open or read
+loop/two-loop-D/work/vva_detector.out: FAILED open or read
+loop/two-loop-D/work/vva_gr.out: FAILED open or read
+loop/two-loop-D/work/vva_remnant.out: FAILED open or read
+loop/two-loop-D/work/vva_remnant2.out: FAILED open or read
+work/paper3/src/main.pdf: FAILED
+work/paper3/src/sec-anomaly.tex: FAILED
+work/paper3/src/sec-classical.tex: FAILED
+work/paper3/src/sec-equation.tex: FAILED
+work/paper3/src/sec-setting.tex: FAILED
+work/paper3/src/sec-tests.tex: FAILED
+
+--- stderr ---
+sha256sum: loop/STEERING.md: No such file or directory
+sha256sum: loop/two-loop-B/work/B19-pauli-endpoints-4-full.bin.gz: No such file or directory
+sha256sum: loop/two-loop-B/work/B19-pauli-endpoints-8-full.bin.gz: No such file or directory
+sha256sum: loop/two-loop-D/handoffs/HANDOFF-D-0001-final.md: No such file or directory
+sha256sum: loop/two-loop-D/handoffs/HANDOFF-D-0002-final.md: No such file or directory
+sha256sum: loop/two-loop-D/work/normal_wishart.out: No such file or directory
+sha256sum: loop/two-loop-D/work/qed3_twoloop.out: No such file or directory
+sha256sum: loop/two-loop-D/work/vva_detector.out: No such file or directory
+sha256sum: loop/two-loop-D/work/vva_gr.out: No such file or directory
+sha256sum: loop/two-loop-D/work/vva_remnant.out: No such file or directory
+sha256sum: loop/two-loop-D/work/vva_remnant2.out: No such file or directory
+sha256sum: WARNING: 11 listed files could not be read
+sha256sum: WARNING: 12 computed checksums did NOT match
+cp: cannot stat 'loop/STEERING.md': No such file or directory
+

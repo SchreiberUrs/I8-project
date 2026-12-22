@@ -1,0 +1,19 @@
+merged terms of c7 by block: {1: 73080, 3: 317424, 5: 988680, 7: 2657340}
+eight legs, 1 forms and 7 vectors, 3 random points:
+   parts nonzero: delta_V c7[1] True, delta_F c7[-1] False, O2[1] True
+   delta_V c7 + delta_F c7 + O2 = 0: True
+   combinations (lam, mu) that vanish: [('1', '1'), ('-1', '1'), ('2', '1'), ('1/2', '1')]   (4 s)
+eight legs, 3 forms and 5 vectors, 3 random points:
+   parts nonzero: delta_V c7[3] True, delta_F c7[1] True, O2[3] True
+   delta_V c7 + delta_F c7 + O2 = 0: True
+   combinations (lam, mu) that vanish: [('1', '1')]   (11 s)
+eight legs, 5 forms and 3 vectors, 3 random points:
+   parts nonzero: delta_V c7[5] True, delta_F c7[3] True, O2[5] True
+   delta_V c7 + delta_F c7 + O2 = 0: True
+   combinations (lam, mu) that vanish: [('1', '1')]   (29 s)
+eight legs, 7 forms and 1 vectors, 3 random points:
+   parts nonzero: delta_V c7[7] True, delta_F c7[5] True, O2[7] True
+   delta_V c7 + delta_F c7 + O2 = 0: True
+   combinations (lam, mu) that vanish: [('1', '1')]   (73 s)
+RESULT: second-order equation holds in the blocks [1, 3, 5, 7]; fails in []
+seconds: 73

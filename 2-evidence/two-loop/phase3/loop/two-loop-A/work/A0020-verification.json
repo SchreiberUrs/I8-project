@@ -1,0 +1,11 @@
+{
+  "pins": 223,
+  "replays": 91,
+  "child_cpu_seconds": 1044.735,
+  "lower": 3432993,
+  "ordinary_upper": 2749824,
+  "raw_upper": 88704,
+  "graph": 1.2320052780246616e+19,
+  "matched_quantum_value": null,
+  "manifest_sha256": "6acedf6bf5bcc5a3daac38729de17622c5ee42c129f9d395bc59a031f5124d17"
+}

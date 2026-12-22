@@ -1,0 +1,8 @@
+{
+ "label": "110",
+ "N": 4,
+ "rank": 72,
+ "seconds": 2.6,
+ "log": "Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.\nmixed weight forms 4 tensor slots 3 flag points 4\n",
+ "environment": "cloud workspace, Python 3.13.18, NumPy 2.5.3; inputs scratch/replay-inputs.tgz sha256 59d30df972fb271a3239fba2ce088c432d96b25380172f90c4971af6ad73f058; ARCH line patched in the copy only"
+}

@@ -1,0 +1,5 @@
+{
+  "decoded_SHA256": "95b8120fad692dd0a7d16fd0eb451b162a83deba5cd1e34e8129c7a515dbea3a",
+  "definition": "Canonical variation of the curved RS/Pauli Euler operator at a fixed coordinate stationary gravitino. Per mask, per spinor, the archive has 121 independent input/output/volume/derivative-frame responses to X=E delta B and 11 times 55 spin connection covectors, with the open Pauli response on the physical flux. These are evaluated before any metric direction or virtual momentum is selected.",
+  "uncompressed_bytes": 61679259
+}

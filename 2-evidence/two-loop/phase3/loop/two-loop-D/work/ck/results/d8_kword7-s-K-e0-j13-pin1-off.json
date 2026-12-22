@@ -1,0 +1,16 @@
+{
+ "prime": 1048573,
+ "epos": 0,
+ "epair": [
+  1,
+  3
+ ],
+ "bprime": "K",
+ "m": 7,
+ "pin": "1",
+ "mode": "s",
+ "t5": {
+  "fit": null
+ },
+ "seconds": 2805.3
+}

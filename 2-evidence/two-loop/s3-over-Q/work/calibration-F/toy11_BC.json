@@ -1,0 +1,152 @@
+{
+ "B": {
+  "i: J at R": {
+   "sigma_pkg": 1,
+   "s_H": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "ratio": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "p_order_independent": true
+  },
+  "i': as i, external M first at B1": {
+   "sigma_pkg": -1,
+   "s_H": [
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "ratio": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "p_order_independent": true
+  },
+  "i'': as i, L slots (b1,a1), C slots (c2,c1)": {
+   "sigma_pkg": 1,
+   "s_H": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "ratio": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "p_order_independent": true
+  },
+  "ii-a: J at C1": {
+   "sigma_pkg": 1,
+   "s_H": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "ratio": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "p_order_independent": true
+  },
+  "ii-b: J at C1, B1 reversed": {
+   "sigma_pkg": 1,
+   "s_H": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "ratio": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "p_order_independent": true
+  },
+  "iii: J at B1 (external G at B1, external M at C1)": {
+   "sigma_pkg": -1,
+   "s_H": [
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "ratio": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "p_order_independent": true
+  }
+ },
+ "B_trees": {
+  "BF-BF tree": {
+   "honest": 1,
+   "package": 1,
+   "ratio": 1
+  },
+  "BF-BF tree, second slot": {
+   "honest": -1,
+   "package": -1,
+   "ratio": 1
+  },
+  "BF-BF tree, other direction": {
+   "honest": -1,
+   "package": -1,
+   "ratio": 1
+  },
+  "BF-J tree": {
+   "honest": 1,
+   "package": 1,
+   "ratio": 1
+  },
+  "J-BF tree": {
+   "honest": -1,
+   "package": -1,
+   "ratio": 1
+  }
+ },
+ "C": {
+  "sum_faces": 1.9554506012667343,
+  "mc_error": 0.028170271087373536,
+  "two_pi_over_3": 2.0943951023931953,
+  "faces": [
+   0.1891812626596063,
+   0.4305990357263025,
+   0.44732076058365206,
+   0.45953363815801823,
+   0.4288159041391553
+  ],
+  "N": 4000000
+ }
+}

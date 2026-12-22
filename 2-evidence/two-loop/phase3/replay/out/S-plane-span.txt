@@ -1,0 +1,19 @@
+$ cd work/audit-two-loop-strategy && <python3.12> -B -X utf8 audit_plane_span.py
+# exit 0, 0.5 s
+--- stdout ---
+{
+  "rows": 262,
+  "rational_rank_from_good_prime": 262,
+  "det_mod_65537": 13632,
+  "different_spectra_first_normal_trace_equalities_Q": 14,
+  "weighted_reference_mod_1009_65537": [
+    267,
+    54029
+  ],
+  "weighted_summands_checked": 262,
+  "released_mixed_equations_checked_mod_65537": 262,
+  "nonzero_modular_solution_entries": 262
+}
+
+--- stderr ---
+

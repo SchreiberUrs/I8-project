@@ -1,0 +1,8 @@
+$ cd work/two-loop-strategy && <python3.12> -B -X utf8 verify_torus_mean.py
+# exit 0, 0.1 s
+--- stdout ---
+t=1.2, G=(0.8, 1.25), modular integral=0.175034742745, orbit formula=0.175034742825, difference=-8.02e-11
+t=0.87, G=(1.1, 1.4), modular integral=0.156401096392, orbit formula=0.156401096481, difference=-8.94e-11
+
+--- stderr ---
+

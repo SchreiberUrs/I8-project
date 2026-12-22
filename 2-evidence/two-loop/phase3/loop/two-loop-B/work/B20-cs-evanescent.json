@@ -1,0 +1,17 @@
+{
+  "direct_projected_minus_plane": [
+    "11/1298333642400",
+    "-9289/1670955397768800",
+    "-1217/835477698884400"
+  ],
+  "evanescent_numerator": "Barred Gram squared area minus full area = -U L-V K+2 W Z+UV-W^2. With complementary rank tau=-2eps, the linear epsilon moments send (U,V,W,UV-W^2) to (-2K11,-2K22,-2K12,2 det K). The shifted and three-vector Grams follow by transversality of p.",
+  "nonzero_moments": [
+    34,
+    1729
+  ],
+  "reference": "Independent three-prescription computation with fixed 11-dimensional CS sources and varied Maxwell loop dimension.",
+  "vanishing_collapsed_chains": [
+    123,
+    3325
+  ]
+}

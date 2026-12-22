@@ -1,0 +1,93 @@
+    sealed class ScalarMemo {
+        internal Switch C;
+        internal RightPair[] Cells=new RightPair[N*Sdim];
+    }
+    static ScalarMemo S0=new ScalarMemo(),S1=new ScalarMemo(),S2=new ScalarMemo(),S3=new ScalarMemo();
+    static long CountPairs,CountScalar,CountHit,CountLeft,CountLive;
+    static BigInteger WeightGcd(BigInteger[] weights) {
+        BigInteger gcd=0;
+        foreach(var v in weights)if(!v.IsZero)gcd=BigInteger.GreatestCommonDivisor(gcd,BigInteger.Abs(v));
+        return gcd.IsZero?BigInteger.One:gcd;
+    }
+    static RightPair SharedPair(ScalarMemo cache,Switch c,int col,int u){
+        int k=col*Sdim+u;
+        if(cache.Cells[k]==null){cache.Cells[k]=MakeRight(c,col,u);CountPairs++;}
+        return cache.Cells[k];
+    }
+    static BigInteger PriceRight(RightPair r,int ab,BigInteger[] wt){
+        BigInteger q=0;int offset=121*ab;
+        for(int k=0;k<r.Axis.Length;k++){
+            int ix=Map[offset+r.Axis[k]];if(ix>=0)q+=wt[ix]*r.Value[k];
+        }
+        CountScalar++;return q;
+    }
+    static BigInteger MemoPrice(Dictionary<int,BigInteger> cache,int id,RightPair r,int ab,BigInteger[] wt){
+        BigInteger v;if(cache.TryGetValue(id,out v)){CountHit++;return v;}
+        v=PriceRight(r,ab,wt);cache.Add(id,v);return v;
+    }
+    static BigInteger ContractScalar(Block a,Switch b,Switch c,int field,BigInteger[] weights,
+                                     int method,ref ScalarMemo cache){
+        if(!Object.ReferenceEquals(cache.C,c))cache=new ScalarMemo{C=c};
+        CountPairs=CountScalar=CountHit=CountLeft=CountLive=0;
+        var dc=B21Coupled.D[1];var sc=B21Coupled.S[1];var df=B21Coupled.D[field];var sf=B21Coupled.S[field];
+        var memo=new Dictionary<int,BigInteger>();var left=method==3?new Dictionary<int,BigInteger>():null;
+        BigInteger sum=0,gcd=WeightGcd(weights);var wt=new BigInteger[weights.Length];
+        for(int i=0;i<wt.Length;i++)wt[i]=weights[i]/gcd;
+        for(int i=0;i<df.Length;i++)foreach(var g in a.ByRow[i]){
+            int col=dc[g.Col],sign=sf[i]*sc[g.Col];if(c.ByCol[col].Count==0)continue;
+            foreach(var at in g.Terms){
+                int possible=PossibleB[at.Axis];BigInteger internalSum=0;
+                foreach(var h in b.ByCol[df[i]]){
+                    if((possible&h.AxisMask)==0)continue;
+                    var r=SharedPair(cache,c,col,h.Row);if(r.Axis.Length==0)continue;
+                    int key=col*Sdim+h.Row;
+                    foreach(var bt in h.Terms){
+                        int ab=12*at.Axis+bt.Axis;if(PossibleC[ab]==0)continue;
+                        int id=key*(77*12)+ab;CountLeft++;
+                        if(method==3){
+                            BigInteger t;left.TryGetValue(id,out t);left[id]=t+sign*at.Value*bt.Value;continue;
+                        }
+                        var val=MemoPrice(memo,id,r,ab,wt);if(val.IsZero)continue;
+                        CountLive++;
+                        if(method==4)internalSum+=bt.Value*val;
+                        else sum-=sign*at.Value*bt.Value*val;
+                    }
+                }
+                if(method==4&&!internalSum.IsZero)sum-=sign*at.Value*internalSum;
+            }
+        }
+        if(method==3)foreach(var lt in left){
+            if(lt.Value.IsZero)continue;
+            int key=lt.Key/(77*12),ab=lt.Key%(77*12);var q=PriceRight(cache.Cells[key],ab,wt);
+            if(!q.IsZero){sum-=lt.Value*q;CountLive++;}
+        }
+        return sum*gcd;
+    }
+    static void Bench(int[] item){
+        int v=item[0],mask=item[1],leg=item[2],field=item[3];
+        int lm=leg==0?mask:127^v^mask,rm=127^v^lm;var a=Even[v,field];var b=Odd[leg,lm,field];var c=Odd[1-leg,rm,1];
+        var P=new int[11];for(int i=0;i<11;i++)P[i]=-Ext[1-leg][i]-Mom[rm][i];
+        var weights=Moment.At(Mom[v],P)[0];foreach(int code in Moment.Codes[0])AllowedCR[code%121]=true;
+        var times=new double[5];var cpus=new double[5];var proc=Process.GetCurrentProcess();long cycles=0;int nz=0;
+        BigInteger total=0;BigInteger[] reference=null;long tests=0;
+        for(int method=0;method<5;method++){
+            B21Mixed.Control();var timer=Stopwatch.StartNew();var tick=proc.TotalProcessorTime;BigInteger got=0;
+            if(method<2){
+                var vec=method==0?Direct(a,b,c,field,out cycles):Joined(a,b,c,field,false);
+                for(int i=0;i<vec.Length;i++)if(!vec[i].IsZero){got+=weights[i]*vec[i];if(method==0)nz++;}
+                if(method==0){reference=vec;total=got;}
+                else for(int i=0;i<vec.Length;i++)if(vec[i]!=reference[i])throw new Exception("cold Cartesian "+i);
+            }else if(method==2)got=ContractScalar(a,b,c,field,weights,2,ref S0);
+            else if(method==3)got=ContractScalar(a,b,c,field,weights,3,ref S1);
+            else got=ContractScalar(a,b,c,field,weights,4,ref S2);
+            times[method]=timer.Elapsed.TotalSeconds;cpus[method]=(proc.TotalProcessorTime-tick).TotalSeconds;
+            if(got!=total)throw new Exception("signed integral "+method);
+        }
+        // Independent probe of every linear functional implementation without relying on the period.
+        var random=new Random(20731+v+mask);var probe=new BigInteger[weights.Length];BigInteger golden=0;
+        for(int i=0;i<probe.Length;i++){probe[i]=random.Next(-127,128);golden+=probe[i]*reference[i];}
+        for(int j=2;j<=4;j++){if(ContractScalar(a,b,c,field,probe,j,ref S3)!=golden)throw new Exception("signed functional");tests++;}
+        var den=a.Den*b.Den*c.Den*(field==0?9:1)*Moment.Den;
+        Console.WriteLine("SCALAR "+String.Join(" ",item)+" "+nz+" "+cycles+" "+total+" "+den+" "+rm+" "+CountPairs+" "+CountScalar+
+            " "+CountHit+" "+CountLeft+" "+CountLive+" "+tests+" "+String.Join(" ",times)+" "+String.Join(" ",cpus));
+    }

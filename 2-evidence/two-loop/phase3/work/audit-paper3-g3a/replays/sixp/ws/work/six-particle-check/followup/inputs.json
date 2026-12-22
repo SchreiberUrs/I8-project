@@ -1,0 +1,75 @@
+{
+  "BRIEF-followup-normalization.md": {
+    "bytes": 2600,
+    "sha256": "a48acc5425681a585b90b82b49c7c1bc50ff94af33edbf7c2e1b2a09a4ae1f9e"
+  },
+  "followup/chiral-periods.pdf": {
+    "bytes": 940550,
+    "sha256": "98ebdf06a3d77388eeea305d4ffbb5ae63efe11ee3867e6cd30c7ea26ebcc195",
+    "url": "https://arxiv.org/pdf/2006.05270v2"
+  },
+  "followup/local_ward.py": {
+    "bytes": 2373,
+    "sha256": "a8628dac5c9e463d960d78d5d8f6b00deadd907bfa75cc93b384cbafbb2778db"
+  },
+  "followup/sphere_calibration.py": {
+    "bytes": 3454,
+    "sha256": "c61a75be1006eaf481482e05b978f85c3b2799a5233408dd506474326d1d0d6f"
+  },
+  "followup/stabilizers.py": {
+    "bytes": 1894,
+    "sha256": "91ef9c162b653d70416c96187b3d78a3fc777f6c7b190ad3dc112303d4429ade"
+  },
+  "followup/torus-chiral.pdf": {
+    "bytes": 555716,
+    "sha256": "66d8e40d936bbe8ea3ed1a36c95afe8954f3c3fc2ab2126a83ee79979526a8fb",
+    "url": "https://arxiv.org/pdf/1812.10971v2"
+  },
+  "followup/torus-graphs.pdf": {
+    "bytes": 689117,
+    "sha256": "50379a55f3f3615d74b4c5d3e71670543792078e746b68d16df39c700d417db3",
+    "url": "https://arxiv.org/pdf/1502.06698v2"
+  },
+  "followup/torus-six.pdf": {
+    "bytes": 303476,
+    "sha256": "893d06faadf14a8ef3d4ba3ce2504b83681b460400c0b886e2c98f4562f9fbd2",
+    "url": "https://arxiv.org/pdf/1603.04790v2"
+  },
+  "followup/torus_component.py": {
+    "bytes": 2120,
+    "sha256": "9b24b8752aa0f5bcf6fc3bdf4df4150ba4511dbedacb9437fe67e1788019d512"
+  },
+  "normal_forms.py": {
+    "bytes": 4876,
+    "sha256": "2b73852f252c49fa1fa46da515835618feba57e3116afe5757fe642608046395"
+  },
+  "replay_followup.py": {
+    "bytes": 8545,
+    "sha256": "ba75f730b0aadfbd37ae4127b82c57be6a868b74e5729d37a08f95c27e10587c"
+  },
+  "six-disk-matrices.txt": {
+    "bytes": 3478635,
+    "sha256": "255d474309283d2ebeff0f2baa213d216f01967f36b8e7f825ca1beb440c3c1c",
+    "url": "https://wwwth.mpp.mpg.de/members/stieberg/mzv/matrices/6ptP2P6"
+  },
+  "sources/Green-Wen.pdf": {
+    "bytes": 702828,
+    "sha256": "eb6988f536ddde3b7dfb57bae7b788b97e8f0b572c63b2999ebe787319cb2340",
+    "url": "https://arxiv.org/pdf/1904.13394v2"
+  },
+  "sources/KLT-expansion.pdf": {
+    "bytes": 409721,
+    "sha256": "eb22f81f8394672c772f1078cd5c220d5c0c5cf5b6311000bd5d397bfe243611",
+    "url": "https://arxiv.org/pdf/1205.1516v3"
+  },
+  "sources/soft-backgrounds.pdf": {
+    "bytes": 706293,
+    "sha256": "e890b1e129e9dbf6fbc66a5d60605e42c16b6e0f8717b20a8f4579b28fe3bf15",
+    "url": "https://arxiv.org/pdf/1505.05861v2"
+  },
+  "sources/two-loop-four-point.pdf": {
+    "bytes": 594889,
+    "sha256": "9231c7eaa108070b7dff92c26e81f422ee9c08edfbe16387ecbe31e5248e6f46",
+    "url": "https://arxiv.org/pdf/1405.6226v2"
+  }
+}

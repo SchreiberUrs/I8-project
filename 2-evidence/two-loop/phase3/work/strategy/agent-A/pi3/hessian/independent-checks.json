@@ -1,0 +1,73 @@
+{
+  "independent_scalar_checks": {
+    "101": [
+      49,
+      43
+    ],
+    "1009": [
+      913,
+      445
+    ],
+    "1013": [
+      514,
+      171
+    ]
+  },
+  "finite_form_checks": [
+    {
+      "masks": [
+        7
+      ],
+      "individual_determinant_ratios": [
+        1,
+        1,
+        1
+      ],
+      "nonzero_residual_vector_entries": 0,
+      "changed_open_matrix": false
+    },
+    {
+      "masks": [
+        7,
+        25
+      ],
+      "individual_determinant_ratios": [
+        1,
+        1,
+        1
+      ],
+      "nonzero_residual_vector_entries": 1,
+      "changed_open_matrix": false
+    },
+    {
+      "masks": [
+        7,
+        14,
+        21
+      ],
+      "individual_determinant_ratios": [
+        1,
+        1,
+        1
+      ],
+      "nonzero_residual_vector_entries": 1,
+      "changed_open_matrix": false
+    }
+  ],
+  "source_control": {
+    "residual_Kpsi_basis_dimension": 181,
+    "nonzero_cross_entries": 56,
+    "first_cross_entry": 64512,
+    "basis_number": 18,
+    "aux_basis_number": 5,
+    "source_components": [
+      [
+        1,
+        4,
+        1
+      ]
+    ]
+  },
+  "flat_Q_wave_flux_forcing_zero": true,
+  "cpu_seconds": 1.75
+}

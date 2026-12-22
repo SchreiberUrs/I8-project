@@ -1,0 +1,12 @@
+{
+  "pinned_files": 292,
+  "replayed_outputs": 67,
+  "child_cpu_seconds": 2079.718,
+  "graph_forecast": 8331749812905439.0,
+  "cheapest_checked_lower_dictionary": "two gravitons and two three-forms",
+  "support_ceiling": 3432993,
+  "upper_mixed_graph_evaluations": 291115440,
+  "normalized_control": "3/1408",
+  "matched_anomaly_value": null,
+  "manifest_sha256": "5776bc1e448e58596c6aea81a40643c6b81e3ad69285ff63f06d18897a45302a"
+}

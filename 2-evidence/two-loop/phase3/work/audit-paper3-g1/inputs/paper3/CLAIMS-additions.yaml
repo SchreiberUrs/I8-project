@@ -1,0 +1,217 @@
+# Proposed additions to I8/2-evidence/CLAIMS.yaml for paper 3 (two-loop question).
+# Draft of 19 Nov 2026 by the paper-3 writing agent (Claude). NOT YET MERGED. Nothing here is released.
+# Format and status vocabulary as in CLAIMS.yaml:
+#   audited | verified | proved | derived | conditional | open
+# Paths are relative to the private workspace I8-workspace/ (prefix "ws:") or to 2-evidence/ (no prefix).
+# Before release, the workspace files must be copied into 2-evidence/ (suggested folder two-loop/phase3/)
+# and the strategy audit into audits/. Until the strategy audit is released, every "audited" below should be
+# read as "audited by one AI auditor agent, report not yet released".
+
+paper: "paper 3 draft, work/paper3/src/main.tex (The order-three obstruction of the C∧I8 deformation as a two-loop anomaly problem)"
+
+claims:
+  - id: T2-counting
+    statement: "With β = b(ħκ₁₁²)^{2/3} and mass-independent matching, a graph with L light loops and insertion order j contributes at t^{3L+2j}, t = ħ^{1/3}; at relative weight 18 only (L,j) = (0,3) and (2,0) contribute. The pure two-loop breaking is Â₂ = sΓ̂₂ + ½(Γ̂₁,Γ̂₁), including the one-loop self-bracket once."
+    status: derived
+    paper: ["paper 3, §3.1–3.2, Propositions 3.1, 3.3"]
+    evidence: [two-loop/TWO-LOOP-STAGE1.md, "ws:loop/two-loop-A/outbox/REPORT-A-0001.md", "ws:loop/two-loop-A/outbox/REPORT-A-0002.md", "ws:work/two-loop-strategy/TWO-LOOP-STRATEGY.md"]
+    audits: []
+    depends_on: [O3-theorem-I]
+
+  - id: T2-class-equation
+    statement: "In an admissible scheme with matched and restored lower data, cancellation of the order-three obstruction requires sB₁₈ + Â₂ + b³O = 0 for a local B₁₈, i.e. [Â₂] = −b³[O] in local H¹ at weight 18. After matching, Â₂ is scheme independent up to sB (class and every valence projection scheme independent)."
+    status: derived
+    paper: ["paper 3, §3.2, Propositions 3.3–3.4"]
+    evidence: ["ws:loop/two-loop-A/outbox/REPORT-A-0001.md", "ws:loop/two-loop-A/outbox/REPORT-A-0003.md"]
+    audits: []
+    depends_on: [T2-counting, O3-theorem-I]
+    note: "The strategy audit restates this setup ('The question being tested') but did not audit it as a separate item."
+
+  - id: T2-ward-preserving-excludes
+    statement: "If a regularization of pure CJS preserved the full local supersymmetry Ward identities, then [Â₂] = 0, and since [O] ≠ 0 cancellation would be excluded."
+    status: audited
+    paper: ["paper 3, Remark 3.5", "overview, §3.6 (already worded accordingly since 19 Nov 07:20Z)"]
+    evidence: ["ws:work/two-loop-strategy/TWO-LOOP-STRATEGY.md"]
+    audits: ["ws:work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md (P7)"]
+    depends_on: [T2-class-equation, O3-theorem-I]
+
+  - id: T2-finite-jet
+    statement: "π₁₁[O] ≠ 0 in the release's local fixed-free-data BV category; hence π₁₁[Â₂] = 0 would exclude cancellation for either value of χ₉."
+    status: proved
+    paper: ["paper 3, Lemma 4.3"]
+    evidence: ["ws:loop/two-loop-A/outbox/REPORT-A-0002.md", "ws:loop/two-loop-A/outbox/NOTE-A-0002-1.md"]
+    audits: []
+    depends_on: [O3-theorem-I]
+    note: "Implied by T2-nine-plane-detector (audited), which is a stronger relative statement."
+
+  - id: T2-normalization
+    statement: "Gate A2 constants μ = −2 (t₀=1, λ/κ=1/2, σ=1/2, g₀=−1/8, ξ=2); 442368 = 96³/2; in loop units h₂ = π⁶ℓ_P¹⁸/71165952000 the target is Q = 160875·Λ(P_unit) (negative; 38, 454, 50582 mod 1009, 1013, 65537)."
+    status: verified
+    paper: ["paper 3, Proposition 4.4"]
+    evidence: [two-loop/gateA/GATE-A2.md, "ws:loop/two-loop-B/outbox/REPORT-B-0002.md"]
+    audits: []
+    depends_on: [T2-cancellation-condition]
+    note: "Independently rebuilt by track B (B2) with independent coupling routes; arithmetic of the residues rechecked in the strategy audit (P6). The use as a necessary condition remains conditional on χ₉ = 0 (existing claim T2-cancellation-condition, status derived, unchanged)."
+
+  - id: T2-ten-plane-separation
+    statement: "On H₁₀ = L₅ ⊕ L₅*, r₁₀π₁₁O ∉ im(π₁₁ s_H) + π₁₁𝒟, where 𝒟 spans brackets of separately closed local deformations of positive even weights summing to 18. A finite row Φ with Φ(s_H B) = Φ(𝒟) = 0, Φ(O_H) = 1 exists."
+    status: audited
+    paper: ["paper 3, Theorem 4.6"]
+    evidence: ["ws:work/two-loop-strategy/TWO-LOOP-PROOFS.md", "ws:work/audit-two-loop-strategy/audit_evidence.py"]
+    audits: ["ws:work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md (P3, verdict a)"]
+    depends_on: [O3-theorem-I, O3-upper-domain]
+
+  - id: T2-sixteen-slot-criterion
+    statement: "In the covariant translation-relative local complex, X = Â₂ + b³O is exact iff r₁₀π₁₆X ∈ r₁₀π₁₆ s(C⁰_ambient): one common eleven-dimensional primitive through 16 total BV slots on a fixed nondegenerate ten-plane; no normal derivatives needed. (17 slots without the extreme-row argument; 22 by the free weight bound alone.)"
+    status: audited
+    paper: ["paper 3, Theorem 4.7"]
+    evidence: ["ws:work/two-loop-strategy/TWO-LOOP-PROOFS.md", "ws:work/audit-two-loop-strategy/audit_extreme.py"]
+    audits: ["ws:work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md (P1, verdict a)"]
+    depends_on: [T2-class-equation, O3-theorem-I]
+    note: "Matrix sizes unpriced."
+
+  - id: T2-nine-plane-detector
+    statement: "On a fixed nondegenerate nine-plane, r₉π₁₁O lies outside the restrictions of ambient counterterm boundaries; a row f with f(ambient boundaries) = 0, f(O) = 1 exists at 11 total slots, and cancellation requires f(r₉π₁₁Â₂) = −b³. Independent of χ₉."
+    status: audited
+    paper: ["paper 3, Theorem 4.9, Computation 4.10"]
+    evidence: ["ws:work/two-loop-strategy/TWO-LOOP-PROOFS.md", "ws:loop/two-loop-B/outbox/REPORT-B-0008.md", "ws:loop/two-loop-A/outbox/REPORT-A-0012.md"]
+    audits: ["ws:work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md (P2, verdict a)"]
+    depends_on: [O3-theorem-I]
+    note: "Audited: existence and the transpose/degeneration constructions. The explicit rows of B8 (pivot-free rational functional) and A12 (determinantal row at one rank-five point; lower part specified by minors, not expanded) are single-agent and unaudited."
+
+  - id: T2-absolute-nine-plane-negative
+    statement: "(i) The contact-discarding step of the released ten-wave proof does not transfer to the absolute nine-plane complex (explicit regular plane-only ten-field counterterm with zero proper-cut residues and nonzero rigid Ward read). (ii) Regular weight-20 plane counterterms without eleven-dimensional lift change all 262 released observations independently (rank 262 over Q); no combination of the released observations is an absolute detector."
+    status: verified
+    paper: ["paper 3, §4.8"]
+    evidence: ["ws:loop/two-loop-B/outbox/NOTE-B-0009-1.md", "ws:loop/two-loop-B/outbox/NOTE-B-0009-4.md", "ws:loop/two-loop-B/outbox/NOTE-B-0009-5.md", "ws:work/audit-two-loop-strategy/audit_plane_contact.py", "ws:work/audit-two-loop-strategy/audit_plane_span.py"]
+    audits: []
+    depends_on: [O3-theorem-I]
+    note: "Both items independently reproduced in the strategy audit (determinant 13632 mod 65537; contact fixtures 38929, 21550 mod 65537). Could be marked audited once the audit is released. Says nothing about the absolute class itself."
+
+  - id: T2-pole-completion
+    statement: "Each of the two weight-20 four-point seeds K₄σ₂³, K₄σ₃² (pole coordinates (219/2, 1261) in Gate A2 units) is the four-point part of a full-superspace integral ∫E·P(W), P quartic in W; hence it extends to a supersymmetric first-order deformation at all arities, with ten-point reads (0,0). The pole alone forces no anomaly."
+    status: proved
+    paper: ["paper 3, Proposition 5.1"]
+    evidence: ["ws:loop/two-loop-B/outbox/REPORT-B-0001.md"]
+    audits: []
+    depends_on: [O3-theorem-I]
+    note: "Replayed by the loop controller (four-point conversion, rank-two projection, 540 Gram checks, cut census). The on-shell full-superspace action principle used to obtain the BV class needs audit."
+
+  - id: T2-trace-obstruction
+    statement: "No continued cyclic Clifford trace reproduces the single-irrep 11D trace (tr V = 0 vs ±32). The regulated classical master defect is nonzero and prescription dependent: projected prescription first term at valence 3 (+i/6); valence-5 constant-ghost witness −ε/4 + ε²/2, linear coefficient not removable by regular local corrections. The literal unprojected prescription is inadmissible (kills the physical gravitino trace on a one-loop pentagon cut of physical value 16,307,453,952)."
+    status: proved
+    paper: ["paper 3, Proposition 5.3"]
+    evidence: ["ws:loop/two-loop-B/outbox/REPORT-B-0003.md", "ws:loop/two-loop-A/outbox/REPORT-A-0003.md", "ws:loop/two-loop-A/outbox/NOTE-A-0003-2.md"]
+    audits: []
+    depends_on: []
+    note: "Classical regulator facts; not a quantum Slavnov class. Implies no inexpensive proof that [Â₂] = 0."
+
+  - id: T2-route-U
+    statement: "In an admissible projected dimensional scheme with matched lower data, Â₂ = FP Π{V₂[Δ_D;S_D] − s_D C_D/ε} + s₀F₂; only overall two-loop (theta) poles contribute; ten unordered scalar sunset residues R_D(a,b,c) with closed forms suffice. Vacuum reduction and an independent first-principles CJS sewing reproduce the published pole 438, −53, 1/(48·5791500)."
+    status: proved
+    paper: ["paper 3, Proposition 5.5, Computation 5.6"]
+    evidence: ["ws:loop/two-loop-A/outbox/REPORT-A-0004.md", "ws:loop/two-loop-A/outbox/REPORT-A-0005.md", "ws:loop/two-loop-A/outbox/DRAFT-route-U-methods.md"]
+    audits: []
+    depends_on: [T2-class-equation]
+    note: "The pole calibration was independently reproduced in the strategy audit (P4, Symanzik double boxes) and by the strict Schwinger implementation (A12.1). The QAP hypotheses for the projected scheme are not audited."
+
+  - id: T2-no-characteristic-descent
+    statement: "There is no invariant degree-13 parent in the Pontryagin/G₄ ring; [O] is not of ordinary characteristic-descent (Green–Schwarz) type, and no index formula fixes a compensating class."
+    status: proved
+    paper: ["paper 3, Proposition 5.7"]
+    evidence: ["ws:loop/two-loop-A/outbox/REPORT-A-0004.md"]
+    audits: []
+    depends_on: [O3-theorem-I]
+
+  - id: T2-strict-schwinger
+    statement: "In the strict eleven-dimensional proper-time scheme (Schwinger measure times U^ε), the full breaking reduces to the theta graph with two source-tensor families; b R_{D+2}(a,b+1,c) + c R_{D+2}(a,b,c+1) = (2/D) R_D(a−1,b,c) for a+b+c = D+1, so no new scalar masters are needed."
+    status: audited
+    paper: ["paper 3, Theorem 5.8"]
+    evidence: ["ws:work/two-loop-strategy/TWO-LOOP-PROOFS.md", "ws:loop/two-loop-A/outbox/REPORT-A-0012.md", "ws:work/audit-two-loop-strategy/audit_periods.py"]
+    audits: ["ws:work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md (P4, verdict a in the stated prescription)"]
+    depends_on: [T2-class-equation]
+    note: "A regulated graph identity; applying it to a different physical prescription requires its own source and measure comparison. The physical ghost-one tensor is not computed."
+
+  - id: T2-ward-456
+    statement: "Invariant polynomial ghost-one Ward cohomology at relative weight 18 vanishes at 4, 5, 6 physical fields; 7 fields (8 slots) is the first possible detector; the first read of [O] lies between 7 and 10 fields."
+    status: proved
+    paper: ["paper 3, Proposition 6.1"]
+    evidence: ["ws:loop/two-loop-B/outbox/REPORT-B-0004.md"]
+    audits: []
+    depends_on: [O3-theorem-I]
+
+  - id: T2-seven-nonsoft-blind
+    statement: "Under the B4 premises, every WZ-consistent seven-field breaking, and [O], reads zero on all 41 sections of the nonsoft rank-two chart; the planned seven-field pilot is a consistency check only."
+    status: verified
+    paper: ["paper 3, Proposition 6.4"]
+    evidence: ["ws:loop/two-loop-B/outbox/NOTE-B-0005-13.md", "ws:loop/two-loop-A/outbox/REPORT-A-0008.md"]
+    audits: []
+    depends_on: [T2-ward-456]
+    note: "Worker-to-worker audit by track A (A8), verdict (b) with two qualifications. Not an external audit."
+
+  - id: T2-seven-fill
+    statement: "On the nine minimal four-origin seven-field reads, the source column GX lies in the span of the compatible sextic lower changes over Q (ranks 4 and 4), with v* = (0,12,2,8,0,−5,0,−8)/504; adding the first complete higher 3321 B0 read gives ranks 5 and 5 and v** = v* + h₀/189. Hence dim L₇ ≥ 5 and, under the stationary transfer, dim H¹_rigid(7) ≥ 5."
+    status: audited
+    paper: ["paper 3, Theorem 6.6, Proposition 6.2"]
+    evidence: ["ws:loop/two-loop-A/outbox/REPORT-A-0011.md", "ws:loop/two-loop-B/outbox/REPORT-B-0006.md", "ws:work/two-loop-strategy/verify_higher_row.py", "ws:work/audit-two-loop-strategy/audit_higher_fill.py"]
+    audits: ["ws:work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md (P7, verdict b: verified with corrections)"]
+    depends_on: [T2-ward-456]
+    note: "Scope: these reads only. No global fill, no value of χ₉, no quantum read follows. Upper bound dim H¹_rigid(7) ≤ 1472 is from B5 (proved, unaudited)."
+
+  - id: T2-detector-price
+    statement: "For the explicit A12 row at its fixed rank-five point, the direct ordinary-graph measurement is forecast at ~1.97×10³² worker-seconds for the lower quantum words alone and ~7.6×10⁴⁸ worker-seconds including dense calibration algebra; the lower calibration matrix has certified rank ~1.1×10¹⁹."
+    status: derived
+    paper: ["paper 3, Computation 7.1"]
+    evidence: ["ws:loop/two-loop-A/outbox/REPORT-A-0012.md", "ws:loop/two-loop-A/work/A0012-price.json", "ws:loop/two-loop-A/work/A0012-grouped-price.json"]
+    audits: []
+    depends_on: [T2-nine-plane-detector]
+    note: "Extrapolation of the specified implementations from measured kernels; not a lower bound and not an end-to-end measured cost (the strategy audit asks to withhold the latter). Minimum target-specific support is open (INSTR-A-0013)."
+
+  - id: T2-mtheory-prediction
+    statement: "Conditional prediction, not evidence: if flat M-theory has a restored source-dependent BV effective action whose light sector is CJS on the initialized branch, with all nonlocal terms at this order from light loops and all lower Ward identities matched, then [Â₂] = −b³[O] ≠ 0 and π₁₁[Â₂] = −b³π₁₁[O]; given χ₉ = 0 also Q = 160875·Λ(P_unit)."
+    status: conditional
+    paper: ["paper 3, Hypotheses 8.1, Prediction 8.2"]
+    evidence: ["ws:loop/two-loop-A/outbox/REPORT-A-0003.md"]
+    audits: []
+    depends_on: [T2-class-equation, T2-normalization]
+    note: "The implication is elementary; the hypotheses are the content. Failure modes listed in A3."
+
+  - id: T2-torus-zero
+    statement: "Conditional: under common local QAP subtraction on a flat two-torus with full KK tower, periodic spin structure, infrared-safe separation and mass-independent Wilson matching, r₉[Â₂] = 0 absolutely on every nondegenerate nine-plane. Consequently, under these premises, an absolute nonzero r₉[O] would exclude cancellation."
+    status: conditional
+    paper: ["paper 3, Hypotheses 8.3, Theorem 8.4, Corollary 8.5"]
+    evidence: ["ws:work/two-loop-strategy/TWO-LOOP-PROOFS.md", "ws:work/audit-two-loop-strategy/audit_periods.py"]
+    audits: ["ws:work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md (P5, verdict a as an implication)"]
+    depends_on: [T2-class-equation]
+    note: "The implication is audited; the premises are physical inputs. No string input."
+
+  - id: T2-circle-iia-chain
+    statement: "Conditional: with compact QAP on a circle, the perturbative IIA master identity with a regulated source/measure comparison, matched four-wave profiles over the flat moduli and b = b*, a protected ten-plane row gives Φ r₁₀[Â₂] = −b³Φ(O_H) ≠ 0; with geometric scalar transport of the two sextic differences and all-arity local return, r₁₀[Â₂] = −b³[O_H] absolutely; a one-circle variant predicts r₉[O] = 0 absolutely."
+    status: conditional
+    paper: ["paper 3, Prediction 8.6"]
+    evidence: ["ws:work/two-loop-strategy/TWO-LOOP-STRATEGY.md", "ws:work/two-loop-strategy/TWO-LOOP-PROOFS.md"]
+    audits: ["ws:work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md (P6, verdict c: gap for the actual class)"]
+    depends_on: [T2-ten-plane-separation]
+    note: "The audit judged the chain a gap for the actual class: the source/measure and scalar-dependence identifications import restricted M-theory/IIA duality, so the chain cannot count as independent evidence. Even full ten-plane equality would not imply cancellation without an ambient lift."
+
+  - id: T2-six-particle-check
+    statement: "On the specified six-particle NS–NS state, B₂−P₂ = 132255669432375π⁴/8192 and B₃−P₃ = −8817044628825π⁶/57344 are nonzero and 105(B₃−P₃)+π²(B₂−P₂) = 0 exactly; the common IIB contact normalization 3/16384 is confirmed by an independent genus-one string measurement (b_Z = 3/16, two ways) and a genus-two check."
+    status: proved
+    paper: ["paper 3, Computation 8.7"]
+    evidence: ["ws:work/six-particle-check/SIX-PARTICLE-CHECK.md", "ws:work/six-particle-check/FOLLOWUP-NORMALIZATION.md"]
+    audits: []
+    depends_on: [O2-coefficient]
+    note: "Single fresh agent; offline replay reproduced on the project computer. Tests only the two lower (genus 2/3) identifications of T2-circle-iia-chain; not evidence for cancellation."
+
+open:
+  - {id: open-absolute-nine-plane, item: "Decide r₉[O] in the absolute nine-plane complex through 11 slots (INSTR-B-0009 running). Nonzero excludes cancellation under T2-torus-zero; zero gives a plane primitive C_O and its degeneration rows."}
+  - {id: open-detector-measurement, item: "Measure f(r₉π₁₁Â₂) on the guaranteed detector (T2-nine-plane-detector); priced out of reach by direct methods (T2-detector-price). One bounded structural-shortcut attempt (INSTR-A-0013) running."}
+  - {id: open-ambient-lift-space, item: "Dimension of (r₁₀Z¹_ambient ∩ s_H C⁰_H)/(r₁₀ s C⁰_ambient) in the matched truncation; zero would let an absolute ten-plane equality imply cancellation via T2-sixteen-slot-criterion."}
+  - {id: open-seven-completeness, item: "Completeness of the local seven-field tests (≥189 local classes at total boost four); a discriminating seven-field read, or a proof that none exists."}
+  - {id: open-normal-wick-audit, item: "Ordinary CJS source audit of the unmarked normal-Wick prescription (plane primitive B⊥) used to price the detector."}
+
+amend_existing:
+  - id: T2-cancellation-condition
+    proposed_note: "Normalization independently rebuilt by track B (see T2-normalization). The class-level form (T2-class-equation) and the χ₉-independent detector (T2-nine-plane-detector) supersede the need for χ₉ in exclusion arguments; χ₉ remains needed for the scalar form."
+  - id: open-two-loop
+    proposed_note: "See paper 3 and T2-* claims; status unchanged: open."

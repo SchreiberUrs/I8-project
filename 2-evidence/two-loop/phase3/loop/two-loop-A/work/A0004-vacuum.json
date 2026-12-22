@@ -1,0 +1,159 @@
+{
+  "measure": "d^d k d^d l / pi^d; entries multiply pi/epsilon",
+  "scalar": {
+    "1,1,9": "1/362880",
+    "1,2,8": "-1/45360",
+    "1,3,7": "1/12960",
+    "1,4,6": "-1/6480",
+    "1,5,5": "1/5184",
+    "2,2,7": "1/9072",
+    "2,3,6": "-1/5040",
+    "2,4,5": "1/9072",
+    "3,3,5": "1/10080",
+    "3,4,4": "1/22680"
+  },
+  "ibp_identities": 45,
+  "rank_two_hat_344_finite_over_pi": "-1/124740",
+  "bubble_11_over_pi_to_3_halves": "1/6144",
+  "BV_commutator": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      0
+    ]
+  ],
+  "characteristic_monomials_order_G4_p1_p2_p3": {
+    "12": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0
+      ]
+    ],
+    "13": []
+  },
+  "subset_counts": [
+    {
+      "n": 5,
+      "subsets": 32,
+      "binary_join": 243,
+      "inverse_join": 211,
+      "sunset_join": 972,
+      "sunset_plus_inverse": 1183
+    },
+    {
+      "n": 6,
+      "subsets": 64,
+      "binary_join": 729,
+      "inverse_join": 665,
+      "sunset_join": 2916,
+      "sunset_plus_inverse": 3581
+    },
+    {
+      "n": 7,
+      "subsets": 128,
+      "binary_join": 2187,
+      "inverse_join": 2059,
+      "sunset_join": 8748,
+      "sunset_plus_inverse": 10807
+    },
+    {
+      "n": 8,
+      "subsets": 256,
+      "binary_join": 6561,
+      "inverse_join": 6305,
+      "sunset_join": 26244,
+      "sunset_plus_inverse": 32549
+    },
+    {
+      "n": 9,
+      "subsets": 512,
+      "binary_join": 19683,
+      "inverse_join": 19171,
+      "sunset_join": 78732,
+      "sunset_plus_inverse": 97903
+    },
+    {
+      "n": 10,
+      "subsets": 1024,
+      "binary_join": 59049,
+      "inverse_join": 58025,
+      "sunset_join": 236196,
+      "sunset_plus_inverse": 294221
+    },
+    {
+      "n": 11,
+      "subsets": 2048,
+      "binary_join": 177147,
+      "inverse_join": 175099,
+      "sunset_join": 708588,
+      "sunset_plus_inverse": 883687
+    }
+  ],
+  "scalar_kernel_order_triples": {
+    "0": 165,
+    "1": 165,
+    "2": 220,
+    "3": 220,
+    "4": 286
+  },
+  "single_shift_monomials_degree_at_most_20": 121,
+  "track_inputs": {
+    "inbox/INSTR-A-0004.md": "59bb2d621f9184d812097d1b18289b95f71964593a4fa3dedaff241f6936a2cb",
+    "outbox/REPORT-A-0002.md": "b23c93f7e2742ec9e4f532162b6d663124ba69d36e415ffd648657263d550206",
+    "outbox/REPORT-A-0003.md": "becafac1d0710b343ebe6e0bf4ba07e4abf4c5f071de6e817d2dd37e6227c540",
+    "work/A0004_vacuum.py": "719f6128698b1454430647854c1590bf0130d6e1ef41d19cfccb5629a87fb569"
+  },
+  "track_B_inputs": {
+    "outbox/REPORT-B-0003.md": "d196f79030dbd6a6e76a8b27cc4a5a5a4bd18b08e33752c858e4f3988d9bae7b",
+    "outbox/NOTE-B-0004-1.md": "4a60650d4d5b675170aa3cce9fdc3c1f9559a321e9839238b9f5a203f472c6e9",
+    "outbox/NOTE-B-0004-2.md": "01bf0bdeb0abba77ae5fc634d28977f594c2d93a0cdef054e5dd0b85cc6c7024"
+  }
+}

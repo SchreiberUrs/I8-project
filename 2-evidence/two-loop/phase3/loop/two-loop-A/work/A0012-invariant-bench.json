@@ -1,0 +1,12 @@
+{
+  "value": "12985744385924448044697736776627168310870465053419500243516798630775570061566560",
+  "mod65537": 30278,
+  "median_seconds": 0.012927600007969886,
+  "samples": [
+    0.012614900013431907,
+    0.018575299996882677,
+    0.012927600007969886
+  ],
+  "formal_statistical_terms": 576,
+  "scope": "one labelled and fully Bose/Fermi symmetrized H C^4 psi^4 invariant with 18 derivatives, dense 23-bit integer wave entries, setup excluded; verifies fermion exchange and degree scaling"
+}

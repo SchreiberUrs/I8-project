@@ -1,0 +1,8 @@
+{
+  "all_metric_variations_and_mixed_blocks_seconds": 289.1640138999792,
+  "cpu_seconds": 327.453125,
+  "current_solve_seconds": 2.2177711999975145,
+  "full_form_variations_seconds": 30.081301200028975,
+  "independent_controls_and_serialization_seconds": 20.210343099955935,
+  "wall_seconds": 341.67343059997074
+}

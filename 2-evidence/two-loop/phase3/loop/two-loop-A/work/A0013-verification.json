@@ -1,0 +1,27 @@
+{
+  "mode": "quick",
+  "hashes_verified": 187,
+  "manifest_sha256": "a82204dfcde66b850783905ae5ac1850adf8803d8ce846f7a39679bc9c1bd693",
+  "numerical_cross_checks": {
+    "status": "b",
+    "fixed_support": 3198123433590547908,
+    "reordered_support": 612163396093896615,
+    "original_quantum_with_without_B9": [
+      3.603452546202725e+30,
+      3.6061392970991253e+30
+    ],
+    "reordered_quantum_with_without_B9": [
+      7.700772565495654e+29,
+      7.72764007445967e+29
+    ],
+    "separate_four_particle_zero_test_seconds": 49756.585946231615
+  },
+  "fresh_exact_replays": [
+    "A0013-gram-target.json",
+    "A0013-fp-direct-sew.json",
+    "A0013-quartic-null-test.json",
+    "A0013-quartic-shape.json",
+    "A0013-block-price.json"
+  ],
+  "seconds": 38.57769360000384
+}

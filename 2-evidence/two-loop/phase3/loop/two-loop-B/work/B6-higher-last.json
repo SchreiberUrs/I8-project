@@ -1,0 +1,55 @@
+{
+ "one_origin_other_weight_modular": [
+  [
+   1,
+   464
+  ],
+  [
+   2,
+   737
+  ],
+  [
+   3,
+   475
+  ]
+ ],
+ "prime": 1009,
+ "two_origin_unseen": [
+  -935,
+  -385,
+  714,
+  28,
+  546
+ ],
+ "two_origin_high_slot": [
+  {
+   "seed": 1,
+   "value": "7196304589535880",
+   "regular_row": [
+    "-5272018014312",
+    "6401736160236",
+    "4707158941350",
+    "12238613247510",
+    "1882863576540"
+   ]
+  }
+ ],
+ "hardonly_minimal_kernel_coefficients": [
+  7,
+  -12
+ ],
+ "hardonly_on_minimal_and_higher_B": [
+  "0",
+  "0",
+  "-222111625233825792",
+  "21936950640377856"
+ ],
+ "inputs": {
+  "B6-higher-3111-determining.json": "ec590cc8f843b19742341cd01b84e3db4d80b0dae8014bf8966a5bd4816d7a76",
+  "B6-one-origin-higher.json": "818b7b83736c3000eef8f6265ad9f908ac6fa23f58a6ee967a76a0100d4cc410",
+  "B6-two-origin-orders-883.json": "a832d1945679f9da13b84fb2cafd61cfb9888ae8b53d61d09eff7448d1854a85",
+  "B6-higher-3321-localizer-883.json": "d6a6cb6a00a75543bcf667bc5962933e7989296042695052469307205fc5d6d4",
+  "B6-two-origin-higher-883.json": "0f0be82e90aeb197776ecfa81e3466e4775da8447862052952f22090cf4fb0be",
+  "B6_higher_last.py": "44e07da4e2fd66c040e0f0ca67dbde6808c7dc37841105e6a71958aed3e230e7"
+ }
+}

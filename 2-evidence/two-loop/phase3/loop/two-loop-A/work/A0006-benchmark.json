@@ -1,0 +1,68 @@
+{
+  "cpu_count": 12,
+  "platform": "Windows-11-10.0.26100-SP0",
+  "trials": [
+    {
+      "kernel_ns": 195922500,
+      "cpu_ns": 203125000,
+      "peak_RSS_bytes": 42541056,
+      "result": "-59063/20586170500511616",
+      "terms": 1202,
+      "process_ns": 2547122600
+    },
+    {
+      "kernel_ns": 146265000,
+      "cpu_ns": 156250000,
+      "peak_RSS_bytes": 42614784,
+      "result": "-59063/20586170500511616",
+      "terms": 1202,
+      "process_ns": 2908728200
+    },
+    {
+      "kernel_ns": 980518600,
+      "cpu_ns": 531250000,
+      "peak_RSS_bytes": 42360832,
+      "result": "-59063/20586170500511616",
+      "terms": 1202,
+      "process_ns": 11110940500
+    },
+    {
+      "kernel_ns": 150473100,
+      "cpu_ns": 140625000,
+      "peak_RSS_bytes": 42418176,
+      "result": "-59063/20586170500511616",
+      "terms": 1202,
+      "process_ns": 2543211700
+    },
+    {
+      "kernel_ns": 157593000,
+      "cpu_ns": 156250000,
+      "peak_RSS_bytes": 42414080,
+      "result": "-59063/20586170500511616",
+      "terms": 1202,
+      "process_ns": 2840997800
+    },
+    {
+      "kernel_ns": 125834900,
+      "cpu_ns": 125000000,
+      "peak_RSS_bytes": 42401792,
+      "result": "-59063/20586170500511616",
+      "terms": 1202,
+      "process_ns": 2674379300
+    },
+    {
+      "kernel_ns": 172504900,
+      "cpu_ns": 171875000,
+      "peak_RSS_bytes": 42221568,
+      "result": "-59063/20586170500511616",
+      "terms": 1202,
+      "process_ns": 2460989900
+    }
+  ],
+  "median": {
+    "kernel_ns": 157593000,
+    "process_ns": 2674379300,
+    "cpu_ns": 156250000,
+    "peak_RSS_bytes": 42414080
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "B2_factorization": true,
+  "B6_factorization": true,
+  "Psi_nonzero_components": {
+    "0,1,2,3": -1,
+    "0,1,4,5": -1,
+    "0,2,4,10": 1,
+    "0,3,5,10": -1,
+    "1,2,5,10": -1,
+    "1,3,4,10": -1,
+    "2,3,4,5": -1
+  },
+  "J_polynomial": "J^2+J-2 Id=0",
+  "J_trace": 0,
+  "eigenvalue_multiplicities": {
+    "1": 14,
+    "-2": 7
+  },
+  "projected_spinor_action_zero": true,
+  "curvature_formula": "Rhat_W=-2i(2 alpha+J alpha)=-6i Pi14 alpha",
+  "alpha": "alpha_ab=F_ab68+i F_ab69+i F_ab78-F_ab79",
+  "arithmetic": "exact Gaussian integers; all 55 B2 and 462 B6 components and 21 projector columns"
+}

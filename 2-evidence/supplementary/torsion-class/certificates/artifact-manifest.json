@@ -1,0 +1,256 @@
+{
+  "created_utc": "2026-11-17T22:18:53.674546+00:00",
+  "kind": "handoff snapshot; replay timing fields may change on rerun",
+  "files": [
+    {
+      "path": "BRIEF.md",
+      "bytes": 6127,
+      "sha256": "39bbddb75253f63c94e43c58f87a0b7f114b0e511f5413bd14fe4b365cf2cd67"
+    },
+    {
+      "path": "certificates/complex-coordinate-checks.json",
+      "bytes": 442,
+      "sha256": "f08c068251c8de49b36c096a8ee753f77607e111b503951740b0b9b300fb46c3"
+    },
+    {
+      "path": "certificates/free-jet-conventions.json",
+      "bytes": 859,
+      "sha256": "d11c6e5d1126238d803d7c1413160b26ba689888a28e29378163bdf5868e80b5"
+    },
+    {
+      "path": "certificates/free-superalgebra.json",
+      "bytes": 1148,
+      "sha256": "7a083908de529423811ee9f5815fe63a2bcac548780143afa8ad48d481655866"
+    },
+    {
+      "path": "certificates/input-integrity.json",
+      "bytes": 4181,
+      "sha256": "c4871fc23727e947c1fa1e7a2d3df1e04e7109db6b6a313710968ac427156458"
+    },
+    {
+      "path": "certificates/input-manifest.json",
+      "bytes": 12360,
+      "sha256": "11b1c713b97163c945a4f89ebf5ce535a52961b44cf5b192ef70f7ccf79a1b4e"
+    },
+    {
+      "path": "certificates/physical-jet-characters.partial.json",
+      "bytes": 266437,
+      "sha256": "2cfa986f0a67d499f68fe677c86f4d08477505d338ff9e48b4ece88c934c7dc8"
+    },
+    {
+      "path": "certificates/rank-replay.json",
+      "bytes": 516,
+      "sha256": "14866addb8c0344baa4b46160daf887d6abe5bbeb06a87ba38b665f8f1cfd644"
+    },
+    {
+      "path": "certificates/rigidity-summary.json",
+      "bytes": 1309,
+      "sha256": "c456a4d61a9307f47c4c66e08cfc15e0aaac8d932de6d336b1f0a9db86b5d727"
+    },
+    {
+      "path": "certificates/seven-cubic-basis.json",
+      "bytes": 29790,
+      "sha256": "0c5ca2e1c608e63de250e4b5d7c8c6283106c84feb5b1816f0eb61eee2bf4295"
+    },
+    {
+      "path": "certificates/seven-cubic-evaluations.npz",
+      "bytes": 101034,
+      "sha256": "07cbe3840ec79e0fa3415e9e749441406ed25892904e4e7f611aacc7302aa6a7"
+    },
+    {
+      "path": "certificates/seven-cubic-incoming-coordinates.npz",
+      "bytes": 3148,
+      "sha256": "3b0b6e1872c4e7a72abb63b43c4e87bb773a9b1b6e5b56e396fd7f334d350192"
+    },
+    {
+      "path": "certificates/seven-cubic-incoming.json",
+      "bytes": 11740,
+      "sha256": "7afe882f13088829ec8094be5dcddb66be64a49f952ae36ab8b6eb292f17c76d"
+    },
+    {
+      "path": "certificates/seven-cubic-incoming.npz",
+      "bytes": 27833,
+      "sha256": "bb7830aeff25857f51d8529f73887eae2c5c5b27a46403666627b580bb2ce80d"
+    },
+    {
+      "path": "certificates/seven-cubic-rank.json",
+      "bytes": 1690,
+      "sha256": "5126f2379270164d70eb2726da45968eb983cffd4f6064ce793109869fd79147"
+    },
+    {
+      "path": "certificates/seven-form-sectors.json",
+      "bytes": 3678,
+      "sha256": "75f60e0349ccc7499b7cb397023f0e6d227a61bc76f25ff6ab03a4a68e55f790"
+    },
+    {
+      "path": "certificates/seven-quadratic-basis.json",
+      "bytes": 13053,
+      "sha256": "068310ba6656d843c9e41b7451ee24449871ad85fddd7b9fe9a92007a0211e4a"
+    },
+    {
+      "path": "certificates/seven-quadratic-evaluations.npz",
+      "bytes": 4644,
+      "sha256": "1c1a1f55d010ba619191ee7de2b105ac88feb1786d6815f479af2a8c94cdadf0"
+    },
+    {
+      "path": "certificates/seven-quadratic-incoming-coordinates.npz",
+      "bytes": 326,
+      "sha256": "311a37ceecdda640db19ef35d6302c3204c8650d57693aa5ef241f39445b5f16"
+    },
+    {
+      "path": "certificates/seven-quadratic-incoming.json",
+      "bytes": 10709,
+      "sha256": "fda353a22dc7824eccb3b48da49dbf24c7685afed49ae640f0a9240aa60c3e04"
+    },
+    {
+      "path": "certificates/seven-quadratic-rank.json",
+      "bytes": 619,
+      "sha256": "1487e77b64501400e66474d94a25dc1785d8f183e51dc784fc137cc11b33c64f"
+    },
+    {
+      "path": "certificates/seven-quartic-basis.json",
+      "bytes": 5687,
+      "sha256": "e10d355ff9b6f898bfdad76bd6cf74052726dc5d5534e8311925f6372a4766c9"
+    },
+    {
+      "path": "certificates/seven-quartic-evaluations.npz",
+      "bytes": 12521,
+      "sha256": "0f3a9531a2a49f031b351fe8f7f397e16278e956910a86f8bcc7e80de6314c05"
+    },
+    {
+      "path": "certificates/seven-quartic-rank.json",
+      "bytes": 1238,
+      "sha256": "ab8e011b5074180c7961bb2504566d21aade3fe306bc5403786c57cd7f407d54"
+    },
+    {
+      "path": "certificates/source-obstruction.json",
+      "bytes": 1275,
+      "sha256": "4face3fcd370effa5391490241e366fe3f3132125cdef56af33357ceb0b2498e"
+    },
+    {
+      "path": "certificates/spinorial-counts.json",
+      "bytes": 7768,
+      "sha256": "8e293b4ea6e94371a52cec5da5b140f820d75e9b0177ee23ea83211962ee1762"
+    },
+    {
+      "path": "certificates/structural-checks.json",
+      "bytes": 1558,
+      "sha256": "349ec1541648d39350b47d9a5e3ecd849f07ddb666429a50358bfe5665e3e453"
+    },
+    {
+      "path": "handoffs/HANDOFF-FINAL.md",
+      "bytes": 5975,
+      "sha256": "207f791714f2de1a4c6c58c8514e3aae77ce4ad855ef58e03f78378bca28cac8"
+    },
+    {
+      "path": "notes/ACTIVE-COMPUTATION.md",
+      "bytes": 5779,
+      "sha256": "c0023009c54d00a2e7115d9c040c0354b96a945585aea59dbee1a8269826c95b"
+    },
+    {
+      "path": "notes/COMPONENT-STEP.md",
+      "bytes": 9254,
+      "sha256": "009db4532acc11880ebadad8b23ec22b805b4cb9373702defcb58faecd900c85"
+    },
+    {
+      "path": "notes/FILTRATION-LEMMA.md",
+      "bytes": 4161,
+      "sha256": "3f2c0af5e60b537fd10ceaf004df91ff89aab7d87bcc421027916a9c30f74d0a"
+    },
+    {
+      "path": "notes/LITERATURE.md",
+      "bytes": 6560,
+      "sha256": "b9bf91ec88c011a4bc53c104806ff8c95b8d0e92379939fea4d9bd66aecfb0d8"
+    },
+    {
+      "path": "notes/NATURAL-LIFT.md",
+      "bytes": 7734,
+      "sha256": "eb5c874ae572f00c2c7a7552577ceaec6ddee97d6b15eb7171827e272742c7a2"
+    },
+    {
+      "path": "notes/RANK-PROGRESS.md",
+      "bytes": 2927,
+      "sha256": "847b31f66fbbe6923b51af0c886fbb42301415ce4406a2acbbffebcb0e6edc44"
+    },
+    {
+      "path": "scripts/capture_inputs.py",
+      "bytes": 3536,
+      "sha256": "6284a82d04c23b1fa97b0e1a54c57633ba65e5bd442acb29607773524cdf9db4"
+    },
+    {
+      "path": "scripts/check_complex_coordinates.py",
+      "bytes": 2505,
+      "sha256": "0e55b00f37d2455fd9c520bc6dcea86221821cb5cdf14c67724c422b70a66aca"
+    },
+    {
+      "path": "scripts/free_tensor_fixtures.py",
+      "bytes": 6315,
+      "sha256": "b59ece520c381643f522772e4f73da69a759135cd7397a0ffa2659c5292e93a3"
+    },
+    {
+      "path": "scripts/quadratic_fixtures.py",
+      "bytes": 2970,
+      "sha256": "1f87a6774373b4be45dae14b62e1f111b1ff47db10aaf64994903bd1b322025f"
+    },
+    {
+      "path": "scripts/replay_rank_witnesses.py",
+      "bytes": 5245,
+      "sha256": "58ee0e7285a7acd88ce6d1395c1f62e3a95d6637b92929ebb2f1b22f9ce9e7bb"
+    },
+    {
+      "path": "scripts/seven_cubic_incoming.py",
+      "bytes": 2750,
+      "sha256": "230bb2d5bffd80f82089e0799f89a5e13b6d1e2ad2dcffb4591a74417cb2f684"
+    },
+    {
+      "path": "scripts/seven_cubic_probe.py",
+      "bytes": 6446,
+      "sha256": "8101b164ffc341aa25a8d704381c0144ae8af34d030602718d3068196ec95a09"
+    },
+    {
+      "path": "scripts/seven_form_sectors.py",
+      "bytes": 2147,
+      "sha256": "742481fca35020123da622e1ede9c68827652c5da761a0d8ec58481227e3c5c1"
+    },
+    {
+      "path": "scripts/seven_quadratic_probe.py",
+      "bytes": 6847,
+      "sha256": "48892fef2292f09e308a0e59d93b35476fb4ed0d480f1a323d26f3da3d3a9b16"
+    },
+    {
+      "path": "scripts/seven_quartic_probe.py",
+      "bytes": 8127,
+      "sha256": "9c8eff704ec29c6e4b20fa4489b0220345ed9465af8209c79ef5bb80ce060597"
+    },
+    {
+      "path": "scripts/spinorial_counts.py",
+      "bytes": 8173,
+      "sha256": "221422291fa33bcd1def01b0b2df723029c36b9eefb6bef9c4a35a2fa0d14e54"
+    },
+    {
+      "path": "scripts/verify_free_superalgebra.py",
+      "bytes": 3905,
+      "sha256": "c23d26cd48e321cb119fbd937d37f3733749426e29c170dff8afa2dcf5102cc6"
+    },
+    {
+      "path": "scripts/verify_source_obstruction.py",
+      "bytes": 3107,
+      "sha256": "1f5ce2b3ac5aad746e05731cb8e2e9a1e814f26952c6b4e105d1dec217dc40eb"
+    },
+    {
+      "path": "scripts/verify_structure.py",
+      "bytes": 4586,
+      "sha256": "26caa33afbf145cbf2c1594d5dc3cbd052c605871276cf59be7de9b8381c24ae"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 1289,
+      "sha256": "25d1a96a5dee44655e0b0b880a5765f42ce27c4dfad5254592cfb0722b31f1c1"
+    },
+    {
+      "path": "TORSION-CLASS.md",
+      "bytes": 25155,
+      "sha256": "679966411cf3034be28541b5f769bcc71d9fa683667380420691ea38cf7bea6a"
+    }
+  ]
+}

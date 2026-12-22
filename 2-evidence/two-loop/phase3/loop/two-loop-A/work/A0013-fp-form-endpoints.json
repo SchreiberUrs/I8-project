@@ -1,0 +1,14 @@
+{
+  "checks": 63,
+  "trace_sha256": "fa1db8a44bf75b38342bc928334939506fb8984e51e840fc5191fbb56388f6b5",
+  "stripped_after_pinching": {
+    "0": 0,
+    "1": -168,
+    "2": -56,
+    "3": 0,
+    "4": 16,
+    "5": 8
+  },
+  "signed_grade_one_with_trace": -5376,
+  "seconds": 0.7000791000027675
+}

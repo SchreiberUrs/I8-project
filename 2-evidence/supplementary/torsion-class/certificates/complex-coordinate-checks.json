@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "seven-cubic",
+      "domain_rank": 101,
+      "incoming_columns": 27,
+      "coordinate_check": true,
+      "evaluated_BA_zero": true,
+      "prime": 2147483629
+    },
+    {
+      "name": "seven-quadratic",
+      "domain_rank": 17,
+      "incoming_columns": 8,
+      "coordinate_check": true,
+      "evaluated_BA_zero": true,
+      "prime": 2147483629
+    }
+  ]
+}

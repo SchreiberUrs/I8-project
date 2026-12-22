@@ -1,0 +1,139 @@
+{
+  "ordered_daughters": 1002,
+  "daughter_arities": {
+    "3": 45,
+    "4": 120,
+    "5": 210,
+    "6": 252,
+    "7": 210,
+    "8": 120,
+    "9": 45
+  },
+  "negative_hard_pair_charts": 45,
+  "bivector_hard_triple_charts": 10,
+  "forbidden_weight_and_needed_charge_count": {
+    "3": [
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "9": [
+      [
+        22,
+        5
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        26,
+        1
+      ]
+    ],
+    "4": [
+      [
+        6,
+        6
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        12,
+        1
+      ]
+    ],
+    "8": [
+      [
+        18,
+        6
+      ],
+      [
+        20,
+        4
+      ],
+      [
+        22,
+        2
+      ],
+      [
+        24,
+        1
+      ]
+    ],
+    "5": [
+      [
+        10,
+        5
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        14,
+        1
+      ]
+    ],
+    "7": [
+      [
+        16,
+        5
+      ],
+      [
+        18,
+        3
+      ],
+      [
+        20,
+        1
+      ]
+    ],
+    "6": [
+      [
+        12,
+        6
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        18,
+        1
+      ]
+    ]
+  },
+  "exact_bivector_clifford_columns": 4400,
+  "checked_exterior_module_dimensions": [
+    64,
+    1024
+  ],
+  "upper_weights_sha256": "7866888ea511935c3dc0a30610a6d189df46db3e569f73c95cbba3f6ec78fced",
+  "physical_charge_calibration": {
+    "physical_negative_and_positive": 450,
+    "physical_residual": 500,
+    "direct_CJS_state_compositions": 4,
+    "convention": "physical waves: minus B(eps,gamma(h)eta)/2; suspended archived bivector testers: opposite scalar"
+  },
+  "interpretation": "pointwise high-weight component is the explicit signed sum of negative Ward observables. The residual projection supplies pointwise jointness only."
+}

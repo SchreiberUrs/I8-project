@@ -1,0 +1,151 @@
+{
+  "completed_triple_arguments_at_u6_for_6_12": [
+    "7",
+    "-4",
+    "3",
+    "9"
+  ],
+  "constant_control": {
+    "continued_orbit_mean": 0,
+    "ordinary_mean_in_pi": "1/3"
+  },
+  "normalization": "E_u primitive, unoriented, y^u coefficient one; xi(s)=pi^(-s/2) Gamma(s/2) zeta(s)",
+  "scalar_weight_pairs": [
+    {
+      "Fourier_constant_powers": [
+        "-8",
+        "0",
+        "2",
+        "10"
+      ],
+      "casimir_difference": "9",
+      "orbit_meromorphic_order_at_zero": 0,
+      "s": "-7/2",
+      "t": "11/2",
+      "w": 0
+    },
+    {
+      "Fourier_constant_powers": [
+        "-6",
+        "0",
+        "2",
+        "8"
+      ],
+      "casimir_difference": "7",
+      "orbit_meromorphic_order_at_zero": 0,
+      "s": "-5/2",
+      "t": "9/2",
+      "w": 2
+    },
+    {
+      "Fourier_constant_powers": [
+        "-4",
+        "0",
+        "2",
+        "6"
+      ],
+      "casimir_difference": "5",
+      "orbit_meromorphic_order_at_zero": 0,
+      "s": "-3/2",
+      "t": "7/2",
+      "w": 4
+    },
+    {
+      "Fourier_constant_powers": [
+        "-2",
+        "0",
+        "2",
+        "4"
+      ],
+      "casimir_difference": "3",
+      "orbit_meromorphic_order_at_zero": 0,
+      "s": "-1/2",
+      "t": "5/2",
+      "w": 6
+    },
+    {
+      "Fourier_constant_powers": [
+        "0",
+        "2"
+      ],
+      "casimir_difference": "1",
+      "orbit_meromorphic_order_at_zero": -1,
+      "s": "1/2",
+      "t": "3/2",
+      "w": 8
+    },
+    {
+      "Fourier_constant_powers": [
+        "0",
+        "2"
+      ],
+      "casimir_difference": "-1",
+      "orbit_meromorphic_order_at_zero": -1,
+      "s": "3/2",
+      "t": "1/2",
+      "w": 10
+    },
+    {
+      "Fourier_constant_powers": [
+        "-2",
+        "0",
+        "2",
+        "4"
+      ],
+      "casimir_difference": "-3",
+      "orbit_meromorphic_order_at_zero": 0,
+      "s": "5/2",
+      "t": "-1/2",
+      "w": 12
+    },
+    {
+      "Fourier_constant_powers": [
+        "-4",
+        "0",
+        "2",
+        "6"
+      ],
+      "casimir_difference": "-5",
+      "orbit_meromorphic_order_at_zero": 0,
+      "s": "7/2",
+      "t": "-3/2",
+      "w": 14
+    },
+    {
+      "Fourier_constant_powers": [
+        "-6",
+        "0",
+        "2",
+        "8"
+      ],
+      "casimir_difference": "-7",
+      "orbit_meromorphic_order_at_zero": 0,
+      "s": "9/2",
+      "t": "-5/2",
+      "w": 16
+    },
+    {
+      "Fourier_constant_powers": [
+        "-8",
+        "0",
+        "2",
+        "10"
+      ],
+      "casimir_difference": "-9",
+      "orbit_meromorphic_order_at_zero": 0,
+      "s": "11/2",
+      "t": "-7/2",
+      "w": 18
+    }
+  ],
+  "w6_w12_full_Epstein": {
+    "Fourier_y0_in_pi2_zeta3": "-2/135",
+    "continued_orbit_limit_in_pi3_zeta3": "2/405",
+    "ordinary_regularized_mean": 0
+  },
+  "w8_w10_full_Epstein": {
+    "continued_orbit_residue_in_pi3": "-4/9",
+    "finite_coefficient_formula_checks": 12,
+    "ordinary_regularized_mean": 0
+  }
+}

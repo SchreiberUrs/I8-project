@@ -1,0 +1,87 @@
+{
+  "MSbar_rational_finite_per_unit_profile_excluding_scale_log": "271207890944/730458729",
+  "W_one_explicit_soft_residue": "21757952/81081",
+  "chart": "exponential ten-dimensional Einstein metric; h* then diffeomorphism ghost",
+  "cut_point_before_profile_trace_log": "205520896/15625",
+  "cut_sphere_mean_at_D10": "-6799360/3861",
+  "d_mean_dD_at_10": "9547022336/4969107",
+  "evanescent_tensor_finite_per_unit_profile": "76376178688/521756235",
+  "interpolation_nodes": 56,
+  "nonzero_even_monomials": 17,
+  "projected_profile_one_explicit_soft_residue": "2719744/27027",
+  "radion_derivative_one_explicit_soft_residue": "-21757952/81081",
+  "scalar_bubble_residue": "8/105",
+  "single_profile_trace_log_residue": "5439488/81081",
+  "source_Hessian_independent_log_check": "10",
+  "spatial_sphere_dimension_at_10": 8,
+  "tensor_moments": {
+    "0,0,0,0,1": [
+      "-12288",
+      "0"
+    ],
+    "0,0,0,0,2": [
+      "0",
+      "4096"
+    ],
+    "0,0,0,1,1": [
+      "8192",
+      "4096"
+    ],
+    "0,0,1,0,1": [
+      "-12288",
+      "0"
+    ],
+    "0,0,2,0,0": [
+      "12288",
+      "4096"
+    ],
+    "0,1,0,0,1": [
+      "-12288",
+      "0"
+    ],
+    "0,1,1,0,0": [
+      "-73728",
+      "-24576"
+    ],
+    "0,2,0,0,0": [
+      "12288",
+      "4096"
+    ],
+    "1,0,0,0,1": [
+      "-16384",
+      "0"
+    ],
+    "1,0,0,0,2": [
+      "0",
+      "4096/3"
+    ],
+    "1,0,0,1,1": [
+      "8192/3",
+      "4096/3"
+    ],
+    "1,0,1,0,1": [
+      "-4096",
+      "0"
+    ],
+    "1,0,2,0,0": [
+      "4096",
+      "4096/3"
+    ],
+    "1,1,0,0,1": [
+      "-4096",
+      "0"
+    ],
+    "1,1,1,0,0": [
+      "-24576",
+      "-8192"
+    ],
+    "1,2,0,0,0": [
+      "4096",
+      "4096/3"
+    ],
+    "2,0,0,0,1": [
+      "-4096",
+      "0"
+    ]
+  }
+}

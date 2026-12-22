@@ -1,0 +1,617 @@
+{
+  "flux_dimension": 24,
+  "twelve_slope_polarizations": 384,
+  "nontrivial_pure_vertical": 312,
+  "RS_image_ranks": [
+    240,
+    168,
+    109,
+    39,
+    9,
+    0
+  ],
+  "forbidden": [
+    "HCCCCH",
+    "HCCHCH",
+    "HCHCCH",
+    "CCCCCCH",
+    "CCCCHCH",
+    "CCCHCCH",
+    "CCHCCCH",
+    "CCHCHCH",
+    "HCCCCCC",
+    "HCCCCCH",
+    "HCCCHCC",
+    "HCCCHCH",
+    "HCCHCCC",
+    "HCCHCCH",
+    "HCHCCCC",
+    "HCHCCCH",
+    "HCHCHCC",
+    "HCHCHCH",
+    "CCCCCCCC",
+    "CCCCCHCC",
+    "CCCCHCCC",
+    "CCCHCCCC",
+    "CCCHCHCC",
+    "CCHCCCCC",
+    "CCHCCHCC",
+    "CCHCHCCC"
+  ],
+  "older_forbidden": [
+    "HCCCCH",
+    "HCCHCH",
+    "HCHCCH",
+    "CCCCCCH",
+    "CCCCHCH",
+    "CCCHCCH",
+    "CCHCCCH",
+    "CCHCHCH",
+    "HCCCCCC",
+    "HCCCCCH",
+    "HCCCHCC",
+    "HCCCHCH",
+    "HCCHCCC",
+    "HCCHCCH",
+    "HCHCCCC",
+    "HCHCCCH",
+    "HCHCHCC",
+    "HCHCHCH",
+    "CCCCCCCC",
+    "CCCCCHCC",
+    "CCCCHCCC",
+    "CCCHCCCC",
+    "CCCHCHCC",
+    "CCHCCCCC",
+    "CCHCCHCC",
+    "CCHCHCCC"
+  ],
+  "older_survive": [],
+  "live_by_insertions": {
+    "4": 13,
+    "3": 8,
+    "6": 13,
+    "0": 2,
+    "5": 18,
+    "1": 3,
+    "2": 5
+  },
+  "cone_image": {
+    "CC": {
+      "rank": 116,
+      "nnz": 116,
+      "digest": "536e50fdcaf35ef35f7085b76592f79ef874e440ee912b5537f2fef486bd641c"
+    },
+    "CH": {
+      "rank": 54,
+      "nnz": 63,
+      "digest": "0d755b4f6aee098c4328a6b289bc710b8c6acfc183dab306769068f0de14e085"
+    },
+    "HC": {
+      "rank": 134,
+      "nnz": 167,
+      "digest": "8c8d485bfe6b45724743dad1adcbce443b9b358a5a63f0192f19b2c997d2bf67"
+    },
+    "CCC": {
+      "rank": 110,
+      "nnz": 110,
+      "digest": "ec50cdba1fd100342c21a509fa083addbd3a3840f3c8491f32c4f41702a79535"
+    },
+    "CCH": {
+      "rank": 44,
+      "nnz": 53,
+      "digest": "283ca5cc4a6bc20e0a47317e2b50dbc9ffef2581c484a6c9b287f52102b6bc28"
+    },
+    "CHC": {
+      "rank": 105,
+      "nnz": 127,
+      "digest": "d0a87174ae57d5926b496040db1e352a10f3b7cc6c3b9131b29e127190fcd8c8"
+    },
+    "HCC": {
+      "rank": 80,
+      "nnz": 80,
+      "digest": "0386d3c63af2ebca20ab189aca4142b2a307b04d05b0d3e63ab9af7643b7f036"
+    },
+    "HCH": {
+      "rank": 40,
+      "nnz": 49,
+      "digest": "2c13b7e5e82cff5c68080d3f5a40e939f46a8cbaf28481db3af02238610765cb"
+    },
+    "CCCC": {
+      "rank": 80,
+      "nnz": 80,
+      "digest": "0386d3c63af2ebca20ab189aca4142b2a307b04d05b0d3e63ab9af7643b7f036"
+    },
+    "CCCH": {
+      "rank": 40,
+      "nnz": 49,
+      "digest": "2c13b7e5e82cff5c68080d3f5a40e939f46a8cbaf28481db3af02238610765cb"
+    },
+    "CCHC": {
+      "rank": 79,
+      "nnz": 93,
+      "digest": "d9d6ff9ccc61a1a5b16f56421bb027fc79c77f431eb560a8e41fa65547c0b8c4"
+    },
+    "CHCC": {
+      "rank": 80,
+      "nnz": 80,
+      "digest": "0386d3c63af2ebca20ab189aca4142b2a307b04d05b0d3e63ab9af7643b7f036"
+    },
+    "CHCH": {
+      "rank": 40,
+      "nnz": 49,
+      "digest": "2c13b7e5e82cff5c68080d3f5a40e939f46a8cbaf28481db3af02238610765cb"
+    },
+    "HCCC": {
+      "rank": 60,
+      "nnz": 60,
+      "digest": "5392c31f6258e1c1c40195d796a28ac1012d30190e20d3032d518fbc598041dc"
+    },
+    "HCCH": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "1f7e8e72e91ae9fc15d82a89df186ff52e74de3fd0a66e15314b39ef28306b71"
+    },
+    "HCHC": {
+      "rank": 60,
+      "nnz": 71,
+      "digest": "7fe1151f48d95b2ec3c638959d5bf69a67d1ca24ef22e4a2644c12cacbdf519c"
+    },
+    "CCCCC": {
+      "rank": 60,
+      "nnz": 60,
+      "digest": "5392c31f6258e1c1c40195d796a28ac1012d30190e20d3032d518fbc598041dc"
+    },
+    "CCCCH": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "1f7e8e72e91ae9fc15d82a89df186ff52e74de3fd0a66e15314b39ef28306b71"
+    },
+    "CCCHC": {
+      "rank": 60,
+      "nnz": 71,
+      "digest": "7fe1151f48d95b2ec3c638959d5bf69a67d1ca24ef22e4a2644c12cacbdf519c"
+    },
+    "CCHCC": {
+      "rank": 60,
+      "nnz": 60,
+      "digest": "5392c31f6258e1c1c40195d796a28ac1012d30190e20d3032d518fbc598041dc"
+    },
+    "CCHCH": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "1f7e8e72e91ae9fc15d82a89df186ff52e74de3fd0a66e15314b39ef28306b71"
+    },
+    "CHCCC": {
+      "rank": 60,
+      "nnz": 60,
+      "digest": "5392c31f6258e1c1c40195d796a28ac1012d30190e20d3032d518fbc598041dc"
+    },
+    "CHCCH": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "1f7e8e72e91ae9fc15d82a89df186ff52e74de3fd0a66e15314b39ef28306b71"
+    },
+    "CHCHC": {
+      "rank": 60,
+      "nnz": 71,
+      "digest": "7fe1151f48d95b2ec3c638959d5bf69a67d1ca24ef22e4a2644c12cacbdf519c"
+    },
+    "HCCCC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "HCCCH": {
+      "rank": 15,
+      "nnz": 15,
+      "digest": "fed1e5c68f149523fff1f68a9c303a96221abd66bc7b4f10c1bd89be44183c10"
+    },
+    "HCCHC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "HCHCC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "HCHCH": {
+      "rank": 15,
+      "nnz": 15,
+      "digest": "fed1e5c68f149523fff1f68a9c303a96221abd66bc7b4f10c1bd89be44183c10"
+    },
+    "CCCCCC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "CCCCCH": {
+      "rank": 15,
+      "nnz": 15,
+      "digest": "fed1e5c68f149523fff1f68a9c303a96221abd66bc7b4f10c1bd89be44183c10"
+    },
+    "CCCCHC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "CCCHCC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "CCCHCH": {
+      "rank": 15,
+      "nnz": 15,
+      "digest": "fed1e5c68f149523fff1f68a9c303a96221abd66bc7b4f10c1bd89be44183c10"
+    },
+    "CCHCCC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "CCHCCH": {
+      "rank": 15,
+      "nnz": 15,
+      "digest": "fed1e5c68f149523fff1f68a9c303a96221abd66bc7b4f10c1bd89be44183c10"
+    },
+    "CCHCHC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "CHCCCC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "CHCCCH": {
+      "rank": 15,
+      "nnz": 15,
+      "digest": "fed1e5c68f149523fff1f68a9c303a96221abd66bc7b4f10c1bd89be44183c10"
+    },
+    "CHCCHC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "CHCHCC": {
+      "rank": 20,
+      "nnz": 20,
+      "digest": "cdf79758a269d26c37a9534766bebed5f07e809c2e6eb603e8eb9d8d4ac56a65"
+    },
+    "CHCHCH": {
+      "rank": 15,
+      "nnz": 15,
+      "digest": "fed1e5c68f149523fff1f68a9c303a96221abd66bc7b4f10c1bd89be44183c10"
+    },
+    "HCCCCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "HCCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCCCHC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "HCCHCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "HCCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCHCCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "HCHCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCHCHC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CCCCCCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CCCCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCCCHC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CCCCHCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CCCCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCHCCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CCCHCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCHCHC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CCHCCCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CCHCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCHCCHC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CCHCHCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CCHCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCCCCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CHCCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCCCHC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CHCCHCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CHCCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCHCCC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "CHCHCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCHCHC": {
+      "rank": 10,
+      "nnz": 10,
+      "digest": "ea05b51ec132e19d4469912c58953aefb9b22b344f75781e1d571dc2a6bfdce6"
+    },
+    "HCCCCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCCCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCCCHCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCCCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCCHCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCCHCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCHCCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCHCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCHCHCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "HCHCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCCCCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCCCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCCCHCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCCCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCCHCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCCHCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCHCCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCHCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCHCHCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCCHCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCHCCCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCHCCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCHCCHCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCHCCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCHCHCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CCHCHCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCCCCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCCCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCCCHCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCCCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCCHCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCCHCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCHCCCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCHCCCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCHCHCC": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "CHCHCHCH": {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "seconds": 10.760664600005839
+}

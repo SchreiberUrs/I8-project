@@ -1,0 +1,5202 @@
+{
+  "flavours": 7,
+  "prime": 65521,
+  "all_ranks": [
+    {
+      "weight": [
+        0,
+        0
+      ],
+      "dimension": 1,
+      "tests_per_character": 1,
+      "ranks_even_odd_twist": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "total_ranks": [
+        1,
+        1
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        1,
+        0
+      ],
+      "dimension": 5,
+      "tests_per_character": 5,
+      "ranks_even_odd_twist": [
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "total_ranks": [
+        5,
+        5
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        1,
+        1
+      ],
+      "dimension": 10,
+      "tests_per_character": 10,
+      "ranks_even_odd_twist": [
+        [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      "total_ranks": [
+        10,
+        10
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        2,
+        0
+      ],
+      "dimension": 14,
+      "tests_per_character": 14,
+      "ranks_even_odd_twist": [
+        [
+          2,
+          2,
+          3,
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          2,
+          3,
+          2,
+          3,
+          2
+        ]
+      ],
+      "total_ranks": [
+        14,
+        14
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        2,
+        1
+      ],
+      "dimension": 35,
+      "tests_per_character": 18,
+      "ranks_even_odd_twist": [
+        [
+          6,
+          6,
+          6,
+          5,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6,
+          5,
+          6,
+          6
+        ]
+      ],
+      "total_ranks": [
+        35,
+        35
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        2,
+        2
+      ],
+      "dimension": 35,
+      "tests_per_character": 18,
+      "ranks_even_odd_twist": [
+        [
+          7,
+          5,
+          6,
+          6,
+          6,
+          5
+        ],
+        [
+          7,
+          5,
+          6,
+          6,
+          6,
+          5
+        ]
+      ],
+      "total_ranks": [
+        35,
+        35
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        3,
+        0
+      ],
+      "dimension": 30,
+      "tests_per_character": 17,
+      "ranks_even_odd_twist": [
+        [
+          6,
+          5,
+          4,
+          6,
+          4,
+          5
+        ],
+        [
+          6,
+          5,
+          4,
+          6,
+          4,
+          5
+        ]
+      ],
+      "total_ranks": [
+        30,
+        30
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        3,
+        1
+      ],
+      "dimension": 81,
+      "tests_per_character": 26,
+      "ranks_even_odd_twist": [
+        [
+          13,
+          14,
+          13,
+          14,
+          13,
+          14
+        ],
+        [
+          13,
+          14,
+          13,
+          14,
+          13,
+          14
+        ]
+      ],
+      "total_ranks": [
+        81,
+        81
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        3,
+        2
+      ],
+      "dimension": 105,
+      "tests_per_character": 30,
+      "ranks_even_odd_twist": [
+        [
+          16,
+          18,
+          18,
+          17,
+          18,
+          18
+        ],
+        [
+          16,
+          18,
+          18,
+          17,
+          18,
+          18
+        ]
+      ],
+      "total_ranks": [
+        105,
+        105
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        3,
+        3
+      ],
+      "dimension": 84,
+      "tests_per_character": 26,
+      "ranks_even_odd_twist": [
+        [
+          14,
+          14,
+          13,
+          16,
+          13,
+          14
+        ],
+        [
+          14,
+          14,
+          13,
+          16,
+          13,
+          14
+        ]
+      ],
+      "total_ranks": [
+        84,
+        84
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        4,
+        0
+      ],
+      "dimension": 55,
+      "tests_per_character": 22,
+      "ranks_even_odd_twist": [
+        [
+          9,
+          9,
+          10,
+          8,
+          10,
+          9
+        ],
+        [
+          9,
+          9,
+          10,
+          8,
+          10,
+          9
+        ]
+      ],
+      "total_ranks": [
+        55,
+        55
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        4,
+        1
+      ],
+      "dimension": 154,
+      "tests_per_character": 38,
+      "ranks_even_odd_twist": [
+        [
+          26,
+          25,
+          26,
+          26,
+          26,
+          25
+        ],
+        [
+          26,
+          25,
+          26,
+          26,
+          26,
+          25
+        ]
+      ],
+      "total_ranks": [
+        154,
+        154
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        4,
+        2
+      ],
+      "dimension": 220,
+      "tests_per_character": 49,
+      "ranks_even_odd_twist": [
+        [
+          38,
+          36,
+          37,
+          36,
+          37,
+          36
+        ],
+        [
+          38,
+          36,
+          37,
+          36,
+          37,
+          36
+        ]
+      ],
+      "total_ranks": [
+        220,
+        220
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        4,
+        3
+      ],
+      "dimension": 231,
+      "tests_per_character": 51,
+      "ranks_even_odd_twist": [
+        [
+          38,
+          39,
+          39,
+          37,
+          39,
+          39
+        ],
+        [
+          38,
+          39,
+          39,
+          37,
+          39,
+          39
+        ]
+      ],
+      "total_ranks": [
+        231,
+        231
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        4,
+        4
+      ],
+      "dimension": 165,
+      "tests_per_character": 40,
+      "ranks_even_odd_twist": [
+        [
+          29,
+          26,
+          28,
+          28,
+          28,
+          26
+        ],
+        [
+          29,
+          26,
+          28,
+          28,
+          28,
+          26
+        ]
+      ],
+      "total_ranks": [
+        165,
+        165
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        5,
+        0
+      ],
+      "dimension": 91,
+      "tests_per_character": 28,
+      "ranks_even_odd_twist": [
+        [
+          14,
+          16,
+          15,
+          15,
+          15,
+          16
+        ],
+        [
+          14,
+          16,
+          15,
+          15,
+          15,
+          16
+        ]
+      ],
+      "total_ranks": [
+        91,
+        91
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        5,
+        1
+      ],
+      "dimension": 260,
+      "tests_per_character": 56,
+      "ranks_even_odd_twist": [
+        [
+          42,
+          44,
+          43,
+          44,
+          43,
+          44
+        ],
+        [
+          42,
+          44,
+          43,
+          44,
+          43,
+          44
+        ]
+      ],
+      "total_ranks": [
+        260,
+        260
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        5,
+        2
+      ],
+      "dimension": 390,
+      "tests_per_character": 77,
+      "ranks_even_odd_twist": [
+        [
+          66,
+          65,
+          64,
+          66,
+          64,
+          65
+        ],
+        [
+          66,
+          65,
+          64,
+          66,
+          64,
+          65
+        ]
+      ],
+      "total_ranks": [
+        390,
+        390
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        5,
+        3
+      ],
+      "dimension": 455,
+      "tests_per_character": 88,
+      "ranks_even_odd_twist": [
+        [
+          75,
+          77,
+          75,
+          76,
+          75,
+          77
+        ],
+        [
+          75,
+          77,
+          75,
+          76,
+          75,
+          77
+        ]
+      ],
+      "total_ranks": [
+        455,
+        455
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        5,
+        4
+      ],
+      "dimension": 429,
+      "tests_per_character": 84,
+      "ranks_even_odd_twist": [
+        [
+          70,
+          72,
+          72,
+          71,
+          72,
+          72
+        ],
+        [
+          70,
+          72,
+          72,
+          71,
+          72,
+          72
+        ]
+      ],
+      "total_ranks": [
+        429,
+        429
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        5,
+        5
+      ],
+      "dimension": 286,
+      "tests_per_character": 60,
+      "ranks_even_odd_twist": [
+        [
+          48,
+          48,
+          46,
+          50,
+          46,
+          48
+        ],
+        [
+          48,
+          48,
+          46,
+          50,
+          46,
+          48
+        ]
+      ],
+      "total_ranks": [
+        286,
+        286
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        6,
+        0
+      ],
+      "dimension": 140,
+      "tests_per_character": 36,
+      "ranks_even_odd_twist": [
+        [
+          26,
+          22,
+          23,
+          24,
+          23,
+          22
+        ],
+        [
+          26,
+          22,
+          23,
+          24,
+          23,
+          22
+        ]
+      ],
+      "total_ranks": [
+        140,
+        140
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        6,
+        1
+      ],
+      "dimension": 405,
+      "tests_per_character": 80,
+      "ranks_even_odd_twist": [
+        [
+          68,
+          67,
+          68,
+          67,
+          68,
+          67
+        ],
+        [
+          68,
+          67,
+          68,
+          67,
+          68,
+          67
+        ]
+      ],
+      "total_ranks": [
+        405,
+        405
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        6,
+        2
+      ],
+      "dimension": 625,
+      "tests_per_character": 117,
+      "ranks_even_odd_twist": [
+        [
+          103,
+          104,
+          106,
+          102,
+          106,
+          104
+        ],
+        [
+          103,
+          104,
+          106,
+          102,
+          106,
+          104
+        ]
+      ],
+      "total_ranks": [
+        625,
+        625
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        6,
+        3
+      ],
+      "dimension": 770,
+      "tests_per_character": 141,
+      "ranks_even_odd_twist": [
+        [
+          130,
+          127,
+          128,
+          130,
+          128,
+          127
+        ],
+        [
+          130,
+          127,
+          128,
+          130,
+          128,
+          127
+        ]
+      ],
+      "total_ranks": [
+        770,
+        770
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        6,
+        4
+      ],
+      "dimension": 810,
+      "tests_per_character": 147,
+      "ranks_even_odd_twist": [
+        [
+          136,
+          134,
+          136,
+          134,
+          136,
+          134
+        ],
+        [
+          136,
+          134,
+          136,
+          134,
+          136,
+          134
+        ]
+      ],
+      "total_ranks": [
+        810,
+        810
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        6,
+        5
+      ],
+      "dimension": 715,
+      "tests_per_character": 132,
+      "ranks_even_odd_twist": [
+        [
+          118,
+          120,
+          120,
+          117,
+          120,
+          120
+        ],
+        [
+          118,
+          120,
+          120,
+          117,
+          120,
+          120
+        ]
+      ],
+      "total_ranks": [
+        715,
+        715
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        6,
+        6
+      ],
+      "dimension": 455,
+      "tests_per_character": 88,
+      "ranks_even_odd_twist": [
+        [
+          79,
+          74,
+          76,
+          76,
+          76,
+          74
+        ],
+        [
+          79,
+          74,
+          76,
+          76,
+          76,
+          74
+        ]
+      ],
+      "total_ranks": [
+        455,
+        455
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        7,
+        0
+      ],
+      "dimension": 204,
+      "tests_per_character": 46,
+      "ranks_even_odd_twist": [
+        [
+          32,
+          35,
+          34,
+          34,
+          34,
+          35
+        ],
+        [
+          32,
+          35,
+          34,
+          34,
+          34,
+          35
+        ]
+      ],
+      "total_ranks": [
+        204,
+        204
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        7,
+        1
+      ],
+      "dimension": 595,
+      "tests_per_character": 112,
+      "ranks_even_odd_twist": [
+        [
+          99,
+          100,
+          98,
+          100,
+          98,
+          100
+        ],
+        [
+          99,
+          100,
+          98,
+          100,
+          98,
+          100
+        ]
+      ],
+      "total_ranks": [
+        595,
+        595
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        7,
+        2
+      ],
+      "dimension": 935,
+      "tests_per_character": 168,
+      "ranks_even_odd_twist": [
+        [
+          156,
+          156,
+          155,
+          157,
+          155,
+          156
+        ],
+        [
+          156,
+          156,
+          155,
+          157,
+          155,
+          156
+        ]
+      ],
+      "total_ranks": [
+        935,
+        935
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        7,
+        3
+      ],
+      "dimension": 1190,
+      "tests_per_character": 211,
+      "ranks_even_odd_twist": [
+        [
+          196,
+          200,
+          198,
+          198,
+          198,
+          200
+        ],
+        [
+          196,
+          200,
+          198,
+          198,
+          198,
+          200
+        ]
+      ],
+      "total_ranks": [
+        1190,
+        1190
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        7,
+        4
+      ],
+      "dimension": 1326,
+      "tests_per_character": 233,
+      "ranks_even_odd_twist": [
+        [
+          222,
+          221,
+          220,
+          222,
+          220,
+          221
+        ],
+        [
+          222,
+          221,
+          220,
+          222,
+          220,
+          221
+        ]
+      ],
+      "total_ranks": [
+        1326,
+        1326
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        7,
+        5
+      ],
+      "dimension": 1309,
+      "tests_per_character": 231,
+      "ranks_even_odd_twist": [
+        [
+          217,
+          219,
+          217,
+          220,
+          217,
+          219
+        ],
+        [
+          217,
+          219,
+          217,
+          220,
+          217,
+          219
+        ]
+      ],
+      "total_ranks": [
+        1309,
+        1309
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        7,
+        6
+      ],
+      "dimension": 1105,
+      "tests_per_character": 197,
+      "ranks_even_odd_twist": [
+        [
+          182,
+          185,
+          185,
+          183,
+          185,
+          185
+        ],
+        [
+          182,
+          185,
+          185,
+          183,
+          185,
+          185
+        ]
+      ],
+      "total_ranks": [
+        1105,
+        1105
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        7,
+        7
+      ],
+      "dimension": 680,
+      "tests_per_character": 126,
+      "ranks_even_odd_twist": [
+        [
+          114,
+          114,
+          111,
+          116,
+          111,
+          114
+        ],
+        [
+          114,
+          114,
+          111,
+          116,
+          111,
+          114
+        ]
+      ],
+      "total_ranks": [
+        680,
+        680
+      ],
+      "mask_size": 0
+    },
+    {
+      "weight": [
+        0,
+        0
+      ],
+      "mask_size": 1,
+      "dimension": 1,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 1,
+      "rank_blocks": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "total_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "weight": [
+        1,
+        0
+      ],
+      "mask_size": 1,
+      "dimension": 5,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 5,
+      "rank_blocks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "total_ranks": [
+        5,
+        5
+      ]
+    },
+    {
+      "weight": [
+        1,
+        1
+      ],
+      "mask_size": 1,
+      "dimension": 10,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 10,
+      "rank_blocks": [
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "total_ranks": [
+        10,
+        10
+      ]
+    },
+    {
+      "weight": [
+        2,
+        0
+      ],
+      "mask_size": 1,
+      "dimension": 14,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 14,
+      "rank_blocks": [
+        [
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "total_ranks": [
+        14,
+        14
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1
+      ],
+      "mask_size": 1,
+      "dimension": 35,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 20,
+      "rank_blocks": [
+        [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      ],
+      "total_ranks": [
+        35,
+        35
+      ]
+    },
+    {
+      "weight": [
+        2,
+        2
+      ],
+      "mask_size": 1,
+      "dimension": 35,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 20,
+      "rank_blocks": [
+        [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      ],
+      "total_ranks": [
+        35,
+        35
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0
+      ],
+      "mask_size": 1,
+      "dimension": 30,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 19,
+      "rank_blocks": [
+        [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      ],
+      "total_ranks": [
+        30,
+        30
+      ]
+    },
+    {
+      "weight": [
+        3,
+        1
+      ],
+      "mask_size": 1,
+      "dimension": 81,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 30,
+      "rank_blocks": [
+        [
+          17,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          17,
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "total_ranks": [
+        81,
+        81
+      ]
+    },
+    {
+      "weight": [
+        3,
+        2
+      ],
+      "mask_size": 1,
+      "dimension": 105,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 34,
+      "rank_blocks": [
+        [
+          21,
+          21,
+          21,
+          21,
+          21
+        ],
+        [
+          21,
+          21,
+          21,
+          21,
+          21
+        ]
+      ],
+      "total_ranks": [
+        105,
+        105
+      ]
+    },
+    {
+      "weight": [
+        3,
+        3
+      ],
+      "mask_size": 1,
+      "dimension": 84,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 30,
+      "rank_blocks": [
+        [
+          16,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          16,
+          17,
+          17,
+          17,
+          17
+        ]
+      ],
+      "total_ranks": [
+        84,
+        84
+      ]
+    },
+    {
+      "weight": [
+        4,
+        0
+      ],
+      "mask_size": 1,
+      "dimension": 55,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 24,
+      "rank_blocks": [
+        [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          11,
+          11,
+          11
+        ]
+      ],
+      "total_ranks": [
+        55,
+        55
+      ]
+    },
+    {
+      "weight": [
+        4,
+        1
+      ],
+      "mask_size": 1,
+      "dimension": 154,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 44,
+      "rank_blocks": [
+        [
+          30,
+          31,
+          31,
+          31,
+          31
+        ],
+        [
+          30,
+          31,
+          31,
+          31,
+          31
+        ]
+      ],
+      "total_ranks": [
+        154,
+        154
+      ]
+    },
+    {
+      "weight": [
+        4,
+        2
+      ],
+      "mask_size": 1,
+      "dimension": 220,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 57,
+      "rank_blocks": [
+        [
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        [
+          44,
+          44,
+          44,
+          44,
+          44
+        ]
+      ],
+      "total_ranks": [
+        220,
+        220
+      ]
+    },
+    {
+      "weight": [
+        4,
+        3
+      ],
+      "mask_size": 1,
+      "dimension": 231,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 60,
+      "rank_blocks": [
+        [
+          47,
+          46,
+          46,
+          46,
+          46
+        ],
+        [
+          47,
+          46,
+          46,
+          46,
+          46
+        ]
+      ],
+      "total_ranks": [
+        231,
+        231
+      ]
+    },
+    {
+      "weight": [
+        4,
+        4
+      ],
+      "mask_size": 1,
+      "dimension": 165,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 46,
+      "rank_blocks": [
+        [
+          33,
+          33,
+          33,
+          33,
+          33
+        ],
+        [
+          33,
+          33,
+          33,
+          33,
+          33
+        ]
+      ],
+      "total_ranks": [
+        165,
+        165
+      ]
+    },
+    {
+      "weight": [
+        5,
+        0
+      ],
+      "mask_size": 1,
+      "dimension": 91,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 32,
+      "rank_blocks": [
+        [
+          19,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          19,
+          18,
+          18,
+          18,
+          18
+        ]
+      ],
+      "total_ranks": [
+        91,
+        91
+      ]
+    },
+    {
+      "weight": [
+        5,
+        1
+      ],
+      "mask_size": 1,
+      "dimension": 260,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 65,
+      "rank_blocks": [
+        [
+          52,
+          52,
+          52,
+          52,
+          52
+        ],
+        [
+          52,
+          52,
+          52,
+          52,
+          52
+        ]
+      ],
+      "total_ranks": [
+        260,
+        260
+      ]
+    },
+    {
+      "weight": [
+        5,
+        2
+      ],
+      "mask_size": 1,
+      "dimension": 390,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 91,
+      "rank_blocks": [
+        [
+          78,
+          78,
+          78,
+          78,
+          78
+        ],
+        [
+          78,
+          78,
+          78,
+          78,
+          78
+        ]
+      ],
+      "total_ranks": [
+        390,
+        390
+      ]
+    },
+    {
+      "weight": [
+        5,
+        3
+      ],
+      "mask_size": 1,
+      "dimension": 455,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 104,
+      "rank_blocks": [
+        [
+          91,
+          91,
+          91,
+          91,
+          91
+        ],
+        [
+          91,
+          91,
+          91,
+          91,
+          91
+        ]
+      ],
+      "total_ranks": [
+        455,
+        455
+      ]
+    },
+    {
+      "weight": [
+        5,
+        4
+      ],
+      "mask_size": 1,
+      "dimension": 429,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 99,
+      "rank_blocks": [
+        [
+          85,
+          86,
+          86,
+          86,
+          86
+        ],
+        [
+          85,
+          86,
+          86,
+          86,
+          86
+        ]
+      ],
+      "total_ranks": [
+        429,
+        429
+      ]
+    },
+    {
+      "weight": [
+        5,
+        5
+      ],
+      "mask_size": 1,
+      "dimension": 286,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 71,
+      "rank_blocks": [
+        [
+          58,
+          57,
+          57,
+          57,
+          57
+        ],
+        [
+          58,
+          57,
+          57,
+          57,
+          57
+        ]
+      ],
+      "total_ranks": [
+        286,
+        286
+      ]
+    },
+    {
+      "weight": [
+        6,
+        0
+      ],
+      "mask_size": 1,
+      "dimension": 140,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 41,
+      "rank_blocks": [
+        [
+          28,
+          28,
+          28,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          28,
+          28,
+          28
+        ]
+      ],
+      "total_ranks": [
+        140,
+        140
+      ]
+    },
+    {
+      "weight": [
+        6,
+        1
+      ],
+      "mask_size": 1,
+      "dimension": 405,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 94,
+      "rank_blocks": [
+        [
+          81,
+          81,
+          81,
+          81,
+          81
+        ],
+        [
+          81,
+          81,
+          81,
+          81,
+          81
+        ]
+      ],
+      "total_ranks": [
+        405,
+        405
+      ]
+    },
+    {
+      "weight": [
+        6,
+        2
+      ],
+      "mask_size": 1,
+      "dimension": 625,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 138,
+      "rank_blocks": [
+        [
+          125,
+          125,
+          125,
+          125,
+          125
+        ],
+        [
+          125,
+          125,
+          125,
+          125,
+          125
+        ]
+      ],
+      "total_ranks": [
+        625,
+        625
+      ]
+    },
+    {
+      "weight": [
+        6,
+        3
+      ],
+      "mask_size": 1,
+      "dimension": 770,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 167,
+      "rank_blocks": [
+        [
+          154,
+          154,
+          154,
+          154,
+          154
+        ],
+        [
+          154,
+          154,
+          154,
+          154,
+          154
+        ]
+      ],
+      "total_ranks": [
+        770,
+        770
+      ]
+    },
+    {
+      "weight": [
+        6,
+        4
+      ],
+      "mask_size": 1,
+      "dimension": 810,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 175,
+      "rank_blocks": [
+        [
+          162,
+          162,
+          162,
+          162,
+          162
+        ],
+        [
+          162,
+          162,
+          162,
+          162,
+          162
+        ]
+      ],
+      "total_ranks": [
+        810,
+        810
+      ]
+    },
+    {
+      "weight": [
+        6,
+        5
+      ],
+      "mask_size": 1,
+      "dimension": 715,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 156,
+      "rank_blocks": [
+        [
+          143,
+          143,
+          143,
+          143,
+          143
+        ],
+        [
+          143,
+          143,
+          143,
+          143,
+          143
+        ]
+      ],
+      "total_ranks": [
+        715,
+        715
+      ]
+    },
+    {
+      "weight": [
+        6,
+        6
+      ],
+      "mask_size": 1,
+      "dimension": 455,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 104,
+      "rank_blocks": [
+        [
+          91,
+          91,
+          91,
+          91,
+          91
+        ],
+        [
+          91,
+          91,
+          91,
+          91,
+          91
+        ]
+      ],
+      "total_ranks": [
+        455,
+        455
+      ]
+    },
+    {
+      "weight": [
+        7,
+        0
+      ],
+      "mask_size": 1,
+      "dimension": 204,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 54,
+      "rank_blocks": [
+        [
+          40,
+          41,
+          41,
+          41,
+          41
+        ],
+        [
+          40,
+          41,
+          41,
+          41,
+          41
+        ]
+      ],
+      "total_ranks": [
+        204,
+        204
+      ]
+    },
+    {
+      "weight": [
+        7,
+        1
+      ],
+      "mask_size": 1,
+      "dimension": 595,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 132,
+      "rank_blocks": [
+        [
+          119,
+          119,
+          119,
+          119,
+          119
+        ],
+        [
+          119,
+          119,
+          119,
+          119,
+          119
+        ]
+      ],
+      "total_ranks": [
+        595,
+        595
+      ]
+    },
+    {
+      "weight": [
+        7,
+        2
+      ],
+      "mask_size": 1,
+      "dimension": 935,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 200,
+      "rank_blocks": [
+        [
+          187,
+          187,
+          187,
+          187,
+          187
+        ],
+        [
+          187,
+          187,
+          187,
+          187,
+          187
+        ]
+      ],
+      "total_ranks": [
+        935,
+        935
+      ]
+    },
+    {
+      "weight": [
+        7,
+        3
+      ],
+      "mask_size": 1,
+      "dimension": 1190,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 251,
+      "rank_blocks": [
+        [
+          238,
+          238,
+          238,
+          238,
+          238
+        ],
+        [
+          238,
+          238,
+          238,
+          238,
+          238
+        ]
+      ],
+      "total_ranks": [
+        1190,
+        1190
+      ]
+    },
+    {
+      "weight": [
+        7,
+        4
+      ],
+      "mask_size": 1,
+      "dimension": 1326,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 279,
+      "rank_blocks": [
+        [
+          266,
+          265,
+          265,
+          265,
+          265
+        ],
+        [
+          266,
+          265,
+          265,
+          265,
+          265
+        ]
+      ],
+      "total_ranks": [
+        1326,
+        1326
+      ]
+    },
+    {
+      "weight": [
+        7,
+        5
+      ],
+      "mask_size": 1,
+      "dimension": 1309,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 275,
+      "rank_blocks": [
+        [
+          261,
+          262,
+          262,
+          262,
+          262
+        ],
+        [
+          261,
+          262,
+          262,
+          262,
+          262
+        ]
+      ],
+      "total_ranks": [
+        1309,
+        1309
+      ]
+    },
+    {
+      "weight": [
+        7,
+        6
+      ],
+      "mask_size": 1,
+      "dimension": 1105,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 234,
+      "rank_blocks": [
+        [
+          221,
+          221,
+          221,
+          221,
+          221
+        ],
+        [
+          221,
+          221,
+          221,
+          221,
+          221
+        ]
+      ],
+      "total_ranks": [
+        1105,
+        1105
+      ]
+    },
+    {
+      "weight": [
+        7,
+        7
+      ],
+      "mask_size": 1,
+      "dimension": 680,
+      "projected_group_orders": [
+        1,
+        5
+      ],
+      "sample_count": 149,
+      "rank_blocks": [
+        [
+          136,
+          136,
+          136,
+          136,
+          136
+        ],
+        [
+          136,
+          136,
+          136,
+          136,
+          136
+        ]
+      ],
+      "total_ranks": [
+        680,
+        680
+      ]
+    },
+    {
+      "weight": [
+        0,
+        0
+      ],
+      "mask_size": 2,
+      "dimension": 1,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 1,
+      "rank_blocks": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "total_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "weight": [
+        1,
+        0
+      ],
+      "mask_size": 2,
+      "dimension": 5,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 5,
+      "rank_blocks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "total_ranks": [
+        5,
+        5
+      ]
+    },
+    {
+      "weight": [
+        1,
+        1
+      ],
+      "mask_size": 2,
+      "dimension": 10,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 10,
+      "rank_blocks": [
+        [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "total_ranks": [
+        10,
+        10
+      ]
+    },
+    {
+      "weight": [
+        2,
+        0
+      ],
+      "mask_size": 2,
+      "dimension": 14,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 14,
+      "rank_blocks": [
+        [
+          3,
+          2,
+          3,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "total_ranks": [
+        14,
+        14
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1
+      ],
+      "mask_size": 2,
+      "dimension": 35,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 18,
+      "rank_blocks": [
+        [
+          5,
+          5,
+          5,
+          5,
+          3,
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          5,
+          5,
+          3,
+          4,
+          4,
+          4
+        ]
+      ],
+      "total_ranks": [
+        35,
+        35
+      ]
+    },
+    {
+      "weight": [
+        2,
+        2
+      ],
+      "mask_size": 2,
+      "dimension": 35,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 18,
+      "rank_blocks": [
+        [
+          5,
+          4,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "total_ranks": [
+        35,
+        35
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0
+      ],
+      "mask_size": 2,
+      "dimension": 30,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 17,
+      "rank_blocks": [
+        [
+          5,
+          5,
+          5,
+          5,
+          3,
+          2,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          5,
+          5,
+          3,
+          2,
+          3,
+          2
+        ]
+      ],
+      "total_ranks": [
+        30,
+        30
+      ]
+    },
+    {
+      "weight": [
+        3,
+        1
+      ],
+      "mask_size": 2,
+      "dimension": 81,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 24,
+      "rank_blocks": [
+        [
+          10,
+          12,
+          11,
+          12,
+          9,
+          9,
+          9,
+          9
+        ],
+        [
+          10,
+          12,
+          11,
+          12,
+          9,
+          9,
+          9,
+          9
+        ]
+      ],
+      "total_ranks": [
+        81,
+        81
+      ]
+    },
+    {
+      "weight": [
+        3,
+        2
+      ],
+      "mask_size": 2,
+      "dimension": 105,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 27,
+      "rank_blocks": [
+        [
+          14,
+          14,
+          14,
+          14,
+          12,
+          12,
+          13,
+          12
+        ],
+        [
+          14,
+          14,
+          14,
+          14,
+          12,
+          12,
+          13,
+          12
+        ]
+      ],
+      "total_ranks": [
+        105,
+        105
+      ]
+    },
+    {
+      "weight": [
+        3,
+        3
+      ],
+      "mask_size": 2,
+      "dimension": 84,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 24,
+      "rank_blocks": [
+        [
+          10,
+          12,
+          10,
+          12,
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          10,
+          12,
+          10,
+          12,
+          10,
+          10,
+          10,
+          10
+        ]
+      ],
+      "total_ranks": [
+        84,
+        84
+      ]
+    },
+    {
+      "weight": [
+        4,
+        0
+      ],
+      "mask_size": 2,
+      "dimension": 55,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 20,
+      "rank_blocks": [
+        [
+          10,
+          8,
+          9,
+          8,
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          10,
+          8,
+          9,
+          8,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      "total_ranks": [
+        55,
+        55
+      ]
+    },
+    {
+      "weight": [
+        4,
+        1
+      ],
+      "mask_size": 2,
+      "dimension": 154,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 33,
+      "rank_blocks": [
+        [
+          21,
+          21,
+          21,
+          21,
+          17,
+          18,
+          17,
+          18
+        ],
+        [
+          21,
+          21,
+          21,
+          21,
+          17,
+          18,
+          17,
+          18
+        ]
+      ],
+      "total_ranks": [
+        154,
+        154
+      ]
+    },
+    {
+      "weight": [
+        4,
+        2
+      ],
+      "mask_size": 2,
+      "dimension": 220,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 41,
+      "rank_blocks": [
+        [
+          30,
+          28,
+          30,
+          28,
+          26,
+          26,
+          26,
+          26
+        ],
+        [
+          30,
+          28,
+          30,
+          28,
+          26,
+          26,
+          26,
+          26
+        ]
+      ],
+      "total_ranks": [
+        220,
+        220
+      ]
+    },
+    {
+      "weight": [
+        4,
+        3
+      ],
+      "mask_size": 2,
+      "dimension": 231,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 42,
+      "rank_blocks": [
+        [
+          30,
+          30,
+          30,
+          30,
+          27,
+          28,
+          26,
+          28
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          28,
+          28,
+          27,
+          28
+        ]
+      ],
+      "total_ranks": [
+        229,
+        231
+      ]
+    },
+    {
+      "weight": [
+        4,
+        4
+      ],
+      "mask_size": 2,
+      "dimension": 165,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 34,
+      "rank_blocks": [
+        [
+          23,
+          20,
+          22,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        [
+          23,
+          20,
+          22,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      ],
+      "total_ranks": [
+        165,
+        165
+      ]
+    },
+    {
+      "weight": [
+        5,
+        0
+      ],
+      "mask_size": 2,
+      "dimension": 91,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 25,
+      "rank_blocks": [
+        [
+          14,
+          14,
+          14,
+          14,
+          10,
+          8,
+          9,
+          8
+        ],
+        [
+          14,
+          14,
+          14,
+          14,
+          10,
+          8,
+          9,
+          8
+        ]
+      ],
+      "total_ranks": [
+        91,
+        91
+      ]
+    },
+    {
+      "weight": [
+        5,
+        1
+      ],
+      "mask_size": 2,
+      "dimension": 260,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 46,
+      "rank_blocks": [
+        [
+          34,
+          36,
+          34,
+          36,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          34,
+          36,
+          34,
+          36,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "total_ranks": [
+        260,
+        260
+      ]
+    },
+    {
+      "weight": [
+        5,
+        2
+      ],
+      "mask_size": 2,
+      "dimension": 390,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 62,
+      "rank_blocks": [
+        [
+          51,
+          51,
+          51,
+          51,
+          47,
+          46,
+          47,
+          46
+        ],
+        [
+          51,
+          51,
+          51,
+          51,
+          47,
+          46,
+          47,
+          46
+        ]
+      ],
+      "total_ranks": [
+        390,
+        390
+      ]
+    },
+    {
+      "weight": [
+        5,
+        3
+      ],
+      "mask_size": 2,
+      "dimension": 455,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 70,
+      "rank_blocks": [
+        [
+          58,
+          60,
+          57,
+          60,
+          55,
+          55,
+          55,
+          55
+        ],
+        [
+          58,
+          60,
+          57,
+          60,
+          55,
+          55,
+          55,
+          55
+        ]
+      ],
+      "total_ranks": [
+        455,
+        455
+      ]
+    },
+    {
+      "weight": [
+        5,
+        4
+      ],
+      "mask_size": 2,
+      "dimension": 429,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 67,
+      "rank_blocks": [
+        [
+          55,
+          55,
+          55,
+          55,
+          53,
+          52,
+          52,
+          52
+        ],
+        [
+          55,
+          55,
+          55,
+          55,
+          53,
+          52,
+          52,
+          52
+        ]
+      ],
+      "total_ranks": [
+        429,
+        429
+      ]
+    },
+    {
+      "weight": [
+        5,
+        5
+      ],
+      "mask_size": 2,
+      "dimension": 286,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 49,
+      "rank_blocks": [
+        [
+          35,
+          38,
+          35,
+          38,
+          35,
+          35,
+          35,
+          35
+        ],
+        [
+          35,
+          38,
+          35,
+          38,
+          35,
+          35,
+          35,
+          35
+        ]
+      ],
+      "total_ranks": [
+        286,
+        286
+      ]
+    },
+    {
+      "weight": [
+        6,
+        0
+      ],
+      "mask_size": 2,
+      "dimension": 140,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 31,
+      "rank_blocks": [
+        [
+          22,
+          20,
+          22,
+          20,
+          14,
+          14,
+          14,
+          14
+        ],
+        [
+          22,
+          20,
+          22,
+          20,
+          14,
+          14,
+          14,
+          14
+        ]
+      ],
+      "total_ranks": [
+        140,
+        140
+      ]
+    },
+    {
+      "weight": [
+        6,
+        1
+      ],
+      "mask_size": 2,
+      "dimension": 405,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 64,
+      "rank_blocks": [
+        [
+          54,
+          54,
+          54,
+          54,
+          46,
+          48,
+          47,
+          48
+        ],
+        [
+          54,
+          54,
+          54,
+          54,
+          46,
+          48,
+          47,
+          48
+        ]
+      ],
+      "total_ranks": [
+        405,
+        405
+      ]
+    },
+    {
+      "weight": [
+        6,
+        2
+      ],
+      "mask_size": 2,
+      "dimension": 625,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 92,
+      "rank_blocks": [
+        [
+          82,
+          80,
+          83,
+          80,
+          75,
+          75,
+          75,
+          75
+        ],
+        [
+          82,
+          80,
+          83,
+          80,
+          75,
+          75,
+          75,
+          75
+        ]
+      ],
+      "total_ranks": [
+        625,
+        625
+      ]
+    },
+    {
+      "weight": [
+        6,
+        3
+      ],
+      "mask_size": 2,
+      "dimension": 770,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 110,
+      "rank_blocks": [
+        [
+          99,
+          99,
+          99,
+          99,
+          93,
+          94,
+          93,
+          94
+        ],
+        [
+          99,
+          99,
+          99,
+          99,
+          93,
+          94,
+          93,
+          94
+        ]
+      ],
+      "total_ranks": [
+        770,
+        770
+      ]
+    },
+    {
+      "weight": [
+        6,
+        4
+      ],
+      "mask_size": 2,
+      "dimension": 810,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 115,
+      "rank_blocks": [
+        [
+          105,
+          102,
+          105,
+          102,
+          99,
+          99,
+          99,
+          99
+        ],
+        [
+          105,
+          102,
+          105,
+          102,
+          99,
+          99,
+          99,
+          99
+        ]
+      ],
+      "total_ranks": [
+        810,
+        810
+      ]
+    },
+    {
+      "weight": [
+        6,
+        5
+      ],
+      "mask_size": 2,
+      "dimension": 715,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 103,
+      "rank_blocks": [
+        [
+          91,
+          91,
+          91,
+          91,
+          87,
+          88,
+          88,
+          88
+        ],
+        [
+          91,
+          91,
+          91,
+          91,
+          87,
+          88,
+          88,
+          88
+        ]
+      ],
+      "total_ranks": [
+        715,
+        715
+      ]
+    },
+    {
+      "weight": [
+        6,
+        6
+      ],
+      "mask_size": 2,
+      "dimension": 455,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 70,
+      "rank_blocks": [
+        [
+          59,
+          56,
+          60,
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        [
+          59,
+          56,
+          60,
+          56,
+          56,
+          56,
+          56,
+          56
+        ]
+      ],
+      "total_ranks": [
+        455,
+        455
+      ]
+    },
+    {
+      "weight": [
+        7,
+        0
+      ],
+      "mask_size": 2,
+      "dimension": 204,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 39,
+      "rank_blocks": [
+        [
+          30,
+          30,
+          30,
+          30,
+          22,
+          20,
+          22,
+          20
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          22,
+          20,
+          22,
+          20
+        ]
+      ],
+      "total_ranks": [
+        204,
+        204
+      ]
+    },
+    {
+      "weight": [
+        7,
+        1
+      ],
+      "mask_size": 2,
+      "dimension": 595,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 88,
+      "rank_blocks": [
+        [
+          77,
+          80,
+          78,
+          80,
+          70,
+          70,
+          70,
+          70
+        ],
+        [
+          77,
+          80,
+          78,
+          80,
+          70,
+          70,
+          70,
+          70
+        ]
+      ],
+      "total_ranks": [
+        595,
+        595
+      ]
+    },
+    {
+      "weight": [
+        7,
+        2
+      ],
+      "mask_size": 2,
+      "dimension": 935,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 130,
+      "rank_blocks": [
+        [
+          121,
+          121,
+          121,
+          121,
+          113,
+          112,
+          114,
+          112
+        ],
+        [
+          121,
+          121,
+          121,
+          121,
+          113,
+          112,
+          114,
+          112
+        ]
+      ],
+      "total_ranks": [
+        935,
+        935
+      ]
+    },
+    {
+      "weight": [
+        7,
+        3
+      ],
+      "mask_size": 2,
+      "dimension": 1190,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 162,
+      "rank_blocks": [
+        [
+          151,
+          154,
+          151,
+          154,
+          145,
+          145,
+          145,
+          145
+        ],
+        [
+          151,
+          154,
+          151,
+          154,
+          145,
+          145,
+          145,
+          145
+        ]
+      ],
+      "total_ranks": [
+        1190,
+        1190
+      ]
+    },
+    {
+      "weight": [
+        7,
+        4
+      ],
+      "mask_size": 2,
+      "dimension": 1326,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 179,
+      "rank_blocks": [
+        [
+          169,
+          169,
+          169,
+          169,
+          163,
+          162,
+          163,
+          162
+        ],
+        [
+          169,
+          169,
+          169,
+          169,
+          163,
+          162,
+          163,
+          162
+        ]
+      ],
+      "total_ranks": [
+        1326,
+        1326
+      ]
+    },
+    {
+      "weight": [
+        7,
+        5
+      ],
+      "mask_size": 2,
+      "dimension": 1309,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 177,
+      "rank_blocks": [
+        [
+          164,
+          168,
+          165,
+          168,
+          161,
+          161,
+          161,
+          161
+        ],
+        [
+          164,
+          168,
+          165,
+          168,
+          161,
+          161,
+          161,
+          161
+        ]
+      ],
+      "total_ranks": [
+        1309,
+        1309
+      ]
+    },
+    {
+      "weight": [
+        7,
+        6
+      ],
+      "mask_size": 2,
+      "dimension": 1105,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 152,
+      "rank_blocks": [
+        [
+          140,
+          140,
+          140,
+          140,
+          136,
+          136,
+          137,
+          136
+        ],
+        [
+          140,
+          140,
+          140,
+          140,
+          136,
+          136,
+          137,
+          136
+        ]
+      ],
+      "total_ranks": [
+        1105,
+        1105
+      ]
+    },
+    {
+      "weight": [
+        7,
+        7
+      ],
+      "mask_size": 2,
+      "dimension": 680,
+      "projected_group_orders": [
+        2,
+        4
+      ],
+      "sample_count": 98,
+      "rank_blocks": [
+        [
+          84,
+          88,
+          84,
+          88,
+          84,
+          84,
+          84,
+          84
+        ],
+        [
+          84,
+          88,
+          84,
+          88,
+          84,
+          84,
+          84,
+          84
+        ]
+      ],
+      "total_ranks": [
+        680,
+        680
+      ]
+    },
+    {
+      "weight": [
+        0,
+        0
+      ],
+      "mask_size": 3,
+      "dimension": 1,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 1,
+      "rank_blocks": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "total_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "weight": [
+        1,
+        0
+      ],
+      "mask_size": 3,
+      "dimension": 5,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 5,
+      "rank_blocks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "total_ranks": [
+        5,
+        5
+      ]
+    },
+    {
+      "weight": [
+        1,
+        1
+      ],
+      "mask_size": 3,
+      "dimension": 10,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 10,
+      "rank_blocks": [
+        [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "total_ranks": [
+        10,
+        10
+      ]
+    },
+    {
+      "weight": [
+        2,
+        0
+      ],
+      "mask_size": 3,
+      "dimension": 14,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 14,
+      "rank_blocks": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "total_ranks": [
+        14,
+        14
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1
+      ],
+      "mask_size": 3,
+      "dimension": 35,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 17,
+      "rank_blocks": [
+        [
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "total_ranks": [
+        35,
+        35
+      ]
+    },
+    {
+      "weight": [
+        2,
+        2
+      ],
+      "mask_size": 3,
+      "dimension": 35,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 17,
+      "rank_blocks": [
+        [
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          3,
+          5,
+          5
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          3,
+          5,
+          5
+        ]
+      ],
+      "total_ranks": [
+        35,
+        35
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0
+      ],
+      "mask_size": 3,
+      "dimension": 30,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 17,
+      "rank_blocks": [
+        [
+          6,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          6,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "total_ranks": [
+        30,
+        30
+      ]
+    },
+    {
+      "weight": [
+        3,
+        1
+      ],
+      "mask_size": 3,
+      "dimension": 81,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 22,
+      "rank_blocks": [
+        [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      ],
+      "total_ranks": [
+        81,
+        81
+      ]
+    },
+    {
+      "weight": [
+        3,
+        2
+      ],
+      "mask_size": 3,
+      "dimension": 105,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 25,
+      "rank_blocks": [
+        [
+          9,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          9,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ]
+      ],
+      "total_ranks": [
+        105,
+        105
+      ]
+    },
+    {
+      "weight": [
+        3,
+        3
+      ],
+      "mask_size": 3,
+      "dimension": 84,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 23,
+      "rank_blocks": [
+        [
+          12,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        [
+          12,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      ],
+      "total_ranks": [
+        84,
+        84
+      ]
+    },
+    {
+      "weight": [
+        4,
+        0
+      ],
+      "mask_size": 3,
+      "dimension": 55,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 20,
+      "rank_blocks": [
+        [
+          7,
+          7,
+          7,
+          7,
+          5,
+          5,
+          7,
+          5,
+          5
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          5,
+          5,
+          7,
+          5,
+          5
+        ]
+      ],
+      "total_ranks": [
+        55,
+        55
+      ]
+    },
+    {
+      "weight": [
+        4,
+        1
+      ],
+      "mask_size": 3,
+      "dimension": 154,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 31,
+      "rank_blocks": [
+        [
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ]
+      ],
+      "total_ranks": [
+        154,
+        154
+      ]
+    },
+    {
+      "weight": [
+        4,
+        2
+      ],
+      "mask_size": 3,
+      "dimension": 220,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 38,
+      "rank_blocks": [
+        [
+          24,
+          24,
+          24,
+          24,
+          25,
+          25,
+          24,
+          25,
+          25
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          25,
+          25,
+          24,
+          25,
+          25
+        ]
+      ],
+      "total_ranks": [
+        220,
+        220
+      ]
+    },
+    {
+      "weight": [
+        4,
+        3
+      ],
+      "mask_size": 3,
+      "dimension": 231,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 39,
+      "rank_blocks": [
+        [
+          27,
+          27,
+          27,
+          27,
+          24,
+          24,
+          27,
+          24,
+          24
+        ],
+        [
+          27,
+          27,
+          27,
+          27,
+          24,
+          24,
+          27,
+          24,
+          24
+        ]
+      ],
+      "total_ranks": [
+        231,
+        231
+      ]
+    },
+    {
+      "weight": [
+        4,
+        4
+      ],
+      "mask_size": 3,
+      "dimension": 165,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 32,
+      "rank_blocks": [
+        [
+          21,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          21,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      ],
+      "total_ranks": [
+        165,
+        165
+      ]
+    },
+    {
+      "weight": [
+        5,
+        0
+      ],
+      "mask_size": 3,
+      "dimension": 91,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 24,
+      "rank_blocks": [
+        [
+          11,
+          11,
+          11,
+          11,
+          9,
+          9,
+          11,
+          9,
+          9
+        ],
+        [
+          11,
+          11,
+          11,
+          11,
+          9,
+          9,
+          11,
+          9,
+          9
+        ]
+      ],
+      "total_ranks": [
+        91,
+        91
+      ]
+    },
+    {
+      "weight": [
+        5,
+        1
+      ],
+      "mask_size": 3,
+      "dimension": 260,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 42,
+      "rank_blocks": [
+        [
+          28,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29
+        ],
+        [
+          28,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29
+        ]
+      ],
+      "total_ranks": [
+        260,
+        260
+      ]
+    },
+    {
+      "weight": [
+        5,
+        2
+      ],
+      "mask_size": 3,
+      "dimension": 390,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 57,
+      "rank_blocks": [
+        [
+          42,
+          42,
+          42,
+          42,
+          45,
+          45,
+          42,
+          45,
+          45
+        ],
+        [
+          42,
+          42,
+          42,
+          42,
+          45,
+          45,
+          42,
+          45,
+          45
+        ]
+      ],
+      "total_ranks": [
+        390,
+        390
+      ]
+    },
+    {
+      "weight": [
+        5,
+        3
+      ],
+      "mask_size": 3,
+      "dimension": 455,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 64,
+      "rank_blocks": [
+        [
+          51,
+          51,
+          51,
+          51,
+          50,
+          50,
+          51,
+          50,
+          50
+        ],
+        [
+          51,
+          51,
+          51,
+          51,
+          50,
+          50,
+          51,
+          50,
+          50
+        ]
+      ],
+      "total_ranks": [
+        455,
+        455
+      ]
+    },
+    {
+      "weight": [
+        5,
+        4
+      ],
+      "mask_size": 3,
+      "dimension": 429,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 61,
+      "rank_blocks": [
+        [
+          45,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        [
+          45,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48
+        ]
+      ],
+      "total_ranks": [
+        429,
+        429
+      ]
+    },
+    {
+      "weight": [
+        5,
+        5
+      ],
+      "mask_size": 3,
+      "dimension": 286,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 45,
+      "rank_blocks": [
+        [
+          30,
+          30,
+          30,
+          30,
+          34,
+          34,
+          30,
+          34,
+          34
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          34,
+          34,
+          30,
+          34,
+          34
+        ]
+      ],
+      "total_ranks": [
+        286,
+        286
+      ]
+    },
+    {
+      "weight": [
+        6,
+        0
+      ],
+      "mask_size": 3,
+      "dimension": 140,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 29,
+      "rank_blocks": [
+        [
+          20,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        [
+          20,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      ],
+      "total_ranks": [
+        140,
+        140
+      ]
+    },
+    {
+      "weight": [
+        6,
+        1
+      ],
+      "mask_size": 3,
+      "dimension": 405,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 58,
+      "rank_blocks": [
+        [
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45
+        ],
+        [
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45
+        ]
+      ],
+      "total_ranks": [
+        405,
+        405
+      ]
+    },
+    {
+      "weight": [
+        6,
+        2
+      ],
+      "mask_size": 3,
+      "dimension": 625,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 83,
+      "rank_blocks": [
+        [
+          65,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70
+        ],
+        [
+          65,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70
+        ]
+      ],
+      "total_ranks": [
+        625,
+        625
+      ]
+    },
+    {
+      "weight": [
+        6,
+        3
+      ],
+      "mask_size": 3,
+      "dimension": 770,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 99,
+      "rank_blocks": [
+        [
+          90,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85
+        ],
+        [
+          90,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85
+        ]
+      ],
+      "total_ranks": [
+        770,
+        770
+      ]
+    },
+    {
+      "weight": [
+        6,
+        4
+      ],
+      "mask_size": 3,
+      "dimension": 810,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 103,
+      "rank_blocks": [
+        [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ]
+      ],
+      "total_ranks": [
+        810,
+        810
+      ]
+    },
+    {
+      "weight": [
+        6,
+        5
+      ],
+      "mask_size": 3,
+      "dimension": 715,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 93,
+      "rank_blocks": [
+        [
+          75,
+          80,
+          80,
+          80,
+          80,
+          80,
+          80,
+          80,
+          80
+        ],
+        [
+          75,
+          80,
+          80,
+          80,
+          80,
+          80,
+          80,
+          80,
+          80
+        ]
+      ],
+      "total_ranks": [
+        715,
+        715
+      ]
+    },
+    {
+      "weight": [
+        6,
+        6
+      ],
+      "mask_size": 3,
+      "dimension": 455,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 64,
+      "rank_blocks": [
+        [
+          55,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          55,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      ],
+      "total_ranks": [
+        455,
+        455
+      ]
+    },
+    {
+      "weight": [
+        7,
+        0
+      ],
+      "mask_size": 3,
+      "dimension": 204,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 36,
+      "rank_blocks": [
+        [
+          24,
+          24,
+          24,
+          24,
+          21,
+          21,
+          24,
+          21,
+          21
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          21,
+          21,
+          24,
+          21,
+          21
+        ]
+      ],
+      "total_ranks": [
+        204,
+        204
+      ]
+    },
+    {
+      "weight": [
+        7,
+        1
+      ],
+      "mask_size": 3,
+      "dimension": 595,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 80,
+      "rank_blocks": [
+        [
+          67,
+          66,
+          66,
+          66,
+          66,
+          66,
+          66,
+          66,
+          66
+        ],
+        [
+          67,
+          66,
+          66,
+          66,
+          66,
+          66,
+          66,
+          66,
+          66
+        ]
+      ],
+      "total_ranks": [
+        595,
+        595
+      ]
+    },
+    {
+      "weight": [
+        7,
+        2
+      ],
+      "mask_size": 3,
+      "dimension": 935,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 117,
+      "rank_blocks": [
+        [
+          103,
+          103,
+          103,
+          103,
+          105,
+          105,
+          103,
+          105,
+          105
+        ],
+        [
+          103,
+          103,
+          103,
+          103,
+          105,
+          105,
+          103,
+          105,
+          105
+        ]
+      ],
+      "total_ranks": [
+        935,
+        935
+      ]
+    },
+    {
+      "weight": [
+        7,
+        3
+      ],
+      "mask_size": 3,
+      "dimension": 1190,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 146,
+      "rank_blocks": [
+        [
+          134,
+          134,
+          134,
+          134,
+          130,
+          130,
+          134,
+          130,
+          130
+        ],
+        [
+          134,
+          134,
+          134,
+          134,
+          130,
+          130,
+          134,
+          130,
+          130
+        ]
+      ],
+      "total_ranks": [
+        1190,
+        1190
+      ]
+    },
+    {
+      "weight": [
+        7,
+        4
+      ],
+      "mask_size": 3,
+      "dimension": 1326,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 161,
+      "rank_blocks": [
+        [
+          150,
+          147,
+          147,
+          147,
+          147,
+          147,
+          147,
+          147,
+          147
+        ],
+        [
+          150,
+          147,
+          147,
+          147,
+          147,
+          147,
+          147,
+          147,
+          147
+        ]
+      ],
+      "total_ranks": [
+        1326,
+        1326
+      ]
+    },
+    {
+      "weight": [
+        7,
+        5
+      ],
+      "mask_size": 3,
+      "dimension": 1309,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 159,
+      "rank_blocks": [
+        [
+          145,
+          145,
+          145,
+          145,
+          146,
+          146,
+          145,
+          146,
+          146
+        ],
+        [
+          145,
+          145,
+          145,
+          145,
+          146,
+          146,
+          145,
+          146,
+          146
+        ]
+      ],
+      "total_ranks": [
+        1309,
+        1309
+      ]
+    },
+    {
+      "weight": [
+        7,
+        6
+      ],
+      "mask_size": 3,
+      "dimension": 1105,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 136,
+      "rank_blocks": [
+        [
+          125,
+          125,
+          125,
+          125,
+          120,
+          120,
+          125,
+          120,
+          120
+        ],
+        [
+          125,
+          125,
+          125,
+          125,
+          120,
+          120,
+          125,
+          120,
+          120
+        ]
+      ],
+      "total_ranks": [
+        1105,
+        1105
+      ]
+    },
+    {
+      "weight": [
+        7,
+        7
+      ],
+      "mask_size": 3,
+      "dimension": 680,
+      "projected_group_orders": [
+        3,
+        3
+      ],
+      "sample_count": 89,
+      "rank_blocks": [
+        [
+          80,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75
+        ],
+        [
+          80,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75
+        ]
+      ],
+      "total_ranks": [
+        680,
+        680
+      ]
+    }
+  ],
+  "deficits": [
+    [
+      2,
+      4,
+      3,
+      [
+        229,
+        231
+      ],
+      231
+    ]
+  ]
+}

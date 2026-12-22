@@ -1,0 +1,10 @@
+$ cd work/audit-paper3-g1 && /usr/bin/python3 -B -X utf8 scripts/g13_pentagon.py
+# exit 0, 6.2 s
+--- stdout ---
+refA 1 -129850124217090048 1 [np.int64(128), np.int64(128), np.int64(128), np.int64(128), np.int64(128)]
+refA -1 129850124217090048 -1 [np.int64(128), np.int64(128), np.int64(128), np.int64(128), np.int64(128)]
+refB 1 -129850124217090048 1 [np.int64(128), np.int64(128), np.int64(128), np.int64(128), np.int64(128)]
+refB -1 129850124217090048 -1 [np.int64(128), np.int64(128), np.int64(128), np.int64(128), np.int64(128)]
+
+--- stderr ---
+

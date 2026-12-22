@@ -1,0 +1,1130 @@
+# Claim index for the I8 project. Paths are relative to this folder (2-evidence/).
+release: "2026-12-21"
+status_vocabulary:
+  audited: "proved; every finite step a replayable certificate; rechecked by an independent AI auditor agent (audit report listed). Audits may import named inputs, see each report's assumption list."
+  verified: "proved; key computations independently rebuilt by a second AI agent, without a separate audit report"
+  proved: "proved by the producing agent; independent audit pending"
+  derived: "derived by one agent as analysis or a conditional statement; not audited"
+  conditional: "proved under stated hypotheses"
+  open: "not established"
+human_review: "No claim has yet been reviewed by human experts."
+
+claims:
+  - id: O1-first-order
+    statement: "The C∧I_8 / R^4 first-order deformation exists as a local supersymmetric BV deformation, and its GSS superspace form (Bianchi identities with βI_8) is equivalent to its equations of motion modulo β²."
+    status: proved
+    paper: ["order-two paper, section 'The eight-derivative superspace theorem'"]
+    evidence: [order-two-code/README.md, provenance/collab/order2/ORDER2-PROOF.md]
+    audits: []
+    depends_on: []
+    note: "The paper gives a self-contained proof. Earlier first-order runs, which had their own internal audits, are not part of this release."
+
+  - id: O1-superspace-rigidity
+    statement: "First-order rigidity in superspace, without an action. Every flat, natural first-order I₈-type constitutive law (Definition 2.2 of the overview, consistent modulo β²) is equivalent under natural redefinitions (Definition 2.4) to λ times the standard law; with the Bianchi source fixed to dG₇ = ½G₄² + βX₈, λ = 1. Proof: the component image is a non-variational L∞ deformation, which is one-dimensional by a marked-leg extension of the R5 argument plus the F2/F3 Ward and soft steps; natural injectivity follows from exact field-number complexes for the low seven-form slot (N=2: 14→17→18, cohomology 0; N=3: 31→101→195, cohomology 1, detected by the R⁴ quartet; N=4: 0→26→202, cohomology 0). Removes the at-least-quartic hypothesis of Howe–Tsimpis for these laws. By-product: the Bianchi sources tr R⁴ and (tr R²)² separately are obstructed; only tr R⁴ − ¼(tr R²)² (X₈) is admissible."
+    status: audited
+    paper: []
+    evidence: [supplementary/torsion-class/TORSION-CLASS.md, supplementary/torsion-class/scripts/replay_rank_witnesses.py, supplementary/torsion-class/scripts/verify_source_obstruction.py]
+    audits: [audits/AUDIT-torsion-class.md]
+    depends_on: [O1-first-order, O2-superspace, X-first-order-shift]
+    note: "Independently audited (audits/AUDIT-torsion-class.md, verdict: verified with corrections not affecting the claim). Corrections: A1, no finite last component arity (the induction stabilizes coefficientwise); A2, the cubic class is also detected directly by an independent two-flux calculation (576xy³ versus 192xy³ from quartic primitives); T4, the curvature unit in the certificate is six times the named one, which preserves a + 4b = 0. Imports the Howe–Tsimpis G_(0,4)=0 reconstruction, the Barnich–Brandt–Henneaux characteristic-cohomology bound, and existence of a flat unit-source standard law. Scope: flat natural first-order laws. The X₈ selection is plausibly known in the superspace literature (compare Howe, hep-th/0408177)."
+
+  - id: O2-existence
+    statement: "There is a local S_2 with {S,S} = 0 mod β³ extending the first-order deformation."
+    status: verified
+    paper: ["order-two paper, variational construction and component theorem"]
+    evidence: [order-two-code/README.md, provenance/collab/order2/ORDER2-PROOF.md, provenance/collab/order2/DEPENDENCIES.md]
+    audits: []
+    depends_on: [O1-first-order]
+
+  - id: O2-coefficient
+    statement: "The D^6R^4 coefficient is forced: 10ct = 3λ², i.e. 3/10 times the square of the R^4 coefficient. A pure D^6R^4 deformation without the I_8 term is obstructed at six points."
+    status: verified
+    external_check: "Agrees with the value predicted via string theory and its conjectured dualities (Green–Vanhove hep-th/0510027; tabulated in Chester–Pufu–Yin arXiv:1804.00949 eq. (1.3)): (1/(15·2^15)) / (1/(3·2^7))² = 3/10."
+    paper: ["order-two paper, 'Physical determination at a regular point'"]
+    evidence: [order-two-code/read_regular_ward.py, order-two-code/README.md, provenance/collab/order2/LIT-CHECK-order2.md]
+    audits: []
+    depends_on: [O2-existence]
+
+  - id: O2-five-point
+    statement: "At fixed complete quartic seed the five-wave amplitude is unique."
+    status: verified
+    paper: ["order-two paper, 'Five-wave exclusion at fixed quartic seed'"]
+    evidence: [provenance/collab/order2/ORDER2-PROOF.md]
+    audits: []
+    depends_on: [O2-existence]
+
+  - id: O2-rigidity
+    statement: "H^11(T_N, d) vanishes at weight three for N = 6..14 (equivalently, no polynomial supersymmetric six- to fourteen-point contact at fourteen derivatives); hence the order-two action is unique up to local field redefinitions in the fixed asymptotic and lower-field sector."
+    status: audited
+    paper: ["order-two paper, 'Higher-factor rigidity'"]
+    evidence: [order-two-code/replays/rigidity-exact.zip, provenance/collab/order2/RIGIDITY-order2.md, provenance/collab/order2/REVIEW-TARGETS.md]
+    audits: [audits/AUDIT-rigidity.md]
+    depends_on: [O2-existence, O2-five-point]
+    note: "Audit verdict: R1 verified with a correction to the historical note RIGIDITY-order2.md (2N−6−p should be 2N−6−2p; the paper has the correct formula); R2–R6 verified under the listed physical, geometric and classical inputs."
+
+  - id: O2-classical-isomorphism
+    statement: "At β = 0 the prolonged superspace equation ideal (torsion constraint, Bianchi identities, classical constitutive laws, odd normal gauge) equals the prolonged CJS Euler ideal, on arbitrary coefficient superalgebras including nilpotents."
+    status: audited
+    paper: ["order-two paper, appendices 'Classical algebra' and 'Construction and inverse of the superspace realization'"]
+    evidence: [provenance/collab/order2/SUPERSPACE-ORDER2-WORK.md]
+    audits: [audits/AUDIT-superspace.md]
+    depends_on: []
+
+  - id: O2-superspace
+    statement: "There is a choice of seventeen natural constitutive families, defined by finite constructive recipes with selected components evaluated explicitly, for which dG_4 = 0, dG_7 = ½G_4G_4 + βI_8 are equivalent to the corrected Euler equations over K[β]/(β³); both universal algebras are flat. Uniqueness of the action holds in the variational sector (O2-rigidity); arbitrary constitutive laws are not classified."
+    status: audited
+    paper: ["order-two paper, Theorem 1"]
+    evidence: [order-two-code/README.md]
+    audits: [audits/AUDIT-superspace.md]
+    depends_on: [O1-first-order, O2-existence, O2-classical-isomorphism]
+
+  - id: O2-duality-implied
+    statement: "The bosonic slot of G_7 (the deformed duality G_7 = ⋆G_4 + O(β)) is not independent data: together with ρ_{1,1} it is uniquely determined by the remaining slots through the (3,2) component of the G_4-Bianchi identity and the (6,2) component of the G_7-Bianchi identity. The classical joint linear map has full column rank 11594."
+    status: proved
+    paper: ["order-two paper, section 'The four-form, the torsion hooks and dimension one', and the remark 'the magnetic dual is implied' after the proof of the superspace theorem", "overview, Remark 2.3"]
+    evidence: [order-two-code/classical/check_joint_kernel.py, order-two-code/classical/joint-kernel-certificate.json]
+    audits: []
+    depends_on: [O2-superspace]
+    note: "Rank certificate over Z[i] mod 101 (full column rank mod p implies full column rank in characteristic zero); replayed by Claude on 17 Nov 2026: 1024 blocks, joint rank 11594 = number of columns. The order-by-order linearization involves only the classical map, so uniqueness holds at each order. Classical case: GSS24 Lemma 3.3(iii)."
+
+  - id: O2-explicit-leading
+    statement: "Explicit leading order-two coefficients for unit anomaly (I₈ = tr_V R⁴ − ¼(tr_V R²)², coefficient one; t₀ = −i/8, c₀ = i/8), at leading cubic field degree: the coefficient of the literal 19-term cubic seven-form tensor is −c₀⁴/24 = −1/98304 (the historical standalone export is too small by exactly 54); the connecting coefficient is r = 1/108, so the 97-term four-spinor cochain has coefficient u = i/1327104; the torsion-hook reads (seed 83001, null frame) are 9736i/8019 (429) and −53392i/891 (4290). Dimension one, at deformation order one on W_A W_B ∇W_C (seed 100084): identity-Clifford coefficient of H on E₂ = 477992125567/73635960006, K = (G₇)₇,₀ = 0, four-form residual read 4180172i/4403889 (direct), seven-form residual read 64i (inferred from Bianchi compatibility)."
+    status: audited
+    paper: ["order-two paper, section 'Leading corrections and their normalization', paragraph 'Certified values for unit anomaly'"]
+    evidence: [supplementary/order2-explicit/README.md, supplementary/order2-explicit/ORDER2-EXPLICIT.md, supplementary/order2-explicit/public-core.zip, supplementary/order2-explicit/fww-polynomials.zip, supplementary/order2-explicit/READER.md]
+    audits: [audits/AUDIT-order2-explicit.md]
+    depends_on: [O2-superspace]
+    note: "Universal identities certified by evaluation maps whose rank on a nonsingular minor equals the independently computed character dimension (quartic compatibility 202; first lifts 40/88/31; source sectors 14/54/88/70/170/218; gauge domain 223), with exact rational zeros on those rows. Audit verdicts: C1 (factor 54), C3 (hooks), C4 (dimension one) verified; C2 (r, u) verified with provenance corrections only (the final identity was checked against the v2 gauge fit in every sector; the public gradient receipt covers 104 of the 110 parameters, the fresh replay all 110). The hook values are reads of hook-valued polynomials in the stated frame and cochain gauge. Open: direct differentiation of the dimension-one seven-form residual; a mixed-torsion example at deformation order two."
+
+  - id: O3-reduced-separation
+    statement: "In the reduced rank-five model, an integer functional annihilates every allowed upper correction and pairs to a nonzero integer with the sewn lower source (950 mod 1009; a second, earlier witness gives 945 mod 1009)."
+    status: audited
+    paper: ["order-three paper, §2"]
+    evidence: [order-three-code/README.md, provenance/collab/certificates/order3-centered-separation/README-separation.md]
+    audits: [audits/AUDIT-order3-separation.md]
+    depends_on: [O2-existence, O2-coefficient]
+
+  - id: O3-transfer
+    statement: "The physical seven- and nine-leg extremal symbols of a hypothetical order-three solution are positive (D8), and the ten-point Ward identity reduces to the reduced-model equation P − DT_3 = 0 (D9)."
+    status: audited
+    paper: ["order-three paper, §2 and appendices"]
+    evidence: [provenance/collab/certificates/order3-diagnostics/ordinary-transfer/D8.md, provenance/collab/certificates/order3-diagnostics/ordinary-transfer/D9.md]
+    audits: [audits/AUDIT-D8-D9.md]
+    depends_on: [O3-reduced-separation]
+
+  - id: O3-upper-domain
+    statement: "The space of nine-leg upper tensors of stripped degree 17 that are positive, conserved, SL(L)-invariant, fully graded-permutation covariant and annihilated by all ten Ward operators has dimension exactly 430, spanned by the 419 relative contacts and eleven upper lifts; the separating functional annihilates its classical binary image (H6)."
+    status: audited
+    paper: ["order-three paper, §2.3"]
+    evidence: [provenance/collab/certificates/order3-H6/H6.md]
+    audits: [audits/AUDIT-H6-H3.md]
+    depends_on: [O3-reduced-separation]
+
+  - id: O3-theorem-I
+    statement: "Theorem I (with an action): under four standard axioms there is no local classical BV extension S_0 + βS_1 + β²S_2 + β³S_3 of the initialized C∧I_8 deformation."
+    status: audited
+    paper: ["order-three paper, Theorem I and §1.1"]
+    evidence: [provenance/collab/order3-paper/ORDER3-THEOREM.md, order-three-code/README.md]
+    audits: [audits/AUDIT-order3-theorem.md]
+    depends_on: [O2-existence, O2-coefficient, O3-reduced-separation, O3-transfer, O3-upper-domain]
+
+  - id: O3-theorem-II
+    statement: "Theorem II (without an action): no extension through β³ of the local resolved equations of motion, even if non-variational; the additional input is the unprojected Einstein divergence identity seen by an outgoing soft graviton."
+    status: audited
+    paper: ["order-three paper, Theorem II and §3"]
+    evidence: [provenance/collab/order3-onshell/ONSHELL-ORDER3.md]
+    audits: [audits/AUDIT-onshell-and-classification.md]
+    depends_on: [O3-theorem-I]
+
+  - id: O3-classification
+    statement: "Through relative weight ℓ^9, both parities, the only nontrivial first-order deformation is the R^4 / C∧I_8 line; the parity-odd C∧G_4∧p_1 is a local field redefinition (G_4 → G_4 + b p_1) with forced p_1² companion; the (9,9) channel vanishes."
+    status: audited
+    paper: ["order-three paper, §4"]
+    evidence: [provenance/collab/classification/CLASSIFICATION.md, supplementary/first-order/FIRST-ORDER.md]
+    audits: [audits/AUDIT-onshell-and-classification.md]
+    depends_on: [O2-rigidity]
+    note: "Imports the degree-fourteen six-point vanishing of O2-rigidity, which has its own audit (audits/AUDIT-rigidity.md)."
+
+  - id: O3-theorem-III
+    statement: "Theorem III (one Planck length): no ordinary local classical solution through ℓ^18 when all couplings ℓ^r × (local term) are admitted; without an action, under the coefficientwise hypotheses stated in the paper."
+    status: audited
+    paper: ["order-three paper, Theorem III"]
+    audits: [audits/AUDIT-onshell-and-classification.md]
+    depends_on: [O3-theorem-I, O3-theorem-II, O3-classification]
+
+  - id: O3-theorem-IV
+    statement: "Theorem IV (superspace): no natural I_8-constitutive law in the homogeneous covariant category is flat over K[β]/(β⁴); a flat system would reduce to a component deformation excluded by Theorem II. An extension of a flat order-two law first fails at β³; arbitrary lower laws may fail at β."
+    status: audited
+    paper: ["order-three paper, Theorem IV and §5"]
+    evidence: [provenance/collab/superspace-order3/SUPERSPACE-ORDER3.md]
+    audits: [audits/AUDIT-superspace.md]
+    depends_on: [O2-classical-isomorphism, O3-theorem-II]
+
+  - id: T2-cancellation-condition
+    statement: "Conditional on the classical obstruction being removable through total BV valence ten (χ₉ = 0), a two-loop supersymmetry anomaly 𝒜₂ of pure 11D supergravity cancels the order-three obstruction only if q₂ = Λℜ(𝒜₂) = (π⁶ℓ_P¹⁸/442368)·Λ(P_unit), with absolute normalization μ = −2."
+    status: derived
+    paper: ["overview of 24 Nov 2026, §3.6 'Outlook'; superseded in the overview of 18 Dec 2026 by the β³ criterion (§2.2, §4.8)"]
+    evidence: [two-loop/README.md, two-loop/gateA/GATE-A2.md, two-loop/TWO-LOOP-STAGE1.md, two-loop/chi9/CHI9.md, two-loop/chi9-seven/CHI9-SEVEN.md, two-loop/LIT-PHASE2.md]
+    audits: []
+    depends_on: [O3-theorem-I, T2-normalization]
+    note: "Normalization independently rebuilt by track B and audited (see T2-normalization; G3a.1). The class-level form (T2-class-equation), the finite-jet exclusion (T2-finite-jet) and the χ₉-independent detector (T2-nine-plane-detector) supersede the need for χ₉ in exclusion arguments; the scalar form needs χ₉ = 0, or only the proof-relative χ₉^restr = 0 of CHI9, or Gate A2's affine-fiber test on the sum. The numerical target assumes b matched to the M-theory R⁴ coefficient. (Note added 22 Nov 2026 with the two-loop paper.)"
+
+  - id: X-first-order-shift
+    statement: "Supplementary to O3-classification. (i) Independent short proof that every first-order deformation at relative weight ℓ⁶ is a multiple of the R⁴/C∧I₈ class modulo local BV equivalence: the four-point Ward space is one-dimensional, and a four-hard-leg momentum shift with soft suppression excludes supersymmetric polynomial contacts with five or more fields at eight derivatives. (ii) Consequence: the two R⁴ candidates of Hyakutake–Ogushi (hep-th/0508204, hep-th/0601092) cannot both complete to supersymmetric deformations in 11D; their difference has nonzero five-point contacts (96 for five gravitons and 96 for C plus four gravitons, in the stated normalization). (iii) Control: in 10D IIA the argument fails exactly through the soft dilaton (nonzero constant soft coefficient), consistent with the two known IIA invariants."
+    status: proved
+    paper: []
+    evidence: [supplementary/first-order/FIRST-ORDER.md, supplementary/first-order/scripts/verify_first_order.py, supplementary/first-order/scripts/verify_F5.py]
+    audits: []
+    depends_on: [O1-first-order]
+    note: "Not independently audited; both replay scripts pass in the release layout. Does not close open-torsion-class (arbitrary spinorial classes). The absolute normalization λ₀ is left symbolic."
+
+  - id: X-toy-born-infeld
+    statement: "Method test on 10D abelian super-Maxwell theory with the supersymmetric F⁴ deformation (all-order answer known: supersymmetric Born–Infeld). The order-two six-field Ward extraction forces the coefficient ct/a² = 16/3 of T₆ (with −2 T₄T₂ + 1/6 T₂³), matching the Born–Infeld expansion exactly; the only order-two freedom in the ordinary on-shell problem is the independent D⁴F⁴ seed. A necessary eight-field Ward system forces the five F⁸ coefficients to their Born–Infeld values."
+    status: proved
+    paper: []
+    evidence: [supplementary/toy-sym/TOYSYM.md, supplementary/toy-sym/scripts/replay.py]
+    audits: []
+    depends_on: []
+    note: "Not independently audited; the core replay passes in the release layout (Claude, 18 Nov 2026). Validates the order-two forced-coefficient method. Does NOT exercise the 11D order-three obstruction pipeline: the abelian theory has no cubic vertex. Order-three existence is imported from the known supersymmetric Born–Infeld / D9-brane action and a published pure-spinor BV representative (Cederwall–Karlsson), whose key Clifford identity is replayed."
+
+  - id: X-toy-sym-na
+    statement: "Method test with a cubic vertex: non-abelian 10D super-Yang–Mills (formal single-trace U(N)) with the supersymmetric F⁴ deformation. Order two: the six-gluon Ward extraction determines all 19 coefficients of the Koerber–Sevrin order-α'⁴ representative and reproduces them exactly (the derivative-free F⁶ part is symmetrized trace; the full contact needs commutator terms). Order three: the obstruction of the pure F⁴ branch vanishes; the classical cubic-attachment complex is exact in the source sector Ω³Δ⁹Ψ⁷ (22+140=162), also on a totally isotropic five-plane (22+138=160), with a rational primitive map."
+    status: proved
+    paper: []
+    evidence: [supplementary/toy-sym-na/TOYSYM-NA.md, supplementary/toy-sym-na/scripts/replay.py]
+    audits: []
+    depends_on: []
+    note: "Not independently audited; hash and core replays pass in the release layout (Claude, 18 Nov 2026). Order three uses the pure-spinor presentation of Chang–Lin–Wang–Yin (lower BV representative imported), not the 11D component pipeline; CLWY's own all-order argument gives the same conclusion. Shows that the cubic-attachment test on isotropic five-planes returns 'unobstructed' where existence is known."
+
+  - id: X-toy-sym-na-component
+    statement: "The component order-three pipeline of the 11D paper (extremal upper space, classical cubic attachment, transverse-pole extraction, soft-root constraint, separator search on totally isotropic five-plane momenta) ported to the pure-F⁴ branch of non-abelian 10D SYM: cyclic upper dimension 2 (marked 14), attachment rank 2 into a 26-dimensional residue space, annihilator dimension 24, no separating functional. The projected lower source is identically zero by degree counting."
+    status: proved
+    paper: []
+    evidence: [supplementary/toy-sym-na-component/TOYSYM-NA-COMPONENT.md, supplementary/toy-sym-na-component/replay.py]
+    audits: []
+    depends_on: []
+    note: "Not independently audited. Cold replay content-identical (Claude, 18 Nov 2026). Degenerate as a positive control: with zero source the attachment equation is solved by zero, so it checks that the ported pipeline runs consistently but is not a nontrivial cancellation."
+
+  - id: H-isotropic-support
+    statement: "Historical all-order strategy: polynomial rigid Ward cohomology is annihilated by the determinant primitive and supported on totally isotropic momenta."
+    status: proved
+    paper: ["overview, §4.2 (§4.3 in the version of 24 Nov 2026)"]
+    evidence: [provenance/collab/STATUS.md]
+    audits: []
+    depends_on: []
+
+  - id: H-rank-five-strategy
+    statement: "Historical all-order strategy: rank-five extremal recursion and source-specific vanishing away from the origin on the strict plane/flux family."
+    status: conditional
+    paper: ["overview, §4.2 (§4.5 in the version of 24 Nov 2026)"]
+    evidence: [provenance/collab/certificates/rank5-uniform-theorem.md]
+    audits: [audits/AUDIT-rank5.md]
+    depends_on: [H-isotropic-support]
+    note: "Superseded by the order-three obstruction."
+
+  - id: X-moyal-detection
+    statement: "Exploratory, not load-bearing. (i) On the strict plane the Moyal series p_n = (6p_1)^n/(2n+1)! satisfies the order-two and order-three Jacobi conditions (10p_2 = 3p_1^2, 7p_3 = p_1p_2); the order-three obstruction is invisible there. (ii) There is an exact rational functional F on the 262 ten-point tests that annihilates all 430 admissible upper directions and reads the fourteen-coordinate lower trial space as 4·a_13, the second Moyal coefficient; on the physical lower current it gives 3/10. (iii) Since the second-order current is unique, the obstruction is a nonzero ternary bracket l_3(h,h,h) in a minimal L∞ model, with no indeterminacy."
+    status: derived
+    paper: ["overview, §3.6 'Outlook' (remark on the strict-plane Moyal sector)"]
+    evidence: [exploratory/moyal/MOYAL.md, exploratory/moyal/moyal-exact.zip, exploratory/moyal/BRIEF-moyal.md]
+    audits: []
+    depends_on: [O3-upper-domain, O3-theorem-I]
+    note: "Central certificate replayed by Claude (verify_detector.py passes). Caveat: given the ranks, every lower linear form vanishing on the one-dimensional kernel is detectable; reading a_13 (hence 3/10) is a natural normalization, not a derivation that 3/10 causes the obstruction. Several candidate explanations are refuted with exact counterexamples (MOYAL.md, candidate ledger). A short invariant construction of F remains open."
+
+  # Two-loop paper (1-papers/I8-two-loop-paper.pdf), claims added 22 Nov 2026. Evidence paths two-loop/phase3/... mirror the
+  # project workspace; audits/AUDIT-paper3-*.md are single AI auditor agents. "single agent" results are labelled proved or derived.
+  - id: T2-counting
+    statement: "With β = b(ħκ₁₁²)^{2/3} and mass-independent matching, a graph with L light loops and insertion order j contributes at t^{3L+2j}, t = ħ^{1/3}; at relative weight 18 only (L,j) = (0,3) and (2,0) contribute. The pure two-loop breaking is Â₂ = sΓ̂₂ + ½(Γ̂₁,Γ̂₁), including the one-loop self-bracket once."
+    status: audited
+    paper: ["two-loop paper, §3.1–3.2, Propositions 3.1, 3.3"]
+    evidence: [two-loop/TWO-LOOP-STAGE1.md, "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0001.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0002.md", "two-loop/phase3/work/two-loop-strategy/TWO-LOOP-STRATEGY.md"]
+    audits: ["audits/AUDIT-paper3-g1.md (G1.1, verdict b)"]
+    depends_on: [O3-theorem-I]
+    note: "The absence of a weight-nine coupling rests on the released low-weight classification (order-three paper, appendix 'Details of the low-weight classification'), as the G1 audit requires."
+
+  - id: T2-class-equation
+    statement: "In an admissible scheme with matched and restored lower data (matching includes the nonlocal one-loop functional Γ̂₁, i.e. all one-loop cuts), cancellation of the order-three obstruction requires sB₁₈ + Â₂ + b³O = 0 for a local B₁₈, i.e. [Â₂] = −b³[O] in local H¹ at weight 18. After matching, Â₂ is scheme independent up to sB (class and every valence projection scheme independent)."
+    status: audited
+    paper: ["two-loop paper, §3.2, Propositions 3.3–3.4"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0001.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0003.md"]
+    audits: ["audits/AUDIT-paper3-g1.md (G1.1, verdict b)"]
+    depends_on: [T2-counting, O3-theorem-I]
+    note: "Audited in G1 (G1.1, b): correct under the stated hypotheses once matching includes equality of the nonlocal Γ̂₁; without it (Γ̂₁, D₁) spoils scheme independence. The strategy audit had only restated this setup."
+
+  - id: T2-ward-preserving-excludes
+    statement: "If a regularization of pure CJS preserved the full local supersymmetry Ward identities, then [Â₂] = 0, and since [O] ≠ 0 cancellation would be excluded."
+    status: audited
+    paper: ["two-loop paper, Remark 3.5", "overview, §4.6 (§3.6 in the version of 24 Nov 2026, worded accordingly since 19 Nov 07:20Z)"]
+    evidence: ["two-loop/phase3/work/two-loop-strategy/TWO-LOOP-STRATEGY.md"]
+    audits: ["audits/AUDIT-two-loop-strategy.md (P7)"]
+    depends_on: [T2-class-equation, O3-theorem-I]
+
+  - id: T2-finite-jet
+    statement: "π₁₁[O] ≠ 0 in the release's local fixed-free-data BV category; hence π₁₁[Â₂] = 0 would exclude cancellation for either value of χ₉."
+    status: audited
+    paper: ["two-loop paper, Lemma 4.3"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0002.md", "two-loop/phase3/loop/two-loop-A/outbox/NOTE-A-0002-1.md"]
+    audits: ["audits/AUDIT-paper3-g2.md (G2.1, verdict a)"]
+    depends_on: [O3-theorem-I]
+    note: "Also a corollary of T2-nine-plane-detector (audited, P2). The direct argument, including the arity window of the released ten-wave proof, was checked in G2."
+
+  - id: T2-normalization
+    statement: "In the Gate A2 conventions (explicit Clifford, cubic and edge conventions; charge-volume orientation N_vol; unit quintic P_unit; Einstein-relative four-graviton amplitude): μ = Λ(P_amp)/Λ(P_unit) = −2 (t₀=1, λ/κ=1/2, σ=1/2, g₀=−1/8, ξ=2). With the M-theory R⁴ coefficient α = ℓ₁₁⁶/384 = π²ℓ_P⁶/96 (CPY 1804.00949, the lift of the IIA one-loop term, hep-th/9706175, hep-th/9707134; cross-checked with 1412.5073 and the membrane-tension normalization of C∧I₈, 0810.2685), the classical target is q₂ = π⁶ℓ_P¹⁸Λ(P_unit)/442368, 442368 = 96³/2. In units of the BDDPR pole prefactor h₂ = π⁶ℓ_P¹⁸/71165952000 (hep-th/9802162), Q = 160875·Λ(P_unit) (negative; 38, 454, 50582 mod 1009, 1013, 65537). The constants are unconditional; their use as a necessary condition is T2-cancellation-condition."
+    status: audited
+    paper: ["two-loop paper, Proposition 4.4"]
+    evidence: [two-loop/gateA/GATE-A2.md, two-loop/gateA/REPLAY-GATE-A2.py, "two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0002.md", "two-loop/phase3/loop/two-loop-B/work/replay_B2.py"]
+    audits: ["audits/AUDIT-paper3-g3a.md (G3a.1, verdict b)"]
+    depends_on: [O3-theorem-I, O2-coefficient]
+    note: "Independently rebuilt by track B (B2) with independent coupling routes; arithmetic of the residues rechecked in the strategy audit (P6); all constants rederived in audit G3a through three coupling routes. The use as a necessary condition remains conditional on χ₉ = 0 (existing claim T2-cancellation-condition, status derived, unchanged)."
+
+  - id: T2-ten-plane-separation
+    statement: "On H₁₀ = L₅ ⊕ L₅*, r₁₀π₁₁O ∉ im(π₁₁ s_H) + π₁₁𝒟, where 𝒟 spans brackets of separately closed local deformations of positive even weights summing to 18. A finite row Φ with Φ(s_H B) = Φ(𝒟) = 0, Φ(O_H) = 1 exists."
+    status: audited
+    paper: ["two-loop paper, Theorem 4.6"]
+    evidence: ["two-loop/phase3/work/two-loop-strategy/TWO-LOOP-PROOFS.md", "two-loop/phase3/work/audit-two-loop-strategy/audit_evidence.py"]
+    audits: ["audits/AUDIT-two-loop-strategy.md (P3, verdict a)"]
+    depends_on: [O3-theorem-I, O3-upper-domain]
+
+  - id: T2-sixteen-slot-criterion
+    statement: "In the covariant translation-relative local complex, X = Â₂ + b³O is exact iff r₁₀π₁₆X ∈ r₁₀π₁₆ s(C⁰_ambient): one common eleven-dimensional primitive through 16 total BV slots on a fixed nondegenerate ten-plane; no normal derivatives needed. (17 slots without the extreme-row argument; 22 by the free weight bound alone.)"
+    status: audited
+    paper: ["two-loop paper, Theorem 4.7"]
+    evidence: ["two-loop/phase3/work/two-loop-strategy/TWO-LOOP-PROOFS.md", "two-loop/phase3/work/audit-two-loop-strategy/audit_extreme.py"]
+    audits: ["audits/AUDIT-two-loop-strategy.md (P1, verdict a)"]
+    depends_on: [T2-class-equation, O3-theorem-I]
+    note: "Matrix sizes unpriced."
+
+  - id: T2-nine-plane-detector
+    statement: "On a fixed nondegenerate nine-plane, r₉π₁₁O lies outside the restrictions of ambient counterterm boundaries; a row f with f(ambient boundaries) = 0, f(O) = 1 exists at 11 total slots, and cancellation requires f(r₉π₁₁Â₂) = −b³. Independent of χ₉."
+    status: audited
+    paper: ["two-loop paper, Theorem 4.9, Computation 4.10"]
+    evidence: ["two-loop/phase3/work/two-loop-strategy/TWO-LOOP-PROOFS.md", "two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0008.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0012.md"]
+    audits: ["audits/AUDIT-two-loop-strategy.md (P2, verdict a)", "audits/AUDIT-paper3-g3b.md (G3b.1, verdict b: explicit rows)"]
+    depends_on: [O3-theorem-I]
+    note: "Audited: existence and the transpose/degeneration constructions (P2). The explicit rows were audited in G3b: B8's pivot-free F is exactly P2's projector row in observation coordinates; A12's row is P2's transposed tree construction with A12's stationary singleton design, specified (not materialized): upper read at one rank-five point, lower rows from a finite design of at most 1.1×10¹⁹ selected rows. The completeness of A12's lower design and the upper Euler screening remain single-agent."
+
+  - id: T2-absolute-nine-plane-negative
+    statement: "(i) The contact-discarding step of the released ten-wave proof does not transfer to the absolute nine-plane complex (explicit regular plane-only ten-field counterterm with zero proper-cut residues and nonzero rigid Ward read). (ii) Regular weight-20 plane counterterms without eleven-dimensional lift change all 262 released observations independently (rank 262 over Q); no combination of the released observations is an absolute detector."
+    status: audited
+    paper: ["two-loop paper, §4.8"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/NOTE-B-0009-1.md", "two-loop/phase3/loop/two-loop-B/outbox/NOTE-B-0009-4.md", "two-loop/phase3/loop/two-loop-B/outbox/NOTE-B-0009-5.md", "two-loop/phase3/work/audit-two-loop-strategy/audit_plane_contact.py", "two-loop/phase3/work/audit-two-loop-strategy/audit_plane_span.py"]
+    audits: ["audits/AUDIT-two-loop-strategy.md (reproduced, not a numbered item)", "audits/AUDIT-paper3-g4a.md (G4a.1, verdict b)"]
+    depends_on: [O3-theorem-I]
+    note: "Both items independently reproduced in the strategy audit (determinant 13632 mod 65537; contact fixtures 38929, 21550 mod 65537). Determinant recomputed in G4a (13632 mod 65537); track B's second routine gives 585 mod 1009. The A-0019 262-square minors concern ambient covariant families on the upper observations and are not a recheck of this claim. Says nothing about the absolute class itself."
+
+  - id: T2-pole-completion
+    statement: "Each of the two weight-20 four-point seeds K₄σ₂³, K₄σ₃² (pole coordinates (219/2, 1261) in Gate A2 units) is the four-point part of a full-superspace integral ∫E·P(W), P quartic in W; hence it extends to an s₀-closed local first-order deformation at all arities, with ten-point reads (0,0). The four-point pole alone forces no anomaly."
+    status: audited
+    paper: ["two-loop paper, Proposition 5.1"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0001.md"]
+    audits: ["audits/AUDIT-paper3-g1.md (G1.2, verdict b)"]
+    depends_on: [O3-theorem-I]
+    note: "Replayed by the loop controller; four-point data recomputed independently in G1, and the step from the on-shell superspace action principle to the BV class checked there (released stationary-to-BV lift). Only the four-point part of the divergence is known. The ten-point reads (0,0) were not re-audited."
+
+  - id: T2-trace-obstruction
+    statement: "No continued cyclic Clifford trace reproduces the single-irrep 11D trace (tr V = 0 vs ±32). The regulated classical master defect is nonzero and prescription dependent: projected prescription first term at valence 3 (+i/6); valence-5 constant-ghost witness −ε/4 + ε²/2, linear coefficient not removable by regular local corrections built from the same fields and the prescribed invariant tensors. The literal unprojected prescription cannot be matched to the physical theory (matching of Γ̂₁), hence is not admissible: it kills the physical gravitino trace on a one-loop pentagon maximal cut of value 16,307,453,952 = 2²⁶3⁵ in the stripped units of A3 (four-form indices summed over sorted sets, 1/4! of the all-orderings contraction), up to the orientation sign."
+    status: audited
+    paper: ["two-loop paper, Proposition 5.3"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0003.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0003.md", "two-loop/phase3/loop/two-loop-A/outbox/NOTE-A-0003-2.md"]
+    audits: ["audits/AUDIT-paper3-g1.md (G1.3, verdict b)"]
+    depends_on: []
+    note: "Classical regulator facts; not a quantum Slavnov class. Implies no inexpensive proof that [Â₂] = 0."
+
+  - id: T2-route-U
+    statement: "Assume (H1) a quantum action principle for the projected prescription of B3, inserting the full regularized master variation including measure and source terms through two loops; (H2) regularity in ε at fixed valence, with projected one-loop data equal to strict CJS; (H3) UV/IR separation with simple poles and local pole lifts in the same tensor algebra; (H4) mass-independent matching with a representative of vanishing one-loop counterterm. Then, Â₂ = FP Π{V₂[Δ_D;S_D] − s_D C_D/ε} + s₀F₂; only overall two-loop (theta) poles contribute; ten unordered scalar sunset residues R_D(a,b,c) with closed forms suffice. Vacuum reduction and an independent first-principles CJS sewing reproduce the published pole 438, −53, 1/(48·5791500)."
+    status: proved
+    paper: ["two-loop paper, Proposition 5.5, Computation 5.6"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0004.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0005.md", "two-loop/phase3/loop/two-loop-A/outbox/DRAFT-route-U-methods.md"]
+    audits: ["audits/AUDIT-paper3-g1.md (G1.5, verdict b: scalar stage and pole calibration)"]
+    depends_on: [T2-class-equation]
+    note: "The pole calibration was independently reproduced in the strategy audit (P4, Symanzik double boxes) and by the strict Schwinger implementation (A12.1). The QAP hypotheses for the projected scheme are not audited: (H1) is stated as unproved in B3, and A5's fixed-order argument and its CJS-sewing reconstruction were not re-audited in G1."
+
+  - id: T2-no-characteristic-descent
+    statement: "There is no invariant degree-13 parent in the Pontryagin/G₄ ring; [O] is not of ordinary characteristic-descent (Green–Schwarz) type, and no index formula for a compensating class follows from ordinary descent (also not after adjoining the dual seven-form or an auxiliary Euler class)."
+    status: audited
+    paper: ["two-loop paper, Proposition 5.7"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0004.md"]
+    audits: ["audits/AUDIT-paper3-g1.md (G1.4, verdict b)"]
+    depends_on: [O3-theorem-I]
+
+  - id: T2-strict-schwinger
+    statement: "In the strict eleven-dimensional proper-time scheme (Schwinger measure times U^ε), the full breaking reduces to the theta graph with two source-tensor families; b R_{D+2}(a,b+1,c) + c R_{D+2}(a,b,c+1) = (2/D) R_D(a−1,b,c) for a+b+c = D+1, so no new scalar masters are needed."
+    status: audited
+    paper: ["two-loop paper, Theorem 5.8"]
+    evidence: ["two-loop/phase3/work/two-loop-strategy/TWO-LOOP-PROOFS.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0012.md", "two-loop/phase3/work/audit-two-loop-strategy/audit_periods.py"]
+    audits: ["audits/AUDIT-two-loop-strategy.md (P4, verdict a in the stated prescription)"]
+    depends_on: [T2-class-equation]
+    note: "A regulated graph identity; applying it to a different physical prescription requires its own source and measure comparison. The physical ghost-one tensor is not computed."
+
+  - id: T2-ward-456
+    statement: "Assume the free stationary comparison of CHI9 §4.1, the tree BV elimination of CHI9 §4.2 and the release's kinetic and one-particle normalization. Then invariant polynomial ghost-one Ward cohomology at relative weight 18, in the supersymmetry-ghost-leading sector, vanishes at 4, 5, 6 physical fields; a read with one supersymmetry ghost needs at least 7 physical fields (8 slots); the first such read of [O] lies between 7 and 10 fields. Bosonic-ghost and antifield components are not classified."
+    status: proved
+    paper: ["two-loop paper, Proposition 6.1"]
+    note: "Audit G2 (G2.2): verdict (c), gap, no error found. Four and five fields verified; six-field upper count 83 replayed; the 83-square image minor reads two archived matrices; it was reproduced from the packaged matrices by B's code at release packaging (not an independent check)."
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0004.md"]
+    audits: []
+    depends_on: [O3-theorem-I]
+
+  - id: T2-seven-nonsoft-blind
+    statement: "Under the B4 premises, every WZ-consistent seven-field breaking, and [O], reads zero on all 41 sections of the nonsoft rank-two chart; the planned seven-field pilot is a consistency check only."
+    status: audited
+    paper: ["two-loop paper, Proposition 6.5"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/NOTE-B-0005-13.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0008.md"]
+    audits: ["audits/AUDIT-paper3-g2.md (G2.4, verdict b)"]
+    depends_on: [T2-ward-456]
+    note: "Worker-to-worker audit by track A (A8), verdict (b) with two qualifications; then audited in G2 with a third independent merger implementation. Local support only: a gluing (Čech) contribution is not excluded; for a two-loop breaking the lower restoration through six fields (T2-ward-456) is used."
+
+  - id: T2-seven-fill
+    statement: "On the nine minimal four-origin seven-field reads, the source column GX lies in the span of the compatible sextic lower changes over Q (ranks 4 and 4), with v* = (0,12,2,8,0,−5,0,−8)/504; adding the first complete higher 3321 B0 read gives ranks 5 and 5 and v** = v* + h₀/189. Hence dim L₇ ≥ 5 and, under the stationary transfer, dim H¹_rigid(7) ≥ 5."
+    status: audited
+    paper: ["two-loop paper, Theorem 6.7, Proposition 6.2"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0011.md", "two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0006.md", "two-loop/phase3/work/two-loop-strategy/verify_higher_row.py", "two-loop/phase3/work/audit-two-loop-strategy/audit_higher_fill.py"]
+    audits: ["audits/AUDIT-two-loop-strategy.md (P7, verdict b: verified with corrections)", "audits/AUDIT-paper3-g2.md (G2.5, verdict b)"]
+    depends_on: [T2-ward-456]
+    note: "Scope: these reads only. The nine minimal reads are eight independent functionals and impose four independent conditions on GX; the tenth read imposes none (it raises the rank). No global fill, no value of χ₉, no quantum read follows. For the upper bound see T2-seven-upper-bound (the released 1472 has a proof gap)."
+
+  - id: T2-detector-price
+    statement: "For the explicit A12 row at its fixed rank-five point, the direct ordinary-graph measurement is forecast at ~1.97×10³² worker-seconds for the lower quantum words alone and ~7.6×10⁴⁸ worker-seconds including dense calibration algebra; the lower calibration matrix has certified rank ~1.1×10¹⁹."
+    status: derived
+    paper: ["two-loop paper, Computation 7.2, Remark 7.3"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0012.md", "two-loop/phase3/loop/two-loop-A/work/A0012-price.json", "two-loop/phase3/loop/two-loop-A/work/A0012-grouped-price.json"]
+    audits: ["audits/AUDIT-paper3-g3b.md (G3b.3, verdict b: structure and arithmetic; all worker-second figures are estimates under stated algorithms)"]
+    depends_on: [T2-nine-plane-detector]
+    note: "Extrapolation of the specified implementations from measured kernels; not a lower bound and not an end-to-end measured cost (the strategy audit asks to withhold the latter). Minimum target-specific support is open. See T2-shortcut-A13 and T2-detector-support for the later forecasts."
+
+  - id: T2-mtheory-prediction
+    statement: "Conditional prediction, not evidence: if flat M-theory has a restored source-dependent BV effective action whose light sector is CJS on the initialized branch, with all nonlocal terms at this order from light loops and all lower Ward identities matched, then [Â₂] = −b³[O] ≠ 0 and π₁₁[Â₂] = −b³π₁₁[O]; given χ₉ = 0 also Q = 160875·Λ(P_unit)."
+    status: conditional
+    paper: ["two-loop paper, Hypotheses 8.1, Prediction 8.2"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0003.md"]
+    audits: []
+    depends_on: [T2-class-equation, T2-normalization]
+    note: "The implication is elementary; the hypotheses are the content. Failure modes listed in A3."
+
+  - id: T2-torus-zero
+    statement: "Conditional: under common local QAP subtraction on a flat two-torus with full KK tower, periodic spin structure, infrared-safe separation and mass-independent Wilson matching, r₉[Â₂] = 0 absolutely on every nondegenerate nine-plane. Consequently, under these premises, an absolute nonzero r₉[O] would exclude cancellation."
+    status: conditional
+    paper: ["two-loop paper, Hypotheses 8.3, Theorem 8.4, Corollary 8.5"]
+    evidence: ["two-loop/phase3/work/two-loop-strategy/TWO-LOOP-PROOFS.md", "two-loop/phase3/work/audit-two-loop-strategy/audit_periods.py"]
+    audits: ["audits/AUDIT-two-loop-strategy.md (P5, verdict a as an implication)"]
+    depends_on: [T2-class-equation]
+    note: "The implication is audited; the premises are physical inputs. No string input."
+
+  - id: T2-circle-iia-chain
+    statement: "Conditional: with compact QAP on a circle, the perturbative IIA master identity with a regulated source/measure comparison, matched four-wave profiles over the flat moduli and b = b*, a protected ten-plane row gives Φ r₁₀[Â₂] = −b³Φ(O_H) ≠ 0; with geometric scalar transport of the two sextic differences and all-arity local return, r₁₀[Â₂] = −b³[O_H] absolutely; a one-circle variant predicts r₉[O] = 0 absolutely."
+    status: conditional
+    paper: ["two-loop paper, Prediction 8.6"]
+    evidence: ["two-loop/phase3/work/two-loop-strategy/TWO-LOOP-STRATEGY.md", "two-loop/phase3/work/two-loop-strategy/TWO-LOOP-PROOFS.md"]
+    audits: ["audits/AUDIT-two-loop-strategy.md (P6, verdict c: gap for the actual class)"]
+    depends_on: [T2-ten-plane-separation]
+    note: "The audit judged the chain a gap for the actual class: the source/measure and scalar-dependence identifications import restricted M-theory/IIA duality, so the chain cannot count as independent evidence. Even full ten-plane equality would not imply cancellation without an ambient lift."
+
+  - id: T2-six-particle-check
+    statement: "On the specified six-particle NS–NS state, B₂−P₂ = 132255669432375π⁴/8192 and B₃−P₃ = −8817044628825π⁶/57344 are nonzero and 105(B₃−P₃)+π²(B₂−P₂) = 0 exactly; the common IIB contact normalization 3/16384 is confirmed by an independent genus-one string measurement (b_Z = 3/16, two ways) and a genus-two check."
+    status: audited
+    paper: ["two-loop paper, Computation 8.7"]
+    evidence: ["two-loop/phase3/work/six-particle-check/SIX-PARTICLE-CHECK.md", "two-loop/phase3/work/six-particle-check/FOLLOWUP-NORMALIZATION.md"]
+    audits: ["audits/AUDIT-paper3-g3a.md (G3a.3–G3a.4, verdict b)"]
+    depends_on: [O2-coefficient]
+    note: "Single fresh agent; offline replay reproduced on the project computer; audited in G3a (verdict b). Imported inputs: Green–Wen's first-order equation for E^{(3)}_{2,2} (1904.13394 §3.2, (3.30)–(3.33)); fixed-loop-momentum chiral splitting through genus three (IIA = IIB on the state); string four-point coefficients (Virasoro–Shapiro, 1405.6226, 1308.6567); the released 3/10 row; analytic modular-graph identities. Spin(7)/SU(8) row construction replayed, not independently rebuilt. Confirms the two lower (genus 2/3) identifications of T2-circle-iia-chain on one six-particle NS–NS state (genus two directly, genus three via the Green–Wen ratio); does not establish H⁽²⁾ = H⁽³⁾ = 0 as classes, the compact quantum-source comparison or the ambient lift; not evidence for cancellation."
+
+  - id: T2-eight-plane-component
+    statement: "Every row of the A12 functional f evaluates a plane cochain only on momentum tuples of rank ≤ 8. With D₀ the zero-recoil read of ordinary ghost-zero values against weight −2 transverse testers on the eight-plane e = H₉ ∩ s^⊥ (s² = 2), (f s₉ R) D₀ C_O = f(o) = 1 and (f s₉ R) D₀ ker s₉ = 0 on cochains invariant under the stabilizer of H₉ and the simultaneous tangent–normal reflection, for any rational right inverse R of D₀. Odd transverse spins are invisible to D₀, so (f s₉ R) D₀ = f s₉ fails on arbitrary cochains; it holds for the quantum primitive B⊥ of S3, which is reflection invariant. r₈O is not the restriction of an ambient boundary on a fixed eight-plane. Independent of the string-conditional B9.2."
+    status: audited
+    paper: ["two-loop paper, §4.8 (Further results of B-0009, first item)"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0009.md (§B9.3)", "two-loop/phase3/loop/two-loop-B/outbox/NOTE-B-0009-31.md", "two-loop/phase3/loop/two-loop-B/outbox/NOTE-B-0009-34.md", "two-loop/phase3/loop/two-loop-B/work/B9-zero-recoil.json"]
+    audits: ["audits/AUDIT-paper3-g3b.md (G3b.2, verdict b: scope corrected to reflection-invariant cochains)"]
+    depends_on: [T2-nine-plane-detector]
+    note: "REPORT-A-0013 §A13.3 and REPORT-B-0010 §B10.0 dropped the scope; G3b restores it."
+
+  - id: T2-absolute-nine-plane-prediction
+    statement: "Conditional prediction, not evidence: assume (S1) a tadpole-free perturbative type II S-matrix of massless zero modes on a flat circle at sixteen finite nonexceptional radii with Ward identities and unit-normalized tree factorization; (S2) a low-energy expansion with massless hard/soft decomposition, local at weights 6, 12, 18 up to tree poles; (S3) the geometric scalar soft identity with flat-background transport; (S4) lower physical data matching the classical branch (radius profiles 1+r⁻², 1+(5/3)r⁻²+r⁻⁴, 1+r⁻⁶; the six-state normalizations of T2-six-particle-check; seven- and eight-state uniqueness). Then there is a rational regular plane cochain C_O with s₉C_O = r₉π₁₁O through eleven slots: r₉[O] = 0 absolutely."
+    status: conditional
+    paper: ["two-loop paper, §4.8, Prediction 4.11"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0009.md (§§B9.1–B9.2)", "two-loop/phase3/loop/two-loop-B/outbox/NOTE-B-0009-23.md", "two-loop/phase3/loop/two-loop-B/outbox/NOTE-B-0009-30.md", "two-loop/phase3/loop/two-loop-B/work/B9_verify.py"]
+    audits: ["audits/AUDIT-paper3-g4a.md (G4a.1, verdict b: complex B9.1 sound; premises classified; filter, exponent list and 2/189 verified)"]
+    depends_on: [O3-theorem-I, T2-six-particle-check]
+    note: "Of the same kind as T2-circle-iia-chain (P6 type): imports the existence and properties of the string S-matrix and the identification of its lower couplings with the classical branch, but uses neither the compact QAP nor a quantum CJS/string source comparison. The return step (NOTE-B-0009-23) and (S1)–(S4) are not audited. Direct classical decision of r₉[O]: open (open-absolute-nine-plane). If true, the two-torus route cannot exclude cancellation."
+
+  - id: T2-seven-upper-bound
+    statement: "Under premises (P1) regular fixed-six-plane primitive for every source in the class, (P2) archived five-plane section and Fourier-parity counts (dim H ≤ 403, dim T ≤ 2231), (P3) vanishing of the four-span rotation rows on ker(Y → H), (P4) successive-jet and normality/Euler extension, (P5) the five contact families are genuine weight-20 contacts: dim H¹_rigid(7) ≤ (403 + 2231 − 1446) − 653 + 7 = 542, hence dim(H¹_rigid(7)/L₇) ≤ 537. Without (P3) the same ingredients give only ≤ 1988. Lower bound dim L₇ ≥ 5 (T2-seven-fill)."
+    status: derived
+    paper: ["two-loop paper, Proposition 6.2 and its status paragraph; Remarks 6.3, 6.4"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0011.md", "two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0012.md", "two-loop/phase3/loop/two-loop-B/outbox/ALERT.md", "two-loop/phase3/work/note9-check/REPORT-note9.md", "two-loop/phase3/loop/two-loop-B/work/B11_verify.py"]
+    audits: ["audits/AUDIT-paper3-g4a.md (G4a.2, verdict c: gap; all finite certificates replayed, premise (P3) unverified)"]
+    depends_on: [T2-seven-fill]
+    note: "Single agent (track B), partially audited. Replaces the released bound 1472 (open-chi9), whose proof has a gap (258 symmetric columns of weight 22; lower-label contacts cannot restore hook contacts); 1472 is not known to be false. The proofs of 756, 102, 33, 13 are withdrawn; 756 follows again from 542 under (P1)–(P5). Status 'derived' because (P3) is argued in prose only. Whether 542 enters the public claim index is part of the open-chi9 decision (Option B)."
+
+  - id: T2-shortcut-A13
+    statement: "Bounded structural-shortcut attempt (INSTR-A-0013), verdict (b): exact zeros of all lower reads with a two-form gauge parameter or a free pure-gauge three-form leaf on B⊥ (live lower coordinates of the A12 design 9.46×10¹⁹ → ≤ 3.20×10¹⁸); a second normalized row (zero-cost rows first) with at most 6.12×10¹⁷ lower coordinates needing a quantum read; graph forecast 7.70×10²⁹ worker-seconds with supplied classical duals (3.60×10³⁰ for the A12 row), about 4.5×10²¹ two-day allocations on 10³ ideal cores. Still out of reach with the priced methods."
+    status: derived
+    paper: ["two-loop paper, §7.7"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0013.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0014.md", "two-loop/phase3/loop/two-loop-A/work/A0013-block-price.json", "two-loop/phase3/loop/two-loop-A/work/A0013-transfer-sensitivity.json"]
+    audits: ["audits/AUDIT-paper3-g3b.md (G3b.3, verdict b: structure verified with corrections; arithmetic of every quoted forecast rechecked)"]
+    depends_on: [T2-nine-plane-detector, T2-detector-price]
+    note: "All worker-second figures are forecasts under stated algorithms, not bounds and not costs. The residual Ward rank ≥ 6.115×10¹⁷ bounds the complete residual matrix, not the support of a target-adapted solution."
+
+  - id: T2-four-particle-consistency
+    statement: "At a conserved four-particle point of the fixed eight-plane with some p_i·p_j ≠ 0, the 32 diagonal supercharges span a Lagrangian subspace of the 64-dimensional four-leg Clifford space; the Ward identities leave one line of four-particle tensors, on which transverse Spin(3) acts trivially. Every Ward-closed four-particle tensor has zero weight −2 component. Under full one-loop matching (G1), four-field plane Ward restoration (T2-ward-456) and S3, the four-particle test vanishes for every higher anomaly: a consistency check only, not a decision of cancellation."
+    status: audited
+    paper: ["two-loop paper, §7.7 (last item)"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0015.md", "two-loop/phase3/loop/two-loop-A/work/A0015-ward-line.json"]
+    audits: ["audits/AUDIT-paper3-g3b.md (G3b.4, verdict a)"]
+    depends_on: [T2-ward-456]
+    note: "Track B (NOTE-B-0010-6) reached the same conclusion independently. The forecast cost of the test (1.15 CPU-days) is heuristic."
+
+  - id: T2-pure-spinor-survey
+    statement: "No surveyed construction (Cederwall's pure-spinor action, which needs regularization; the Cederwall–Karlsson cutoff prescription; Berkovits–Nekrasov nonminimal smoothing; the 11D superparticle and its one-loop prescription; Björnsson–Green worldlines; the recent nonminimal 11D worldline; superspace power counting) establishes a matched, local quantum BV Ward identity through two loops for pure CJS. In stated algebraic models the isolated cone tip contributes zero, the isolated Cartan face is removed by one common cyclic subtraction E_c = E₀ − HJ, and the question moves to the joint Cartan/apex/short-time corner, which is open. On a nine-plane the pure-spinor quadrics give an Artinian Gorenstein algebra with Hilbert vector (1,9,34,66,66,34,9,1); dim C₆ = 674,817 for the Cartan subcone."
+    status: derived
+    paper: ["two-loop paper, §5.6, Proposition 5.10"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0016.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0017.md"]
+    audits: ["audits/AUDIT-paper3-g4b.md (G4b.1, verdict b: literature table checked with five citation corrections; finite model and Cartan data reproduced)"]
+    depends_on: [T2-ward-preserving-excludes]
+    note: "Survey and model statements by one agent; the 'Cartan-face cancellation' is a choice of common subtraction that moves the question to the corner, not a vanishing of the breaking. A Ward-preserving scheme remains neither established nor excluded."
+
+  - id: T2-hamiltonian-row
+    statement: "If the initialized branch has a regular total-constraint presentation through β², H(β) = {Ω(β), K}, then a_O = ι_K b_O, and the row 𝒢(b,a) = 𝓕(b, ι_K b), with 𝓕 the A12 row transported by Barnich's lifted insertion, annihilates all pair boundaries and has 𝒢(O) = 1; cancellation requires 𝒢(Â₂) = −b³, a test involving only the anomaly in the nilpotency of the BRST charge. The bare cubic Weyl term has zero read on the screened upper."
+    status: conditional
+    paper: ["two-loop paper, §7.5, Proposition 7.1"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0018.md"]
+    audits: ["audits/AUDIT-paper3-g4b.md (G4b.2, verdict b)"]
+    depends_on: [T2-nine-plane-detector]
+    note: "Conditional on the extension of the Barnich–Henneaux isomorphism (stated for irreducible first-class constraints) to the reducible three-form tower and the second-class gravitino constraints, which is assumed, and on the regular total-constraint presentation. 𝓕 and 𝒢 inherit the single-agent status of the A12 row. No quantum value; the dense classical fallback needs about 10³⁵ bytes. The 6,543,582-placement census was not replayed."
+
+  - id: T2-background-field
+    statement: "Under S3, f(Z) = (f s₉ R₀) D₀ B⊥ with B⊥ built from off-diagonal Green kernels on an exact neutral eight-wave background; it reproduces the Route U polynomial and the strict Schwinger residue on 22,784 tensor coefficients. Backgrounds adapted to the detector spinor carry only 153 of the 2,916 Bose-symmetrized neutral components."
+    status: derived
+    paper: ["two-loop paper, §7.3 (Background-field evaluation)"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0010.md", "two-loop/phase3/loop/two-loop-B/outbox/NOTE-B-0010-17.md"]
+    audits: ["audits/AUDIT-paper3-g4b.md (G4b.3, verdict b: 153/2916 reproduced for generic hard directions)"]
+    depends_on: [T2-eight-plane-component]
+    note: "Prices of 10⁵²–10⁵⁶ worker-seconds for the complete original schedule are heuristic extrapolations. The 22,784-coefficient agreement and the witness actions were not replicated."
+
+  - id: T2-charged-cycle-failure
+    statement: "The proposed extension of the two-torus argument to a charged cycle fails: continuous rerouting forces a Haar measure; finite commutative Frobenius twists lose the jet (the handle element squares to zero on nonreduced summands); the marked modular mean differs from the unmarked one by a cusp term, 2π³ζ(3)/405 for Wilson weights (6,12) and a simple pole with residue −4π³/9 for (8,10). T2-torus-zero (unmarked mean) is unaffected."
+    status: audited
+    paper: ["two-loop paper, §8.2 (after Corollary 8.5)"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0013.md"]
+    audits: ["audits/AUDIT-paper3-g4b.md (G4b.3, verdict b: modular and Frobenius parts verified exactly)"]
+    depends_on: [T2-torus-zero]
+
+  - id: T2-one-circle-test
+    statement: "Conditional: under the compact quantum action principle on a circle, full one-loop matching (including the nonlocal Γ̂₁) and common lower transport, cancellation requires Φ𝒥(U₁₀) = −b³ for the hard Kaluza–Klein one-loop CJS insertion U₁₀ on a protected ten-plane row Φ; with the constant-radion row Ψ = ¼Φπ₁₁(G + 5/2) (characters 3/2 on O_H and U₁₀, −5/2 on the sphere V₀), ΨJ(U₁₀ − cV₀) = Φ𝒥(U₁₀)."
+    status: conditional
+    paper: ["two-loop paper, §8.4, falsification test 3"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0013.md", "two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0014.md", "two-loop/phase3/loop/two-loop-B/work/B14-premises.md"]
+    audits: ["audits/AUDIT-paper3-g4b.md (G4b.3, verdict b: character algebra verified)"]
+    depends_on: [T2-ten-plane-separation, T2-class-equation]
+    note: "Avoids P6's quantum string-to-ordinary identification and the string/radius premise of B9.2; does not avoid the compact QAP, full G1 matching or, for the subtracted form, a classical tree-level sphere input. Not attempted: a sufficient calibration library has about 4.24×10²³ readings through ten slots (a sufficient design, not a minimum)."
+
+  - id: T2-detector-support
+    statement: "Compatible-primitive calibration: on X = {(C,B,λ): s₉C = r₉(sB + λO)}, λ − U = yL for complete conserving stationary lower products L and a ten-field upper U; the resulting row F has F(r₉O) = 1 and F(r₉sB) = 0. It uses at most 1 + Σ cap₉(n) = 3,432,993 lower and 2,749,824 upper complete physical readings (6,182,817 in total) in this dictionary. Forecast for the cheapest graph construction at A12 rates, worst allocation: 1.23×10¹⁹ worker-seconds."
+    status: verified
+    paper: ["two-loop paper, §7.8, Proposition 7.4 and paragraph 'Price'"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0019.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0020.md", "two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0018.md"]
+    audits: ["audits/AUDIT-paper3-g4b.md (G4b.4, verdict b: argument and ledger arithmetic verified; character computations not replayed)"]
+    depends_on: [T2-nine-plane-detector, T2-eight-plane-component]
+    note: "Proved upper bounds in the stated comparison by one agent (A20), reproduced by track B (B18), pending an independent audit of the character computations. Quantum use needs S3 (open-normal-wick-audit). The forecast is an extrapolated upper construction, not a lower bound and not a cost. In this dictionary the minimum support lies between 1 and 6,182,817; the lower bounds of T2-support-lower-bounds belong to other dictionaries and are not a bracket with this ceiling."
+
+  - id: T2-support-lower-bounds
+    statement: "Dictionary-dependent lower bounds on detector support: ≥ 182,674,697,465,703 for preassigned independently generic raw off-shell ghost-one readings; ≥ 1,086,655,232,795 lower readings for independently generic rigid nine-wave lower products with a fixed screened upper; ≥ 2 (≥ 524 for a shared library) for arbitrary regular fixed-species lower products; ≥ 291 for independently generic unprojected physical products of a primitive, given a compatible λ = 1 solution; no bound beyond 1 for freely chosen complete physical products (T2-detector-support)."
+    status: proved
+    paper: ["two-loop paper, §7.8 (Lower bounds depend on the probe dictionary)"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0015.md", "two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0016.md", "two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0017.md"]
+    audits: ["audits/AUDIT-paper3-g4b.md (G4b.4, verdict b: arithmetic and reconciliation; Euler ranks not replicated)"]
+    depends_on: [T2-nine-plane-detector]
+    note: "B15–B17 quote superseded interim figures (8,797,195; 81,365,647); the final A20-based figures are 6,182,817 and 47,378,733. B15's tariff of 7.1×10⁸ worker-seconds is the tariff of a lower bound on support in one dictionary, not a feasible price."
+
+  - id: T2-cost-per-reading
+    statement: "Forecasts for the direct measurement after work on the cost per reading (all forecasts under stated algorithms, transferring measured one-worker kernel tariffs onto exact inventories; not bounds, not measured costs): A21 8.33×10¹⁵ worker-seconds on the A20 support (3,432,993 lower); B19 6.09×10¹⁵ (common-background reuse and charged-graph screens on A22's staged support); A22 4.18×10¹⁵ (compiled symbols; 5.68×10¹⁵ with separate symbols) with lower ceiling 2,746,742 and a two-gravitino lower dictionary at nine fields. Lower graphs and shared lower periods take 92%, 91% and 88% of these forecasts. The limiting A22 class is 201,435 rank-six products of up to 5H 2C 2ψ (9.94×10¹⁴ worker-seconds). Against an assumed budget of order 10⁹ worker-seconds the measurement is out of reach by about six orders of magnitude."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §7.9 (table, History, Lower support, Reading)"]
+    evidence: ["two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0021.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0022.md", "two-loop/phase3/loop/two-loop-A/outbox/REPORT-A-0023.md", "two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0019.md"]
+    audits: []
+    depends_on: [T2-detector-support]
+    note: "Single agent (A21, A22, B19), not audited. Supersedes the A20 forecast 1.23×10¹⁹ of T2-detector-support as the current figure; earlier figures are history. The classical dual y is not constructed. B19's fully dense background-field contraction is forecast at 4.4×10³³ on A20's support and is not competitive."
+
+  - id: T2-measured-subrow
+    statement: "On one limiting rank-six product (five gravitons, two three-forms, two gravitini; six-dimensional external momentum span), a complete subrow of 13,509 graph orbits took 5,694.65 single-worker seconds against A22's tariff of 167,578.05 seconds for the same orbits (factor 29.4); 212,592,957 further orbits have exact zero certificates and 1,600,425,740 contractions remain unresolved; the revised forecast for the whole product is 4.60×10⁹ worker-seconds, 6.7% below A22's 4.93×10⁹."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §7.9 (One measured subrow)"]
+    evidence: ["two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0021.md", "two-loop/phase3/loop/two-loop-B/work/B21-final-subrow.json"]
+    audits: []
+    depends_on: [T2-cost-per-reading]
+    note: "Track B's measurement against track A's tariff (worker-to-worker check, not an audit). Measured timing for the families sewn; the remaining contractions keep the tariff model."
+
+  - id: T2-clebsch-killing-detector
+    statement: "A normalized detector on supersymmetric neutral (Clebsch–Killing) backgrounds with a split-normal pencil whose principal-part upper annihilates every ambient action; at most 2,200,867 lower and 65,276 upper complete physical readings; ordinary momenta of rank at most six suffice for the lower calibration; forecast 2.37×10¹⁵ worker-seconds (lower graphs 2.27×10¹⁵) with A22's per-graph tariffs."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §7.9 (A detector on supersymmetric backgrounds)"]
+    evidence: ["two-loop/phase3/work/theorist-ultra/MEMO-39.md", "two-loop/phase3/work/theorist-ultra/MEMO-40.md", "two-loop/phase3/work/theorist-ultra/MEMO-68.md", "two-loop/phase3/work/theorist-ultra/MEMO-70.md", "two-loop/phase3/work/theorist-ultra/MEMO-81.md", "two-loop/phase3/work/theorist-ultra/MEMO-88.md", "two-loop/phase3/work/theorist-ultra/COST-FORECAST.md", "two-loop/phase3/work/theorist-ultra/inbox/NOTE-controller-02.md", "two-loop/phase3/work/theorist-ultra/handoffs/20261121T0912Z-final-STOP.md"]
+    audits: []
+    depends_on: [T2-detector-support]
+    note: "Single agent (second theorist), accepted by the controller, not audited. Same cost model as A22, so not an independent cost estimate. Later Memos 90–92 (not reviewed by the controller) lower the forecast to 1.5×10¹⁵ with 1,884,284 lower products."
+
+  - id: T2-plane-premises
+    statement: "Lemma P: for the plane prescription with N ≥ 2 normals, defined by Schwinger parametrization, exact Gaussian integration over H, O(W) average and two-vector Wishart moments at ν = N − 2ε with flat measure, the on-shell Ward identities (P_int) follow from the strict classical master equation of the gauge-fixed CJS BV action. P_cmp: r_H Â₂^M = s_H 𝓑_⊥,H + r_H s L_amb through the finite two-loop coefficient, with antifields and the full nonlocal one-loop functional, for the B3/A5 projected flat-measure prescription. Joint consequence: f(r₉Â₂) = (f s₉)(𝓑_⊥) for every row f annihilating restricted ambient boundaries; cancellation in an admissible scheme matched to M requires (f s₉)(𝓑_⊥) = −b³, without the QAP of M."
+    status: audited
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §7.4 (What is proved), §7.3", "Appendix D.10"]
+    evidence: ["two-loop/phase3/loop/two-loop-D/outbox/REPORT-D-0001.md", "two-loop/phase3/loop/two-loop-D/outbox/REPORT-D-0002.md", "two-loop/phase3/loop/two-loop-B/outbox/REPORT-B-0020.md", "two-loop/phase3/loop/two-loop-B/work/B20-comparison.md", "two-loop/phase3/loop/two-loop-B/work/B20-source-ward.md"]
+    audits: ["audits/AUDIT-paper3-premises.md (items 1-3, verdicts b with corrections E1-E3 and scope; item 4 (c): open premises O1-O9, none shown false)"]
+    depends_on: [T2-nine-plane-detector, T2-class-equation]
+    note: "Conditional theorem: inputs O1 (strict master equation of the specific A5 action, not machine-checked), O3-O8. Supersedes open-normal-wick-audit, which is replaced by open-plane-O1."
+
+  - id: T2-plane-two-loop-tests
+    statement: "Exact two-loop tests of the plane prescription on the background-diffeomorphism Ward identity of the graviton two-point function: plane prescription zero (series through ε³ and 40 rational ε) at N = 2 and N = 10 in the supersymmetry-ghost Pauli sector with three-form line (26 graphs including 6 kites, overall pole Γ(−11+2ε), two gauge pairs) and in the gravitino Pauli pieces [P₁P₁] (two gauge pairs), [P₁P₂] (two pairs) and [P₂P₂] (one pair) with full 352-component lines, hence in the full CJS combination 144(Σ₁₁ − Σ₁₂ + Σ₂₂) for one gauge pair; ambient strict fails by a finite local term; regulator mutation ν′ = 2 − ε gives exactly half; also zero with the gauge vector in a strict spectator direction (N = 2) and in the pole-free 'glasses' subsector (N = 10, 9)."
+    status: proved
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §7.4 (What is tested exactly; The full CJS combination)"]
+    evidence: ["two-loop/phase3/loop/two-loop-D/outbox/REPORT-D-0003.md", "two-loop/phase3/loop/two-loop-D/outbox/REPORT-D-0004.md", "two-loop/phase3/loop/two-loop-D/outbox/REPORT-D-0005.md", "two-loop/phase3/loop/two-loop-D/outbox/REPORT-D-0006.md", "two-loop/phase3/loop/two-loop-D/outbox/REPORT-D-0007.md"]
+    audits: []
+    depends_on: [T2-plane-premises]
+    note: "Single agent (track D), not audited (D1-D2 were replayed in the audit of the premises). 'Identically in ε' rests on an unproved degree bound. Tests background-diffeomorphism transversality, not rigid supersymmetry. [P₂P₂] and the CJS combination done for gauge pair 1 (REPORT-D-0007); second pair and controls open. Status changed on 22 Nov from verified to proved (release audit, item 14): single agent, no rebuild by a second agent."
+
+  - id: T2-routeU-onshell-control
+    statement: "The scalar two-loop numerator g = k̂²l̂² − (k̂·l̂)² in the formal loop directions beyond eleven vanishes on every strictly eleven-dimensional cut and on every cut with one extra commuting loop component, but E_m[g] = m(m−1)det Σ and its dimensionally integrated finite coefficient is π/1995840 in the project vacuum units; unitarity reconstructions from such cuts cannot replace Route U's evanescent input. In the strict Schwinger representative the missing spectator polynomial is exactly quadratic and fixed by three single-spectator evaluations."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §5.3 (On-shell shortcuts)"]
+    evidence: ["two-loop/phase3/work/theorist-ultra/MEMO-96.md", "two-loop/phase3/work/theorist-ultra/MEMO-97.md", "two-loop/phase3/work/theorist-ultra/MEMO-93.md", "two-loop/phase3/work/theorist-ultra/evanescent-cut-kernel.json"]
+    audits: []
+    depends_on: [T2-route-U]
+    note: "Single agent (second theorist), not audited. The strict-representative statement is conditional on the strict Schwinger identity and its comparison."
+
+  - id: T2-lower-dim-calibrations
+    statement: "Calibration and control material, not evidence about 11D: (i) in 3D N=1 SQED and abelian Chern–Simons–matter the O(ε)×1/ε mechanism gives nonzero, prescription-dependent finite local breakings (e.g. 1/2, 1733/1680+…, −4), all coboundaries; dimensional reduction preserves the identity; rigid linearly realized off-shell supersymmetry is acyclic, the on-shell complex is not; (ii) 5D minimal supergravity with A∧tr(R∧R): weight six has sectors (0,3), (2,0); [O₅] = 0 on the off-shell-born branch (conditional); H¹ = 0 at three, four and five fields within premises (M1)-(M3)/(M4); three supersymmetric quartic contacts at degree 8; the 11D plane detector does not transcribe (ceiling 2m − 1, no balance condition)."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["two-loop paper, Appendix C"]
+    evidence: ["two-loop/phase3/work/fable/toy-model/REPORT-toy-model.md", "two-loop/phase3/work/fable/5d-sugra/REPORT-5d.md", "two-loop/phase3/work/fable/5d-stage2/REPORT-5d-stage2.md", "two-loop/phase3/work/fable/5d-stage3/REPORT-5d-stage3.md"]
+    audits: []
+    depends_on: []
+    note: "Single agent in a separate environment without workspace access; replay scripts in each folder; not audited."
+
+  - id: T2-ck-b-square
+    statement: "Ordinary composition of the printed 11D b-ghosts of Cederwall-Karlsson (arXiv:1212.5175, (2.30)) and Karlsson (arXiv:1412.5983, (4.4a)) gives b² ≠ 0 at first barred degree: (b²)₁ = εW^αD_α with W = 2A⁻gV + (u·∂_λ)V, q-closed and not tangent; exact witnesses −1/16 (off shell, p² = 6) and +1/16 (nonzero null momentum) for the ε θ⁰ coefficient of b²Φ, and −75/32 on a component of b² on a physical transverse three-form wave. On the witnesses the term comes from u·∂_λ acting on the explicit λ in the numerator of b₀, which survives Karlsson's partial check (App. C, after (C.1b) through (C.3b)). Off shell (□ ≠ 0) b² = {Q, b³/□}. On C's normal line (b²)₁ has t-pole 2 and (b³)₁ t-pole 3. b² does not enter the one-loop cut."
+    status: verified
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §5.6 (a); status row 41"]
+    evidence: ["two-loop/phase3/loop/two-loop-C/outbox/REPORT-C-0005.md", "two-loop/phase3/loop/two-loop-C/outbox/REPORT-C-0006.md", "two-loop/phase3/loop/two-loop-E/outbox/REPORT-E-0006.md", "two-loop/phase3/loop/two-loop-E/outbox/REPORT-E-0007.md", "two-loop/phase3/loop/two-loop-E/outbox/NOTE-E-0007-lit.md", "two-loop/phase3/loop/two-loop-E/outbox/NOTE-E-0007-3.md", "two-loop/phase3/loop/two-loop-D/outbox/REPORT-D-0008.md", "two-loop/phase3/work/fable/ck-measure/fable-ck-measure/REPORT-ck-measure.md"]
+    audits: []
+    depends_on: []
+    note: "Found by track C (C5, C6) and reproduced independently by track E (E6), no shared code: a worker-to-worker check, not an audit. The primitive b³/□ is Fable's L2 (proved), confirmed numerically by E and D. Not new as such: non-strict nilpotency of an 11D non-minimal b with a BRST-exact square is in print (Berkovits-Guillen arXiv:1703.05116 (3.21), §4, Apps. H-I; Guillen arXiv:2212.13653 §3.2). The project adds the component witnesses for the two printed representatives, the location of the missed term and the off-shell primitive for them; track E did not find these in the literature it screened. No priority claim beyond that screen. Berkovits-Guillen's coefficient ansatz (H.37)-(H.47) gives zero at first order, conditional on the smooth homogeneous form algebra (E7)."
+
+  - id: T2-ck-b-adjoint
+    statement: "CK's b is not self-adjoint: b − b† vanishes at r¹ (the ∂_λ-part of b₁ is divergence-free) and equals ±δ₂·D at r², with δ₂ ≠ 0 (all 32 components), Q-closed through r² and tangent (λγᵃδ₂ = 0 for all a); δ₂ has t-pole 2 on C's normal line. The choice among b, b†, the Berkovits-Guillen b and a smoothed b is a genuine ambiguity of the prescription."
+    status: proved
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §5.6 (b); status row 42"]
+    evidence: ["two-loop/phase3/loop/two-loop-D/outbox/REPORT-D-0008.md", "two-loop/phase3/loop/two-loop-D/work/ck/SHA256SUMS-D8.txt"]
+    audits: []
+    depends_on: []
+    note: "Single agent (track D), exact at three generic points and two primes; tangency proved given δ₁ = 0. r³ not computed. Not audited. Status changed on 22 Nov from verified to proved (release audit, item 14): single agent, no rebuild by a second agent."
+
+  - id: T2-ck-k-words
+    statement: "Any two propagators with {Q,h} = {Q,h′} = 1 differ by [Q, hh′]; so the b-choice, b², the slice, b versus b† and CK's η-smoothing all change the integrand by K-words (one propagator replaced by K = hh′). C's localization and parity rules extend to every word built from b, Q, □⁻¹, R, T at any loop order. Measured ω-free one-loop K-words (CK's b against the Berkovits-Guillen b, C's pinned contour): m = 3, 4 vanish; m = 5, 6, 7 have coordinate t̄-orders 2, 1, 0, the Λ-word pattern 7 − m. In ω-free saturated sectors the b-choice is invisible (its ingredients lie in T_λ = span of the 23 zero-mode columns)."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §5.6 (c); status row 43"]
+    evidence: ["two-loop/phase3/work/fable/ck-measure/fable-ck-measure/REPORT-ck-measure.md", "two-loop/phase3/loop/two-loop-D/outbox/REPORT-D-0008.md", "two-loop/phase3/loop/two-loop-D/outbox/NOTE-D-0008-2.md"]
+    audits: []
+    depends_on: [T2-ck-b-square]
+    note: "Fable L1, L8, L9 proved (single agent, separate environment); D8.3 orders exact at one prime (m = 7 at t₀ = 5 only); m = 3, 4 vanishing proved. The m = 7 K-word value was not computed: forecast about 16 CPU-h per K-line placement, about 3.3 CPU-days for all placements, above the 1 CPU-day gate (D8.4). The ω-type K-line terms, the only place where the b-choice can still enter the one-loop cut, were not computed. Not audited."
+
+  - id: T2-ck-uv-count
+    statement: "Without b² = 0 the general count for CK's two-loop four-point ordinary smooth cubic words with CK's outer placement gives ω ≤ 2d − 12; after polarization ω ≤ 2d − 14 holds in the smooth, unconverted, common-hard four-point sector with the recorded placements (the seven r¹⁵ multisets have nonzero fixed-label planar but vanishing polarized coefficients on both double boxes). A cyclic change at one outer cubic with its canonical contact, and genuine quartics with T on an internal half-edge (spanning obstruction), do not change this. Equality at 2d − 14 is not shown."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §5.6 (d); status row 44"]
+    evidence: ["two-loop/phase3/loop/two-loop-E/outbox/REPORT-E-0004.md", "two-loop/phase3/loop/two-loop-E/outbox/REPORT-E-0005.md", "two-loop/phase3/loop/two-loop-E/outbox/REPORT-E-0006.md", "two-loop/phase3/loop/two-loop-E/outbox/REPORT-E-0007.md", "two-loop/phase3/loop/two-loop-E/work/E0007-certificate.json"]
+    audits: []
+    depends_on: [T2-ck-b-square]
+    note: "Single agent (track E), proved in the stated sector; not audited. CK §3.4.2 fn 20 and Karlsson (4.11) use b² = 0. Track E found no printed derivation of this bound without b² = 0 in the literature it screened; no priority claim. Simultaneous cyclic changes at several outer vertices not tested (E's draft INSTR-E-0008, not issued)."
+
+  - id: T2-ck-smoothing
+    statement: "CK's smoothing (arXiv:1212.5175 (3.2)-(3.7)): the translation is the exact projection λ′ = π_f̄(λ + εf) onto the cone along N(f̄), (3.4) is the projector onto T_λ along N(f̄), with closed form (C.9); the parameter x, defined before (C.5) as β/(8α) and called dimensionless, should read β/(8α²) (CK then set α = 1). The body of the smoothed b₀, R₀, R₁, b₁ is bounded at the Cartan locus and the apex for ε > 0. The auxiliary measure is the Kähler (Liouville) one (hep-th/0609012 (3.18)-(3.24), arXiv:0903.3443 (3.32)), +46 per auxiliary set at the joint apex. After the auxiliary integration the smoothing is not Q-covariant, for two independent reasons: (i) the (g,ḡ)-completion contains logarithms whose wall gives a Stokes term (toy: as large as the smoothed quantity; 11D: present sample by sample, averaged effect on b₀ small and unresolved); (ii) λ-derivative terms carry the f-averaged push-forward, the Hermitian-orthogonal tangent projector, which jumps at the Cartan locus (11D: b₁ᴺ and R₂ jump at order one between normal directions, fibre components ~1/t; toy: exact Cauchy term ε²(r·∂_λ̄P)∂_λ, not removable by any completion). A rational lift removes the wall in the toy only; its existence in 11D is open."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §5.6 (e); status row 45"]
+    evidence: ["two-loop/phase3/work/fable/ck-smoothing/fable-ck-smoothing/REPORT-ck-smoothing.md", "two-loop/phase3/work/fable/ck-aux-face/fable-ck-aux-face/REPORT-ck-aux-face.md", "two-loop/phase3/loop/two-loop-C/outbox/REPORT-C-0013.md", "two-loop/phase3/loop/two-loop-C/outbox/REPORT-C-0014.md", "two-loop/phase3/loop/two-loop-C/outbox/NOTE-C-0014-2.md", "two-loop/phase3/loop/two-loop-C/outbox/NOTE-C-0014-3.md", "two-loop/phase3/loop/two-loop-C/outbox/NOTE-C-0014-4.md"]
+    audits: []
+    depends_on: []
+    note: "Mixed labels, all single agent and not audited: geometry proved (Fable v2); boundedness sampled at one fixture (C13.1: ε = 0.3, one Cartan point; b₀, R₀ with the first fermionic partner, R₁, b₁ bosonic) and proved by Fable for operators without λ-derivatives conditional on transversality (T); measure proved for D = 10, conditional for D = 11 (Fable A2); wall and Cauchy term exact per sample / numerically integrated in a toy model of the construction (not of the amplitude), 11D counterparts sampled at one fixture (C14.1, C14.2); 'no completion removes the Cauchy term' is an argument (A1(vi)). C3.1's joint-apex conclusion is withdrawn under the Kähler reading (NOTE-C-0014-2). hep-th/0609012 itself states ε-independence 'up to possible surface terms' (sentence after (4.1))."
+
+  - id: T2-E0-datum
+    statement: "In the whole-word analytic-continuation finite part E₀ = FP_{u=0}|t|^{2u} at a Cartan point, the defect of an exact Ward word is −Res_{u=0}∫|t|^{2u}(ℓ(r)/t̄)Ω with the pin ℓ(r) = r·∂_λ̄t̄. The datum is [t⁻⁵ t̄⁰]G with G the pinned coordinate numerator without the holomorphic volume t⁴ and without the pin's 1/t̄ (equivalently [t⁻¹ t̄⁰](t⁴G)), followed by the Gr(2,5) angular integral; power-like terms with negative t̄-order are continued and harmless; in pinned channels only an even number k of external supersymmetry variations survives, so the physical m = 7 channel is (7,1) at k = 14."
+    status: audited
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §5.6 (f); status row 46; App. D.11"]
+    evidence: ["two-loop/phase3/loop/two-loop-C/outbox/REPORT-C-0011.md", "two-loop/phase3/loop/two-loop-C/outbox/REPORT-C-0012.md"]
+    audits: ["audits/AUDIT-paper3-C-contour.md (items 1-8; item 1 proved for E₀ under stated Stokes hypotheses, its identification with CK's smeared Ward functional an additional premise; item 4 error found: t⁴ counted twice; item 5: pinned parity; corrections accepted in C12)"]
+    depends_on: []
+    note: "Audited by one AI auditor agent (Codex), report to be released with paper 3. E₀ is the only fully specified scheme of the pure-spinor route; its admissibility as a matched scheme is open (open-ck-admissibility)."
+
+  - id: T2-E0-orders
+    statement: "On C's pinned contour, sector m carries coordinate t̄-order 7 − m: measured for Λ-words (m4 skeleton 3; physical E1Θ 2 at all five vertices; surplus families S1-S3 2; E2 1 at two vertex pairs) and for ω-free one-loop K-words (D8.3). So no measured parity-allowed family with m ≤ 6 has an E₀ residue. The physical (7,1) structure E3Θ has coordinate t̄-order 0 at t₀ = 5 and 7 (generic stand-in for the θ-factor, a lower bound), so a nonzero E₀ datum at m = 7 is allowed, not shown. Forecast for the m = 7 datum of the complete E3Θ family: about 2000 CPU-h by brute force (engine not built)."
+    status: verified
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §5.6 (f); status row 46"]
+    evidence: ["two-loop/phase3/loop/two-loop-C/outbox/REPORT-C-0011.md", "two-loop/phase3/loop/two-loop-C/outbox/REPORT-C-0012.md", "two-loop/phase3/loop/two-loop-C/outbox/REPORT-C-0013.md", "two-loop/phase3/loop/two-loop-C/outbox/REPORT-C-0014.md", "two-loop/phase3/loop/two-loop-C/work/C0014-manifest.json"]
+    audits: ["audits/AUDIT-paper3-C-contour.md (item 7: orders 3, 2, 1, 0 of the m = 4…7 probes reproduced independently, one prime; item 8: a universal exclusion for m ≤ 6 needs a tensor bound)"]
+    depends_on: [T2-E0-datum]
+    note: "Single agent (track C), exact at one prime (1048573), double-Laurent (denominator) check; the four probe orders were reproduced in the audit, the physical families were not. The rest of m ≤ 6 (E2 at 8 further vertex pairs, (6,0) families with defects, 710 N/ω patterns) not computed. The 2000 CPU-h figure is a forecast under the stated algorithm (C12 draft, C14 state section). The 7 − m rule was measured on one-loop words only; at two loops and four points the minimal sector has m ≥ 11 (Fable, ck-measure)."
+
+  - id: T2-higher-order-witness
+    statement: "Counting: on the matched ray (q = (ħκ₁₁²)², β³ = b³q) a term with L loops and total insertion order m contributes at integer order n iff 9L + 6m = 6n (L the total loop number, also in brackets of effective coefficients; one-loop terms sit at half-integer orders), so L is even and m = n − 3L/2; pure two-loop terms first meet the deformation at order 3 (one S₁ insertion at order 4), four loops at order 6. Formal witness: with P = S₀ + βS₁ + β²S₂, O = (S₁,S₂), C = ½(S₂,S₂), Jacobi gives sO = 0, (S₁,O) = −sC, (S₁,C) = −(S₂,O), (S₂,C) = 0, and the formal two-loop breaking series M₂(β) = −b³(O + βC) (all other formal loop breakings zero) satisfies ½(P,P) + qM₂ = 0 and (P,M₂) = 0 identically, with admissible ghost numbers, weights, insertion orders and component gradings. Hence no argument using only counting, gradings and BV consistency (Wess-Zumino) identities can exclude a two-loop rescue at any order."
+    status: audited
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §3.4 (Counting; Proposition 3.9); status row 47"]
+    evidence: ["two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-005.md", "two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-007.md", "two-loop/phase3/work/strategy/agent-A/falsify/check_orders.py", "two-loop/phase3/work/strategy/agent-A/falsify/counting-check.json"]
+    audits: ["audits/higher-order/AUDIT-higher-order.md (§1, verified with corrections: FINDING-007, FINDING-008)"]
+    depends_on: [T2-counting, T2-class-equation]
+    note: "Single agent (strategy agent A); audited on 30 Nov 2026 (audits/higher-order/AUDIT-higher-order.md §1: verified with corrections; the auditor derived the counting, every sign of the Jacobi consequences and the witness independently, checked them with its own code in a concrete BV antibracket algebra, and reproduced the agent's replay). Formal statement: M₂ is a test object, not derived from any Feynman/QAP functional; it supplies no nonlocal effective action, one-loop matching, forests, measure, cuts or higher-loop anomaly; genuine loop coefficients obey further relations (the genuine Â₂ is a pure-CJS functional, independent of S₁, S₂ and b, while the β⁰ coefficient of M₂ is −b³(S₁,S₂); the genuine one-insertion breaking is linear in S₁); the four-loop coefficient is not a free zero; fixed ray, no statement about varying b. On the ray, (P,M₂) = 0 already follows from ½(P,P) + qM₂ = 0 by Jacobi, so the Wess-Zumino identities cannot exclude any rescue; the content of the witness is that the counting and the gradings admit M₂ = −q⁻¹·½(P,P) (audit, FINDING-008). The counting assumes the intervening lower identities restored. Status changed on 1 Dec 2026 from proved to audited (corrections of 1 December 2026)."
+
+  - id: T2-order-four-condition
+    statement: "Given sB₁₈ + Â₂ + b³O = 0 after lower restoration, and A₂,₁ the matched two-loop breaking with one S₁ insertion (units qβ, before inserting B₁₈), the weight-24 Slavnov identity holds iff R₂₄ = A₂,₁ + (S₁,B₁₈) + b³C satisfies R₂₄ + sB₂₄ = 0 for a local B₂₄; sR₂₄ = 0, and changing the order-three fill by an admissible closed H₁₈ adds (S₁,H₁₈), so the condition is [R₂₄] = 0 in H¹₂₄/(S₁,H⁰₁₈,adm), with H⁰₁₈,adm the classes of the closed changes H₁₈ of the order-three fill allowed by the matching freedom (not specified further in the evidence). It is not implied by the order-three equation through the BV consistency identities alone (formal non-implication): adjoining a closed central ghost-one line Z of weight 24 outside boundaries and lower images, and adding βZ to M₂, preserves all consistency identities and the order-three value but violates order four. Whether it is implied in CJS is open; it would be automatic if the relevant quotient of H¹₂₄ vanished. No cheaper detector for [R₂₄] is known; the weight-18 detectors do not transfer by arity alone (heuristic: twelve conserved momenta can span eleven dimensions, so the nine-plane reduction is not automatic)."
+    status: audited
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §3.4 (Proposition 3.10 and the paragraph after it); status row 47; §10"]
+    evidence: ["two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-007.md"]
+    audits: ["audits/higher-order/AUDIT-higher-order.md (§2, verified with corrections: FINDING-002, FINDING-005, FINDING-006)"]
+    depends_on: [T2-class-equation, T2-higher-order-witness]
+    note: "Single agent (strategy agent A); audited on 30 Nov 2026 (audits/higher-order/AUDIT-higher-order.md §2: verified with corrections; the weight-24 identity, sR₂₄ = 0, the ambiguity, the quotient and the central-line example derived independently and checked in a concrete model). The non-implication example is a formal-algebra statement and asserts no such line Z in CJS. The derivation holds for whichever subspace H⁰₁₈,adm the matching freedom allows; the evidence does not define that subspace (FINDING-006). Status changed on 1 Dec 2026 from derived to audited (corrections of 1 December 2026)."
+
+  - id: T2-order-four-screens
+    statement: "Cheap order-four screens. In the released exploratory strict Hamiltonian (flux) model with plane-bracket coefficients 1, 1, 3/10, 3/70, 1/280 (those of sinh(tz)/t at t² = 6; written p_k in the release) the order-four Jacobi polynomial vanishes identically (fixture (1,2,3): p₂² term 351/5, p₁p₃ term −36/5, p₀p₄ term −63); this check is automatic: the bracket with these coefficients is the commutator of an associative exponential product (multiplier exp(t·det(k,l))), so its Jacobi identity holds at every order (also at order three, where the classical theory is obstructed), and the check cannot detect an order-four failure. Assume B4's hypotheses as in T2-ward-456, taken at action weight 26 instead of 20 (free stationary comparison, tree BV elimination, kinetic and one-particle normalization; polynomial helicity locality, generated kinetic depth, stationary return), in the supersymmetry-ghost-leading sector. Then at four physical fields and action weight 26 the rigid Čech overlap has mass degree 9 and zero cokernel; at five fields (flag twists (4,14),(9,9),(14,4)) the only forbidden angular coefficient, with seven scalar directions, is lifted by the Cayley contact times a symmetric Gram polynomial."
+    status: audited
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §3.4 (Cheap screens)"]
+    evidence: ["two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-007.md", "two-loop/phase3/work/strategy/agent-A/falsify/order_four_controls.py", "two-loop/phase3/work/strategy/agent-A/falsify/order-four-controls.json"]
+    audits: ["audits/higher-order/AUDIT-higher-order.md (§3, verified with corrections: FINDING-001, FINDING-003, FINDING-004)"]
+    depends_on: [T2-order-four-condition, T2-ward-456]
+    note: "Single agent (strategy agent A), exact; audited on 30 Nov 2026 (audits/higher-order/AUDIT-higher-order.md §3: verified with corrections; every number reproduced by the auditor's own code, under B4's hypotheses at action weight 26 and B4's structural lemmas (the K4 Ward line and the Laurent overlap in s and t at four fields; the flag-bundle presentation of the kernel line, the Gram-divisor transport with the boost bound and the Cayley contact at five fields), which the audit takes as inputs and does not re-derive; it argues that the weight enters these lemmas only through the numbers it recomputes). Does not classify bosonic ghosts or antifields, or six or more physical fields. The screens find no obstruction; they do not decide the order-four condition. In falsify/order_four_controls.py the four-field finite_restriction_rank (82) is set to the number of rows, not computed, and the five-field flag twists are inserted by formula and asserted nonnegative; the content is the argument recorded in order-four-controls.json (two negative exponents cannot sum to nine). The auditor computed the Čech rank (82/82) and derived the twists with H¹ = 0 with its own code (FINDING-004); the released script is unchanged. Status changed on 22 Nov from verified to proved (release audit, item 14): single agent, no rebuild by a second agent; on 1 Dec 2026 from proved to audited (corrections of 1 December 2026)."
+
+  - id: T2-O1-strict-K-psi
+    statement: "Premise O1, one coefficient: the coefficient K_ψ w w ∂ψ of the classical master equation of the strict A5 rules (open-algebra term quadratic in gravitino antifields, Michishita arXiv:1606.08171 (3.21), (4.16)) agrees, through the closure relation (3.12), with an independently computed commutator of two supersymmetry variations ((2.2)-(2.6), (2.21)) minus the closing gauge transformation (trivial transformation (2.27)), on a free off-shell gravitino with RS equation δ^m_ν C h, at A5's archived ghost w and source spinors q, h, unit frame, p = e₁ (ν ≠ 1) and p = e₀ (ν = 1): 121 of 121 ordered vector-index pairs agree exactly (e.g. 425/2 − (−128) = 681/2 at (0,0)); reversing the sign of E leaves a nonzero residual on all 121."
+    status: verified
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §7.4 (One coefficient of O1); status row 48; §10 item 8"]
+    evidence: ["two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-001.md", "two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-002.md", "two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-003.md", "two-loop/phase3/work/strategy/agent-A/check_followup_002_a5.py", "two-loop/phase3/work/strategy/agent-A/check_followup_003_a5.py", "two-loop/phase3/loop/two-loop-A/work/A0005_source_sewing.py"]
+    audits: []
+    depends_on: [T2-plane-premises]
+    note: "Kept verified in the release sense (release audit, item 14): strategy agent A recomputed independently, from Michishita's supersymmetry variations, the coefficient produced by track A's A5 evaluator, a rebuild by a second agent without a separate audit report. Exact; 3 of the 121 values were in A5's archived receipt, 118 are new evaluations of the same archived formula. Narrows O1, does not discharge it: not covered are other spinor polarizations, momenta and field jets, the other antifield coefficients (D, V, form tower, nonminimal pairs), the action through the valences used, any two-loop Ward identity. Michishita locators spot-checked by the writer (machine-assisted) on 22 Nov."
+
+  - id: T2-cost-overnight
+    statement: "Overnight cost round of 21-22 Nov on the Clebsch-Killing detector (same tariff model): best complete forecasts 1.798×10¹⁵ worker-seconds (Memo 88 allocation) and 1.134×10¹⁵ (Memo 92 allocation, separate five-plane premises), 24.0% and 24.7% below the baselines 2.367×10¹⁵ and 1.505×10¹⁵, assuming a new rank-four lower-site construction transfers to the full calibration (1.801×10¹⁵ and 1.137×10¹⁵ with the original sites); lower calibration 98.3% and 97.3%; small-wave upper of 164 products and 39,360 readings. Separately, a two-normal-plane subtraction lowers the upper reading ceiling from 65,276 to 4,728 (graph price not measured; not used in the forecasts); complete physical ceilings 2,205,595 and 1,889,012. Gaps to an assumed 10⁹ budget about 1.8×10⁶ and 1.1×10⁶."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §7.9 (table, The overnight round, Reading); status row 49; abstract; §§1.2, 9.3, 10"]
+    evidence: ["two-loop/phase3/work/strategy/agent-A/cost/SUMMARY.md", "two-loop/phase3/work/strategy/agent-A/cost/LEDGER.md", "two-loop/phase3/work/strategy/agent-A/cost/morning-audit.json", "two-loop/phase3/work/strategy/agent-A/cost/handoff_check.py", "two-loop/phase3/work/strategy/agent-A/cost/CLOSED.md", "two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-004.md"]
+    audits: []
+    depends_on: [T2-clebsch-killing-detector, T2-cost-per-reading]
+    note: "Single agent (strategy agent A), not audited. Forecasts under stated algorithms, not bounds. Memo 92's five-plane premises were not reviewed by the controller. The classical dual y, the signed nonlocal one-loop subtraction and the regulator/source comparison remain open. The cost-reduction route was closed on 22 Nov (FOLLOWUP-008)."
+
+  - id: T2-absolute-plane-route
+    statement: "Under the plane comparison (T2-plane-premises, open premises O1, O3-O8) r₉Â₂ = s₉𝓑_⊥ + r₉sL is absolutely exact on H₉, so an absolute nonzero r₉[O] would exclude cancellation without two-torus premises, χ₉ or string premises (implication noted by track D in D1). A witness from a rank-three block of B9's normal symbol (NOTE-B-0009-22; orbit of nine three-forms and one gravitino; even within-triple symmetry leaves 1,362 dimensions of the abstract order-four fibre) would obstruct every ordinary plane primitive only with a map ('link 2') from ordinary plane primitives (lower and top contacts, plane-only normal tensors, changes of the fitted nine-leg tensor and hard frame) to the block observations; no such map is known."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §4.8 (A route through the plane comparison); status row 50; §10 item 1"]
+    evidence: ["two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-001.md", "two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-002.md", "two-loop/phase3/work/strategy/agent-A/GATE-link2.md", "two-loop/phase3/work/strategy/agent-A/check_followup_001.py"]
+    audits: []
+    depends_on: [T2-plane-premises, T2-absolute-nine-plane-prediction]
+    note: "Single agent (strategy agent A), not audited. The 1,362 is an abstract-fibre count at one special tuple (checked); the physical dimension and an ordinary lower coefficient with nonzero image are unknown. GATE-link2.md specifies, but did not run, a gate of two agent-days and at most 12 CPU-hours; on a pass, 3-8 agent-days and 1-3 CPU-days for the one-block lift (forecasts). A witness would still need a nonzero read of o."
+
+  - id: T2-one-normal
+    statement: "One normal direction: a regulated scalar normal integration that is analytic at ordinary Lebesgue integration, factorizes to first order on separated Schwartz tests and is invariant under rerouting (x,y) ↦ (x+y,y) has first variation c·dx (trivial at first order). A rerouting-invariant ray prescription without factorization gives π²/6 instead of the ordinary π²/2 on F(x)G(y) = (1+x²)⁻²(1+y²)⁻¹; the defect 2ζ(2)F(0) comes from the axial rays."
+    status: proved
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §7.4 (One normal direction); status row 51"]
+    evidence: ["two-loop/phase3/work/strategy/agent-A/STRATEGY-REPORT.md", "two-loop/phase3/work/strategy/agent-A/NOTES.md", "two-loop/phase3/work/strategy/agent-A/check_rank_one.py", "two-loop/phase3/work/strategy/agent-A/outbox/RESPONSE-001.md"]
+    audits: []
+    depends_on: [T2-ten-plane-separation]
+    note: "Single agent, proved under the stated hypotheses (graph-dependent extensions, evanescent repairs after subtraction and identities required only on finite test sets are not covered). The mechanisms are standard (van Doorn arXiv:2102.07636 §6; Angelantonj-Florakis-Pioline arXiv:1110.5318 (2.12)-(2.14); Buchheit-Busse-Gutendorf arXiv:2412.16317); no novelty claimed. Used in the paper as a remark on why the plane comparison exists on nine-planes but not on the ten-plane."
+
+  - id: T2-twisted-detector-32
+    statement: "On the released fixture (nine three-forms and one vector-spinor, 262 tests) the 419 relative columns of D(J) have rank 220 and, with the 11 lifts, 230 (certified over Q); the left kernel of D(J) has dimension exactly 32; the released row lies in it; all 32 basis rows are nonzero on P (rows vanishing on P: dimension 31). So A + b³P ∈ D(J) is 32 linear conditions (31 proportionality conditions)."
+    status: proved
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §9.5 (What is checked, (i)); status row 52"]
+    evidence: ["two-loop/phase3/work/strategy/agent-B/checks/fixture_detector.py", "two-loop/phase3/work/strategy/agent-B/checks/fixture_exact_flint.py", "two-loop/phase3/work/strategy/agent-B/checks/fixture_lifts_modp.py", "two-loop/phase3/work/strategy/agent-B/checks/fixture-detector.json", "two-loop/phase3/work/strategy/agent-B/outbox/RESPONSE-001.md"]
+    audits: []
+    depends_on: [O3-theorem-I]
+    note: "Single agent (strategy agent B), exact. A statement about the released classical data; its use as a test of cancellation is conditional (T2-twisted-reformulation). Status changed on 22 Nov from verified to proved (release audit, item 14): single agent, no rebuild by a second agent."
+
+  - id: T2-twisted-premise-checks
+    statement: "Checks of premise π1 (the released reduced model is the twisted deformation problem), each able to fail: (first order) the E(5,10) cochain complex alone has exactly one first-order class at the weight of R⁴ (12 cochains, rank 11) with leading block γ∧c₄(∂∂μ); the released quintic satisfies the L∞ relation with the E(5,10) bracket in all blocks (48/48; internal to the release), hence is this class; its one-form block is proportional to track D's γ∧c₄(∂∂μ) (ratio 1 with c₄ polarized as the coefficient of t₁t₂t₃t₄, no 1/24; track D's prefactor b/24 was not compared), and of X = p₁², p₂, p₁² − 3p₂, p₁² − 4p₂ only p₁² − 4p₂ ∝ I₈ matches; (second order) positive seven-leg spaces 67, 585, 497, 31 (the release's numbers), the released ten Ward equations have rank 1179 on 1180 coordinates, the one-form block of their solution solves the twisted second-order equation (control γ∧c₂² has none), and on the plane Hamiltonian channel the twisted tensors give 10a₂ = 3a₁² (two configurations, one prime). Consistency replay only (S0 part 1): the release's reduced cubic is the E(5,10) bracket with constants 1; 22,008 stored integers, 2,096 mergers and 206,194 binary-matrix entries recomputed."
+    status: verified
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §9.5 (What is checked, (ii)-(iii); consistency replay); status row 52"]
+    evidence: ["two-loop/phase3/work/strategy/agent-B/S0/", "two-loop/phase3/work/strategy/agent-B/night/", "two-loop/phase3/work/strategy/agent-B/outbox/RESPONSE-003.md", "two-loop/phase3/work/strategy/agent-B/outbox/RESPONSE-004.md", "two-loop/phase3/work/strategy/agent-B/outbox/RESPONSE-005.md", "two-loop/phase3/work/strategy/agent-B/outbox/RESPONSE-006.md", "two-loop/phase3/work/strategy/agent-B/STRATEGY-REPORT.md (R10, R12-R14)", "two-loop/phase3/work/strategy/agent-B/outbox/RESPONSE-007a.md", "two-loop/phase3/work/strategy/agent-B/stages/PROGRESS-001.md"]
+    audits: ["audits/twisted-premises/AUDIT-twisted-premises.md (items 1-10: verified; the first- and second-order numbers rebuilt with independently written code, the consistency replay and the 48/48 count replayed with agent B's scripts; item 4 with correction FINDING-001; FINDING-006)"]
+    depends_on: [O3-transfer, O2-coefficient]
+    note: "Single agent (strategy agent B); rechecked on 30 Nov 2026 in the audit of the twisted premises (audits/twisted-premises/AUDIT-twisted-premises.md, items 1-10: the first- and second-order numbers rebuilt with independently written code, the consistency replay and the 48/48 L∞ count replayed with agent B's scripts; the released quintic equals the auditor's unique first-order class up to the block signs (−1)^((a−1)/2) of the release's convention, and the released seven-leg tensor equals the auditor's own tensor on 900 sampled frames). Ranks modulo primes at random points (full rank exact, deficiency probabilistic), the quintic comparison in exact arithmetic at random points; 'no gauge parameters' at the weight of R⁴ is exact (counting argument, auditor); the control γ∧c₂² has no solution also in the full 770-dimensional space (agent B two primes, auditor one prime) (audit, FINDING-006). All statements are in the complex of E(5,10) cochains on Fourier modes, assumed to compute the local cohomology of the twisted model. Per R14 the 10a₂ = 3a₁² check tests scale, signs and the five-form block of the twisted seven-leg tensor, not the component coefficients; its identification with 10ct = 3λ² is the release's (O2-coefficient, X-moyal-detection). Stage S0b (22 Nov, 08:45Z; single agent; RESPONSE-007a; of these statements the seven-leg tensor comparison was rechecked in the audit of the twisted premises, item 10, with the auditor's own tensor on 900 further frames, ratio 1 in both blocks): the second-order equation also holds in the 3-, 5-, 7-form blocks; the twisted seven-leg tensor equals the released one on 4,500 of its 176,080 evaluation points (sign +1 / −1 in the 5- / 7-form blocks, a convention); the twisted third-order source is a constant multiple of the released P on 32 of the 262 tests (−4 and +4 for the two orientations of the charged pair). Not tested: J (the audited released count 430, O3-upper-domain, is relied on), the other 230 rows of P, the normalization of b. Status changed on 22 Nov from verified to derived (release audit, item 14): single agent, no rebuild by a second agent. Ranks modulo primes with probabilistic deficiencies, hence derived rather than proved. Status changed on 1 Dec 2026 from derived to verified (corrections of 1 December 2026): key computations rebuilt by a second agent in the audit of the twisted premises; the rank deficiencies remain probabilistic."
+
+  - id: T2-twisted-one-loop-gradings
+    statement: "The one-loop ambiguity of the twisted quantization is zero: (a) by the reflection of the topological direction (an L-loop graph has parity (−1)^{L+1}; proved for natural functionals and a reflection-covariant gauge fixing; it excludes ambiguities among quantizations covariant under R′, the reflection combined with (γ, β) → −(γ, β), and the identification of R′ with eleven-dimensional parity is heuristic), (b) independently, the six-leg cohomology with even form count vanishes: three Chern-Simons-type δ_V-classes in the form-free block, none extends to E(5,10) (checked modulo two primes; stacked system 167 cochains, rank 163, 4 cocycles, 4 coboundaries). Gradings (proved by counting): in track D's Z-grading the order-b³ obstruction and every loop obstruction have degree ≡ −1 mod 6 (degree of the inputs; ≡ +1 as ghost number, as written in THEORY-D3 §4 item 3), first- and second-order terms do not, so order three is the first meeting point; on the fixture b³P and the two-loop obstruction both carry 27 holomorphic derivatives."
+    status: verified
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §9.5 (What is checked, (iv)-(v)); status row 52"]
+    evidence: ["two-loop/phase3/work/strategy/agent-B/outbox/RESPONSE-002.md", "two-loop/phase3/work/strategy/agent-B/outbox/RESPONSE-004.md", "two-loop/phase3/work/strategy/agent-B/night/ambiguity_a0.py", "two-loop/phase3/work/strategy/agent-B/night/ambiguity_a2.py", "two-loop/phase3/work/strategy/agent-B/night/ambiguity_blocks.py", "two-loop/phase3/work/strategy/agent-B/night/cohomology_total.py"]
+    audits: ["audits/twisted-premises/AUDIT-twisted-premises.md (items 11-15: (a) verified with correction FINDING-005; (b) verified, rebuilt at two primes; gradings verified with correction FINDING-002; 27 derivatives verified; the assumptions of RESPONSE-004 §1.4 assessed (item 13); FINDING-004 concerns the paper's §9.5 (iv))"]
+    depends_on: [T2-counting]
+    note: "Single agent (strategy agent B); rechecked on 30 Nov 2026 in the audit of the twisted premises (audits/twisted-premises/AUDIT-twisted-premises.md, items 11-15: the reflection argument followed, the six-leg cohomology rebuilt with independently written code at two primes, the gradings and the 27 derivatives rederived by counting). Uniqueness holds under the assumptions of RESPONSE-004 §1.4 (the reduced complex computes local cohomology; the regulator respects the three gradings; one-loop quantizations form a torsor; spanning sets complete by sampling, now checked by exhaustive enumeration at five legs and at six legs with at most four forms, the six-form block remaining sampled, audit §4). In (b), H = 0 is exact given the dimension count 167; the dimension upper bounds are probabilistic (audit, FINDING-006). Part (a) covers natural functionals; extending it to all local cocycles needs a descent lemma that is standard in outline but not proved in the evidence (FINDING-005). Consistent with the released classification O3-classification (no first-order deformation at weight nine). Status changed on 1 Dec 2026 from derived to verified (corrections of 1 December 2026)."
+
+  - id: T2-twisted-reformulation
+    statement: "Route 3: in the minimal holomorphic twist (Raghavendran-Saberi-Williams model, arXiv:2111.03049) the ten-leg class equation on the released fixture reads A + b³P ∈ D(J), with A the ten-leg two-loop obstruction of the holomorphic-gauge quantization (theta graphs, 12 cubic vertices, five shapes). Under premises π0 (Conjecture 0.1 of arXiv:2111.03049 at the interacting level), π1 (the released reduced model is the twisted deformation problem), π2 (A obeys the positivity conditions defining J) and π3 (transport of the two-loop obstruction class to the twist), and since P ≢ 0 mod D(J): A ≡ 0, A ≡ cP with c ≠ −b³, or A not proportional to P would each exclude cancellation (no injectivity of the twist needed); A ≡ −b³P would be a necessary condition only. No path to establishing cancellation in this formulation."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["two-loop paper, §9.5; abstract (one sentence); §1.2 item 8; §10"]
+    evidence: ["two-loop/phase3/work/strategy/agent-B/STRATEGY-REPORT.md", "two-loop/phase3/work/strategy/agent-B/STRATEGY-REPORT-v7.md", "two-loop/phase3/work/strategy/agent-B/outbox/RESPONSE-001.md", "two-loop/phase3/work/two-loop-strategy/TWO-LOOP-PROOFS.md (Exact two-loop Schwinger moments in the minimal twisted model)"]
+    audits: []
+    depends_on: [T2-twisted-detector-32, T2-twisted-premise-checks, T2-twisted-one-loop-gradings]
+    note: "Update 30 Nov 2026: S3 was run at four primes; the link-free projected equation N·A₂ = (9/512)·N·P holds over Q on the fixture for the read A₂ (T2-S3-theorem, given its trust base). Under π0–π3, Hypothesis 7 (k = 0) and the identification of the physical measure, and at CPY's α (external), this is the necessary condition A ≡ −b³P at the conditional target b³ = −9/512 (T2-S3-target); it is a necessary condition only. The physical reading is open (open-S3-physical-reading). Single agent (strategy agent B), S1–S3 done (see update); nothing here bears on whether the anomaly cancels the obstruction. Measured kernel 0.14-0.17 s per term, row and prime (one term of shape (1,6,6), generic polarizations, unnormalized vertices); about 4×10⁸ CPU-s per prime as measured for 11,796,480 terms × 262 rows; 10²-10³ CPU-h per prime with unimplemented reductions (forecast); different cost model from Route 1. Literature statements were taken by agent B from machine summaries and abstracts; the writer confirmed RSW Conjecture 0.1 and Theorem 1.4 and Wang-Williams (arXiv:2407.08667) Theorem 1.1 in the arXiv texts (machine-assisted). UV finiteness at two loops proved for the Wang-Williams class, for this model at one loop only; applicability to the ten-leg graphs is agent B's reading (heuristic)."
+
+  - id: T2-S3-theorem
+    statement: "On the released fixture (262 tests), the read A₂ = X₂/4 of the twisted model's two-loop theta sums (orientation 2, all five shape signs +; registered in Addendum 05, after the first-prime readout) satisfies N·A₂ = (9/512)·N·P over Q, with N the 32×262 integer detector (left kernel of D(J)) and P the released classical column; all 31 proportionality conditions hold. In the package convention b³ = −9/512. A statement about the finite fixture only; not a statement of cancellation in M-theory."
+    status: proved
+    proposal_status: "proposed"
+    paper: ["S3 note, §5 (Theorem 5.1), §6, appendix A"]
+    evidence: ["two-loop/s3-over-Q/work/proof-over-Q/PROOF-S3.md (published as sealed, 79a5f60e…)", "two-loop/s3-over-Q/work/proof-over-Q/run-p1-p4/", "two-loop/s3-over-Q/work/proof-over-Q/run-p1-p4/TRANSCRIPTS.sha256"]
+    audits: ["two-loop/s3-over-Q/audit/AUDIT-S3-release.md", "two-loop/s3-over-Q/audit/AUDIT-S3-release-2.md", "two-loop/s3-over-Q/audit/AUDIT-S3-release-3.md"]
+    depends_on: [T2-twisted-detector-32, T2-S3-height-bound, T2-S3-collections, T2-S3-recovery-projection, T2-S3-classical-column-exact]
+    note: "Final run 30 Nov 2026, 01:43-01:50Z: c = 9/512 at pivot row 0, 0 of 31 conditions failing, one distinct ratio over the 32 rows, c reduces to the modular c at all four primes; both recoveries give identical 262 integers. The procedure was fixed (PROOF-S3-DRAFT, sealed 27 Nov) before the last two collections were read and is not tuned to 9/512. Label in the S3 note: proved, given the trust base T1 (the frozen modular code computes the specified sums), T2 (provenance of the four collections), T3 (static inputs). Audit status: assembled by the controller from audited and two-implementation links; release audit of the note and its evidence in three passes (30 Nov 2026, two-loop/s3-over-Q/audit/; verdict 'ready after the listed fixes' each; all findings addressed in the released version): the mathematics stands, the final run was reproduced from the planned evidence and the final step confirmed by a third implementation; T1-T3 are not audited."
+
+  - id: T2-S3-two-orientation
+    statement: "The release's two-orientation row functional A = (X₂ − X₁)/8 satisfies N·A = (9/512)·N·P over Q."
+    status: proved
+    proposal_status: "proposed"
+    paper: ["S3 note, Corollary 5.2"]
+    evidence: ["two-loop/s3-over-Q/work/proof-over-Q/PROOF-S3.md"]
+    audits: []
+    depends_on: [T2-S3-theorem, T2-S3-exchange-law]
+    note: "Label in the S3 note: proved, given T1-T3 and the exchange law. Audit status: follows from T2-S3-theorem and the audited exchange law."
+  - id: T2-S3-height-bound
+    statement: "For every row r, d·(X₂)_r ∈ Z and |d·(X₂)_r| ≤ B with d = 2417884094545920000 and B = 4783217051294004635153056990494; the product of the four primes 67108859, 67108837, 67108819, 67108777 exceeds 2B, so four complete collections determine X₂ exactly."
+    status: audited
+    proposal_status: "proposed"
+    paper: ["S3 note, §5 (L1, L2)"]
+    evidence: ["two-loop/s3-over-Q/work/char0/outbox/REPORT-four-primes.md", "two-loop/s3-over-Q/work/char0/four_prime_bound.py", "two-loop/s3-over-Q/work/char0/outbox/FOUR-PRIME-BOUND.json", "two-loop/s3-over-Q/work/char0/outbox/FOUR-PRIME-VERIFY.sha256"]
+    audits: ["two-loop/s3-over-Q/work/audit-parent/outbox/VERIFY-four-primes.md"]
+    depends_on: []
+    note: "The certificate uses only the frozen source, fixed inputs and the four primes. Supersedes the older five-prime certificate (two-loop/s3-over-Q/work/char0/outbox/REPORT-char0.md, verified in two-loop/s3-over-Q/work/audit-parent/outbox/VERIFY-char0.md). Label in the S3 note: proved (char0); verified independently (audit-parent). Audit status: audited."
+
+  - id: T2-S3-collections
+    statement: "Complete collections (6,720 of 6,720 units, 967,680 canonical placements) of the orientation-2 shape sums at the four primes, with frozen readouts c ≡ 40501245, 22413303, 26869742, 20840421 (the residues of 9/512), each with exactly one passing hypothesis (the registered all-plus row) at p₂, p₃, p₄; p₁ (package 1.0) has both orientations and N(X₁ + X₂) ≡ 0."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["S3 note, §5 (L3), §6 (T2)"]
+    evidence: ["two-loop/s3-over-Q/work/s3-run/results/", "two-loop/s3-over-Q/work/s3-run-p2/results/", "two-loop/s3-over-Q/work/s3-run-p345/", "two-loop/s3-over-Q/work/s3-run-p345/p4/", "two-loop/s3-over-Q/work/proof-over-Q/run-p1-p4/STEP-3.txt", "two-loop/s3-over-Q/work/proof-over-Q/run-p1-p4/STEP-4b.txt", "two-loop/s3-over-Q/work/strategy/agent-B/outbox/RESPONSE-055.md"]
+    audits: []
+    depends_on: [T2-S3-package]
+    note: "Label in the S3 note: checked (hashes, manifests, coverage, run info, frozen readouts reproduced by the controller); unit provenance reported (T2). Audit status: single run per prime; p₁ units partly recomputed on a second machine (B6); 5 random p₂ units recomputed by an independent evaluator (placement-check)."
+  - id: T2-S3-package
+    statement: "The frozen package version 1.1 (manifest 26e975c8…; version 1.0 at p₁, same arithmetic) computes, modulo a prime, the signed rational placement sums X_{s,o} on the 262 tests as specified in its README."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["S3 note, §2.1, §6 (T1)"]
+    evidence: ["two-loop/s3-over-Q/work/strategy/agent-B/stages/package-v1.1/", "two-loop/s3-over-Q/work/strategy/agent-B/stages/package/", "two-loop/s3-over-Q/work/twisted/shared/theta-tests/COMPARISON.md", "two-loop/s3-over-Q/work/s3-run-p2/results/SELFTEST.txt", "two-loop/s3-over-Q/work/placement-check/outbox/REPORT-placement-check.md"]
+    audits: []
+    depends_on: [T2-twisted-reformulation]
+    note: "Not covered: an error common to all placements that preserves the tested identities (e.g. a wrong measure in one integration variable). The integral formula is reported from two-loop/phase3/work/two-loop-strategy/TWO-LOOP-PROOFS.md. Label in the S3 note: reported for the full sum (one implementation); checked in parts: kernel 160/160, driver 160 + 60 against a symbolic program, presentation independence 22/22, goldens, consistency across eight primes 2,820/2,820, skeleton identity, blind integral formula on one graph per shape; sample check by an independent exact evaluator (202 placements, 5 production units). Audit status: single-agent (with the partial independent checks listed)."
+
+  - id: T2-S3-recovery-projection
+    statement: "The centred CRT representatives of the four residue vectors of d·X₂, computed by two implementations (G1's consume.py, written blind to char0's code, and char0's four_prime_bound.py --recover), are identical on all 262 rows; G1's exact projection of these rows gives c = 9/512 and no failing condition (char0's projection script is reported, with an older threshold; the release auditor's third implementation of the final step agrees)."
+    status: verified
+    proposal_status: "proposed"
+    paper: ["S3 note, §5 (L4, L5)"]
+    evidence: ["two-loop/s3-over-Q/work/crt-consumer-G1/consume.py", "two-loop/s3-over-Q/work/crt-consumer-G1/outbox/", "two-loop/s3-over-Q/work/proof-over-Q/run-p1-p4/STEP-5.txt", "two-loop/s3-over-Q/work/proof-over-Q/run-p1-p4/STEP-6.txt", "two-loop/s3-over-Q/work/proof-over-Q/run-p1-p4/STEP-7.txt", "two-loop/s3-over-Q/work/proof-over-Q/run-p1-p4/STEP-8.txt"]
+    audits: []
+    depends_on: [T2-S3-height-bound, T2-S3-collections]
+    note: "Label in the S3 note: checked (two implementations of the recovery agree; consumer self-tests 39/39 and 20/20); the exact projection is G1's (S3 note, L5). Audit status: two implementations of the recovery; the projection reproduced by the release auditor (two-loop/s3-over-Q/audit/AUDIT-S3-release.md)."
+  - id: T2-S3-classical-column-exact
+    statement: "An independent rational sewing gives S₁ = −4P and S₂ = +4P on all 262 rows over Q, so the released column P is the classical third-order source; its identification with the physical current is conditional."
+    status: audited
+    proposal_status: "proposed"
+    paper: ["S3 note, §5 (L6)"]
+    evidence: ["two-loop/s3-over-Q/work/char0/outbox/REPORT-char0-classical.md", "two-loop/s3-over-Q/work/char0/outbox/CLASSICAL-VERIFY.sha256"]
+    audits: ["two-loop/s3-over-Q/work/audit-parent/outbox/VERIFY-char0-classical.md"]
+    depends_on: []
+    note: "Label in the S3 note: proved (char0); verified by full replay (audit-parent); physical identification conditional. Audit status: audited."
+  - id: T2-S3-exchange-law
+    statement: "For every shape, row and horizontal axis, X_{s,2}(r,i) = −X_{s,1}(r,i) over Q (charged exchange, by pairing coloured graphs on placement orbits; 6,912 canonical placements, all in shape 355, change representative). Hence (X₂ − X₁)/8 = X₂/4."
+    status: audited
+    proposal_status: "proposed"
+    paper: ["S3 note, §5 (L7)"]
+    evidence: ["two-loop/s3-over-Q/work/orientation/outbox/REPORT-exchange.md"]
+    audits: ["two-loop/s3-over-Q/work/audit-parent/outbox/VERIFY-exchange.md"]
+    depends_on: []
+    note: "Label in the S3 note: proved (orientation agent); verified independently (audit-parent, verdict proved). Audit status: audited."
+  - id: T2-S3-predictions
+    statement: "Record of what was written before each readout: p₁: proportionality for some sign hypothesis, conditional target −72 (preregistration, 22 Nov 16:15Z, after the p₁ launch at 14:25Z), sign revised in Addenda 01–03 and fixed at +72 in Addendum 04 (23 Nov 08:35Z); p₂: c ≡ 22413303 = 9/512 mod p₂ (Addendum 05, file time 25 Nov 16:07Z, after the p₂ run started at 14:15Z; readout 27 Nov 00:21Z); p₃: only the all-plus row, c = 26869742 (written 27 Nov 06:03Z, after the p₃ run started at 00:34Z, before its readout 28 Nov 12:08Z); p₄: c = 20840421 (27 Nov 06:03Z, before the launch). Each prediction was written before the readout of its prime (p₁–p₃ after their runs had started, p₄ before its launch). All three later predictions were met. The read A₂ and the shape signs were fixed in Addendum 05, after the first readout. The fraction 9/512 was derived after the first-prime readout and carries no preregistration credit."
+    status: derived
+    proposal_status: "proposed"
+    paper: ["S3 note, §4"]
+    evidence: ["two-loop/s3-over-Q/work/twisted/shared/PREREGISTRATION-S3.md", "two-loop/s3-over-Q/work/twisted/shared/PREREGISTRATION-S3-ADDENDUM-04.md", "two-loop/s3-over-Q/work/twisted/shared/PREREGISTRATION-S3-ADDENDUM-05.md", "two-loop/s3-over-Q/work/s3-run-p345/CONTROLLER-GO-P4.md", "two-loop/s3-over-Q/work/s3-run-p2/CONTROLLER-READOUT-CHECK.md", "two-loop/s3-over-Q/work/s3-run-p345/CONTROLLER-READOUT-CHECK-p3.md", "two-loop/s3-over-Q/work/s3-run-p345/CONTROLLER-READOUT-CHECK-p4.md"]
+    audits: []
+    depends_on: []
+    note: "Label in the S3 note: reported (workspace records and file times, not external timestamps). Audit status: single-agent (controller records)."
+  - id: T2-S3-target
+    statement: "Conditional on CPY's α = ℓ₁₁⁶/384 (external input; CPY eqs. (1.1)-(1.3), convention 2κ₁₁² = (2π)⁵ℓ₁₁⁹) and the unit, frame and sign conventions recorded, the value of c at which the projected two-loop term cancels the classical β³ term on the detector is c* = −C/L = +9/512 (C = −1/55,296, L = +1/972 in unit action and pairing)."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["S3 note, §3"]
+    evidence: ["two-loop/s3-over-Q/work/twisted/shared/TWISTED-STATUS-ADDENDUM-02.md", "two-loop/s3-over-Q/work/twisted/shared/TWISTED-STATUS-ADDENDUM-04.md", "two-loop/s3-over-Q/work/audit-units/COMPARISON-units.md", "two-loop/s3-over-Q/work/audit-units/COMPARISON-physical-reads.md", "two-loop/s3-over-Q/work/orientation/COMPARISON-sign.md", "two-loop/s3-over-Q/work/orientation/COMPARISON-pairing.md", "two-loop/s3-over-Q/work/orientation/COMPARISON-ghost-background.md", "two-loop/s3-over-Q/work/classical-sign/outbox/REPORT-classical-sign.md", "two-loop/s3-over-Q/work/classical-sign/scripts/", "two-loop/s3-over-Q/work/audit-units/AUDIT-units.md", "two-loop/s3-over-Q/work/audit-units/AUDIT-units.json", "two-loop/s3-over-Q/work/audit-units/AUDIT-units-2.json", "two-loop/s3-over-Q/work/audit-units/audit_units.py", "two-loop/s3-over-Q/work/orientation/outbox/REPORT-normalization.md", "two-loop/s3-over-Q/work/orientation/outbox/REPORT-calibration.md", "two-loop/s3-over-Q/work/orientation/outbox/REPORT-pairing.md", "two-loop/s3-over-Q/work/orientation/outbox/REPORT-ghost-background.md", "two-loop/s3-over-Q/work/orientation-F/outbox/REPORT-sign-F.md", "two-loop/s3-over-Q/work/orientation-F/outbox/REPORT-pairing-F.md", "two-loop/s3-over-Q/work/calibration-F/outbox/REPORT-calibration-F.md", "two-loop/s3-over-Q/work/calibration-F/outbox/REPORT-phase-F.md", "two-loop/s3-over-Q/work/link-term/outbox/REPORT-classical-sign-C.md", "two-loop/s3-over-Q/work/link-term/outbox/REPORT-ghost-background-L.md", "two-loop/s3-over-Q/work/physical-reads-G2/outbox/REPORT-physical-reads-G2.md", "two-loop/s3-over-Q/work/physical-reads-F/outbox/REPORT-physical-reads-F.md"]
+    audits: []
+    depends_on: [T2-twisted-reformulation]
+    note: "Never evidence for cancellation. The sign depends on the phase of the physical weight (item N14), part of the open identification of the physical measure. Label in the S3 note: conditional; magnitude derived after the first-prime readout (post hoc); checked afterwards by other agents with the target known (unit audit, two physical-reads teams, classical-sign audit, orientation comparisons). The sealed determinations, their COMMIT seals and replay scripts are in two-loop/s3-over-Q/work/ (S3 note, §3); the replays of the physical reads and of the link-term agent's ghost-background determination need π0-agent inputs, which are withheld, so those two steps are reported. Audit status: checked by several agents, not blind to the target."
+
+  - id: ST415-component
+    statement: "About the flat eleven-dimensional CJS vacuum, for a regular local composite electric correction that vanishes at the flat vacuum and is closed on classical stationary jets, the literal body density of Souères–Tsimpis (4.15) is a horizontal divergence modulo the classical Euler ideal. Every proper ordinary local BV lift of this density has zero class."
+    status: audited
+    paper: ["second-superinvariant note, §§2–3"]
+    evidence: [supplementary/second-superinvariant/verdicts/VERDICT-invariant.md, supplementary/second-superinvariant/checks/check_forms.py, supplementary/second-superinvariant/checks/check-forms-output.txt, supplementary/torsion-class/TORSION-CLASS.md]
+    audits: [audits/AUDIT-torsion-class.md, supplementary/second-superinvariant/audits/escape-routes-v1/AUDIT-note-4-15.md, supplementary/second-superinvariant/audits/opus-v1/AUDIT-note-4-15-opus.md, supplementary/second-superinvariant/audits/escape-routes-v2/AUDIT-note-4-15-v2.md, supplementary/second-superinvariant/audits/escape-routes-v3/AUDIT-note-4-15-v3.md, supplementary/second-superinvariant/audits/escape-routes-v4/AUDIT-note-4-15-v4.md]
+    depends_on: [O2-classical-isomorphism]
+    note: "Proved by the positive-arity graded total-momentum calculation and the ordinary BV lifting argument, with independent note audits. The CJS kinetic/jet comparison and the Koszul–Tate resolution are imported. This component proof is independent of O3-classification."
+
+  - id: ST415-four-graviton
+    statement: "The complete pure four-graviton tree insertion of the literal (4.15) vanishes in a regular component representative. Given O3-classification and the nonzero quartet of the known weight-six generator, this independently tests the zero component class."
+    status: conditional
+    paper: ["second-superinvariant note, §4"]
+    evidence: [supplementary/second-superinvariant/verdicts/VERDICT-second-invariant.md, supplementary/second-superinvariant/verdicts/COMPARISON-invariant.md]
+    audits: [supplementary/second-superinvariant/audits/escape-routes-v1/FINDING-003-note-scope.md, supplementary/second-superinvariant/audits/opus-v1/FINDING-008.md, supplementary/second-superinvariant/audits/escape-routes-v2/AUDIT-note-4-15-v2.md]
+    depends_on: [O3-classification, O1-first-order]
+    note: "The classical graviton truncation also kills exchange trees. The inference from a single amplitude to a BV class uses injectivity; the tree vanishing itself does not."
+
+  - id: ST415-form-identity
+    statement: "In Souères–Tsimpis signs, with E1 = dm + Fg − X, the displayed forms obey L8 − 2L15 = d(m∧C) − C∧E1. On a supplied first-order Bianchi solution they are proportional modulo an exact form."
+    status: audited
+    paper: ["second-superinvariant note, §5, Eq. (4)"]
+    evidence: [supplementary/second-superinvariant/checks/check_related_forms.py, supplementary/second-superinvariant/checks/check-related-output.txt, supplementary/second-superinvariant/superspace/MEMO-superspace-exactness.md]
+    audits: [supplementary/second-superinvariant/superspace/CROSSAUDIT-superspace-exactness.md, supplementary/second-superinvariant/audits/escape-routes-v2/AUDIT-note-4-15-v2.md]
+    depends_on: []
+    note: "Exact exterior-algebra identity using dC = F. The residual contains the explicit +C∧X monomial in the difference. Its identification as a full nonzero BV representative is outside this claim."
+
+  - id: ST415-natural-completion
+    statement: "On the branch normalized to the unit anomaly source in the regular natural classical superspace algebra with its three-form potential, any closed completion matching the zero-, one- and two-vector-leg components of (4.15) represents half the known nonzero anomaly class."
+    status: audited
+    paper: ["second-superinvariant note, §5"]
+    evidence: [supplementary/second-superinvariant/superspace/MEMO-superspace-exactness.md, supplementary/second-superinvariant/superspace/ALERT-superspace-comparison.md]
+    audits: [supplementary/second-superinvariant/superspace/CROSSAUDIT-superspace-exactness.md]
+    depends_on: [O1-first-order, O2-superspace]
+    note: "The proof uses the low magnetic equations of 1-papers/src/order-two/appendices/leading-terms.tex, the allowed exact magnetic shift setting the all-spinor component to zero, the calibrated anomaly form with its nonzero quartet, and Brandt's torsion-cohomology vanishing above two vector legs. O2-explicit-leading enters only the supplementary strict-gauge test. The result concerns closed completions in the stated classical algebra."
+
+  - id: T2-B3-existence
+    statement: "For the specified Euclidean heat-kernel two-loop prescription, eleven-dimensional supergravity with its eight-derivative C∧I₈ correction admits a local perturbative solution, about flat space, of the renormalized quantum master equation of the specified analytic two-loop prescription through third order in the correction (correction counted at z², loop parameter ħ_f = z³h, equation solved through z⁶) if and only if β = −1, where β is the real coefficient of I₈ in dG₇ = ½G₄∧G₄ + βI₈ in units with Chern–Simons level one. At β = −1 the two-loop Ward term cancels the classical third-order obstruction."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, revision 15, §§1.2, 1.4 and 2.6, Theorems 2.7 and 2.9, Corollary 2.10, Lemma 6.2", "Project overview, Theorem 2.7, §§4.8–4.9"]
+    evidence: ["two-loop/beta3/README.md", "../1-papers/I8-beta3-paper.pdf", "../1-papers/src/beta3/appendix-F.zip", "two-loop/beta3/record/", "two-loop/beta3/reruns/"]
+    audits: []
+    depends_on: [T2-B3-group, T2-B3-classical, T2-B3-detection, T2-B3-graph, T2-B3-criterion, T2-B3-physical]
+    note: "Revision 15, 22 Dec 2026. Conditional in the sense that the result holds for a chosen prescription and its physical reading rests on stated identifications; the article's §2.6 lists every input by name, kind (mathematical result, choice, identification) and audited status, and no input of Theorem 2.9 is pending. This entry is the retained analytic route. For the distinct compact fixed-source prescription see T2-B3-ordinary. The classical and graph inputs are shared. The inflow scale gives a separate sufficient inflow argument for the physical scale. Both conclusions are local through order z⁶ at flat zero flux."
+  - id: T2-B3-group
+    statement: "dim H^g(𝓘₂₀) = 0 for g < 0, 4 for g = 0, 1 for g = 1 and 0 for g = 2, for the ordinary integrated local BV complex about the flat zero-flux background."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Theorem 2.5, §3.2, Appendix B"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf (Appendix E)", "two-loop/beta3/record/", "two-loop/beta3/checks/injectivity/"]
+    audits: []
+    depends_on: []
+    note: "Proved from the model inputs (the comparisons of complexes and the identification of the twisted background, proved in the research record), with unit minors modulo 1009 as rank lower bounds and rational upper bounds; R205 ranks replayed for the article and again for revision 15 (two-loop/beta3/reruns/)."
+  - id: T2-B3-strict-comparison
+    statement: "At input grade 15 and weight 25 for unextended E(5|10), the natural maps H¹⁰(U,d₁) → H¹⁰(D′,δ) → H¹⁰(C₊)₂₅ are isomorphisms of lines, with D′ = im c. All three groups vanish in degree nine. D′₁₀ ∩ δC₊⁹ = δD⁹. The strict and full positive boundary dimensions are 353 and 355. The positive line injects into unrestricted integrated cohomology."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Theorem F.1, §5.1"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf", "../1-papers/src/beta3/appendix-F.zip", "two-loop/beta3/record/"]
+    audits: []
+    depends_on: []
+    note: "Uses the geometric comparison and finite rank certificates in notes A–C. In the distribution row 1055 − 355 − 699 = 1. The injection uses the separate relative, rotation and translation arguments in B. This determines the line before graph evaluation, independently of the marked and detector readings. It neither singles out a generator nor asserts surjectivity onto unrestricted cohomology."
+  - id: T2-B3-marked-defect
+    statement: "The marked defect surjects onto the 1383-dimensional adjoint target and has an eleven-dimensional kernel. A zero defect yields a positive joint current after summing placements."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Proposition F.2 and §5"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf", "../1-papers/src/beta3/appendix-F.zip", "two-loop/beta3/record/", "two-loop/beta3/checks/detector/"]
+    audits: []
+    depends_on: []
+    note: "The geometric adjoint multiplicity gives the upper bound. The evaluated minor, of determinant 337 modulo 1009 in the stated ordering, is still needed for the matching lower bound. Notes A and E describe the argument and the certificate checks."
+  - id: T2-B3-seven-current
+    statement: "At input grade five the binary differential δ from A⁷₁₅ to A⁸₁₅ is an isomorphism of lines. Hence δc₇ = −[c₅,c₅]/2 determines c₇ uniquely. At weight 25 the classical current O = [c₅,c₇] is a positive joint cocycle with r(O) = −P."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Proposition F.3, classical part"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf", "../1-papers/src/beta3/appendix-F.zip", "two-loop/beta3/record/"]
+    audits: []
+    depends_on: []
+    note: "Note D uses a dimension argument and finite separation, followed by exact reconstruction and trace evaluation. The same proposition also treats the native cocycle Θ₀. Only the classical assertion enters the proof that [O] survives."
+  - id: T2-B3-survival
+    statement: "The detector annihilates all positive boundaries and takes a nonzero value on O. Hence [O] generates H¹⁰(C₊)₂₅, and i[O] remains nonzero in unrestricted integrated cohomology."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Proposition 3.2, Corollary 5.15, Computation 5.16 and Appendix F"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf", "../1-papers/src/beta3/appendix-F.zip", "two-loop/beta3/record/", "two-loop/beta3/checks/detector/"]
+    audits: []
+    depends_on: ["T2-B3-strict-comparison", "T2-B3-marked-defect", "T2-B3-seven-current"]
+    note: "Uses the strict image, the affine bound, the boundary measurements and the classical part of the cocycle property, with the completed directions, two probes and the exact integer detector. The line and its injection use the line bound and the positive-row comparison. The proof is independent of Θ₀, its transgression to the corner and the graph ratio. The rational span of [O] is complexified in the geometric and ordinary comparisons."
+  - id: T2-B3-classical
+    statement: "For every full lower pair the class of the classical third-order obstruction {A,B} has shifted scalar reading x³/32, x = 128K₅. A primitive exists through BV arity seven; if x ≠ 0, none exists through BV arity eight."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Theorem 2.6, §§3-4"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf (Appendix E)", "two-loop/beta3/record/"]
+    audits: []
+    depends_on: ["T2-B3-group", "T2-B3-survival"]
+    note: "From the model inputs, Proposition 3.2 supplies survival of the classical direction independently of the graph identity. The proof uses the classical part of the cocycle property and the §5 boundary calculation."
+  - id: T2-B3-detection
+    statement: "The shifted scalar reading, taken after the pure-ghost shift (the semi-topological twist), is injective on H¹(𝓘₂₀); its vanishing is necessary and sufficient for a local solution at all BV arities."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Theorem 2.7, §3"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf (Appendix E)", "two-loop/beta3/record/"]
+    audits: []
+    depends_on: [T2-B3-group, T2-B3-classical]
+    note: "Uses the model inputs, the reference pair (proved, Lemma 3.6) and the survival of the classical direction. The four ghost-zero directions become exact. The test concerns ghost one only. The proof uses no evaluation of Θ₀."
+  - id: T2-B3-graph
+    statement: "In the positive joint cohomology of the unextended E(5|10), and in its image in unrestricted integrated cohomology, H¹⁰(C₊)₂₅ = Q[O] and [Θ₀] = −(9/512)[O]."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Theorem 2.8, §5, Appendices C and F"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf", "../1-papers/src/beta3/appendix-F.zip", "two-loop/beta3/record/", "two-loop/beta3/checks/detector/"]
+    audits: []
+    depends_on: ["T2-B3-survival"]
+    note: "From the model and graph inputs (the latter certified by modular rank bounds, proved in the research record, or proved in the article; revision 15, Table 2) the graph calculation uses the native cocycle of Proposition F.3, the corner homotopy and an exact evaluation at one simplex corner. The detector kills all 355 boundary directions. Theorem F.1 establishes the positive line independently. T2-B3-independent-charge and T2-B3-certificate-checks describe the checks on the full proof certificates and their scope."
+  - id: T2-B3-criterion
+    statement: "For the specified analytic two-loop product, sX + {A,B} + h²Γ₀ = 0 is soluble if and only if x³/32 + h²/(2³⁶·27π¹⁰) = 0; for x ≠ 0, [Γ₀] = [{A,B}]/(2³¹·27π¹⁰x³)."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Theorem 2.9, §6"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf (Appendix E)", "two-loop/beta3/record/", "two-loop/beta3/checks/transport/"]
+    audits: []
+    depends_on: [T2-B3-detection, T2-B3-graph]
+    note: "Revision 15: of the properties of the Euclidean prescription used, reduced-complex membership is proved in E (Lemma 6.7), the heat comparison in the research record (QC baseline I §§2–5 with lemma U of baseline III §1), given the identification of the twisted background, and for matched data also in Q (T2-QC-matched), and the heat evaluation in Q (T2-QC-heat) at the common heat endpoint. The prescription itself is a choice. The criterion is stated for this prescription; other products are covered only through T2-B3-prescription."
+  - id: T2-B3-physical
+    statement: "With h = −2iκ²ħ the criterion reads 2²⁹·27π¹⁰α³ = κ⁴ħ², 2α the coefficient of C∧(Tr R⁴ − ¼(Tr R²)²); equivalently k²β³ = −1 for the Bianchi coefficient β at Chern–Simons level k, i.e. β = −1 at level one. Either of two local anomaly-inflow hypotheses implies it; flux-period integrality alone does not."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Corollary 2.10, §6.7"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf (Appendix E)", "two-loop/beta3/record/"]
+    audits: []
+    depends_on: [T2-B3-criterion]
+    note: "Rests on the sign and unit conventions, the physical identification of the first-order class and the Lorentzian real form for the criterion, and on the inflow scale for the claim that the physical scale satisfies it. The external R⁴ value of Chester-Pufu-Yin agrees only subject to an unverified matching of conventions and is not used."
+  - id: T2-B3-prescription
+    statement: "For a second prescription satisfying the product-comparison hypothesis, the effective two-loop class has the same reading 1/(2³⁶·27π¹⁰); full order-six sufficiency for contacts inhomogeneous in density holds for the transported lower history."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["β³ article, Proposition 2.11, Appendix D"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf (Appendix E)", "two-loop/beta3/record/"]
+    audits: []
+    depends_on: [T2-B3-criterion]
+    note: "For an independently fixed inhomogeneous history the existence of the compensating fifth-order coefficient is not shown and no sufficiency is claimed."
+  - id: T2-B3-independent-charge
+    statement: "An independently written charge evaluator reproduced the charge tables of the boundary measurements. All 132,300 modular positions agreed modulo 1009 without row-sign adjustment, including the 8,712 individual fresh raw entries. All 24 exact cubic entries agreed."
+    status: verified
+    proposal_status: "proposed"
+    paper: ["β³ article, Proposition 5.9 and §F.3, Charge measurements"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf", "../1-papers/src/beta3/appendix-F.zip", "two-loop/beta3/README.md"]
+    audits: []
+    depends_on: []
+    note: "Closes open-B3-independent-charge for these tables. The new comparison extends the R237 check, which shared code. The determinants give 376·602 ≡ 336 modulo 1009. The written definitions and prescribed data are shared. This verification concerns the tables alone. The comparison log is in appendix-F.zip."
+  - id: T2-B3-certificate-checks
+    statement: "Independent decoding of the supplied marked and detector certificates checked the minor, all 15,213 entries of EΛ = 0, the positive diagonal free block, all 353 strict zeros and all eleven marked contractions. Separate reconstructions agreed on the selected entries reported in §F.3."
+    status: verified
+    proposal_status: "proposed"
+    paper: ["β³ article, Appendices E and F, especially §F.3"]
+    evidence: ["../1-papers/I8-beta3-paper.pdf", "../1-papers/src/beta3/appendix-F.zip", "two-loop/beta3/README.md", "two-loop/beta3/checks/detector/"]
+    audits: []
+    depends_on: []
+    note: "Full regeneration of the marked panel and all 21 detector groups used the original implementations. Separate code matched 8,298 stored positions across six columns. Of 512 entries in a further test, 460 had comparisons or vanishing proofs. Independent detector comparisons cover 338 of 36,687 group–word pairs. Group 02 at word 1456 has an external comparison only for the signed weighted sum. These exact, selected checks supply no statistical error rate."
+
+  # Ordinary quantum comparison and application, 21 December 2026. E is the third-order article and Q the anomaly article.
+  - id: T2-QC-ward
+    statement: "For the specified compact fixed-source prescription the renormalized Ward identity recovers a unique local Ward field. Its one-loop part vanishes on the admissible family. At the flat zero-flux master its two-loop coefficient is a closed local term of ghost number one and density twenty."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["Q, Definition 4.1, Proposition 5.2, Theorem 7.1 and Corollary 7.2"]
+    evidence: ["../1-papers/I8-quantum-twisting-paper.pdf", "two-loop/quantum-comparison/README.md", "two-loop/quantum-comparison/archive-inventory.tsv"]
+    audits: []
+    depends_on: []
+    note: "Requires the component master (proved in the research record, Q, Prop. 3.4(a)), specified gauge, per-power numerator conditions, compact switches and tests, and analytic estimates. Uniqueness is for this prescription."
+  - id: T2-QC-transport
+    statement: "At the master the heat representative and the transported ordinary two-loop representative differ by an explicit BV boundary."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["Q, Theorems 5.4 and 8.2, Corollary 9.3 and Remark 9.4"]
+    evidence: ["../1-papers/I8-quantum-twisting-paper.pdf", "two-loop/quantum-comparison/README.md", "two-loop/quantum-comparison/archive-inventory.tsv"]
+    audits: []
+    depends_on: ["T2-QC-ward"]
+    note: "Uses the same-gauge leg, fixed admissible paths with fixed generators, calibrated classical normalization, local switch specialization and the trace restriction at evaluation. No path independence is claimed."
+  - id: T2-QC-heat
+    statement: "On the restricted holomorphic heat model the projected undeformed two-loop coefficient is −Θ₀/(2²⁷·3⁵·π¹⁰), in arity ten."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["Q, Definition 11.1, Theorems 11.3 and 11.5, Lemma 11.4"]
+    evidence: ["../1-papers/I8-quantum-twisting-paper.pdf", "two-loop/quantum-comparison/README.md", "two-loop/quantum-comparison/archive-inventory.tsv"]
+    audits: []
+    depends_on: []
+    note: "The native coefficient already includes G¹²/W¹³. This is the projected representative. E supplies the relative graph class separately. The heat calculation uses the stated heat domain and conventions."
+  - id: T2-QC-matched
+    statement: "For matched reduced data the heat comparison supplies P2 with the calibrated class reading."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["Q, Corollary 9.2, Hypothesis 10.3, Theorem 10.4 and Corollary 10.7"]
+    evidence: ["../1-papers/I8-quantum-twisting-paper.pdf", "two-loop/quantum-comparison/README.md", "two-loop/quantum-comparison/archive-inventory.tsv"]
+    audits: []
+    depends_on: []
+    note: "Requires (R1)–(R4), (R6), classical endpoint identification and chart agreement. Fixed-product recovery alone does not provide transport. Starting at the full simple product requires no compact fixed-source comparison."
+  - id: T2-QC-variation
+    statement: "The first variation transports with the lower history. For a trace-tangent closed direction with full projected cochain G u c₅ as in Proposition 12.4, the projected two-loop term is L_* (Θ₀ + t u Θ₁) modulo t²."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["Q, Theorem 12.1 and Proposition 12.4"]
+    evidence: ["../1-papers/I8-quantum-twisting-paper.pdf", "two-loop/quantum-comparison/README.md", "two-loop/quantum-comparison/archive-inventory.tsv"]
+    audits: []
+    depends_on: ["T2-QC-heat"]
+    note: "The fixed-path comparison uses the full family identity. The variation alone need not be closed. An independent normalized direction is required for the identity for δΘ₁ at u=0. Application to an ordinary correction requires matching. Fourth-order existence is open."
+  - id: T2-B3-ordinary
+    statement: "For the specified compact fixed-source Lorentzian product on the full minimal frame, the order-z⁶ equation with a compatible lower pair is soluble exactly when x³/32 + h²/(2³⁶·27π¹⁰) = 0, from the model and graph inputs, Lemma 3.6, the fixed-source Ward identity, the classical reduction and chart, and the transport to the twisted heat model, with three clauses of the classical reduction and chart pending."
+    status: conditional
+    proposal_status: "proposed"
+    paper: ["E, revision 15, ordinary realization after Theorem 2.9, Inputs 6.25, Proposition 6.26 and Appendix G", "Q, Appendix A and Sections 3–11, 14"]
+    evidence: ["../1-papers/I8-quantum-twisting-paper.pdf", "../1-papers/I8-beta3-paper.pdf", "two-loop/quantum-comparison/README.md", "two-loop/quantum-comparison/archive-inventory.tsv"]
+    audits: []
+    depends_on: ["T2-B3-classical", "T2-B3-detection", "T2-B3-graph", "T2-QC-transport", "T2-QC-heat"]
+    note: "Revision 15: the fixed-source Ward identity, the transport (its path conditions proved in the research record), the reality condition and the five-wave measurement are proved in Q; of the classical reduction and chart Q proves the chain-map, acyclicity and second-order parts (Prop. 3.4(b)–(d)), while the calibration of its chart, the agreement of that chart with the identification of the twisted background, and the reality of the stationary reduction through third derivatives with a real offset are pending (as is the match to a separately specified representative, where one is used). The reality condition enters the real solution. The five-wave measurement enters the real coupling reading. The level-one identification β = −1 requires the external units and normalization of Corollary 2.10. This route does not use the separately specified reduced analytic product."
+
+open:
+  - {id: open-human-review, item: "Review of all claims by human experts, in particular the order-three obstruction."}
+  - {id: open-normalization, item: "Explicit evaluation of the full positive-order coefficient arrays beyond the leading ones; direct differentiation of the dimension-one seven-form residual; a mixed-torsion example at deformation order two. The leading cubic four-spinor normalization (factor 54, u = i/1327104) and the two torsion-hook reads are settled: claim O2-explicit-leading. See the order-two paper, 'Open points'."}
+  - {id: open-arbitrary-laws, item: "Classification of arbitrary constitutive laws at order two, beyond the variational sector (geometric converse). The first-order case is proved: claim O1-superspace-rigidity."}
+  - {id: open-positive-control, item: "An independently constructed deformation known to exist through order three, on which the ten-particle pipeline must give zero. Partial: X-toy-born-infeld and X-toy-sym-na validate the order-two method (Born–Infeld; Koerber–Sevrin) and show the cubic-attachment test on isotropic five-planes returning \"unobstructed\" for non-abelian SYM, in a pure-spinor presentation. The component pipeline itself, ported to non-abelian SYM (X-toy-sym-na-component), runs without a false positive, but there the projected lower source vanishes identically, so the test is degenerate. Still open: a positive control in which the component pipeline cancels a nonzero lower source at order three."}
+  - {id: open-chi9, item: "Decide χ₉, or the restricted condition sufficient for the two-loop detector. Two analyses (two-loop/chi9/CHI9.md; two-loop/chi9-seven/CHI9-SEVEN.md) reduce it to explicit polynomial Ward/BV lifting problems, beginning with the seven-field system J₇u + U₇h = a₇, which remains undecided. Correction (November 2026): the size estimate given here earlier (at most 2,234 coordinates, at most 1,472 conditions) rests on an archived single-Gram argument with a gap. A 258-column contact block in it has momentum weight 22 instead of 20, and its lower-label high-angular corrections cannot restore the hook contacts. The estimate is not known to be wrong, but it is not proved, and neither is the single-Gram primitive. A replacement bound has been derived under an unverified premise; it is not being pursued unless it becomes load-bearing. Needed only if the two-loop anomaly class is nonzero."}
+  - {id: open-two-loop, item: "Does pure 11D supergravity have a two-loop supersymmetry anomaly satisfying T2-cancellation-condition? See the two-loop paper (../1-papers/I8-two-loop-paper.pdf), the S3 note (../1-papers/I8-two-loop-S3-note.pdf) and the T2-* claims. Status 30 Nov 2026: the finite S3 equation of the twisted reformulation holds on the released fixture with c = 9/512 (T2-S3-theorem); conditionally on CPY's α, π0–π3, Hypothesis 7 and the physical measure this is a necessary condition for cancellation (T2-S3-target, open-S3-physical-reading). Cancellation is neither established nor excluded. Update 18 Dec 2026: decided under stated hypotheses by the β³ article (T2-B3-existence): a local perturbative solution of the renormalized quantum master equation of the specified prescription exists through third order if and only if β = −1 (units with Chern–Simons level one). On 21 Dec 2026 the specified Lorentzian case was added in T2-B3-ordinary. See open-B3-analytic for the physical identification that remains open."}
+  - {id: open-conceptual, item: "A conceptual explanation of the order-three obstruction. Exploratory results in exploratory/moyal/MOYAL.md (claim X-moyal-detection): the obstruction is invisible on the strict plane and is read off-plane by an exact functional normalized by the second Moyal coefficient; a short invariant (graph-level or representation-theoretic) construction of that functional is open."}
+  - {id: open-global, item: "Global/flux-quantization (Hypothesis H) version of the corrected theory, and what M-theory does at order ℓ_P^18."}
+  - {id: open-absolute-nine-plane, item: "Decide r₉[O] in the absolute nine-plane complex through 11 slots. B-0009 did not decide it directly (no absolute witness, no explicit primitive); T2-absolute-nine-plane-prediction predicts zero from perturbative type II premises. Nonzero would exclude cancellation under T2-torus-zero; zero gives a plane primitive C_O and its degeneration rows (determinantal formulas known, not evaluated). Updated 22 Nov (writer session 5): under the plane comparison (T2-plane-premises) an absolute nonzero would exclude cancellation also without the two-torus premises (T2-absolute-plane-route); a rank-three block witness needs the missing map link 2 from ordinary plane primitives to the block observations; gate specified in two-loop/phase3/work/strategy/agent-A/GATE-link2.md, not run."}
+  - {id: open-detector-measurement, item: "Measure f(r₉π₁₁Â₂) (or another normalized row) on the guaranteed detector (T2-nine-plane-detector). Out of reach with the priced methods (T2-detector-price, T2-shortcut-A13); after the support reduction (T2-detector-support) the matched two-loop cost of each lower reading dominates the forecast; after the work on the cost per reading (T2-cost-per-reading, T2-clebsch-killing-detector) the best forecasts are 2-4×10¹⁵ worker-seconds, about 10⁶ times an assumed budget of order 10⁹. Updated 22 Nov (writer session 5): after the overnight round (T2-cost-overnight) the best forecasts are 1.798×10¹⁵ (Memo 88) and 1.134×10¹⁵ (Memo 92, separate five-plane premises), lower calibration 97-98%, gap about 10⁶. The cost-reduction route was closed on 22 Nov."}
+  - {id: open-ambient-lift-space, item: "Dimension of (r₁₀Z¹_ambient ∩ s_H C⁰_H)/(r₁₀ s C⁰_ambient) in the matched truncation; zero would let an absolute ten-plane equality imply cancellation via T2-sixteen-slot-criterion."}
+  - {id: open-seven-completeness, item: "Completeness of the local seven-field tests (≥189 local classes at total boost four); a discriminating seven-field read, or a proof that none exists."}
+  - {id: open-seven-P3, item: "Audit or prove premise (P3) of T2-seven-upper-bound (invariance of the rotation-averaged difference under the internal rotation; route (a) stabilizer equivariance or (b) a generation lemma, audit G4a §3.2), or repair the single-Gram construction."}
+  - {id: open-plane-O1, item: "Replaces open-normal-wick-audit (21 Nov): machine check of the strict classical master equation of the specific A5 gauge-fixed CJS BV action through the valences used (premise O1 of T2-plane-premises), and the inputs O2-O8 listed in audits/AUDIT-paper3-premises.md §6. Updated 22 Nov (writer session 5): narrowed, not discharged: the coefficient K_ψ w w ∂ψ is checked on all 121 vector-index pairs at one spinor polarization (T2-O1-strict-K-psi); next proposed check: one mixed Lorentz-ghost/gravitino-antifield coefficient D (first archived control 2425/12)."}
+  - {id: open-plane-P2P2, item: "[P₂P₂] and the CJS combination 144(Σ₁₁ − Σ₁₂ + Σ₂₂) for the second gauge pair, with vertex-mutation and non-gauge controls (gauge pair 1 done, REPORT-D-0007); a two-loop rigid-supersymmetry test of the plane prescription."}
+  - {id: open-ck-admissibility, item: "Narrowed 21 Nov (writer session 4; tracks C, D, E parked). CK with the smoothing (3.7) as written is not Q-covariant after the auxiliary integration (T2-ck-smoothing), so it is not a Ward-preserving reference; it would be reopened only by an 11D rational Q-covariant lift together with a treatment of the derivative terms. Open: admissibility of the fully specified scheme E₀ (T2-E0-datum) as a matched scheme: control of every Ward face beyond the original Cartan face (two-loop/phase3/loop/two-loop-E/outbox/NOTE-E-0007-faces.md), the two-loop measure and b-reorderings (K-words, T2-ck-k-words), and the comparison premise with component BV (cyclic local transfer, full one-loop matching, local QAP; open per REPORT-E-0001, E7)."}
+  - {id: open-pure-spinor-corner, item: "A source-complete local primitive for the joint Cartan/apex/short-time corner of the pure-spinor prescription with full one-loop matching (would give a Ward-preserving scheme and exclude cancellation), or a certified nonzero boundary-annihilating value on its matched Ward-face sum (would rule such a scheme out). Updated 21 Nov: CK's own smoothing does not supply such a scheme (T2-ck-smoothing); no consistent pure-spinor scheme is available off the shelf; E₀ is fully specified, admissibility open (open-ck-admissibility)."}
+  - {id: open-E0-m7-datum, item: "The E₀ datum [t⁻⁵ t̄⁰]G of the complete physical one-loop (7,1) family E3Θ (all ten vertex triples, actual θ-integral), the first family where the order count allows a nonzero value (T2-E0-orders). Forecast about 2000 CPU-h by brute force; proposed engine (Grassmann-determinant assignment sums, truncated Laurent arithmetic) not built, gain unmeasured. A nonzero value would be a Ward defect of E₀ on one few-point one-loop word (a local candidate that other contributions could cancel); it would not give [Â₂] without a matched scheme and a class-level detector; a zero excludes only the tested contribution."}
+  - {id: open-twisted-route, item: "Added 22 Nov (writer session 5). Route 3 (T2-twisted-reformulation): stages S0b (done 22 Nov 08:45Z: second-order equation in the 3-, 5-, 7-form blocks holds, seven-leg tensor equals the released one, P reproduced on 32 of 262 tests; the count of J was not done and the audited count is relied on; normalization of b open), S1 (two-loop engine for the five theta shapes, with a control on R × C²), S2 (true vertices on a sample of about 10⁵ terms; test of π2; measured cost projection), approved on 22 Nov; S3 (the full 262-vector at one prime; forecast 10²-10³ CPU-h) needs separate approval. Independently: π0 (Conjecture 0.1 of arXiv:2111.03049 at the interacting level) and π3 (transport of the two-loop obstruction class to the twist; no theorem known; first attempt in two-loop/phase3/work/strategy/agent-A/pi3/REPORT-pi3.md leaves it open); UV finiteness at two loops for this model. Update 30 Nov 2026: stage S3 is complete at four primes and the equation over Q on the fixture is proved (T2-S3-theorem). What remains of this route: π0-π3, Hypothesis 7 and the link term, the physical measure (open-S3-physical-reading)."}
+  - {id: open-order-four, item: "Added 22 Nov (writer session 5). The order-four condition [R₂₄] = 0 (T2-order-four-condition) needs the matched one-insertion two-loop breaking and a detector; neither exists. Next cheap screen proposed by agent A: a six-physical-field W = 26 flag and angular target count (forecast 1-3 researcher-hours, 10²-10³ CPU-s). Also open: whether the condition is implied by the order-three equation in CJS; only a formal non-implication through the consistency identities is known (audits/higher-order/AUDIT-higher-order.md, FINDING-002)."}
+  - {id: open-S3-physical-reading, item: "Physical reading of T2-S3-theorem (cancellation of the order-three obstruction on the detector). Conditional on: (1) CPY's α = ℓ₁₁⁶/384, an external input, never evidence; (2) premises π0-π3 (interacting twist and the absence of higher vertices in the ten-leg graphs; identification of the reduced model; admissibility of D(J); transport of the two-loop class); (3) Hypothesis 7, in two parts: (a) the projected lower link term N·r(K₂,link), in the prescription used, vanishes on the detector or is included (open-S3-link-term); (b) that prescription is the physical one, including any finite relative term from the independently prescribed marked product (no twisted computation settles this); (4) identification of the physical measure, including orientation and phase (the sign of the target depends on it). Granting (1), (3), (4) and π0-π2 but not π3, the agreement of the twisted value with the target is consistent with π3 (a weak test: one number); granting π3 as well, a pass is a necessary condition only. Update 18 Dec 2026: the β³ article (T2-B3-*) replaces this reading. It proves that the twisted test detects the entire ordinary obstruction group and proves the graph identity against all boundaries; the physical value comes from anomaly inflow (N4), not from CPY's α."}
+  - {id: open-S3-link-term, item: "The link term of Hypothesis 7, a further contribution at two-loop order (genuinely two-loop pieces and pieces built from one-loop ones). Plan (two-loop/s3-over-Q/FOLLOW-UP-PLAN.md, reported): the full twisted computation evaluates the two-loop part of the link term exactly, in the prescription used (the transported two-loop nine-leg term on the detector), instead of assuming it is zero, as a sum of exact two-loop evaluations of the same kind as S3 over about 28,000 pieces; the one-loop part was checked separately (reported, not in this release); a first complete piece is being computed by two independent implementations, compared blind; apart from the plan note's remark that the first piece indicates a higher cost per piece than forecast (reported; cost only), no value, seal or intermediate result of that blind work is reported here. Cost forecast: about 0.1 to 22 million core-hours (single agent, not audited; to be revised from the measured first piece), about ten thousand times below the direct route even at the top of the range (forecast); the range is about 0.4 to 80 times the budget of order 10⁹ core-seconds assumed for the direct route, and the plan assumes a cluster allocation (forecast; arithmetic checked). With it, the test no longer rests on the two-loop part of Hypothesis 7 (conditional); whether the physical prescription is the one computed remains a premise (open; part (b) of open-S3-physical-reading); the test remains a necessary condition only (conditional; two-loop paper §9.5)."}
+  - {id: open-S3-T1, item: "An independent implementation of the full placement sum, or an exhaustive check of T1 (the sample check covers 202 placements and 5 units, three of them nonempty)."}
+  - {id: open-S3-T2, item: "Fresh collections at the four primes to remove trust in the provenance of the runs (171–178 CPU-hours per prime at p₂–p₄, orientation 2)."}
+  - {id: open-S3-audit, item: "Release audit: three passes done on 30 Nov 2026 (two-loop/s3-over-Q/audit/, each 'ready after the listed fixes'; all findings addressed in the released version); timing of audit-parent's independent replays; review by human experts."}
+  - {id: open-B3-analytic, item: "Updated 21 Dec 2026. Determine whether an independently specified physical prescription realizes the local Ward law and physical normalization. The matched analytic and ordinary comparisons in Q depend on classical inputs, analytic sector estimates, fixed paths, the trace domain and calibration. Independent review of those inputs and the identification of the physical loop weight remain open."}
+  - {id: open-B3-independent-marked, item: "Verification scope, 19 Dec 2026. Independent reconstruction of the marked panel and integer detector remains partial (T2-B3-certificate-checks). The complete certificates used in the proof were regenerated with the original implementations. Further independent regeneration is an optional check."}
+  - {id: open-B3-inhomogeneous, item: "Added 18 Dec 2026. Existence of the compensating fifth-order coefficient for an independently fixed history with contacts inhomogeneous in density (β³ article, Appendix D)."}
+  - {id: open-QC-fourth, item: "Determine fourth-order existence. The transport of the first variation in T2-QC-variation supplies one input only. It must be combined with the classical terms and the corresponding lower-order solution."}

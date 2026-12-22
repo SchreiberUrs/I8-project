@@ -1,0 +1,17 @@
+# COMMIT-AUDIT-note-4-15 · audit-note-4-15 (Claude Opus) · sealed 2026-12-02T19:58:16Z
+# SHA-256, paths relative to work/audit-note-4-15/. Audited object: invariant-check COMMIT-note-4-15.txt (tex c7a88693..., pdf 6e2c3114..., check_forms.py 43fff765...).
+# Verdict: ready after listed corrections (1 major, 6 minor, 2 nit; none blocking).
+eb54384d84a02b91ea3fea978fa00e0f3aeafeeb6ecd1b66a4a74b00ee41dccc  outbox/AUDIT-note-4-15-opus.md
+90757f2c8621d6a4f81878e147a2289446003bf6bfedc26fb9ef2adcf94821f6  outbox/FINDING-001.md
+e230555284f0e5e08ba1c867382e01bd15a901b69f36bc1f30712dfc58e6937d  outbox/FINDING-002.md
+ee8f8e394d754e768739c9c19d81b3bc5b2447b2f227b09eb799e41051909b10  outbox/FINDING-003.md
+f03005ab315ab7e27996af14a6d0b7ddabead8e19b54ed9579b920013cd6ff69  outbox/FINDING-004.md
+701ed1c39a91da7fe0f0a69291f0abb224b288720ee90d50bd936b003a8bbb35  outbox/FINDING-005.md
+d88851d3fc87c41a4b77d2e9de93cf3489734f240d76cd88f608be85fc9deeaf  outbox/FINDING-006.md
+0bb1dac5f3cbe147a1744579d1639e28ee5853c0809e6e2624303d723a81d4b7  outbox/FINDING-007.md
+af1d5f87ffffb81615cc14b5e6f8f309593300f091a7fd648038792e5957a362  outbox/FINDING-008.md
+21d09463fb008443280d00e125b0a1039ca4d83a4e6e92f7c42cb7a1eebd1655  outbox/FINDING-009.md
+38c13de3b75b1c7fe79490371215ce466dbf8a81dc97df206ae093935fb22e72  outbox/PLAN.md
+9c0157cef8cbaabfe863811b87666de9da277cb569711ef2a03849bc27c4e79b  NOTES.md
+40fd4a7d63f5a16f8c553e10d8809c0363e672147cf0a9b302a28473613bf712  checks/recheck_identity.py
+67717aa088f6e71f48fb4a56815e50369e638e4f977814f1b33e2d9e398628ac  checks/recheck_identity-output.txt

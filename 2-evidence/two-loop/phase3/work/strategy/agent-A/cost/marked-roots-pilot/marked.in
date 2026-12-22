@@ -1,0 +1,6 @@
+0 HHHHHCC dressed_12 tight 12 -4,-4,0,0,4,0,0
+1 HHHHCCC dressed_68 tight 68 -4,-4,0,4,0,0,0
+2 HHHHCCCC dressed_132 tight 4 -4,-4,0,4,0,0,0,0
+3 HHHCCCC dressed_96 tight 96 -4,-4,4,0,0,0,0
+4 HHHCCCCC dressed_192 tight 128 -4,-4,4,0,0,0,0,0
+5 HHHCCCCCC dressed_384 tight 0 -4,-4,4,0,0,0,0,0,0

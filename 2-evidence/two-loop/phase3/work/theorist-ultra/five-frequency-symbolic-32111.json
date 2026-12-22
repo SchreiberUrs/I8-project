@@ -1,0 +1,15 @@
+{
+  "pattern": [
+    3,
+    2,
+    1,
+    1,
+    1
+  ],
+  "independent_variables": 19,
+  "abstract_feature_products": 22590,
+  "surviving_monomials": 0,
+  "relation_sha256": "469a2984bbbc7d172333816e9a9425d681d718da6b873769e5935c708f11316d",
+  "feature_stream_sha256": "01f6a55bacac1031f9ed99e6625d30746a2c43c7d82828b8f3a94bfc566c3ee4",
+  "elapsed_seconds": 0.8
+}

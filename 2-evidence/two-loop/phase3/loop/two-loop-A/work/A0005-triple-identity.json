@@ -1,0 +1,27 @@
+{
+  "script_sha256": "b55a06d049376664129385bf8fe26bd1cffcb7c0b2101cbd89940387df644bd1",
+  "domain": "Z[a,b,x,y,z,w]; exact coefficient subtraction; all generic angles by degree two",
+  "denominators_grouped": [
+    48,
+    18,
+    18
+  ],
+  "max_nonzero_coefficients": 140186,
+  "angle_term_counts": [
+    [
+      -1,
+      136350,
+      0
+    ],
+    [
+      0,
+      140186,
+      0
+    ],
+    [
+      1,
+      104169,
+      0
+    ]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "purpose": "Supplemental exact open-orbit spanning check for the E5 normal tensor",
+  "command": "python -B work/E0005_orbit.py",
+  "script_sha256": "2987ad166f13ee0e1f123db2e47ecc3a9d90dfb9c58532602b2ac1b23d107186",
+  "direct_input_sha256": {
+    "E0003_contact.py": "7d2171fc1b1aa279f97ed889b71cbce0c966878d0ca96312930c4157ff3276d5",
+    "E0004_barred.py": "fe04e0fd3346e17d00c864a3df36324db031152c29ac3a47a1fc0cc91ba4fe1e"
+  },
+  "main_manifest_sha256": "d32b75f1f656ef841990cc00a0adcc8c4fb9ae7ce7014770fe71c6ad7d145d81",
+  "result": {
+    "eta": "32",
+    "lie_generators": 55,
+    "rank_spinor": 23,
+    "rank_projective_bar_plane": 15,
+    "combined_rank": 38,
+    "isotropy_dimension": 17,
+    "parameter_dimension": 38
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "charts": [
+    {
+      "x": 0,
+      "rho": "4",
+      "sigma": "7",
+      "det": "1",
+      "hard_duals": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "centered_quotient_rank": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "proper_mass_units": 499,
+      "spin_boost_factor": "1/16",
+      "charge_unit": "six rQ factors: r^6=-8, hard determinant in normalized physical q units"
+    },
+    {
+      "x": 1,
+      "rho": "4",
+      "sigma": "7",
+      "det": "128",
+      "hard_duals": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "centered_quotient_rank": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "proper_mass_units": 501,
+      "spin_boost_factor": "1/16",
+      "charge_unit": "six rQ factors: r^6=-8, hard determinant in normalized physical q units"
+    }
+  ],
+  "slot_basis_species": [
+    [
+      "psi",
+      "psi",
+      "psi"
+    ],
+    [
+      "C",
+      "C",
+      "C"
+    ],
+    [
+      "psi",
+      "psi",
+      "psi"
+    ],
+    [
+      "C",
+      "C",
+      "C"
+    ],
+    [
+      "C",
+      "C",
+      "C"
+    ],
+    [
+      "C",
+      "C",
+      "C"
+    ],
+    [
+      "C",
+      "C",
+      "C"
+    ],
+    [
+      "C",
+      "C",
+      "C"
+    ],
+    [
+      "C",
+      "psi",
+      "C",
+      "psi",
+      "C",
+      "psi",
+      "C",
+      "psi"
+    ],
+    [
+      "C",
+      "psi",
+      "C",
+      "psi",
+      "C",
+      "psi",
+      "C",
+      "psi"
+    ]
+  ],
+  "pure_products": 1848,
+  "weighted_spin_source": [
+    "rigid epsilon",
+    "3 gravitini",
+    "7 three-forms"
+  ],
+  "mom_degree": "top ghost-one observable prior to lower attachments",
+  "hash": "22bf444ed5769c48e178a57599c90808be224c8b8c9b1eca92fc63452eb8a9b7"
+}

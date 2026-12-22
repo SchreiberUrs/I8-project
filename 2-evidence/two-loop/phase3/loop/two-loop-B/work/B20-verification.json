@@ -1,0 +1,86 @@
+{
+  "B20_replays": 14,
+  "manifest_entries": 114,
+  "manifest_sha256": "b7b81d69be0447aecf78c3db4c97326ac6ab0662122d2831785982c443f6c507",
+  "nested_A5_source_replays": 6,
+  "numpy": "2.3.5",
+  "pinned_A5_certificate_entries": 59,
+  "predecessor_counts": [
+    319,
+    476
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "runs": [
+    {
+      "argument": "--verify",
+      "script": "B20_inputs.py",
+      "seconds": 0.375
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_projectors.py",
+      "seconds": 0.225
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_four_graviton.py",
+      "seconds": 0.625
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_pauli.py",
+      "seconds": 12.899
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_source_bubble.py",
+      "seconds": 0.833
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_cs_volume.py",
+      "seconds": 1.498
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_cs_contact.py",
+      "seconds": 9.904
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_projected_cs.py",
+      "seconds": 1.329
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_cs_evanescent.py",
+      "seconds": 0.77
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_conditional.py",
+      "seconds": 0.782
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_forest_bubbles.py",
+      "seconds": 0.43
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_edge_collapse.py",
+      "seconds": 0.919
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_wick_sources.py",
+      "seconds": 10.384
+    },
+    {
+      "argument": "--verify",
+      "script": "B20_comparison_tests.py",
+      "seconds": 0.281
+    }
+  ],
+  "sequential_child_seconds": 41.254
+}

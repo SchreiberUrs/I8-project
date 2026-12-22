@@ -1,0 +1,3 @@
+quadrics nonzero 66 generators 2112 rank I_3 1760 dim C[Cartan]_3 = 4224 7.8
+phi theta-components 128 rank(phi comps) 128 rank(I_3 + phi) 1760 -> phi in I_3: True 16.8
+pure-cone ideal (lambda g^a lambda)_3 rank 352 with phi 480 -> phi in pure ideal: False

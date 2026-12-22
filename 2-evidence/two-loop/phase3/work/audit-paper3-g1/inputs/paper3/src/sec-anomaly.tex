@@ -1,0 +1,75 @@
+\section{The anomaly side: structure}\label{sec:anomaly}
+This section collects what is known about \(\A\) without computing it. None of these results determines the class \([\A]\).
+
+\subsection{The two-loop pole completes supersymmetrically}\label{sec:pole}
+In dimensional regularization the two-loop four-point amplitude of eleven-dimensional supergravity has a simple pole at relative weight eighteen, with no one-loop subdivergence \cite{Bern,DS}:
+\[
+ \Delta I_2\big|_{\rm pole}=\Bigl(\frac\kappa2\Bigr)^6\frac{\pi}{48\,\epsilon\,(4\pi)^{11}\cdot5791500}\,
+ \bigl[438(s^6+t^6+u^6)-53\,s^2t^2u^2\bigr]\,stu\,M_4^{\rm tree}.
+\]
+With \(B=(s^2+t^2+u^2)^3\), \(D=(stu)^2\) and \(s+t+u=0\), Newton's identities give \(s^6+t^6+u^6=B/4+3D\), so the bracket is \(\tfrac{219}2B+1261D\). In the Gate A2 geometric-field convention these are the coordinates of the pole on the two linearized \(\partial^{12}R^4\) structures \(\mathcal K_4\sigma_2^3\) and \(\mathcal K_4\sigma_3^2\), where \(\sigma_2=s^2+t^2+u^2\), \(\sigma_3=stu\).
+
+\begin{proposition}[pole completion]\label{prop:pole}
+\stL\ (replayed by the loop controller) Each of the two weight-twenty four-point seeds is the four-point part of a full-superspace integral \(\int E\,P(W)\) with \(P\) quartic in the four-form superfield \(W\). Hence each seed, and the pole combination, extends to a supersymmetric first-order deformation at all arities. Its ten-point reads on the released functional are \((0,0)\).
+\end{proposition}
+The zero reads follow structurally from degree counting; an independent count of the ordinary Ward cuts gives no lower ten-point column for a single insertion, and the archived separator kills every allowed cubic attachment (B1). The step from the on-shell full-superspace action principle to the BV class should be audited.
+
+\begin{remark}
+Proposition~\ref{prop:pole} removes one candidate mechanism: the divergence by itself forces no anomaly. Any nonzero \([\A]\) must come from how the regularization treats supersymmetry, through finite and evanescent terms. The two seeds are also exactly the two weight-twenty four-point structures that appear among the free lower choices in the \(\chi_9\) analysis.
+\end{remark}
+
+\subsection{An odd-dimensional trace obstruction}\label{sec:trace}
+\begin{proposition}[trace obstruction]\label{prop:trace}
+\stL\ No continued cyclic Clifford trace reproduces the trace of the single irreducible eleven-dimensional spinor representation: the eleven-gamma volume element has trace \(\pm32\) in an irreducible representation and \(0\) under any cyclic continuation. This is the eleven-dimensional analogue of the \(\gamma_5\) problem. In consequence:
+\begin{enumerate}
+\item In a cyclic projected-interaction continuation, the regulated classical master defect \(\Delta=\tfrac12(S_D,S_D)\) is nonzero. Its first term has total BV valence three (a free gravitino kinetic commutator, with a component \(+i/6\)). At valence four the supersymmetry-ghost--gravitino--two-flux component and the diffeomorphism variation of the Chern--Simons density, with a residual of order \(-2\epsilon\) at fixed coordinate orientation, are nonzero. A valence-five constant-ghost witness gives \(-\epsilon/4+\epsilon^2/2\); its linear coefficient survives every regular local finite correction in the matched massless BV prescription.
+\item The literal unprojected prescription first fails at valence four, with \(+i/4\) on the flux test where the projected one gives \(+i/6\). It is \emph{inadmissible}: it kills the physical gravitino trace on a one-loop pentagon cut whose physical value is \(16{,}307{,}453{,}952\), with angular mean \(-17179869184/7\).
+\end{enumerate}
+\end{proposition}
+Evidence: B3, NOTE-B-0003-1..5; A3 and NOTE-A-0003-2. These are classical regulator facts. They are not a quantum Slavnov class or a ten-wave read. Their significance is negative: there is no inexpensive argument that dimensional reduction preserves supersymmetry for this theory, and so no inexpensive proof that \([\A]=0\). Ambiguities of this kind are where genuine anomalies can arise, but no conclusion about \([\A]\) follows.
+
+\begin{remark}[no small exhaustive sector]
+\stL\ Neither a closed eleven-gamma trace nor a Chern--Simons vertex characterizes the anomaly-relevant sector: each can occur without the other, and open spinor paths, projector mismatches, open-algebra and Fierz terms and the variation of the fixed volume also contribute. For a fixed pair of complete prescriptions the \emph{difference} can be localized to marked rule changes, but the unknown common class cannot be localized by differences. Candidate families have about \(10^8\) graphs at eleven slots (A3, \S A4.1). A selection rule kills the literal \(\bar\xi\psi FF\) insertion dressed purely bosonically with both spinor ends external.
+\end{remark}
+
+\subsection{Route U: the breaking from overall two-loop poles}\label{sec:routeU}
+In odd dimension there are no one-loop ultraviolet poles. Under the quantum action principle the breaking is therefore a local ultraviolet quantity at two loops.
+
+\begin{proposition}[Route U]\label{prop:routeU}
+\stL\ In an admissible projected dimensional scheme with matched lower data and a representative with vanishing one-loop counterterm,
+\[
+ \A=\operatorname{FP}_{\epsilon=0}\,\Pi\Bigl\{V_2[\Delta_D;S_D]-s_DC_D/\epsilon\Bigr\}+s_0F_{2,\rm phys},
+\]
+where \(V_2[X;S]\) is the two-loop 1PI insertion of \(X\), \(C_D\) is the continued pole numerator with all evanescent and source terms, \(\Pi\) is the physical projection and \(F_{2,\rm phys}\) is finite. Only overall two-loop poles of the theta skeleton contribute. The homogeneous mass-independent ultraviolet logarithm needs only ten unordered scalar sunset residues \(R_D(a,b,c)\), which have closed forms; at arbitrary tensor rank a dimension-shift formula evaluates them directly.
+\end{proposition}
+The inserted coefficients must be kept before evanescent contraction, or obtained after extracting the first evanescent factor: the physical \(1/\epsilon\) coefficient of an already projected insertion can vanish while its finite breaking is nonzero (A4). The one-loop self-bracket is included in the QAP form and must not be added again.
+
+\begin{computation}[calibration]\label{comp:calibration}
+\stL\ Vacuum reduction of the two seven-edge four-graviton graphs reproduces both integers \(438,-53\) and the factor \(1/(48\cdot5791500)=1/277992000\) of the published pole (A4). A first-principles construction from strict CJS trees by physical-state sewing, through both normal cuts and vacuum integration, reproduces the same pole including its normalization (A5). The same pole was reproduced independently by the strategy audit from the Symanzik polynomials of the planar and nonplanar double boxes (P4), and by a strict Schwinger implementation in A12 (\S\ref{sec:schwinger}).
+\end{computation}
+This calibration tests the integration machinery and the tensor-independent loop normalization. It does not evaluate \(\A\): no four-graviton pole datum is a ghost-one observable.
+
+\subsection{No characteristic-class formula}\label{sec:routeG}
+\begin{proposition}[Route G no-go]\label{prop:routeG}
+\stL\ A consistent bulk anomaly in eleven dimensions given by ordinary characteristic descent would need an invariant degree-13 parent. The ring generated by Pontryagin classes and \(G_4\) has zero degree-13 part. The familiar twelve-form gives a bulk action and a ten-dimensional boundary anomaly. Hence \([O]\) is not of ordinary characteristic-descent type, and there is no index formula or one-loop-exact coefficient for a compensating class.
+\end{proposition}
+Generalized superspace lifting problems and secondary BV operations are not excluded by this argument (A4).
+
+\subsection{A strict Schwinger Ward identity}\label{sec:schwinger}
+\begin{theorem}[strict Schwinger identity]\label{thm:schwinger}
+\stAud{P4, verdict (a) in the stated prescription} Fix the strict ordinary gauge-fixed CJS BV action, its inverse kinetic operator and flat measure (or a specified Jacobian), separate the infrared, subtract common proper faces and transport all finite lower data. Multiply the Schwinger measure by \(U^\epsilon\), where \(U=\det\sum_e\alpha_ev_ev_e^t\) is the first Symanzik polynomial. Then:
+\begin{enumerate}
+\item Every inverse-propagator cancellation gives the collapsed graph and one scalar mark \(+\epsilon\,U^\epsilon v_e^tA^{-1}v_e\). A bridge has \(v_e=0\); a figure-eight has no ultraviolet Laurent pole. Only the theta graph has an overall residue.
+\item The unmarked ends cancel against the bouquet and the one-loop bracket. The residual theta has two strict source-tensor families: the two endpoint placements of the second field derivative of the gauge generator, and the subtracted split-line insertion between ordinary cubic endpoints.
+\item For \(a+b+c=D+1\),
+\[
+ b\,R_{D+2}(a,b+1,c)+c\,R_{D+2}(a,b,c+1)=\frac2D\,R_D(a-1,b,c),
+\]
+so a first-path mark reduces to \(2R_D(a-1,b,c)/D\), which vanishes at \(a=1\). No new scalar masters are needed.
+\end{enumerate}
+\end{theorem}
+The identity follows by differentiating \(U^{-D/2}\). The audit checked it on 2,600 ordered triples at odd \(D=3,\dots,31\); the marked \((4,4,4)\) read at \(D=11\) is \(\pi/124740\) in the normalized Gaussian measure. Two scalar Ward fixtures check the endpoint and split-line signs separately. Track A implemented the strict scheme and checked it against Route U on all 27,965 ordered scalar cases through \(D=69\), on 147 polarized tensors and on the four-graviton pole (A12, \S A12.1; \stL). As a component-level control the audit started from A12's coefficients for one twelve-denominator CJS endpoint word and reevaluated all 179 ordered scalar weights both ways in the marker identity; seven vanish and the other 172 give \(377785431552/428862240625\) in units of \(\pi/\epsilon\) before Ward, symmetry, source, gauge and fermion factors, in agreement with A12. This control shares its input coefficients with A12.
+
+\begin{remark}
+The theorem is a regulated graph identity. Applying it to a different physical prescription requires its own comparison of lower sources and measure. The physical ghost-one tensor still requires a further calculation (strategy audit, P4).
+\end{remark}

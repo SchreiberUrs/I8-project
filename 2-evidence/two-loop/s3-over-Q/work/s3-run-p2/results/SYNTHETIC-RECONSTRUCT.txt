@@ -1,0 +1,4 @@
+fractions of height at most B recovered from their residues: 2000 of 2000
+random residues at two primes that reconstruct to -72: 0 of 2000
+planted -72 confirmed; planted sign error at the second prime rejected; planted -9/2 reconstructed and rejected against -72: True
+RECONSTRUCT SELFTEST PASSED

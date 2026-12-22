@@ -1,0 +1,68 @@
+{
+  "momentum_rank": 8,
+  "spin_connection_and_curved_gamma_identities": 1936,
+  "sqrt_vielbein_scale": 128,
+  "spin_connection_scale": 32,
+  "density_triple_gamma_scale": 32,
+  "free_gauge_fixed_symbol_entries": 123904,
+  "sectors": {
+    "commuting_SUSY_FP": {
+      "positive_subset_entries": [
+        32,
+        0,
+        0,
+        0,
+        0,
+        480,
+        440,
+        0,
+        0,
+        480,
+        440,
+        0,
+        0,
+        0,
+        0,
+        992
+      ],
+      "nonzero_entries": 2864,
+      "open_transitions": 17,
+      "literal_flags": 5,
+      "reciprocal_antisymmetric_vertex_checks": 0,
+      "common_denominator_full": "7170147712",
+      "exact_payload_sha256": "61a068fd554ccdd1a4dea23f1cefe59013d0d164626c1824f7662d0657e5a618",
+      "seconds": 0.012173399998573586
+    },
+    "Rarita": {
+      "positive_subset_entries": [
+        352,
+        6500,
+        6348,
+        5888,
+        6004,
+        65034,
+        62619,
+        81128,
+        6156,
+        65752,
+        62831,
+        83165,
+        5758,
+        85114,
+        80685,
+        120370
+      ],
+      "nonzero_entries": 743704,
+      "open_transitions": 57,
+      "literal_flags": 61,
+      "reciprocal_antisymmetric_vertex_checks": 65,
+      "common_denominator_full": "115775689896449125320960",
+      "exact_payload_sha256": "626c78b1c45bfb3d336b01fa7b91982aa547146df795995342c80a6477ddcd44",
+      "seconds": 5.681699400010984,
+      "full_reversed_entries_checked": 123904
+    }
+  },
+  "geometry_seconds": 0.4145876000111457,
+  "seconds": 14.222339300002204,
+  "units": "Symmetric vielbein, coordinate lower gravitino with flat raised independent components. Gamma-trace gauge has flat principal ghost gamma.partial and full background spin connection; CJS covariant RS derivative uses all background connection and volume terms. No flux or external spinor is included in a pure-metric line."
+}

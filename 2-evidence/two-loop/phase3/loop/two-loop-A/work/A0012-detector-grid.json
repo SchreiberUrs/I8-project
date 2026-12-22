@@ -1,0 +1,436 @@
+{
+  "step": "1/74309393851613184",
+  "box_radius": "1/281474976710656",
+  "profiles": [
+    {
+      "n": 1,
+      "physical": 0,
+      "variables": 9,
+      "degree": 69,
+      "denominators_tested": 0,
+      "probes": 1751429930049800
+    },
+    {
+      "n": 1,
+      "physical": 1,
+      "variables": 8,
+      "degree": 69,
+      "denominators_tested": 0,
+      "probes": 527903526796800
+    },
+    {
+      "n": 2,
+      "physical": 0,
+      "variables": 18,
+      "degree": 75,
+      "denominators_tested": 1,
+      "probes": 6854463071021659562541072
+    },
+    {
+      "n": 2,
+      "physical": 1,
+      "variables": 17,
+      "degree": 75,
+      "denominators_tested": 1,
+      "probes": 6931175297622955291680768
+    },
+    {
+      "n": 2,
+      "physical": 2,
+      "variables": 16,
+      "degree": 75,
+      "denominators_tested": 1,
+      "probes": 1672830240420092137832448
+    },
+    {
+      "n": 3,
+      "physical": 0,
+      "variables": 27,
+      "degree": 81,
+      "denominators_tested": 4,
+      "probes": 1935562646154852785604649495015552
+    },
+    {
+      "n": 3,
+      "physical": 1,
+      "variables": 26,
+      "degree": 81,
+      "denominators_tested": 4,
+      "probes": 3792122735323793212613190847377408
+    },
+    {
+      "n": 3,
+      "physical": 2,
+      "variables": 25,
+      "degree": 81,
+      "denominators_tested": 4,
+      "probes": 2407054065069155790878638020231168
+    },
+    {
+      "n": 3,
+      "physical": 3,
+      "variables": 24,
+      "degree": 81,
+      "denominators_tested": 4,
+      "probes": 494325055077737038301350382796800
+    },
+    {
+      "n": 4,
+      "physical": 0,
+      "variables": 36,
+      "degree": 87,
+      "denominators_tested": 11,
+      "probes": 140029257897027884619665840443132869907136
+    },
+    {
+      "n": 4,
+      "physical": 1,
+      "variables": 35,
+      "degree": 87,
+      "denominators_tested": 11,
+      "probes": 428242787714952375860242371171034521010176
+    },
+    {
+      "n": 4,
+      "physical": 2,
+      "variables": 34,
+      "degree": 87,
+      "denominators_tested": 11,
+      "probes": 481397044738119766774979714665331545866240
+    },
+    {
+      "n": 4,
+      "physical": 3,
+      "variables": 33,
+      "degree": 87,
+      "denominators_tested": 11,
+      "probes": 235569791274559759937562457775175452590080
+    },
+    {
+      "n": 4,
+      "physical": 4,
+      "variables": 32,
+      "degree": 87,
+      "denominators_tested": 11,
+      "probes": 42306411494206650764296931192276407812096
+    },
+    {
+      "n": 5,
+      "physical": 0,
+      "variables": 45,
+      "degree": 93,
+      "denominators_tested": 26,
+      "probes": 4428572792476829615221661557203210247899832012800
+    },
+    {
+      "n": 5,
+      "physical": 1,
+      "variables": 44,
+      "degree": 93,
+      "denominators_tested": 26,
+      "probes": 18861711982155086205025710270253246841099550720000
+    },
+    {
+      "n": 5,
+      "physical": 2,
+      "variables": 43,
+      "degree": 93,
+      "denominators_tested": 26,
+      "probes": 31648789478175911070074422833924113275457372160000
+    },
+    {
+      "n": 5,
+      "physical": 3,
+      "variables": 42,
+      "degree": 93,
+      "denominators_tested": 26,
+      "probes": 26139696471770740475643700972076578551638261760000
+    },
+    {
+      "n": 5,
+      "physical": 4,
+      "variables": 41,
+      "degree": 93,
+      "denominators_tested": 26,
+      "probes": 10621844915513189780579027696589847792411738112000
+    },
+    {
+      "n": 5,
+      "physical": 5,
+      "variables": 40,
+      "degree": 93,
+      "denominators_tested": 26,
+      "probes": 1697942190576095643267704457864865099438830387200
+    },
+    {
+      "n": 6,
+      "physical": 0,
+      "variables": 54,
+      "degree": 99,
+      "denominators_tested": 57,
+      "probes": 80847432139606635396592990503698841513622813002359552000
+    },
+    {
+      "n": 6,
+      "physical": 1,
+      "variables": 53,
+      "degree": 99,
+      "denominators_tested": 57,
+      "probes": 447232853900729142746099039905215200113774216464433152000
+    },
+    {
+      "n": 6,
+      "physical": 2,
+      "variables": 52,
+      "degree": 99,
+      "denominators_tested": 57,
+      "probes": 1018403491159555083374575687002208618948658795815895040000
+    },
+    {
+      "n": 6,
+      "physical": 3,
+      "variables": 51,
+      "degree": 99,
+      "denominators_tested": 57,
+      "probes": 1221515274525025658411708928717700692475969355309383680000
+    },
+    {
+      "n": 6,
+      "physical": 4,
+      "variables": 50,
+      "degree": 99,
+      "denominators_tested": 57,
+      "probes": 813678746132588520215473049660117359232972239944862924800
+    },
+    {
+      "n": 6,
+      "physical": 5,
+      "variables": 49,
+      "degree": 99,
+      "denominators_tested": 57,
+      "probes": 285305792370829559204439255873154422632024234249945088000
+    },
+    {
+      "n": 6,
+      "physical": 6,
+      "variables": 48,
+      "degree": 99,
+      "denominators_tested": 57,
+      "probes": 41125159260660116642081334179914151010021511243235328000
+    },
+    {
+      "n": 7,
+      "physical": 0,
+      "variables": 63,
+      "degree": 105,
+      "denominators_tested": 120,
+      "probes": 1002381373029869055847841445200465987082103303206594171445739520
+    },
+    {
+      "n": 7,
+      "physical": 1,
+      "variables": 62,
+      "degree": 105,
+      "denominators_tested": 120,
+      "probes": 6873472272204816382956627052803195339991565507702360032770785280
+    },
+    {
+      "n": 7,
+      "physical": 2,
+      "variables": 61,
+      "degree": 105,
+      "denominators_tested": 120,
+      "probes": 19997999249254829334648830120144014988942831676326260254210785280
+    },
+    {
+      "n": 7,
+      "physical": 3,
+      "variables": 60,
+      "degree": 105,
+      "denominators_tested": 120,
+      "probes": 31994176325338436899626683382117135692497670217350102463912345600
+    },
+    {
+      "n": 7,
+      "physical": 4,
+      "variables": 59,
+      "degree": 105,
+      "denominators_tested": 120,
+      "probes": 30391499589189758242316997943680841325712072636889151134551244800
+    },
+    {
+      "n": 7,
+      "physical": 5,
+      "variables": 58,
+      "degree": 105,
+      "denominators_tested": 120,
+      "probes": 17136630529932383343403033982380117995901760021437546244509532160
+    },
+    {
+      "n": 7,
+      "physical": 6,
+      "variables": 57,
+      "degree": 105,
+      "denominators_tested": 120,
+      "probes": 5309559077426568755119741425031926714309697692047591641385533440
+    },
+    {
+      "n": 7,
+      "physical": 7,
+      "variables": 56,
+      "degree": 105,
+      "denominators_tested": 120,
+      "probes": 697162707931185358624943912411059592333505279508678483524976640
+    },
+    {
+      "n": 8,
+      "physical": 0,
+      "variables": 72,
+      "degree": 111,
+      "denominators_tested": 247,
+      "probes": 9353424696336868590440067471701043062096013820517401745601946394572800
+    },
+    {
+      "n": 8,
+      "physical": 1,
+      "variables": 71,
+      "degree": 111,
+      "denominators_tested": 247,
+      "probes": 76905240996043788049064937499004628402165150770503735463336712811315200
+    },
+    {
+      "n": 8,
+      "physical": 2,
+      "variables": 70,
+      "degree": 111,
+      "denominators_tested": 247,
+      "probes": 274299383897977215773117014125178203657330019702644406550551038473011200
+    },
+    {
+      "n": 8,
+      "physical": 3,
+      "variables": 69,
+      "degree": 111,
+      "denominators_tested": 247,
+      "probes": 554227642287941335737316145351583426489948579667537238176330432905216000
+    },
+    {
+      "n": 8,
+      "physical": 4,
+      "variables": 68,
+      "degree": 111,
+      "denominators_tested": 247,
+      "probes": 693727116877423168541946739759805105266330194958005794724114283364352000
+    },
+    {
+      "n": 8,
+      "physical": 5,
+      "variables": 67,
+      "degree": 111,
+      "denominators_tested": 247,
+      "probes": 550742293950618288358372310830632186636701677520417962583850482034278400
+    },
+    {
+      "n": 8,
+      "physical": 6,
+      "variables": 66,
+      "degree": 111,
+      "denominators_tested": 247,
+      "probes": 270761632247219814317897325021984730141960191837600575964176893712793600
+    },
+    {
+      "n": 8,
+      "physical": 7,
+      "variables": 65,
+      "degree": 111,
+      "denominators_tested": 247,
+      "probes": 75353536236415575146434636286199436683279132303669834650899059415449600
+    },
+    {
+      "n": 8,
+      "physical": 8,
+      "variables": 64,
+      "degree": 111,
+      "denominators_tested": 247,
+      "probes": 9087161141682768802445735359189171399653327643299701766806009020416000
+    }
+  ],
+  "local_probes": 2514457545734543855733725171803851399633045510187517579752914080133771864,
+  "rigid_parameters": [
+    1,
+    -2,
+    2,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    2,
+    2,
+    0,
+    1,
+    2,
+    -1,
+    -2,
+    -2,
+    -1,
+    -1,
+    2,
+    2,
+    2,
+    0,
+    2,
+    1,
+    0,
+    -2,
+    -2,
+    2,
+    -2,
+    2,
+    -1,
+    -2,
+    0,
+    -2,
+    2,
+    -1,
+    1,
+    -2,
+    1,
+    2,
+    -2,
+    -1,
+    2,
+    -2,
+    2,
+    2,
+    1,
+    -2,
+    -2,
+    1,
+    -2,
+    1,
+    2,
+    -2,
+    -1,
+    -2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+  ],
+  "rigid_tries": 1,
+  "rigid_denominators": 502,
+  "rigid_anchor_checks": [
+    -6,
+    34,
+    -52
+  ],
+  "rigid_variables": 63,
+  "rigid_degree": 264,
+  "rigid_probes": 16619360749532155896901751799690383525156018226806182196843814468180326618136649373476454400,
+  "full_probes": 16619360749532155899416209345424927380889743398610033596476859978367844197889563453610226264,
+  "convention": "inclusive integer simplex, multiply every coordinate by the common step and add the supplied anchor; semidefinite Gram uses all indicated rows, including dependent or zero ones"
+}

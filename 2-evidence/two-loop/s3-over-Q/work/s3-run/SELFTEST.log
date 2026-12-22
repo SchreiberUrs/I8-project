@@ -1,0 +1,6 @@
+4. plan: leg assignments by shape [32, 160, 320, 640, 960]: OK
+1. kernel: 160 numerators evaluated at random points, equal to the direct evaluation: 160   (2 s)
+2. golden: 5 placements (S3 on all 262 rows, and the Ward sums), equal to golden.json: 5   (9 s)
+3. orbit: 22 other presentations compared on all 262 rows and both orientations, equal: 22   (40 s)
+5. skeleton: 3 skeletons at generic momenta; sum zero by the rule, nonzero without the chart sign, parts of the single shapes nonzero: 3; shapes compared: 5 of 5   (112 s)
+package version 1.0; SELFTEST PASSED

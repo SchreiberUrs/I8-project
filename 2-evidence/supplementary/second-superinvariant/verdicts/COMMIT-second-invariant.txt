@@ -1,0 +1,1 @@
+9da26ca4d855066da7b05921ee6a1be519a902432436bf236e0c4359a7d4ddb6  VERDICT-second-invariant.md

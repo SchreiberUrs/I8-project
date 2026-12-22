@@ -1,0 +1,23 @@
+{
+  "checks": 256,
+  "potential_weights": {
+    "-2": 230,
+    "0": 656
+  },
+  "field_strength_weights": {
+    "-1": 2238,
+    "-3": 484
+  },
+  "ordinary_boson_response_weights": {
+    "-1": 1613,
+    "-3": 620
+  },
+  "coincidence": {
+    "(True, True)": 118,
+    "(False, False)": 122,
+    "(False, True)": 16
+  },
+  "high_cases": 0,
+  "high_examples": [],
+  "seconds": 1.1097039000014775
+}

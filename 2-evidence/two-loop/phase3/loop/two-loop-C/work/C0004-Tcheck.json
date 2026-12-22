@@ -1,0 +1,36 @@
+{
+ "prime": 1048573,
+ "points": [
+  {
+   "seed": 1,
+   "rhs_nonzero": 32,
+   "lhs_nonzero": 32,
+   "lhs_outside_rhs_support": 0,
+   "ratios": [
+    "-3"
+   ]
+  },
+  {
+   "seed": 2,
+   "rhs_nonzero": 24,
+   "lhs_nonzero": 24,
+   "lhs_outside_rhs_support": 0,
+   "ratios": [
+    "-3"
+   ]
+  },
+  {
+   "seed": 3,
+   "rhs_nonzero": 32,
+   "lhs_nonzero": 32,
+   "lhs_outside_rhs_support": 0,
+   "ratios": [
+    "-3"
+   ]
+  }
+ ],
+ "single_ratio": true,
+ "ratio": [
+  "-3"
+ ]
+}

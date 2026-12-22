@@ -1,0 +1,15 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B18_replay.py
+# exit 1, 0.0 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B18_replay.py", line 117, in <module>
+    main()
+  File "<phase3>/loop/two-loop-B/work/B18_replay.py", line 102, in main
+    checked_files()
+  File "<phase3>/loop/two-loop-B/work/B18_replay.py", line 65, in checked_files
+    assert hashfile(TRACK/name)==digest,name
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ../../../I8/2-evidence/CLAIMS.yaml
+

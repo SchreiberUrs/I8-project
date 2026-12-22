@@ -1,0 +1,10 @@
+S1 conventions: checks
+  {gamma_mu, gamma_nu} = 2 G_mu nu: PASS
+  Omega antisymmetric, Omega gamma_mu antisymmetric: PASS
+  Omega gamma_{mu nu} symmetric: PASS
+  [S_{mu nu}, slash(v)] = slash(M_{mu nu} v), Omega invariant, G invariant: PASS
+  gamma_{[0} ... gamma_{4]} = (-1) * 1  (epsilon symbol with eps_{01234} = 1 in the basis l1,l2,l1*,l2*,e): PASS
+  orthonormal frame has metric diag(-1,1,1,1,1): PASS ; det of the change of basis = I
+  pslash = (l1 l2^T - l2 l1^T) Omega; F(u) = p ^ eps(u); eps null, transverse; eps-slash u = 0 (gamma-traceless): PASS
+  wrote inputs/conventions.json
+ALL CHECKS PASSED

@@ -1,0 +1,176 @@
+{
+  "A22_direct_project_worker_seconds": 4175403099448759.0,
+  "B19_history": {
+    "fully_direct_reported_rounded": 6094980000000000.0,
+    "original_upper_direct": 520844129354831.4,
+    "scope": "B19 used the earlier support/weight and stationary insertion schedules and did not publish an independently timed complete final A22 hard-H row. Its 6.09498 and 6.08724 quadrillion totals are taken at the precision of REPORT-B-0019.",
+    "supplied_angular_reported_rounded": 6087240000000000.0
+  },
+  "archived_physical_FP_grouped_rates": [
+    3.0039717574939564,
+    2.537375531226667,
+    12.576644100015983
+  ],
+  "chosen_original_cell_worker_seconds": 993506500747727.4,
+  "chosen_rank_six_cell_rows": 201435,
+  "compiled_event_inventories": [
+    1369715540,
+    435839835,
+    7476831
+  ],
+  "conditional_hybrid_compiled_row_seconds": 5314347676.09693,
+  "conditional_selected_project_total_if_all_other_prices_held": 4175403099448759.0,
+  "continuous_core_wall_seconds": 3534.0906287999824,
+  "cost_still_assigned_by_transfer_on_compiled_row": 5314342187.513445,
+  "fraction_of_remaining_archived_tariff_needed_to_overtake": 0.0719192130864269,
+  "further_compiled_savings_needed_to_overtake_separate": 382203308.1979675,
+  "incremental_complete_extension_seconds": {
+    "central": {
+      "continuous": false,
+      "grouped": 243,
+      "seconds": 429.23029110004427
+    },
+    "odd": {
+      "continuous": false,
+      "grouped": 2106,
+      "seconds": 1525.2625647999812
+    }
+  },
+  "matched_grade_three_remainder": 0,
+  "matched_measured_event_inventories": [
+    128,
+    48,
+    13269
+  ],
+  "matched_scope": "In the reported conditional scenario the remaining compiled words, the independent separate-symbol schedule, and the other allocations keep their archived tariffs. The measured disjoint subrow replaces only its own compiled price. A22 selected the separate-symbol option at this representative. Therefore the conditional selected figure stays fixed. It is not a corrected whole-row measurement. A representative tested at one set of external waves does not establish all other charge-profile maxima.",
+  "measured_from_wave_generator_seconds": 5488.583484700008,
+  "measured_full_subrow_speedup": 30.497084255013217,
+  "measured_operator_site": {
+    "actual_tree_profile_inventory": [
+      1299820122,
+      391941429,
+      7032253
+    ],
+    "additional_scaleless_survivors_outside_full_sews": [
+      365,
+      353,
+      0
+    ],
+    "certified_zero_words_by_class": [
+      120702987,
+      91150207,
+      742652
+    ],
+    "change_from_original_selected_seconds": 332434614.4328871,
+    "classified_and_measured_matched_words": [
+      110,
+      47,
+      9689
+    ],
+    "compiled_seconds_with_measured_subrow_and_screen": 4711180061.22785,
+    "measured_setup_and_classification_seconds": 5523.658285000012,
+    "note": "Every remaining word is priced at the original A22 event rate for this compiled representative. The full measured subrow setup is charged, including words subsequently certified zero; only surviving words outside that timed subrow are charged individually. This is a forecast for the supplied physical site.",
+    "plus_measured_polynomial_support": [
+      1254593265,
+      345833244,
+      6840605
+    ],
+    "plus_open_quantum_weight_pairs": [
+      1249012553,
+      344689628,
+      6734179
+    ],
+    "remaining_compiled_inventory": [
+      1249012078,
+      344689228,
+      6724490
+    ],
+    "screening_only_seconds": 35.074800300004426,
+    "selected_single_site_seconds": 4599709753.466075,
+    "separate_original_singleton_support": {
+      "conservative_setup_seconds": 5520.655507600051,
+      "retained_orbits": [
+        5042499910,
+        1795748077,
+        30996728
+      ],
+      "transferred_graph_seconds": 4599704232.810567,
+      "unchanged_and_repriced_signatures": [
+        1060,
+        363
+      ]
+    },
+    "separate_seconds": 4599709753.466075,
+    "untimed_zero_words_excluding_measured": [
+      120702969,
+      91150206,
+      739072
+    ]
+  },
+  "measured_original_5727_grouped_orbit_family_seconds": 1135.6924414999667,
+  "measured_subrow_fraction_by_event_class": [
+    "32/342428885",
+    "16/145279945",
+    "4423/2492277"
+  ],
+  "nonzero_integrals_in_each_class": [
+    108,
+    42,
+    9675
+  ],
+  "old_tariff_on_same_compiled_subrow_seconds": 167385.79297357018,
+  "original_bare_event_inventories": [
+    1050719820,
+    254365481,
+    4663961
+  ],
+  "original_compiled_row_seconds": 5314509573.306418,
+  "original_separate_row_seconds": 4932144367.898962,
+  "remaining_compiled_event_inventories": [
+    1369715412,
+    435839787,
+    7463562
+  ],
+  "resulting_minimum_against_unrecalibrated_separate_option": 4932144367.898962,
+  "signed_subrows_over_pi": {
+    "all_measured_grouped": "-38448986467601916032091250379479949159622499322280917681182991971248249444040133179985348844786371802197992139376910334743626498327486439779301370900020239173721481088312339069603090375/61186445854009680905140036514368991064053829352753284709732663501893636591025091932084359898758450705828076588334538379306592297974094740488192",
+    "directed_FP": "-56524345275910607597184898940917617541039621472997704145769957520278319178513869635014792737729540153367284168570785856483530688888046783460181323884856396484375/2781681709915767198610647703184264980935978035840300345434673568344990668436744611198113332844169585108966335161180103816426651648",
+    "physical_H_C_RS": "1125432690274876708111334472643654036850899367538472431365685119050405408003630675484004360622487823197704281564607753213970299261065075761083066016220638352987270041129191327394375/6457938626520914579144856461627895985321698748425001395873659804776240349331034234019210939633957279196861515816797289260972017432021543419904"
+  },
+  "two_axis_specific_site": {
+    "change_from_A22_selected_single_site_seconds": 316381063.44763374,
+    "classification_and_validation_seconds": 6.173072399978992,
+    "complete_separate_graph_tariff_seconds": 4615759764.652495,
+    "conditional_minimum_against_original_separate": 4932144367.898962,
+    "conditional_saving_from_original_compiled": 160275098.88109875,
+    "conditional_separate_seconds_including_setup": 4615763304.451328,
+    "conditional_site_minimum_seconds": 4615763304.451328,
+    "conservative_separate_setup_and_screen_seconds": 3539.798833100009,
+    "distinct_separate_root_signatures": 1423,
+    "exact_additional_screened_zeros": [
+      35909024,
+      19255405,
+      270308
+    ],
+    "existing_A22_allocation_status": "A22 has no certificate that every member of the rank-six allocation can use this particular simultaneous-weight polarization choice. This calculation updates the forecast of the explicit representative only.",
+    "matched_hybrid_compiled_seconds": 5154234474.42532,
+    "qualification": "The second spectator torus fixes the actual external momenta and the regulator plane. Every excluded graph fails a necessary simultaneous weight test at this specific polarization site. All actually nonzero measured orbits are checked individually. Remaining survivor costs retain their archived rates, and the measured family costs include the executed one-axis build. The generic one-axis dictionary and 201435-row allocation have no such restriction without a new spanning proof.",
+    "remaining_compiled_inventory": [
+      1333806404,
+      416584382,
+      7194383
+    ],
+    "retained_in_measured_families": [
+      112,
+      48,
+      12140
+    ],
+    "screened_compiled_inventory": [
+      1333806516,
+      416584430,
+      7206523
+    ],
+    "separate_stationary_placements": 12828,
+    "uncalibrated_compiled_tariff_seconds": 5154382118.366999
+  }
+}

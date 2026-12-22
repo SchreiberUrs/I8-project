@@ -1,0 +1,14 @@
+{
+  "collapsed_chain_terms_with_no_primitive_pole": [
+    644,
+    24886
+  ],
+  "different_edges_finite_over_pi": "404011/17155142083759680",
+  "formula": "Transfer raw scalar numerator powers to derivatives of U^epsilon times the Schwinger measure. The linear term sums all nonempty marked derivatives of log(U). Independent of the normal Wishart computation.",
+  "number_of_nonzero_marked_integrals": [
+    421,
+    37500
+  ],
+  "same_edge_finite_over_pi": "-353/14938298575200",
+  "weighted_total_over_pi": "6871/171551420837596800"
+}

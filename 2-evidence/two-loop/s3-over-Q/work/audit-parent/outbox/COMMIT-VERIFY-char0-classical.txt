@@ -1,0 +1,1 @@
+5b8c8143e0213fa72c132f1cc0577779d220aa91ffef7c61eeed835841a0ae98  VERIFY-char0-classical.md

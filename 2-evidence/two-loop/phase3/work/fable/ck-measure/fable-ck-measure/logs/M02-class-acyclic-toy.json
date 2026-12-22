@@ -1,0 +1,26 @@
+{
+ "results": {
+  "D1: q xi = 1": true,
+  "D1: Nbar xi = 0": true,
+  "D2: rho != 0": true,
+  "D2: rho^3 = 0 (nilpotent)": true,
+  "D2: Q H = 1": true,
+  "D3: {s,Kbar} = Nbar on test elements": true,
+  "D3: {q,Kbar} = 0 on test elements (both odd)": true,
+  "D3: X = Q(f) is closed, weight 0, nonzero": true,
+  "D3: Q(Kbar X) = 0  (quartet homotopy gives no primitive at weight 0)": true,
+  "D3: but X = Q(H X)": true,
+  "D4: X = s(eta)/eta closed, weight 0": true,
+  "D4: Kbar X = 2 (constant; no primitive)": true,
+  "D4: X = Q(H X)": true,
+  "D5: weight-1 closed Y: Nbar Y = Y": true,
+  "D5: Y = Q(Kbar Y)/n": true
+ },
+ "info": {
+  "max eta-pole order of xi": 1,
+  "max eta-pole order of H": 2,
+  "max eta-pole order of Y": 2,
+  "max eta-pole order of Kbar Y": 1
+ },
+ "all_pass": true
+}

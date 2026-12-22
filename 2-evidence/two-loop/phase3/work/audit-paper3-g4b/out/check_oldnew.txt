@@ -1,0 +1,35 @@
+== snapshot/paper3-src
+ON1   main.tex             sha256[:16]=f39134ea08e8bb31 old_count=1 new_already_present=0 OK
+ON2   sec-intro.tex        sha256[:16]=bce42ce3d7d98b73 old_count=1 new_already_present=0 OK
+ON3   sec-intro.tex        sha256[:16]=bce42ce3d7d98b73 old_count=1 new_already_present=0 OK
+ON4   sec-intro.tex        sha256[:16]=bce42ce3d7d98b73 old_count=1 new_already_present=0 OK
+ON5   sec-intro.tex        sha256[:16]=bce42ce3d7d98b73 old_count=1 new_already_present=0 OK
+ON6   sec-setting.tex      sha256[:16]=41365bd8cf3eeb0a old_count=1 new_already_present=0 OK
+ON7   sec-equation.tex     sha256[:16]=42e7676c82440364 old_count=1 new_already_present=0 OK
+ON8   sec-tests.tex        sha256[:16]=8de77e84796880f8 old_count=1 new_already_present=0 OK
+ON9   sec-conditional.tex  sha256[:16]=593c2085676c9fab old_count=1 new_already_present=0 OK
+ON10  sec-conditional.tex  sha256[:16]=593c2085676c9fab old_count=1 new_already_present=0 OK
+ON11  sec-remains.tex      sha256[:16]=cd19d5cbc744c606 old_count=1 new_already_present=0 OK
+ON12  sec-remains.tex      sha256[:16]=cd19d5cbc744c606 old_count=1 new_already_present=0 OK
+ON13  sec-remains.tex      sha256[:16]=cd19d5cbc744c606 old_count=1 new_already_present=0 OK
+ON14  app-evidence.tex     sha256[:16]=48b19471b943560d old_count=1 new_already_present=0 OK
+ON15  app-audits.tex       sha256[:16]=70c50999f2e8b3c9 old_count=1 new_already_present=0 OK
+ON16  sec-provenance.tex   sha256[:16]=7b46c52b24104a21 old_count=1 new_already_present=0 OK
+== ../paper3/src
+ON1   main.tex             sha256[:16]=f39134ea08e8bb31 old_count=1 new_already_present=0 OK
+ON2   sec-intro.tex        sha256[:16]=bce42ce3d7d98b73 old_count=1 new_already_present=0 OK
+ON3   sec-intro.tex        sha256[:16]=bce42ce3d7d98b73 old_count=1 new_already_present=0 OK
+ON4   sec-intro.tex        sha256[:16]=bce42ce3d7d98b73 old_count=1 new_already_present=0 OK
+ON5   sec-intro.tex        sha256[:16]=bce42ce3d7d98b73 old_count=1 new_already_present=0 OK
+ON6   sec-setting.tex      sha256[:16]=41365bd8cf3eeb0a old_count=1 new_already_present=0 OK
+ON7   sec-equation.tex     sha256[:16]=42e7676c82440364 old_count=1 new_already_present=0 OK
+ON8   sec-tests.tex        sha256[:16]=8de77e84796880f8 old_count=1 new_already_present=0 OK
+ON9   sec-conditional.tex  sha256[:16]=593c2085676c9fab old_count=1 new_already_present=0 OK
+ON10  sec-conditional.tex  sha256[:16]=593c2085676c9fab old_count=1 new_already_present=0 OK
+ON11  sec-remains.tex      sha256[:16]=cd19d5cbc744c606 old_count=1 new_already_present=0 OK
+ON12  sec-remains.tex      sha256[:16]=cd19d5cbc744c606 old_count=1 new_already_present=0 OK
+ON13  sec-remains.tex      sha256[:16]=cd19d5cbc744c606 old_count=1 new_already_present=0 OK
+ON14  app-evidence.tex     sha256[:16]=48b19471b943560d old_count=1 new_already_present=0 OK
+ON15  app-audits.tex       sha256[:16]=70c50999f2e8b3c9 old_count=1 new_already_present=0 OK
+ON16  sec-provenance.tex   sha256[:16]=7b46c52b24104a21 old_count=1 new_already_present=0 OK
+ALL OK

@@ -1,0 +1,21 @@
+$ cd work/audit-paper3-g4b && <python3.12> -B -X utf8 scripts/pure_spinor.py
+# exit 0, 111.7 s
+--- stdout ---
+Hilbert function of F_p[x1..x9]/(11 restricted quadrics): [1, 9, 34, 66, 66, 34, 9, 1, 0]
+matches A16 (1,9,34,66,66,34,9,1) and A_8=0: True
+pairing A_0 x A_7 -> A_7: rank 1 of 1
+pairing A_1 x A_6 -> A_7: rank 9 of 9
+pairing A_2 x A_5 -> A_7: rank 34 of 34
+pairing A_3 x A_4 -> A_7: rank 66 of 66
+pairing A_4 x A_3 -> A_7: rank 66 of 66
+pairing A_5 x A_2 -> A_7: rank 34 of 34
+pairing A_6 x A_1 -> A_7: rank 9 of 9
+pairing A_7 x A_0 -> A_7: rank 1 of 1
+Gorenstein (perfect pairing, socle degree 7): True
+dim V(d w5), d=0..7: [1, 32, 462, 4224, 28314, 151008, 674817, 2617472]
+dim C_6 = dim V(6 w5) = 674817 (A16 quotes 674817): True
+Serre duality P(-d-10) = -P(d) for d=0..12: True
+zeros of P at d=-1..-9 (a-invariant -10): True
+
+--- stderr ---
+

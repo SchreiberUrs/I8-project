@@ -1,0 +1,29 @@
+{'deltaV_c4_total_zero': True, 'VV_nonzero': True, 'VF_equals_Linfinity_term': True, 'VF_equals_minus_Linfinity_term': False}
+{'first_order_shape_ok': True, 'pi1_all_nonzero': True, 'second_order_low_coeffs_nonzero': 0, 'pi2_shape': True, 'ratio_mod_p': 429496730, 'ratio_is_3/5': True, 'ratio_is_-3/5': False}
+{'first_order_shape_ok': True, 'pi1_all_nonzero': True, 'second_order_low_coeffs_nonzero': 0, 'pi2_shape': True, 'ratio_mod_p': 429496730, 'ratio_is_3/5': True, 'ratio_is_-3/5': False}
+{
+ "deltaV_c4_total_zero": true,
+ "VV_nonzero": true,
+ "VF_equals_Linfinity_term": true,
+ "VF_equals_minus_Linfinity_term": false,
+ "channel": [
+  {
+   "first_order_shape_ok": true,
+   "pi1_all_nonzero": true,
+   "second_order_low_coeffs_nonzero": 0,
+   "pi2_shape": true,
+   "ratio_mod_p": 429496730,
+   "ratio_is_3/5": true,
+   "ratio_is_-3/5": false
+  },
+  {
+   "first_order_shape_ok": true,
+   "pi1_all_nonzero": true,
+   "second_order_low_coeffs_nonzero": 0,
+   "pi2_shape": true,
+   "ratio_mod_p": 429496730,
+   "ratio_is_3/5": true,
+   "ratio_is_-3/5": false
+  }
+ ]
+}

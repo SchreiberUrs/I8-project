@@ -1,0 +1,80 @@
+{
+  "padded_windows": {
+    "2": {
+      "radial": 25,
+      "max_raw_path": 32,
+      "max_sewn": 38
+    },
+    "3": {
+      "radial": 26,
+      "max_raw_path": 36,
+      "max_sewn": 42
+    },
+    "4": {
+      "radial": 27,
+      "max_raw_path": 40,
+      "max_sewn": 46
+    },
+    "5": {
+      "radial": 28,
+      "max_raw_path": 44,
+      "max_sewn": 50
+    },
+    "6": {
+      "radial": 29,
+      "max_raw_path": 48,
+      "max_sewn": 54
+    },
+    "7": {
+      "radial": 30,
+      "max_raw_path": 52,
+      "max_sewn": 58
+    },
+    "8": {
+      "radial": 31,
+      "max_raw_path": 56,
+      "max_sewn": 62
+    },
+    "9": {
+      "radial": 32,
+      "max_raw_path": 60,
+      "max_sewn": 66
+    },
+    "10": {
+      "radial": 33,
+      "max_raw_path": 64,
+      "max_sewn": 70
+    }
+  },
+  "rational_orientation_checks": {
+    "2": 22,
+    "3": 50,
+    "4": 95,
+    "5": 161,
+    "6": 252,
+    "7": 372,
+    "8": 525,
+    "9": 715,
+    "10": 946,
+    "11": 1222,
+    "12": 1547,
+    "13": 1925
+  },
+  "compact_two_normal_explicit_rational_metric_units": 2100029183218128720849639698539336265074060619468112993607144488,
+  "compact_two_normal_explicit_evaluation_proxy_seconds": {
+    "prime": "7.40250305E+53",
+    "rational": "5.78508893E+54"
+  },
+  "neutral_tensor_node_evaluations_231_seconds": "30720849.39",
+  "original_materialized_lower_rows": 3198123433590547908,
+  "maximum_cluster_budget": 1000000000,
+  "explicit_all_lower_rows_budget_seconds_per_row": "3.126833659691788051010172077E-10",
+  "explicit_all_lower_placements_budget_seconds_per_placement": "5.809712637668089882902009117E-15",
+  "inputs": {
+    "B10_price_recheck.py": "459fb801f73b1479af12977a0d53b62ee4b824cadd4b442aafe930300f495eb5",
+    "B10-heat-price.json": "0a881cbae382376c600153fde24e2d08ee19bc39841b53765b259868921a2122",
+    "B10-metric-samples.json": "35ae16f05024b333f31f8b8cd2bf124ec575677849f7d8e7a5c242a433608211",
+    "B10-heat-rates.json": "7df240c77391c55d44c2ba7adba2acc886c64e239ba61d7e510e999f172b38fa",
+    "B10-simplex-sphere.json": "e31396c824a4b5e7ad94358f0d5e7c9f1ae205e1eaed762fe7a9a0b3b909bd3e"
+  }
+}

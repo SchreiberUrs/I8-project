@@ -1,0 +1,38 @@
+{
+  "input_sha256": {
+    "rank-three-axis-centers.json": "e511637101b1c397c983d0a55b351e7c4287325ba37b5b54cfb0e0a4b869a7ff",
+    "five-three-ordinary-exact.json": "84f166f3a485061aaeaac60e8a09eb605f1eaeafa705102458d58d346237326d",
+    "rank-three-angular-rule.json": "d7a63fbca1a55482311e72a104dd992c6097e91c617d6b2bca00978ee6f7cdb0",
+    "five-three-pencil-price.json": "80003d1904b0be16b01faa06371ca62b8ca8e95a2096d204b46bde198223d384",
+    "clebsch-colored-word-index.json": "ca4e9a0c8031c594ccdc31858926e084fac4e3eb01c5f769f7670f669fd60946",
+    "A0021-price-pooled.json": "ef0de4ece9817df5337381d7ec9865d0c795b0a1382ee27283c2c965902e21cc",
+    "A0012-price.json": "7a70d5d269bc0e8f7129c47abd6ad6b5d0e572e73292833d91085864ba30991a",
+    "A0012-grouped-price.json": "4bd67d17034870b1421c8a19c54eeb9765bfe718c733f0fab92fae3434d01cb9",
+    "A0021-ranktwo-flow.json": "c9f063748b21166ee4e54cc481ab76adddb88801c652b05b1add34cad659f35f"
+  },
+  "uncut_single_merger_seconds": 70225433467892.19,
+  "saved_seconds": 8660580488023.881,
+  "remaining_single_merger_seconds": 61564852979868.305,
+  "upper_seconds": 97972710564552.16,
+  "complete_seconds": 3752528130564552.0,
+  "occurrence_by_leg_species_nonzero": {
+    "(0, 'C', False)": 39,
+    "(0, 'C', True)": 6041,
+    "(0, 'H', False)": 14,
+    "(0, 'H', True)": 6066,
+    "(1, 'C', False)": 1776,
+    "(1, 'C', True)": 4304,
+    "(1, 'H', False)": 888,
+    "(1, 'H', True)": 5192
+  },
+  "seconds_by_leg_species_nonzero": {
+    "(0, 'C', False)": 154249326982.51303,
+    "(0, 'C', True)": 18924546385932.35,
+    "(0, 'H', False)": 44056854593.99122,
+    "(0, 'H', True)": 15989864166439.559,
+    "(1, 'C', False)": 5958345040911.981,
+    "(1, 'C', True)": 13120450672001.95,
+    "(1, 'H', False)": 2503929265535.3955,
+    "(1, 'H', True)": 13529991755498.379
+  }
+}

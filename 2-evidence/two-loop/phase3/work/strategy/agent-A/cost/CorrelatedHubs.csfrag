@@ -1,0 +1,85 @@
+    // One bit per ordered pair of weights. A path word has exactly one Boolean relation.
+    static Dictionary<uint,long>[,] PathRelations(int a){
+        var dp=new Dictionary<uint,long>[N,5];
+        uint start=0;for(int j=0;j<W[a].Length;j++)start|=(uint)FreeProp(a,1UL<<j)<<(5*j);
+        dp[0,a]=new Dictionary<uint,long>{{start,1}};
+        var memo=new Dictionary<Transfer,Dictionary<uint,uint>>();
+        for(int u=0;u<N;u++)for(int s=a<3?0:3;s<(a<3?3:5);s++){
+            var f=dp[u,s];if(f==null)continue;int rem=full^u;
+            for(int m=rem;m!=0;m=(m-1)&rem)for(int t=a<3?0:3;t<(a<3?3:5);t++){
+                Transfer tr=edge[s,t,m];if(tr==null)continue;
+                Dictionary<uint,uint> tab;if(!memo.TryGetValue(tr,out tab)){tab=new Dictionary<uint,uint>();memo.Add(tr,tab);}
+                foreach(var e in f){
+                    uint value;if(!tab.TryGetValue(e.Key,out value)){
+                        value=0;for(int i=0;i<W[a].Length;i++)value|=(uint)tr.Map((e.Key>>(5*i))&31)<<(5*i);
+                        tab[e.Key]=value;
+                    }
+                    if(value==0)continue;var d=dp[u|m,t];if(d==null){d=new Dictionary<uint,long>();dp[u|m,t]=d;}
+                    long count;d.TryGetValue(value,out count);d[value]=count+e.Value;
+                }
+            }
+        }
+        foreach(var e in memo)e.Value.Clear();
+        return dp;
+    }
+    static Dictionary<int,Dictionary<uint,long>[,]> rels;
+    static Dictionary<uint,long>[,] Relations(int a){
+        Dictionary<uint,long>[,] d;if(!rels.TryGetValue(a,out d)){d=PathRelations(a);rels[a]=d;}return d;
+    }
+    class Coupling{
+        public uint[,] last=new uint[25,25];
+        Dictionary<ulong,uint> cache=new Dictionary<ulong,uint>();
+        public uint Accept(uint x,uint y){
+            ulong key=((ulong)x<<25)|y;uint mask;if(cache.TryGetValue(key,out mask))return mask;
+            mask=0;for(int i=0;i<25;i++)if((x&(1U<<i))!=0)for(int j=0;j<25;j++)if((y&(1U<<j))!=0)mask|=last[i,j];
+            cache[key]=mask;return mask;
+        }
+    }
+    static List<int[]> HubTriples(Hub h,int m,bool fp){
+        int a=fp?h.b:h.a,b=fp?h.c:h.b,c=fp?h.a:h.c;
+        int code;var v=new List<int[]>();if(!Local(a,b,c,m,out code))return v;
+        for(int x=0;x<W[a].Length;x++)for(int y=0;y<W[b].Length;y++)for(int z=0;z<W[c].Length;z++)
+            if(VertexBudget(a,b,c,m,W[a][x][0],W[b][y][0],W[c][z][0],code))v.Add(fp?new[]{z,x,y}:new[]{x,y,z});
+        return v;
+    }
+    static Counts Correlate(Hub p,Hub q0,int lm,int rm,int rest,bool fp,int v0,int v1,int v2){
+        Counts removed=new Counts();
+        if((lm|rm)!=0)return removed;
+        var acc=new Coupling();
+        var L=HubTriples(p,lm,fp);var R=HubTriples(q0,rm,fp);
+        foreach(var u in L)foreach(var v in R){
+            int k0=5*u[0]+v[0],k1=fp?5*v[2]+u[1]:5*u[1]+v[1],k2=5*u[2]+(fp?v[1]:v[2]);
+            acc.last[k0,k1]|=1U<<k2;
+        }
+        var D0=Relations(p.a);var D1=Relations(fp?q0.c:p.b);var D2=Relations(p.c);
+        int end0=q0.a,end1=fp?p.b:q0.b,end2=fp?q0.b:q0.c;
+        for(int s=rest;;s=(s-1)&rest){
+            if(records[v0][s]!=0){
+                int rem=rest^s;
+                for(int t=rem;;t=(t-1)&rem){
+                    int u=rem^t;int occupied=(s!=0?1:0)+(t!=0?1:0)+(u!=0?1:0);
+                    long old=records[v0][s]*records[v1][t]*records[v2][u];
+                    if(occupied>=2 && old!=0){
+                        var A=D0[s,end0];var B=D1[t,end1];var C=D2[u,end2];long survived=0;
+                        if(A==null||B==null||C==null)throw new Exception("missing path relation histogram");
+                        foreach(var x in A)foreach(var y in B){
+                            uint mask=acc.Accept(x.Key,y.Key);if(mask==0)continue;
+                            foreach(var z in C){
+                                bool hit=(mask&z.Key)!=0;
+                                if(n<=5){bool direct=false;foreach(var a in L)foreach(var b in R){
+                                    int i=5*a[0]+b[0],j=fp?5*b[2]+a[1]:5*a[1]+b[1],k=5*a[2]+(fp?b[1]:b[2]);
+                                    if((x.Key&(1U<<i))!=0&&(y.Key&(1U<<j))!=0&&(z.Key&(1U<<k))!=0)direct=true;
+                                }if(hit!=direct)throw new Exception("explicit endpoint triples");}
+                                if(hit)survived+=x.Value*y.Value*z.Value;
+                            }
+                        }
+                        if(survived>old)throw new Exception("joint support exceeds marginal count");
+                        if(occupied==2)removed.c2+=old-survived;else removed.c3+=old-survived;
+                    }
+                    if(t==0)break;
+                }
+            }
+            if(s==0)break;
+        }
+        return removed;
+    }

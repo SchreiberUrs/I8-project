@@ -1,0 +1,37 @@
+n = 4, spinor degree D0 = 16 (momentum degree 8, relative weight 6), R-charge 0, seed 5, FLINT True
+        (0, 0, 2, 2) ghost None: 104 monomials, 56 representatives   [0s]
+        (0, 0, 2, 2) ghost None: 56 blocks, 8 points, 48 rows, rank 14   [0s]
+        (0, 0, 2, 2) ghost None: 56 blocks, 16 points, 96 rows, rank 14   [0s]
+    C^0 pattern (0, 0, 2, 2): 104 monomials, dimension 14   [0s]
+        (0, 1, 1, 2) ghost None: 838 monomials, 511 representatives   [0s]
+        (0, 1, 1, 2) ghost None: 511 blocks, 8 points, 384 rows, rank 47   [0s]
+        (0, 1, 1, 2) ghost None: 511 blocks, 16 points, 768 rows, rank 47   [1s]
+    C^0 pattern (0, 1, 1, 2): 838 monomials, dimension 47   [1s]
+        (1, 1, 1, 1) ghost None: 7202 monomials, 996 representatives   [1s]
+        (1, 1, 1, 1) ghost None: 996 blocks, 8 points, 128 rows, rank 26   [1s]
+        (1, 1, 1, 1) ghost None: 996 blocks, 16 points, 256 rows, rank 26   [2s]
+    C^0 pattern (1, 1, 1, 1): 7202 monomials, dimension 26   [3s]
+        (0, 1, 2, 2) ghost 0: 2565 monomials, 1876 representatives   [0s]
+        (0, 1, 2, 2) ghost 0: 1876 blocks, 8 points, 192 rows, rank 120   [3s]
+        (0, 1, 2, 2) ghost 0: 1876 blocks, 16 points, 384 rows, rank 120   [6s]
+    C^1 (ghost eps_1) pattern (0, 1, 2, 2): 2565 monomials, dimension 120   [9s]
+        (1, 1, 1, 2) ghost 0: 23580 monomials, 7388 representatives   [1s]
+        (1, 1, 1, 2) ghost 0: 2500 blocks, 8 points, 256 rows, rank 134   [7s]
+        (1, 1, 1, 2) ghost 0: 2500 blocks, 16 points, 512 rows, rank 134   [13s]
+    C^1 (ghost eps_1) pattern (1, 1, 1, 2): 23580 monomials, dimension 134   [22s]
+        (0, 0, 1, 2) ghost 1: 2565 monomials, 1692 representatives   [0s]
+        (0, 0, 1, 2) ghost 1: 1692 blocks, 8 points, 192 rows, rank 120   [2s]
+        (0, 0, 1, 2) ghost 1: 1692 blocks, 16 points, 384 rows, rank 120   [5s]
+    C^1 (ghost eps_2) pattern (0, 0, 1, 2): 2565 monomials, dimension 120   [27s]
+        (0, 1, 1, 1) ghost 1: 23580 monomials, 8411 representatives   [1s]
+        (0, 1, 1, 1) ghost 1: 2500 blocks, 8 points, 256 rows, rank 134   [7s]
+        (0, 1, 1, 1) ghost 1: 2500 blocks, 16 points, 512 rows, rank 134   [14s]
+    C^1 (ghost eps_2) pattern (0, 1, 1, 1): 23580 monomials, dimension 134   [40s]
+    8 points: rank E1 = 508, rank Q|C0 = 84, rank Q|C1 = 423, rank [E1, Q C0] = 508, rank E0 = 87   [41s]
+    16 points: rank E1 = 508, rank Q|C0 = 84, rank Q|C1 = 424, rank [E1, Q C0] = 508, rank E0 = 87   [43s]
+    32 points: rank E1 = 508, rank Q|C0 = 84, rank Q|C1 = 424, rank [E1, Q C0] = 508, rank E0 = 87   [45s]
+  dim C^0 = 87, dim C^1 = 508
+  Q^2 = 0 on the bases: True;  bases independent on the common points: True;  Q(C^0) inside C^1: True;  stable: True
+  rank Q|C^0 = 84, rank Q|C^1 = 424
+  H^0 = 3, H^1 = 0   (32 points, 45 s)
+ALL CHECKS PASSED

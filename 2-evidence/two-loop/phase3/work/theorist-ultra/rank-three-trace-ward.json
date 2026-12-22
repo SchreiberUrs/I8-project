@@ -1,0 +1,113 @@
+{
+  "upper_rule_sha256": "d7a63fbca1a55482311e72a104dd992c6097e91c617d6b2bca00978ee6f7cdb0",
+  "results": [
+    {
+      "row": 0,
+      "split": 1,
+      "s": "1/2",
+      "recoil": 0,
+      "constant_dim": 7,
+      "all_free_dim": 7,
+      "individual_image_rank": 2,
+      "nonzero_product_duals": 99,
+      "first_residues": [
+        609,
+        167,
+        504,
+        244,
+        506,
+        580
+      ]
+    },
+    {
+      "row": 0,
+      "split": 1,
+      "s": "1/2",
+      "recoil": 1,
+      "constant_dim": 7,
+      "all_free_dim": 7,
+      "individual_image_rank": 3,
+      "nonzero_product_duals": 100,
+      "first_residues": [
+        20,
+        505,
+        406,
+        480,
+        308,
+        253
+      ]
+    },
+    {
+      "row": 83,
+      "split": 3,
+      "s": "1/2",
+      "recoil": 0,
+      "constant_dim": 7,
+      "all_free_dim": 7,
+      "individual_image_rank": 2,
+      "nonzero_product_duals": 100,
+      "first_residues": [
+        87,
+        315,
+        772,
+        864,
+        399,
+        713
+      ]
+    },
+    {
+      "row": 83,
+      "split": 3,
+      "s": "1/2",
+      "recoil": 1,
+      "constant_dim": 7,
+      "all_free_dim": 7,
+      "individual_image_rank": 3,
+      "nonzero_product_duals": 99,
+      "first_residues": [
+        694,
+        971,
+        849,
+        57,
+        958,
+        679
+      ]
+    },
+    {
+      "row": 112,
+      "split": 2,
+      "s": "2",
+      "recoil": 0,
+      "constant_dim": 7,
+      "all_free_dim": 7,
+      "individual_image_rank": 2,
+      "nonzero_product_duals": 100,
+      "first_residues": [
+        396,
+        280,
+        417,
+        697,
+        235,
+        958
+      ]
+    },
+    {
+      "row": 112,
+      "split": 2,
+      "s": "2",
+      "recoil": 1,
+      "constant_dim": 7,
+      "all_free_dim": 7,
+      "individual_image_rank": 3,
+      "nonzero_product_duals": 100,
+      "first_residues": [
+        908,
+        164,
+        203,
+        52,
+        922,
+        486
+      ]
+    }
+  ]
+}

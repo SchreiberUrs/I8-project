@@ -1,0 +1,461 @@
+{
+  "E0007_c3.py": {
+    "C3a_open_end_checks": 121,
+    "C3b_nonzero_open_rows": 35,
+    "C3b_row_times_slashp": {
+      "0": "65536",
+      "1": "-32768",
+      "13": "65536",
+      "16": "-65536",
+      "18": "65536",
+      "20": "65536",
+      "21": "32768",
+      "24": "-131072",
+      "5": "32768",
+      "7": "32768"
+    },
+    "C3b_tangent_momentum_checks": 253,
+    "eta": 128,
+    "full_square_witness": "-1/16",
+    "independent_ordered_C3b_row": {
+      "16": "65536",
+      "5": "32768"
+    },
+    "momentum_squared": 6,
+    "radial_control": {}
+  },
+  "E0007_karlsson.py": {
+    "DD_commutator_zero": true,
+    "eta": 128,
+    "int64_upper_bound": 824581120,
+    "momentum_axes": 11,
+    "orbit_rank": 38,
+    "separate_A_and_AT_nonzero_directions_including_witness": [
+      0,
+      0
+    ],
+    "separate_current_eta_nonzero_entries_including_witness": [
+      0,
+      0,
+      0
+    ],
+    "tangent_directions": 23,
+    "total_eta_derivative_zero": true,
+    "witness": {
+      "ATgV": {},
+      "AgV": {},
+      "eta_derivative": "0",
+      "explicit_lambda_by_current": [
+        "0",
+        "-1/16",
+        "0"
+      ],
+      "numerator_total": "-1/16",
+      "square_vector": {
+        "10": "1/64",
+        "11": "-1/32",
+        "13": "1/32",
+        "15": "-1/32",
+        "18": "-1/32",
+        "24": "-1/64",
+        "26": "-1/64",
+        "30": "-1/64",
+        "31": "-1/32",
+        "7": "-1/16"
+      }
+    }
+  },
+  "E0007_quartic_forests.py": {
+    "central": {
+      "coefficientwise_equal": 36,
+      "defect_if_mixed_central_numerator_omitted": "-3/424001696000",
+      "full_mixed_coefficient": "59/2524953920000",
+      "parent_correlated_AB_route": "opposite hard loops becomes a two-loop direction after central contraction",
+      "two_triangle_mixed_Taylor_orders": [
+        5,
+        5
+      ]
+    },
+    "routed": {
+      "nonplanar": {
+        "coefficientwise_Ward_checks": 580,
+        "forest_defects_on_dropping_remainder": 20,
+        "individual_contractions": 7,
+        "legs": [
+          3,
+          2,
+          2
+        ],
+        "oriented_incident_pairs": 20,
+        "parent_internal_lines": 7,
+        "proper_cycle_degrees": [
+          10,
+          8,
+          8
+        ],
+        "reduced_internal_lines": 6,
+        "sample_forest_probes": [
+          "-25601802864816746466774632325617952305863/58873279007402448016735356747776000000000000000",
+          "-17490422138080217138354767787763006132607/11774655801480489603347071349555200000000000000",
+          "-2302936993505799864760608756874359300533/919894984490663250261489949184000000000000000",
+          "-986972997216771370611689467231868271657/277704146261332301965732814848000000000000000"
+        ]
+      },
+      "planar": {
+        "coefficientwise_Ward_checks": 580,
+        "forest_defects_on_dropping_remainder": 20,
+        "individual_contractions": 7,
+        "legs": [
+          3,
+          3,
+          1
+        ],
+        "oriented_incident_pairs": 20,
+        "parent_internal_lines": 7,
+        "proper_cycle_degrees": [
+          10,
+          10,
+          6
+        ],
+        "reduced_internal_lines": 6,
+        "sample_forest_probes": [
+          "21075712144549371481305224279720511101/1029607230347347858090841961472000000000000000",
+          "15937357693895846116453193854872559589/205921446069469571618168392294400000000000000",
+          "2182327309970792626099602207247319191/16087612974177310282669405648000000000000000",
+          "935283132844625411185543803105993939/4856637878996923858919065856000000000000000"
+        ]
+      }
+    }
+  },
+  "E0007_quartic_graphs.py": {
+    "classes_by_least_marks": {
+      "2": 8,
+      "3": 11,
+      "4": 3,
+      "5": 12,
+      "6": 16,
+      "row_impossible": 64
+    },
+    "classes_by_topology": {
+      "1PI_quartic_external_0": {
+        "shapes": 3,
+        "vertex_labelings": 27
+      },
+      "1PI_quartic_external_1": {
+        "shapes": 3,
+        "vertex_labelings": 52
+      },
+      "1PI_quartic_external_2": {
+        "shapes": 5,
+        "vertex_labelings": 78
+      },
+      "with_bridge_quartic_external_0": {
+        "shapes": 33,
+        "vertex_labelings": 624
+      },
+      "with_bridge_quartic_external_1": {
+        "shapes": 37,
+        "vertex_labelings": 780
+      },
+      "with_bridge_quartic_external_2": {
+        "shapes": 23,
+        "vertex_labelings": 456
+      },
+      "with_bridge_quartic_external_3": {
+        "shapes": 10,
+        "vertex_labelings": 204
+      }
+    },
+    "connected_graph_isomorphism_classes": 114,
+    "connected_graphs_with_labelled_vertices": 2221,
+    "convention": "Bare slot and each internal T half-edge distinct. One order for the two M-contracted R slots. Edge instances fixed per graph; no automorphism or amplitude weights.",
+    "example_at_least_marks": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "loop_incidence": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "placement_count_at_minimum": 5328
+    },
+    "external_T_internal_marks_available": 0,
+    "external_T_required_internal_marks_by_shape": {
+      "2": 8,
+      "3": 9,
+      "5": 8,
+      "6": 17,
+      "row_impossible_or_no_external_T": 72
+    },
+    "optimistic_candidate_count_by_marks": {
+      "2": 49176,
+      "3": 186993,
+      "4": 212890,
+      "5": 192307,
+      "6": 58612,
+      "7": 2574
+    },
+    "physical_marks_available": 1,
+    "raw_operator_multisets": 13860,
+    "saturated_multisets": [
+      [
+        2,
+        0,
+        10
+      ],
+      [
+        3,
+        1,
+        9
+      ],
+      [
+        4,
+        2,
+        8
+      ],
+      [
+        5,
+        3,
+        7
+      ],
+      [
+        6,
+        4,
+        6
+      ]
+    ]
+  },
+  "E0007_quartic_source.py": {
+    "descent": {
+      "barred_spin_orbit": 23,
+      "copies_eta": [
+        "128",
+        "-192",
+        "384"
+      ],
+      "nonzero_slots": 7,
+      "projective_plane_lifts": 15,
+      "spin_generator_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ]
+      ],
+      "tested_full_three_form_slots": 455
+    },
+    "physical": {
+      "G_wave_r4": {
+        "components": 24,
+        "theta": [
+          2,
+          9,
+          11
+        ],
+        "value": "9/1024"
+      },
+      "QT_wave_r4": {
+        "components": 24,
+        "theta": [
+          2,
+          9,
+          11
+        ],
+        "value": "3/512"
+      },
+      "T_lambda": {
+        "10": "-1/512",
+        "31": "1/256"
+      },
+      "T_wave_r3": {
+        "components": 24,
+        "theta": [
+          2,
+          4,
+          11
+        ],
+        "value": "-3/256"
+      },
+      "eta": 128,
+      "generators": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "momentum": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "original_wave": {
+        "components": 8,
+        "theta": [
+          2,
+          11,
+          14
+        ],
+        "value": "-6"
+      },
+      "transverse_three_form": [
+        2,
+        4,
+        8
+      ]
+    }
+  },
+  "E0007_quartic_vertex.py": {
+    "R0_pair_CD": "1/64",
+    "T_on_B_terms": 6,
+    "T_on_hB_theta0": "-1/20480",
+    "boxes": [
+      "0",
+      "10",
+      "1",
+      "1"
+    ],
+    "canonical_factor": "-1/4",
+    "full_local_polarized_vertex": "9/83886080",
+    "internal_lines": "B C D",
+    "labelled": {
+      "ABCD": "-3/167772160",
+      "ABDC": "-3/167772160",
+      "CBAD": "0",
+      "CBDA": "0",
+      "DBAC": "3/41943040",
+      "DBCA": "3/41943040"
+    },
+    "nonzero_T_on_B_terms": 4,
+    "nonzero_theta6": 8,
+    "physical_external": "A, real null transverse C_248",
+    "polarized_terms": 24,
+    "selected_theta": [
+      0,
+      1,
+      2,
+      3,
+      11,
+      14
+    ]
+  }
+}

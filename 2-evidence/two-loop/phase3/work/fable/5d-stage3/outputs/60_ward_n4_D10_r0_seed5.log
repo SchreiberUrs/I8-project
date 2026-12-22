@@ -1,0 +1,33 @@
+n = 4, spinor degree D0 = 10 (momentum degree 5, relative weight 3), R-charge 0, seed 5, FLINT True
+    C^0 pattern (0, 0, 2, 2): 0 monomials, dimension 0   [0s]
+        (0, 1, 1, 2) ghost None: 6 monomials, 4 representatives   [0s]
+        (0, 1, 1, 2) ghost None: 4 blocks, 8 points, 384 rows, rank 4   [0s]
+        (0, 1, 1, 2) ghost None: 4 blocks, 16 points, 768 rows, rank 4   [0s]
+    C^0 pattern (0, 1, 1, 2): 6 monomials, dimension 4   [0s]
+        (1, 1, 1, 1) ghost None: 54 monomials, 4 representatives   [0s]
+        (1, 1, 1, 1) ghost None: 4 blocks, 8 points, 0 rows, rank 0   [0s]
+        (1, 1, 1, 1) ghost None: 4 blocks, 16 points, 0 rows, rank 0   [0s]
+    C^0 pattern (1, 1, 1, 1): 54 monomials, dimension 0   [0s]
+        (0, 1, 2, 2) ghost 0: 21 monomials, 12 representatives   [0s]
+        (0, 1, 2, 2) ghost 0: 12 blocks, 8 points, 192 rows, rank 11   [0s]
+        (0, 1, 2, 2) ghost 0: 12 blocks, 16 points, 384 rows, rank 11   [0s]
+    C^1 (ghost eps_1) pattern (0, 1, 2, 2): 21 monomials, dimension 11   [0s]
+        (1, 1, 1, 2) ghost 0: 201 monomials, 44 representatives   [0s]
+        (1, 1, 1, 2) ghost 0: 44 blocks, 8 points, 256 rows, rank 14   [0s]
+        (1, 1, 1, 2) ghost 0: 44 blocks, 16 points, 512 rows, rank 14   [0s]
+    C^1 (ghost eps_1) pattern (1, 1, 1, 2): 201 monomials, dimension 14   [0s]
+        (0, 0, 1, 2) ghost 1: 21 monomials, 12 representatives   [0s]
+        (0, 0, 1, 2) ghost 1: 12 blocks, 8 points, 192 rows, rank 11   [0s]
+        (0, 0, 1, 2) ghost 1: 12 blocks, 16 points, 384 rows, rank 11   [0s]
+    C^1 (ghost eps_2) pattern (0, 0, 1, 2): 21 monomials, dimension 11   [1s]
+        (0, 1, 1, 1) ghost 1: 201 monomials, 46 representatives   [0s]
+        (0, 1, 1, 1) ghost 1: 46 blocks, 8 points, 256 rows, rank 14   [0s]
+        (0, 1, 1, 1) ghost 1: 46 blocks, 16 points, 512 rows, rank 14   [0s]
+    C^1 (ghost eps_2) pattern (0, 1, 1, 1): 201 monomials, dimension 14   [1s]
+    8 points: rank E1 = 50, rank Q|C0 = 4, rank Q|C1 = 46, rank [E1, Q C0] = 50, rank E0 = 4   [1s]
+    16 points: rank E1 = 50, rank Q|C0 = 4, rank Q|C1 = 46, rank [E1, Q C0] = 50, rank E0 = 4   [1s]
+  dim C^0 = 4, dim C^1 = 50
+  Q^2 = 0 on the bases: True;  bases independent on the common points: True;  Q(C^0) inside C^1: True;  stable: True
+  rank Q|C^0 = 4, rank Q|C^1 = 46
+  H^0 = 0, H^1 = 0   (16 points, 1 s)
+ALL CHECKS PASSED

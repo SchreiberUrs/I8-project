@@ -1,0 +1,3 @@
+**Wrap-up complete. Track A is paused by Urs after REPORT-A-0022.** The report records the 2,746,742-product lower ceiling, the two-gravitino dictionary and the rank-six five-graviton, two-form, two-gravitino limiting class. The fully direct forecast is 4.17540 × 10¹⁵ worker-seconds with compiled symbols available, or 5.67788 × 10¹⁵ with separate symbols. [A22 report](REPORT-A-0022.md) · [Verification receipt](../work/A0022-verification.json)
+
+The A22 report's SHA-256 is `02a035f86c0e57068342e5a7b1a7b8c2db40f82b72290b7e751b0c17c7ad5e94`. The worker will refresh its heartbeat and poll for a new numbered instruction every five minutes.

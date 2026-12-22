@@ -1,0 +1,13 @@
+loaded (1.2 s)
+exact lifts built (17.4 s)
+stored C equals ell.G.upper exactly: True
+rank_Q(B) = 220, rank_Q[B | lifts] = 230, left kernel of D(J): 32
+kernel rows: 32, nonzero on P: 32
+a(P) equals the released value: True ; a(P) mod 1009 = 950
+a lies in the kernel span: True
+image of P in the cokernel is nonzero: True ; rows vanishing on P: dimension 31
+seconds: 97.5
+
+real	1m37.603s
+user	1m34.501s
+sys	0m0.410s

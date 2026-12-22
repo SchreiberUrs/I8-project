@@ -1,0 +1,71 @@
+{
+  "graded_Jacobi_fixtures": 1331,
+  "secondary_transfer": {
+    "curvatures": [
+      {
+        "order": 0,
+        "nilpotency": [],
+        "time_conservation": []
+      },
+      {
+        "order": 1,
+        "nilpotency": [],
+        "time_conservation": []
+      },
+      {
+        "order": 2,
+        "nilpotency": [],
+        "time_conservation": []
+      },
+      {
+        "order": 3,
+        "nilpotency": [
+          [
+            3,
+            2,
+            3,
+            "4"
+          ]
+        ],
+        "time_conservation": [
+          [
+            3,
+            2,
+            2,
+            "4"
+          ]
+        ]
+      },
+      {
+        "order": 4,
+        "nilpotency": [],
+        "time_conservation": []
+      }
+    ],
+    "nonclosed_order2": [
+      [
+        1,
+        2,
+        3,
+        "-4"
+      ]
+    ],
+    "cone_homotopies": 144,
+    "nontrivial_toy_charge_component": [
+      [
+        0,
+        0,
+        3,
+        "1"
+      ]
+    ],
+    "nontrivial_toy_conservation_component": [
+      [
+        0,
+        0,
+        2,
+        "1"
+      ]
+    ]
+  }
+}

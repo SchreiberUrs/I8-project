@@ -1,0 +1,7 @@
+$ cd work/theorist-ultra && <python3.12> -B -X utf8 evanescent_cut_kernel.py
+# exit 0, 0.0 s
+--- stdout ---
+{'power': 1, 'indices': (4, 4, 5), 'dimension': 13, 'derivative': '-1', 'residue_over_pi': '1/997920', 'finite_over_pi': '1/1995840'} powers checked 8
+
+--- stderr ---
+

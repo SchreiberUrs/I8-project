@@ -1,0 +1,36 @@
+{
+  "cartesian_nonzero_monomial_entries_checked": 18902153,
+  "checks_by_block": {
+    "HH": 592394,
+    "HHp": 808508,
+    "RS": 1565928,
+    "SC": 5119208,
+    "SH": 3202692,
+    "form": 1761349,
+    "formp": 5841903,
+    "ghost": 10171
+  },
+  "definition": "Each nonzero Cartesian coefficient supplies the actual weights of the two open virtual fields on the chosen two Cartans. Its external and two quantum weights sum to the signed charge of its loop-momentum monomial. Three-form and graviton coordinates use the covariant field weights; the coordinate Rarita field uses its world-vector and spin weights. For the Pauli switch each of the four possible exterior-derivative insertions is resolved explicitly; each compressed RS triple is expanded into all six ordered kinetic components. The adjoint vector and spinor ghost weights are dual to the ordinary field; the flow checker admits both orders conservatively. All input momenta have zero charge on both Cartans, so shifting the loop routing preserves this support.",
+  "distinct_ordered_quantum_weight_pairs_summed_over_masks": {
+    "00": 6052,
+    "01": 3576,
+    "02": 6420,
+    "11": 6966,
+    "12": 4153,
+    "22": 1888,
+    "33": 307,
+    "44": 128
+  },
+  "mask_blocks_by_species": {
+    "00": 160,
+    "01": 256,
+    "02": 256,
+    "11": 256,
+    "12": 256,
+    "22": 128,
+    "33": 128,
+    "44": 128
+  },
+  "mask_species_blocks": 1568,
+  "supports_SHA256": "bb28c7137af15d46501ddc6c2aa861c3a07cbb9926024e0002f275a6b6660da5"
+}

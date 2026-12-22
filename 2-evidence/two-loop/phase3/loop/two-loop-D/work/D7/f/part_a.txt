@@ -1,0 +1,14 @@
+A|A|(1, 2)
+A|B|None
+B|B|(1, 2)
+A|C|None
+C|A|None
+C|C|(1, 2)
+x|A|None
+A|x|None
+y|A|None
+A|y|None
+x|C|None
+y|C|None
+x|y|None
+C|B|None

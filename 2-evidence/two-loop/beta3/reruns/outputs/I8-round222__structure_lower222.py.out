@@ -1,0 +1,15 @@
+degree 1 weight-zero dimension 1 invariants 0 outgoing rank 0
+degree 2 weight-zero dimension 4 invariants 1 outgoing rank 1
+degree 3 weight-zero dimension 9 invariants 1 outgoing rank 0
+degree 4 weight-zero dimension 8 invariants 0 outgoing rank 0
+degree 5 weight-zero dimension 6 invariants 1 outgoing rank 1
+degree 6 weight-zero dimension 1 invariants 1 outgoing rank 0
+offset 14 dual 3 -10 primal 12 -15 E 5 open 17 -6 2 exterior 13
+offset 20 dual -9 20 primal 24 -45 E 15 open 29 -18 6 exterior 17
+brackets 0 1 2 3 108
+brackets 0 2 1 3 108
+brackets 0 3 1 2 54
+brackets 1 2 0 3 54
+brackets 1 3 0 2 108
+brackets 2 3 0 1 108
+d5 scaled by 12 540

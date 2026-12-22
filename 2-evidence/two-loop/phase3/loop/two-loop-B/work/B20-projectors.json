@@ -1,0 +1,147 @@
+{
+  "area_derivative_at_two_per_epsilon": "6*det(K)",
+  "nonexistent_unrestricted_third_exterior_projector_per_rho": "1/3",
+  "two_vector_wishart_area": "nu*(nu-1)*det(K)",
+  "values": [
+    {
+      "after_subtracting_single_direction": [
+        "-3/8",
+        "1/8"
+      ],
+      "alpha_prime": "-1/4",
+      "ambient_minus_plane_area_per_epsilon": "6",
+      "beta_prime": "1/4",
+      "normal_dimension": 2,
+      "product_mismatch_per_rho": [
+        "-1/4",
+        "1/4"
+      ]
+    },
+    {
+      "after_subtracting_single_direction": [
+        "-2/15",
+        "1/30"
+      ],
+      "alpha_prime": "-1/15",
+      "ambient_minus_plane_area_per_epsilon": "10/3",
+      "beta_prime": "1/10",
+      "normal_dimension": 3,
+      "product_mismatch_per_rho": [
+        "-1/15",
+        "2/15"
+      ]
+    },
+    {
+      "after_subtracting_single_direction": [
+        "-5/72",
+        "1/72"
+      ],
+      "alpha_prime": "-1/36",
+      "ambient_minus_plane_area_per_epsilon": "7/3",
+      "beta_prime": "1/18",
+      "normal_dimension": 4,
+      "product_mismatch_per_rho": [
+        "-1/36",
+        "1/12"
+      ]
+    },
+    {
+      "after_subtracting_single_direction": [
+        "-3/70",
+        "1/140"
+      ],
+      "alpha_prime": "-1/70",
+      "ambient_minus_plane_area_per_epsilon": "9/5",
+      "beta_prime": "1/28",
+      "normal_dimension": 5,
+      "product_mismatch_per_rho": [
+        "-1/70",
+        "2/35"
+      ]
+    },
+    {
+      "after_subtracting_single_direction": [
+        "-7/240",
+        "1/240"
+      ],
+      "alpha_prime": "-1/120",
+      "ambient_minus_plane_area_per_epsilon": "22/15",
+      "beta_prime": "1/40",
+      "normal_dimension": 6,
+      "product_mismatch_per_rho": [
+        "-1/120",
+        "1/24"
+      ]
+    },
+    {
+      "after_subtracting_single_direction": [
+        "-4/189",
+        "1/378"
+      ],
+      "alpha_prime": "-1/189",
+      "ambient_minus_plane_area_per_epsilon": "26/21",
+      "beta_prime": "1/54",
+      "normal_dimension": 7,
+      "product_mismatch_per_rho": [
+        "-1/189",
+        "2/63"
+      ]
+    },
+    {
+      "after_subtracting_single_direction": [
+        "-9/560",
+        "1/560"
+      ],
+      "alpha_prime": "-1/280",
+      "ambient_minus_plane_area_per_epsilon": "15/14",
+      "beta_prime": "1/70",
+      "normal_dimension": 8,
+      "product_mismatch_per_rho": [
+        "-1/280",
+        "1/40"
+      ]
+    },
+    {
+      "after_subtracting_single_direction": [
+        "-5/396",
+        "1/792"
+      ],
+      "alpha_prime": "-1/396",
+      "ambient_minus_plane_area_per_epsilon": "17/18",
+      "beta_prime": "1/88",
+      "normal_dimension": 9,
+      "product_mismatch_per_rho": [
+        "-1/396",
+        "2/99"
+      ]
+    },
+    {
+      "after_subtracting_single_direction": [
+        "-11/1080",
+        "1/1080"
+      ],
+      "alpha_prime": "-1/540",
+      "ambient_minus_plane_area_per_epsilon": "38/45",
+      "beta_prime": "1/108",
+      "normal_dimension": 10,
+      "product_mismatch_per_rho": [
+        "-1/540",
+        "1/60"
+      ]
+    },
+    {
+      "after_subtracting_single_direction": [
+        "-6/715",
+        "1/1430"
+      ],
+      "alpha_prime": "-1/715",
+      "ambient_minus_plane_area_per_epsilon": "42/55",
+      "beta_prime": "1/130",
+      "normal_dimension": 11,
+      "product_mismatch_per_rho": [
+        "-1/715",
+        "2/143"
+      ]
+    }
+  ]
+}

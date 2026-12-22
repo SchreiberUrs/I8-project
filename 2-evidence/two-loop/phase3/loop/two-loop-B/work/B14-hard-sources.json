@@ -1,0 +1,22 @@
+{
+  "channel_Q_squared": [
+    9,
+    5
+  ],
+  "crossed_channel_trace": "1/9",
+  "equal_axis_control": "10/9",
+  "external_source_order": "h1* c1 h2* c2",
+  "fixed_tensor_dimension": 11,
+  "fully_polarized_two_source_vertex_block": "-53/2430",
+  "massive_bubble_Taylor_before_tower": "1/15120",
+  "scope": "two classical metric-source Hessians of the hard supertrace; full U additionally includes the other source distributions and canonical transport",
+  "two_distinct_axis_channel_trace": "1/9",
+  "units": "R*zeta(2)/(pi*(4*pi)^5) times common source/gravity conventions",
+  "unshifted_loop_angular_crosscheck": [
+    "1/120",
+    "-1/36",
+    "1/28",
+    "-1/48",
+    "1/216"
+  ]
+}

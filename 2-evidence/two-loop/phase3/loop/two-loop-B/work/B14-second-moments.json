@@ -1,0 +1,40 @@
+{
+  "CPU_ns": 46875000,
+  "circle_finite_minus_k0_in_residue_units": [
+    "0",
+    "2",
+    "8/3",
+    "46/15",
+    "352/105",
+    "1126/315",
+    "13016/3465",
+    "176138/45045"
+  ],
+  "example_even_normal_harmonic": {
+    "+4": 1,
+    "-2": 0,
+    "-4": 1
+  },
+  "four_vacuum_creation_minor": 4294967296,
+  "inserted_vertex_slots": 13,
+  "joins_at_eleven_labels": 133694,
+  "largest_second_circle_labels": 11,
+  "moment_indices_tested": [
+    12,
+    12
+  ],
+  "normal_split_boost_vector_eigenvalues": [
+    "4",
+    "1/4"
+  ],
+  "same_source_evanescent_finite": "-115605504/78125",
+  "same_source_lower_pole": "134873088/15625",
+  "scalar_P6_KK_pole": "-1/840",
+  "terminal_contractions": 1981,
+  "unshifted_scalar_terms": [
+    "-1/24",
+    "1/10",
+    "-1/12",
+    "1/42"
+  ]
+}

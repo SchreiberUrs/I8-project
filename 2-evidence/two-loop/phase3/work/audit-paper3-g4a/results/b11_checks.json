@@ -1,0 +1,295 @@
+{
+ "inputs": {
+  "loop/two-loop-B/work/B11-true-contacts-1009.json": "add297d2436d6b261dc8c875ffcff1982f64b89c11ac50f68e2a2e0cdae782a8",
+  "loop/two-loop-B/work/B11-true-matrices-1009.npz": "0de5251ff00f5ac77a6a11d341d16f1237ca6f59812cafe73677b70889dfcaa1",
+  "loop/two-loop-B/work/B11-true-contacts-1013.json": "f24b5713ffb2fbcac53cfa363308c30603640bfd927b8a477c8d404f33da604d",
+  "loop/two-loop-B/work/B11-true-matrices-1013.npz": "cb7314615350ddb0ea6e255e03315ffd202ba2c64b3b17e8f239dcc3469d1495",
+  "loop/two-loop-B/work/B11-geometry.json": "1fc3dfa6cd6ed2f5e0cec9902e15dc647beb08644e9cd81fffc6fb68e8038237",
+  "loop/two-loop-B/work/B11-value-rank-prior.json": "0c5ab6482eff1c0bae9a181364cde78292dd8587788f5f24bbd26c33088235f7",
+  "loop/two-loop-B/work/B11-value-rank-later.json": "9017c2fbc1e640b391305939c0a1bbe01ae2d7385d7a4c9209a6aa9d0c7440eb",
+  "loop/two-loop-B/work/B11-separator.json": "16e47bf1db205a9d77ca1d2bd8c805b96e489527b64f7566e5a70ddee8e0e601",
+  "loop/two-loop-B/work/B11-physical-hook.json": "0ff62274a91c307720f9dee8da38114f4362d803b2bdd1b6b530269f95e02f1a",
+  "loop/two-loop-B/work/B11-released-hook.json": "b5e7e17c18b371fe69fcd666e7ab2f3ecadbe54362fb724b293550142101de0d",
+  "work/two-loop/chi9-seven/EXACT-ANGULAR-COUPLINGS.json": "f4cdbb4e690082f4a658d372f3c36ad07ac2147e4070b2c955a0defd5ea6a1b3",
+  "loop/two-loop-B/work/B11-homogeneity.json": "1f2d6f6231b7a24327407e8969eca1dd01b10803fa51cb2dbe84f390f5711894",
+  "work/two-loop/chi9-seven/work/symmetric-contact-block/frame-18001.json": "d4ea157bcc64e6a87440cd481feab57f7a1363acfa2c5a1a8bdc030cd974ec39",
+  "work/two-loop/chi9-seven/SCALAR-CONTACT-BLOCK.json": "98182bdcdc876551267232f6c210df486e055d191b9bf1165c065adc6308f2d9",
+  "work/two-loop/chi9-seven/SYMMETRIC-CONTACT-BLOCK.json": "34ecc3ec8298fee87854d80b866c1219086800361a3727b7a08eb94b052f6ac3"
+ },
+ "frames_1009": 244,
+ "frames_1013": 244,
+ "contact_blocks": {
+  "1009": {
+   "scalar": {
+    "shape": [
+     244,
+     19
+    ],
+    "full_column_rank": 19,
+    "ncols": 19,
+    "selected_minor": 357,
+    "stored_minor": 357,
+    "minor_matches": true
+   },
+   "alternating": {
+    "shape": [
+     244,
+     126
+    ],
+    "full_column_rank": 126,
+    "ncols": 126,
+    "selected_minor": 965,
+    "stored_minor": 965,
+    "minor_matches": true
+   },
+   "square": {
+    "shape": [
+     244,
+     161
+    ],
+    "full_column_rank": 161,
+    "ncols": 161,
+    "selected_minor": 865,
+    "stored_minor": 865,
+    "minor_matches": true
+   },
+   "hook": {
+    "shape": [
+     244,
+     228
+    ],
+    "full_column_rank": 228,
+    "ncols": 228,
+    "selected_minor": 49,
+    "stored_minor": 49,
+    "minor_matches": true
+   },
+   "historical": {
+    "shape": [
+     488,
+     119
+    ],
+    "full_column_rank": 119,
+    "ncols": 119,
+    "selected_minor": 584,
+    "stored_minor": 584,
+    "minor_matches": true
+   }
+  },
+  "1013": {
+   "scalar": {
+    "shape": [
+     244,
+     19
+    ],
+    "full_column_rank": 19,
+    "ncols": 19,
+    "selected_minor": 694,
+    "stored_minor": 694,
+    "minor_matches": true
+   },
+   "alternating": {
+    "shape": [
+     244,
+     126
+    ],
+    "full_column_rank": 126,
+    "ncols": 126,
+    "selected_minor": 952,
+    "stored_minor": 952,
+    "minor_matches": true
+   },
+   "square": {
+    "shape": [
+     244,
+     161
+    ],
+    "full_column_rank": 161,
+    "ncols": 161,
+    "selected_minor": 941,
+    "stored_minor": 941,
+    "minor_matches": true
+   },
+   "hook": {
+    "shape": [
+     244,
+     228
+    ],
+    "full_column_rank": 228,
+    "ncols": 228,
+    "selected_minor": 997,
+    "stored_minor": 997,
+    "minor_matches": true
+   },
+   "historical": {
+    "shape": [
+     488,
+     119
+    ],
+    "full_column_rank": 119,
+    "ncols": 119,
+    "selected_minor": 44,
+    "stored_minor": 44,
+    "minor_matches": true
+   }
+  }
+ },
+ "contact_rank_sum": {
+  "1009": 653,
+  "1013": 653
+ },
+ "frames_cross_prime": {
+  "n": 244,
+  "same_source": 244,
+  "same_added_rows": 243
+ },
+ "isotropic_completion_exact_first20": [
+  20,
+  20
+ ],
+ "arithmetic": {
+  "rank_R": 1446,
+  "prior": [
+   38,
+   {
+    "110": 72,
+    "220": 482,
+    "310": 112,
+    "400": 70
+   }
+  ],
+  "later": {
+   "321": 445,
+   "330": 103,
+   "411": 99,
+   "422": 17,
+   "440": 8
+  },
+  "H": 403,
+  "T": 2231,
+  "J": 7,
+  "dimY_with_P3": 1188,
+  "C": 653,
+  "remaining": 535,
+  "bound_542": 542,
+  "quotient_by_L7": 537,
+  "no_contact": 1195,
+  "fallback_without_P3": 1988,
+  "fallback_without_P3_and_C": 2641
+ },
+ "separator_lower_pairings": [
+  "0",
+  "0"
+ ],
+ "physical_hook": {
+  "masks": [
+   3342387,
+   15926067,
+   11739447
+  ],
+  "functional_recomputed_equals_stored": true,
+  "functional_nonzero": true,
+  "residues": {
+   "1009": 763,
+   "1013": 759,
+   "65537": 56159
+  },
+  "stored_residues": {
+   "1009": 763,
+   "1013": 759,
+   "65537": 56159
+  },
+  "components_mod1009": [
+   719,
+   349,
+   927
+  ],
+  "witness_values_match_component_table": [
+   true,
+   true,
+   true
+  ]
+ },
+ "auditor_convention_hook": {
+  "functional_equals_stored": true,
+  "residue1009": 208
+ },
+ "released_col0": {
+  "nonzero": true,
+  "residues": {
+   "1009": 711,
+   "1013": 68,
+   "65537": 51397
+  },
+  "stored": {
+   "1009": 711,
+   "1013": 68,
+   "65537": 51397
+  }
+ },
+ "released_hook_nonzero_counts": {
+  "1009": {
+   "scalar": 152,
+   "epsilon": 49,
+   "mixed": 2
+  },
+  "1013": {
+   "scalar": 151,
+   "epsilon": 50,
+   "mixed": 2
+  }
+ },
+ "released_hook_zero_sets": {
+  "zero1009": [
+   177
+  ],
+  "zero1013": [
+   100
+  ],
+  "disjoint": true,
+  "ncols": 204
+ },
+ "couplings": {
+  "det": "-3/32",
+  "elim_on_alt": "0",
+  "elim_on_sym": "3/32"
+ },
+ "archive_couplings_excerpt": {
+  "field": "Q",
+  "scope": "Finite physical spin-pairing couplings used in the 403-dimensional high-angular correction, not the actual source jet.",
+  "label22_matrix": [
+   [
+    "13/32",
+    "-9/80"
+   ],
+   [
+    "1/4",
+    "-3/10"
+   ]
+  ],
+  "label22_minor": "-3/32",
+  "symmetric_high": "3/8",
+  "trace_values": [
+   "5/32",
+   "11/64",
+   "-63/64"
+  ],
+  "scalar_values": [
+   "-15/224",
+   "5/32"
+  ],
+  "scalar_minor": "5/128"
+ },
+ "homogeneity": {
+  "n": 258,
+  "nonzero": 258,
+  "all_ratio_2_28": true,
+  "any_ratio_2_24": false
+ },
+ "scalar_pattern_mass_counts": [
+  6
+ ],
+ "symmetric_pattern_mass_counts": [
+  2
+ ]
+}

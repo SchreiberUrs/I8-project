@@ -1,0 +1,314 @@
+{
+  "E0002_cutoff.py": {
+    "projected_product": [
+      1,
+      0
+    ],
+    "traces_all_and_cut": [
+      0,
+      -3
+    ],
+    "shell_delta_over_unit_sphere": {
+      "d11_a5": {
+        "1": "1/11",
+        "-1": "-5/11",
+        "-3": "15/11",
+        "-5": "-35/11"
+      },
+      "d11_a6": {
+        "-1": "1/11",
+        "-3": "-6/11",
+        "-5": "21/11",
+        "-7": "-56/11"
+      },
+      "d22_a11": {
+        "0": "1/22",
+        "-2": "-1/2",
+        "-4": "3",
+        "-6": "-13"
+      }
+    },
+    "mass_remainder": "4/19",
+    "contracted_five_residues": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "E0002_flag.py": {
+    "p_fixed": 320,
+    "degree_bulk": 220,
+    "flag_mixed": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1430,
+      8008,
+      24024,
+      50160,
+      79860,
+      100320,
+      99528,
+      75504,
+      40040,
+      11440
+    ],
+    "integrated_half_curvatures": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "715/64",
+      "1001/32",
+      "3003/64",
+      "3135/64",
+      "19965/512",
+      "3135/128",
+      "12441/1024",
+      "4719/1024",
+      "5005/4096",
+      "715/4096"
+    ],
+    "signed_normalized": true,
+    "wrong_double_volume_read": 0,
+    "wrong_no_half_curvature": "22287/20",
+    "wrong_drop_j15": "16371/16384"
+  },
+  "E0002_pin.py": {
+    "fixed_flag_terms": [
+      {
+        "extra_inverse_powers": 0,
+        "orientation": 1,
+        "theta_slots": [
+          15,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "selected_top": "-1/8",
+        "selected_exact": 8257536
+      },
+      {
+        "extra_inverse_powers": 1,
+        "orientation": -1,
+        "theta_slots": [
+          15,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "selected_top": "1/8",
+        "selected_exact": 8257536
+      },
+      {
+        "extra_inverse_powers": 1,
+        "orientation": -1,
+        "theta_slots": [
+          15,
+          16,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "selected_top": "1/8",
+        "selected_exact": 8257536
+      },
+      {
+        "extra_inverse_powers": 2,
+        "orientation": 1,
+        "theta_slots": [
+          15,
+          16,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "selected_top": "-1/8",
+        "selected_exact": -8257536
+      },
+      {
+        "extra_inverse_powers": 1,
+        "orientation": -1,
+        "theta_slots": [
+          8,
+          23,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "selected_top": "1/8",
+        "selected_exact": 8257536
+      },
+      {
+        "extra_inverse_powers": 2,
+        "orientation": 1,
+        "theta_slots": [
+          8,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "selected_top": "-1/8",
+        "selected_exact": -8257536
+      },
+      {
+        "extra_inverse_powers": 2,
+        "orientation": 1,
+        "theta_slots": [
+          8,
+          16,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "selected_top": "-1/8",
+        "selected_exact": -8257536
+      },
+      {
+        "extra_inverse_powers": 3,
+        "orientation": -1,
+        "theta_slots": [
+          8,
+          16,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "selected_top": "1/8",
+        "selected_exact": -8257536
+      }
+    ],
+    "positive_normalized": "1",
+    "exact_by_degree_over_bulk": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3354624",
+      "-23482368/5",
+      "-10063872/5",
+      "1548288",
+      "3193344",
+      "2806272",
+      "8176896/5",
+      "3354624/5",
+      "183456",
+      "26208"
+    ],
+    "exact_normalized": "0",
+    "flag_density_factor": "-82301184000"
+  },
+  "E0002_ghost.py": {
+    "functional_axis": 10,
+    "ratio_W_to_V": "3/7",
+    "Fischer_normalization": "737280",
+    "tangent_constraints": 11,
+    "closure_adjoint": true,
+    "rows": [
+      {
+        "fixture": "translation_rotation",
+        "vector_row": "-1/20",
+        "dual_jet_row": "-1/80",
+        "sum": "-1/16",
+        "component_bracket": 1,
+        "killing": true
+      },
+      {
+        "fixture": "translation_boost",
+        "vector_row": "-1/20",
+        "dual_jet_row": "-1/80",
+        "sum": "-1/16",
+        "component_bracket": 1,
+        "killing": true
+      },
+      {
+        "fixture": "shear",
+        "vector_row": "-1/40",
+        "dual_jet_row": "-1/80",
+        "sum": "-3/80",
+        "component_bracket": 1,
+        "killing": false
+      },
+      {
+        "fixture": "reverse_shear",
+        "vector_row": "1/40",
+        "dual_jet_row": "0",
+        "sum": "1/40",
+        "component_bracket": 0,
+        "killing": false
+      },
+      {
+        "fixture": "dilation",
+        "vector_row": "0",
+        "dual_jet_row": "1/8",
+        "sum": "1/8",
+        "component_bracket": 1,
+        "killing": false
+      }
+    ]
+  },
+  "E0002_ghost_jets.py": {
+    "target_axis": 10,
+    "first_jet_entries": 1331,
+    "active_pairs": 30,
+    "leg_coefficients": [
+      "-1/40",
+      "1/40",
+      "0"
+    ],
+    "dual_source_coefficients": [
+      "-1/80",
+      "0",
+      "1/80"
+    ],
+    "bracket_after_free_metric_coboundary": "-1/16",
+    "local_ghost_coordinate_terms": [
+      "h^i_j c^j / 40",
+      "tr(h) c^i / 160"
+    ]
+  }
+}

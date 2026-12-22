@@ -1,0 +1,183 @@
+{
+ "audit": "unit audit, FOLLOWUP-001: deciding computation for lambda and the parting step with agent A",
+ "author": "independent auditor (Opus)",
+ "written_utc": "2026-11-25T14:55:23Z",
+ "previous_seal": "bb6ca0e528c1fc30d9a7103af719dca7a25cdc6f5dd1a524bfee52a74047684e  AUDIT-units.json",
+ "lambda": {
+  "value": 1,
+  "label": "checked (speeds) + derived (frame identification)"
+ },
+ "trace_frame": "unit Fourier speed of the free twisted differential of pi0's potential complex, background SUSY ghost r*1, i.e. the pure code charge q_1 = r Q_1 (README-insertion-map; stage 6 D(k)=sum k_j E_j; REPORT-pi0-integral, -T; stage 2 'unit Fourier derivative, no q rescaling in tau')",
+ "stripping_charge_speeds_in_trace_frame": {
+  "q_Omega_along_t": "+1/2",
+  "q_iota_i_Omega_along_b_i": "-1/2",
+  "holomorphic_components": "0",
+  "abs_volume": "1/64",
+  "rows": {
+   "Omega": {
+    "holomorphic": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "b_1..b_5": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "t": "1/2"
+   },
+   "iota_0 Omega": {
+    "holomorphic": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "b_1..b_5": [
+     "-1/2",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "t": "0"
+   },
+   "iota_1 Omega": {
+    "holomorphic": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "b_1..b_5": [
+     "0",
+     "-1/2",
+     "0",
+     "0",
+     "0"
+    ],
+    "t": "0"
+   },
+   "iota_2 Omega": {
+    "holomorphic": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "b_1..b_5": [
+     "0",
+     "0",
+     "-1/2",
+     "0",
+     "0"
+    ],
+    "t": "0"
+   },
+   "iota_3 Omega": {
+    "holomorphic": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "b_1..b_5": [
+     "0",
+     "0",
+     "0",
+     "-1/2",
+     "0"
+    ],
+    "t": "0"
+   },
+   "iota_4 Omega": {
+    "holomorphic": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "b_1..b_5": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "-1/2"
+    ],
+    "t": "0"
+   }
+  },
+  "method": "speeds_trace_frame.py: r^2 {Q_pure, Q_n} on physical transverse three-form waves, release primitives A2-clifford-lab.py (read only), auditor's driver; control: release edge_bridge() = -1/2"
+ },
+ "kinetic_pairing_per_unit_trace_volume": {
+  "value": "-1/128",
+  "stripped": "+1/2",
+  "relation": "W_trace = v * W_stripped"
+ },
+ "couplings_trace_frame": {
+  "W": "-1/128",
+  "G": "+1/512",
+  "U": "-1/512",
+  "K5": "+beta*kappa/256"
+ },
+ "c_target_files": "72",
+ "c_target_trace_frame": "9/512",
+ "c_target_trace_frame_mod_p": 40501245,
+ "c_measured_residue": 40501245,
+ "factor_location": "target side: unit conversion. 2^12 = v^-2, |v| = 1/64 = (1/2)^6, six stripping speeds, two loops",
+ "convention_control": {
+  "statement": "rescaling only the six stripping charges by sigma multiplies the files' c by sigma^-12 and leaves the trace-frame c unchanged; the files' chain is right only if the stripping speeds are 1 (sigma=2 gives 9/512)",
+  "data": {
+   "2": {
+    "c_files": "9/512",
+    "c_trace_frame": "9/512",
+    "ratio_files": "1/4096"
+   },
+   "1/3": {
+    "c_files": "38263752",
+    "c_trace_frame": "9/512",
+    "ratio_files": "531441"
+   },
+   "-5/7": {
+    "c_files": "996572678472/244140625",
+    "c_trace_frame": "9/512",
+    "ratio_files": "13841287201/244140625"
+   }
+  },
+  "label": "checked"
+ },
+ "parting_step_with_A": {
+  "A": "RESPONSE-054 §2: hbar_eff^2 = H^2 hbar_str^2 = hbar_str^2/64 with H^2 = G^3 U w^6 from the stripped (four-creator, N_vol-stripped) couplings, combined with the unit-speed trace (2 pi i)^-10/243; the pairing is fixed 'by the tree identity' with the released edge xi=2, itself computed with the five-charge complementary volume (stripped)",
+  "auditor": "the action multiplying 1/hbar_str, written in the frame of the trace, has couplings v x stripped; H^2 = G^3 U w^6 on those couplings is v^-2/64 = 64",
+  "numbers": {
+   "A_H2": "1/64",
+   "H2_trace_frame": "64",
+   "A_loop_row1": "1/3981312",
+   "corrected_loop_row1": "1/972",
+   "A_classical_row1": "-1/55296",
+   "A_c": "72",
+   "corrected_c": "9/512"
+  },
+  "common_ground": "vertex units, 3^5, 1/4, scalar periods, stripped couplings, G_theta=-G, T=2^-17 external conversion (applies to both multipliers; not the parting step)"
+ },
+ "still_open": [
+  "T_phys = T_geom (pi0 REPORT-pi0-T): both 72 and 9/512 scale by eta^2 if not",
+  "independence of the absolute loop normalization of the twisted model from the background SUSY ghost value (all inputs use r*1)",
+  "post hoc: found after S3 was read; all conditions of Addendum 04 (CPY alpha external, not evidence; pi0-pi3; link; hypothesis 7; orientation)"
+ ],
+ "independence": "RESPONSE-054 read after FOLLOWUP-001 lifted the restriction; its 'Superseded' header (added 14:35Z) states A's new value +9/512; RESPONSE-056 (A's new answer) not opened",
+ "replay": [
+  "python3 -B speeds_trace_frame.py",
+  "python3 -I followup1_checks.py"
+ ]
+}

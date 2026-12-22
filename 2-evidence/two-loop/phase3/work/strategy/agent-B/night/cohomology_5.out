@@ -1,0 +1,14 @@
+cochains:
+   5 legs, 1 forms, degree 8: dim 6  (sampled 448)
+   5 legs, 3 forms, degree 9: dim 5  (sampled 381)
+   5 legs, 5 forms, degree 10: dim 1  (sampled 315)
+gauge parameters:
+   4 legs, 1 forms, degree 7: dim 0  (sampled 0)
+   4 legs, 3 forms, degree 8: dim 0  (sampled 0)
+total: dim C = 12, rank delta = 11, cocycles 1, coboundaries 0  ->  dim H = 1    (12 s)
+   block with one form: dim 6
+   leading block of the unique class nonzero: True
+   gamma ^ c4  (p1^2 - 4 p2, i.e. I8)               in the cochain space: True  proportional to the leading block of the class: True
+   gamma ^ c2^2  (p1^2)                             in the cochain space: True  proportional to the leading block of the class: False
+   gamma ^ c2^2 + 2 c4  (p2)                        in the cochain space: True  proportional to the leading block of the class: False
+   gamma ^ 4 c2^2 - 3 (c2^2 + 2 c4)  (p1^2 - 3 p2)  in the cochain space: True  proportional to the leading block of the class: False

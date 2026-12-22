@@ -1,0 +1,19 @@
+{
+  "site": 71,
+  "small_side": 0,
+  "recoil": 19,
+  "recursion_order": 3,
+  "tree_terms": 95,
+  "lowest_individual_power": 0,
+  "box_terms": 144,
+  "exact_coefficient": "20725443826908063200649289455425471834378992256552687880192/4349113725550030076375355012896126636850458756760625",
+  "sha256": {
+    "exact_forward_limit.py": "c06798778f44151e1722673439439419a2ad79ff4ff3632007ceb3f75c2c549d",
+    "recoil_supergravity.py": "bc802b664efa9d44d78f65541824e2133c60abf6ae9c07ed38009e3d25c4f8af",
+    "exceptional_gravity_suite.py": "9f8c8fe95d5575b6da2abec29e2b97b94a4dd6efbfb2c7cd73f6ab9fa457a73f",
+    "exceptional_gravity_check.py": "13fa4282a16f5ded14f963e072006751c9302bf0d84ed0f06bd011f8fa4658d9",
+    "three_cut_susy.py": "11e5dc9f2b2c31ad5c1a396b3f9af2efa6469221faae2c256e29fb3a20b04583",
+    "exceptional_tree_forest.py": "83c271f59dcdd5039a96758fd0b8df9fca9b46743c05cddf0c2ee1160f857397",
+    "A0005-cut-to-pole.json": "2ff3f5611a93bb3a16a1c07d688e1dfc5d74eeb02a09731ad3f738470a7dfe9c"
+  }
+}

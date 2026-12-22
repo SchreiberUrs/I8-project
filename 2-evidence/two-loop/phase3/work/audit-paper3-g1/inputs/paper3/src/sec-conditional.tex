@@ -1,0 +1,132 @@
+\section{Conditional predictions}\label{sec:conditional}
+Everything in this section is an implication from physical premises that are not established. The statements are useful because they are falsifiable by finite computations. None of them is evidence for or against cancellation.
+
+\subsection{What M-theory consistency would imply}\label{sec:mtheory}
+\begin{hypothesis}[M-theory consistency at order \(\lP^{18}\)]\label{hyp:M}
+\begin{enumerate}
+\item Flat, boundaryless M-theory has a low-energy source-dependent BV effective action with a restored supersymmetric Slavnov identity.
+\item Its perturbative light sector is precisely CJS in the local complex of Theorem~\ref{thm:Onotzero}, with the same field and antifield equivalences, asymptotic states and initialized characteristic branch.
+\item In a matched mass-independent one-length expansion, the light loops give all nonlocal contributions at this order; the remaining independent terms at relative weight eighteen are admissible local interactions.
+\item All lower Ward identities are matched and restored, including the pure one-loop sector; \(b\ne0\) is the matched first-order scale.
+\end{enumerate}
+\end{hypothesis}
+
+\begin{prediction}[{A3}]\label{pred:M}
+\stC\ Under Hypotheses~\ref{hyp:M},
+\[
+ [\A]=-b^3[O]\ne0\qquad\text{and}\qquad\pi_{11}[\A]=-b^3\pi_{11}[O]\ne0 .
+\]
+If in addition \(\chi_9=0\) and the standalone restored read exists in the Gate A2 conventions, then \(Q=160875\,\Lambda(P_{\rm unit})\) (negative; \(38\bmod1009\)). If \(\chi_9\ne0\), the prediction instead includes \(\pi_{10}[\A]=-b^3\chi_9\ne0\).
+\end{prediction}
+\begin{proof}
+Expand the effective action of Hypotheses~\ref{hyp:M} in \(t=\hbar^{1/3}\):
+\(\Gamma_M=S_0+t^2bS_1+t^3\Gh_1+t^4b^2S_2+t^5G_5+t^6(\Gh_2+B_{18})+\cdots\). The grade-six Slavnov coefficient is \(0=sB_{18}+b^3O+\A\). Take classes.
+\end{proof}
+
+\paragraph{Reading.} The prediction is a quantitative Green--Schwarz-type constraint: it fixes \(b^3\), the cube of the \(R^4\) coefficient, by a pure-supergravity two-loop number. With the same pure theory and lower matching, two consistent values of \(b\) on this branch would satisfy \(b_1^3=b_2^3\). A computation of \([\A]\) would therefore test Hypotheses~\ref{hyp:M}: a matched admissible computation giving \(\pi_{11}[\A]=0\), or a value different from \(-b^3\) on the detector, would falsify at least one of them. Conversely, agreement would not establish them. M-theory consistency alone does not imply \(\chi_9=0\).
+
+\paragraph{Ways the implication can fail.} Each item below changes the problem rather than the arithmetic (A3, \S``The conditional M-theory prediction'').
+\begin{itemize}
+\item On-shell supersymmetry versus local gauge symmetry: rigid S-matrix Ward identities or four-graviton data do not establish a source-dependent local Slavnov identity.
+\item A genuinely independent nonlocal functional \(N_{18}\) without an admissible local representative adds \(sN_{18}\). Massless thresholds and logarithms of the stated CJS spectrum are already in \(\Gh_1,\Gh_2\).
+\item Extra massless states, a continuum without the assumed gap, nondecoupling inflow or a residual topological sector.
+\item A different net branch or unmatched lower coupling. A four-graviton \(R^4\) coefficient alone fixes neither the nonlinear characteristic quintic nor the antifields. Viewing \(R^4\) as a renormalized one-loop cutoff counterterm is compatible with the argument after matching; charging it both to the Wilson coefficient and to a light loop double counts it.
+\item A cutoff tied to \(\lP^{-1}\), compactification radii, extra spurions, or an exchange of nonuniform limits.
+\item Global flux and quantization: by itself flux quantization cannot change the perturbative Ward equation on a contractible flat chart with trivial background; a boundary, inflow, nontrivial background or a phase with no admissible local germ changes the problem.
+\item Incomplete lower quantum restoration, including a lower anomaly or an incorrect single-irrep state sum.
+\end{itemize}
+The local supersymmetric completion of the four-point pole (Proposition~\ref{prop:pole}) is not a loophole: an arbitrary local order-eighteen variation is already included in \(sB_{18}\).
+
+\subsection{A two-torus prediction on nine-planes}\label{sec:torus}
+\begin{hypothesis}[two-torus comparison]\label{hyp:torus}
+Pure CJS on a flat two-torus with periodic spin structure and the full Kaluza--Klein tower; all external zero-mode components; comparison per unit area in an orthonormal eleven-dimensional frame; no additional independent dimensionful one-loop Wilson coupling; a common local quantum action principle on overall and proper ultraviolet faces; common infrared-safe separation of regions; mass-independent power subtractions and lower Wilson matching.
+\end{hypothesis}
+
+\begin{theorem}[torus vanishing, as an implication]\label{thm:torus}
+\stAud{P5, verdict (a) as an implication} \stC\ Under Hypotheses~\ref{hyp:torus}, the restriction of the pure two-loop breaking to each nondegenerate nine-plane vanishes absolutely, with all polarizations: \(r_9[\A]=0\).
+\end{theorem}
+\begin{proof}[Sketch]
+Two soft nine-dimensional loops have relative weight fourteen. One soft loop adds seven, so at eighteen it would need a hard coefficient of odd weight eleven; simultaneous reversal of loop momentum, Kaluza--Klein charge and external momenta selects even weights. The both-hard remainder is a local variation. Only one-loop Wilson brackets of complementary even weights survive in absolute cohomology. At fixed area, a hard loop carries one conserved lattice vector; its angular harmonic \(\ell\) has radial Eisenstein parameter \(s=(w-7)/2\), and the normal-rotation singlet pairs \(\ell,-\ell\) with \(t=(11-w)/2\), so \(s+t=2\). The paired eigenfunctions have distinct Laplace eigenvalues (their difference is \(9-w\ne0\)). In the Green identity on the truncated modular domain the side terms cancel and the cusp Wronskian has exponents \(1,-1,s-t,t-s\), all nonzero; the regularized modular mean of the pair therefore vanishes \cite{Zagier1981}. The shape-independent local class has mean \(\pi/3\) times itself. Applying a boundary-annihilating functional in a finite jet first gives \((\pi/3)f(r_9\A)=0\). TWO-LOOP-PROOFS, \S``Two compact normals and an orthogonality test''; strategy audit, P5.
+\end{proof}
+
+The audit stresses that this is a proposition about a specified comparison; choosing a regulator in each theory separately does not establish the comparison. It also gives a scalar control: for the full Epstein sum at \(w=6\) the Fourier constant at the cusp is \(-2\pi^2\zeta(3)/135\ne0\), while the regularized integral is zero, so reading off a Fourier constant would give a wrong answer. No string input enters Theorem~\ref{thm:torus}.
+
+\begin{corollary}\label{cor:torusexclusion}
+\stC\ Under Hypotheses~\ref{hyp:torus}, if \(r_9[O]\ne0\) absolutely, then cancellation is excluded. If \(r_9[O]=0\) absolutely, Theorem~\ref{thm:torus} is consistent with cancellation, and the relative detector of Theorem~\ref{thm:detector} reads the non-liftable part of a plane primitive.
+\end{corollary}
+\begin{proof}
+Cancellation gives \(X=sB\) in eleven dimensions, hence \(r_9X\) absolutely exact, hence \(r_9[\A]=-b^3r_9[O]\) in absolute nine-plane cohomology.
+\end{proof}
+This is why the absolute nine-plane class of \S\ref{sec:absolute} matters. A direct test of Theorem~\ref{thm:torus} itself would be a nonzero absolute nine-plane pure-CJS Ward read in the matched prescription; at eight or eleven slots the labelled strict Ward recursion has \(7\cdot3^m\) subset joins per fully labelled read before tensor payloads (strategy audit).
+
+\subsection{The circle and type IIA chain}\label{sec:circle}
+The theorist memo compactifies pure CJS on a circle of radius \(R\) and compares with perturbative type~IIA string theory. Write \(U_w\) for the hard one-loop Wilson interaction from nonzero Kaluza--Klein modes and \(V_{w,g}\) for the massless IIA Wilson interaction at relative weight \(w\) and genus \(g\). Matching the Einstein residue gives \(\alpha'^4g_s^2=\lP^9/R\), and matching the finite Kaluza--Klein \(R^4\) box to the string tree gives \(\alpha'=\lP^3/R\), \(g_s^2=(R/\lP)^3\). The required radius-independent coefficient \(\lP^{18}R^0\) occurs at genus three. With the common Einstein residue divided out, the four-graviton coefficients are:
+
+{\small
+\begin{center}
+\begin{tabular}{@{}lll@{}}\toprule
+Pair & String amplitude & Common eleven-dimensional units\\\midrule
+\(U_6,\ V_{6,0}\) & \(2\zeta(3)\eta^3\) & \(\zeta(3)\lP^9/(32R^3)\)\\
+\(bS_{1,H},\ V_{6,1}\) & \(4\zeta(2)\eta^3q\) & \(\pi^2\lP^6/96\)\\
+\(U_{10},\ V_{10,2}\) & \(\tfrac43\zeta(4)\eta^5q^2\sigma_2\) & \(\pi^4\lP^9R\,\sigma_2/69120\)\\
+\(U_{12},\ V_{12,3}\) & \(\tfrac49\zeta(6)\eta^6q^3stu\) & \(\pi^6\lP^9R^3stu/8709120\)\\
+\(b^2S_{2,H},\ V_{12,2}\) & \(\tfrac{24}5\zeta(2)^2\eta^6q^2stu\) & \(\pi^4\lP^{12}stu/30720\)\\\bottomrule
+\end{tabular}
+\end{center}}
+\noindent Here \(\eta=\alpha'/4\), \(q=g_s^2\) counts genus, and \(\sigma_2=s^2+t^2+u^2\). The compact entries follow from the three box simplexes, whose constant, quadratic and cubic moments sum to \(1/2,\ \sigma_2/720,\ stu/2016\) \cite{RussoTseytlin1997}; the string entries are perturbative amplitude results \cite{DHokerGutperlePhong2005,DGPR2015,GomezMafra2013}. The ratio \(c_{12,2}/c_{6,1}^2=3/10\) agrees with the released classical calibration \cite{I8OrderTwo}. The strategy audit rechecked these numbers and the invariant ratios \(\eta c_{10,2}/c_{6,1}^2=1/30\) and \(\eta^3c_{12,3}/c_{6,1}^3=1/630\). It notes two possible sources of circular normalization: a zero-winding ultraviolet term fixed by imposing nine-dimensional T-duality \cite{GreenGutperleVanhove1997}, and a cutoff counterterm fixed by requiring IIA/IIB equality \cite{GreenKwonVanhove1999}. A duality-selected finite term cannot supply a second measurement of \(b\).
+
+\begin{prediction}[circle/IIA chain]\label{pred:circle}
+\stC\ Assume, in addition to the compact quantum action principle on the circle: the ordinary perturbative IIA string master identity \cite{Sen2016} with a regulated comparison of its sources and measure to those of the circle-reduced CJS effective action; the matched four-wave profiles over the flat moduli; and the measured characteristic branch \(b=b_*\). Let \(\Phi\) be a protected row on \(H_{10}\) as in Theorem~\ref{thm:tenplane}.
+\begin{enumerate}
+\item \emph{Protected component.} \(\Phi\,r_{10}[\A]=-b^3\Phi(O_H)\ne0\). At a different real branch parameter the same row gives \((b^3-b_*^3)\Phi(O_H)\) on \(X\).
+\item \emph{Full ten-plane equality.} If moreover the two closed sextic differences \(H^{(3)}=U_{12}-V_{12,3}\) and \(H^{(2)}=b^2S_{2,H}-V_{12,2}\) vanish (which follows from geometric scalar transport of both differences and the all-arity local return), then \(r_{10}[\A]=-b^3[O_H]\ne0\) in absolute ten-dimensional cohomology.
+\item \emph{Classical nine-plane zero.} Compactifying the restored ten-dimensional inserted loop on a further circle and separating rational from \(\zeta(3)\)-rational classes by Ap\'ery's theorem gives \(r_9[O]=0\) absolutely.
+\end{enumerate}
+\end{prediction}
+
+Even item 2 would not give cancellation: an absolute ten-plane primitive can fail to lift (Remark~\ref{rem:ambiguity}).
+
+\paragraph{Audit verdict.} The strategy audit verified the algebra of these steps and identified which carry physical content (P6). It judged the chain a \textbf{gap for the actual class}. No step needs the assertion that a consistent M-theory cancels the obstruction, or the nonperturbative equivalence of the two theories. But equality for \emph{physical} CJS requires a comparison of how two quantum constructions realize the same local fields, sources and finite Ward terms. Taking that comparison from the M-theory/IIA dictionary is a restricted use of duality, and so cannot count as independent evidence for cancellation. Full equality also needs the scalar dependence of the Wilson terms. The audit's step-by-step status is:
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{55mm}>{\raggedright\arraybackslash}p{95mm}@{}}\toprule
+Step & Status (strategy audit, P6)\\\midrule\endhead
+\bottomrule\endfoot
+Circle spectrum and power counting & theorem in the compact model\\
+Equality of compact and uncompactified local breakings & standard locality/QAP input, with a scheme-specific comparison still required\\
+Two scale definitions, five quartic coefficients, physical \(b\) & algebra and independently testable perturbative amplitudes, plus one external branch input\\
+String master equation & standard perturbative string input\\
+Forward transfer of sources and measure & free algebra verified; common interacting regulator and subtraction are additional physical inputs\\
+Ward rigidity of lower interactions & theorem for regular local Bose-symmetric interactions in the specified maximal-multiplet category\\
+Rational-period separation & Ap\'ery's theorem; its application to quantum tensors is an additional premise\\
+Seven-wave scalar transport & algebra verified; application to the two physical Wilson differences is an additional matching premise\\
+Determination above six waves & conditional mathematical uniqueness\\
+\end{longtable}}
+
+\subsection{Falsification tests}\label{sec:falsification}
+The audit listed the cheapest independent ways to try to falsify these predictions:
+\begin{enumerate}
+\item \emph{Classical absolute nine-plane test.} One exact row \(a\) with \(a\,s_9C^0_9=0\) and \(a\,r_9O\ne0\) disproves the classical nine-plane prediction and, with Theorem~\ref{thm:torus}, excludes cancellation (\S\ref{sec:absolute}; running as B-0009). It needs no loop integrals.
+\item \emph{Normalization-free six-particle combination.} \(105(B_3-P_3)+\pi^2(B_2-P_2)\ne0\) on a specified NS--NS state would contradict the two proposed lower matches together with the IIB comparison (\S\ref{sec:sixparticle}; passed).
+\item \emph{Massless IIA insertion on the protected row.} \(\Phi\mathcal J(V_{10,2})\ne-b^3\Phi(O_H)\) in a matched ordinary prescription would falsify the signed protected prediction. Its loop integrals have the single radial residue \(1/[24(4\pi)^5]\); one eleven-label resolvent costs at most 133,694 subset joins before tensors. Not attempted.
+\item \emph{Direct test of Theorem~\ref{thm:torus}.} See \S\ref{sec:torus}. Not attempted.
+\end{enumerate}
+
+\subsection{The six-particle check}\label{sec:sixparticle}
+\stL\ (a fresh agent with offline replay verified on the device; not audited) Take four gravitons \(1^-,2^-,3^+,4^+\) and the all-left scalar on legs 5 and 6, with spinors \(\lambda_i=(3,0),(0,3),(3,9),(-1,-8),(-4,-5),(-1,1)\) and \(\tilde\lambda_i=\pm\lambda_i\) with signs \((+,+,+,-,-,-)\). Let \(B_2\) be the fixed eleven-dimensional classical branch, \(B_3\) the nonzero circle modes of one-loop CJS, and \(P_2,P_3\) the IIB Ward reconstructions from lower data with the free maximal-charge soft-null coefficient set to zero in the basis of \cite{GreenWen2019}. Since \(d_3/d_2=-\pi^2/105\) there, the two proposed lower matches imply \(105(B_3-P_3)+\pi^2(B_2-P_2)=0\), independently of the unknown IIB normalization.
+
+\begin{computation}[six-particle check]\label{comp:six}
+The four reads are
+\[
+\begin{gathered}
+ B_2=\tfrac{1219454416688625}{64}\pi^4,\qquad
+ B_3=\tfrac{9032995679175}{224}\pi^6,\\
+ P_2=\tfrac{155957909666711625}{8192}\pi^4,\qquad
+ P_3=\tfrac{2321263938497625}{57344}\pi^6,
+\end{gathered}
+\]
+so that \(B_2-P_2=\tfrac{132255669432375}{8192}\pi^4\) and \(B_3-P_3=-\tfrac{8817044628825}{57344}\pi^6\) are both nonzero and \(105(B_3-P_3)+\pi^2(B_2-P_2)=0\) exactly. The common remaining IIB contact normalization is \(3/16384\) in the unit \(ZZ\) convention. An independent genus-one string measurement then gave \(b_Z=3/16\) in two ways (\(D_X=1/6\), and a vanishing \(\mathbf{35}_L\otimes\mathbf{35}_R\) projection), i.e.\ exactly this normalization, and a genus-two worldsheet check gave the same absolute value.
+\end{computation}
+We rechecked the arithmetic of the differences and of the vanishing combination. The checks include 25 factorization channels, soft limits, a second gauge, and an independent classical sewing recovering \(3/10\) (\ev{work/six-particle-check/}).
+
+\paragraph{What the pass means.} A necessary condition on the two lower (genus-two and genus-three) identifications of the circle chain has been tested, and could have failed. It does not test the compact quantum-source comparison, the regulated source and measure identification, or the ambient lift, and it is not evidence for eleven-dimensional cancellation.

@@ -1,0 +1,66 @@
+{
+  "calculation": "formal finite BV Gaussian pushforward",
+  "rows": {
+    "variable_hessian_x=0": {
+      "parent_equals_residual_through_hbar_power": 6,
+      "defect_divided_by_ghost_from_hbar_2_on": [
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "classical_elimination_only": "0",
+      "residual_action_hbar_2": "-1/8"
+    },
+    "variable_hessian_x=1": {
+      "parent_equals_residual_through_hbar_power": 6,
+      "defect_divided_by_ghost_from_hbar_2_on": [
+        "1/2",
+        "1/18",
+        "-2/81",
+        "11/648",
+        "-34/2187"
+      ],
+      "classical_elimination_only": "1",
+      "residual_action_hbar_2": "-1/24"
+    },
+    "variable_hessian_x=2": {
+      "parent_equals_residual_through_hbar_power": 6,
+      "defect_divided_by_ghost_from_hbar_2_on": [
+        "23/14",
+        "9/686",
+        "-30/16807",
+        "2475/6588344",
+        "-4250/40353607"
+      ],
+      "classical_elimination_only": "2",
+      "residual_action_hbar_2": "-5/392"
+    },
+    "flat_hessian_const_quartic": {
+      "parent_equals_residual_through_hbar_power": 6,
+      "defect_divided_by_ghost_from_hbar_2_on": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "classical_elimination_only": "0",
+      "residual_action_hbar_2": "-3/8"
+    },
+    "flat_hessian_vary_quartic": {
+      "parent_equals_residual_through_hbar_power": 6,
+      "defect_divided_by_ghost_from_hbar_2_on": [
+        "0",
+        "-1/4",
+        "1/3",
+        "-11/16",
+        "17/9"
+      ],
+      "classical_elimination_only": "0",
+      "residual_action_hbar_2": "-1/8"
+    }
+  },
+  "cpu_seconds": 0.015625
+}

@@ -1,0 +1,758 @@
+{
+  "additional_sources": {
+    "0704.1219v1": {
+      "bytes": 305039,
+      "candidate_pages": {
+        "UV_or_regularization": [
+          3,
+          4,
+          19,
+          27
+        ],
+        "cubic_over_box_candidates": [],
+        "nilpotence_near_b": [],
+        "square_or_OPE": []
+      },
+      "pdf_pages": 43,
+      "sha256": "4e1c9ba82cc46fc29e0fc088e97778436d80258c3336e93c136d906a48f6267d",
+      "url": "https://arxiv.org/pdf/0704.1219v1"
+    },
+    "0903.3903v3": {
+      "bytes": 285956,
+      "candidate_pages": {
+        "UV_or_regularization": [
+          1,
+          3,
+          4,
+          19,
+          29
+        ],
+        "cubic_over_box_candidates": [],
+        "nilpotence_near_b": [],
+        "square_or_OPE": []
+      },
+      "pdf_pages": 30,
+      "sha256": "670783574b75de33e9beef63a5869336ce0644362eb65fefcaa6a42d3906c58d",
+      "url": "https://arxiv.org/pdf/0903.3903v3"
+    },
+    "0912.1814v2": {
+      "bytes": 308690,
+      "candidate_pages": {
+        "UV_or_regularization": [
+          9,
+          12
+        ],
+        "cubic_over_box_candidates": [],
+        "nilpotence_near_b": [],
+        "square_or_OPE": []
+      },
+      "pdf_pages": 22,
+      "sha256": "49014aad218ef2a7a661ef6b6569907f499fb4a665429ef102b6ed0e556abafe",
+      "url": "https://arxiv.org/pdf/0912.1814v2"
+    },
+    "1001.0112v1": {
+      "bytes": 268417,
+      "candidate_pages": {
+        "UV_or_regularization": [
+          5,
+          7
+        ],
+        "cubic_over_box_candidates": [],
+        "nilpotence_near_b": [],
+        "square_or_OPE": []
+      },
+      "pdf_pages": 14,
+      "sha256": "da008f693dea7ef80c1e75e0f6c3ff9ce29e87efab7f09fb35e03934f0f05826",
+      "url": "https://arxiv.org/pdf/1001.0112v1"
+    },
+    "1311.7012v3": {
+      "bytes": 171252,
+      "candidate_pages": {
+        "UV_or_regularization": [],
+        "cubic_over_box_candidates": [],
+        "nilpotence_near_b": [
+          2,
+          8,
+          16
+        ],
+        "square_or_OPE": []
+      },
+      "pdf_pages": 16,
+      "sha256": "7d1d4070c825daa5c9777b263f046238e8470d2a7e690fe1e1f9f10f45c4dddb",
+      "url": "https://arxiv.org/pdf/1311.7012v3"
+    },
+    "1910.04791v2": {
+      "bytes": 166738,
+      "candidate_pages": {
+        "UV_or_regularization": [],
+        "cubic_over_box_candidates": [],
+        "nilpotence_near_b": [],
+        "square_or_OPE": []
+      },
+      "pdf_pages": 15,
+      "sha256": "3fb50a6ac63ea5e05d82ff8881c6a0f03c6368ce76cb7b9e73a14e2bf7c8e15d",
+      "url": "https://arxiv.org/pdf/1910.04791v2"
+    },
+    "2014 Karlsson chapter": {
+      "bytes": 323401,
+      "candidate_pages": {
+        "UV_or_regularization": [
+          1,
+          2,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "cubic_over_box_candidates": [],
+        "nilpotence_near_b": [
+          5
+        ],
+        "square_or_OPE": []
+      },
+      "pdf_pages": 13,
+      "sha256": "932adf31d5e55c794e52cf0f012c73b56d83b8958016647703648d852364ab2b",
+      "url": "https://link.springer.com/content/pdf/10.1007/978-3-319-03774-5_5.pdf"
+    }
+  },
+  "body_reference_candidates": {
+    "1004.2692v4": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1008.1778v3": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1009.5906v1": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1212.5175v2": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1303.3966v2": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1305.0693v1": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1306.1963v2": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1306.6066v2": {
+      "1212.5175": {
+        "anchors": [
+          [
+            8,
+            6
+          ]
+        ],
+        "candidates": [
+          2
+        ]
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1307.1762v1": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1401.6438v2": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1409.2510v2": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1412.5983v3": {
+      "1212.5175": {
+        "anchors": [
+          [
+            27,
+            30
+          ]
+        ],
+        "candidates": [
+          2,
+          3,
+          4,
+          7,
+          11,
+          12,
+          14,
+          21,
+          23
+        ]
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1412.7117v1": {
+      "1212.5175": {
+        "anchors": [
+          [
+            7,
+            12
+          ]
+        ],
+        "candidates": [
+          2,
+          3
+        ]
+      },
+      "1412.5983": {
+        "anchors": [
+          [
+            7,
+            14
+          ]
+        ],
+        "candidates": [
+          2,
+          3
+        ]
+      }
+    },
+    "1506.07505v2": {
+      "1212.5175": {
+        "anchors": [
+          [
+            27,
+            27
+          ]
+        ],
+        "candidates": [
+          2,
+          3,
+          4,
+          6,
+          23,
+          24
+        ]
+      },
+      "1412.5983": {
+        "anchors": [
+          [
+            27,
+            28
+          ]
+        ],
+        "candidates": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          12,
+          23,
+          25
+        ]
+      }
+    },
+    "1606.08171v2": {
+      "1212.5175": {
+        "anchors": [
+          [
+            27,
+            4
+          ]
+        ],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [
+          [
+            27,
+            4
+          ]
+        ],
+        "candidates": []
+      }
+    },
+    "1703.05116v2": {
+      "1212.5175": {
+        "anchors": [
+          [
+            48,
+            9
+          ]
+        ],
+        "candidates": [
+          3,
+          5
+        ]
+      },
+      "1412.5983": {
+        "anchors": [
+          [
+            48,
+            10
+          ]
+        ],
+        "candidates": [
+          3,
+          5,
+          10
+        ]
+      }
+    },
+    "1707.00554v1": {
+      "1212.5175": {
+        "anchors": [
+          [
+            12,
+            17
+          ]
+        ],
+        "candidates": [
+          2
+        ]
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1711.00914v3": {
+      "1212.5175": {
+        "anchors": [
+          [
+            79,
+            68
+          ]
+        ],
+        "candidates": [
+          6
+        ]
+      },
+      "1412.5983": {
+        "anchors": [
+          [
+            80,
+            70
+          ]
+        ],
+        "candidates": [
+          6
+        ]
+      }
+    },
+    "1712.02284v1": {
+      "1212.5175": {
+        "anchors": [
+          [
+            16,
+            10
+          ]
+        ],
+        "candidates": [
+          2
+        ]
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1804.06979v2": {
+      "1212.5175": {
+        "anchors": [
+          [
+            21,
+            19
+          ]
+        ],
+        "candidates": [
+          12
+        ]
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1804.09311v1": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "1905.03737v1": {
+      "1212.5175": {
+        "anchors": [
+          [
+            14,
+            11
+          ]
+        ],
+        "candidates": [
+          2,
+          8
+        ]
+      },
+      "1412.5983": {
+        "anchors": [
+          [
+            14,
+            12
+          ]
+        ],
+        "candidates": [
+          2
+        ]
+      }
+    },
+    "2006.06014v1": {
+      "1212.5175": {
+        "anchors": [
+          [
+            167,
+            29
+          ]
+        ],
+        "candidates": [
+          40,
+          50,
+          51,
+          56,
+          78,
+          86,
+          87,
+          153
+        ]
+      },
+      "1412.5983": {
+        "anchors": [
+          [
+            167,
+            30
+          ]
+        ],
+        "candidates": [
+          40,
+          51,
+          52,
+          56,
+          63,
+          88
+        ]
+      }
+    },
+    "2006.06022v3": {
+      "1212.5175": {
+        "anchors": [
+          [
+            16,
+            14
+          ]
+        ],
+        "candidates": [
+          3,
+          10,
+          11
+        ]
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "2101.01129v3": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "2108.11708v1": {
+      "1212.5175": {
+        "anchors": [
+          [
+            35,
+            20
+          ]
+        ],
+        "candidates": [
+          3
+        ]
+      },
+      "1412.5983": {
+        "anchors": [
+          [
+            35,
+            21
+          ],
+          [
+            37,
+            57
+          ]
+        ],
+        "candidates": [
+          3,
+          25,
+          35
+        ]
+      }
+    },
+    "2210.06141v1": {
+      "1212.5175": {
+        "anchors": [
+          [
+            27,
+            79
+          ]
+        ],
+        "candidates": [
+          19
+        ]
+      },
+      "1412.5983": {
+        "anchors": [
+          [
+            28,
+            94
+          ]
+        ],
+        "candidates": []
+      }
+    },
+    "2212.13653v1": {
+      "1212.5175": {
+        "anchors": [
+          [
+            23,
+            25
+          ]
+        ],
+        "candidates": [
+          4,
+          7,
+          19
+        ]
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "2212.14417v1": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "2305.19898v1": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "2307.02563v3": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "2508.19601v2": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "2508.19744v2": {
+      "1212.5175": {
+        "anchors": [
+          [
+            33,
+            26
+          ]
+        ],
+        "candidates": [
+          3,
+          9
+        ]
+      },
+      "1412.5983": {
+        "anchors": [
+          [
+            33,
+            27
+          ]
+        ],
+        "candidates": [
+          3
+        ]
+      }
+    },
+    "2508.19748v2": {
+      "1212.5175": {
+        "anchors": [
+          [
+            46,
+            31
+          ]
+        ],
+        "candidates": [
+          7,
+          29
+        ]
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "Guillen masters thesis": {
+      "1212.5175": {
+        "anchors": [
+          [
+            94,
+            36
+          ]
+        ],
+        "candidates": [
+          9,
+          74,
+          75,
+          77,
+          78
+        ]
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "Karlsson doctoral synthesis": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "hep-th/0509120v1": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    },
+    "hep-th/9802162v2": {
+      "1212.5175": {
+        "anchors": [],
+        "candidates": []
+      },
+      "1412.5983": {
+        "anchors": [],
+        "candidates": []
+      }
+    }
+  },
+  "parent_sha256": "a4c2d759f250e05c7733fb1f899aced7d7fa89bb92ce09ec4e535486dd021564",
+  "scope": "Body page indices are candidates; bracket ranges, OCR and bibliography layouts can give false positives or misses. Manually checked passages take precedence."
+}

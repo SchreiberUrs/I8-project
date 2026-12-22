@@ -1,0 +1,39 @@
+{
+  "weight": [
+    5,
+    3
+  ],
+  "mask_size": 2,
+  "dimension": 455,
+  "projected_group_orders": [
+    2,
+    4
+  ],
+  "sample_count": 70,
+  "rank_blocks": [
+    [
+      58,
+      60,
+      57,
+      60,
+      55,
+      55,
+      55,
+      55
+    ],
+    [
+      58,
+      60,
+      57,
+      60,
+      55,
+      55,
+      55,
+      55
+    ]
+  ],
+  "total_ranks": [
+    455,
+    455
+  ]
+}

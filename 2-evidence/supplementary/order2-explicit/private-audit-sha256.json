@@ -1,0 +1,306 @@
+{
+ "archive_receipts.py": [
+  "438d734ab121f9759475da86903466c2cc9fff12b549307018d312e06bed61eb",
+  2431
+ ],
+ "audit-tools/build_release.py": [
+  "2b9701eef969ea55d64ea8ad50cc440a5c0e8fb36483ba0f8f4c44d9708863e7",
+  6922
+ ],
+ "audit-tools/certificates.py": [
+  "bee01fcd902d4898cb46bab2f1111261c13bd227879c0dd0457f56566053361a",
+  7767
+ ],
+ "audit-tools/characters.py": [
+  "71f7dd357af63bdca7533f34fccda5d0f2135b138920b272d497e46f2ad83a34",
+  4371
+ ],
+ "audit-tools/check_distribution.py": [
+  "384ef2b8218329d69d5e9f92d049f657ada5656e46d465d0eb18a87ae2fd7f84",
+  1453
+ ],
+ "audit-tools/components.py": [
+  "05a49a89ea132185cbc5bb16ac49d6e91bf99ed2765ca64fbe1b2921e76cf8d5",
+  4755
+ ],
+ "audit-tools/detector.py": [
+  "8d4a74fc230e00ba5212892f7a33ec902c39bd11ee85e662e96be48a43e5f222",
+  4251
+ ],
+ "audit-tools/dimension_chain.py": [
+  "a2ec2d253981be434f69530ea6b2b2964e4020c6bf4eaab2b81bad615b7f5bcb",
+  3082
+ ],
+ "audit-tools/field_modules.py": [
+  "2429a72fb4f36c317eb1d894fe2b38144c2af2355a4f16bd8feea11f2f29611f",
+  2790
+ ],
+ "audit-tools/first_sources.py": [
+  "db9b106e6eb6679dade22c4bc6d45d6c85471ea4599f826a8ec6f7d39b2a745a",
+  1014
+ ],
+ "audit-tools/fww.py": [
+  "2db6324eaa9124e03ffc9d85d238dacb22491dc335e5aa6ac073693b33107801",
+  6307
+ ],
+ "audit-tools/fww_gauges.py": [
+  "355101e20598bd9839d122d97348baaed5237d3fa4bbf053c30f8915fb45b949",
+  3205
+ ],
+ "audit-tools/fww_lifts.py": [
+  "52f284920afb52517b490b777057170479e3a233be21c9580209eaf584d92d99",
+  4331
+ ],
+ "audit-tools/hook_chain.py": [
+  "cf83d895a6e89a8959dc57b587b37b3db4ae9cc82152cfd27f6ccbca0876adf0",
+  912
+ ],
+ "audit-tools/inventory.py": [
+  "e7930833e4c4762537794c880fc0f481009ec04bac8ee9d395b5b06ef67379a9",
+  1247
+ ],
+ "audit-tools/koszul_characters.py": [
+  "dbbc3af90f98044b7d7ab9021d3e19d19007483f76ff1ceb244919fe33420cbc",
+  2043
+ ],
+ "audit-tools/pack_fww.py": [
+  "0261dc8c1a316d19da2bfbebbd5d1b58ea93dd7a1db54ca37f584cdc39e5eed7",
+  775
+ ],
+ "audit-tools/parameter_entries.py": [
+  "779f1a4f0a75c1bea27146360ae8490e14d278fc21d217a2de14bebe37014ab3",
+  1626
+ ],
+ "audit-tools/parameter_inputs.py": [
+  "7d8e9a5720d65b6ec1821b16e4dfccb221e9eb5434d0b39fbda9cc21e3c5b3fa",
+  712
+ ],
+ "audit-tools/quartic_entries.py": [
+  "231289794261469d3dbd74e7a5fa60a006d4447371f4d068f79a8cacfb794dc9",
+  1206
+ ],
+ "audit-tools/quartic_fields.py": [
+  "8383b2cce399fedb4312f4117fcf2c720bc4623e045ce2daf6e93358078eaaaa",
+  2318
+ ],
+ "audit-tools/rebuild_source.py": [
+  "3045d4cccf682975176bc37b1c1f3dada6162115d64fecb4b6d57858cd484985",
+  1875
+ ],
+ "audit-tools/replay_bundle.py": [
+  "73a6c3f26ba32c40b1f79245c35f4e7d95f351560c6c378800f55a0df0e45ffe",
+  3668
+ ],
+ "audit-tools/stage.py": [
+  "9d4ffe0738f9a4146d92b33cd4f24ef1c08b5ba10a704aa814af8f2625a528a0",
+  1863
+ ],
+ "audit-tools/theta_slice.py": [
+  "c3e9a0fe09049889b4eb6899d3340127e491bfe0fa8fe41608d6a040cb2d0034",
+  3938
+ ],
+ "audit-tools/witness.py": [
+  "a3e393aff248e1a3aa09672c327b28ac5417ebba4e61809ff7156ea433d53213",
+  6739
+ ],
+ "audit_catalog.py": [
+  "c814c36e154bc1d6abbaf3852839bc703ee6d357d0168db6f1738dd2b14d1d47",
+  693
+ ],
+ "BRIEF-audit-order2-explicit.md": [
+  "8aa43c93de1edd0839ff36a490b68e1d3c21ab230f91487d6a579a249a1288da",
+  4706
+ ],
+ "compact_scratch.py": [
+  "37ecde26fb5443d11d303dfa12ad7f1badd30e077112160ff39d849c63a8873f",
+  2629
+ ],
+ "crosscheck_public.py": [
+  "0af221b2b61850905c3cc57956bec06bcedcef412dd5fcc70b01886933a93c6b",
+  380
+ ],
+ "extra-checks.log": [
+  "7bc33e91c064a71210f57f6b7cdb3a8a0db80222a7b369c741eae20f6233d628",
+  4964
+ ],
+ "extra_checks.py": [
+  "533e3d8210936c1fbe0952e7f7c795ee4552faa2163ef8fcde8502e0b1dac06f",
+  435
+ ],
+ "final-release-test/mirror/results/c04-basis-replay-FrhoDrho-weight.json": [
+  "d73b645f1433d9e7c9ab03206580ed9fceaa91b9d8d9a13f13185fe4a1c0f4b1",
+  2210
+ ],
+ "final-release-test/mirror/results/c04-basis-replay-FWDF-compact-minor.json": [
+  "f7405ddbca49928892a4079cd47d4375ef00aa4c6ea27868052399f94efc0d4c",
+  1118
+ ],
+ "final-release-test/mirror/results/c04-basis-replay-rho2DF-hybrid.json": [
+  "1ae180f538408550efc389321c3832db91b12d13f00c11925f0f9b13c5d63350",
+  2073
+ ],
+ "final-release-test/mirror/results/c04-basis-replay-rho2W-hybrid-weight.json": [
+  "9b0a5342d077b8add534c067aebaae63dc71b5960bb91ae61e4689a2ddcbb65f",
+  2426
+ ],
+ "final-release-test/mirror/results/verified-target-evaluations-C04-FDFDF.json": [
+  "89362baf044fcd736c13636de7fbd7c8fc8623df1cf0be507f559ee4dec3c13a",
+  581
+ ],
+ "final-release-test/qa-guard/sitecustomize.py": [
+  "b3778c35b18a316d67ca6733f32f6478108aff7ac9634ffdd0e0a871d3a6c6f4",
+  486
+ ],
+ "first-sources.log": [
+  "bbad61ac7ca590919096db94e64d304c9ff612864c559de283b1adaf465355e0",
+  506
+ ],
+ "fww-field-inputs.json": [
+  "0bcf91763dbdcdfd7e8bdc65312b4eb3c9eebf472389fc13dcffdb06f2e7f6eb",
+  18122
+ ],
+ "HANDOFF.md": [
+  "8adb4f0a5503ec207923887e61e0f5d60740a1ff70a44f57eddc4a00c35a0e08",
+  3019
+ ],
+ "inventory-check.log": [
+  "adcd8efcae49de1e5f9f7b70dc6e3b12770bbd6af7ad3ae889c54cb6f0c1e457",
+  74
+ ],
+ "inventory_check.py": [
+  "4b7de686ba4d8980fdc1c7f2ea07b1f671a862762c359853a58390fd76f24e81",
+  600
+ ],
+ "mirror/replay/lower_descent/actual_bosonic_torsion_source_83001_mixed_inputs.npz": [
+  "43e9e4475b1f26a446aa0214eb0e2e1bae5ed6c299efbf2ef47f06c9c15b5863",
+  4551
+ ],
+ "mirror/results/c04-basis-replay-FrhoDrho-weight.json": [
+  "0b53a0cce475be3f9f2c7cd6d8fcee4f3bc9554fba8a96f26d4f314fd585c038",
+  2210
+ ],
+ "mirror/results/c04-basis-replay-FWDF-compact-minor.json": [
+  "eb805f108223a9639249f4f6bad9729f9aca397a09e789b031077bf277a85b97",
+  1118
+ ],
+ "mirror/results/c04-basis-replay-rho2DF-hybrid.json": [
+  "8406c5fd3490fc809515f9dd75d38e1784c88f8554b2f8ecff4680b7722bee71",
+  2073
+ ],
+ "mirror/results/c04-basis-replay-rho2W-hybrid-weight.json": [
+  "0d6e35d46ecf0f6ba903b256bbc0e364112def0f9bc5bac1fb32a19068fef5f8",
+  2425
+ ],
+ "mirror/results/verified-target-evaluations-C04-FDFDF.json": [
+  "b225e228f2de5e119374ea6a81c336053d764cd34579890912d80bfffbf05840",
+  580
+ ],
+ "mirror/results/verify_quartic_cartan_entries.log": [
+  "bfff75e0ffeee6f4b63107e431416907dc7d624000d25eb07a860151c44534ca",
+  12002
+ ],
+ "mirror/results/verify_quartic_cartan_entries.run.json": [
+  "04be4059b9de3b661b2bc6f303dad09aff4d705f565721f1b02a97af76eff72c",
+  200
+ ],
+ "parameter-entries.log": [
+  "9c565a7303f3f7f621c2b6a25118ff2f7f99ac54d89a3beb83d94d063b053413",
+  739
+ ],
+ "private-audit-receipts.zip": [
+  "372fa11f31f4bafcea42126df2ee1c7bf76b8db5272121005fa37c75f72c6efe",
+  162653
+ ],
+ "public-input-sha256.json": [
+  "486b561be32662e3a5fd53bc0f602b895c6d76925f41de9aa635e56dd21814e1",
+  13190
+ ],
+ "public-script-checks.log": [
+  "04358661260aa6bc2aadf6f3dbd80122782e96a45d38f3f3550ae33def4d6981",
+  1289
+ ],
+ "qa-final.log": [
+  "da429dec5b590a47a42d3cbca12ab0287daec7d1690fe23e8d6c32a442229a16",
+  15397
+ ],
+ "qa-release.log": [
+  "f18e6c83de426aa2e57994d4e6d1cdbc7ed82603d09aa79b194c42af75a7a92d",
+  15117
+ ],
+ "qa_final.py": [
+  "e35fda04051317b8633617cad23f5c194863bd76cd0dd7f9ac9b3a640cdfa6e6",
+  2081
+ ],
+ "qa_release.py": [
+  "5d52b1fe6d8fffe0e2e7f8c719a734fd0a766e64c79a7306683c21ef7a47ea1c",
+  1004
+ ],
+ "quartic-fields.log": [
+  "254c5ecfd10f49a3d748649c09325b9e78c67c0384484220ff6849f699e776a4",
+  833
+ ],
+ "READER.md": [
+  "0cd31a63da53501ff620c0d0f445e6f85c2962ae1e339542d9534b7d9f1db12f",
+  6477
+ ],
+ "release-build.json": [
+  "54137b85899c9b1e5ec0700dffaee025c1bc64c5bf8205443aa64981c05e9a8f",
+  202
+ ],
+ "release-scan.log": [
+  "7d234d2a4b243acc595cf5dbfacd2a2e17dd2c827c3f57be5fab6b763d58958f",
+  112
+ ],
+ "release-test/audit-tools/fww_lifts.py": [
+  "506e44f455c7637148fd8ffdd838f74f34ab82bdbd146a447f470359135b8a5a",
+  4329
+ ],
+ "release-test/audit-tools/replay_bundle.py": [
+  "e6cc226e8e84841171e5fbe70f3ec92b6020d369b302691fcd83e82e829a2834",
+  3193
+ ],
+ "release-test/contents-sha256.json": [
+  "9ea05b548cca65a25ab6c36923b20dd41dc3283bd249c174c8fcf78364cd1c62",
+  177788
+ ],
+ "release-test/mirror/results/certified-quartic-matrix-ward.json": [
+  "4098d8b1ff0791924593b61cb56964f0abcbfc18f42d23ddb382bc659a9ff3b0",
+  2152
+ ],
+ "release-test/mirror/results/dimension-one-half-100084.json": [
+  "05e09c1beb6e4f43da8663e6e2b4a744f304f31f393b38a205d6af7a6e4ef87f",
+  561034
+ ],
+ "release-test/mirror/results/dimension-one-mixed-100084.json": [
+  "157fa10b0a0705ba14c776052aa472572602dc592bc7d769f0f357ccf2c8c366",
+  33827
+ ],
+ "release-test/mirror/results/dimension-one-physical-100084.json": [
+  "31491804d8b696c1feb4cc89be10579a0909b01535199e42c7008a49c7052734",
+  1307462
+ ],
+ "release-test/mirror/results/quartic-matrix-ward-highest-weight.json": [
+  "698d24588c64aec7226cd4f5792e2f865084bd4f0467d6d025bf958d0edb5f86",
+  8315
+ ],
+ "release-test/READER.md": [
+  "73158cc74f4bb5a10dd5cd20759e386fddc400f8b25971a73cf448b02f25956c",
+  5497
+ ],
+ "reviewed-sha256.json": [
+  "929dcd87305198820ae9dfde73888ee25a384315d030c59a4b70ff95cef79d1b",
+  2341859
+ ],
+ "scratch-retention.json": [
+  "78d018184b3d1c633e1f430494dd0a99bcf364ea407cfcb713bb66ed9f84a5c0",
+  3628
+ ],
+ "seal_audit.py": [
+  "8e92f51d30d71ba57d77c3bc421392e000b1a4282bd89725455a24bd01a65a9d",
+  1970
+ ],
+ "source-bases.log": [
+  "e00cb30b948702c88c45d4fd890fefdb908a69a9986bf979d7ce48377c412c44",
+  7068
+ ]
+}

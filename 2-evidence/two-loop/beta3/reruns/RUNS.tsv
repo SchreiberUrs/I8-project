@@ -1,0 +1,57 @@
+group	release	command	exit	result	time	note
+archived-data replay	I8-round21	physical/units.py "$P"	0	MATCH	0s	
+archived-data replay	I8-round223	structure/frame223.py "$P"	0	MATCH	0s	
+archived-data replay	I8-round218	transfer/packet218.py "$P"	0	MATCH	1s	
+archived-data replay	I8-round218	structure/short218.py "$P"	0	MATCH	0s	
+archived-data replay	I8-round218	review/gauges218.py "$P"	0	MATCH	14s	
+archived-data replay	I8-round218	history/turn218.py "$P"	0	MATCH	13s	
+archived-data replay	I8-round218	source/skew218.py "$P"	0	MATCH	32s	
+archived-data replay	I8-round218	horizontal/fiber218.py "$P"	0	MATCH	15s	
+archived-data replay	I8-round218	verify/prefix218.py "$P"	0	MATCH	0s	
+archived-data replay	I8-round221	review/path221.py "$P"	0	MATCH	1s	
+archived-data replay	I8-round221	structure/corner221.py "$P"	0	MATCH	11s	
+archived-data replay	I8-round221	history/direct221.py "$P"	0	MATCH	43s	
+archived-data replay	I8-round221	structure/short221.py "$P"	0	MATCH	0s	
+archived-data replay	I8-round207	review/dual207.py "$P"	0	MATCH	0s	
+archived-data replay	I8-round207	structure/bound207.py "$P"	0	MATCH	1s	
+archived-data replay	I8-round222	verify/reduced222.py "$P"	0	MATCH	114s	
+archived-data replay	I8-round222	history/defect222.py "$P"	0	MATCH	11s	
+archived-data replay	I8-round222	source/lift222.py "$P"	0	MATCH	8s	
+archived-data replay	I8-round222	structure/direct222.py "$P"	0	MATCH	0s	
+archived-data replay	I8-round222	review/strict222.py "$P"	0	MATCH	0s	
+archived-data replay	I8-round26	contact/check.py "$P"	0	MATCH	1s	
+archived-data replay	I8-round220	history/units220.py "$P"	1	FAIL without R135	0s	fails on the 66 public releases alone (asserts R135 contact/SLOPE.md exists); see the addendum row
+archived-data replay	I8-round219	structure/low219.py "$P"	0	MATCH	665s	
+archived-data replay	I8-round219	verify/low219.py "$P"	0	MATCH	2s	
+archived-data replay	I8-round219	source/three219.py "$P"	0	MATCH	0s	
+archived-data replay	I8-round205	structure/ranks205.py "$P"	0	MATCH	793s	
+archived-data replay	I8-round16 (nested)	upper/replay.py --compare	0	MATCH	15s	
+archived-data replay	I8-round20	sign/trace.cpp (k=8,9)	0	MATCH	73s	
+archived-data replay	I8-round222	check.py (default)	0	PASS	0s	verifies archive pins, signed boundary products, rank, degree and cut records
+archived-data replay	I8-round220	history/units220.py (with record additions R22,R133,R135,R137,R195,R197)	0	MATCH	0s	with the seven record additions present
+archived-data replay	I8-round222	structure/lower222.py "$P"	0	MATCH	1s	
+archived-data replay	I8-round219	review/euler219.py "$P"	0	MATCH	0s	
+archived-data replay	I8-round219	history/low219.py "$P"	0	MATCH	1s	
+archived-data replay	I8-round237	structure/common237.py "$P" (python-flint 0.9.0)	0	MATCH	40s	
+article check (2-evidence/two-loop/beta3/checks)	-	detector/hash353.py	0	MATCH	0s	
+article check (2-evidence/two-loop/beta3/checks)	-	detector/decode.py	0	MATCH	0s	
+article check (2-evidence/two-loop/beta3/checks)	-	detector/indep_check.py	0	MATCH	16s	identical except the two timing lines ("decoded ...", "total time ...")
+article check (2-evidence/two-loop/beta3/checks)	-	detector/g3check.py	0	MATCH	0s	
+article check (2-evidence/two-loop/beta3/checks)	-	detector/ratio.py	0	MATCH	0s	
+article check (2-evidence/two-loop/beta3/checks)	-	detector/readings.py	0	MATCH	0s	
+article check (2-evidence/two-loop/beta3/checks)	-	injectivity/arith.py	0	MATCH	0s	
+article check (2-evidence/two-loop/beta3/checks)	-	injectivity/sym4_lambda4.py	0	MATCH	1s	
+article check (2-evidence/two-loop/beta3/checks)	-	transport/ledger.py	0	MATCH	0s	
+article check (2-evidence/two-loop/beta3/checks)	-	transport/units2.py	0	MATCH	0s	
+article check (2-evidence/two-loop/beta3/checks)	-	injectivity/ham_rel.py 2 4 6 8 10	0	MATCH	7s	
+regeneration from original inputs	-	R222: I8_RERUN_LIFT=1 python3 -B source/lift222.py "$P"	0	PASS	91s	the script asserts equality with the archived data
+regeneration from original inputs	-	R222: python3 -B structure/direct222.py "$P" --build SB 45 46 47 48 56 57 58 67 68 78	0	PASS	1108s	the script asserts equality with the archived data
+regeneration from original inputs	-	R222: I8_AFFINE_INTEGER=1 python3 -B history/defect222.py "$P"	0	PASS	1774s	the script asserts equality with the archived data
+regeneration from original inputs	-	R208: READINGS208=first,old,fresh,olddual,freshdual python3 -B transfer/readings208.py "$P"	0	PASS	1098s	the script asserts equality with the archived data
+regeneration from original inputs	-	R222: python3 -B structure/direct222.py "$P" --build SA 02 04 05 06 07 08 24 25 26 27 28	143	STOPPED BY HAND	2890s	exit 143 = terminated by me after groups 02 04 05 06 07 08 24 were complete, to save time; its partial 25.txt was discarded; groups 25-28 come from a second builder (next row)
+regeneration from original inputs	-	R222: python3 -B structure/direct222.py "$P" --build SC 28 27 26 25 24	not recorded	STOPPED BY HAND	about 20 min	second builder on the other core; terminated by me while building 24 (already complete in the first builder); groups 25-28 complete; no exit line was logged
+regeneration from original inputs	-	R222: python3 -B structure/direct222.py "$P" --compare S, with S the 21 groups from the three builders	0	MATCH	1s	asserts each rebuilt group equals the stored integers222.gz; standard output identical to structure/direct222.log
+comparison archive replay	-	QC: python3 -IB verify.py --replay (35 programs)	0	MATCH	349s	
+comparison archive replay	-	QC-PW: python3 -IB P04/dictionary/check.py	0	MATCH	2s	
+comparison archive replay	-	QC-JR: python3 -IB check.py	0	MATCH	1s	
+comparison archive replay	-	QC-PW: python3 -I -B P01/real/check.py	0	MATCH	<1s	the phase check cited in the companion, Prop. 3.4(e)

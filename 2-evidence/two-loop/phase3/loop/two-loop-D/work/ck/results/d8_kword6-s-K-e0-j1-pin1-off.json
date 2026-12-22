@@ -1,0 +1,22 @@
+{
+ "prime": 1048573,
+ "epos": 0,
+ "ejx": 1,
+ "bprime": "K",
+ "m": 6,
+ "pin": "1",
+ "mode": "s",
+ "t5": {
+  "degN": 8,
+  "degD": 8,
+  "order_at_0": -5,
+  "leading": 231324
+ },
+ "t7": {
+  "degN": 8,
+  "degD": 8,
+  "order_at_0": -5,
+  "leading": 896801
+ },
+ "seconds": 888.4
+}

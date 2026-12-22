@@ -1,0 +1,27 @@
+{
+  "both_Pauli_kernels_seconds": 1.4722827999503352,
+  "first_pair_from_supplied_waves_seconds": 18.31175399996573,
+  "first_pair_including_compiler_seconds": 19.086025099968538,
+  "full_density_seconds": 8.803792999999132,
+  "stationary_currents_from_wave_inputs_seconds": 5.450809100002516,
+  "universal_compiler_and_basis_seconds": 0.7742711000028066,
+  "warm_median_seconds": 1.4962862000102177,
+  "warm_trials": [
+    {
+      "exact_period_seconds": 0.16586030001053587,
+      "native_sew_seconds": 2.263098399969749,
+      "wall_seconds": 2.428958699980285
+    },
+    {
+      "exact_period_seconds": 0.13950889999978244,
+      "native_sew_seconds": 1.3567773000104353,
+      "wall_seconds": 1.4962862000102177
+    },
+    {
+      "exact_period_seconds": 0.13144859997555614,
+      "native_sew_seconds": 1.015592799987644,
+      "wall_seconds": 1.1470413999632
+    }
+  ],
+  "writing_reusable_open_inputs_seconds": 0.1559104000334628
+}

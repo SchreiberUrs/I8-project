@@ -1,0 +1,21 @@
+{
+  "unique_wave_labels": 1431,
+  "unique_nonzero_by_gauge": {
+    "susy": 1065,
+    "diffeomorphism": 133,
+    "two_form": 189
+  },
+  "pure_spin_top_products": 1848,
+  "expanded_lower_gauge_rows": {
+    "susy": 12936,
+    "diffeomorphism": 3088,
+    "two_form": 3696
+  },
+  "nonzero_reads_after_identical_label_grouping": {
+    "susy": 12936,
+    "diffeomorphism": 3088,
+    "two_form": 3696
+  },
+  "sha256": "e0a94061200563feb63e88b698f2b3ab2c60e1314bac50641b3aff96a339bb63",
+  "exact_universal_identity": "R_epsilon,1(phi_i)=R_0(lambda_i) on every participating tensor; kills the unconstrained, antifield-free B_10 derivative column before imposing covariance, Ward, translation or positivity conditions."
+}

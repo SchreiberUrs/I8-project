@@ -1,0 +1,39 @@
+\section{The constitutive law by mass dimension}\label{sec:slots}
+Use \(E\) of weight \(-1\), \(\Psi\) of weight \(-1/2\), and \(\beta\) of weight \(-6\). The exterior differential has weight zero. For a form \(A\) of weight \(w_A\), its \((p,q)\) coefficient has dimension \(d=w_A+p+q/2\). The weights \(w_A\) are \(-1,-1/2,-3,-6\) for \(T,\rho,G_4,G_7\), respectively. Thus a negative dimension in the table is meaningful. A positive-order coefficient there can be an ordinary polynomial of positive weight.
+
+Write \(B_j=(1/j!)E^{a_1}\cdots E^{a_j}\bar\Psi\Gamma_{a_1\ldots a_j}\Psi\). Write \(H_a(f)\) for the classical mixed gravitino coefficient in the convention of \cite[eqs.~(127), (135)]{GSS}, namely
+\[
+ H_a(f)=\tfrac1{36} f_{abcd}\Gamma^{bcd}
+              -\tfrac1{288} f^{bcde}\Gamma_{abcde}.
+\]
+Each line of the table prescribes every indicated coefficient \(A_{p,q}\) by
+\begin{equation}\label{eq:naturallaws}
+ A_{p,q}=A^{(0)}_{p,q}(Z)+\beta\,P^A_{p,q}(Z_I)+\beta^2\,Q^A_{p,q}(Z_I).
+\end{equation}
+The two positive tensors have weights \(d+6,d+12\). The entries in the last column give the classical forms with their coframes included; an omitted classical term is zero.
+\begin{table}[ht]\centering\small\caption{Constitutive families by engineering dimension.}\label{tab:slots}
+\begin{tabular}{cll}\toprule
+\(d\)&Prescribed families&Nonzero classical terms\\\midrule
+\(-5/2\)&\((G_7)_{0,7}\)&\\
+\(-2\)&\((G_7)_{1,6}\)&\\
+\(-3/2\)&\((G_7)_{2,5}\)&\\
+\(-1\)&\((G_7)_{3,4},(G_4)_{0,4}\)&\\
+\(-1/2\)&\((G_7)_{4,3},(G_4)_{1,3}\)&\\
+\(0\)&\(T^a_{0,2},(G_4)_{2,2},(G_7)_{5,2}\)&\(B_2,B_5\) for the fluxes\\
+\(1/2\)&\(T^a_{1,1},\rho_{0,2},(G_4)_{3,1},(G_7)_{6,1}\)&\\
+\(1\)&\(T^a_{2,0},\rho_{1,1},(G_7)_{7,0}\)&\(H_a(f)\Psi E^a,\ (\star f)(E)\)\\\bottomrule
+\end{tabular}
+\end{table}
+There are three vector-torsion families, two spinor-torsion families, four spinorial four-form families and eight seven-form families. Three further slots supply \(Z\). The two spinor-leg curvatures at dimensions \(1,3/2\) are computed from \(DT+\!D(\bar\Psi\Gamma\Psi)=RE\); the algebraic inverses and their lifting are given in Section~\ref{sec:geometry}. Thus this is the reduced form of the prescription that also lists those curvatures. The Hodge star is taken in the vector coframe with the fixed orientation. Its occurrence in the last line concerns the vector slot of the seven-form.
+
+\paragraph{Evaluation of a specified coefficient.}
+Build the projected coframes, connection and forms of Section~\ref{sec:geometry} in a common component chart. Evaluate their Cartan expressions on independent exterior vector probes and commuting spinor probes. Keep the desired \((p,q)\) coefficient, dividing by the occupation factorial of each repeated spinor index. Denote the resulting formal tensor by \(a(\beta)\) and the corresponding readouts and their prolonged derivatives by \(Z_I(\beta)\). To obtain the covariant functions, use all contractions of ordered derivatives of \(f,r,k\) of weights \(1,\frac32,2\), with \(p\) alternating vector probes, \(q\) symmetric spinor probes and the appropriate dual output probe. Include the alternating eleven-index tensor and the symmetric and antisymmetric charge-conjugated Clifford intertwiners. These operations span by tensor invariant theory: pair spinor factors with the complete Clifford basis of \(\operatorname{End}(S)\), then use metric and volume on the resulting vector tensors. Tensor symmetries are imposed by polarization. Finite weight bounds both the derivative order and the number of factors. 
+Choose an independent rational column section on ordinary normalized jets, including all multipliers of the prolonged Euler generators as extra columns. First fit the coefficient of \(\beta\) in \(a-A^{(0)}(Z)\); then fit the coefficient of \(\beta^2\) in \(a-A^{(0)}(Z)-\beta P(Z)\). Equivalently one joint three-layer solve retains the lower Euler multipliers evaluated in the corrected ideal. Omitting the linearization of \(P\) on \(Z_{I,1}\) would change the second law. These operations define finite tensor representatives in the stationary quotient. Section~\ref{sec:geometry} proves their existence and explains the body read in a changed frame. Tensors obtained this way give covariant equations on any local spin frame.
+
+\paragraph{Component units.}
+GSS use separate form degree \(n\) and intrinsic parity \(\sigma\), with interchange sign \((-1)^{nn'+\sigma\sigma'}\) \cite[Defs.~2.16--2.20, Rem.~2.21]{GSS}. The component programs use total parity \(n+\sigma\). To transport an ordered product from GSS to that convention use
+\[
+ {\cal F}(xy)=(-1)^{\sigma_x n_y}{\cal F}(x){\cal F}(y),\qquad
+ {\cal F}(dx)=d{\cal F}(x).
+\]
+Bilinearity of the exponent gives associativity. The two Leibniz rules agree since passing \(d\) to the second factor adds \(\sigma_x\) to the exponent. Take \({\cal F}(E^a)=E^a,\ {\cal F}(\Psi)=s\) and, on the complexified frame, \(\Gamma_a=-\gamma_a,\ C_g=-iC_c/8\), where \(\gamma,C_c\) are the component matrices. Each product of two spinor one-forms acquires one minus sign. Consequently its bilinear in Clifford rank \(j\) has effective matrix \(i(-1)^j C_c\gamma_{[j]}/8\). Ranks one, two and five thus give the component coefficients \(-i/8,+i/8,-i/8\). Moreover \({\cal F}(\Psi E^a)=-E^a s\); the three- and five-blades in \(H_a\) both change sign. This takes the mixed torsion in the table to \(-E^a M_a(f)s\), with \(M_a\) the component gravitino connection. The even spin action is unchanged. In the mostly-plus frame the upper Clifford volume for \(\Gamma\) is \(-1\), as in \cite[eqs.~(21), (98)]{GSS}. In the calculations which follow, numerical coframe coefficients are in the totalized component convention unless specified otherwise.

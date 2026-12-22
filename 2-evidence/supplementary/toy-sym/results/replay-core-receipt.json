@@ -1,0 +1,7 @@
+{
+  "mode": "core",
+  "exit_code": 0,
+  "elapsed_seconds": 54.117,
+  "input_manifest_sha256": "9a11a891dc3e4e44a7d110ccc4d00331dc13e077bf0025e4038b2f63f268c3f0",
+  "log": "results/replay-core.log"
+}

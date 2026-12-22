@@ -1,0 +1,66 @@
+{
+  "unit_matching": 126,
+  "unit_triangles": 0,
+  "reference_and_eight_lower": [
+    "0",
+    "0",
+    "-1512",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "fixtures": [
+    {
+      "b": [
+        4,
+        1
+      ],
+      "r": [
+        1,
+        2
+      ],
+      "match": "-20412",
+      "triangles": "0"
+    },
+    {
+      "b": [
+        -2,
+        3
+      ],
+      "r": [
+        3,
+        -2
+      ],
+      "match": "-1260",
+      "triangles": "0"
+    },
+    {
+      "b": [
+        1,
+        2
+      ],
+      "r": [
+        -1,
+        3
+      ],
+      "match": "61236",
+      "triangles": "0"
+    },
+    {
+      "b": [
+        0,
+        1
+      ],
+      "r": [
+        2,
+        2
+      ],
+      "match": "0",
+      "triangles": "0"
+    }
+  ],
+  "convention": "[s i]/<s i>, [b0 b1]=1, normalized by product [r b_h] and the angular polarization factor"
+}

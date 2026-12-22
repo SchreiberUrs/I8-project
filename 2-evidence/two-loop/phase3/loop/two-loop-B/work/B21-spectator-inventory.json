@@ -1,0 +1,29 @@
+{
+  "central_HH": 243,
+  "coupled_even": 2703,
+  "definition": "All supplied external momenta have zero components on the spectator Witt pair e2,e7. The fixed two-normal projector lies in span(e4,e9,e10), so it commutes with this second torus. Each external wave and every nonzero component of every proper stationary current has the claimed simultaneous weights. A22 tracks the two coordinate charges jointly using its unchanged local derivative bound and propagator transfers. Failure of this additional necessary support test proves a zero for these particular waves. Other representatives of the original one-axis weight profile need not be eigenvectors of this torus.",
+  "grouped_one_two_three": [
+    1,
+    295,
+    11844
+  ],
+  "measured_free_FP": 48,
+  "measured_free_physical": 112,
+  "membership_sha256": "0fe1905873954c57b72908f317f6b9a726cb40d19318356f5612cd3af5459742",
+  "odd_metric": 1863,
+  "original_automaton_source_sha256": "a6eab67e32081299832fa7a6b5fc11c1d8eee080c3b28f9b2a79a3cf1b1ae213",
+  "physical_FP_grouped_totals": [
+    1333806516,
+    416584430,
+    7206523
+  ],
+  "three_form": 2298,
+  "three_two_Pauli": 4737,
+  "tree_coordinate_weight_checks": [
+    1184,
+    5683,
+    2213
+  ],
+  "two_even": 191,
+  "two_switch": 104
+}

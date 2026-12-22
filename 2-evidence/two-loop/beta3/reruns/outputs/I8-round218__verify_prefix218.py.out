@@ -1,0 +1,7 @@
+predecessors Q 5541 555 654
+predecessors W 5541 555 6441 6531 654 663
+predecessors E 543 552
+4311 W then E - E then Q - E then W - F 0 to 6522 1
+5211 W then E - E then Q - E then W - F 0 to 6522 1
+531 W then E 543 552 E then Q - E then W 6441 6531 F 0 to 6522 1
+cubic containment at 6522 False

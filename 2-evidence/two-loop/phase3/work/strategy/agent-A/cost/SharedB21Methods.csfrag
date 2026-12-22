@@ -1,0 +1,87 @@
+    sealed class Route {
+        internal int[] Output;internal BigInteger[] V;
+    }
+    sealed class Memo {
+        internal Switch C;
+        internal RightPair[] Pairs=new RightPair[N*Sdim];
+        internal Dictionary<int,Route> Routes=new Dictionary<int,Route>();
+        internal int Count,Reused,RouteBuilt,RouteHits;internal long Pushed;
+    }
+    static Memo SlotsA=new Memo(), SlotsB=new Memo(), SlotsC=new Memo();
+    static Route GetRoute(Memo cache,int key,int ab,RightPair right){
+        int id=checked(key*(77*12)+ab);Route val;
+        if(cache.Routes.TryGetValue(id,out val)){cache.RouteHits++;return val;}
+        var outp=new List<int>();var v=new List<BigInteger>();
+        for(int j=0;j<right.Axis.Length;j++){
+            int ix=Map[ab*121+right.Axis[j]];
+            if(ix>=0){outp.Add(ix);v.Add(right.Value[j]);}
+        }
+        val=new Route{Output=outp.ToArray(),V=v.ToArray()};
+        cache.Routes.Add(id,val);cache.RouteBuilt++;return val;
+    }
+    static BigInteger[] Shared(Block a, Switch b, Switch c,int field,int method,ref Memo cache){
+        if(!Object.ReferenceEquals(cache.C,c))cache=new Memo{C=c};
+        cache.Count=cache.Reused=cache.RouteBuilt=cache.RouteHits=0;cache.Pushed=0;
+        var dc=B21Coupled.D[1];var df=B21Coupled.D[field];var sc=B21Coupled.S[1];var sf=B21Coupled.S[field];
+        var sums=new BigInteger[Moment.Codes[0].Length];RightBuilds=0;RightCycles=0;
+        var left=method==4 ? new Dictionary<int,BigInteger>() : null;
+        for(int i=0;i<df.Length;i++)foreach(var g in a.ByRow[i]){
+            int col=dc[g.Col],sg=sf[i]*sc[g.Col];if(c.ByCol[col].Count==0)continue;
+            foreach(var h in b.ByCol[df[i]]){
+                int key=col*Sdim+h.Row;var r=cache.Pairs[key];
+                if(r!=null)cache.Reused++;
+                foreach(var t in g.Terms){
+                    if((PossibleB[t.Axis]&h.AxisMask)==0)continue;
+                    foreach(var z in h.Terms){
+                        int ab=t.Axis*12+z.Axis;if(PossibleC[ab]==0)continue;
+                        if(r==null){r=MakeRight(c,col,h.Row);cache.Pairs[key]=r;cache.Count++;}
+                        if(r.Axis.Length==0)continue;
+                        if(method==2)FactorStep(sg*t.Value*z.Value,ab,r,sums);
+                        else if(method==3){
+                            var route=GetRoute(cache,key,ab,r);if(route.Output.Length==0)continue;
+                            var lt=sg*t.Value*z.Value;
+                            for(int j=0;j<route.Output.Length;j++)sums[route.Output[j]]-=lt*route.V[j];
+                        }else{
+                            int id=key*(77*12)+ab;BigInteger old;left.TryGetValue(id,out old);
+                            left[id]=old+sg*t.Value*z.Value;
+                        }
+                        cache.Pushed++;
+                    }
+                }
+            }
+        }
+        if(method==4)foreach(var v in left){
+            int key=v.Key/(77*12),ab=v.Key%(77*12);if(v.Value.IsZero)continue;
+            var route=GetRoute(cache,key,ab,cache.Pairs[key]);
+            for(int j=0;j<route.Output.Length;j++)sums[route.Output[j]]-=v.Value*route.V[j];
+        }
+        return sums;
+    }
+    static void Bench(int[] item){
+        int v=item[0],mask=item[1],leg=item[2],field=item[3];
+        int lm=leg==0?mask:127^v^mask,rm=127^v^lm;
+        var a=Even[v,field];var b=Odd[leg,lm,field];var c=Odd[1-leg,rm,1];
+        var p=Mom[v];var P=new int[11];for(int i=0;i<11;i++)P[i]=-Ext[1-leg][i]-Mom[rm][i];
+        var weights=Moment.At(p,P)[0];foreach(int q in Moment.Codes[0])AllowedCR[q%121]=true;
+        var times=new double[5];var cpus=new double[5];var proc=Process.GetCurrentProcess();
+        BigInteger[] reference=null;long cycles=0;int nz=0;BigInteger total=0;
+        for(int method=0;method<5;method++){
+            B21Mixed.Control();var timer=Stopwatch.StartNew();var tick=proc.TotalProcessorTime;
+            BigInteger[] got;
+            if(method==0)got=Direct(a,b,c,field,out cycles);
+            else if(method==1)got=Joined(a,b,c,field,false);
+            else if(method==2)got=Shared(a,b,c,field,method,ref SlotsA);
+            else if(method==3)got=Shared(a,b,c,field,method,ref SlotsB);
+            else got=Shared(a,b,c,field,method,ref SlotsC);
+            BigInteger sum=0;for(int i=0;i<got.Length;i++)if(!got[i].IsZero)sum+=weights[i]*got[i];
+            times[method]=timer.Elapsed.TotalSeconds;cpus[method]=(proc.TotalProcessorTime-tick).TotalSeconds;
+            if(method==0){reference=got;total=sum;foreach(var x in got)if(!x.IsZero)nz++;}
+            else {
+                if(sum!=total)throw new Exception("integrated total");
+                for(int i=0;i<got.Length;i++)if(got[i]!=reference[i])throw new Exception("Cartesian "+i);
+            }
+        }
+        var den=a.Den*b.Den*c.Den*(field==0?9:1)*Moment.Den;
+        Console.WriteLine("SHARED "+String.Join(" ",item)+" "+nz+" "+cycles+" "+total+" "+den+" "+rm+" "+SlotsA.Count+" "+SlotsA.Reused+
+            " "+SlotsB.RouteBuilt+" "+SlotsB.RouteHits+" "+SlotsC.RouteBuilt+" "+SlotsC.RouteHits+" "+String.Join(" ",times)+" "+String.Join(" ",cpus));
+    }

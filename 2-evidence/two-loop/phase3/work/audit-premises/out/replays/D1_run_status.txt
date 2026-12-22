@@ -1,0 +1,8 @@
+gr_identities exit=0 secs=1
+normal_wishart exit=0 secs=5
+vva_gr exit=0 secs=19
+vva_remnant2 exit=0 secs=37
+vva_detector exit=0 secs=37
+qed3_twoloop exit=0 secs=53
+qed3_diag exit=0 secs=58
+DONE

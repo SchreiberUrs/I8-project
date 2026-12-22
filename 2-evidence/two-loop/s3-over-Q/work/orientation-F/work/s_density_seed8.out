@@ -1,0 +1,5 @@
+shape (1, 6, 6): psi basic (relative spread of the 13 components) 3.4e-40;  sign of the chart Jacobian -1, chi = -1;  D_Z = 21003;  R = -1.0;  saddle currents - (y + S): max 5.1e-40
+shape (2, 5, 6): psi basic (relative spread of the 13 components) 3.9e-39;  sign of the chart Jacobian +1, chi = +1;  D_Z = -1223;  R = -1.0;  saddle currents - (y + S): max 6.0e-40
+shape (3, 4, 6): psi basic (relative spread of the 13 components) 4.5e-40;  sign of the chart Jacobian -1, chi = -1;  D_Z = -149384;  R = -1.0;  saddle currents - (y + S): max 2.3e-40
+shape (3, 5, 5): psi basic (relative spread of the 13 components) 9.1e-39;  sign of the chart Jacobian +1, chi = +1;  D_Z = -16560;  R = -1.0;  saddle currents - (y + S): max 4.1e-40
+shape (4, 4, 5): psi basic (relative spread of the 13 components) 8.2e-39;  sign of the chart Jacobian -1, chi = -1;  D_Z = 15482;  R = -1.0;  saddle currents - (y + S): max 2.5e-40

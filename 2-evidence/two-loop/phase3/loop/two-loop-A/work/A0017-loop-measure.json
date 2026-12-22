@@ -1,0 +1,49 @@
+{
+  "frames": [
+    {
+      "normal_parameter": 1,
+      "raw_tangent_minor": 1,
+      "canonical_tangent_minor": 1,
+      "projected_b0_minor": -8,
+      "quotient_R1_rank": 3,
+      "leading_b0_and_R1_rank": 3
+    },
+    {
+      "normal_parameter": -2,
+      "raw_tangent_minor": 64,
+      "canonical_tangent_minor": 4,
+      "projected_b0_minor": -512,
+      "quotient_R1_rank": 3,
+      "leading_b0_and_R1_rank": 3
+    },
+    {
+      "normal_parameter": 3,
+      "raw_tangent_minor": 729,
+      "canonical_tangent_minor": 9,
+      "projected_b0_minor": -5832,
+      "quotient_R1_rank": 3,
+      "leading_b0_and_R1_rank": 3
+    },
+    {
+      "normal_parameter": 7,
+      "raw_tangent_minor": 117649,
+      "canonical_tangent_minor": 49,
+      "projected_b0_minor": -941192,
+      "quotient_R1_rank": 3,
+      "leading_b0_and_R1_rank": 3
+    }
+  ],
+  "per_loop_fourth_jet_factors": [
+    2,
+    2
+  ],
+  "joint_inverse_volume_order": 4,
+  "unsuppressed_normal_D_types": 3,
+  "extra_normal_D_types_at_order_one": 6,
+  "collisions": {
+    "full_R1_anticommutator_Clifford_words": 99,
+    "columns_per_word": 32,
+    "T_minimum_nonvertical_slots": 2,
+    "vertical_T_pullback": 0
+  }
+}

@@ -1,0 +1,182 @@
+[
+ {
+  "quartic": [
+   0,
+   1,
+   2
+  ],
+  "marked": 4,
+  "radial_lower_bound": 7,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   0,
+   1,
+   2
+  ],
+  "marked": 5,
+  "radial_lower_bound": 7,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   0,
+   1,
+   2
+  ],
+  "marked": 6,
+  "radial_lower_bound": 7,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   3,
+   4,
+   5
+  ],
+  "marked": 4,
+  "radial_lower_bound": 6,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   3,
+   4,
+   5
+  ],
+  "marked": 5,
+  "radial_lower_bound": 6,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   3,
+   4,
+   6
+  ],
+  "marked": 4,
+  "radial_lower_bound": 6,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   3,
+   4,
+   6
+  ],
+  "marked": 6,
+  "radial_lower_bound": 6,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   3,
+   5,
+   6
+  ],
+  "marked": 5,
+  "radial_lower_bound": 6,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   3,
+   5,
+   6
+  ],
+  "marked": 6,
+  "radial_lower_bound": 6,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   4,
+   5,
+   6
+  ],
+  "marked": 4,
+  "radial_lower_bound": 6,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   4,
+   5,
+   6
+  ],
+  "marked": 5,
+  "radial_lower_bound": 6,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "quartic": [
+   4,
+   5,
+   6
+  ],
+  "marked": 6,
+  "radial_lower_bound": 6,
+  "fixture": [
+   2,
+   3,
+   5,
+   7
+  ]
+ }
+]

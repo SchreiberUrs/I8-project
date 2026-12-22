@@ -1,0 +1,8 @@
+legs (1 forms, 3 vectors): (delta_V delta_F + delta_F delta_V) f = 0 and delta_F delta_F f = 0 for 4 of 4 monomials
+legs (1 forms, 4 vectors): (delta_V delta_F + delta_F delta_V) f = 0 and delta_F delta_F f = 0 for 4 of 4 monomials
+legs (2 forms, 3 vectors): (delta_V delta_F + delta_F delta_V) f = 0 and delta_F delta_F f = 0 for 4 of 4 monomials
+legs (3 forms, 2 vectors): (delta_V delta_F + delta_F delta_V) f = 0 and delta_F delta_F f = 0 for 4 of 4 monomials
+
+real	0m30.338s
+user	0m30.063s
+sys	0m0.028s

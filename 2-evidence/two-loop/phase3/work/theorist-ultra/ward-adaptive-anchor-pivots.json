@@ -1,0 +1,171 @@
+{
+  "input_sha256": {
+    "ward_adaptive_anchor_pivots.py": "4aa6ab1d593676a83b9ac250715a6270d7d4a7a6c643cc24681818dac8a3d610"
+  },
+  "pivot_pairs": 924,
+  "nonzero_pairs": 384,
+  "flavour_weights": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      -1
+    ]
+  ],
+  "complementary_hard_states": {
+    "H4": [
+      {
+        "bits": 0,
+        "normal_doubled": 4,
+        "tangent_doubled": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "bits": 255,
+        "normal_doubled": -4,
+        "tangent_doubled": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "H0": [
+      {
+        "bits": 15,
+        "normal_doubled": 0,
+        "tangent_doubled": [
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "bits": 240,
+        "normal_doubled": 0,
+        "tangent_doubled": [
+          -4,
+          0,
+          0
+        ]
+      }
+    ],
+    "C2": [
+      {
+        "bits": 3,
+        "normal_doubled": 2,
+        "tangent_doubled": [
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "bits": 252,
+        "normal_doubled": -2,
+        "tangent_doubled": [
+          -2,
+          -2,
+          0
+        ]
+      }
+    ],
+    "C0": [
+      {
+        "bits": 23,
+        "normal_doubled": 0,
+        "tangent_doubled": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "bits": 232,
+        "normal_doubled": 0,
+        "tangent_doubled": [
+          -2,
+          -2,
+          -2
+        ]
+      }
+    ],
+    "S3": [
+      {
+        "bits": 1,
+        "normal_doubled": 3,
+        "tangent_doubled": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "bits": 254,
+        "normal_doubled": -3,
+        "tangent_doubled": [
+          -1,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "S1": [
+      {
+        "bits": 7,
+        "normal_doubled": 1,
+        "tangent_doubled": [
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "bits": 248,
+        "normal_doubled": -1,
+        "tangent_doubled": [
+          -3,
+          -1,
+          -1
+        ]
+      }
+    ]
+  }
+}

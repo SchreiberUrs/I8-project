@@ -1,0 +1,107 @@
+{
+  "route": "direct undressed Gram descent; filter simultaneous leading physical outputs by high projection",
+  "ambient_high": 403,
+  "ambient_angular_two": 2231,
+  "rotation_on_high_zero_values": 1446,
+  "prior_scalar": 38,
+  "prior_nonscalar": {
+    "110": 72,
+    "220": 482,
+    "310": 112,
+    "400": 70
+  },
+  "later_value_ranks": {
+    "321": 445,
+    "330": 103,
+    "411": 99,
+    "422": 17,
+    "440": 8
+  },
+  "positive_raw_ceiling": 7,
+  "simultaneous_leading_outputs_at_most": 1188,
+  "no_contact_subtraction_bound": 1195,
+  "joint_contact_rank_lower": 653,
+  "diagonal_blocks": {
+    "1009": {
+      "scalar": [
+        19,
+        357
+      ],
+      "alternating": [
+        126,
+        965
+      ],
+      "square": [
+        161,
+        865
+      ],
+      "hook": [
+        228,
+        49
+      ],
+      "historical": [
+        119,
+        584
+      ]
+    },
+    "1013": {
+      "scalar": [
+        19,
+        694
+      ],
+      "alternating": [
+        126,
+        952
+      ],
+      "square": [
+        161,
+        941
+      ],
+      "hook": [
+        228,
+        997
+      ],
+      "historical": [
+        119,
+        44
+      ]
+    }
+  },
+  "remaining_leading_ceiling": 535,
+  "seven_field_upper": 542,
+  "rigid_lower": 5,
+  "lower_image_lower": 5,
+  "after_all_lower_changes_upper": 537,
+  "old_bounds": {
+    "1472": "numerical inequality re-derived; original right-inverse proof fails",
+    "756": "numerical inequality re-derived; old proof withdrawn",
+    "102": "unproved",
+    "33": "unproved",
+    "13": "unproved"
+  },
+  "single_gram_existence": "open on the tested proof route",
+  "independent_geometric_inputs": [
+    "regular fixed-six-plane primitive",
+    "regular hard-pair local eleven-dimensional primitive",
+    "five-plane section and Fourier parity upper estimates",
+    "successive Taylor and normality/Euler extension comparison"
+  ],
+  "inputs": {
+    "B11_bound.py": "83bab4fbae98120a70495a504011eccb05062649607476d4581f5c86f4f3c1f6",
+    "B11-value-rank-prior.json": "0c5ab6482eff1c0bae9a181364cde78292dd8587788f5f24bbd26c33088235f7",
+    "B11-value-rank-later.json": "9017c2fbc1e640b391305939c0a1bbe01ae2d7385d7a4c9209a6aa9d0c7440eb",
+    "B11-geometry.json": "1fc3dfa6cd6ed2f5e0cec9902e15dc647beb08644e9cd81fffc6fb68e8038237",
+    "B11_restore.py": "57d5b519d8f6327c9d9929f1c8a18924c0a3e62bf8046a77226dccd69e812cea",
+    "B11_value_rank.py": "2ad2d6f4ee3f90c7b7397a6cae65a86a14b2c807adb102eccf52a4fdcb5ed18f",
+    "B5_fourspan_scalar.py": "1be9501bbc447bf686be05fc1969d603ba0ebcf09f6cce00abfeb55f53b9480a",
+    "B11_true_contacts.py": "24512d37f172b1ff41aa9fa947874014e2a4d31ef6fb103c68ecea49f0dcddd2",
+    "B11-true-contacts-1009.json": "add297d2436d6b261dc8c875ffcff1982f64b89c11ac50f68e2a2e0cdae782a8",
+    "B11-true-matrices-1009.npz": "0de5251ff00f5ac77a6a11d341d16f1237ca6f59812cafe73677b70889dfcaa1",
+    "B11-true-contacts-1013.json": "f24b5713ffb2fbcac53cfa363308c30603640bfd927b8a477c8d404f33da604d",
+    "B11-true-matrices-1013.npz": "cb7314615350ddb0ea6e255e03315ffd202ba2c64b3b17e8f239dcc3469d1495",
+    "REPORT-note9.md": "bc02bec7ee836a9f214ec30a70d4a5ec08b1ac625eb8b5267f43cd313f748fac",
+    "replay_cluster_five.log": "fde39990f1096f7d8fafa927e6728f402fbb0f166146845db2cc98080d0ed685",
+    "replay_000.log": "2e8715e7ae05e5f945b36db2ca1749780e062a87c52f888b52d38739b0e93503",
+    "REPORT-B-0007.md": "6b297e48e9ff627af3a49535912eb0c6e0ba4173473acafc691985502099c3e8"
+  }
+}

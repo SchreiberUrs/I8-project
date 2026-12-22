@@ -1,0 +1,10 @@
+block a = 2: 823 nonzero symmetrized monomials sampled; rank history [(134, 82), (276, 83), (413, 83), (549, 83), (687, 83), (823, 83)]
+dim C_2 = 83   (8 s)
+delta_V on C_2 at 143 seven-leg points: rank 80; dim ker delta_V = 3   (11 s)
+c_0([F,F], V^5) nonzero for the three classes: [True, True, True]
+rank [delta_V C_2 | c_0 terms] = 83, against 80: of the 3 classes of the block a = 0, 0 combination(s) pass the first extension condition
+seconds: 14
+
+real	0m13.650s
+user	0m13.326s
+sys	0m0.026s

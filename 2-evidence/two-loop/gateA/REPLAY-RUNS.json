@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-17",
+  "timezone": "Asia/Dubai",
+  "python": "3.12.14",
+  "scope": "Observed classical replay results; no quantum detector or absolute normalization certificate",
+  "core": {
+    "status": "passed",
+    "transcript": "EXACT-RECEIPT.json: public_replay",
+    "exact_upper_zeros": 430,
+    "source_mod1009": 950
+  },
+  "physical": {
+    "status": "passed",
+    "lower_spin_cancellations": 360,
+    "homogeneous_ward_equations": 1299,
+    "lower_minor_size": 1179,
+    "gauge_charts": 102,
+    "mass_evaluations": 17136,
+    "clifford_comparisons": 720,
+    "distinct_roots": 501,
+    "order_assignments": 2004,
+    "mixed_rows": 262,
+    "daughter_frames": 176080,
+    "weighted_evaluations": 153368,
+    "physical_source_mod1009": 950,
+    "specified_trial_mod1009": 320,
+    "cubic_entries": 206194,
+    "separate_reference_mod1009": [991, 18],
+    "exact_relative_zeros": 419,
+    "exact_lift_zeros": 11
+  },
+  "kernel": {
+    "status": "passed",
+    "upper_bound_and_attainment": 430,
+    "marked_affine_defect_bound": 1383,
+    "raw_volume_columns_checked": 428,
+    "pure_parent_plane_minor_mod1009": 403,
+    "different_eleven_block_minor_mod1009": 114,
+    "different_eleven_block_exact_determinant": "-906142259425453277184/37"
+  },
+  "ward_ablation": {
+    "status": "passed",
+    "parent_count": 12,
+    "ward_variation": "-51960996044840",
+    "mod1009": 580,
+    "physical_exact_counterterm_lift_established": false,
+    "transcript": "ABLATION-REPLAY.txt"
+  },
+  "initial_environment_failures": [
+    "physical replay initially lacked python-flint; the d1_residual fallback was unavailable",
+    "scratch dependency import under sandbox could not access installed files; authorized unsandboxed replay passed",
+    "one temporary ablation extraction was denied under sandbox; authorized scratch-only replay passed"
+  ],
+  "dependency_installation": "python-flint 0.9.0 in disposable scratch only",
+  "loops_computed": false,
+  "helper_agents_used": false,
+  "public_release_modified": false
+}

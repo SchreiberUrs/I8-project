@@ -1,0 +1,9 @@
+block a = 4, six legs (4 forms, 2 vectors), degree 13: dim C = 70; sampling [(110, 70), (222, 70), (331, 70), (441, 70)]   (7 s)
+  delta_V at seven legs: rank 69; dim ker delta_V = 1   (77 s)
+  five legs (4 forms, 1 vectors), degree 12: dim C = 1; rank of delta_V into six legs = 1   (83 s)
+  RESULT block a = 4:  dim H(delta_V) = 70 - 69 - 1 = 0
+  seconds: 83
+
+real	1m22.940s
+user	1m20.574s
+sys	0m0.047s

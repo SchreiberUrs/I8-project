@@ -1,0 +1,13 @@
+{
+  "directions": [
+    0,
+    52,
+    66
+  ],
+  "elapsed_seconds": 141.47501240001293,
+  "native_direction_seconds": {
+    "0": 37.28,
+    "52": 25.47,
+    "66": 73.01
+  }
+}

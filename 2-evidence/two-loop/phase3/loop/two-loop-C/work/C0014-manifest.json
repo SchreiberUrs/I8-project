@@ -1,0 +1,29 @@
+{
+ "instruction": "INSTR-C-0014",
+ "prime": 1048573,
+ "files": {
+  "work/C0014_avgP.py": "077020324773835143232dafae4b3865458e0f840368e81c27a1bcd762c5c08f",
+  "work/C0014_b3.py": "21df38abc3bc61f257538aae5f008f6fe378cadc63ae162aef1f4df9ed1bcd15",
+  "work/C0014_deriv.py": "23717ff070b18dd7ea1ef78444e486a82aa3e3cba65e204b508365c860d902f0",
+  "work/C0014_dirpred.py": "6cb4f2aaa8c88e6fcf0edb7f1c7c763b514b649d0b996c7f7fc59eee0b32e845",
+  "work/C0014_dirtest.py": "9670fa05062cffd2bd8abe6f2c59bb1026e7324c8e94ec47300a1607cd1fd249",
+  "work/C0014_e3theta_fit.py": "5b2925194aab5730e0b30ee6f6795871538b5ce174a900d3e15db692413df2d9",
+  "work/C0014_wall.py": "f258d3fb283a8798cce55465f438c102aa8d2b8316eebb904ec6a26051a47028",
+  "work/C0014-avgP.json": "1fa0a312d56535b61ffa25ef53b1bcdf44cdb702a26e992493f3b75e92ee89fe",
+  "work/C0014-b3.json": "52c76b44ca41a9984542047e15d7b5a35a3e40899f83978eb34351ec0be61100",
+  "work/C0014-deriv.json": "fcff7481b311b078629f9b1cda6fbfaee64da6717b293cb98bc40a8ec2568602",
+  "work/C0014-dirpred.json": "3707a81bf8a0f7851815c7c93a762d9d194885d45775220074a59827267c56e3",
+  "work/C0014-dirtest-lor-c13.json": "aaa1aaf8ea2bd97afc22835e777f49e3c91177627f284533bd3044b8829487f5",
+  "work/C0014-dirtest-lor.json": "f1cd74e187a5941862ea0e6dff40028726d54cf8573fcba24c571bd15a509609",
+  "work/C0014-e3theta-fit-t7.json": "0d88d81e058abc24d3d79ddfd213268201bcdc5dac152f61cbf35207e5f4a758",
+  "work/C0014-wall.json": "c3d63d7068f18b91ab8a86ab9160174f85bda910881fca786b24bd389f08d14d",
+  "work/C0013-e3theta-t7-odd.json": "f2034d62d8493acb4acd5d217503a260ed8d2b49e221cc68d3a6c0af48b8d71e",
+  "work/C0013-e3theta-t7-even.json": "6f2643a451d7e84e8cb18e4e2fb8c037fa7fc8e677f5c00646a0d34d211fbe0d",
+  "work/C0013-e3theta-t7-s13.json": "1e8274f9fda9afc0d8cebe8190b06c414e60ced355264484fc7ad55c53e10543",
+  "outbox/NOTE-C-0014-1.md": "c2549265ac328d8d9521e36e4470f07aa056e5ecab3fc0c2e88face55fb631ea",
+  "outbox/NOTE-C-0014-2.md": "95e55f0f19551f2f2282f66f6873e968f878de368edd6b126fcd6ccc4c5dbd67",
+  "outbox/NOTE-C-0014-3.md": "58a5a1be790a183fa83ee030ac64724402050e0ce086e4e28e12fefe6fa98859",
+  "outbox/NOTE-C-0014-4.md": "f10026fab91f3efb3f1f861171f68af6a7d44c0dca9080459adde69e40754dce"
+ },
+ "note": "REPORT-C-0014.md is listed by hash in the parked handoff"
+}

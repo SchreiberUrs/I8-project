@@ -1,0 +1,17 @@
+start p1p2 gauge1 a 00:01:31
+x|y|None deg 4 points 300 index [1, 0, 0, 1, 1] terms 100 maxbits 25 primes 2 105s 00:03:16
+x|A|None deg 6 points 1732 index [1, 1, 0, 1, 1] terms 508 maxbits 32 primes 2 431s 00:08:43
+x|C|None deg 6 points 1732 index [1, 0, 1, 1, 1] terms 311 maxbits 25 primes 2 549s 00:10:40
+y|A|None deg 6 points 1732 index [1, 1, 1, 0, 1] terms 381 maxbits 32 primes 2 788s 00:14:39
+y|C|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 362 maxbits 25 primes 2 899s 00:16:30
+A|x|None deg 6 points 1732 index [1, 1, 1, 0, 1] terms 389 maxbits 32 primes 2 1166s 00:20:57
+A|y|None deg 6 points 1732 index [1, 1, 0, 1, 1] terms 516 maxbits 32 primes 2 1424s 00:25:15
+A|A|(1, 2) two-prime CRT failed verification: adding a third prime
+A|A|(1, 2) deg 8 points 7330 index [1, 2, 0, 1, 1] terms 1592 maxbits 40 primes 3 2271s 00:39:22
+A|B|None deg 8 points 7330 index [1, 1, 1, 1, 1] terms 2409 maxbits 39 primes 2 2789s 00:48:00
+A|C|None deg 8 points 7330 index [1, 1, 1, 1, 1] terms 1686 maxbits 32 primes 2 3170s 00:54:21
+B|B|(1, 2) two-prime CRT failed verification: adding a third prime
+B|B|(1, 2) deg 8 points 7330 index [0, 1, 1, 2, 1] terms 1786 maxbits 40 primes 3 3959s 01:07:30
+C|A|None deg 8 points 7330 index [1, 1, 1, 1, 1] terms 1595 maxbits 32 primes 2 4313s 01:13:25
+C|C|(1, 2) deg 8 points 7330 index [1, 0, 2, 1, 1] terms 672 maxbits 26 primes 2 4405s 01:14:56
+wrote d6_numer_p1p2_gauge1_a.json sha256: b6fb1265784c478c73958ada6c56a829761145bae54e66a71ca7da97d2b332c8

@@ -1,0 +1,19 @@
+$ cd work/audit-two-loop-strategy && <python3.12> -B -X utf8 audit_evidence.py
+# exit 1, 0.2 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/work/audit-two-loop-strategy/audit_evidence.py", line 257, in <module>
+    print(json.dumps(run(),indent=2))
+                     ^^^^^
+  File "<phase3>/work/audit-two-loop-strategy/audit_evidence.py", line 252, in run
+    "complete_higher":higher(old,fill), "raised_mark_only_shift":str(Q(251904,42*53248)),
+                      ^^^^^^^^^^^^^^^^
+  File "<phase3>/work/audit-two-loop-strategy/audit_evidence.py", line 176, in higher
+    verify_input_hashes(raw["inputs"])
+  File "<phase3>/work/audit-two-loop-strategy/audit_evidence.py", line 31, in verify_input_hashes
+    assert candidates and any(sha256(x.read_bytes()).hexdigest() == want for x in candidates), name
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: B6_orbit_native.dll
+

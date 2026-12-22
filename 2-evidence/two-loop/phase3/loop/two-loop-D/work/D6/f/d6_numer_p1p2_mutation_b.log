@@ -1,0 +1,9 @@
+start p1p2 mutation b 01:10:46
+x|B|None deg 6 points 1732 index [1, 0, 1, 1, 1] terms 535 maxbits 32 primes 2 324s 01:16:10
+y|x|None deg 4 points 300 index [0, 1, 1, 0, 1] terms 83 maxbits 25 primes 2 453s 01:18:19
+y|B|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 605 maxbits 31 primes 2 999s 01:27:25
+B|x|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 613 maxbits 32 primes 2 1280s 01:32:05
+B|y|None deg 6 points 1732 index [1, 0, 1, 1, 1] terms 543 maxbits 32 primes 2 1557s 01:36:42
+C|x|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 365 maxbits 25 primes 2 1658s 01:38:23
+C|y|None deg 6 points 1732 index [1, 0, 1, 1, 1] terms 314 maxbits 25 primes 2 1762s 01:40:08
+wrote d6_numer_p1p2_mutation_b.json sha256: b3b1600deeee9bec69b9cc166e49ca34a0a020f5695a1cf6ad1e8db6843808c6

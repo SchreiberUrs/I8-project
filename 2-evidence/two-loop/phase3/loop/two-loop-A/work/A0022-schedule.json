@@ -1,0 +1,520 @@
+{
+  "per_arity": {
+    "4": {
+      "arity": 4,
+      "old_total": 2,
+      "new_total": 2,
+      "zero_jet_full": 2,
+      "three_plane_restriction_kernel_with_jets": 0,
+      "three_plane_intrinsic": 2,
+      "above_three": 2,
+      "above_four": 2,
+      "above_five": 2,
+      "positive_jets": 0
+    },
+    "5": {
+      "arity": 5,
+      "old_total": 7,
+      "new_total": 7,
+      "zero_jet_full": 11,
+      "three_plane_restriction_kernel_with_jets": 2,
+      "three_plane_intrinsic": 8,
+      "above_three": 7,
+      "above_four": 6,
+      "above_five": 6,
+      "positive_jets": 0
+    },
+    "6": {
+      "arity": 6,
+      "old_total": 214,
+      "new_total": 206,
+      "zero_jet_full": 208,
+      "three_plane_restriction_kernel_with_jets": 66,
+      "three_plane_intrinsic": 155,
+      "above_three": 129,
+      "above_four": 85,
+      "above_five": 83,
+      "positive_jets": 6
+    },
+    "7": {
+      "arity": 7,
+      "old_total": 4629,
+      "new_total": 4201,
+      "zero_jet_full": 4119,
+      "three_plane_restriction_kernel_with_jets": 2104,
+      "three_plane_intrinsic": 2663,
+      "above_three": 2755,
+      "above_four": 1335,
+      "above_five": 1143,
+      "positive_jets": 449
+    },
+    "8": {
+      "arity": 8,
+      "old_total": 137062,
+      "new_total": 112991,
+      "zero_jet_full": 117259,
+      "three_plane_restriction_kernel_with_jets": 56747,
+      "three_plane_intrinsic": 76618,
+      "above_three": 65688,
+      "above_four": 28796,
+      "above_five": 18058,
+      "positive_jets": 17224
+    },
+    "9": {
+      "arity": 9,
+      "old_total": 3291078,
+      "new_total": 2629334,
+      "zero_jet_full": 2852006,
+      "three_plane_restriction_kernel_with_jets": 1130745,
+      "three_plane_intrinsic": 1923140,
+      "above_three": 1242470,
+      "above_four": 527324,
+      "above_five": 252293,
+      "positive_jets": 391367
+    }
+  },
+  "total": 2746742,
+  "single_threshold_kernel_caps": {
+    "3,2": 1250879,
+    "3,4": 2137317,
+    "3,6": 2701326,
+    "4,2": 557549,
+    "4,4": 2137317,
+    "4,6": 2701326,
+    "5,2": 269739,
+    "5,4": 2137317,
+    "5,6": 2701326,
+    "6,2": 4483,
+    "6,4": 2137317,
+    "6,6": 2701326,
+    "7,2": 0,
+    "7,4": 2137317,
+    "7,6": 2701326
+  },
+  "results": {
+    "angular,ordinary": {
+      "seconds": 6336741057843404.0,
+      "lower": 5808817620687929.0,
+      "upper": 520772939010004.9,
+      "tomography": 1415077883823.0425,
+      "rank_and_weight_steps": [
+        {
+          "rank": 3,
+          "boost": 2,
+          "per_row": 1274957592.1707163,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 1250879,
+          "rows_at_full_budget": 1495863,
+          "cell": 1907161888697264.2
+        },
+        {
+          "rank": 4,
+          "boost": 2,
+          "per_row": 1363323623.4898515,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 557549,
+          "rows_at_full_budget": 693330,
+          "cell": 945233167874218.8
+        },
+        {
+          "rank": 5,
+          "boost": 2,
+          "per_row": 4074936096.384495,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 269739,
+          "rows_at_full_budget": 287810,
+          "cell": 1172807357900421.5
+        },
+        {
+          "rank": 6,
+          "boost": 2,
+          "per_row": 6607511349.41846,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 4483,
+          "rows_at_full_budget": 265256,
+          "cell": 1752682030501343.0
+        },
+        {
+          "rank": 7,
+          "boost": 2,
+          "per_row": 6900106115.2533455,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 0,
+          "rows_at_full_budget": 4483,
+          "cell": 30933175714680.746
+        }
+      ],
+      "total_support": 2746742
+    },
+    "angular,boost": {
+      "seconds": 6198493815965653.0,
+      "lower": 5670570378810178.0,
+      "upper": 520772939010004.9,
+      "tomography": 1415077883823.0425,
+      "rank_and_weight_steps": [
+        {
+          "rank": 3,
+          "boost": 10,
+          "per_row": 354192001.9804238,
+          "maximum_outer": "9,0,0",
+          "quartet": "metric",
+          "remaining": 2746720,
+          "rows_at_full_budget": 22,
+          "cell": 7792224043.569324
+        },
+        {
+          "rank": 3,
+          "boost": 8,
+          "per_row": 723802197.8444624,
+          "maximum_outer": "1,4,4",
+          "quartet": "form",
+          "remaining": 2745730,
+          "rows_at_full_budget": 990,
+          "cell": 716564175866.0178
+        },
+        {
+          "rank": 3,
+          "boost": 6,
+          "per_row": 986856396.0650845,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 2701326,
+          "rows_at_full_budget": 44404,
+          "cell": 43820371410874.01
+        },
+        {
+          "rank": 3,
+          "boost": 4,
+          "per_row": 1160863665.5891192,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 2137317,
+          "rows_at_full_budget": 564009,
+          "cell": 654737555165253.5
+        },
+        {
+          "rank": 3,
+          "boost": 2,
+          "per_row": 1274957592.1707163,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 1012117,
+          "rows_at_full_budget": 1125200,
+          "cell": 1434582282710490.0
+        },
+        {
+          "rank": 4,
+          "boost": 2,
+          "per_row": 1363323623.4898515,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 557549,
+          "rows_at_full_budget": 454568,
+          "cell": 619723292882534.8
+        },
+        {
+          "rank": 5,
+          "boost": 2,
+          "per_row": 4074936096.384495,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 269738,
+          "rows_at_full_budget": 287811,
+          "cell": 1172811432836517.8
+        },
+        {
+          "rank": 6,
+          "boost": 8,
+          "per_row": 4749169290.324643,
+          "maximum_outer": "1,4,4",
+          "quartet": "form",
+          "remaining": 269690,
+          "rows_at_full_budget": 48,
+          "cell": 227960125935.5829
+        },
+        {
+          "rank": 6,
+          "boost": 6,
+          "per_row": 5320468949.85426,
+          "maximum_outer": "1,4,4",
+          "quartet": "form",
+          "remaining": 265526,
+          "rows_at_full_budget": 4164,
+          "cell": 22154432707193.14
+        },
+        {
+          "rank": 7,
+          "boost": 6,
+          "per_row": 5332264406.374313,
+          "maximum_outer": "1,4,4",
+          "quartet": "form",
+          "remaining": 265477,
+          "rows_at_full_budget": 49,
+          "cell": 261280955912.34137
+        },
+        {
+          "rank": 6,
+          "boost": 4,
+          "per_row": 6045303346.926888,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 205869,
+          "rows_at_full_budget": 59608,
+          "cell": 360348441903617.94
+        },
+        {
+          "rank": 7,
+          "boost": 4,
+          "per_row": 6499958642.051387,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 204869,
+          "rows_at_full_budget": 1000,
+          "cell": 6499958642051.387
+        },
+        {
+          "rank": 6,
+          "boost": 2,
+          "per_row": 6607511349.41846,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 3434,
+          "rows_at_full_budget": 201435,
+          "cell": 1330984048670107.5
+        },
+        {
+          "rank": 7,
+          "boost": 2,
+          "per_row": 6900106115.2533455,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 0,
+          "rows_at_full_budget": 3434,
+          "cell": 23694964399779.99
+        }
+      ],
+      "total_support": 2746742
+    },
+    "direct,ordinary": {
+      "seconds": 6544034125758804.0,
+      "lower": 6017454576142326.0,
+      "upper": 520844129354831.4,
+      "tomography": 0,
+      "rank_and_weight_steps": [
+        {
+          "rank": 3,
+          "boost": 2,
+          "per_row": 1326985221.0039563,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 1250879,
+          "rows_at_full_budget": 1495863,
+          "cell": 1984988093646641.0
+        },
+        {
+          "rank": 4,
+          "boost": 2,
+          "per_row": 1415403625.4820714,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 557549,
+          "rows_at_full_budget": 693330,
+          "cell": 981341795655484.6
+        },
+        {
+          "rank": 5,
+          "boost": 2,
+          "per_row": 4280570190.148181,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 269739,
+          "rows_at_full_budget": 287810,
+          "cell": 1231990906426548.0
+        },
+        {
+          "rank": 6,
+          "boost": 2,
+          "per_row": 6737891074.6645775,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 4483,
+          "rows_at_full_budget": 265256,
+          "cell": 1787266034901227.2
+        },
+        {
+          "rank": 7,
+          "boost": 2,
+          "per_row": 7108575844.841736,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 0,
+          "rows_at_full_budget": 4483,
+          "cell": 31867745512425.5
+        }
+      ],
+      "total_support": 2746742
+    },
+    "direct,boost": {
+      "seconds": 6366070193240656.0,
+      "lower": 5839490643624178.0,
+      "upper": 520844129354831.4,
+      "tomography": 0,
+      "rank_and_weight_steps": [
+        {
+          "rank": 3,
+          "boost": 10,
+          "per_row": 354192001.9804238,
+          "maximum_outer": "9,0,0",
+          "quartet": "metric",
+          "remaining": 2746720,
+          "rows_at_full_budget": 22,
+          "cell": 7792224043.569324
+        },
+        {
+          "rank": 3,
+          "boost": 8,
+          "per_row": 723802197.8444624,
+          "maximum_outer": "1,4,4",
+          "quartet": "form",
+          "remaining": 2745730,
+          "rows_at_full_budget": 990,
+          "cell": 716564175866.0178
+        },
+        {
+          "rank": 3,
+          "boost": 6,
+          "per_row": 986867124.2295698,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 2701326,
+          "rows_at_full_budget": 44404,
+          "cell": 43820847784289.82
+        },
+        {
+          "rank": 3,
+          "boost": 4,
+          "per_row": 1160996151.644318,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 2137317,
+          "rows_at_full_budget": 564009,
+          "cell": 654812278492760.2
+        },
+        {
+          "rank": 3,
+          "boost": 2,
+          "per_row": 1326985221.0039563,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 1012117,
+          "rows_at_full_budget": 1125200,
+          "cell": 1493123770673651.8
+        },
+        {
+          "rank": 4,
+          "boost": 2,
+          "per_row": 1415403625.4820714,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 557549,
+          "rows_at_full_budget": 454568,
+          "cell": 643397195228134.2
+        },
+        {
+          "rank": 5,
+          "boost": 2,
+          "per_row": 4280570190.148181,
+          "maximum_outer": "3,2,4",
+          "quartet": "mixed",
+          "remaining": 269738,
+          "rows_at_full_budget": 287811,
+          "cell": 1231995186996738.0
+        },
+        {
+          "rank": 6,
+          "boost": 8,
+          "per_row": 4749169290.324643,
+          "maximum_outer": "1,4,4",
+          "quartet": "form",
+          "remaining": 269690,
+          "rows_at_full_budget": 48,
+          "cell": 227960125935.5829
+        },
+        {
+          "rank": 6,
+          "boost": 6,
+          "per_row": 5320575096.381203,
+          "maximum_outer": "1,4,4",
+          "quartet": "form",
+          "remaining": 265526,
+          "rows_at_full_budget": 4164,
+          "cell": 22154874701331.33
+        },
+        {
+          "rank": 7,
+          "boost": 6,
+          "per_row": 5332384586.542087,
+          "maximum_outer": "1,4,4",
+          "quartet": "form",
+          "remaining": 265477,
+          "rows_at_full_budget": 49,
+          "cell": 261286844740.56226
+        },
+        {
+          "rank": 6,
+          "boost": 4,
+          "per_row": 6052901663.873025,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 205869,
+          "rows_at_full_budget": 59608,
+          "cell": 360801362380143.25
+        },
+        {
+          "rank": 7,
+          "boost": 4,
+          "per_row": 6513585920.296483,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 204869,
+          "rows_at_full_budget": 1000,
+          "cell": 6513585920296.483
+        },
+        {
+          "rank": 6,
+          "boost": 2,
+          "per_row": 6737891074.6645775,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 3434,
+          "rows_at_full_budget": 201435,
+          "cell": 1357247088625059.2
+        },
+        {
+          "rank": 7,
+          "boost": 2,
+          "per_row": 7108575844.841736,
+          "maximum_outer": "0,9,0",
+          "quartet": "form",
+          "remaining": 0,
+          "rows_at_full_budget": 3434,
+          "cell": 24410849451186.52
+        }
+      ],
+      "total_support": 2746742
+    }
+  },
+  "period_setup": [
+    2696187092534.738,
+    2793213921103.3105,
+    125906914130.1874,
+    111648143428.54794,
+    8464190450.638208
+  ],
+  "seconds": 0.2044539999915287
+}

@@ -1,0 +1,20 @@
+{"wt": [-2, 0, 2], "out_terms": 46, "prior_vectors": 6, "prior_rank": 5, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [-2, 1, 1], "out_terms": 84, "prior_vectors": 7, "prior_rank": 6, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [-2, 2, 0], "out_terms": 46, "prior_vectors": 6, "prior_rank": 5, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [-1, -1, 2], "out_terms": 84, "prior_vectors": 7, "prior_rank": 6, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [-1, 0, 1], "out_terms": 240, "prior_vectors": 23, "prior_rank": 18, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [-1, 1, 0], "out_terms": 240, "prior_vectors": 23, "prior_rank": 18, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [-1, 2, -1], "out_terms": 84, "prior_vectors": 7, "prior_rank": 6, "total_outside_prior_span": 0, "later_outside_prior_span": 0, "col": 0}
+{"wt": [0, -2, 2], "out_terms": 46, "prior_vectors": 6, "prior_rank": 5, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [0, -1, 1], "out_terms": 240, "prior_vectors": 23, "prior_rank": 18, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [0, 0, 0], "out_terms": 390, "prior_vectors": 45, "prior_rank": 32, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [0, 1, -1], "out_terms": 240, "prior_vectors": 23, "prior_rank": 18, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [0, 2, -2], "out_terms": 46, "prior_vectors": 6, "prior_rank": 5, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [1, -2, 1], "out_terms": 84, "prior_vectors": 7, "prior_rank": 6, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [1, -1, 0], "out_terms": 240, "prior_vectors": 23, "prior_rank": 18, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [1, 0, -1], "out_terms": 240, "prior_vectors": 23, "prior_rank": 18, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [1, 1, -2], "out_terms": 84, "prior_vectors": 7, "prior_rank": 6, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [2, -2, 0], "out_terms": 46, "prior_vectors": 6, "prior_rank": 5, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [2, -1, -1], "out_terms": 84, "prior_vectors": 7, "prior_rank": 6, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+{"wt": [2, 0, -2], "out_terms": 38, "prior_vectors": 6, "prior_rank": 5, "total_outside_prior_span": 1, "later_outside_prior_span": 1, "col": 0}
+weights where B_hi(T-part) is outside the prior span (cluster rows nonzero): [(0, (-2, 0, 2)), (0, (-2, 1, 1)), (0, (-2, 2, 0)), (0, (-1, -1, 2)), (0, (-1, 0, 1)), (0, (-1, 1, 0)), (0, (0, -2, 2)), (0, (0, -1, 1)), (0, (0, 0, 0)), (0, (0, 1, -1)), (0, (0, 2, -2)), (0, (1, -2, 1)), (0, (1, -1, 0)), (0, (1, 0, -1)), (0, (1, 1, -2)), (0, (2, -2, 0)), (0, (2, -1, -1)), (0, (2, 0, -2))]

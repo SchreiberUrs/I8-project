@@ -1,0 +1,44 @@
+{
+  "flag": [
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      5,
+      -3
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "angular_attachments": 60,
+  "actual_mass_partitions": 600,
+  "field_partition_values": 1020,
+  "finite_and_residue_by_mark": {
+    "3": [
+      "0",
+      "0"
+    ],
+    "4": [
+      "-40006736/3",
+      "0"
+    ],
+    "5": [
+      "48400240/3",
+      "0"
+    ],
+    "6": [
+      "-2469600",
+      "0"
+    ]
+  },
+  "ordered_inner": "984704/3",
+  "residue": "0",
+  "contribution_to_a_plus_b_plus_c": "-1256/15"
+}

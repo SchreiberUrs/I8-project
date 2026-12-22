@@ -1,0 +1,20 @@
+{
+ "primes": [
+  67108859
+ ],
+ "modular": {
+  "67108859": {
+   "c": 40501245,
+   "failing_conditions": 0,
+   "label": "s3-run/results/s3_result.json",
+   "even_sum_in_kernel": true,
+   "c_two_orientation": 40501245,
+   "frozen_c": 40501245
+  }
+ },
+ "bound": "53249157199923447662626928276275200000",
+ "D_X": "15559084148402995200000",
+ "modulus_bits": 26,
+ "twice_bound_bits": 127,
+ "verdict": "modulus insufficient"
+}

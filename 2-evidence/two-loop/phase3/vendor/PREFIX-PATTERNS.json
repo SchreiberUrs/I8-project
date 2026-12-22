@@ -1,0 +1,865 @@
+{
+" Q ranks ": [
+"A0009_localization.py"
+],
+" dims ": [
+"A0009_localization.py"
+],
+"extra slots ": [
+"A0009_localization.py"
+],
+"Size of the ": [
+"A0009_soft_cost.py"
+],
+"A0010-3210-rational-": [
+"A0010_Q3210.py"
+],
+"A0010-3210-all-lower-flag": [
+"A0010_Qcompact.py",
+"A0010_independent_cuts.py",
+"A0010_matrix.py",
+"A0010_verify_matrix.py",
+"A0011_ordinary.py",
+"replay_A0010.py",
+"verify_strategy.py"
+],
+"A0010-3210-compact-Q-": [
+"A0010_Qcompact.py"
+],
+"A0010-3210-rational-contacts-": [
+"A0010_Qcompact.py"
+],
+"A0010-3330-reference-": [
+"A0010_Qcontact.py",
+"A0010_Qpoles.py",
+"A0010_Qrun.py",
+"A0010_topGX.py",
+"replay_A0010.py",
+"verify_strategy.py"
+],
+"A0010-3210-GX-exchange-": [
+"A0010_Qinner.py",
+"A0010_contourcheck.py",
+"A0010_gxexchange.py",
+"A0010_verify_matrix.py",
+"A0011_ordinary.py",
+"replay_A0010.py",
+"verify_strategy.py"
+],
+"A0010-3210-toric-Q-": [
+"A0010_Qinner.py"
+],
+"A0010-3330-rational-poles-": [
+"A0010_Qpoles.py"
+],
+"A0010-3330-rational-contacts-": [
+"A0010_Qrun.py"
+],
+"Absolute 3330 wall incidence in the archived 7->5 physical sewing.\nCompare its signed residue directly against the low pure-gravity numerator\non every exceptional wall over Q, including both D5 and stu": [
+"A0010_absolute.py"
+],
+"raw@dest))\n    return L,R,row,-(v@O@c)": [
+"A0010_collision.py"
+],
+"A0010-3210-extended-flag": [
+"A0010_flags.py",
+"A0010_matrix.py"
+],
+"A0010-3210-rank-flag": [
+"A0010_flags.py",
+"A0010_rank_batch.py"
+],
+"Subsubleading soft-graviton part of the 3330 ordinary-tree detector.\nLow leg is the innermost expansion. Holomorphic spinors on that leg are\n(tau": [
+"A0010_graviton_soft.py"
+],
+"Exact bivariate first jets, over Q for small matrices and over Z for\nthe vectorized determinant contraction. Coordinates are (1,t,c,t": [
+"A0010_jets.py"
+],
+"A0010": [
+"A0010_manifest.py",
+"B6_freeze_A.py"
+],
+"A0010-contourcheck": [
+"A0010_manifest.py",
+"A0010_topwall.py",
+"A0010_verify_matrix.py"
+],
+"NOTE-B-0005-": [
+"A0010_manifest.py",
+"replay_A0006.py",
+"replay_B5.py"
+],
+"NOTE-B-0006-": [
+"A0010_manifest.py"
+],
+"Transpose the reduced ordinary-tree Ward operation into 28 soft limits.\nA source input is kept in the original high physical ideals; the row may\nextend to exterior degrees 6,7,8 before applying it since a physical Z\nalready satisfies the Spin(7) restriction at six. This is a row identity on\ncoefficients in a ": [
+"A0010_tree_row.py"
+],
+"-c0.npy": [
+"A0011_3111_low.py",
+"A0011_3111_low_poles.py"
+],
+"B6-3111-r": [
+"A0011_3111_low.py",
+"A0011_3111_low_poles.py",
+"A0011_3111_unraised_spinor.py",
+"B6_3111_verify.py",
+"B6_ordinary3111.py"
+],
+"-inner-spinor.json": [
+"A0011_3111_unraised_inner.py"
+],
+"A0011-3111-mark": [
+"A0011_3111_unraised_inner.py",
+"A0011_3111_unraised_spinor.py",
+"A0011_unraised_assembly.py"
+],
+"unit[(0,)": [
+"A0011_3111_unraised_inner.py",
+"A0011_coupled_poles.py"
+],
+"-spinor.json": [
+"A0011_3111_unraised_spinor.py",
+"A0011_unraised_assembly.py"
+],
+"record(0,(h==1)&allok,(8-h)": [
+"A0011_3111_unraised_spinor.py",
+"A0011_transverse_rows.py"
+],
+"    pre=-si": [
+"A0011_3330_low_Q.py",
+"A0011_3330_low_exchange.py"
+],
+"B6-3321-r1-c": [
+"A0011_B1_y_wall.py",
+"A0011_transverse_rows.py"
+],
+"A0011-B1-normal-all-": [
+"A0011_all_screen.py"
+],
+"A0011-B1-normal-central-": [
+"A0011_all_screen.py",
+"A0011_radial_screen.py",
+"A0011_radial_screen_v1.py"
+],
+"B6-higher-3321-localizer-": [
+"A0011_balanced.py",
+"B6_higher_localizer.py",
+"B7_longitudinal_duals.py"
+],
+"B6-two-origin-higher-": [
+"A0011_balanced.py",
+"B6_two_origin_higher.py",
+"B7_longitudinal_duals.py"
+],
+"-rational-dual-0.json": [
+"A0011_coupled_control.py",
+"A0011_minB.py",
+"audit_evidence.py",
+"replay_B6.py"
+],
+"-low-graviton.json": [
+"A0011_coupled_low.py"
+],
+"A0011-": [
+"A0011_coupled_low.py",
+"A0011_coupled_poles.py"
+],
+"The raised-k1 missing-graviton graph as one lowering of a spin-three highest tensor.\nA tilted highest positive graviton has unscaled companion r+eta": [
+"A0011_coupled_low.py"
+],
+"-low-graviton-exchange.json": [
+"A0011_coupled_poles.py"
+],
+"A0011-higher-3321-k1-B0-mark": [
+"A0011_higher_blocks.py",
+"A0011_ten.py",
+"audit_evidence.py",
+"audit_higher_contacts.py",
+"audit_higher_fill.py",
+"verify_higher_row.py"
+],
+"-Q-poles-0.json": [
+"A0011_minB.py",
+"audit_evidence.py",
+"replay_B6.py"
+],
+"-rational-reads-0.json": [
+"A0011_minB.py",
+"B6_Q_fill_check.py",
+"B6_lift_coordinates.py",
+"audit_evidence.py",
+"replay_B6.py"
+],
+"A0011-3210-ordinary-": [
+"A0011_nine.py",
+"A0011_ordinary.py",
+"audit_evidence.py"
+],
+"T.m.f4(ta,la,0)": [
+"A0011_quintic_walls.py"
+],
+"T.m.f4(ta,la,1)": [
+"A0011_quintic_walls.py"
+],
+"actual=-prod(hs)": [
+"A0011_quintic_walls.py"
+],
+"new=physical_five(LR,[[u@R for u in vv] for vv in us]);assert new[0]==0;actual=-prod(hs)": [
+"A0011_quintic_walls.py"
+],
+"if f:record(0,(h==f-1)&allok,(8-h)": [
+"A0011_transverse_rows.py"
+],
+"B6-3321-r0-c": [
+"A0011_wall_audit.py"
+],
+"A0011-higher-3321-k1-B1-y-mark": [
+"A0011_y_B1.py"
+],
+"k=(1,": [
+"A0011_y_B1.py"
+],
+"k=(sp-2,": [
+"A0011_y_B1.py"
+],
+"A0011-higher-3321-k1-B1-z6-mark": [
+"A0011_z_B1_parallel.py"
+],
+"charged": [
+"A0012_closed_shears.py"
+],
+" Pauli bubble and the remaining full theta Gaussian.\nHere all ten external fields are on the third line. k+l+q=0, with q the long\nline. At fixed proper times, k= -b": [
+"A0012_conditional_split.py"
+],
+"h=center+x": [
+"A0012_nine_plane.py"
+],
+"p_pair(t)=q-t": [
+"A0012_one_spectator.py"
+],
+"ans[0][g]+=x": [
+"A0012_parent_orbits.py"
+],
+"ans[nx][g]+=x": [
+"A0012_parent_orbits.py"
+],
+",physical": [
+"A0012_price.py"
+],
+"multiray-": [
+"A0012_price.py"
+],
+"screened-denominators-": [
+"A0012_price.py"
+],
+".json.gz": [
+"A0012_quartic_period.py",
+"A0012_quartic_polynomial.py",
+"A0012_signed_cs_word.py",
+"A0012_split_period.py",
+"A0012_split_polynomial.py"
+],
+"A0012-quartic-poly-": [
+"A0012_quartic_period.py",
+"A0012_quartic_polynomial.py"
+],
+"A0012-lower-periods-": [
+"A0012_reduced_bubble_period.py",
+"A0013_bubble_transfer.py"
+],
+"Strict two-loop proper-time Ward terms for the Route-U ordered theta convention.\n\nEach oriented tensor word below carries its original graded Wick contractions.\nOne slot is the chosen path. z_i has already been moved onto U": [
+"A0012_schwinger.py"
+],
+"full two-C current, in the relative Majorana sign units, equals <q wedge C,q wedge C> times [a": [
+"A0012_short_bubble_holdouts.py"
+],
+"A0012-signed-cs-poly-": [
+"A0012_signed_cs_word.py"
+],
+"A0012-split-poly-": [
+"A0012_split_period.py",
+"A0012_split_polynomial.py"
+],
+"-checkpoint.txt": [
+"A0012_split_polynomial.py"
+],
+".jsonl.gz": [
+"A0012_upper_payload.py"
+],
+"A0012-upper-payload-": [
+"A0012_upper_payload.py"
+],
+"A0012": [
+"A0012_verify_receipts.py"
+],
+"NOTE-A-0012-": [
+"A0012_verify_receipts.py"
+],
+"A0012-reduced-bubble-period-": [
+"A0013_bubble_transfer.py"
+],
+"d9-daughter-values-": [
+"B8_upper_replay.py",
+"replay_A0001.py"
+],
+"d9-physical-coefficients-": [
+"B8_upper_replay.py",
+"B9_mixed_jet.py",
+"replay_A0001.py"
+],
+" arithmetic replays": [
+"replay_A0005.py"
+],
+" local input and receipt hashes": [
+"replay_A0005.py"
+],
+"PASS all ": [
+"replay_A0005.py"
+],
+" input, mathematical source and receipt hashes": [
+"replay_A0006.py"
+],
+"A0006_": [
+"replay_A0006.py"
+],
+"NOTE-A-0006-": [
+"replay_A0006.py"
+],
+"REPORT-A-000": [
+"replay_A0006.py"
+],
+"\n\nFiled reports. ": [
+"track_watch.py"
+],
+"\n\nNext step. ": [
+"track_watch.py"
+],
+" handoff\n\nInstruction ": [
+"track_watch.py"
+],
+"# Track A ": [
+"track_watch.py"
+],
+".\n\n## Strategy reflection\n\nRead the latest outbox report and interim notes before selecting the next calculation. Keep the physical CJS parity and the regulator's treatment of orientation tensors explicit. A ten-point projection requires the lower BV comparison.\n": [
+"track_watch.py"
+],
+"INSTR-A-": [
+"track_watch.py"
+],
+"REPORT-A-": [
+"track_watch.py"
+],
+"An invariant polynomial insertion for 2": [
+"B10_normal_trace.py"
+],
+"five-angular-fibre-": [
+"B4_six_image.py"
+],
+"A0010-": [
+"B5_global_lower_witness.py"
+],
+"cross-track write refused: ": [
+"B5_global_lower_witness.py"
+],
+"return np.concatenate([": [
+"B5_jet_section_audit.py",
+"B5_mixed_section_audit.py"
+],
+"B5-4D-": [
+"B5_section_dimension_audit.py"
+],
+"B5-soft-pair-coeff-": [
+"B5_soft_pair_lift_data.py",
+"B5_soft_top_pair_crt.py"
+],
+"B5-two-hard-fast-": [
+"B5_soft_pair_lift_data.py"
+],
+"B6-3111-all-flag": [
+"B6_3111_all.py",
+"B6_3111_result.py",
+"B6_Q_exchanges.py",
+"B6_Q_one_run.py",
+"B6_Q_replay.py"
+],
+"B6-3111-full-flag": [
+"B6_3111_all.py"
+],
+"B6-3111-": [
+"B6_3111_lower.py"
+],
+"B6-3111-result-flag": [
+"B6_3111_result.py"
+],
+"-Q-poles-": [
+"B6_Q_exchanges.py",
+"B6_Q_replay.py"
+],
+"-coherent.json": [
+"B6_Q_exchanges.py",
+"B6_Q_fast_run.py",
+"B6_Q_one_run.py",
+"B6_Q_peer_fast.py",
+"B6_Q_run.py"
+],
+"B6-3321-GX-fast-flag": [
+"B6_Q_exchanges.py",
+"B6_Q_fast_run.py",
+"B6_Q_one_run.py",
+"B6_Q_peer_fast.py",
+"B6_Q_run.py",
+"B6_gx_bulk.py",
+"B6_gx_result.py"
+],
+"-full-flag": [
+"B6_Q_fast_run.py",
+"B6_Q_one_run.py",
+"B6_Q_peer_fast.py",
+"B6_Q_replay.py",
+"B6_Q_run.py"
+],
+"-rational-dual-": [
+"B6_Q_fast_run.py",
+"B6_Q_replay.py"
+],
+"B6-3111-GX-flag": [
+"B6_Q_fast_run.py",
+"B6_Q_one_run.py",
+"B6_Q_peer_fast.py",
+"B6_Q_run.py",
+"B6_gx3111.py"
+],
+"-Q-fill.json": [
+"B6_Q_fill_check.py"
+],
+"-rational-one-": [
+"B6_Q_one_run.py"
+],
+"-rational-dual-peer-": [
+"B6_Q_peer_fast.py"
+],
+"-rational-polynomial-": [
+"B6_Q_replay.py",
+"B6_Q_run.py"
+],
+"-rational-reads-": [
+"B6_Q_replay.py"
+],
+"B6-3321-GX-result-flag": [
+"B6_Q_replay.py",
+"B6_gx_result.py"
+],
+"                    A=atom[a][nu[nz]]\n                    left[nz]+=X.prodconst(A,F[t]) if len(nz)": [
+"B6_build_orbit_project.py"
+],
+"B6-3321-central-": [
+"B6_central3321.py"
+],
+"B6-one-origin-replacement-": [
+"B6_euler_levi.py"
+],
+"B6-3321-Q-flag": [
+"B6_exact_parity.py"
+],
+"B6-3321-full-flag": [
+"B6_exact_parity.py",
+"B6_rational_fixture.py"
+],
+"B6-rational-check-": [
+"B6_exact_parity.py",
+"B6_rational_fixture.py"
+],
+"B6-3321-rational-flag": [
+"B6_exact_pull.py"
+],
+"B6-3321-": [
+"B6_extended.py"
+],
+"B6-3321-GX-inner-flag": [
+"B6_gx_bulk.py",
+"B6_gxrun.py"
+],
+"B6-two-origin-orders-": [
+"B6_higher_localizer.py",
+"B6_two_origin_higher.py",
+"B7_longitudinal_duals.py"
+],
+"five-chain-basis-": [
+"B6_inputs.py"
+],
+"B6-3321-r": [
+"B6_normal.py",
+"B6_ordinary_3321.py",
+"B6_ordinary_check.py",
+"B6_triple_wall.py",
+"B6_wall_symbol.py"
+],
+"B6-one-origin-corners-": [
+"B6_one_origin_corners.py"
+],
+"libflint": [
+"B6_orbit_native.py",
+"B9_flint_rank.py"
+],
+"frame-": [
+"B6_six_tail_system.py"
+],
+"B6-two-origin-replacement-": [
+"B6_two_origin_replacement.py"
+],
+"Apply the selected exact projector; key 0..255 is y, 256": [
+"B7_3330_slot_projectors.py"
+],
+"key=mask in y; key=256": [
+"B7_3330_slot_projectors.py"
+],
+"B7-all-longitude-flags-": [
+"B7_all_longitude_flags.py",
+"B7_longitude_flag_check.py"
+],
+"B7-mark-tail-": [
+"B7_all_mark_tails.py"
+],
+"B7-collinear-joint-": [
+"B7_collinear_census.py",
+"B7_collinear_edge_verify.py",
+"B7_collinear_full_joint.py",
+"B7_collinear_joint.py"
+],
+"seven-rank-one-hook-q": [
+"B7_collinear_census.py"
+],
+"B7-collinear-edge-": [
+"B7_collinear_edge.py",
+"B7_collinear_edge_verify.py"
+],
+"-1.json": [
+"B7_collinear_edge_verify.py"
+],
+"B7-common-normal-": [
+"B7_common_normal.py"
+],
+"B7-K6-": [
+"B7_first_K6.py"
+],
+"B7-five-one-mark-": [
+"B7_five_branch.py",
+"B7_five_even_mark_check.py"
+],
+"-check.json": [
+"B7_five_even_mark_check.py"
+],
+"B7-five-incidence-": [
+"B7_five_incidence_bounds.py"
+],
+"B7-five-hardening-": [
+"B7_five_mark_hardening.py"
+],
+"B7-five-raw-sizes-": [
+"B7_five_raw_sizes.py"
+],
+"B7-five-rel-": [
+"B7_five_relative_windows.py"
+],
+"I8-all-order-20261109-": [
+"B7_five_soft_supported.py"
+],
+"B7-k3-": [
+"B7_k3_first.py"
+],
+"B7-k4-": [
+"B7_k4_mixed.py",
+"B7_k4_tate.py"
+],
+"Rows 0,1 are plane momenta; subsequent rows are Schur auxiliary evaluations. Columns list three original hard labels, then the newly hardened labels. Z(t)=constant+t": [
+"B7_longitudinal_duals.py"
+],
+"High-even 3321 duals with the ": [
+"B7_middle_velocity.py"
+],
+"B7-plane-windows-": [
+"B7_plane_windows.py"
+],
+"B7-transverse-cone-": [
+"B7_transverse_cone.py"
+],
+"Hash mismatch on ": [
+"B8_verify.py"
+],
+"B9-affine-fit-": [
+"B9_affine_fits.py"
+],
+"B9-parent-": [
+"B9_affine_hard_identity.py",
+"B9_affine_shear_identity.py",
+"B9_exact_parent.py",
+"B9_parent_jet.py",
+"B9_ten_extraphysical.py"
+],
+"-in.bin": [
+"B9_affine_origin.py"
+],
+"-out.bin": [
+"B9_affine_origin.py",
+"B9_ten_tests.py",
+"B9_volume_replay.py"
+],
+"B9-af-": [
+"B9_affine_origin.py"
+],
+"B9-affine-words-": [
+"B9_affine_origin.py"
+],
+"B9-eight-kernel-": [
+"B9_closed_firstjet.py"
+],
+"(AX[w": [
+"B9_exact_parent_tools.py"
+],
+"(int)((long)pre[i]": [
+"B9_exact_parent_tools.py"
+],
+"int e=edge[z+i],val=(int)((long)pre[i]": [
+"B9_exact_parent_tools.py"
+],
+"int e=edge[z+i];long val=pre[i]": [
+"B9_exact_parent_tools.py"
+],
+"int v=Res(A[w": [
+"B9_exact_parent_tools.py"
+],
+"long v=A[w": [
+"B9_exact_parent_tools.py"
+],
+"pre[i]": [
+"B9_exact_parent_tools.py"
+],
+"suffix=(int)((long)suffix": [
+"B9_exact_parent_tools.py"
+],
+"suffix=suffix": [
+"B9_exact_parent_tools.py"
+],
+"var AX=new int[dots": [
+"B9_exact_parent_tools.py"
+],
+"var AX=new long[dots": [
+"B9_exact_parent_tools.py"
+],
+"B9-hard-sym-": [
+"B9_hard_jet_ceiling.py"
+],
+"B9-mass-": [
+"B9_mass_jet_basis.py"
+],
+"d9-physical-words-": [
+"B9_mixed_jet.py"
+],
+"inputs-": [
+"B9_mixed_jet.py"
+],
+"values-": [
+"B9_mixed_jet.py"
+],
+"B9-Jet-": [
+"B9_raw_jet.py"
+],
+"B9-raw-": [
+"B9_raw_jet.py"
+],
+"B9-basis10-": [
+"B9_ten_basis.py",
+"B9_ten_raw_recheck.py"
+],
+"B9-basis10-7600-": [
+"B9_ten_expand.py",
+"B9_ten_extraphysical.py",
+"B9_ten_finish.py",
+"B9_ten_increment.py",
+"B9_ten_rare.py",
+"B9_ten_test_cache.py",
+"B9_ten_tests.py"
+],
+"B9-ten-extra-": [
+"B9_ten_extraphysical.py",
+"B9_ten_finish.py"
+],
+"B9-ten-extra-exact-": [
+"B9_ten_extraphysical.py",
+"B9_ten_independent.py"
+],
+"B9-ten-extra-physical-": [
+"B9_ten_extraphysical.py"
+],
+"B9-ten-selected-": [
+"B9_ten_extraphysical.py",
+"B9_ten_tests.py"
+],
+"B9-ten-alltests-": [
+"B9_ten_finish.py",
+"B9_ten_test_cache.py"
+],
+"B9-ten-determining-": [
+"B9_ten_finish.py"
+],
+"B9-ten-rare-final-": [
+"B9_ten_finish.py"
+],
+"B9-Q-independent-r": [
+"B9_ten_independent.py"
+],
+"B9-ten-joint-": [
+"B9_ten_joint.py"
+],
+"B9-ten-kernel-": [
+"B9_ten_joint.py"
+],
+"B9-ten-tests-": [
+"B9_ten_joint.py",
+"B9_ten_test_cache.py",
+"B9_ten_tests.py"
+],
+"B9-ten-raw-": [
+"B9_ten_raw.py"
+],
+"NOTE-B-0009-": [
+"B9_verify.py"
+],
+"B9-volume-": [
+"B9_volume_certificate.py",
+"B9_volume_height.py"
+],
+"B9-volume-height-": [
+"B9_volume_height.py"
+],
+"-words.txt": [
+"B9_volume_replay.py"
+],
+"B9-volume-replay-": [
+"B9_volume_replay.py"
+],
+"\n\nCompleted reports: ": [
+"poll_inbox.py"
+],
+" The latest report contains the replay and qualifications for the controller's review.\n": [
+"poll_inbox.py"
+],
+"# Track B handoff at ": [
+"poll_inbox.py"
+],
+".\n\n## Strategy reflection\n\n": [
+"poll_inbox.py"
+],
+". Current instruction: ": [
+"poll_inbox.py"
+],
+"INSTR-B-": [
+"poll_inbox.py"
+],
+"REPORT-B-": [
+"poll_inbox.py"
+],
+"442368, normalized loop target=160875": [
+"replay_B2.py"
+],
+"PASS: mu=-2, cancellation=pi^6": [
+"replay_B2.py"
+],
+"NOTE-B-0003-": [
+"replay_B3.py"
+],
+"I8-order3-20261108-": [
+"replay_B4.py"
+],
+"I8-order3-20261108-023058Z": [
+"replay_B4.py"
+],
+"I8-order3-20261108-032841Z": [
+"replay_B4.py"
+],
+" failed result check: ": [
+"replay_B5.py"
+],
+"NOTE-A-0010-": [
+"replay_B5.py"
+],
+" columns, nullity <= ": [
+"verify_extreme_stationary.py"
+],
+"weight ": [
+"verify_extreme_stationary.py"
+],
+" Wick decompositions through normal rank 36, all exact.": [
+"verify_normal_ward.py"
+],
+" polynomial section checks and ": [
+"verify_normal_ward.py"
+],
+" with the allotted trials": [
+"verify_rank_four_identity.py"
+],
+"obtained rank ": [
+"verify_rank_four_identity.py"
+],
+"External p sunset residue in units pi": [
+"verify_schwinger_ward.py"
+],
+"Exact three-plane little-group filter on candidate six-wave Wilson differences.\n\nThe two residual Grassmann rows carry 4 + 4": [
+"verify_six_wave_lift.py"
+],
+"Coefficient of the polarized rank-one monomial x": [
+"verify_strategy.py"
+],
+", difference=": [
+"verify_torus_mean.py"
+],
+", modular integral=": [
+"verify_torus_mean.py"
+],
+", orbit formula=": [
+"verify_torus_mean.py"
+],
+"Restriction to SU4 on 4 + 4": [
+"weight_twelve_flags.py"
+],
+" matched all nine field entries in ": [
+"audit_higher_contacts.py"
+],
+" CPU-s)": [
+"audit_replay.py"
+],
+" checks. ": [
+"audit_replay.py"
+],
+" failed\n": [
+"audit_replay.py"
+],
+" input hashes": [
+"audit_replay.py"
+],
+" pinned inputs.": [
+"audit_replay.py"
+],
+"Audit workers are read-only: ": [
+"audit_replay.py"
+],
+"Completed ": [
+"audit_replay.py"
+],
+"Pinned input has changed: ": [
+"audit_replay.py"
+],
+"Plane boundary input changed: ": [
+"audit_replay.py"
+],
+"Rational contact input changed: ": [
+"audit_replay.py"
+],
+"Verified ": [
+"audit_replay.py"
+],
+"Expected a PDF at ": [
+"pin_literature.py"
+]
+}

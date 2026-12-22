@@ -1,0 +1,6 @@
+n = 3 : all 7 diagram integrands agree exactly with brute-force matrices/index sums (max |diff| = 0)   <- DRED integrand (D_s = 3)
+n = 2 : all 7 diagram integrands agree exactly with brute-force matrices/index sums (max |diff| = 0)
+n = 4 : all 7 diagram integrands agree exactly with brute-force matrices/index sums (max |diff| = 0)
+n = 5 : all 7 diagram integrands agree exactly with brute-force matrices/index sums (max |diff| = 0)
+n = 6 : all 7 diagram integrands agree exactly with brute-force matrices/index sums (max |diff| = 0)
+PASS

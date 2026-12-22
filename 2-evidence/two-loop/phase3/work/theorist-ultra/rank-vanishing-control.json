@@ -1,0 +1,26 @@
+{
+  "five_three_sha256": "84f166f3a485061aaeaac60e8a09eb605f1eaeafa705102458d58d346237326d",
+  "six_common_relation_sha256": "00e170ef790e316e225b91b231f1f9bfb10138614ea5a916402a10d428357c9b",
+  "nonzero_residuals": 227,
+  "combined": "-136080",
+  "example": {
+    "index": 0,
+    "support": [
+      [
+        0,
+        "upper",
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "divided_power": "-23916615232",
+    "fully_labelled": "-95666460928"
+  }
+}

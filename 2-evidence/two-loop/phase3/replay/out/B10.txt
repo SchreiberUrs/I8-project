@@ -1,0 +1,21 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B10_verify.py --replay
+# exit 1, 0.1 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B10_verify.py", line 192, in <module>
+    main()
+  File "<phase3>/loop/two-loop-B/work/B10_verify.py", line 177, in main
+    verify(files)
+  File "<phase3>/loop/two-loop-B/work/B10_verify.py", line 159, in verify
+    if digest(WORK / relative) != expected:
+       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B10_verify.py", line 48, in digest
+    with path.open("rb") as stream:
+         ^^^^^^^^^^^^^^^
+  File "<python3.12>/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<phase3>/loop/two-loop-B/work/../../../../../../Documents/Codex/I8-allorder/night-rank4/gram-affine-ward-6.npz'
+

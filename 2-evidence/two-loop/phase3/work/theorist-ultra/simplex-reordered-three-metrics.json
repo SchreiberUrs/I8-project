@@ -1,0 +1,150 @@
+{
+  "input_sha256": {
+    "A0022-hybrid-extended.json": "34bbc3490a484451ee48cf198063bd66e0db7697a69e604a8107003cc9209f78",
+    "A0022-angle-price-2.json": "55be1cd3da1bf6fee7965f404e5ec776f9268a25ef16fcc50fa2e16760c5a9e3",
+    "A0022-angle-price-3.json": "7a3545f375e904539610ac5ed15acf71030ad7525bb05428295817ce9e69ba2f",
+    "A0022-compiler-price.json": "2a909b85a57aff46e18ae4872fd1815ca2cc5170a1b2aeaeb0603140a2700a30",
+    "A0022-number-select.json": "5b29af1b0d7d645ad71413315368457dffe33066b372d65be9388708eb6b57b2",
+    "simplex-expanded-price.json": "a6df82af84aab24a09bcf194d44854ecfaf68d14088089f4d39e7c7b0e0cded3",
+    "simplex-mixed-price.json": "5683617492896b9ea4c44fe9f52263898430d0f94af4e182dbb9958ac0060dd8",
+    "simplex-metric-form-price.json": "1fdbfb77784d8d29b8b9300b47d02514d75ceba4796568067ab5c84d715a72bf",
+    "simplex-three-metrics-price.json": "cf3b0b3207cb32024af1b723e4484466b1f0136000da37daf5939855785cc34b",
+    "five-three-merger-species.json": "4e08d308e6d2bb6fa34bcdaf338c9536ce2efddbd213d4984310e969c63b15c1",
+    "simplex_reordered_allocation.py": "729227b315f4b2f506d92bc3183535facc0f5c5ba99d115f8c193277fb7d6d15"
+  },
+  "old_lower": 3648823549832280.0,
+  "new_lower": 3452748842981540.0,
+  "upper": 97972710564552.16,
+  "periods": 5735420261647.422,
+  "total": 3556456973807739.5,
+  "cells": [
+    {
+      "rank": 3,
+      "weight": 10,
+      "second": 0,
+      "rows": 22,
+      "per_row": 132266980.83449265,
+      "tag": "archived-metric"
+    },
+    {
+      "rank": 3,
+      "weight": 8,
+      "second": 0,
+      "rows": 990,
+      "per_row": 481306573.96034896,
+      "tag": "archived-metric"
+    },
+    {
+      "rank": 3,
+      "weight": 6,
+      "second": 4,
+      "rows": 1612,
+      "per_row": 581073376.8496084,
+      "tag": "compiled tilt"
+    },
+    {
+      "rank": 3,
+      "weight": 6,
+      "second": 0,
+      "rows": 42792,
+      "per_row": 588116050.1034067,
+      "tag": "archived-metric"
+    },
+    {
+      "rank": 3,
+      "weight": 4,
+      "second": 0,
+      "rows": 564009,
+      "per_row": 684605014.3767352,
+      "tag": "archived-metric"
+    },
+    {
+      "rank": 3,
+      "weight": 2,
+      "second": 0,
+      "rows": 886438,
+      "per_row": 723691919.9218507,
+      "tag": "archived-metric"
+    },
+    {
+      "rank": 4,
+      "weight": 4,
+      "second": 0,
+      "rows": 238762,
+      "per_row": 776802241.5002241,
+      "tag": "archived-metric"
+    },
+    {
+      "rank": 4,
+      "weight": 2,
+      "second": 0,
+      "rows": 454568,
+      "per_row": 819062112.8287106,
+      "tag": "archived-metric"
+    },
+    {
+      "rank": 5,
+      "weight": 2,
+      "second": 0,
+      "rows": 287811,
+      "per_row": 2504558701.020901,
+      "tag": "archived-metric"
+    },
+    {
+      "rank": 6,
+      "weight": 8,
+      "second": 0,
+      "rows": 48,
+      "per_row": 3473685342.993162,
+      "tag": "fixed-H"
+    },
+    {
+      "rank": 6,
+      "weight": 6,
+      "second": 0,
+      "rows": 4164,
+      "per_row": 3795321875.226377,
+      "tag": "fixed-two-negative-H"
+    },
+    {
+      "rank": 7,
+      "weight": 6,
+      "second": 0,
+      "rows": 49,
+      "per_row": 3795321875.226377,
+      "tag": "fixed-two-negative-H"
+    },
+    {
+      "rank": 6,
+      "weight": 4,
+      "second": 0,
+      "rows": 59608,
+      "per_row": 4043282351.360041,
+      "tag": "fixed-two-negative-H"
+    },
+    {
+      "rank": 7,
+      "weight": 4,
+      "second": 0,
+      "rows": 1000,
+      "per_row": 4043282351.360041,
+      "tag": "fixed-two-negative-H"
+    },
+    {
+      "rank": 6,
+      "weight": 2,
+      "second": 0,
+      "rows": 201435,
+      "per_row": 4191425580.9224186,
+      "tag": "fixed-two-negative-H"
+    },
+    {
+      "rank": 7,
+      "weight": 2,
+      "second": 0,
+      "rows": 3434,
+      "per_row": 4191425580.9224186,
+      "tag": "fixed-two-negative-H"
+    }
+  ]
+}

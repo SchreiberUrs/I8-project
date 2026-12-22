@@ -1,0 +1,9 @@
+# spot-check selection, fixed 2026-11-24 15:38Z before any S3 production result is read: random.Random(20261124).sample(i8theta.units(), 8); units total 6720
+unit 1 76 3 file s3_1_0076_003.npz canonical placements 240
+unit 4 366 0 file s3_4_0366_000.npz canonical placements 336
+unit 0 0 28 file s3_0_0000_028.npz canonical placements 0
+unit 0 12 4 file s3_0_0012_004.npz canonical placements 480
+unit 4 353 0 file s3_4_0353_000.npz canonical placements 432
+unit 4 863 0 file s3_4_0863_000.npz canonical placements 96
+unit 4 432 1 file s3_4_0432_001.npz canonical placements 0
+unit 1 28 0 file s3_1_0028_000.npz canonical placements 480

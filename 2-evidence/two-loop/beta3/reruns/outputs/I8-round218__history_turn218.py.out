@@ -1,0 +1,13 @@
+Bott (Koszul index,m,n) to b {(1, 4, 0): [3, 4, 5], (3, 2, 2): [2], (3, 3, 3): [2, 3], (3, 4, 4): [2, 3, 4]}
+old scalar and controls (6, 44) 1 1
+label (12, 12, 5, 1) plethysm and independent words 8
+label (12, 12, 3, 3) plethysm and independent words 6
+label (12, 12, 8, 4) plethysm and independent words 24
+label (12, 12, 7, 5) plethysm and independent words 11
+label (12, 12, 6, 6) plethysm and independent words 14
+J Gram dimensions (66, 66) central rank 35 Schur rank 3
+individual flag excess ranks [1, 1, 1, 1, 1, 1]
+individual augmented ranks on separate polynomial coefficients 4 4 4 4 4 4
+common polynomial constraints (18, 115) exact rank before and after 10
+nonzero dual coefficients 6
+PASS

@@ -1,0 +1,7 @@
+$ cd loop/two-loop-E/work && <python3.12> -B -X utf8 E0004_replay.py
+# exit 0, 21.2 s
+--- stdout ---
+{"replay": "passed", "exact_programs": 8, "computational_input_hashes": 28, "versioned_primary_inputs": 11, "online_recheck": false, "certificate_sha256": "52ac9b0acbe9e525d88a15ecb7072642c7828c39092aba8ea61df69441811bff", "manifest_sha256": "f02f576911ac27beeb9fd15be0e5d20dfc42a63eabd244522cf2287d86ab8146"}
+
+--- stderr ---
+

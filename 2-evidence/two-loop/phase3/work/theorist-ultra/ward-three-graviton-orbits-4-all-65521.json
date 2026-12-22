@@ -1,0 +1,238 @@
+{
+  "prime": 65521,
+  "degree": 4,
+  "third_slot": "all",
+  "source_sha256": {
+    "ward_three_graviton_orbits.py": "1fb9facaebfde13c120b40c965ded907dbdf046bc363f990f32bebfa2261c033",
+    "ward_simplex_six_group.py": "8f87d7413fbddab3a57c32bf22ed57150591fdb76a4ef05e12244b4cf8350eae",
+    "ward_three_gravitons.py": "c226fab32d2d20bd07689ce6d067b026264b6aa30d8bee6ddc5656da91790dc5",
+    "ward_simplex_representations.py": "c7c232fbce943227102084689c7cc1dd7df27b6a3667edd06392746bd503f9a2"
+  },
+  "results": {
+    "1,1,1,1,0": {
+      "holes_shape": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "coherent_shape": [
+        8,
+        7,
+        7,
+        7,
+        7
+      ],
+      "dimension": 5,
+      "seed_count": 5,
+      "row_mixture": 4,
+      "seed_offset": 0,
+      "block_dimension_multiplicity_rank": {
+        "(2, 1, 1, 1, 1)": [
+          5,
+          1,
+          1
+        ]
+      },
+      "total_rank": 5
+    },
+    "2,1,1,0,0": {
+      "holes_shape": [
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "coherent_shape": [
+        8,
+        8,
+        7,
+        7,
+        6
+      ],
+      "dimension": 45,
+      "seed_count": 6,
+      "row_mixture": 4,
+      "seed_offset": 0,
+      "block_dimension_multiplicity_rank": {
+        "(4, 1, 1)": [
+          10,
+          1,
+          1
+        ],
+        "(3, 2, 1)": [
+          16,
+          1,
+          1
+        ],
+        "(3, 1, 1, 1)": [
+          10,
+          1,
+          1
+        ],
+        "(2, 2, 1, 1)": [
+          9,
+          1,
+          1
+        ]
+      },
+      "total_rank": 45
+    },
+    "2,2,0,0,0": {
+      "holes_shape": [
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "coherent_shape": [
+        8,
+        8,
+        8,
+        6,
+        6
+      ],
+      "dimension": 50,
+      "seed_count": 6,
+      "row_mixture": 4,
+      "seed_offset": 0,
+      "block_dimension_multiplicity_rank": {
+        "(6,)": [
+          1,
+          1,
+          1
+        ],
+        "(5, 1)": [
+          5,
+          1,
+          1
+        ],
+        "(4, 2)": [
+          9,
+          2,
+          2
+        ],
+        "(3, 3)": [
+          5,
+          1,
+          1
+        ],
+        "(3, 2, 1)": [
+          16,
+          1,
+          1
+        ],
+        "(2, 2, 2)": [
+          5,
+          1,
+          1
+        ]
+      },
+      "total_rank": 50
+    },
+    "4,0,0,0,0": {
+      "holes_shape": [
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "coherent_shape": [
+        8,
+        8,
+        8,
+        8,
+        4
+      ],
+      "dimension": 70,
+      "seed_count": 7,
+      "row_mixture": 4,
+      "seed_offset": 0,
+      "block_dimension_multiplicity_rank": {
+        "(6,)": [
+          1,
+          2,
+          2
+        ],
+        "(5, 1)": [
+          5,
+          3,
+          3
+        ],
+        "(4, 2)": [
+          9,
+          3,
+          3
+        ],
+        "(4, 1, 1)": [
+          10,
+          1,
+          1
+        ],
+        "(3, 2, 1)": [
+          16,
+          1,
+          1
+        ]
+      },
+      "total_rank": 70
+    },
+    "3,1,0,0,0": {
+      "holes_shape": [
+        3,
+        1,
+        0,
+        0,
+        0
+      ],
+      "coherent_shape": [
+        8,
+        8,
+        8,
+        7,
+        5
+      ],
+      "dimension": 105,
+      "seed_count": 6,
+      "row_mixture": 4,
+      "seed_offset": 0,
+      "block_dimension_multiplicity_rank": {
+        "(5, 1)": [
+          5,
+          2,
+          2
+        ],
+        "(4, 2)": [
+          9,
+          2,
+          2
+        ],
+        "(4, 1, 1)": [
+          10,
+          3,
+          3
+        ],
+        "(3, 3)": [
+          5,
+          1,
+          1
+        ],
+        "(3, 2, 1)": [
+          16,
+          2,
+          2
+        ],
+        "(3, 1, 1, 1)": [
+          10,
+          1,
+          1
+        ]
+      },
+      "total_rank": 105
+    }
+  }
+}

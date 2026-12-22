@@ -1,0 +1,10 @@
+O2[1] (1 forms, 7 vectors): nonzero True
+O2[3] (3 forms, 5 vectors): nonzero True
+O2[5] (5 forms, 3 vectors): nonzero True
+O2[7] (7 forms, 1 vectors): nonzero True
+nine legs, 1 forms: delta O2 = 0: True   [parts nonzero: [False]]   control with c5_3 doubled, must be False: True   (1 s)
+nine legs, 3 forms: delta O2 = 0: True   [parts nonzero: [True, True]]   control with c5_3 doubled, must be False: False   (2 s)
+nine legs, 5 forms: delta O2 = 0: True   [parts nonzero: [True, True]]   control with c5_3 doubled, must be False: False   (5 s)
+nine legs, 7 forms: delta O2 = 0: True   [parts nonzero: [True, True]]   control with c5_3 doubled, must be False: False   (10 s)
+nine legs, 9 forms: delta O2 = 0: True   [parts nonzero: [False]]   control with c5_3 doubled, must be False: True   (16 s)
+seconds: 16

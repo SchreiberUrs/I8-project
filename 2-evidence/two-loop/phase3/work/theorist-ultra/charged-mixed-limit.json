@@ -1,0 +1,368 @@
+{
+  "seed": 5301,
+  "upper_delta": [
+    [
+      -3,
+      1,
+      4,
+      -2
+    ],
+    [
+      2,
+      2,
+      3,
+      4
+    ],
+    [
+      -1,
+      3,
+      4,
+      3
+    ],
+    [
+      -4,
+      2,
+      5,
+      5
+    ],
+    [
+      -2,
+      -3,
+      -3,
+      4
+    ],
+    [
+      -3,
+      5,
+      4,
+      -2
+    ],
+    [
+      -5,
+      2,
+      5,
+      -1
+    ],
+    [
+      16,
+      -12,
+      -22,
+      -11
+    ]
+  ],
+  "lower_skews": [
+    [
+      [
+        0,
+        9,
+        4,
+        9
+      ],
+      [
+        -9,
+        0,
+        9,
+        -5
+      ],
+      [
+        -4,
+        -9,
+        0,
+        0
+      ],
+      [
+        -9,
+        5,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        7,
+        -4
+      ],
+      [
+        -2,
+        0,
+        -4,
+        -2
+      ],
+      [
+        -7,
+        4,
+        0,
+        -1
+      ],
+      [
+        4,
+        2,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        3,
+        -7,
+        0
+      ],
+      [
+        -3,
+        0,
+        -1,
+        -6
+      ],
+      [
+        7,
+        1,
+        0,
+        -11
+      ],
+      [
+        0,
+        6,
+        11,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        6,
+        3,
+        -2
+      ],
+      [
+        -6,
+        0,
+        -2,
+        -2
+      ],
+      [
+        -3,
+        2,
+        0,
+        -6
+      ],
+      [
+        2,
+        2,
+        6,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        -3,
+        0,
+        3
+      ],
+      [
+        3,
+        0,
+        3,
+        -4
+      ],
+      [
+        0,
+        -3,
+        0,
+        -7
+      ],
+      [
+        -3,
+        4,
+        7,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        -1,
+        -3,
+        2
+      ],
+      [
+        1,
+        0,
+        4,
+        -4
+      ],
+      [
+        3,
+        -4,
+        0,
+        -4
+      ],
+      [
+        -2,
+        4,
+        4,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        -1,
+        5
+      ],
+      [
+        -1,
+        0,
+        -1,
+        -3
+      ],
+      [
+        1,
+        1,
+        0,
+        -1
+      ],
+      [
+        -5,
+        3,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        5,
+        6
+      ],
+      [
+        -2,
+        0,
+        3,
+        2
+      ],
+      [
+        -5,
+        -3,
+        0,
+        7
+      ],
+      [
+        -6,
+        -2,
+        -7,
+        0
+      ]
+    ]
+  ],
+  "bounds": [
+    {
+      "neutral_singletons": 0,
+      "neutral_ghost_labels": 0,
+      "required_recoils": 10,
+      "max_mixed_poles": 9
+    },
+    {
+      "neutral_singletons": 1,
+      "neutral_ghost_labels": 0,
+      "required_recoils": 9,
+      "max_mixed_poles": 8
+    },
+    {
+      "neutral_singletons": 2,
+      "neutral_ghost_labels": 0,
+      "required_recoils": 8,
+      "max_mixed_poles": 7
+    },
+    {
+      "neutral_singletons": 3,
+      "neutral_ghost_labels": 0,
+      "required_recoils": 7,
+      "max_mixed_poles": 6
+    },
+    {
+      "neutral_singletons": 4,
+      "neutral_ghost_labels": 0,
+      "required_recoils": 6,
+      "max_mixed_poles": 5
+    },
+    {
+      "neutral_singletons": 5,
+      "neutral_ghost_labels": 0,
+      "required_recoils": 5,
+      "max_mixed_poles": 4
+    },
+    {
+      "neutral_singletons": 6,
+      "neutral_ghost_labels": 0,
+      "required_recoils": 4,
+      "max_mixed_poles": 3
+    },
+    {
+      "neutral_singletons": 7,
+      "neutral_ghost_labels": 0,
+      "required_recoils": 3,
+      "max_mixed_poles": 2
+    },
+    {
+      "neutral_singletons": 8,
+      "neutral_ghost_labels": 0,
+      "required_recoils": 2,
+      "max_mixed_poles": 1
+    },
+    {
+      "neutral_singletons": 0,
+      "neutral_ghost_labels": 1,
+      "required_recoils": 9,
+      "max_mixed_poles": 8
+    },
+    {
+      "neutral_singletons": 1,
+      "neutral_ghost_labels": 1,
+      "required_recoils": 8,
+      "max_mixed_poles": 7
+    },
+    {
+      "neutral_singletons": 2,
+      "neutral_ghost_labels": 1,
+      "required_recoils": 7,
+      "max_mixed_poles": 6
+    },
+    {
+      "neutral_singletons": 3,
+      "neutral_ghost_labels": 1,
+      "required_recoils": 6,
+      "max_mixed_poles": 5
+    },
+    {
+      "neutral_singletons": 4,
+      "neutral_ghost_labels": 1,
+      "required_recoils": 5,
+      "max_mixed_poles": 4
+    },
+    {
+      "neutral_singletons": 5,
+      "neutral_ghost_labels": 1,
+      "required_recoils": 4,
+      "max_mixed_poles": 3
+    },
+    {
+      "neutral_singletons": 6,
+      "neutral_ghost_labels": 1,
+      "required_recoils": 3,
+      "max_mixed_poles": 2
+    },
+    {
+      "neutral_singletons": 7,
+      "neutral_ghost_labels": 1,
+      "required_recoils": 2,
+      "max_mixed_poles": 1
+    }
+  ],
+  "sample_split": 1
+}

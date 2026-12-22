@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "flux_basis_elements": 330,
+  "coframe_components_checked": 413820,
+  "symmetric_Clifford_ranks": [
+    1,
+    2,
+    5
+  ],
+  "arithmetic": "Gaussian integers, no modular reduction",
+  "equations": "dG4=0; dG7 - G4^2/2=0, at odd degree 2",
+  "euclidean_volume": "i",
+  "euclidean_dual": "K=i star_E F",
+  "lorentz_volume": "1",
+  "lorentz_metric": "diag(-1,+1,...,+1)",
+  "lorentz_dual": "K=star_L F, epsilon_0123456789A=+1",
+  "failures": [],
+  "seconds": 25.79079556465149
+}

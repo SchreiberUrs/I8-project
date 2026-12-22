@@ -1,0 +1,15 @@
+{
+  "spatial_dimension": 10,
+  "contractions": 3,
+  "smearing_time_power": -10,
+  "finite_momentum_degree": 20,
+  "fourier_constant_stripped": "(4*pi)^-10",
+  "single_heat_kernel_coefficient": "1/52069313721600",
+  "two_width_mixture_coefficient": "4840755742302869453/426551818007347200000000000000000",
+  "mixture_ratio": "4840755742302869453/8192000000000000000",
+  "third_Weyl_monomial_controls": [
+    "-3/2",
+    "1/2"
+  ],
+  "interpretation": "Flat coincidence moment and a Hamiltonian strategy pilot only."
+}

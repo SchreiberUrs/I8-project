@@ -1,0 +1,6 @@
+loaded: words (364, 1394), lift numerators (1394, 11), K (787, 364), parent (364, 787)  (0.7 s)
+C' == stored C modulo p: True
+a.G.upper zeros modulo p: 11 of 11
+rank B = 220, rank [B | lifts] = 230, so 262 - rank = 32
+rank of the 42 x 11 matrix C' modulo p: 10
+prime 67108859, seconds 1.2

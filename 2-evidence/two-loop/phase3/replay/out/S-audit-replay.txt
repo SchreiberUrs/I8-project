@@ -1,0 +1,12 @@
+$ cd work/audit-two-loop-strategy && <python3.12> -B -X utf8 audit_replay.py
+# exit 1, 0.1 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/work/audit-two-loop-strategy/audit_replay.py", line 223, in <module>
+    run(opt.record)
+  File "<phase3>/work/audit-two-loop-strategy/audit_replay.py", line 173, in run
+    raise ValueError(f"Pinned input has changed: {name}")
+ValueError: Pinned input has changed: I8-workspace/loop/two-loop-A/work/A0010_sew.py
+

@@ -1,0 +1,1139 @@
+{
+  "prime": 1009,
+  "sample_seed": 738213,
+  "cases": [
+    {
+      "mark": "hard",
+      "k": 6,
+      "p": 5,
+      "d": 4,
+      "w": 0,
+      "goal": 1,
+      "hard": 2,
+      "rank": 1,
+      "attempts": 1,
+      "specs": [
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ]
+          ],
+          "traces": [
+            [
+              3,
+              false
+            ]
+          ],
+          "pairs": [
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "pivots": [
+        63
+      ]
+    },
+    {
+      "mark": "hard",
+      "k": 6,
+      "p": 4,
+      "d": 4,
+      "w": 2,
+      "goal": 3,
+      "hard": 2,
+      "rank": 3,
+      "attempts": 4,
+      "specs": [
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ]
+          ],
+          "traces": [
+            [
+              3,
+              false
+            ]
+          ],
+          "pairs": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              2,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              1,
+              4
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              2,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              2,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      ],
+      "pivots": [
+        31,
+        47,
+        55
+      ]
+    },
+    {
+      "mark": "soft",
+      "k": 6,
+      "p": 4,
+      "d": 4,
+      "w": 2,
+      "goal": 12,
+      "hard": 1,
+      "rank": 12,
+      "attempts": 14,
+      "specs": [
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              true,
+              0
+            ]
+          ],
+          "traces": [
+            [
+              3,
+              false
+            ]
+          ],
+          "pairs": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "M",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              true,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              5,
+              0
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "M",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              true,
+              1
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              true,
+              1
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              5,
+              4
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "R",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              2,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "M",
+              0,
+              true,
+              0
+            ],
+            [
+              "M",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ]
+          ],
+          "traces": [
+            [
+              2,
+              false
+            ]
+          ],
+          "pairs": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              2,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "R",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              1,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              4,
+              0
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "M",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              2,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "R",
+              0,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              true,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "M",
+              1,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              2,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              true,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              5,
+              4
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "M",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              true,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ]
+          ],
+          "traces": [
+            [
+              2,
+              true
+            ]
+          ],
+          "pairs": [
+            [
+              4,
+              0
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      ],
+      "pivots": [
+        31,
+        47,
+        55,
+        95,
+        111,
+        119,
+        159,
+        175,
+        183,
+        223,
+        239,
+        247
+      ]
+    },
+    {
+      "mark": "hard",
+      "k": 3,
+      "p": 2,
+      "d": 5,
+      "w": 1,
+      "goal": 2,
+      "hard": 1,
+      "rank": 2,
+      "attempts": 2,
+      "specs": [
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "M",
+              0,
+              false,
+              0
+            ]
+          ],
+          "traces": [
+            [
+              2,
+              false
+            ],
+            [
+              3,
+              false
+            ]
+          ],
+          "pairs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              3,
+              false,
+              0
+            ],
+            [
+              "M",
+              2,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "pivots": [
+        14,
+        21
+      ]
+    },
+    {
+      "mark": "hard",
+      "k": 3,
+      "p": 2,
+      "d": 5,
+      "w": 3,
+      "goal": 2,
+      "hard": 2,
+      "rank": 2,
+      "attempts": 4,
+      "specs": [
+        {
+          "rows": [
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              3,
+              false,
+              0
+            ],
+            [
+              "M",
+              2,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": []
+        },
+        {
+          "rows": [
+            [
+              "M",
+              2,
+              false,
+              0
+            ],
+            [
+              "theta",
+              1,
+              false,
+              0
+            ],
+            [
+              "theta",
+              2,
+              false,
+              0
+            ]
+          ],
+          "traces": [],
+          "pairs": []
+        }
+      ],
+      "pivots": [
+        7,
+        71
+      ]
+    },
+    {
+      "mark": "soft",
+      "k": 3,
+      "p": 2,
+      "d": 5,
+      "w": 3,
+      "goal": 2,
+      "hard": 1,
+      "rank": 2,
+      "attempts": 5,
+      "specs": [
+        {
+          "rows": [
+            [
+              "M",
+              1,
+              true,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ]
+          ],
+          "traces": [
+            [
+              3,
+              false
+            ]
+          ],
+          "pairs": []
+        },
+        {
+          "rows": [
+            [
+              "M",
+              0,
+              true,
+              2
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ],
+            [
+              "theta",
+              0,
+              false,
+              0
+            ]
+          ],
+          "traces": [
+            [
+              2,
+              false
+            ]
+          ],
+          "pairs": []
+        }
+      ],
+      "pivots": [
+        7,
+        71
+      ]
+    }
+  ],
+  "outgoing": 28,
+  "raw_ceiling": 3841,
+  "upper": 3813
+}

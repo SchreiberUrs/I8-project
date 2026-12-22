@@ -1,0 +1,124 @@
+{
+  "form": {
+    "fixtures": 48,
+    "nondegenerate_tests": {
+      "electric-bracket": 48,
+      "covariant-shift": 48,
+      "shear": 48
+    },
+    "Gauss": "G[lambda]=int d(lambda) Pi - gamma lambda F F",
+    "electric_bracket": "-6 gamma int a b F"
+  },
+  "ghost": {
+    "endpoint_ghost_momentum_degrees": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "remaining_doubled_weights": {
+      "DD": 6,
+      "DA": 6,
+      "DS": 3,
+      "DL": 0,
+      "AA": 6,
+      "AS": 3,
+      "AL": 0,
+      "SS": 0,
+      "SL": -3,
+      "LL": -6
+    },
+    "gauss_vertex_physical_degree": 2,
+    "linear_reducibility_vertices_total_degree": 2,
+    "symmetric_frame_even_phase_directions": 434,
+    "odd_phase_directions": 434,
+    "dense_third_jet_entries_at_one_point_before_spatial_derivatives": 108995628
+  },
+  "screened": {
+    "compensator_wave_tests": {
+      "neutral_form_to_susy": 1848,
+      "charged_form_to_susy": 8,
+      "charged_spinor_to_diff_or_form": 8
+    },
+    "spatial_spin_trace_on_rigid_ghost": [
+      [
+        0,
+        0,
+        5,
+        "0"
+      ],
+      [
+        0,
+        1,
+        0,
+        "0"
+      ],
+      [
+        0,
+        2,
+        0,
+        "0"
+      ],
+      [
+        0,
+        3,
+        0,
+        "0"
+      ],
+      [
+        1,
+        0,
+        1,
+        "0"
+      ],
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        2,
+        0,
+        "0"
+      ],
+      [
+        1,
+        3,
+        0,
+        "0"
+      ]
+    ],
+    "bare_neutral_minimum": {
+      "rigid": 3,
+      "neutral compensators": 2,
+      "charged boson compensator": 7,
+      "charged spin compensator vars": 4
+    },
+    "canonical_neutral_field_ceiling": {
+      "rigid": 0,
+      "neutral compensators": 0,
+      "charged boson compensator": 0,
+      "charged spin compensator vars": 3
+    },
+    "screened_source_placements": {
+      "rigid": 1123620,
+      "neutral compensators": 5040220,
+      "charged boson compensator": 7928,
+      "charged spin compensator vars": 371814
+    }
+  }
+}

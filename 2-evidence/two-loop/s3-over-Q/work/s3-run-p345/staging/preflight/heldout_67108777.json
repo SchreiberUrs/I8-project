@@ -1,0 +1,57 @@
+{
+  "prime": 67108777,
+  "predictors": [
+    67108859,
+    67108837,
+    67108819,
+    67108763,
+    67108757,
+    67108753,
+    67108747
+  ],
+  "withheld_prime": 67108777,
+  "scalars_tested": 2820,
+  "scalars_predicted": 2820,
+  "largest_height_bits": 56,
+  "archived_anchor_reproduced": true,
+  "changed_residue_rejected": true,
+  "orientation2_placements": [
+    {
+      "shape": "166",
+      "matched_rows": 262,
+      "omitted_orientation_zero": true,
+      "nonzero_rows": 256,
+      "scalar_terms": 4192
+    },
+    {
+      "shape": "256",
+      "matched_rows": 262,
+      "omitted_orientation_zero": true,
+      "nonzero_rows": 247,
+      "scalar_terms": 4192
+    },
+    {
+      "shape": "346",
+      "matched_rows": 262,
+      "omitted_orientation_zero": true,
+      "nonzero_rows": 248,
+      "scalar_terms": 4192
+    },
+    {
+      "shape": "355",
+      "matched_rows": 262,
+      "omitted_orientation_zero": true,
+      "nonzero_rows": 248,
+      "scalar_terms": 4192
+    },
+    {
+      "shape": "445",
+      "matched_rows": 262,
+      "omitted_orientation_zero": true,
+      "nonzero_rows": 258,
+      "scalar_terms": 4192
+    }
+  ],
+  "process_tree_cpu_seconds": 133.648585905,
+  "utc": "2026-11-26T12:09:34Z"
+}

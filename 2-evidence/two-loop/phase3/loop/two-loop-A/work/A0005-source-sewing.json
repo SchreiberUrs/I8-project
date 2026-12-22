@@ -1,0 +1,15 @@
+{
+  "script_sha256": "573869269797afd21380e0819306931279d2a5bb07a68f36cf8cb6d3f2d1b578",
+  "E_swap_controls": [
+    "681/2",
+    "-16639/36",
+    "-853/2"
+  ],
+  "gauge_fermion_mixed_term_before_factor_two": "681/2",
+  "commuting_spinor_loop": {
+    "projected_gamma_trace": 128,
+    "ordered_trace_over_massless_bubble": "-4/5",
+    "general_trace_coefficient": "-1/20 times (u.v)^2 (p^2)^2",
+    "labelled_commuting_FP_log_coefficient": "+1/20 times (u.v)^2 (p^2)^2"
+  }
+}

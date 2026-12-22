@@ -1,0 +1,33 @@
+{
+ "primes": [
+  67108837,
+  67108859
+ ],
+ "modular": {
+  "67108859": {
+   "c": 40501245,
+   "failing_conditions": 0,
+   "label": "s3-run/results/s3_result.json",
+   "even_sum_in_kernel": true,
+   "c_two_orientation": 40501245,
+   "frozen_c": 40501245
+  },
+  "67108837": {
+   "c": 22413303,
+   "failing_conditions": 0,
+   "label": "s3-run-p2/results/s3_result.json",
+   "frozen_c": 22413303
+  }
+ },
+ "bound": "4783217051294004635153056990494",
+ "D_X": "2417884094545920000",
+ "modulus_bits": 52,
+ "twice_bound_bits": 103,
+ "verdict": "modulus insufficient",
+ "scalar_crt": {
+  "x": "2401332250017864",
+  "M": "4503597479886983",
+  "B": 47453121,
+  "candidate": "9/512"
+ }
+}

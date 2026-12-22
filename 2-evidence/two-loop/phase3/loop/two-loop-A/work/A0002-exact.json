@@ -1,0 +1,211 @@
+{
+  "finite_jet": {
+    "arity": {
+      "3": {
+        "rigid_Ward_slots": 4,
+        "max_tree_edges_unmarked": 0
+      },
+      "4": {
+        "rigid_Ward_slots": 5,
+        "max_tree_edges_unmarked": 1
+      },
+      "5": {
+        "rigid_Ward_slots": 6,
+        "max_tree_edges_unmarked": 2
+      },
+      "6": {
+        "rigid_Ward_slots": 7,
+        "max_tree_edges_unmarked": 3
+      },
+      "7": {
+        "rigid_Ward_slots": 8,
+        "max_tree_edges_unmarked": 4
+      },
+      "8": {
+        "rigid_Ward_slots": 9,
+        "max_tree_edges_unmarked": 5
+      },
+      "9": {
+        "rigid_Ward_slots": 10,
+        "max_tree_edges_unmarked": 6
+      },
+      "10": {
+        "rigid_Ward_slots": 11,
+        "max_tree_edges_unmarked": 7
+      },
+      "11": {
+        "rigid_Ward_slots": 12,
+        "max_tree_edges_unmarked": 8
+      }
+    },
+    "cut_counts": {
+      "classical times nine": 45,
+      "negative odd-side polynomial degree": 765,
+      "even-side ceiling": 984,
+      "five times seven": 210
+    },
+    "max_daughter": 9,
+    "signed_integer_sha256": "c406634df10698e96a124fabbbd43597836eec2ec05fb922325782b814a839b1"
+  },
+  "graphs": {
+    "1": {
+      "theta": 2,
+      "bouquet": 2,
+      "bouquet_no_bare_tadpole": 0,
+      "all": 4,
+      "cubic": {
+        "uncolored": 1,
+        "graviton_external": 8,
+        "all_physical_external": 15
+      },
+      "marked_minimum_valence_two": 13,
+      "marked_theta": 7
+    },
+    "2": {
+      "theta": 7,
+      "bouquet": 6,
+      "bouquet_no_bare_tadpole": 1,
+      "all": 13,
+      "cubic": {
+        "uncolored": 2,
+        "graviton_external": 19,
+        "all_physical_external": 107
+      },
+      "marked_minimum_valence_two": 62,
+      "marked_theta": 36
+    },
+    "3": {
+      "theta": 36,
+      "bouquet": 26,
+      "bouquet_no_bare_tadpole": 9,
+      "all": 62,
+      "cubic": {
+        "uncolored": 7,
+        "graviton_external": 68,
+        "all_physical_external": 1507
+      },
+      "marked_minimum_valence_two": 410,
+      "marked_theta": 257
+    },
+    "4": {
+      "theta": 257,
+      "bouquet": 153,
+      "bouquet_no_bare_tadpole": 70,
+      "all": 410,
+      "cubic": {
+        "uncolored": 36,
+        "graviton_external": 360,
+        "all_physical_external": 31092
+      },
+      "marked_minimum_valence_two": 3499,
+      "marked_theta": 2342
+    },
+    "5": {
+      "theta": 2342,
+      "bouquet": 1157,
+      "bouquet_no_bare_tadpole": 600,
+      "all": 3499,
+      "cubic": {
+        "uncolored": 240,
+        "graviton_external": 2460,
+        "all_physical_external": 784620
+      },
+      "marked_minimum_valence_two": 36213,
+      "marked_theta": 25527
+    },
+    "6": {
+      "theta": 25527,
+      "bouquet": 10686,
+      "bouquet_no_bare_tadpole": 5971,
+      "all": 36213,
+      "cubic": {
+        "uncolored": 1860,
+        "graviton_external": 19380,
+        "all_physical_external": 22930500
+      },
+      "marked_minimum_valence_two": 435852,
+      "marked_theta": 320056
+    },
+    "7": {
+      "theta": 320056,
+      "bouquet": 115796,
+      "bouquet_no_bare_tadpole": 68439,
+      "all": 435852,
+      "cubic": {
+        "uncolored": 16380,
+        "graviton_external": 172620,
+        "all_physical_external": 759294900
+      },
+      "marked_minimum_valence_two": 5944000,
+      "marked_theta": 4511437
+    },
+    "8": {
+      "theta": 4511437,
+      "bouquet": 1432563,
+      "bouquet_no_bare_tadpole": 886600,
+      "all": 5944000,
+      "cubic": {
+        "uncolored": 161280,
+        "graviton_external": 1713600,
+        "all_physical_external": 28054313280
+      },
+      "marked_minimum_valence_two": 90309029,
+      "marked_theta": 70438362
+    },
+    "9": {
+      "theta": 70438362,
+      "bouquet": 19870667,
+      "bouquet_no_bare_tadpole": 12783150,
+      "all": 90309029,
+      "cubic": {
+        "uncolored": 1753920,
+        "graviton_external": 18748800,
+        "all_physical_external": 1143274910400
+      },
+      "marked_minimum_valence_two": 1510208963,
+      "marked_theta": 1205124947
+    },
+    "10": {
+      "theta": 1205124947,
+      "bouquet": 305084016,
+      "bouquet_no_bare_tadpole": 202835941,
+      "all": 1510208963,
+      "cubic": {
+        "uncolored": 20865600,
+        "graviton_external": 224078400,
+        "all_physical_external": 50918353617600
+      },
+      "marked_minimum_valence_two": 27538697542,
+      "marked_theta": 22404596876
+    },
+    "11": {
+      "theta": 22404596876,
+      "bouquet": 5134100666,
+      "bouquet_no_bare_tadpole": 3511467069,
+      "all": 27538697542,
+      "cubic": {
+        "uncolored": 269438400,
+        "graviton_external": 2903947200,
+        "all_physical_external": 2459838940574400
+      },
+      "marked_minimum_valence_two": 543477399390,
+      "marked_theta": 449528471817
+    }
+  },
+  "raw_gravity_term_bound_n10": 808645200900300681064808253034102294921875,
+  "raw_scalar_loop_monomials_envelope_n10": 3773655750150,
+  "sha256": {
+    "I8\\1-papers\\src\\order-three\\main.tex": "d7f92a5b7bce028b97903277b498b7f604246df90e963971a550c555083e0eff",
+    "I8\\1-papers\\src\\order-three\\component.tex": "33c58ce20b6509769dbba2892ffc63c6aee5f5238cd16c998cb88500509df3c3",
+    "I8\\1-papers\\src\\order-three\\symbol.tex": "00998db07039846928b3d6c4273d7b6c3006e8d1e24a6e7e3c44fc0b40436a26",
+    "I8\\1-papers\\src\\order-three\\sewing.tex": "be5d56c846497d5285112765fbbcadf1954a4bcf109b3236d1317ceac530af03",
+    "I8\\1-papers\\src\\order-three\\onshell.tex": "9edbe4eeef6cc5b785246120e6a099cbc82ec2fd1746f0ac831d56c2c1e2b8a9",
+    "I8\\2-evidence\\two-loop\\gateA\\GATE-A.md": "a68ebe671862f18275551a0b62d1c2fc8bbf947dccb9998af247c48ca7870ad6",
+    "I8\\2-evidence\\two-loop\\gateA\\GATE-A2.md": "153863c887aa50c03bd82c681118575511e5ffdaae2a194bf10d68ee5c428584",
+    "I8\\2-evidence\\order-three-code\\certificates.zip": "a66f69e48ab9fe05546e7998cf32c22e3d3c9725e9c08e6c3a89f4802d6c6edf",
+    "I8-workspace\\loop\\two-loop-A\\work\\A0001-exact.json": "babc2ac010322835aaed2ae91eb42c184420aa2390adc4a4eae203015439ca0a",
+    "I8-workspace\\loop\\two-loop-A\\work\\released-core.log": "8c2f95ca8a75a95a10289b42a42a92357185364be53911f90c95eb077cb8e623",
+    "I8-workspace\\loop\\two-loop-B\\outbox\\REPORT-B-0001.md": "265d7bb4584640d2a69647111db767c21f3b428f85c4abaab094e1c934435a21",
+    "I8-workspace\\loop\\two-loop-A\\work\\replay_A0002.py": "fb7464bc21e3a5b3acb7e878359aade7b3b6ff6b846f8db9cb1428b5be63c4a2"
+  }
+}

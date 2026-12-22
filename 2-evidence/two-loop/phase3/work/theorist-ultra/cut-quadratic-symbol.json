@@ -1,0 +1,108 @@
+{
+  "results": [
+    {
+      "fixture": "released",
+      "groups": [
+        [],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "result": {
+        "rank": 44,
+        "degree_two_columns": 80,
+        "linear_coefficients": [
+          "-22",
+          "58",
+          "0"
+        ],
+        "discriminant": "6400",
+        "nonzero_wedge_components": 24,
+        "first": [
+          [
+            48,
+            53,
+            "8000/1421"
+          ],
+          [
+            48,
+            54,
+            "-800/203"
+          ],
+          [
+            48,
+            58,
+            "-936000/126469"
+          ]
+        ],
+        "marked_coset_rank": 2
+      }
+    },
+    {
+      "fixture": "seven_in_three",
+      "groups": [
+        [],
+        [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          8,
+          9
+        ]
+      ],
+      "result": {
+        "rank": 44,
+        "degree_two_columns": 80,
+        "linear_coefficients": [
+          "-22",
+          "58",
+          "0"
+        ],
+        "discriminant": "6400",
+        "nonzero_wedge_components": 31,
+        "first": [
+          [
+            47,
+            53,
+            "19200/5597"
+          ],
+          [
+            47,
+            54,
+            "-14400/5597"
+          ],
+          [
+            47,
+            58,
+            "-83200/5597"
+          ]
+        ],
+        "marked_coset_rank": 2
+      }
+    }
+  ],
+  "pins": {
+    "holomorphic-cut-socle.json": "e85245a350f4a5c5f32136bd8c0caad6d65341e452773a9c0ef16afb55fd8b99",
+    "cut_quadratic_symbol.py": "3e2167bc9e472bdfc9103850ae9c4ad0322a70e9811272764cd200c91a300497",
+    "cut_cycle_ward.py": "9dbf87d6616ecb7f1f5b7d9df03f79b762974740c3b8c0de39fb083c6a99ce82",
+    "holomorphic_cut_socle.py": "da3a6b0ed9093d6842a10774b58bf4e732dcd18275f1e1f7ba21feb78aa7b05b"
+  }
+}

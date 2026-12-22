@@ -1,0 +1,19 @@
+{
+ "mode": "pointcheck",
+ "rational_lift": true,
+ "results": {
+  "0.0": {
+   "|integrand|": 1.1605619885471183,
+   "|integrand + Q_f(F)|": 4.403867987018983e-11
+  },
+  "0.5": {
+   "|integrand|": 0.2641967994178238,
+   "|integrand + Q_f(F)|": 1.0874526001264001e-10
+  },
+  "2.0": {
+   "|integrand|": 5.512405957380152e-07,
+   "|integrand + Q_f(F)|": 3.3435232974981672e-15
+  }
+ },
+ "seconds": 1.6
+}

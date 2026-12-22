@@ -1,0 +1,109 @@
+{
+  "exact_replays": [
+    "pair",
+    "canonical",
+    "source_split",
+    "detector",
+    "weyl_metric",
+    "ghost_scope",
+    "kernel_scope",
+    "boundary",
+    "profile",
+    "energy_cut"
+  ],
+  "times": {
+    "pair": {
+      "child_cpu_seconds": 0.312,
+      "wall_seconds": 0.428
+    },
+    "canonical": {
+      "child_cpu_seconds": 0.266,
+      "wall_seconds": 0.632
+    },
+    "source_split": {
+      "child_cpu_seconds": 5.125,
+      "wall_seconds": 5.625
+    },
+    "detector": {
+      "child_cpu_seconds": 1.797,
+      "wall_seconds": 2.441
+    },
+    "weyl_metric": {
+      "child_cpu_seconds": 0.406,
+      "wall_seconds": 0.646
+    },
+    "ghost_scope": {
+      "child_cpu_seconds": 4.438,
+      "wall_seconds": 5.786
+    },
+    "kernel_scope": {
+      "child_cpu_seconds": 0.047,
+      "wall_seconds": 0.279
+    },
+    "boundary": {
+      "child_cpu_seconds": 0.125,
+      "wall_seconds": 0.315
+    },
+    "profile": {
+      "child_cpu_seconds": 0.047,
+      "wall_seconds": 0.282
+    },
+    "energy_cut": {
+      "child_cpu_seconds": 1.922,
+      "wall_seconds": 2.607
+    }
+  },
+  "traced_project_inputs": [
+    "../../../I8/2-evidence/provenance/collab/certificates/order3-centered-separation/order3-centered-separation.zip",
+    "../../../I8/2-evidence/provenance/collab/certificates/order3-diagnostics/D2-audit.zip",
+    "../../../I8/2-evidence/provenance/collab/certificates/order3-diagnostics/ordinary-transfer/D9-ordinary-ten-wave.zip",
+    "../../../I8/2-evidence/two-loop/gateA/A2-clifford-lab.py",
+    "../../archive/Codex/I8-allorder/night-rank4/gram-affine-ward-6.npz",
+    "../../archive/Codex/I8-allorder/night-rank4/gram-common-factor-6.npz",
+    "../../work/two-loop-strategy/verify_detector_polarizations.py",
+    "../../work/two-loop-strategy/verify_detector_support.py",
+    "work/A0003-pentagon.json",
+    "work/A0012-graph-adjoint-coefficients.json.gz",
+    "work/A0012-upper-payload-231.json",
+    "work/A0012-upper-payload-231.jsonl.gz",
+    "work/A0012_adjoint_circuit.py",
+    "work/A0012_boson_response.py",
+    "work/A0012_charged_lift.py",
+    "work/A0012_charged_volume.py",
+    "work/A0012_closed_shears.py",
+    "work/A0012_conditional_split.py",
+    "work/A0012_cut_bridge.py",
+    "work/A0012_endpoint_kernel.py",
+    "work/A0012_endpoint_wick.py",
+    "work/A0012_graph_adjoint.py",
+    "work/A0012_integer_jets.py",
+    "work/A0012_nine_plane.py",
+    "work/A0012_onepoint_contact.py",
+    "work/A0012_onepoint_upper.py",
+    "work/A0012_pauli_metric_split.py",
+    "work/A0012_physical_kernels.py",
+    "work/A0012_quartic_endpoint.py",
+    "work/A0012_rigid_compensation.py",
+    "work/A0012_spin_response.py",
+    "work/A0012_top_waves.py",
+    "work/A0012_ward_charts.py",
+    "work/A0016_geometry.py",
+    "work/A0017_hamiltonian_pilot.py",
+    "work/A0017_physical_cut.py",
+    "work/A0018-source-split.json",
+    "work/A0018_boundary.py",
+    "work/A0018_canonical.py",
+    "work/A0018_detector.py",
+    "work/A0018_energy_cut.py",
+    "work/A0018_ghost_scope.py",
+    "work/A0018_kernel_scope.py",
+    "work/A0018_pair.py",
+    "work/A0018_profile.py",
+    "work/A0018_source_split.py",
+    "work/A0018_weyl_metric.py",
+    "work/physical_gravitino_cut.py"
+  ],
+  "total_child_cpu_seconds": 14.485,
+  "wall_seconds": 19.047,
+  "full_quantum_rows_run": 0
+}

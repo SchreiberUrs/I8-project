@@ -1,0 +1,228 @@
+{
+  "input_sha256": "2d79f5dfe8bd4a5d63398e30b266e3f27a7c49e19744f9eef9a56821854bd1ef",
+  "arithmetic": "Integer Clifford identities and Gaussian elimination over Q",
+  "clifford_generators": 6,
+  "clifford_anticommutators": 36,
+  "transverse_spin_commutators": 3,
+  "transverse_spin_cyclic_coefficient": -2,
+  "tests": [
+    {
+      "momenta": [
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          -6,
+          -6
+        ],
+        [
+          0,
+          2,
+          -2
+        ],
+        [
+          -3,
+          4,
+          5
+        ]
+      ],
+      "pair_masses": [
+        36,
+        12,
+        -48
+      ],
+      "one_leg_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "diagonal_charge_rank": 32,
+      "total_clifford_rank": 64,
+      "joint_kernel_dimension": 1,
+      "rotation_commutators_with_four_slashes": 12,
+      "coefficient_rows_for_two_raw_plane_contacts": [
+        "-45978967829643264",
+        "-376705243938816"
+      ]
+    },
+    {
+      "momenta": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "pair_masses": [
+        -4,
+        2,
+        2
+      ],
+      "one_leg_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "diagonal_charge_rank": 32,
+      "total_clifford_rank": 64,
+      "joint_kernel_dimension": 1,
+      "rotation_commutators_with_four_slashes": 12,
+      "coefficient_rows_for_two_raw_plane_contacts": [
+        "-497664",
+        "-9216"
+      ]
+    },
+    {
+      "momenta": [
+        [
+          8,
+          0,
+          8
+        ],
+        [
+          0,
+          -12,
+          -12
+        ],
+        [
+          0,
+          6,
+          -6
+        ],
+        [
+          -8,
+          6,
+          10
+        ]
+      ],
+      "pair_masses": [
+        192,
+        96,
+        -288
+      ],
+      "one_leg_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "diagonal_charge_rank": 32,
+      "total_clifford_rank": 64,
+      "joint_kernel_dimension": 1,
+      "rotation_commutators_with_four_slashes": 12,
+      "coefficient_rows_for_two_raw_plane_contacts": [
+        "-2234768422621831615217664",
+        "-29319119247225196118016"
+      ]
+    },
+    {
+      "momenta": [
+        [
+          6,
+          8,
+          -10
+        ],
+        [
+          9,
+          0,
+          9
+        ],
+        [
+          0,
+          -16,
+          -16
+        ],
+        [
+          -15,
+          8,
+          17
+        ]
+      ],
+      "pair_masses": [
+        288,
+        -576,
+        288
+      ],
+      "one_leg_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "diagonal_charge_rank": 32,
+      "total_clifford_rank": 64,
+      "joint_kernel_dimension": 1,
+      "rotation_commutators_with_four_slashes": 12,
+      "coefficient_rows_for_two_raw_plane_contacts": [
+        "-1907924332881380259202596864",
+        "-35331932090395930725974016"
+      ]
+    },
+    {
+      "momenta": [
+        [
+          30,
+          40,
+          -50
+        ],
+        [
+          42,
+          0,
+          42
+        ],
+        [
+          0,
+          -70,
+          -70
+        ],
+        [
+          -72,
+          30,
+          78
+        ]
+      ],
+      "pair_masses": [
+        6720,
+        -12600,
+        5880
+      ],
+      "one_leg_ranks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "diagonal_charge_rank": 32,
+      "total_clifford_rank": 64,
+      "joint_kernel_dimension": 1,
+      "rotation_commutators_with_four_slashes": 12,
+      "coefficient_rows_for_two_raw_plane_contacts": [
+        "-48223239240430129359012998676480000000000",
+        "-881180444680105927014088704000000000000"
+      ]
+    }
+  ],
+  "first_two_mass_rows_determinant": "60484999423596901171200",
+  "first_two_raw_contact_rows_determinant": "236269528998425395200",
+  "meaning": "Kinematic Ward kernels only. No loop integral or complete four-particle amplitude evaluated."
+}

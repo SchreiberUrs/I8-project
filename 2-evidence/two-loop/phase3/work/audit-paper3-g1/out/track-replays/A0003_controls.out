@@ -1,0 +1,71 @@
+{
+  "pentagon": {
+    "forward": "16307453952",
+    "reversed": "16307453952",
+    "state_ranks": [
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "external_gram": "589824"
+  },
+  "families": {
+    "2": {
+      "open_kinetic_theta": 1,
+      "one_Pauli_closed_theta": 3
+    },
+    "3": {
+      "open_kinetic_theta": 5,
+      "one_Pauli_closed_theta": 11
+    },
+    "4": {
+      "open_kinetic_theta": 30,
+      "one_Pauli_closed_theta": 60
+    },
+    "5": {
+      "open_kinetic_theta": 210,
+      "one_Pauli_closed_theta": 420
+    },
+    "6": {
+      "open_kinetic_theta": 1680,
+      "one_Pauli_closed_theta": 3360
+    },
+    "7": {
+      "open_kinetic_theta": 15120,
+      "one_Pauli_closed_theta": 30240
+    },
+    "8": {
+      "open_kinetic_theta": 151200,
+      "one_Pauli_closed_theta": 302400
+    },
+    "9": {
+      "open_kinetic_theta": 1663200,
+      "one_Pauli_closed_theta": 3326400
+    },
+    "10": {
+      "open_kinetic_theta": 19958400,
+      "one_Pauli_closed_theta": 39916800
+    },
+    "11": {
+      "open_kinetic_theta": 259459200,
+      "one_Pauli_closed_theta": 518918400
+    }
+  },
+  "open_block": "16/25",
+  "sha256": {
+    "physical_gravitino_cut.py": "213c8a7958cd557666a42d9329719185aa7258dec4b39d0917481631f7940905",
+    "A0003_controls.py": "142613ebeb963f5fdca0287a9ef35c5e38d022629284d9c0e522b3418e4a28ef",
+    "A0003-pentagon.json": "ed691c3876f9dcd697394cd6fd3ab2794ff4de03fe7b30b0f8d798fbad7f445f",
+    "A0002-exact.json": "0be43c3630de524811342edb1850489da2ef5c41aba14ec1bec555b5236b06a2",
+    "A0001-exact.json": "babc2ac010322835aaed2ae91eb42c184420aa2390adc4a4eae203015439ca0a",
+    "NOTE-B-0003-1.md": "1a5a23a86a8486cb49e81ad3c52d8bff59e4188b3bfd3248008ef42c65b46fb8",
+    "NOTE-B-0003-2.md": "1f53544d336b7bcd540e49b657db246ed088ba32ad67c076bb7f64ba11e30f71",
+    "NOTE-B-0003-3.md": "b1620bd2fe5ca4289ba21680e6c32b4db6af900ae5e4c147e88339c1554de902",
+    "NOTE-B-0003-4.md": "2c1b1f2070ded5deb792bfab8de78a82070456bc3765f6e4aca8b7a8d692b6d8",
+    "NOTE-B-0003-5.md": "b46bd0b3a699696ce7cef382ba7d24260247549c249a1752520cac6cd5d8e45b",
+    "REPORT-B-0002.md": "af55b3192219c7518701091668236b5a2682a893607460d1683e195485655700",
+    "REPORT-B-0003.md": "d196f79030dbd6a6e76a8b27cc4a5a5a4bd18b08e33752c858e4f3988d9bae7b"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "CPU_seconds_observed": 0.125,
+  "complete_interpolation_nodes": 56,
+  "method": "process_time, local bundled Python 3.12 and NumPy 2.3.5"
+}

@@ -1,0 +1,3078 @@
+{
+  "statistics": {
+    "1": {
+      "allocations": 106,
+      "singlet_slots": 33365,
+      "min_ray_box": 72,
+      "max_ray_box": 108
+    },
+    "3": {
+      "allocations": 74,
+      "singlet_slots": 33174,
+      "min_ray_box": 48,
+      "max_ray_box": 81
+    }
+  },
+  "allocations": [
+    {
+      "t": [
+        3,
+        2,
+        6,
+        8
+      ],
+      "momentum_orders": [
+        1,
+        1,
+        3,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 22,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        3,
+        2,
+        7,
+        7
+      ],
+      "momentum_orders": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 41,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        3,
+        2,
+        8,
+        6
+      ],
+      "momentum_orders": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 22,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        3,
+        3,
+        5,
+        8
+      ],
+      "momentum_orders": [
+        1,
+        1,
+        2,
+        4
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 41,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        3,
+        3,
+        6,
+        7
+      ],
+      "momentum_orders": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 102,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        3,
+        3,
+        7,
+        6
+      ],
+      "momentum_orders": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 102,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        3,
+        3,
+        8,
+        5
+      ],
+      "momentum_orders": [
+        1,
+        1,
+        4,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 41,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        3,
+        4,
+        4,
+        8
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 33,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 102,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        3,
+        4,
+        6,
+        6
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 141,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        3,
+        4,
+        7,
+        5
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 102,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        3,
+        4,
+        8,
+        4
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        4,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 33,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        3,
+        5,
+        3,
+        8
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        1,
+        4
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 16,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        3,
+        5,
+        4,
+        7
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 60,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        3,
+        5,
+        5,
+        6
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 102,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        3,
+        5,
+        6,
+        5
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 102,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        3,
+        5,
+        7,
+        4
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 60,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        3,
+        5,
+        8,
+        3
+      ],
+      "momentum_orders": [
+        1,
+        2,
+        4,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 16,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        3,
+        6,
+        2,
+        8
+      ],
+      "momentum_orders": [
+        1,
+        3,
+        1,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 2,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        3,
+        6,
+        3,
+        7
+      ],
+      "momentum_orders": [
+        1,
+        3,
+        1,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 16,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        3,
+        6,
+        4,
+        6
+      ],
+      "momentum_orders": [
+        1,
+        3,
+        2,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 33,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        3,
+        6,
+        5,
+        5
+      ],
+      "momentum_orders": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 41,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        3,
+        6,
+        6,
+        4
+      ],
+      "momentum_orders": [
+        1,
+        3,
+        3,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 33,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        3,
+        6,
+        7,
+        3
+      ],
+      "momentum_orders": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 16,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        3,
+        6,
+        8,
+        2
+      ],
+      "momentum_orders": [
+        1,
+        3,
+        4,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 2,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        4,
+        2,
+        5,
+        8
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        2,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 84,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        4,
+        2,
+        6,
+        7
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        3,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 216,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        4,
+        2,
+        7,
+        6
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        3,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 216,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        4,
+        2,
+        8,
+        5
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        4,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 84,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        4,
+        3,
+        4,
+        8
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        2,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 126,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        4,
+        3,
+        5,
+        7
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 411,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        4,
+        3,
+        6,
+        6
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        3,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 577,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        4,
+        3,
+        7,
+        5
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        3,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 411,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        4,
+        3,
+        8,
+        4
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        4,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 126,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        4,
+        4,
+        3,
+        8
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        1,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 78,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        4,
+        4,
+        4,
+        7
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 320,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        4,
+        4,
+        5,
+        6
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 577,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        4,
+        4,
+        6,
+        5
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 577,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        4,
+        4,
+        7,
+        4
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 320,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        4,
+        4,
+        8,
+        3
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        4,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 78,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        4,
+        5,
+        2,
+        8
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        1,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 17,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        4,
+        5,
+        3,
+        7
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 143,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        4,
+        5,
+        4,
+        6
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 320,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        4,
+        5,
+        5,
+        5
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 411,
+      "ray_box": 81
+    },
+    {
+      "t": [
+        4,
+        5,
+        6,
+        4
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 320,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        4,
+        5,
+        7,
+        3
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        3,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 143,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        4,
+        5,
+        8,
+        2
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        4,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 17,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        4,
+        6,
+        2,
+        7
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 17,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        4,
+        6,
+        3,
+        6
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 78,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        4,
+        6,
+        4,
+        5
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 126,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        4,
+        6,
+        5,
+        4
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 126,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        4,
+        6,
+        6,
+        3
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 78,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        4,
+        6,
+        7,
+        2
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 17,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        5,
+        2,
+        4,
+        8
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        2,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 134,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        5,
+        2,
+        5,
+        7
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 447,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        2,
+        6,
+        6
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        3,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 629,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        5,
+        2,
+        7,
+        5
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        3,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 447,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        2,
+        8,
+        4
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        4,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 134,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        5,
+        3,
+        3,
+        8
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        1,
+        4
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 157,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        5,
+        3,
+        4,
+        7
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 672,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        3,
+        5,
+        6
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1239,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        3,
+        6,
+        5
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        3,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1239,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        3,
+        7,
+        4
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        3,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 672,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        3,
+        8,
+        3
+      ],
+      "momentum_orders": [
+        2,
+        1,
+        4,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 157,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        5,
+        4,
+        2,
+        8
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        1,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 45,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        5,
+        4,
+        3,
+        7
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 401,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        4,
+        4,
+        6
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 949,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        5,
+        4,
+        5,
+        5
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1239,
+      "ray_box": 81
+    },
+    {
+      "t": [
+        5,
+        4,
+        6,
+        4
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 949,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        5,
+        4,
+        7,
+        3
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        3,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 401,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        4,
+        8,
+        2
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        4,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 45,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        5,
+        5,
+        2,
+        7
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 83,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        5,
+        3,
+        6
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 401,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        5,
+        4,
+        5
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 672,
+      "ray_box": 81
+    },
+    {
+      "t": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 672,
+      "ray_box": 81
+    },
+    {
+      "t": [
+        5,
+        5,
+        6,
+        3
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        3,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 401,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        5,
+        7,
+        2
+      ],
+      "momentum_orders": [
+        2,
+        2,
+        3,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 83,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        6,
+        2,
+        6
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 45,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        5,
+        6,
+        3,
+        5
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        1,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 157,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        6,
+        4,
+        4
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 204,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        5,
+        6,
+        5,
+        3
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        2,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 157,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        5,
+        6,
+        6,
+        2
+      ],
+      "momentum_orders": [
+        2,
+        3,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 45,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        2,
+        3,
+        8
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        1,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 121,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        6,
+        2,
+        4,
+        7
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        2,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 525,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        2,
+        5,
+        6
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        2,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 968,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        2,
+        6,
+        5
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        3,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 968,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        2,
+        7,
+        4
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        3,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 525,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        2,
+        8,
+        3
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        4,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 121,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        6,
+        3,
+        2,
+        8
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        1,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 66,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        6,
+        3,
+        3,
+        7
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 607,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        6,
+        3,
+        4,
+        6
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        2,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 1467,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        3,
+        5,
+        5
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        2,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1929,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        6,
+        3,
+        6,
+        4
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        3,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 1467,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        3,
+        7,
+        3
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 607,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        6,
+        3,
+        8,
+        2
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        4,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 66,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        6,
+        4,
+        2,
+        7
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 171,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        4,
+        3,
+        6
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 858,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        4,
+        4,
+        5
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 1467,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        6,
+        4,
+        5,
+        4
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 1467,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        6,
+        4,
+        6,
+        3
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 858,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        4,
+        7,
+        2
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 171,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        5,
+        2,
+        6
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 171,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        5,
+        3,
+        5
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 607,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        6,
+        5,
+        4,
+        4
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 793,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        6,
+        5,
+        5,
+        3
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 607,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        6,
+        5,
+        6,
+        2
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 171,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        6,
+        2,
+        5
+      ],
+      "momentum_orders": [
+        3,
+        3,
+        1,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 66,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        6,
+        3,
+        4
+      ],
+      "momentum_orders": [
+        3,
+        3,
+        1,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 184,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        6,
+        4,
+        3
+      ],
+      "momentum_orders": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 184,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        6,
+        6,
+        5,
+        2
+      ],
+      "momentum_orders": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 66,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        7,
+        2,
+        2,
+        8
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        1,
+        4
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 41,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        7,
+        2,
+        3,
+        7
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 376,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        7,
+        2,
+        4,
+        6
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        2,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 901,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        7,
+        2,
+        5,
+        5
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        2,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1185,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        7,
+        2,
+        6,
+        4
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        3,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 901,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        7,
+        2,
+        7,
+        3
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 376,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        7,
+        2,
+        8,
+        2
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        4,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 41,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        7,
+        3,
+        2,
+        7
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 205,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        7,
+        3,
+        3,
+        6
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1042,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        7,
+        3,
+        4,
+        5
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        2,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1797,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        7,
+        3,
+        5,
+        4
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        2,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1797,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        7,
+        3,
+        6,
+        3
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1042,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        7,
+        3,
+        7,
+        2
+      ],
+      "momentum_orders": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 205,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        7,
+        4,
+        2,
+        6
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 290,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        7,
+        4,
+        3,
+        5
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1042,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        7,
+        4,
+        4,
+        4
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 1366,
+      "ray_box": 108
+    },
+    {
+      "t": [
+        7,
+        4,
+        5,
+        3
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 1042,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        7,
+        4,
+        6,
+        2
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 290,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        7,
+        5,
+        2,
+        5
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 205,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        7,
+        5,
+        3,
+        4
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 565,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        7,
+        5,
+        4,
+        3
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 565,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        7,
+        5,
+        5,
+        2
+      ],
+      "momentum_orders": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 205,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        7,
+        6,
+        2,
+        4
+      ],
+      "momentum_orders": [
+        3,
+        3,
+        1,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 61,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        7,
+        6,
+        3,
+        3
+      ],
+      "momentum_orders": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 132,
+      "ray_box": 64
+    },
+    {
+      "t": [
+        7,
+        6,
+        4,
+        2
+      ],
+      "momentum_orders": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 61,
+      "ray_box": 96
+    },
+    {
+      "t": [
+        8,
+        2,
+        2,
+        7
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 100,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        8,
+        2,
+        3,
+        6
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 496,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        8,
+        2,
+        4,
+        5
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 848,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        8,
+        2,
+        5,
+        4
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 848,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        8,
+        2,
+        6,
+        3
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 496,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        8,
+        2,
+        7,
+        2
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 100,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        8,
+        3,
+        2,
+        6
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 272,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        8,
+        3,
+        3,
+        5
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        1,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 981,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        8,
+        3,
+        4,
+        4
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 1288,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        8,
+        3,
+        5,
+        3
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        2,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 981,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        8,
+        3,
+        6,
+        2
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 272,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        8,
+        4,
+        2,
+        5
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 272,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        8,
+        4,
+        3,
+        4
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 750,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        8,
+        4,
+        4,
+        3
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        2,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 750,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        8,
+        4,
+        5,
+        2
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        2,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 272,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        8,
+        5,
+        2,
+        4
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 148,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        8,
+        5,
+        3,
+        3
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 315,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        8,
+        5,
+        4,
+        2
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        2,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 148,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        8,
+        6,
+        2,
+        3
+      ],
+      "momentum_orders": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 35,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        8,
+        6,
+        3,
+        2
+      ],
+      "momentum_orders": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 35,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        9,
+        2,
+        2,
+        6
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        1,
+        3
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 95,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        9,
+        2,
+        3,
+        5
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        1,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 335,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        9,
+        2,
+        4,
+        4
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        2,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 437,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        9,
+        2,
+        5,
+        3
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        2,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 335,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        9,
+        2,
+        6,
+        2
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        3,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 95,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        9,
+        3,
+        2,
+        5
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        1,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 183,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        9,
+        3,
+        3,
+        4
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        1,
+        2
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 505,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        9,
+        3,
+        4,
+        3
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        2,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 505,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        9,
+        3,
+        5,
+        2
+      ],
+      "momentum_orders": [
+        4,
+        1,
+        2,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 183,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        9,
+        4,
+        2,
+        4
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 141,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        9,
+        4,
+        3,
+        3
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 299,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        9,
+        4,
+        4,
+        2
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        2,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 141,
+      "ray_box": 90
+    },
+    {
+      "t": [
+        9,
+        5,
+        2,
+        3
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 61,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        9,
+        5,
+        3,
+        2
+      ],
+      "momentum_orders": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 61,
+      "ray_box": 60
+    },
+    {
+      "t": [
+        9,
+        6,
+        2,
+        2
+      ],
+      "momentum_orders": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 7,
+      "ray_box": 80
+    },
+    {
+      "t": [
+        10,
+        2,
+        2,
+        5
+      ],
+      "momentum_orders": [
+        5,
+        1,
+        1,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 36,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        10,
+        2,
+        3,
+        4
+      ],
+      "momentum_orders": [
+        5,
+        1,
+        1,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 99,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        10,
+        2,
+        4,
+        3
+      ],
+      "momentum_orders": [
+        5,
+        1,
+        2,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 99,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        10,
+        2,
+        5,
+        2
+      ],
+      "momentum_orders": [
+        5,
+        1,
+        2,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 36,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        10,
+        3,
+        2,
+        4
+      ],
+      "momentum_orders": [
+        5,
+        1,
+        1,
+        2
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 54,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        10,
+        3,
+        3,
+        3
+      ],
+      "momentum_orders": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "soft_fermions": 3,
+      "weight_slots": 116,
+      "ray_box": 48
+    },
+    {
+      "t": [
+        10,
+        3,
+        4,
+        2
+      ],
+      "momentum_orders": [
+        5,
+        1,
+        2,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 54,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        10,
+        4,
+        2,
+        3
+      ],
+      "momentum_orders": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 33,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        10,
+        4,
+        3,
+        2
+      ],
+      "momentum_orders": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 33,
+      "ray_box": 72
+    },
+    {
+      "t": [
+        10,
+        5,
+        2,
+        2
+      ],
+      "momentum_orders": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "soft_fermions": 1,
+      "weight_slots": 7,
+      "ray_box": 72
+    }
+  ]
+}

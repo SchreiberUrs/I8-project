@@ -1,0 +1,79 @@
+{
+ "prime": 1048573,
+ "1": {
+  "b1_DD": {
+   "generic_nonzero": 832,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b1_N": {
+   "generic_nonzero": 32,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b2_T1": {
+   "generic_nonzero": 832,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b2_T2": {
+   "generic_nonzero": 764,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b2_T3": {
+   "generic_nonzero": 488,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b2_T4": {
+   "generic_nonzero": 1020,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b2_T5": {
+   "generic_nonzero": 488,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b3_U1": {
+   "generic_nonzero": 1020,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b3_U2": {
+   "generic_nonzero": 488,
+   "with_slot_lbar_nonzero": 0
+  }
+ },
+ "2": {
+  "b1_DD": {
+   "generic_nonzero": 800,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b1_N": {
+   "generic_nonzero": 32,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b2_T1": {
+   "generic_nonzero": 832,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b2_T2": {
+   "generic_nonzero": 796,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b2_T3": {
+   "generic_nonzero": 440,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b2_T4": {
+   "generic_nonzero": 1023,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b2_T5": {
+   "generic_nonzero": 440,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b3_U1": {
+   "generic_nonzero": 960,
+   "with_slot_lbar_nonzero": 0
+  },
+  "b3_U2": {
+   "generic_nonzero": 440,
+   "with_slot_lbar_nonzero": 0
+  }
+ }
+}

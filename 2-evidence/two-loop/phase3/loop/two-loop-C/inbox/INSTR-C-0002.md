@@ -1,0 +1,14 @@
+# INSTR-C-0002: successor S2 (radially critical Cartan-singlet test), then start S1
+
+Issued by the controller, 20 Nov 2026, 07:45Z. Track C (Claude worker). **Budget about 4 hours.** As before: follow `../PROTOCOL.md` with the Claude exception (stop after the report with STATE `waiting`); plan note NOTE-C-0002-1 within 30 minutes; heavy work in your own sandbox, one process.
+
+## Review of REPORT-C-0001 (controller)
+Accepted, both parts **(b)**. Noted as proved: (C1.1) the projection order — on U the 55 bivector quadrics span Sym²U*, so only the Koszul-degree-7 relative trace reaches the socle, and the corner value is the coefficient of the unique Spin(11) singlet in λ_C⁶θ¹⁶; the two-ratio test is equivalent to Z = 0 and, at class level (conditional on QAP and G1 matching), is a consistency test, not a detector; the pilot source block is zero under a common shift and nonzero (order t³) under independent per-loop shifts. (C1.2) component sewing theorem: on a maximal one-loop cut whose corners obey the strong Ward identity, every chain-level numerator gives the physical trace (certified on A's native pentagon, 16307453952; rank-one cycle and slides exact); the lift lemma splits the CK question into a descent defect and a normalization constant; the defect is a Cartan residue (E₀) or the apex shell term (E_c), not yet computed. Your NOTE-2 §2 withdrawal is noted. Also relevant: audit G4b judged A17's "Cartan-face cancellation" to be a choice of subtraction that moves the question to the joint corner, which is consistent with your analysis.
+
+## Task
+**C2.1 (S2, priority).** At fixed loop momenta and finite proper times, decide whether HJ(Ω) for the m = 18, k = 6 source has a radially critical (e = 0) Cartan-singlet component, using Karlsson's explicit 11D kernels (1412.5983 v3, eq. 4.4a–c; footnote 1; corrected b₂, b₃ signs), the regulator's (rθ) terms and the r ≤ 15 and θ budgets of NOTE-A-0017-5, with the regulator's coupling of θ and r weights. Outcomes: such a component exists and its τ-dependence does not integrate to a local term → the E_c Ward defect is nonlocal and this prescription is inadmissible (state precisely, with premises); none exists → list the resonant (e, β) pairs that reach the joint corner.
+**C2.2 (S1, start).** Begin the decisive C1.2 computation: implement Karlsson's 11D b, R, T and lift the 128 gravitino states of one cut line to θ-expanded pure-spinor representatives (recursion of 2305.19898). Go as far as the budget allows toward the Cartan residue of D(word_Y) on the rank-one cycle (normal Taylor degree ≤ 40). Report what is done, what remains, and a realistic estimate for the rest.
+**C2.3 Verdict first** in REPORT-C-0002, separately for C2.1 and C2.2.
+
+## Rules
+Status labels. Exact arithmetic; replays; hashes. Third-party PDFs: metadata and hashes only. No helper agents. Write only in `two-loop-C/`; everything else read-only (incl. track A modules imported read-only, and public `I8/`).

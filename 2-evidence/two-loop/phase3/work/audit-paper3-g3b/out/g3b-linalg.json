@@ -1,0 +1,111 @@
+{
+ "a12_row_consistent": {
+  "rank_D": 4,
+  "kernel_dim": 2,
+  "I": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "J": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "f_on_boundaries": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "f_on_O": "1"
+ },
+ "a12_row_when_kernel_inclusion_fails": {
+  "rank_D": 4,
+  "kernel_dim": 2,
+  "I": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "J": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "f_on_boundaries": [
+   "0",
+   "0",
+   "0",
+   "6/7",
+   "0"
+  ],
+  "f_on_O": "1"
+ },
+ "a13_reordered_row": {
+  "I2": [
+   8,
+   7,
+   6,
+   5
+  ],
+  "on_boundaries": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "on_O": "1",
+  "f1_on_random_Z": "-147485438282157/318320079539",
+  "f2_on_random_Z": "4070891393536824/6973426987009"
+ },
+ "b8_vs_p2": [
+  {
+   "rank_M": 5,
+   "F_equals_P2_projector_row": true,
+   "F_kills_M": true,
+   "F_on_o": "1",
+   "w_equals_h0_times_Po": true
+  },
+  {
+   "rank_M": 5,
+   "F_equals_P2_projector_row": true,
+   "F_kills_M": true,
+   "F_on_o": "1",
+   "w_equals_h0_times_Po": true
+  }
+ ],
+ "b9_coset": [
+  {
+   "M_Cstar_equals_o": true,
+   "cramer_formula_matches": true,
+   "N_Cstar_minus_N_C0_in_N_kerM": true,
+   "h_order": 4,
+   "h_formula": 4,
+   "pivot_free_equals_hierarchical_min_norm": true,
+   "pivot_free_same_coset_as_lexicographic": true
+  },
+  {
+   "M_Cstar_equals_o": true,
+   "cramer_formula_matches": true,
+   "N_Cstar_minus_N_C0_in_N_kerM": true,
+   "h_order": 4,
+   "h_formula": 4,
+   "pivot_free_equals_hierarchical_min_norm": true,
+   "pivot_free_same_coset_as_lexicographic": true
+  }
+ ],
+ "b9_coset_inconsistent_source": {
+  "M_Cstar_equals_o": false,
+  "cramer_formula_matches": true,
+  "N_Cstar_minus_N_C0_in_N_kerM": null
+ },
+ "d0_factorisation_holds": true,
+ "d0_factorisation_fails_if_kerD0_not_in_kerg": true
+}

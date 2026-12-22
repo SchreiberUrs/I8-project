@@ -1,0 +1,27 @@
+{
+ "prime": 1048573,
+ "line": "lambda(t) = e0 + t e7, lbar = e31 + e24",
+ "results": [
+  {
+   "op": "ckb1",
+   "m": 2,
+   "degree_bound": 9,
+   "order_at_0": 0,
+   "pole": 2
+  },
+  {
+   "op": "ckb2",
+   "m": 3,
+   "degree_bound": 10,
+   "order_at_0": 1,
+   "pole": 2
+  },
+  {
+   "op": "ckb3",
+   "m": 4,
+   "degree_bound": 12,
+   "order_at_0": 2,
+   "pole": 2
+  }
+ ]
+}

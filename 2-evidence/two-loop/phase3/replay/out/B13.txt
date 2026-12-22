@@ -1,0 +1,22 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B13_replay.py
+# exit 1, 1.2 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B13_replay.py", line 94, in <module>
+    main()
+  File "<phase3>/loop/two-loop-B/work/B13_replay.py", line 76, in main
+    references[url] = record(ARCHIVE/name)
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B13_replay.py", line 36, in record
+    data = path.read_bytes()
+           ^^^^^^^^^^^^^^^^^
+  File "<python3.12>/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "<python3.12>/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<phase3>/work/audit-two-loop-strategy/literature/Zagier.pdf'
+

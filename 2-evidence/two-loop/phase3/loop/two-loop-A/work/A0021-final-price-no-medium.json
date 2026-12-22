@@ -1,0 +1,773 @@
+{
+  "stage": "no_medium",
+  "total": 3432993,
+  "nested_budgets": [
+    2825099,
+    0,
+    607894
+  ],
+  "rank_five_phases": {
+    "4": {
+      "physical": 0.010523774777981387,
+      "FP": 0.0019904533292059794,
+      "common": 0.2997261594898873,
+      "machine_factor": 4.0938981997606225,
+      "unscaled": [
+        0.0025304000009782612,
+        0.0004459999909158796,
+        4.020001506432891e-05,
+        0.0030269999988377094,
+        0.07018589999643154
+      ]
+    },
+    "6": {
+      "physical": 0.010727645517245026,
+      "FP": 0.007401524792104296,
+      "common": 2.3252158881186378,
+      "machine_factor": 2.2109283583083403
+    },
+    "8": {
+      "physical": 0.2586371051137203,
+      "FP": 0.28359693842244543,
+      "common": 10.222084272803013,
+      "machine_factor": 3.5254001652180356
+    },
+    "10": {
+      "physical": 0.8946434489463566,
+      "FP": 1.0324819520205273,
+      "common": 14.71249006275275,
+      "machine_factor": 3.572991354013446
+    }
+  },
+  "momentum_sites": {
+    "5": {
+      "sites": [
+        5,
+        0
+      ],
+      "geometries_per_site": 2342,
+      "periods": [
+        8162.007556011833,
+        0.0
+      ]
+    },
+    "6": {
+      "sites": [
+        24,
+        0
+      ],
+      "geometries_per_site": 25527,
+      "periods": [
+        427022.8527049989,
+        0.0
+      ]
+    },
+    "7": {
+      "sites": [
+        139,
+        0
+      ],
+      "geometries_per_site": 320056,
+      "periods": [
+        178741130.14858478,
+        0.0
+      ]
+    },
+    "8": {
+      "sites": [
+        960,
+        0
+      ],
+      "geometries_per_site": 4511437,
+      "periods": [
+        17400825675.092632,
+        0.0
+      ]
+    },
+    "9": {
+      "sites": [
+        7977,
+        0
+      ],
+      "geometries_per_site": 70438362,
+      "periods": [
+        2775633919113.209,
+        0.0
+      ]
+    }
+  },
+  "raw_upper_evaluations": 507745392,
+  "original_one_merger_evaluations": 2483712,
+  "actual_one_merger_evaluations": 310464,
+  "total_raw_upper_graph_forecast": 1020884545569262.4,
+  "models": {
+    "angular,supplied_duals": {
+      "seconds": 1.367859300193554e+16,
+      "lower": {
+        "four": {
+          "rows": 2825099,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 1637476573.8770707,
+          "numerator_or_direct": 4626033431383538.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 676510955.2195903,
+          "cell": 1911210423079909.2
+        },
+        "five": {
+          "rows": 0,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 4991630369.181131,
+          "numerator_or_direct": 0.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 2122332233.9847565,
+          "cell": 0.0
+        },
+        "generic": {
+          "rows": 607894,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 13206840901.227362,
+          "numerator_or_direct": 8028359342810706.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 9177482347.706469,
+          "cell": 5578936454276676.0
+        }
+      },
+      "upper_direct": 1020882057876809.5,
+      "tomography": 524955943382.20087,
+      "shared_periods": [
+        2793213921103.3105,
+        0.0
+      ],
+      "largest_upper_cell": [
+        "0,10,0",
+        "0,9,0",
+        88704,
+        239239619771174.9
+      ],
+      "interpolated": {
+        "0,0,2": 4,
+        "0,2,0": 4,
+        "1,1,0": 0,
+        "2,0,0": 6,
+        "0,1,2": 11949,
+        "1,0,2": 7955,
+        "1,2,0": 3736,
+        "2,1,0": 0,
+        "3,0,0": 1923,
+        "0,0,4": 14528590,
+        "0,4,0": 1709235,
+        "1,1,2": 26747013,
+        "1,3,0": 2089059,
+        "2,0,2": 8243355,
+        "2,2,0": 3479607,
+        "3,1,0": 23384,
+        "4,0,0": 660320,
+        "4,1,0": 8972134,
+        "5,0,0": 136150135
+      },
+      "interpolation": 0
+    },
+    "angular,one_prime": {
+      "seconds": 1.3679961068821792e+16,
+      "lower": {
+        "four": {
+          "rows": 2825099,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 1637688307.2248461,
+          "numerator_or_direct": 4626631599052606.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 676510955.2195903,
+          "cell": 1911210423079909.2
+        },
+        "five": {
+          "rows": 0,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 4991880686.40641,
+          "numerator_or_direct": 0.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 2122332233.9847565,
+          "cell": 0.0
+        },
+        "generic": {
+          "rows": 607894,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 13207734692.147923,
+          "numerator_or_direct": 8028902672948569.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 9177482347.706469,
+          "cell": 5578936454276676.0
+        }
+      },
+      "upper_direct": 1020884545569262.4,
+      "tomography": 749037330250.7117,
+      "shared_periods": [
+        2793213921103.3105,
+        0.0
+      ],
+      "largest_upper_cell": [
+        "0,10,0",
+        "0,9,0",
+        88704,
+        239239619771174.9
+      ],
+      "interpolated": {
+        "0,0,2": 4,
+        "0,2,0": 4,
+        "1,1,0": 0,
+        "2,0,0": 6,
+        "0,1,2": 11949,
+        "1,0,2": 7955,
+        "1,2,0": 3736,
+        "2,1,0": 0,
+        "3,0,0": 1923,
+        "2,0,2": 8243355,
+        "2,2,0": 3479607,
+        "3,1,0": 23384,
+        "4,0,0": 660320,
+        "4,1,0": 8972134
+      },
+      "interpolation": 718078736844.636
+    },
+    "angular,rational_proxy": {
+      "seconds": 1.3680948797116956e+16,
+      "lower": {
+        "four": {
+          "rows": 2825099,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 1637973487.7647498,
+          "numerator_or_direct": 4627437262310707.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 676510955.2195903,
+          "cell": 1911210423079909.2
+        },
+        "five": {
+          "rows": 0,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 4992224199.377382,
+          "numerator_or_direct": 0.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 2122332233.9847565,
+          "cell": 0.0
+        },
+        "generic": {
+          "rows": 607894,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 13209258159.176693,
+          "numerator_or_direct": 8029828779414557.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 9177482347.706469,
+          "cell": 5578936454276676.0
+        }
+      },
+      "upper_direct": 1020884545569262.2,
+      "tomography": 4995901326.591229,
+      "shared_periods": [
+        2793213921103.3105,
+        0.0
+      ],
+      "largest_upper_cell": [
+        "0,10,0",
+        "0,9,0",
+        88704,
+        239239619771174.9
+      ],
+      "interpolated": {
+        "0,0,2": 4,
+        "0,2,0": 4,
+        "1,1,0": 0,
+        "2,0,0": 6,
+        "0,1,2": 11949,
+        "1,0,2": 7955,
+        "1,2,0": 3736,
+        "2,1,0": 0,
+        "3,0,0": 1923,
+        "3,1,0": 23384,
+        "4,0,0": 660320
+      },
+      "interpolation": 4916605095.838063
+    },
+    "ordinary,supplied_duals": {
+      "seconds": 1.367872504440728e+16,
+      "lower": {
+        "four": {
+          "rows": 2825099,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 1637476573.8770707,
+          "numerator_or_direct": 4626033431383538.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 676510955.2195903,
+          "cell": 1911210423079909.2
+        },
+        "five": {
+          "rows": 0,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 4991630369.181131,
+          "numerator_or_direct": 0.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 2122332233.9847565,
+          "cell": 0.0
+        },
+        "generic": {
+          "rows": 607894,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 13206840901.227362,
+          "numerator_or_direct": 8028359342810706.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 9177482347.706469,
+          "cell": 5578936454276676.0
+        }
+      },
+      "upper_direct": 1020882057876809.5,
+      "tomography": 656998415121.6509,
+      "shared_periods": [
+        2793213921103.3105,
+        0.0
+      ],
+      "largest_upper_cell": [
+        "0,10,0",
+        "0,9,0",
+        88704,
+        239239619771174.9
+      ],
+      "interpolated": {
+        "0,0,2": 8,
+        "0,2,0": 6,
+        "1,1,0": 0,
+        "2,0,0": 11,
+        "0,1,2": 14771,
+        "1,0,2": 11442,
+        "1,2,0": 4684,
+        "2,1,0": 0,
+        "3,0,0": 3040,
+        "0,0,4": 17069197,
+        "0,4,0": 1846976,
+        "1,1,2": 30725923,
+        "1,3,0": 2296112,
+        "2,0,2": 10407109,
+        "2,2,0": 4012101,
+        "3,1,0": 23384,
+        "4,0,0": 925637,
+        "4,1,0": 9076789,
+        "5,0,0": 172523972
+      },
+      "interpolation": 0
+    },
+    "ordinary,one_prime": {
+      "seconds": 1.3680037200723464e+16,
+      "lower": {
+        "four": {
+          "rows": 2825099,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 1637767559.621393,
+          "numerator_or_direct": 4626855494918838.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 676510955.2195903,
+          "cell": 1911210423079909.2
+        },
+        "five": {
+          "rows": 0,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 4991959938.802958,
+          "numerator_or_direct": 0.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 2122332233.9847565,
+          "cell": 0.0
+        },
+        "generic": {
+          "rows": 607894,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 13207948746.384699,
+          "numerator_or_direct": 8029032795234780.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 9177482347.706469,
+          "cell": 5578936454276676.0
+        }
+      },
+      "upper_direct": 1020884545569262.4,
+      "tomography": 471151079480.42786,
+      "shared_periods": [
+        2793213921103.3105,
+        0.0
+      ],
+      "largest_upper_cell": [
+        "0,10,0",
+        "0,9,0",
+        88704,
+        239239619771174.9
+      ],
+      "interpolated": {
+        "0,0,2": 8,
+        "0,2,0": 6,
+        "1,1,0": 0,
+        "2,0,0": 11,
+        "0,1,2": 14771,
+        "1,0,2": 11442,
+        "1,2,0": 4684,
+        "2,1,0": 0,
+        "3,0,0": 3040,
+        "2,2,0": 4012101,
+        "3,1,0": 23384,
+        "4,0,0": 925637,
+        "4,1,0": 9076789
+      },
+      "interpolation": 440765476298.2933
+    },
+    "ordinary,rational_proxy": {
+      "seconds": 1.3680957454233486e+16,
+      "lower": {
+        "four": {
+          "rows": 2825099,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 1637973487.7647498,
+          "numerator_or_direct": 4627437262310707.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 676510955.2195903,
+          "cell": 1911210423079909.2
+        },
+        "five": {
+          "rows": 0,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 4992224199.377382,
+          "numerator_or_direct": 0.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 2122332233.9847565,
+          "cell": 0.0
+        },
+        "generic": {
+          "rows": 607894,
+          "outer": "5,0,4",
+          "weights": [
+            4,
+            4,
+            -4,
+            -4,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "whole_per_row": 13209258159.176693,
+          "numerator_or_direct": 8029828779414557.0,
+          "largest_inserted": "5,0,4",
+          "occurrences": 1,
+          "insertion_per_row": 9177482347.706469,
+          "cell": 5578936454276676.0
+        }
+      },
+      "upper_direct": 1020884545569262.2,
+      "tomography": 13653017855.374601,
+      "shared_periods": [
+        2793213921103.3105,
+        0.0
+      ],
+      "largest_upper_cell": [
+        "0,10,0",
+        "0,9,0",
+        88704,
+        239239619771174.9
+      ],
+      "interpolated": {
+        "0,0,2": 8,
+        "0,2,0": 6,
+        "1,1,0": 0,
+        "2,0,0": 11,
+        "0,1,2": 14771,
+        "1,0,2": 11442,
+        "1,2,0": 4684,
+        "2,1,0": 0,
+        "3,0,0": 3040,
+        "3,1,0": 23384,
+        "4,0,0": 925637
+      },
+      "interpolation": 13542880305.524067
+    }
+  },
+  "strict_direct": {
+    "seconds": 1.368116760658697e+16,
+    "lower": {
+      "four": {
+        "rows": 2825099,
+        "outer": "5,0,4",
+        "weights": [
+          4,
+          4,
+          -4,
+          -4,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "whole_per_row": 1638019410.9916785,
+        "numerator_or_direct": 4627566999973180.0,
+        "largest_inserted": "5,0,4",
+        "occurrences": 1,
+        "insertion_per_row": 676510955.2195903,
+        "cell": 1911210423079909.2
+      },
+      "five": {
+        "rows": 0,
+        "outer": "5,0,4",
+        "weights": [
+          4,
+          4,
+          -4,
+          -4,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "whole_per_row": 4992270122.604311,
+        "numerator_or_direct": 0.0,
+        "largest_inserted": "5,0,4",
+        "occurrences": 1,
+        "insertion_per_row": 2122332233.9847565,
+        "cell": 0.0
+      },
+      "generic": {
+        "rows": 607894,
+        "outer": "5,0,4",
+        "weights": [
+          4,
+          4,
+          -4,
+          -4,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "whole_per_row": 13209412902.781445,
+        "numerator_or_direct": 8029922847123423.0,
+        "largest_inserted": "5,0,4",
+        "occurrences": 1,
+        "insertion_per_row": 9177482347.706469,
+        "cell": 5578936454276676.0
+      }
+    },
+    "upper_direct": 1020884545569262.4,
+    "tomography": 0.0,
+    "shared_periods": [
+      2793213921103.3105,
+      0.0
+    ],
+    "largest_upper_cell": [
+      "0,10,0",
+      "0,9,0",
+      88704,
+      239239619771174.9
+    ],
+    "interpolated": {},
+    "interpolation": 0
+  },
+  "seconds": 3.2758016000152566
+}

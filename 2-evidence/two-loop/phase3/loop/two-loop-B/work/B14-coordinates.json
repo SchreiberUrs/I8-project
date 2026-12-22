@@ -1,0 +1,238 @@
+{
+  "coframe": {
+    "all_anomaly_coordinates_through_11_from_2": 7134768655511912552942960224807892734490482585,
+    "all_anomaly_coordinates_through_12_from_2": 2149297565170876873920728622163446863343056577989,
+    "all_lower_anomaly_coordinates_through_10_from_2": 17941230269705176797960852816482512410510510,
+    "all_weight18_boundaries_generator_coordinates_through_11_from_2": 1812425042474579512604104441540103583245856924,
+    "binary_parent_coordinate_bounds": {
+      "10": 609840804115535256845633176216219710,
+      "12": 47535789587029796460834373736378839393,
+      "14": 2824400662000195263915278177064204071156,
+      "16": 133057649752035052062683944744886615796281,
+      "2": 240021947816908160217172122,
+      "4": 130867857406849883706652833739,
+      "6": 35172136854213394127418005822114,
+      "8": 5655580052006770807044534417060670
+    },
+    "by_valence": [
+      {
+        "anomaly_ghost1_density20": 573361897680,
+        "counterterm_ghost0_density20": 1133184889980,
+        "insertion_closure_ghost1_density12": 18295107600,
+        "insertion_ghost0_density12": 29315234520,
+        "valence": 2
+      },
+      {
+        "anomaly_ghost1_density20": 1478226651801340430,
+        "counterterm_ghost0_density20": 1834994446184394946,
+        "insertion_closure_ghost1_density12": 3142237604077495,
+        "insertion_ghost0_density12": 2868094683078911,
+        "valence": 3
+      },
+      {
+        "anomaly_ghost1_density20": 142969018554577160721765,
+        "counterterm_ghost0_density20": 124574820934403372727216,
+        "insertion_closure_ghost1_density12": 38834109981029109330,
+        "insertion_ghost0_density12": 23329520173199112422,
+        "valence": 4
+      },
+      {
+        "anomaly_ghost1_density20": 2371278471514566906400089014,
+        "counterterm_ghost0_density20": 1574425104431872156975980612,
+        "insertion_closure_ghost1_density12": 121437073509145345641758,
+        "insertion_ghost0_density12": 53072933026255253098680,
+        "valence": 5
+      },
+      {
+        "anomaly_ghost1_density20": 12699250435541181292156989491263,
+        "counterterm_ghost0_density20": 6758369991102603281004820292344,
+        "insertion_closure_ghost1_density12": 159020929887501404443978731,
+        "insertion_ghost0_density12": 53901465349085478467178649,
+        "valence": 6
+      },
+      {
+        "anomaly_ghost1_density20": 30514246101958133503562121993047163,
+        "counterterm_ghost0_density20": 13466172087659187891996691711147293,
+        "insertion_closure_ghost1_density12": 112742029946664937379104444956,
+        "insertion_ghost0_density12": 30938415140461950110392971887,
+        "valence": 7
+      },
+      {
+        "anomaly_ghost1_density20": 40015307896460981729828741223362304179,
+        "counterterm_ghost0_density20": 15008477390427037560330101417603058028,
+        "insertion_closure_ghost1_density12": 50309864158891867825854330765213,
+        "insertion_ghost0_density12": 11522951180154917165958998059060,
+        "valence": 8
+      },
+      {
+        "anomaly_ghost1_density20": 32531535883831970818518747107471518584178,
+        "counterterm_ghost0_density20": 10566554166284344754339183485841726316801,
+        "insertion_closure_ghost1_density12": 15568290687639131965842326434462784,
+        "insertion_ghost0_density12": 3044442958122513420627810437719806,
+        "valence": 9
+      },
+      {
+        "anomaly_ghost1_density20": 17908658687986500642345487544430829823034838,
+        "counterterm_ghost0_density20": 5112613946689951192390778437124141172122460,
+        "insertion_closure_ghost1_density12": 3570921005731435930282941881610733796,
+        "insertion_ghost0_density12": 606784807213862886431389294785000295,
+        "valence": 10
+      },
+      {
+        "anomaly_ghost1_density20": 7116827425242207376144999371991410222079972075,
+        "counterterm_ghost0_density20": 1807301846951772954607721792006312346494927244,
+        "insertion_closure_ghost1_density12": 637035168171113435095561222317637450276,
+        "insertion_ghost0_density12": 95387889877289762471480207770939324829,
+        "valence": 11
+      },
+      {
+        "anomaly_ghost1_density20": 2142162796515364961367785661938638970608566095404,
+        "counterterm_ghost0_density20": 488737193579122007249709986585826551537886139795,
+        "insertion_closure_ghost1_density12": 91635097559526331149710460348407608393300,
+        "insertion_ghost0_density12": 12230407173375731423038469143985898304667,
+        "valence": 12
+      },
+      {
+        "anomaly_ghost1_density20": 506881641263994716105128021718715600371517619105871,
+        "counterterm_ghost0_density20": 104770877561217470702012518380349215103092532334191,
+        "insertion_closure_ghost1_density12": 10929271953481674911263092226892615909598850,
+        "insertion_ghost0_density12": 1312690802444188067651065539441847205234071,
+        "valence": 13
+      },
+      {
+        "anomaly_ghost1_density20": 97103034396331562395751573480841698569196266605817591,
+        "counterterm_ghost0_density20": 18313885490731935645946763009348780329614874503278238,
+        "insertion_closure_ghost1_density12": 1104972946912167061049712400137843460806260786,
+        "insertion_ghost0_density12": 120398512422199985649746902835966073506988445,
+        "valence": 14
+      },
+      {
+        "anomaly_ghost1_density20": 15422531767071452408619954925228206729853751720224902102,
+        "counterterm_ghost0_density20": 2670542138541491101739982648774192826191538013169753939,
+        "insertion_closure_ghost1_density12": 96406652129728155790139878030013546995750719852,
+        "insertion_ghost0_density12": 9595814049028126754696975825486600807251922943,
+        "valence": 15
+      }
+    ],
+    "raw_insertion_closure_coordinates_through_15_from_4": 97522646624313071942729844634976521770011559632,
+    "weight10_insertion_coordinates_through_14_from_4": 121723529629548230854118735167524759082992811
+  },
+  "symmetric_metric": {
+    "all_anomaly_coordinates_through_11_from_2": 1692130570300581424640782937418362535336099971,
+    "all_anomaly_coordinates_through_12_from_2": 437754486638697676250709112018372974274298415379,
+    "all_lower_anomaly_coordinates_through_10_from_2": 4927865110624403321268412124261632968474600,
+    "all_weight18_boundaries_generator_coordinates_through_11_from_2": 396114361552116612724961806689466442711059274,
+    "binary_parent_coordinate_bounds": {
+      "10": 142801345049828488418206135488409124,
+      "12": 11505798370288474005504153328846321479,
+      "14": 700679506682061446521027728004469289262,
+      "16": 33627133418005006032979112268773326234192,
+      "2": 39144451030985039343073327,
+      "4": 24948504350022004925073176701,
+      "6": 7379793087222966391954254251084,
+      "8": 1265505249077528741007214293659602
+    },
+    "by_valence": [
+      {
+        "anomaly_ghost1_density20": 357044943255,
+        "counterterm_ghost0_density20": 885666261480,
+        "insertion_closure_ghost1_density12": 11660768350,
+        "insertion_ghost0_density12": 22887573280,
+        "valence": 2
+      },
+      {
+        "anomaly_ghost1_density20": 928036046973635930,
+        "counterterm_ghost0_density20": 1247583486843708366,
+        "insertion_closure_ghost1_density12": 2035943351359225,
+        "insertion_ghost0_density12": 1977812468047416,
+        "valence": 3
+      },
+      {
+        "anomaly_ghost1_density20": 82249227594306957660960,
+        "counterterm_ghost0_density20": 74209775516761432868001,
+        "insertion_closure_ghost1_density12": 23197546254244257380,
+        "insertion_ghost0_density12": 14095836134832260622,
+        "valence": 4
+      },
+      {
+        "anomaly_ghost1_density20": 1230233341902924463823407194,
+        "counterterm_ghost0_density20": 824944388294357266382514177,
+        "insertion_closure_ghost1_density12": 65080580167427399037718,
+        "insertion_ghost0_density12": 27943710817134561695840,
+        "valence": 5
+      },
+      {
+        "anomaly_ghost1_density20": 5889332481671174697050832646253,
+        "counterterm_ghost0_density20": 3103953003726830973943891675339,
+        "insertion_closure_ghost1_density12": 75393533967689501876246661,
+        "insertion_ghost0_density12": 24536890795925812397118564,
+        "valence": 6
+      },
+      {
+        "anomaly_ghost1_density20": 12546404308987752391528443508779957,
+        "counterterm_ghost0_density20": 5391034125429669048819287151054684,
+        "insertion_closure_ghost1_density12": 46771537645605159231634790781,
+        "insertion_ghost0_density12": 12070890206425849334962756363,
+        "valence": 7
+      },
+      {
+        "anomaly_ghost1_density20": 14477726453276631773302548980493963404,
+        "counterterm_ghost0_density20": 5206997174213750156952277844259834602,
+        "insertion_closure_ghost1_density12": 18085976673318638586656432214981,
+        "insertion_ghost0_density12": 3820547746856392351382054008944,
+        "valence": 8
+      },
+      {
+        "anomaly_ghost1_density20": 10286198427995233766749846910156357391340,
+        "counterterm_ghost0_density20": 3158950402698663033497110957438091639489,
+        "insertion_closure_ghost1_density12": 4807135619698998262433367093538001,
+        "insertion_ghost0_density12": 851002153917007210398863493582859,
+        "valence": 9
+      },
+      {
+        "anomaly_ghost1_density20": 4917564421917659939084873350021826976046307,
+        "counterterm_ghost0_density20": 1309933547154851994763161685709392923821658,
+        "insertion_closure_ghost1_density12": 939457695412162692710930013394907158,
+        "insertion_ghost0_density12": 141946510252709569785049660718938516,
+        "valence": 10
+      },
+      {
+        "anomaly_ghost1_density20": 1687202705189957021319514525294100902367625371,
+        "counterterm_ghost0_density20": 394801263842167748949962995743270136067681478,
+        "insertion_closure_ghost1_density12": 141741159195961309026502945611464267130,
+        "insertion_ghost0_density12": 18548258826419669514842524629569111457,
+        "valence": 11
+      },
+      {
+        "anomaly_ghost1_density20": 436062356068397094826068329080954611738962315408,
+        "counterterm_ghost0_density20": 90576254419221789004514475564784116329647523639,
+        "insertion_closure_ghost1_density12": 17126378272839393076435890839201978198968,
+        "insertion_ghost0_density12": 1964451663640404204715683064123979968858,
+        "valence": 12
+      },
+      {
+        "anomaly_ghost1_density20": 88141670759645817197515992365961022501374622603429,
+        "counterterm_ghost0_density20": 16395367768498925658181712035046533815484210405822,
+        "insertion_closure_ghost1_density12": 1704985831660345758650080505334034315920739,
+        "insertion_ghost0_density12": 173147286881812385195152157705976335202620,
+        "valence": 13
+      },
+      {
+        "anomaly_ghost1_density20": 14354060534305673976311409704610052088047508724129489,
+        "counterterm_ghost0_density20": 2409069183712606708672383199384498483334334803666302,
+        "insertion_closure_ghost1_density12": 143038917240744532540278893655268761019765496,
+        "insertion_ghost0_density12": 12970570739191847296446706886016018827071331,
+        "valence": 14
+      },
+      {
+        "anomaly_ghost1_density20": 1929150669966803649801373230896880919230424676688106990,
+        "counterterm_ghost0_density20": 294031491299703383358532236559083140854533860897565218,
+        "insertion_closure_ghost1_density12": 10299120846203432170985941774006903115091576914,
+        "insertion_ghost0_density12": 840016610924451040109683819309390773266268864,
+        "valence": 15
+      }
+    ],
+    "raw_insertion_closure_coordinates_through_15_from_4": 10443882018339552048494787503523803175944721927,
+    "weight10_insertion_coordinates_through_14_from_4": 13145701168797471555344577985539071731715974
+  }
+}

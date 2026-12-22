@@ -1,0 +1,48 @@
+{
+ "honest (p first, K last, front)": {
+  "s": [
+   1,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "coherent": true
+ },
+ "control 1: K first": {
+  "s": [
+   1,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "coherent": true
+ },
+ "control 2: kernels at the back": {
+  "s": [
+   -1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "coherent": true
+ },
+ "control 3: no reordering of p-kernels": {
+  "s": [
+   1,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "coherent": true
+ },
+ "front_vs_back": {
+  "loop (1 external odd leg)": -1,
+  "BF-J tree (1 external odd leg)": -1,
+  "BF-BF tree (3 external odd legs)": -1,
+  "BF-BF tree, other slot": -1
+ }
+}

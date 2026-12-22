@@ -1,0 +1,5 @@
+gaugeH S plane2 total: 0
+gaugeH S plane10 total: 0
+gaugeH S ambient total: {'(0, 1, 0, 0, 3, 0, -1)': '[Fraction(0, 1), Fraction(-41298751264, 734265), Fraction(218942746665952, 8557858575), Fraction(785011086763408, 1583203836375)]', '(0, 0, 2, 0, 4, -2, 0)': '[Fraction(0, 1), Fraction(979, 63), Fraction(-29453783, 31752), Fraction(70873351, 16003008)]'}
+gaugeH S regmut total: {'(0, 1, 0, 0, 3, 0, -1)': '[Fraction(0, 1), Fraction(-20649375632, 734265), Fraction(88194826653056, 8557858575), Fraction(-3048234353817368, 4749611509125)]', '(0, 0, 2, 0, 4, -2, 0)': '[Fraction(0, 1), Fraction(979, 126), Fraction(-14693345, 63504), Fraction(898408129, 32006016)]'}
+time 58s result sha256: d615457cea86a16090ba9a98df8675f5ed89aaaaefc68093b4de0e9c8976edd6

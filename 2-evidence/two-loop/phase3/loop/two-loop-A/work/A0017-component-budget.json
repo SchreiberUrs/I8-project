@@ -1,0 +1,136 @@
+{
+  "ranks": [
+    {
+      "t": 0,
+      "rank_of_lambda_gamma_theta": 6,
+      "tangent_Y_annihilations": 616
+    },
+    {
+      "t": 1,
+      "rank_of_lambda_gamma_theta": 9,
+      "tangent_Y_annihilations": 616
+    },
+    {
+      "t": -2,
+      "rank_of_lambda_gamma_theta": 9,
+      "tangent_Y_annihilations": 616
+    },
+    {
+      "t": 3,
+      "rank_of_lambda_gamma_theta": 9,
+      "tangent_Y_annihilations": 616
+    }
+  ],
+  "upper_source": {
+    "unconverted_kernel_types": {
+      "b0": [
+        0,
+        1,
+        0
+      ],
+      "b1_DD": [
+        1,
+        2,
+        0
+      ],
+      "b1_Np": [
+        1,
+        0,
+        1
+      ],
+      "b2_DN": [
+        2,
+        1,
+        1
+      ],
+      "b3_NN": [
+        3,
+        0,
+        2
+      ],
+      "R0": [
+        0,
+        0,
+        0
+      ],
+      "R1": [
+        1,
+        1,
+        0
+      ],
+      "R2": [
+        2,
+        0,
+        1
+      ],
+      "T": [
+        3,
+        0,
+        1
+      ]
+    },
+    "upper_external_theta_min": 34,
+    "top_theta_required_at_intrinsic_k": "10+k",
+    "minimum_source_Y_at_2u_higher_theta": "max(0,29-2u)",
+    "unconverted_degree_ledger": {
+      "6": {
+        "max_external_D": 2,
+        "minimum_remaining_theta": 32,
+        "target_theta": 16
+      },
+      "7": {
+        "max_external_D": 3,
+        "minimum_remaining_theta": 31,
+        "target_theta": 17
+      },
+      "8": {
+        "max_external_D": 4,
+        "minimum_remaining_theta": 30,
+        "target_theta": 18
+      },
+      "9": {
+        "max_external_D": 5,
+        "minimum_remaining_theta": 29,
+        "target_theta": 19
+      },
+      "10": {
+        "max_external_D": 6,
+        "minimum_remaining_theta": 28,
+        "target_theta": 20
+      },
+      "11": {
+        "max_external_D": 7,
+        "minimum_remaining_theta": 27,
+        "target_theta": 21
+      },
+      "12": {
+        "max_external_D": 8,
+        "minimum_remaining_theta": 26,
+        "target_theta": 22
+      },
+      "13": {
+        "max_external_D": 9,
+        "minimum_remaining_theta": 25,
+        "target_theta": 23
+      },
+      "14": {
+        "max_external_D": 10,
+        "minimum_remaining_theta": 24,
+        "target_theta": 24
+      },
+      "15": {
+        "max_external_D": 11,
+        "minimum_remaining_theta": 23,
+        "target_theta": 25
+      }
+    },
+    "minimum_raw_r_necessary_for_any_upper": 18,
+    "minimum_raw_r_if_all_leading_theta": 24,
+    "minimum_conversions_when_intrinsic_k_is_six": 12,
+    "pairs_u_at_raw_threshold_and_six_intrinsic": [
+      3,
+      4
+    ],
+    "first_threshold_is_only_necessary": true
+  }
+}

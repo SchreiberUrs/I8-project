@@ -1,0 +1,34 @@
+{
+  "functional": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "fixed_minus_short_fill": "0",
+  "established_3210_homogeneous_rank_lower_bound": 3,
+  "established_3330_plus_3210_homogeneous_rank_lower_bound": 4,
+  "exact_3210_homogeneous_rank": 3,
+  "exact_3330_plus_3210_homogeneous_rank": 4,
+  "exact_3210_augmented_rank": 3,
+  "exact_3330_plus_3210_augmented_rank": 4,
+  "one_sextic_fill_exists_for_3330_and_all_four_3210_reads": true,
+  "sha256": {
+    "A0010-certificate.json": "9736c7917935083d762f34fab660f16fd5b26bbf1f90dbc400efb7f1bcb7456e",
+    "A0010-3210-collision-complete-Q.json": "10fdb9818445d1be2086742fe8c6e155a648c73e166ee43e47a19f2953aef85b",
+    "A0010-3210-collision-poles-Q.json": "44ba8d8ce77b4d0ad8be4ad7cc05815866524474fd82168e8cb5d731aa4b6e54",
+    "A0010-collision-sum.json": "7bc627cbaa451f932fd085e7ab032316cf3e71d66513aafebd529954b422484b",
+    "A0010-collision-pole-sum.json": "387fcfbea15a9597299485dc34e831877ebf80c8a4094c1f514d5ac43e500e16",
+    "A0010-tail-splitting.json": "da9c35fb99173b2990aa6bac88cb8245ad2b38fdbf1fdc4fb32331e6acd3efbf",
+    "A0010-matrix-final.json": "3cff2145d556f07c1a8dde7b0fe5fa94a435bf419b121d5e97444740b14cb241",
+    "A0010_collision_merge.py": "d2acc301d2fbc4565ed1246e9a14f64c0378d5af1f321f0bd999af209bf0be01",
+    "A0010_collision_sum.py": "c7786bdfa3ae44cb2500c42d476adc129e33e3b6976717ab4cf567aac8980440",
+    "A0010_supplement_verdict.py": "ee21eab928fe1e2421c489ccaaf284ad19e69e343010d6588a3a05f4099815f1",
+    "A0010_supplement_reverse.py": "87fc187826842b2baaeae16dfb0d1cc079eefd387d128dc5d7d44602fca9e5d6"
+  }
+}

@@ -1,0 +1,3 @@
+3.13.18 2.5.3
+patterns tried 353 ; independent sections found: 41 ; further nonzero patterns tested after reaching 41 without raising the rank: 40
+merger 41x41 determinant mod 10007 : 9148  rank: 41

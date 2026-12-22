@@ -1,0 +1,16 @@
+T0  `opened` = `open_at` (exactly for four forms, modulo the output momentum with one vector): 60 random cases
+T1  exchange of two legs multiplies the quintic by: {'FF': [Fraction(1, 1)], 'FV': [Fraction(-1, 1), Fraction(1, 1)], 'VV': [Fraction(-1, 1)]} (240 exchanges); potential shifts: no change
+T2  release cubic (second coding, `open_at` on two legs) = c x E(5,10) bracket, c by block: {'FF': [Fraction(1, 1)], 'FV': [Fraction(1, 1)], 'VF': [Fraction(-1, 1)], 'VV': [Fraction(1, 1)]}
+T3  quintic(4 vectors).potential / [det(a,k1..k4) c4_polarized(dd mu)] over 40 random cases: [Fraction(1, 1)]
+    `open_at` on four vectors / `four_vector` of the release: [Fraction(1, 1)] ; c4_polarized = det(x_a.k_b) in every case
+T3b control, 40 random cases: number of distinct values of quintic / [gamma ^ X(dd mu)]: {'p1^2': 40, 'p2': 40, 'p1^2 - 4 p2': 1, 'p1^2 - 3 p2': 40} ; for X = p1^2 - 4 p2 the value is [Fraction(-1, 8)]
+T4  with form outputs reversed, `open_at` on two legs equals the coefficient function of the E(5,10) bracket: 40 cases, all four orders of types
+T4  L-infinity relation, no fitted constants: (number of form inputs: cases, exact zeros) {0: (3, 3), 1: (7, 7), 2: (15, 15), 3: (11, 11), 4: (10, 10), 5: (2, 2)} ; cases in which the bracket-inside terms alone are nonzero: 48 of 48
+    g = 1, u = 2: unit quintic violates the relation in 8 of 12 cases; with blocks rescaled by (u/g)^((a-1)/2) it holds in 12 of 12
+    g = 1, u = -1: unit quintic violates the relation in 8 of 12 cases; with blocks rescaled by (u/g)^((a-1)/2) it holds in 12 of 12
+    g = 3, u = 3: unit quintic violates the relation in 0 of 12 cases; with blocks rescaled by (u/g)^((a-1)/2) it holds in 12 of 12
+    g = 2, u = 8: unit quintic violates the relation in 8 of 12 cases; with blocks rescaled by (u/g)^((a-1)/2) it holds in 12 of 12
+
+real	0m56.012s
+user	0m53.566s
+sys	0m0.041s

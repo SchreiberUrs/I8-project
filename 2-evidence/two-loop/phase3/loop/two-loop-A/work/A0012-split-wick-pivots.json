@@ -1,0 +1,23 @@
+{
+  "checked": 160,
+  "nonzero_directional": 0,
+  "pivots": [],
+  "probing_q": [
+    1,
+    3,
+    -2,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "weights": [
+    3,
+    2
+  ],
+  "seconds": 40.695485799980816
+}

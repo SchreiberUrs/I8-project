@@ -1,0 +1,24 @@
+$ cd work/fable/5d-stage3 && bash run_all.sh
+# exit timeout, 170.2 s
+--- stdout ---
+== 59_validate_evaluator
+== 60_ward_n5_D16_r0_seed11
+ALL CHECKS PASSED
+== 60_ward_n4_D8_r0_seed5
+ALL CHECKS PASSED
+== 60_ward_n4_D10_r0_seed5
+ALL CHECKS PASSED
+== 60_ward_n4_D12_r0_seed5
+ALL CHECKS PASSED
+== 60_ward_n4_D14_r0_seed5
+ALL CHECKS PASSED
+== 60_ward_n4_D16_r0_seed5
+ALL CHECKS PASSED
+== 60_ward_n5_D12_r0_seed5
+ALL CHECKS PASSED
+== 60_ward_n5_D12_r2_seed5
+ALL CHECKS PASSED
+== 60_ward_n5_D14_r0_seed5
+
+--- stderr ---
+

@@ -1,0 +1,611 @@
+{
+  "E0006_b_audit.py": {
+    "arithmetic": "Q; integral Clifford blades are signed permutations",
+    "compact_frame": {
+      "bar": {
+        "10": "-2",
+        "31": "1"
+      },
+      "lambda_spinor": {
+        "0": "1",
+        "21": "2"
+      },
+      "null_momentum": [
+        3,
+        0,
+        4,
+        2,
+        0,
+        5,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "off_momentum": [
+        1,
+        0,
+        2,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "rho": {
+        "14": "1",
+        "15": "4",
+        "18": "2",
+        "26": "-2",
+        "27": "2",
+        "7": "1"
+      },
+      "signature": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "controls": [
+      "all 121 Clifford brackets",
+      "compact real structure",
+      "tangent unbarred jets",
+      "finite barred and unbarred numerator secants",
+      "radial r null",
+      "momentum and form rescalings",
+      "second barred fibre eta=-192"
+    ],
+    "results": {
+      "CK": {
+        "null": {
+          "Qb_cubed_theta0": "0",
+          "W": {
+            "10": "-3/64",
+            "11": "5/32",
+            "13": "1/32",
+            "14": "-1/32",
+            "18": "1/32",
+            "24": "-1/64",
+            "27": "1/64",
+            "30": "-5/64",
+            "31": "3/32",
+            "7": "1/16"
+          },
+          "b_square_theta0": "1/16",
+          "box": "0",
+          "clifford_piece": {},
+          "coefficient_derivative": {
+            "10": "-3/64",
+            "11": "5/32",
+            "13": "1/32",
+            "14": "-1/32",
+            "18": "1/32",
+            "24": "-1/64",
+            "27": "1/64",
+            "30": "-5/64",
+            "31": "3/32",
+            "7": "1/16"
+          },
+          "dd_scalar": "0",
+          "eta": "128",
+          "graded_bb_theta0": "1/8",
+          "normal_vector": {
+            "4": "3/64",
+            "5": "-5/64",
+            "8": "25/64",
+            "9": "-15/64"
+          },
+          "pointwise_denominator": "0",
+          "pointwise_primitive_bracket": null,
+          "q0_theta7": "0",
+          "q1_two_orders_theta0": [
+            "0",
+            "0"
+          ],
+          "q_closed": "0"
+        },
+        "off_shell": {
+          "Qb_cubed_theta0": "-3/8",
+          "W": {
+            "10": "1/64",
+            "11": "-1/32",
+            "13": "1/32",
+            "15": "-1/32",
+            "18": "-1/32",
+            "24": "-1/64",
+            "26": "-1/64",
+            "30": "-1/64",
+            "31": "-1/32",
+            "7": "-1/16"
+          },
+          "b_square_theta0": "-1/16",
+          "box": "6",
+          "clifford_piece": {},
+          "coefficient_derivative": {
+            "10": "1/64",
+            "11": "-1/32",
+            "13": "1/32",
+            "15": "-1/32",
+            "18": "-1/32",
+            "24": "-1/64",
+            "26": "-1/64",
+            "30": "-1/64",
+            "31": "-1/32",
+            "7": "-1/16"
+          },
+          "dd_scalar": "0",
+          "eta": "128",
+          "graded_bb_theta0": "-1/8",
+          "normal_vector": {
+            "1": "1/16",
+            "8": "-3/64",
+            "9": "5/64"
+          },
+          "pointwise_denominator": "6",
+          "pointwise_primitive_bracket": "-1/16",
+          "q0_theta7": "6",
+          "q1_two_orders_theta0": [
+            "-5/24",
+            "5/24"
+          ],
+          "q_closed": "0"
+        },
+        "transverse_three_form": {
+          "b_square": "-9/128",
+          "graded_square": "-9/64",
+          "nonzero_theta2": 8,
+          "theta_slots": [
+            11,
+            15
+          ],
+          "three_form_indices": [
+            1,
+            4,
+            9
+          ]
+        }
+      },
+      "Karlsson": {
+        "null": {
+          "Qb_cubed_theta0": "0",
+          "W": {
+            "10": "-3/64",
+            "11": "5/32",
+            "13": "1/32",
+            "14": "-1/32",
+            "18": "1/32",
+            "24": "-1/64",
+            "27": "1/64",
+            "30": "-5/64",
+            "31": "3/32",
+            "7": "1/16"
+          },
+          "b_square_theta0": "1/16",
+          "box": "0",
+          "clifford_piece": {},
+          "coefficient_derivative": {
+            "10": "-3/64",
+            "11": "5/32",
+            "13": "1/32",
+            "14": "-1/32",
+            "18": "1/32",
+            "24": "-1/64",
+            "27": "1/64",
+            "30": "-5/64",
+            "31": "3/32",
+            "7": "1/16"
+          },
+          "dd_scalar": "0",
+          "eta": "128",
+          "graded_bb_theta0": "1/8",
+          "normal_vector": {
+            "4": "3/64",
+            "5": "-5/64",
+            "8": "25/64",
+            "9": "-15/64"
+          },
+          "pointwise_denominator": "0",
+          "pointwise_primitive_bracket": null,
+          "q0_theta7": "0",
+          "q1_two_orders_theta0": [
+            "0",
+            "0"
+          ],
+          "q_closed": "0"
+        },
+        "off_shell": {
+          "Qb_cubed_theta0": "-3/8",
+          "W": {
+            "10": "1/64",
+            "11": "-1/32",
+            "13": "1/32",
+            "15": "-1/32",
+            "18": "-1/32",
+            "24": "-1/64",
+            "26": "-1/64",
+            "30": "-1/64",
+            "31": "-1/32",
+            "7": "-1/16"
+          },
+          "b_square_theta0": "-1/16",
+          "box": "6",
+          "clifford_piece": {},
+          "coefficient_derivative": {
+            "10": "1/64",
+            "11": "-1/32",
+            "13": "1/32",
+            "15": "-1/32",
+            "18": "-1/32",
+            "24": "-1/64",
+            "26": "-1/64",
+            "30": "-1/64",
+            "31": "-1/32",
+            "7": "-1/16"
+          },
+          "dd_scalar": "0",
+          "eta": "128",
+          "graded_bb_theta0": "-1/8",
+          "normal_vector": {
+            "1": "1/16",
+            "8": "-3/64",
+            "9": "5/64"
+          },
+          "pointwise_denominator": "6",
+          "pointwise_primitive_bracket": "-1/16",
+          "q0_theta7": "6",
+          "q1_two_orders_theta0": [
+            "-1/4",
+            "1/4"
+          ],
+          "q_closed": "0"
+        },
+        "transverse_three_form": {
+          "b_square": "-9/128",
+          "graded_square": "-9/64",
+          "nonzero_theta2": 8,
+          "theta_slots": [
+            11,
+            15
+          ],
+          "three_form_indices": [
+            1,
+            4,
+            9
+          ]
+        }
+      }
+    },
+    "wave": "lambda[0]^3 (theta[7]+theta[3]theta[5]theta[9]) exp(p.x)"
+  },
+  "E0006_forests.py": {
+    "nonplanar": {
+      "defect_if_Ward_term_omitted": "224476570434602516635440567/439935389017051530137600000000000",
+      "forest_values": [
+        "-457558353174055956635440567/373065209886459697556684800000000000",
+        "-11943874589581824069678350051/74613041977291939511336960000000000",
+        "-16386789641725983714387161391/46633151235807462194585600000000000",
+        "-224476570434602516635440567/439935389017051530137600000000000"
+      ],
+      "forests_match": true,
+      "probe": "X00+2 X22",
+      "subgraphs": [
+        {
+          "all_series_orders_zero": 9,
+          "co_graph_values": [
+            "703681779/1128857600000000000",
+            "703681779/4259840000000000",
+            "51368769867/141107200000000000",
+            "703681779/1331200000000000"
+          ],
+          "compulsory_degrees": 2,
+          "degree": 8,
+          "hard_lines": 4,
+          "soft_path": 0
+        },
+        {
+          "all_series_orders_zero": 7,
+          "co_graph_values": [
+            "47628727/144442481754357520",
+            "60739337/18055310219294690",
+            "969541689/144442481754357520",
+            "13281393/1362664922210920"
+          ],
+          "compulsory_degrees": 2,
+          "degree": 6,
+          "hard_lines": 5,
+          "soft_path": 1
+        },
+        {
+          "all_series_orders_zero": 7,
+          "co_graph_values": [
+            "165484155/603981256680613061",
+            "-5022712815/603981256680613061",
+            "-11476920570/603981256680613061",
+            "-314436180/11395872767558737"
+          ],
+          "compulsory_degrees": 2,
+          "degree": 6,
+          "hard_lines": 5,
+          "soft_path": 2
+        }
+      ]
+    },
+    "planar": {
+      "defect_if_Ward_term_omitted": "92409018954718803342003999/13299662839217142314316800000000000",
+      "forest_values": [
+        "3177384612210390956657996001/11278114087656136682540646400000000000",
+        "-69569168497820895493872327/36977423238216841582100480000000000",
+        "-6745858383694472643966291927/1409764260957017085317580800000000000",
+        "-92409018954718803342003999/13299662839217142314316800000000000"
+      ],
+      "forests_match": true,
+      "probe": "X00+2 X22",
+      "subgraphs": [
+        {
+          "all_series_orders_zero": 9,
+          "co_graph_values": [
+            "-9776121/282214400000000000",
+            "-9776121/1064960000000000",
+            "-713656833/35276800000000000",
+            "-9776121/332800000000000"
+          ],
+          "compulsory_degrees": 2,
+          "degree": 8,
+          "hard_lines": 4,
+          "soft_path": 0
+        },
+        {
+          "all_series_orders_zero": 9,
+          "co_graph_values": [
+            "-138976593757/12375037403063703347240",
+            "5878616651489/12375037403063703347240",
+            "6655822831863/6187518701531851673620",
+            "91175655231/58372817938979732770"
+          ],
+          "compulsory_degrees": 1,
+          "degree": 8,
+          "hard_lines": 4,
+          "soft_path": 1
+        },
+        {
+          "all_series_orders_zero": 5,
+          "co_graph_values": [
+            "-461/1972628140481",
+            "22012/1972628140481",
+            "49713/1972628140481",
+            "1362/37219398877"
+          ],
+          "compulsory_degrees": 3,
+          "degree": 4,
+          "hard_lines": 6,
+          "soft_path": 2
+        }
+      ]
+    }
+  },
+  "E0006_full_indices.py": {
+    "covector": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      5,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_literal_CK": [
+      {
+        "all_32_nested_theta_probes": {
+          "10": "1/64",
+          "11": "-1/32",
+          "13": "1/32",
+          "15": "-1/32",
+          "18": "-1/32",
+          "24": "-1/64",
+          "26": "-1/64",
+          "30": "-1/64",
+          "31": "-1/32",
+          "7": "-1/16"
+        },
+        "box": "6",
+        "ordered_tensor_entries": 20,
+        "rank_three_int64_bound": 958320
+      },
+      {
+        "all_32_nested_theta_probes": {
+          "10": "-3/16",
+          "11": "5/8",
+          "13": "1/2",
+          "24": "-1/4",
+          "30": "-5/16",
+          "31": "3/8"
+        },
+        "box": "0",
+        "ordered_tensor_entries": 20,
+        "rank_three_int64_bound": 958320
+      }
+    ],
+    "physical_threeform_both_printed_operators": {
+      "b_square": "-75/32",
+      "graded_square": "-75/16",
+      "nonzero_theta2": 4,
+      "theta_slots": [
+        2,
+        15
+      ],
+      "three_form_indices": [
+        1,
+        2,
+        8
+      ]
+    },
+    "real_null_axes": [
+      0,
+      5,
+      6
+    ]
+  },
+  "E0006_horizontal.py": {
+    "R2_vertical_horizontal_slots": 184,
+    "barred_tangent_dimension": 23,
+    "differentiated_Plucker_identites": 23,
+    "dimension_of_horizontal_forms": 15,
+    "projective_plane_rank": 15,
+    "pure_constraint_rank": 9,
+    "r_needed": 17,
+    "source_total": 39,
+    "vertical_Zeta_multipliers": [
+      "-1/4",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/2"
+    ],
+    "vertical_dimension": 8,
+    "weight": {
+      "R": 2,
+      "S3_or_S4": 4,
+      "b": 3
+    }
+  },
+  "E0006_marked.py": {
+    "contact": {
+      "RMR_lambda_r4": {
+        "18": "3/1024",
+        "7": "-3/512"
+      },
+      "RMR_theta_r3": {
+        "10": "-3/1024",
+        "31": "3/512"
+      },
+      "canonical_QT_lambda_r4": {
+        "18": "1/512",
+        "7": "-1/256"
+      },
+      "canonical_QT_theta_r3": {
+        "10": "-1/512",
+        "31": "1/256"
+      },
+      "eta": 128,
+      "generators": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "projected_R1_descent": [
+        {
+          "2": "-1/2",
+          "3": "1/2"
+        },
+        {
+          "6": "-1/2",
+          "7": "1/2"
+        },
+        {
+          "2": "1/4",
+          "3": "-1/4",
+          "6": "-1/2",
+          "7": "1/2"
+        },
+        {}
+      ],
+      "r3_uncombined_spin31": [
+        "0",
+        "3/1024",
+        "3/1024"
+      ],
+      "r4_uncombined_spin7": [
+        "0",
+        "-3/1024",
+        "1/512",
+        "-3/512",
+        "1/1024",
+        "0"
+      ],
+      "raw_to_canonical_T": "-1/2",
+      "triple_volume": "32"
+    },
+    "cyclic": {
+      "S_on_left_in_ELH_order": -3,
+      "S_on_right": -5,
+      "bare_external": 2,
+      "bare_left": -3,
+      "bare_right": -1
+    },
+    "orders": {
+      "differentiated_slot_escape_control": -405,
+      "nonzero_assignments_per_tensor": 24,
+      "rank_tensors_checked": 32,
+      "shapes": {
+        "nonplanar": {
+          "bare_coarse_numerator_power": 3,
+          "common_forest_upper_degrees": [
+            8,
+            6,
+            6
+          ],
+          "one_R_or_source_orders": 22,
+          "one_R_or_source_quadratic_path_ceiling": 1,
+          "ordinary_original_normal_rows": 18,
+          "proper_cycle_hard_lines": [
+            4,
+            5,
+            5
+          ],
+          "raw_bare_orders": 23,
+          "saturated_path_losses": 3
+        },
+        "planar": {
+          "bare_coarse_numerator_power": 3,
+          "common_forest_upper_degrees": [
+            8,
+            8,
+            4
+          ],
+          "one_R_or_source_orders": 22,
+          "one_R_or_source_quadratic_path_ceiling": 2,
+          "ordinary_original_normal_rows": 18,
+          "proper_cycle_hard_lines": [
+            4,
+            4,
+            6
+          ],
+          "raw_bare_orders": 23,
+          "saturated_path_losses": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "inputs": 127,
+  "checked": [
+    "source",
+    "localization",
+    "soft_geometry",
+    "checks",
+    "soft_cost",
+    "curvature_check"
+  ],
+  "status": "passed"
+}

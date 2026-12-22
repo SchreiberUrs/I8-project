@@ -1,0 +1,20 @@
+charge 347847 0.274819
+groups 6 35 0.308687
+groups 4 330 0.685688
+groups 2 330 1.13666
+groups 0 35 1.30858
+charge 347847 0.254743
+groups 6 35 0.287267
+groups 4 330 0.462473
+groups 2 330 0.612053
+groups 0 35 0.642275
+group 6 0.190529
+lift 6 0.308393
+h 1 groups 660 terms 107532 time 0.538991
+h 2 groups 1341 terms 99900 time 0.892834
+h 3 groups 417 terms 61524 time 0.938475
+group 6 0.087605
+lift 6 0.204167
+h 1 groups 372 terms 1656 time 0.319563
+h 2 groups 621 terms 1980 time 0.49465
+h 3 groups 180 terms 540 time 0.513793

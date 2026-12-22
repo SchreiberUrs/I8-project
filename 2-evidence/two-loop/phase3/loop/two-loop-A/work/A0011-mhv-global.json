@@ -1,0 +1,96 @@
+{
+ "tests": [
+  {
+   "seed": 137,
+   "reference_count": 6,
+   "physical_MHV": "-513364112321755010556507048100298817/2605270862896240000"
+  },
+  {
+   "seed": 142,
+   "reference_count": 5,
+   "physical_MHV": "-393260726932332999481208642448969328656384/86504630269163022007"
+  },
+  {
+   "seed": 281,
+   "reference_count": 6,
+   "physical_MHV": "240993407709440395810837647345403744551093/20693750882952070"
+  },
+  {
+   "seed": 681,
+   "reference_count": 5,
+   "physical_MHV": "26463534831406571705955427642673294600224634281983/197606198906496983356754000"
+  }
+ ],
+ "cut_checks": [
+  {
+   "seed": 137,
+   "ratio": "3/2",
+   "mirror": false,
+   "mass_residue": "-74090070611485655040",
+   "checked_components": 3
+  },
+  {
+   "seed": 137,
+   "ratio": "3/2",
+   "mirror": true,
+   "mass_residue": "-74090070611485655040",
+   "checked_components": 3
+  },
+  {
+   "seed": 137,
+   "ratio": "-4/3",
+   "mirror": false,
+   "mass_residue": "-93770245617661532160",
+   "checked_components": 3
+  },
+  {
+   "seed": 137,
+   "ratio": "-4/3",
+   "mirror": true,
+   "mass_residue": "-93770245617661532160",
+   "checked_components": 3
+  },
+  {
+   "seed": 142,
+   "ratio": "3/2",
+   "mirror": false,
+   "mass_residue": "-258442068031418816004096",
+   "checked_components": 3
+  },
+  {
+   "seed": 142,
+   "ratio": "3/2",
+   "mirror": true,
+   "mass_residue": "-258442068031418816004096",
+   "checked_components": 3
+  },
+  {
+   "seed": 142,
+   "ratio": "-4/3",
+   "mirror": false,
+   "mass_residue": "-327090742352264439005184",
+   "checked_components": 3
+  },
+  {
+   "seed": 142,
+   "ratio": "-4/3",
+   "mirror": true,
+   "mass_residue": "-327090742352264439005184",
+   "checked_components": 3
+  }
+ ],
+ "completion": [
+  "0",
+  "pair sum - 2 metric - spin"
+ ],
+ "mirror_same": true,
+ "gauge": "No additional polynomial from the two homogeneous extreme sextic bases has been included.",
+ "sha256": {
+  "A0011_mhv_global.py": "e31b564f910197f1a217be0852cdc8fc478133457d3e9f2071b4e0d1b8907a6c",
+  "A0011_mhv_connection.py": "9589af6a323f4eac3bc53986f5cad95a4a9f7ff3f6d0a962e224ff0b48e3af0e",
+  "A0011_mhv_reference.py": "abe4aed4bd7074b664bfd561ef8a1f513a57dfd8c96303f69d84516a6220ade9",
+  "A0011_quintic_covariant.py": "fa1321c2fb08a8a067de3db14c23f8816c5dcc82a64497ad1ad171c3c10d1cfb",
+  "A0011-quintic-covariant.json": "41c3d83eb0d22351df8faeb1fd79397e806d7fce0bf533ea00b26c6efff14e19",
+  "A0010-graviton-lower.json": "6074175e8b1e8af2fc44cf619cc8bf2e25080a3b944c6e80cb0597481ca53b2c"
+ }
+}

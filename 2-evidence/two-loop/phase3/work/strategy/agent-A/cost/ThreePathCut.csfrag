@@ -1,0 +1,119 @@
+    // Index weight states of each of the three incident lines at the same cubic.
+    struct Hub {public int a,b,c;public ulong x,y,z;}
+    struct Counts {public long c0,c1,c2,c3;
+        public void Add(Counts v,long f){c0+=f*v.c0;c1+=f*v.c1;c2+=f*v.c2;c3+=f*v.c3;}
+        public void Shift(Counts v,long f){c1+=f*v.c0;c2+=f*v.c1;c3+=f*v.c2;}
+        public long Get(int i){return i==0?c0:i==1?c1:i==2?c2:c3;}
+    }
+    static ulong Whole(int a){return (1UL<<W[a].Length)-1;}
+    static ulong FreeProp(int a,ulong mask){
+        ulong r=0;for(int i=0;i<W[a].Length;i++)if((mask&(1UL<<i))!=0)for(int j=0;j<W[a].Length;j++)
+            if(Fits(W[a][i][0]+W[a][j][0],0,0,a==2||a==4?1:0))r|=1UL<<j;
+        return r;
+    }
+    static List<Hub>[] Hubs(int g,bool fp){
+        var v=new List<Hub>[N];for(int m=0;m<N;m++)v[m]=new List<Hub>();
+        for(int a=0;a<3;a++)for(int b=0;b<g;b++)for(int c=0;c<g;c++){
+            int s=fp?3+b:a,t=fp?3+c:b,u=fp?a:c;
+            for(int m=0;m<N;m++){
+                int d;if(!Local(s,t,u,m,out d))continue;ulong x=0,y=0,z=0;
+                for(int i=0;i<W[s].Length;i++)for(int j=0;j<W[t].Length;j++)for(int k0=0;k0<W[u].Length;k0++)
+                    if(VertexBudget(s,t,u,m,W[s][i][0],W[t][j][0],W[u][k0][0],d)){
+                        x|=1UL<<i;y|=1UL<<j;z|=1UL<<k0;
+                    }
+                if((x!=0)!=Vertex(s,t,u,m,d))throw new Exception("marginal/nonempty cubic mismatch");
+                if(x!=0)v[m].Add(new Hub{a=a,b=fp?3+b:b,c=fp?3+c:c,x=fp?z:x,y=fp?x:y,z=fp?y:z});
+            }
+        }
+        return v;
+    }
+    static Dictionary<int,Dictionary<ulong,long>[,]> reach;
+    static Dictionary<ulong,long>[,] Reach(int a,ulong initial){
+        int key=64*a+(int)initial;Dictionary<ulong,long>[,] dp;
+        if(reach.TryGetValue(key,out dp))return dp;
+        int lo=a>=3?3:0,hi=a>=3?5:3;
+        dp=new Dictionary<ulong,long>[N,5];dp[0,a]=new Dictionary<ulong,long>{{initial,1}};
+        for(int u=0;u<N;u++)for(int s=lo;s<hi;s++){
+            var entry=dp[u,s];if(entry==null)continue;int rem=full^u;
+            for(int m=rem;m>0;m=(m-1)&rem)for(int t=lo;t<hi;t++){
+                var tr=edge[s,t,m];if(tr==null)continue;
+                foreach(var kv in entry){
+                    ulong z=tr.Map(kv.Key);if(z==0)continue;var dest=dp[u|m,t];
+                    if(dest==null)dest=dp[u|m,t]=new Dictionary<ulong,long>();
+                    long old;dest.TryGetValue(z,out old);dest[z]=old+kv.Value;
+                }
+            }
+        }
+        reach[key]=dp;return dp;
+    }
+    static int[,] plain;static List<long[]> records;static Dictionary<int,int> chosen;static ulong[,] free;
+    static int Mode(int a,int b,ulong left,ulong right){
+        int def=plain[a,b];ulong x=free[a,(int)left];
+        if(x==Whole(a)&&right==Whole(b))return def;
+        int key=((a*5+b)*64+(int)x)*64+(int)right,id;
+        if(chosen.TryGetValue(key,out id))return id;
+        var dp=Reach(a,x);var v=new long[N];var prev=records[def];bool smaller=false;
+        for(int m=0;m<N;m++){
+            var hit=dp[m,b];if(hit!=null)foreach(var h in hit)if((h.Key&right)!=0)v[m]+=h.Value;
+            if(v[m]>prev[m])throw new Exception("increased path count");if(v[m]<prev[m])smaller=true;
+        }
+        if(smaller){id=records.Count;records.Add(v);}else id=def;chosen[key]=id;
+        if(id>=4096)throw new Exception("path id overflow");return id;
+    }
+    static Dictionary<long,Counts> pairs,triples;
+    static Counts PairCount(int a,int b,int r){
+        if(a>b){int j=a;a=b;b=j;}
+        long key=(((long)a<<12|((long)b))<<9)|((long)r);Counts z;
+        if(pairs.TryGetValue(key,out z))return z;
+        var f=records[a];var h=records[b];
+        if(r==0)z.c0=f[0]*h[0];else{
+            z.c1=f[0]*h[r]+h[0]*f[r];
+            for(int s=(r-1)&r;s!=0;s=(s-1)&r)z.c2+=f[s]*h[r^s];
+        }
+        if(pairs.Count>240000)pairs.Clear();pairs[key]=z;return z;
+    }
+    static Counts Three(int a,int b,int c,int r){
+        if(a>b){int i=a;a=b;b=i;}if(b>c){int i=b;b=c;c=i;}if(a>b){int i=a;a=b;b=i;}
+        long key=((((((long)a<<12)|((long)b))<<12)|((long)c))<<9)|((long)r);Counts z;
+        if(triples.TryGetValue(key,out z))return z;
+        var v=records[c];if(v[0]!=0)z.Add(PairCount(a,b,r),v[0]);
+        for(int s=r;s>0;s=(s-1)&r)if(v[s]!=0)z.Shift(PairCount(a,b,r^s),v[s]);
+        if(triples.Count>300000)triples.Clear();triples[key]=z;return z;
+    }
+    static long[] FullyJoined(long[][][] P,long[][][] F,int g,bool fp){
+        var hubs=Hubs(g,fp);var previous=new long[12];var feasible=new long[12];
+        var cc=new long[3*g*g][];for(int i=0;i<cc.Length;i++)cc[i]=new long[N];
+        for(int l=0;l<N;l++){
+            Controls();foreach(var h in hubs[l])cc[Index(h.a,h.b-(fp?3:0),h.c-(fp?3:0),g)][l]=1;
+            int rem=full^l,r=rem;while(true){
+                int rest=rem^r,cell=(l==0?0:4)+(r==0?0:4);Counts po=new Counts(),pr=new Counts();
+                foreach(var p in hubs[l])foreach(var q0 in hubs[r]){
+                    int p0=plain[p.a,q0.a],p1=fp?plain[q0.c,p.b]:plain[p.b,q0.b],p2=fp?plain[p.c,q0.b]:plain[p.c,q0.c];
+                    Counts old=Three(p0,p1,p2,rest);if((old.c0|old.c1|old.c2|old.c3)==0)continue;
+                    int v0=Mode(p.a,q0.a,p.x,q0.x);
+                    int v1=fp?Mode(q0.c,p.b,q0.z,p.y):Mode(p.b,q0.b,p.y,q0.y);
+                    int v2=fp?Mode(p.c,q0.b,p.z,q0.y):Mode(p.c,q0.c,p.z,q0.z);
+                    Counts now=(p0==v0&&p1==v1&&p2==v2)?old:Three(v0,v1,v2,rest);
+                    po.Add(old,1);pr.Add(now,1);
+                }
+                for(int i=0;i<4;i++){previous[cell+i]+=po.Get(i);feasible[cell+i]+=pr.Get(i);}
+                if(r==0)break;r=(r-1)&rem;
+            }
+        }
+        var ctrl=OccupiedTotal(cc,P,F,g,fp);int order=fp?2:12;
+        for(int i=0;i<12;i++){
+            if(previous[i]!=ctrl[i] || feasible[i]>previous[i])throw new Exception("labelled identity census "+i+" "+previous[i]+" "+ctrl[i]);
+            previous[i]=i==1?0:(previous[i]-feasible[i]+order-1)/order;
+        }
+        return previous;
+    }
+    static long[] Calculate(int[][] weights){
+        Setup(weights);var P=Paths(0,3);var F=Paths(3,5);plain=new int[5,5];records=new List<long[]>();
+        chosen=new Dictionary<int,int>();reach=new Dictionary<int,Dictionary<ulong,long>[,]>();
+        pairs=new Dictionary<long,Counts>();triples=new Dictionary<long,Counts>();free=new ulong[5,64];
+        for(int a=0;a<5;a++){for(ulong x=1;x<=Whole(a);x++)free[a,(int)x]=FreeProp(a,x);
+            for(int b=0;b<5;b++)if((a<3)==(b<3)){plain[a,b]=records.Count;records.Add(a<3?P[a][b]:F[a-3][b-3]);}
+        }
+        var p=FullyJoined(P,F,3,false);var f=FullyJoined(P,F,2,true);var outp=new long[25];
+        Array.Copy(p,0,outp,0,12);Array.Copy(f,0,outp,12,12);return outp;
+    }

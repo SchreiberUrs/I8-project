@@ -1,0 +1,11 @@
+{
+  "background_seconds": 1.471613600035198,
+  "cpu_seconds": 45.1875,
+  "frame_and_flux_seconds": 2.44564900000114,
+  "per_external_spinor_seconds": [
+    17.79013360000681,
+    19.635756100004073
+  ],
+  "physical_kernel_seconds": 5.507585299958009,
+  "wall_seconds": 46.95915150002111
+}

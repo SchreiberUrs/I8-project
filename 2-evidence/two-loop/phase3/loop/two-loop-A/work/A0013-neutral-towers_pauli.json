@@ -1,0 +1,43 @@
+{
+  "mode": "pauli",
+  "flux_dimension": 20,
+  "image_tower": [
+    {
+      "rank": 229,
+      "nnz": 390,
+      "digest": "ff14b9ca6a98bdce7a944ce4dfed60753372ca1436aa9a24817aeb39a5aefc05"
+    },
+    {
+      "rank": 162,
+      "nnz": 296,
+      "digest": "3a633c9d1f4a867095f5e851eccae56bff0333f85143943b4a8cf8793f0054c3",
+      "routed_mid_rank": 328
+    },
+    {
+      "rank": 108,
+      "nnz": 204,
+      "digest": "f07685a31f08e36ea54b3b6f4a5d7dbd9cd674062d19497ad1084660b74a234f",
+      "routed_mid_rank": 293
+    },
+    {
+      "rank": 39,
+      "nnz": 63,
+      "digest": "cb1de71e56121372e0eb8b25fd3c981b7927b983bbb54af30417c65b95fcaf79",
+      "routed_mid_rank": 218
+    },
+    {
+      "rank": 9,
+      "nnz": 9,
+      "digest": "ec4eaf7f433964c6ec5cc125dda5894e2719831d538f922e28f545a235106561",
+      "routed_mid_rank": 119
+    },
+    {
+      "rank": 0,
+      "nnz": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "routed_mid_rank": 40
+    }
+  ],
+  "seconds": 1.067150999995647,
+  "criterion": "Independent arbitrary flux in the 20-dimensional kernel of contraction and arbitrary routing vectors at each insertion. A zero image proves every word of that run length is zero."
+}

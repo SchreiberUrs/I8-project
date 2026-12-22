@@ -1,0 +1,97 @@
+{
+  "common_spinor_dimension": 8,
+  "vector_quadratics_zero": 11,
+  "twoform_components_tested": 55,
+  "plane_area_coefficients": {
+    "0,1": 2,
+    "0,6": 2,
+    "1,5": -2,
+    "5,6": 2
+  },
+  "common_quadratic": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "quadratic_rank": 8,
+  "cartan_annihilator_dimension": 5,
+  "transverse_Clifford_rank": 4,
+  "transverse_annihilator_dimension": 3
+}

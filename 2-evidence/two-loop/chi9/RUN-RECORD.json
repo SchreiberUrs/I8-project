@@ -1,0 +1,10 @@
+{
+  "start_utc": "2026-11-17T17:45:57+00:00",
+  "packaged_utc": "2026-11-17T18:16:26.083408+00:00",
+  "packaged_asia_dubai": "2026-11-17T22:16:26.083408+04:00",
+  "elapsed_seconds": 1829,
+  "nominal_budget_hours": 8,
+  "outcome": "X4(c)",
+  "budget_exhausted": false,
+  "note": "Completed the explicit obstruction-report outcome before the nominal budget; elapsed time is not represented as eight hours of research. No scheduled two-hour checkpoint had fallen due at packaging."
+}

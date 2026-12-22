@@ -1,0 +1,14 @@
+algebra {Q_a,Q_b} = 2 delta_ab d/dt :  off-shell PASS | on the stationary surface PASS
+
+(A) off-shell functionals:  dim H^1 (consistent, removable) for field number n and weight w/2 of B
+   n=1  w=0: 0 (1,1)   w=1/2: 0 (2,2)   w=1: 0 (0,0)   w=3/2: 0 (0,0)   w=2: 0 (0,0)   w=5/2: 0 (0,0)   w=3: 0 (0,0)
+   n=2  w=0: 0 (1,1)   w=1/2: 0 (2,2)   w=1: 0 (1,1)   w=3/2: 0 (4,4)   w=2: 0 (5,5)   w=5/2: 0 (2,2)   w=3: 0 (1,1)
+   n=3  w=0: 0 (1,1)   w=1/2: 0 (2,2)   w=1: 0 (1,1)   w=3/2: 0 (4,4)   w=2: 0 (7,7)
+   n=4  w=0: 0 (1,1)   w=1/2: 0 (2,2)   w=1: 0 (1,1)   w=3/2: 0 (4,4)
+   -> H^1 = 0 in every case: PASS
+
+(B) the same multiplet on the stationary surface (F = 0, phi'' = 0, psi' = 0): dim H^1
+   n=1  w=0: 3 (4,1)   w=1/2: 0 (0,0)   w=1: 0 (0,0)   w=3/2: 0 (0,0)   w=2: 0 (0,0)
+   n=2  w=0: 0 (1,1)   w=1/2: 0 (2,2)   w=1: 0 (0,0)   w=3/2: 0 (0,0)   w=2: 0 (0,0)   w=5/2: 0 (0,0)
+   n=3  w=0: 0 (1,1)   w=1/2: 0 (2,2)   w=1: 0 (0,0)   w=3/2: 0 (0,0)   w=2: 0 (0,0)
+   -> nonzero classes exist on shell (e.g. n=1, w=0: Delta_a = eps_ab psi_b): PASS

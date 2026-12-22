@@ -1,0 +1,17 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B11_verify.py
+# exit 1, 0.1 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B11_verify.py", line 153, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B11_verify.py", line 138, in main
+    counts=hashes()
+           ^^^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B11_verify.py", line 72, in hashes
+    p=(PROJ/name).resolve();assert p.is_relative_to(PROJ) and dig(p)==expected,(group,name)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('science', 'loop/two-loop-B/work/B11-runtime/B5_sixplane_11_sizes.py')
+

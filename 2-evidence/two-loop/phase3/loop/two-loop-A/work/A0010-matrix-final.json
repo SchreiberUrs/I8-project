@@ -1,0 +1,110 @@
+{
+  "prime": 65537,
+  "completed_flags": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "homogeneous_columns": [
+    [
+      0,
+      0,
+      38051,
+      5996,
+      31913,
+      51045,
+      12769,
+      65070
+    ],
+    [
+      0,
+      0,
+      64751,
+      50356,
+      19794,
+      29314,
+      49578,
+      59764
+    ],
+    [
+      0,
+      0,
+      786,
+      2058,
+      7360,
+      36223,
+      30675,
+      53408
+    ],
+    [
+      0,
+      0,
+      63497,
+      44951,
+      1426,
+      31557,
+      9427,
+      59494
+    ]
+  ],
+  "rank_lower_bound_over_Q": 3,
+  "determining_minor": {
+    "flags": [
+      0,
+      1,
+      2
+    ],
+    "columns": [
+      2,
+      3,
+      4
+    ],
+    "value": 21001
+  },
+  "combined_global_rigid_rank_lower_bound": 4,
+  "wall_calibration_checks": [
+    [
+      1,
+      65536
+    ],
+    [
+      0,
+      65536
+    ]
+  ],
+  "reference": [
+    {
+      "flag": 0,
+      "polynomial": 27717,
+      "ordered_exchange": 52093,
+      "unscaled_wall": 42223,
+      "calibrated_wall": 23314,
+      "initialized": 37587
+    },
+    {
+      "flag": 1,
+      "polynomial": 49804,
+      "ordered_exchange": 54480,
+      "unscaled_wall": 61296,
+      "calibrated_wall": 4241,
+      "initialized": 42988
+    },
+    {
+      "flag": 2,
+      "polynomial": 31046,
+      "ordered_exchange": 53223,
+      "unscaled_wall": 14832,
+      "calibrated_wall": 50705,
+      "initialized": 3900
+    },
+    {
+      "flag": 3,
+      "polynomial": 16567,
+      "ordered_exchange": 16620,
+      "unscaled_wall": 22166,
+      "calibrated_wall": 43371,
+      "initialized": 11021
+    }
+  ]
+}

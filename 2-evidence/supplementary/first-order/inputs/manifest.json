@@ -1,0 +1,97 @@
+[
+  {
+    "source": "I8/2-evidence/CLAIMS.yaml",
+    "copy": "inputs/release/2-evidence/CLAIMS.yaml",
+    "sha256": "78b542b754636d37aea40f9eb6eed51500df6625ff0228248062b655f8b23973"
+  },
+  {
+    "source": "I8/2-evidence/audits/AUDIT-rigidity.md",
+    "copy": "inputs/release/2-evidence/audits/AUDIT-rigidity.md",
+    "sha256": "b4f7674cb79d20c92b3764e94886bcd178186ce67a7ad35d5c07097ec6f70717"
+  },
+  {
+    "source": "I8/2-evidence/audits/AUDIT-onshell-and-classification.md",
+    "copy": "inputs/release/2-evidence/audits/AUDIT-onshell-and-classification.md",
+    "sha256": "4383529a36396c0306a4564c9516269a6c68923403efa55cdddca649cb19c011"
+  },
+  {
+    "source": "I8/1-papers/I8-order-two-paper.pdf",
+    "copy": "inputs/release/1-papers/I8-order-two-paper.pdf",
+    "sha256": "baa00a38a01b801b8fb02554596600d431e9ca19de16372e2a7dcd3c5c7bba5d"
+  },
+  {
+    "source": "I8/1-papers/src/order-two/main.tex",
+    "copy": "inputs/release/1-papers/src/order-two/main.tex",
+    "sha256": "4fa339f8d913cde3d3ed787b90e58376eda6dde1edd59f184c00879fc713365a"
+  },
+  {
+    "source": "I8/1-papers/src/order-two/appendices/first-order.tex",
+    "copy": "inputs/release/1-papers/src/order-two/appendices/first-order.tex",
+    "sha256": "ef1f56d9eb10d93a0a87ff0d457de473ca72c1a47e1e4676b5837d1806365e38"
+  },
+  {
+    "source": "I8/1-papers/src/order-two/appendices/classical.tex",
+    "copy": "inputs/release/1-papers/src/order-two/appendices/classical.tex",
+    "sha256": "9d935a3e42a35c15d8f2cec83d1eda5c12e6bd2004416d9d3a1cce343bb87810"
+  },
+  {
+    "source": "I8/1-papers/src/order-two/appendices/conservation.tex",
+    "copy": "inputs/release/1-papers/src/order-two/appendices/conservation.tex",
+    "sha256": "2016ea275c62c559e9802169a53c979f8f9bae99448bd53491cbd80f1be40cd7"
+  },
+  {
+    "source": "I8/1-papers/src/order-two/appendices/literature.tex",
+    "copy": "inputs/release/1-papers/src/order-two/appendices/literature.tex",
+    "sha256": "05e445686008b22b9780acb2449819b04786be12a2e0b636d40fa8a47e1c1c9e"
+  },
+  {
+    "source": "I8/1-papers/src/order-three/classification.tex",
+    "copy": "inputs/release/1-papers/src/order-three/classification.tex",
+    "sha256": "3242bdc2f9b9b14e30ce5694f1003d9fb2534645febe4b3093b88ce639890e45"
+  },
+  {
+    "source": "I8/1-papers/src/order-three/length.tex",
+    "copy": "inputs/release/1-papers/src/order-three/length.tex",
+    "sha256": "21d90ec84f91f7dacb5d058d3365077a73d7532423fa47fbafe55f635ff49b35"
+  },
+  {
+    "source": "I8/2-evidence/provenance/collab/classification/CLASSIFICATION.md",
+    "copy": "inputs/release/2-evidence/provenance/collab/classification/CLASSIFICATION.md",
+    "sha256": "01d7c8962ac4d76b42d19b5c3d4e9cf20038540bf5149015b448b9db363ace93"
+  },
+  {
+    "source": "https://arxiv.org/pdf/hep-th/0305129",
+    "copy": "inputs/hep-th-0305129.pdf",
+    "sha256": "437551d7423d80756c8936b88bf8e7ac42d659227aeecce9878e559d230a83c7"
+  },
+  {
+    "source": "https://arxiv.org/pdf/hep-th/0409107",
+    "copy": "inputs/hep-th-0409107.pdf",
+    "sha256": "e4244f80f47dc87bb04c18658d1c9db79886ca96fe0693b943d84184c4bd21ec"
+  },
+  {
+    "source": "https://arxiv.org/pdf/hep-th/0010167",
+    "copy": "inputs/hep-th-0010167.pdf",
+    "sha256": "637eda65acc2fdb589d94a35a561364a291a61c2ec35e622a3d5560366fd54ef"
+  },
+  {
+    "source": "https://arxiv.org/pdf/1303.6211",
+    "copy": "inputs/1303.6211.pdf",
+    "sha256": "93fa416fbf964b4cb99b427b32c5cceb2c3b15a6d1af477ae274db157016dd53"
+  },
+  {
+    "source": "https://arxiv.org/pdf/1505.05861",
+    "copy": "inputs/1505.05861.pdf",
+    "sha256": "e890b1e129e9dbf6fbc66a5d60605e42c16b6e0f8717b20a8f4579b28fe3bf15"
+  },
+  {
+    "source": "https://arxiv.org/pdf/hep-th/0407271",
+    "copy": "inputs/hep-th-0407271.pdf",
+    "sha256": "58e86c144fc88370b5f499e0d4dad8b333296d6703bbcebda35efba8aed6224f"
+  },
+  {
+    "source": "https://arxiv.org/pdf/1612.02021",
+    "copy": "inputs/1612.02021.pdf",
+    "sha256": "231a4f66197c1d8c313a7d0083d41e5627cda41678042ee463e712e0733347a5"
+  }
+]

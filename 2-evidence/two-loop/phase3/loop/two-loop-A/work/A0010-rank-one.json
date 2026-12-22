@@ -1,0 +1,80 @@
+{
+  "central_extremes": [
+    [
+      [
+        70,
+        "CCCC",
+        "1"
+      ]
+    ],
+    [
+      [
+        74,
+        "CCCC",
+        "1"
+      ]
+    ]
+  ],
+  "fourplane_C_counts": [
+    [
+      360,
+      0,
+      0,
+      0,
+      0,
+      360
+    ],
+    [
+      360,
+      0,
+      0,
+      0,
+      0,
+      360
+    ]
+  ],
+  "exact_soft_angular_derivatives": [
+    [
+      0,
+      true
+    ],
+    [
+      1,
+      true
+    ],
+    [
+      2,
+      true
+    ],
+    [
+      4,
+      true
+    ],
+    [
+      5,
+      true
+    ],
+    [
+      6,
+      true
+    ]
+  ],
+  "fock_terms": {
+    "2": 24,
+    "1": 4,
+    "3": 4
+  },
+  "lower_changes_h0_h1": [
+    "0",
+    "-1512"
+  ],
+  "rank": 1,
+  "chart": "one common high-first coefficient",
+  "all_hard_wall_orders_at_least": 4,
+  "bose3300_characters": [
+    6,
+    -2,
+    0
+  ],
+  "number_of_3300_hard_scalars": 0
+}

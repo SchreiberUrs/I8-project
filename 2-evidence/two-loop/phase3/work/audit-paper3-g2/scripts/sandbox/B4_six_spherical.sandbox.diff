@@ -1,0 +1,4 @@
+7c7
+< ROOT=Path(r"vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work")
+---
+> ROOT=Path("<private-archive>/sbx/gx/research/work")

@@ -1,0 +1,3 @@
+{'symmetry': (True, 40), 'factorised_vs_nested': True, 'sunset_classes': 1, 'kite_classes': 2}
+sunset {(0, 1, 0, 0, 3, 0, -1): Fraction(-7974707328, 252655)}
+kite {(0, 0, 2, 0, 4, -2, 0): Fraction(-66448982016, 2541929), (0, 1, 0, 0, 3, 0, -1): Fraction(-1490743939652352, 2001280255)}

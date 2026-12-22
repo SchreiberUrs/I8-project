@@ -1,0 +1,127 @@
+{
+ "prime": 1200061,
+ "chains": [
+  {
+   "chain_len": 16,
+   "brute": 350422,
+   "engine": 350422,
+   "agree": true
+  },
+  {
+   "chain_len": 16,
+   "brute": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "chain_len": 18,
+   "brute": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "chain_len": 18,
+   "brute": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "chain_len": 16,
+   "brute": 175721,
+   "engine": 175721,
+   "agree": true
+  },
+  {
+   "chain_len": 18,
+   "brute": 770646,
+   "engine": 770646,
+   "agree": true
+  },
+  {
+   "chain_len": 16,
+   "brute": 507929,
+   "engine": 507929,
+   "agree": true
+  },
+  {
+   "chain_len": 16,
+   "brute": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "chain_len": 12,
+   "brute": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "chain_len": 12,
+   "brute": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "chain_len": 16,
+   "brute": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "chain_len": 14,
+   "brute": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "chain_len": 12,
+   "brute": 1184028,
+   "engine": 1184028,
+   "agree": true
+  },
+  {
+   "chain_len": 18,
+   "brute": 0,
+   "engine": 0,
+   "agree": true
+  }
+ ],
+ "q_supercommutator": [
+  {
+   "left": 411585,
+   "right": 788476,
+   "holds": true,
+   "nonzero": true
+  },
+  {
+   "left": 362794,
+   "right": 837267,
+   "holds": true,
+   "nonzero": true
+  },
+  {
+   "left": 397001,
+   "right": 803060,
+   "holds": true,
+   "nonzero": true
+  },
+  {
+   "left": 885155,
+   "right": 314906,
+   "holds": true,
+   "nonzero": true
+  },
+  {
+   "left": 993704,
+   "right": 206357,
+   "holds": true,
+   "nonzero": true
+  },
+  {
+   "left": 249983,
+   "right": 950078,
+   "holds": true,
+   "nonzero": true
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "joint_two_leg_checks": 264,
+ "nonzero": 186,
+ "one_leg_opposite_generators": [
+  {
+   "nonzero": 256,
+   "change_in_occupation": [
+    -2,
+    2
+   ]
+  },
+  {
+   "nonzero": 256,
+   "change_in_occupation": [
+    -2,
+    2
+   ]
+  },
+  {
+   "nonzero": 512,
+   "change_in_occupation": [
+    -2,
+    2
+   ]
+  }
+ ],
+ "inputs": {
+  "A0011_little_operator.py": "e49b17f43f1cb101da4352001b5dae52dad41a1166f61f89521e45b6ccff44bd",
+  "A0011-normal-coordinates.json": "6fc0d956a6308783d5c6ff184932cb230f1171a82a7cfc1c22d27670aa623550",
+  "six_chirality_transform.py": "07f597ab030e9ae08fefa405dac30b18556d5eab3ccc396a51304d815e9850a0"
+ }
+}

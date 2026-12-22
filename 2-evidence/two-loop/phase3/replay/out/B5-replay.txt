@@ -1,0 +1,14 @@
+$ cd . && <python3.12> -B -X utf8 loop/two-loop-B/work/replay_B5.py
+# exit 1, 0.2 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/replay_B5.py", line 103, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<phase3>/loop/two-loop-B/work/replay_B5.py", line 93, in main
+    if digest(Path(name))!=h:raise RuntimeError('hash mismatch: '+name)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: hash mismatch: vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven_rank_one_extreme_hooks.py
+

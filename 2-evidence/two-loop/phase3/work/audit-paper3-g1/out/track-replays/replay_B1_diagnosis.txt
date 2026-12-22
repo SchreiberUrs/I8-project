@@ -1,0 +1,14 @@
+replay_B1.py (track B, unmodified copy) fails its final assertion cert == receipt.
+Field-by-field comparison (auditor's diagnostic, recomputing exactly what replay_B1.main builds):
+  same  four_point            (recomputed four-point conversion)
+  same  four_point_rank       (recomputed rank-two projection)
+  same  gram_component_checks (1620)
+  same  ten_point             (recomputed ten-point census and annihilations, reads (0,0))
+  same  external_sha256
+  same  instruction_sha256
+  same  script_sha256
+  DIFF  release_sha256:
+     1-papers/src/order-two/main.tex : now d55b04f3..., receipt 425d6ad6...
+     2-evidence/CLAIMS.yaml          : now 9ba01d19..., receipt 2cf1afa9...
+  Both release files were modified on 2026-11-18 at 21:17 / 21:22 UTC, after B1's receipt (08:20 UTC).
+Conclusion: all mathematical content of the B1 receipt reproduces; only provenance hashes of two later-edited release files differ.

@@ -1,0 +1,42 @@
+{
+  "physics": "commuting SUSY ghost operator p_S^2 + slash(p) Phi with Phi=-slash(F)/12; spin trace 32",
+  "kinematics": "p=e0+i*e1, q=e0-i*e1, p.q=2; C=e2^e4^(e6+i*e8); compact normals 8,10",
+  "nonzero_open_trace": {
+    "(6, 6)": [
+      "-8/9",
+      "0"
+    ],
+    "(6, 8)": [
+      "0",
+      "-8/9"
+    ],
+    "(8, 6)": [
+      "0",
+      "-8/9"
+    ],
+    "(8, 8)": [
+      "8/9",
+      "0"
+    ]
+  },
+  "both_orders_normal_derivative_diagonal_a": {
+    "1": "4/9",
+    "2": "-4/27",
+    "3": "16/405",
+    "4": "-8/945",
+    "5": "64/42525",
+    "6": "-64/280665",
+    "7": "256/8513505",
+    "8": "-64/18243225",
+    "9": "1024/2791213425",
+    "10": "-1024/29462808375"
+  },
+  "strict_diagonal_a": "0 for both polarized fluxes",
+  "strict_offdiagonal_a0_rho_squared": "2/9",
+  "independent_massive_orders": 10,
+  "inputs": {
+    "B10_ghost_heat.py": "ea65f5f8d472eb81de208839d49acc0848a7654763480b876c9d2706c0772440",
+    "B10-metric-samples.json": "35ae16f05024b333f31f8b8cd2bf124ec575677849f7d8e7a5c242a433608211",
+    "NOTE-A-0012-27.md": "d38768f791f207f693dd457982dd6deab89842900a4642e7f0e7578fbaae1105"
+  }
+}

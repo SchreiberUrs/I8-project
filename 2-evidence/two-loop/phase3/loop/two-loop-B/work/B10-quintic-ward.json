@@ -1,0 +1,96 @@
+{
+  "exterior_four_spin7_dimensions": [
+    1,
+    7,
+    27,
+    35
+  ],
+  "mass_sextics": 5,
+  "alternating_mass_quartics": 0,
+  "orbit_monomials": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      5,
+      5
+    ]
+  ],
+  "closed_density_to_mass_determinant": "243/4",
+  "row_vector_mass_to_closed_density": [
+    [
+      "11",
+      "8",
+      "-12",
+      "-12",
+      "0"
+    ],
+    [
+      "17/18",
+      "4/3",
+      "1/9",
+      "2/9",
+      "-1/54"
+    ],
+    [
+      "19/18",
+      "0",
+      "-19/9",
+      "-20/9",
+      "1/54"
+    ],
+    [
+      "-7/12",
+      "-2/3",
+      "-1/6",
+      "-1/3",
+      "1/36"
+    ],
+    [
+      "0",
+      "0",
+      "1/3",
+      "0",
+      "0"
+    ]
+  ],
+  "inputs": {
+    "B10_quintic_ward.py": "58cf29fe335d36ba41761cc3786f145defe1b80dc29a1faaaeece8e8b723ce36",
+    "B9-quintic-gram-recheck.json": "382ef9133568aa59bd932d371aaa0a6b27c6f098e1eab2d062eb20465b32361d",
+    "B9-quintic-gram.json": "431a3e23871f6ac66aa682dad261e25b57217f705c113ca7e15a2b16284bb7c6",
+    "B10-quartic-ward.json": "f174bc2e7d4ddabdd94aa18a2551124eb398a590dd9158b93235cdb6ab0dd481"
+  }
+}

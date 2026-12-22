@@ -1,0 +1,15 @@
+{
+  "authenticated": {
+    "science": 55,
+    "input_files": 358,
+    "archive_members": 8
+  },
+  "manifest_sha256": "1b36431cd2b7ebf85c91795a9186f4a2a870bf7ec340b68184c977608abe90a3",
+  "published_high_nonmembers": 204,
+  "value_only_rank": 1446,
+  "correctly_graded_combined_rank": 653,
+  "upper_seven": 542,
+  "full_generator_commands": 23,
+  "full_regeneration_this_run": true,
+  "exact_kinematic_caches_rederived": true
+}

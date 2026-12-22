@@ -1,0 +1,26 @@
+{
+  "columns": [
+    "common pole over pi/epsilon",
+    "finite ambient minus plane over pi"
+  ],
+  "combinatorics": "Six labelled same-edge and six different-edge placements times -1/12",
+  "different_edges": [
+    "7/70459852320",
+    "404011/17155142083759680"
+  ],
+  "external_factor": "(p^2)^10 times the TT-pair volume contractions in A5",
+  "gaussian_covariance_packets": [
+    24,
+    2473
+  ],
+  "regularization": "At fixed Schwinger parameters the ambient Wick numerator keeps ten directions perpendicular to the unique external vector p. The plane Gram prescription gives effective dimension ten minus two epsilon in their scalar invariants. Both have the same normalized scalar determinant.",
+  "same_edge": [
+    "-49/399272496480",
+    "-353/14938298575200"
+  ],
+  "scope": "Complete two-CS theta for the two specified scalar F^2 volume marks. Remaining metric tensor structures are separate.",
+  "weighted_total": [
+    "7/598908744720",
+    "6871/171551420837596800"
+  ]
+}

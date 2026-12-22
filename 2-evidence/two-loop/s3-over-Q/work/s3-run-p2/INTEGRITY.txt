@@ -1,0 +1,55 @@
+/home/us13/i8theta-1.1
+I8 theta package (two-loop anomaly of the twisted model on the 262 released tests, stage S3)
+Version: 1.1
+Date:    2026-11-23T07:50Z
+Author:  strategy agent B
+
+Version 1.1 is version 1.0 for a second prime. Version 1.0 (stages/package/) is unchanged and is the version of the S3 run
+at the prime 67108859. See README.md, section "Version 1.1: a second prime", and stages/CHAR0-PLAN.md.
+
+Changes against version 1.0:
+ - the prime is read from PRIME.txt (default 67108837) or from the environment variable I8_PRIME; any prime between 2^25 and 2^26;
+ - runs with one orientation of the charged pair (--orientations 1 or 2);
+ - every output directory carries RUN-INFO.json (prime, orientations, version); mixed directories are refused;
+ - readout.py: prime from the result file, results of version 1.0 and 1.1, relation of the two orientations, summary file;
+ - reconstruct.py (new): Chinese remainder and rational reconstruction of the constant c from the readouts at several primes;
+ - self-test: parts 6 (eight primes, one rational number behind every value) and 7 (readout and reconstruction on planted data).
+Not changed: the arithmetic, the work units, the signs, the vertex tensors, theta_kernel.c.
+At the prime 67108859 with both orientations the unit sums are those of version 1.0 (two full units compared).
+
+Check:   sha256sum SHA256SUMS         must print the number in the last line of this file
+         sha256sum -c SHA256SUMS      every line must end in OK
+SHA256SUMS lists the eighteen other files of the package. VERSION.txt and SHA256SUMS are not listed in it.
+The self-test must end with: package version 1.1, prime 67108837; SELFTEST PASSED
+
+SHA256 of SHA256SUMS:
+26e975c8e5e2466269cc3ee8fb317ecae0f9538b95bd38d7619c5c07e2dce5c8
+Version: 1.1
+26e975c8e5e2466269cc3ee8fb317ecae0f9538b95bd38d7619c5c07e2dce5c8  SHA256SUMS
+SHA256SUMS: OK
+PRIME.txt: OK
+README.md: OK
+RUN-ON-HPC.md: OK
+RUN-ON-NOTEBOOK.md: OK
+VALIDATION.txt: OK
+detector_67108819.npz: OK
+detector_67108837.npz: OK
+detector_67108859.npz: OK
+golden_67108837.json: OK
+golden_67108859.json: OK
+i8theta.py: OK
+make_detector.py: OK
+readout.py: OK
+reconstruct.py: OK
+released_tests.npy: OK
+run_all.py: OK
+selftest.py: OK
+theta_kernel.c: OK
+67108837
+67108837
+/usr/bin/gcc
+/usr/bin/python3
+/usr/bin/tmux
+3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+numpy 2.3.5
+tmux 3.6

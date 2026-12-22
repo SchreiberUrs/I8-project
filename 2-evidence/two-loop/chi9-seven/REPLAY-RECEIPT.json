@@ -1,0 +1,388 @@
+{
+  "field": "Q",
+  "partial": false,
+  "missing": [],
+  "checks": {
+    "sextic_kernel": {
+      "rows": 1918,
+      "columns": 139,
+      "rank": 131,
+      "kernel_dimension": 8,
+      "physical_dimension": 8,
+      "particular_multiplied_back": true,
+      "raw_parity_vectors_checked": 24
+    },
+    "couplings": {
+      "label22_determinant": "-3/32",
+      "scalar_determinant": "5/128",
+      "chiral_dimensions": [
+        35,
+        14,
+        30
+      ]
+    },
+    "small": {
+      "gram_determinant": -4,
+      "quartic_seed_minor": -3200
+    },
+    "homogeneous_polar": {
+      "rank": 8,
+      "cuts": 21,
+      "rows": 84,
+      "scope": "Polar variations, not U7"
+    },
+    "homogeneous_outer": {
+      "outer_rank": 6,
+      "augmented_rank": 7,
+      "samples": 24,
+      "relation_value": "25/336",
+      "scope": "Sextic outer-polynomial projection only"
+    },
+    "positive_jets": {
+      "first_test": "v-5u/56",
+      "second_test": "x+108y",
+      "source_jets_evaluated": false
+    },
+    "marked_chart": {
+      "volume_pole_order": 2,
+      "physical_masses_units": 56,
+      "polynomial_principal_terms": 21,
+      "rational_sewn_checks": 2,
+      "scope": "Local chart regularization input, not a7"
+    },
+    "marked_jets": {
+      "channels": 21,
+      "normal_jet_orders": [
+        0,
+        1
+      ],
+      "scope": "Common-curve regularization jets; no homogeneous lift asserted"
+    },
+    "marked_taylor": {
+      "channels": 21,
+      "orders": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "independent_low_jet_controls": 42,
+      "source_jet_a7": false
+    },
+    "quotient_modular": {
+      "rational_rank_lower_bound": 418,
+      "prime": 1009,
+      "nonzero_minor": 247,
+      "exact_conserved_flags": 112,
+      "rational_control_frames": 2,
+      "global_upper_rank_claimed": false
+    },
+    "small_traces": {
+      "rank": 129,
+      "determinant_bits": 19178,
+      "evaluated_rows": 137,
+      "certificate_sha256": "9dcea8f05c46567300fc58935eba1ae43f5ee15c85d63773a841856931298103",
+      "label11_trace_couplings": [
+        "7/128",
+        "-1/320"
+      ],
+      "scalar_trace_coupling": "-1/144",
+      "additional_directions_under_Cartan_comparison": 3
+    },
+    "source_hook_lines": {
+      "lines": 2,
+      "pair_nonzero": [
+        21,
+        21
+      ],
+      "triple_nonzero": [
+        0,
+        0
+      ],
+      "line_independent": false,
+      "scope": "Candidate source diagnostic, not a7"
+    },
+    "square_chart": {
+      "channels": 21,
+      "sewn_controls": 2,
+      "nonzero_polynomial_principal_part": true
+    },
+    "square_taylor": {
+      "channels": 21,
+      "orders": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_jet_a7": false
+    },
+    "square_partial_contact": {
+      "channels": 21,
+      "leading_remainder_zero": false,
+      "first_remainder_zero": false,
+      "mass_divisor_ward_and_covariance_control": true,
+      "complete_regularization": false
+    },
+    "homogeneous_square": {
+      "rows": 168,
+      "square_ansatz_columns": 28,
+      "lower_columns": 8,
+      "consistent": true,
+      "eligible_comparison_rank_lower_bound": 67,
+      "scope": "Lower polar square projections, not U7"
+    },
+    "candidate_rejection": {
+      "independent_chiral_covariance_failures": 2,
+      "archived_correction_passes": true,
+      "invariant_projection_coefficient": "1/2",
+      "candidate_admissible": false,
+      "scope": "Rejected strengthening; no classical theorem claim affected"
+    },
+    "lower_square_partial_taylor": {
+      "channels": 21,
+      "homogeneous_columns": 8,
+      "particular_columns": 1,
+      "orders": 5,
+      "admissible_partial_contact_only": true,
+      "U7_computed": false
+    },
+    "symmetric": {
+      "rank": 258,
+      "determinant_bits": 60239,
+      "evaluated_rows": 258,
+      "certificate_sha256": "34ecc3ec8298fee87854d80b866c1219086800361a3727b7a08eb94b052f6ac3"
+    },
+    "alternating": {
+      "rank": 126,
+      "determinant_bits": 16395,
+      "evaluated_rows": 133,
+      "certificate_sha256": "262525b9187f575b9f3e3a8bbf78e6fa9780b11e6c3faef3a6e6b68dadc608cf"
+    },
+    "hook": {
+      "rank": 204,
+      "determinant_bits": 29167,
+      "evaluated_rows": 225,
+      "certificate_sha256": "7f0c1da1a59b369321740ad148b3e817ab6020723bf2f06fcf8538b6d785f721"
+    },
+    "bridge": {
+      "rank": 339,
+      "determinant_bits": 45715,
+      "evaluated_rows": 352,
+      "certificate_sha256": "6fe19d3d6ea05ed8459fd0c1b2e81c97bd7e0d238952ac591738f58eeb9f6ab6"
+    },
+    "WARD-LINE-POLE-ATTEMPT": {
+      "laurent_order": -6,
+      "numerator_degree": 10,
+      "denominator_degree": 10,
+      "rational_substitutions": 3,
+      "scope": "Single outer-sector contribution to the zero-boundary line rule at a vanishing cut slope; actual physical masses are fixed nonzero. This is an auxiliary-line obstruction to that rule, not a seven-field Ward/BV obstruction."
+    },
+    "WARD-LINE-NONPHYSICAL-POLE": {
+      "laurent_order": -6,
+      "numerator_degree": 36,
+      "denominator_degree": 29,
+      "rational_substitutions": 2,
+      "scope": "The zero-polynomial-part Ward-line prescription has a pole on this physical momentum family while every physical channel mass and the six-span Gram determinant are units. It is not the regular fixed-plane primitive required for a7. This is a failure of the attempted reconstruction, not an obstruction to seven-field membership."
+    },
+    "BOSE-LINE-POLE-AUXILIARY": {
+      "laurent_order": -6,
+      "numerator_degree": 10,
+      "denominator_degree": 10,
+      "rational_substitutions": 2,
+      "scope": "Failure of a Bose-equivariant zero-boundary line reconstruction. This is neither a seven-field obstruction nor an error in the audited existence theorem."
+    },
+    "BOSE-LINE-POLE-PHYSICAL": {
+      "laurent_order": -6,
+      "numerator_degree": 86,
+      "denominator_degree": 79,
+      "rational_substitutions": 2,
+      "scope": "Failure of a Bose-equivariant zero-boundary line reconstruction. This is neither a seven-field obstruction nor an error in the audited existence theorem."
+    },
+    "homogeneous_primitive": {
+      "rows": 315,
+      "homogeneous_columns": 8,
+      "primitive_polynomial_basis": 28,
+      "eligible_comparison_rank": 41,
+      "consistent": true,
+      "homogeneous_rank": 8,
+      "augmented_rank": 9,
+      "U7_computed": false
+    },
+    "hook_partial": {
+      "channels": 21,
+      "leading_remainder_nonzero": true,
+      "first_remainder_nonzero": true,
+      "complete_regularization": false
+    },
+    "sextic_representation": {
+      "physical_dimension": 106,
+      "three_projection_rank": 51,
+      "unseen_dimension": 55,
+      "highest_weight": [
+        4,
+        4
+      ],
+      "lie_generators_checked": 10,
+      "actual_tensors_multiplied_back": 9,
+      "Ward_cohomology_claimed": false
+    },
+    "central_presentation": {
+      "complete_physical_coordinates": 106,
+      "central_probes": 55,
+      "level_four_covariants": 19,
+      "exact_source_and_lower_checks": 990,
+      "physical_exchange_terms_retained": true,
+      "seven_field_membership": false
+    },
+    "lower_outer_taylor": {
+      "channels": 21,
+      "homogeneous_columns": 8,
+      "particular_columns": 1,
+      "orders": 5,
+      "leading_remainder_nonzero": true,
+      "first_remainder_nonzero": true,
+      "a7_or_U7": false
+    },
+    "lower_hook_taylor": {
+      "channels": 21,
+      "homogeneous_columns": 8,
+      "particular_columns": 1,
+      "orders": 5,
+      "leading_remainder_nonzero": true,
+      "first_remainder_nonzero": true,
+      "a7_or_U7": false
+    },
+    "all_lower_sewing": {
+      "rational_physical_sewing_comparisons": 54,
+      "charts": 3,
+      "columns_each": 9,
+      "cuts_each": 2,
+      "regular_completion": false
+    },
+    "full_Bose_candidate_rejection": {
+      "independent_chiral_groups": 2,
+      "full_Bose_anomalies_nonzero": true,
+      "affected_pair_channels_each": 6,
+      "candidate_admissible": false
+    },
+    "central_projector": {
+      "physical_dimension": 106,
+      "central_projector_rank": 55,
+      "full_lie_actions_checked": 10,
+      "irreducible_dimensions": [
+        1,
+        1,
+        14,
+        35,
+        55
+      ],
+      "central_coefficient_lower_rank": 7,
+      "seven_field_claim": false
+    },
+    "common_marked_curve": {
+      "charts": 3,
+      "channels_each": 21,
+      "source_columns_each": 9,
+      "coefficients_each": 5,
+      "all_particular_principal_remainders_nonzero": true,
+      "common_parameter_and_volume": true,
+      "global_contact_module_complete": false
+    },
+    "restricted_outer_remainder": {
+      "probes": 16,
+      "homogeneous_rank": 6,
+      "augmented_rank": 7,
+      "restricted_separator_checked": true,
+      "complete_contact_image_included": false,
+      "earlier_lower_choices_included": false,
+      "seven_field_witness": false
+    },
+    "laurent_precision": {
+      "arithmetic_checks": 480,
+      "polynomial_coefficients_checked": 7448,
+      "explicit_precision_bounds": true
+    },
+    "rejected_kernel_baseline": {
+      "aligned_kernel_channels": 21,
+      "entries_per_channel": 256,
+      "scope": "Baseline for the rejection, not an admissible contact"
+    },
+    "laurent_conformal": {
+      "covariant_entries_checked": 102384,
+      "conformal_scaling_exact": true
+    },
+    "hook_contraction_factorization": {
+      "original_chiral_rows": 160,
+      "factored_chiral_rows": 100,
+      "full_Kronecker_identity_checked": true
+    },
+    "common_principal_lower": {
+      "common_curve_reads": 6,
+      "sextic_columns": 8,
+      "rank": 6,
+      "kernel_dimension": 2,
+      "rational_solution_checked": true,
+      "global_membership": false
+    },
+    "laurent_projection": {
+      "full_projection_controls": 2,
+      "synthetic_pole_order": -1,
+      "independent_rational_sewn_reads_matched": true,
+      "variable_geometry_claim": false
+    },
+    "native_laurent_sectors": {
+      "sector_fixtures": 10,
+      "exact_coefficients_compared": 10768,
+      "native_and_generic_agree": true
+    },
+    "native_laurent_constant": {
+      "complete_constant_frame_coefficients_checked": 4900,
+      "precision": 2
+    },
+    "integer_laurent_sectors": {
+      "sector_fixtures": 10,
+      "exact_coefficients_compared": 11210,
+      "integer_and_generic_agree": true
+    },
+    "integer_laurent_constant": {
+      "complete_constant_frame_coefficients_checked": 4900,
+      "precision": 2
+    },
+    "laurent_serialization": {
+      "values": 720,
+      "unresolved_zero_jets": 120,
+      "exact_values_and_absolute_precision_preserved": true
+    },
+    "bounded_source_projection": {
+      "first_nonzero_order": -7,
+      "negative_pole_certified": true,
+      "coefficients_recomputed": 1,
+      "known_below": -5,
+      "scope": "Auxiliary selected-pair line diagnostic only; not a7, U7, membership, or detector class."
+    },
+    "laurent_structural_support": {
+      "exact_physical_basis_dimension": 106,
+      "structural_zero_odd_masks": 2432,
+      "all_known_forbidden_coefficients_zero": true
+    },
+    "scalar": {
+      "rank": 19
+    },
+    "combined_hook_lower_bound": 340,
+    "fresh_triple_replay": 35
+  },
+  "elapsed_seconds": 204.76436758041382,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "flint_version": "0.9.0",
+  "membership": "Not decided by these certificates: no complete common a7/J7/U7 presentation is asserted.",
+  "imported_geometry": [
+    "Complete determining GX contact/Gram presentation and global extension",
+    "Fixed-five-plane injection and physical parity comparison",
+    "High-angular target dimensions and single-Gram extension theorem",
+    "Ordinary generated Euler/Ward comparison for the Delta-torsion argument"
+  ],
+  "verification_scope": "Exact arithmetic on authenticated cached evaluations and rational functions. The named rebuild scripts regenerate the evaluations; geometric imports are not replaced by finite samples."
+}

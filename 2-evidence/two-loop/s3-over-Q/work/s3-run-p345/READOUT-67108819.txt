@@ -1,0 +1,5 @@
+shapes present: 166, 256, 346, 355, 445; orientations [2]; hypotheses tested: 16; prime 67108819
+ONE ORIENTATION ONLY: read as A = +X[2]/4. Right only if the sum of the two orientations lies in D(J) (see the readout of a run with both).
+   eps -1  signs +166 +256 +346 +355 +445 : PASS, conditions satisfied 32 of 32; c = 26869742, b^3 = -c = 40239077 (mod p)
+exactly one hypothesis passes.
+summary written to /home/us13/i8theta-s3p3/READOUT-67108819.json

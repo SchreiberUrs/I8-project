@@ -1,0 +1,10 @@
+power 2 CS words 2 curvature words 2 pure coefficient 2/3
+primitive aaa=2/3 ab=1
+power 4 CS words 5 curvature words 5 pure coefficient 4/7
+primitive aaaaaaa=4/7 aaaaab=2 aaabb=8/5 aabab=4/5 abbb=1
+power 6 CS words 17 curvature words 13 pure coefficient 6/11
+power 8 CS words 65 curvature words 35 pure coefficient 8/15
+power 10 CS words 257 curvature words 107 pure coefficient 10/19
+R4 6 R2 R2 3 derangements 9
+direct unit C P8 = -8 determinant squared
+alpha cube 1/14495514624 tree 1/463856467968 loop -1/463856467968

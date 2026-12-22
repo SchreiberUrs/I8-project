@@ -1,0 +1,179 @@
+{
+  "partitions_tested": 2550,
+  "partition_price": {
+    "0,1": {
+      "partitions": 8,
+      "old": 192,
+      "new": 24,
+      "by_number": {
+        "3": 8
+      },
+      "by_reason": {
+        "simple rational poles": 8
+      }
+    },
+    "0,2": {
+      "partitions": 28,
+      "old": 672,
+      "new": 604,
+      "by_number": {
+        "7": 4,
+        "24": 24
+      },
+      "by_reason": {
+        "ordinary chart pairs": 16,
+        "higher pole": 8,
+        "simple rational poles": 4
+      }
+    },
+    "1,0": {
+      "partitions": 8,
+      "old": 192,
+      "new": 24,
+      "by_number": {
+        "3": 8
+      },
+      "by_reason": {
+        "simple rational poles": 8
+      }
+    },
+    "1,1": {
+      "partitions": 56,
+      "old": 1344,
+      "new": 584,
+      "by_number": {
+        "5": 40,
+        "24": 16
+      },
+      "by_reason": {
+        "simple rational poles": 40,
+        "higher pole": 16
+      }
+    },
+    "1,2": {
+      "partitions": 168,
+      "old": 4032,
+      "new": 4032,
+      "by_number": {
+        "24": 168
+      },
+      "by_reason": {
+        "ordinary chart pairs": 96,
+        "higher pole": 72
+      }
+    },
+    "2,0": {
+      "partitions": 28,
+      "old": 672,
+      "new": 604,
+      "by_number": {
+        "7": 4,
+        "24": 24
+      },
+      "by_reason": {
+        "higher pole": 8,
+        "ordinary chart pairs": 16,
+        "simple rational poles": 4
+      }
+    },
+    "2,1": {
+      "partitions": 168,
+      "old": 4032,
+      "new": 4032,
+      "by_number": {
+        "24": 168
+      },
+      "by_reason": {
+        "higher pole": 72,
+        "ordinary chart pairs": 96
+      }
+    },
+    "2,2": {
+      "partitions": 420,
+      "old": 10080,
+      "new": 10080,
+      "by_number": {
+        "24": 420
+      },
+      "by_reason": {
+        "ordinary chart pairs": 336,
+        "higher pole": 84
+      }
+    },
+    "3,0": {
+      "partitions": 56,
+      "old": 1344,
+      "new": 1344,
+      "by_number": {
+        "24": 56
+      },
+      "by_reason": {
+        "ordinary chart pairs": 52,
+        "higher pole": 4
+      }
+    },
+    "3,1": {
+      "partitions": 280,
+      "old": 6720,
+      "new": 6720,
+      "by_number": {
+        "24": 280
+      },
+      "by_reason": {
+        "ordinary chart pairs": 260,
+        "higher pole": 20
+      }
+    },
+    "3,2": {
+      "partitions": 560,
+      "old": 13440,
+      "new": 13440,
+      "by_number": {
+        "24": 560
+      },
+      "by_reason": {
+        "ordinary chart pairs": 536,
+        "higher pole": 24
+      }
+    },
+    "4,0": {
+      "partitions": 70,
+      "old": 1680,
+      "new": 1680,
+      "by_number": {
+        "24": 70
+      },
+      "by_reason": {
+        "ordinary chart pairs": 69,
+        "higher pole": 1
+      }
+    },
+    "4,1": {
+      "partitions": 280,
+      "old": 6720,
+      "new": 6720,
+      "by_number": {
+        "24": 280
+      },
+      "by_reason": {
+        "ordinary chart pairs": 276,
+        "higher pole": 4
+      }
+    },
+    "4,2": {
+      "partitions": 420,
+      "old": 10080,
+      "new": 10080,
+      "by_number": {
+        "24": 420
+      },
+      "by_reason": {
+        "ordinary chart pairs": 414,
+        "higher pole": 6
+      }
+    }
+  },
+  "distinct_simple_root_families": 7,
+  "rule": "A mass pole is simple in a whole charged current when it occurs at most once in any nested subset chain over both branches. All poles must be distinct from the ordinary and target sites, positive rational squares. Other currents keep the twelve regular comparisons.",
+  "seconds": 0.09497200002078898
+}

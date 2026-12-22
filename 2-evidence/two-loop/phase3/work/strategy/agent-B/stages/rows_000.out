@@ -1,0 +1,22 @@
+row   0: released  858990877   first kind  859003750   second kind 1288479879   (4019 s)
+row   1: released  858993514   first kind  858993202   second kind 1288490427   (4019 s)
+row   2: released  429500355   first kind  429482209   second kind 1718001420   (4019 s)
+row   3: released 1717986750   first kind 1717987516   second kind  429496113   (4019 s)
+row   4: released 1717977356   first kind 1718025092   second kind  429458537   (4019 s)
+row   5: released 1288493139   first kind 1288478331   second kind  859005298   (4019 s)
+row   6: released 1717882956   first kind 1718402692   second kind  429080937   (4019 s)
+row   7: released  858993346   first kind  858993874   second kind 1288489755   (4019 s)
+row   8: released 1288493787   first kind 1288475739   second kind  859007890   (4019 s)
+row   9: released      12628   first kind 2147433117   second kind      50512   (4019 s)
+row  10: released 1717989006   first kind 1717978492   second kind  429505137   (4019 s)
+row  11: released 1288490264   first kind 1288489831   second kind  858993798   (4019 s)
+row  12: released  858992998   first kind  858995266   second kind 1288488363   (4019 s)
+row  13: released 1288481747   first kind 1288523899   second kind  858959730   (4019 s)
+row  14: released 2147483181   first kind       1792   second kind 2147481837   (4019 s)
+row  15: released 1288492267   first kind 1288481819   second kind  859001810   (4019 s)
+seven-leg evaluations done / possible: block with 5 forms 11622 / 80640, block with 7 forms 20786 / 53760
+sum of both kinds       : distinct ratios to the released rows 1 of 16 rows (both zero in 0)  ['mismatch-zero']
+difference of the kinds : distinct ratios to the released rows 1 of 16 rows (both zero in 0)  [2147483621]
+first kind alone        : distinct ratios to the released rows 1 of 16 rows (both zero in 0)  [2147483625]
+second kind alone       : distinct ratios to the released rows 1 of 16 rows (both zero in 0)  [4]
+seconds: 4019

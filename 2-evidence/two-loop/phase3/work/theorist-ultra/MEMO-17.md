@@ -1,0 +1,43 @@
+# Memo 17. Recovering gauge-fixed chains with arbitrary sources from physical subchains
+
+20 November 2026. There is an exact decomposition of an ordinary on-shell cut with both covariant endpoints left open. At most one contiguous segment in each term carries physical CJS states. The other segments carry gauge modes or violations of the free gauge condition. On flux backgrounds the two unphysical Rarita sectors are explicit Dirac/Pauli spinor products. For the coupled metric and three-form chain, *two neighbouring flux insertions suffice at each end* to remove nonconservation from arbitrary endpoint sources. These statements hold when the five fluxes are in different frames. LONGITUDINAL-WARD.md gives a nonzero component showing why an uncorrected physical-only replacement fails in that generality.
+
+## Filtered physical-state sum
+
+At a nonzero null momentum \(p\), let \(X_p\) be the image of the free covariant pole numerator. Let \(P_p\subset X_p\) be the space of gauge-fixed physical representatives, including their residual gauges, and \(G_p\subset P_p\) the residual pure gauges. The consecutive vector-space dimensions are as follows for the gauges of Memos 11–15.
+
+| Fields | \(G_p\) | \(P_p/G_p\) | \(X_p/P_p\) | \(X_p\) |
+|---|---:|---:|---:|---:|
+| metric and form | 47 | 128 | 56 | 231 |
+| gravitino | 16 | 128 | 32 | 176 |
+| together | 63 | 256 | 88 | 407 |
+
+For the metric, de Donder imposes eleven constraints and the residual gauges have dimension eleven. A transverse three-form lies in \(\Lambda^3p^\perp\), dimension 120, and its transverse pure gauges have dimension 36. For the Rarita field, \(A\psi\) lies in \(V\otimes\ker\slashed p\) with \(A=1-\gamma_\mu\gamma^\nu/2\). Its gamma trace can be arbitrary. The kernel of that trace consists of transverse, gamma-traceless, shell spinors; inside it are sixteen residual gauges \(p_\mu\eta\) with \(\slashed p\eta=0\).
+
+An ordinary cubic contracted with an external on-shell CJS state and the next pole numerator maps \(P\) into \(P\) by current conservation. It maps \(G\) into \(G\) because an ordinary on-shell three-point amplitude vanishes on a pure-gauge state in one leg, for every physical tester on the third. These are local gauge Ward identities of the ordinary CJS action. Consequently the full cut is block triangular in this three-step filtration for arbitrary physical external polarizations. Choose any regular screen to split it and label the grades \(0,1,2\) in increasing order. Expansion of \(n\) cubic factors is the sum over nondecreasing grade strings of length \(n+1\), reading the string from left to right. There are \(\binom{n+3}{2}\) such strings (28 when \(n=5\)). The grade-one portion of any string is a single contiguous ordinary physical state sum; it has exactly the Gaussian sewing of Memos 12 and 14. At its two boundary vertices the ordinary, unprojected CJS cubic supplies the transitions between grades. This is an equality of finite matrices. It neither projects away the unphysical states nor reconstructs the transitions from physical Ward identities alone. Off-shell momenta between the ordinary cubics would invalidate this filtration.
+
+## Explicit Rarita diagonal blocks
+
+For \(\psi\in X_R\), \(L=p_{\rm left},R=p_{\rm right}\) and a physical flux \(F\), write \(T=-D(L)U(F)/4\). The two diagonal identities are
+\[
+ T(R_\mu\eta)={1\over12}L_\mu\slashed L\gamma(F)\eta,\qquad
+ \gamma\cdot T(\psi)={1\over12}\gamma(F)\slashed R\,(\gamma\cdot\psi).
+\]
+The first in fact holds for arbitrary \(\eta\); its result is always gamma-traceless pure gauge on the left. For the second use the transposed gauge identity and \(\gamma\cdot D(p)J=-4(p\cdot J)/9\), which follows from \(A^{-1}=1-\gamma_\mu\gamma^\nu/9\). On \(X_R\), the ungauge-fixed free kinetic operator is \(9\gamma_\mu\slashed R(\gamma\cdot\psi)/4\). Contracting the transpose with the flux transformation gives the same gamma-trace coupling as in LONGITUDINAL-WARD.md. The two \(1/12\)'s include the sign of the Pauli step in this orientation.
+
+For an explicit split choose null \(f\) with \(p\cdot f=1\). A section of the trace is \(S_p(\rho)=-9D(p)(f_\mu\rho)/4\). Subtract it from \(\psi\), take \(\eta=f\cdot(\psi-S_p\rho)\), and subtract \(p_\mu\eta\). The remainder is the screen physical state \(u\). The three coordinates \((\eta,u,\rho)\) reconstruct the raw field exactly. In this splitting the lower-to-higher blocks vanish. The grade-zero diagonal sends \(\eta\) to \(\slashed L\gamma(F)\eta/12\), the grade-two diagonal sends \(\rho\) to \(\gamma(F)\slashed R\rho/12\), and the grade-one diagonal is the physical Pauli cubic. For example the \(2\to0\) block of an entire chain is a sum over one direct transition and over ordered pairs of transitions \(2\to1\to0\). Only the physical cubics between such a pair need a physical internal state sum.
+
+One may take regular screens on both signs of an ordinary smoothing. The whole string sum is the original polynomial numerator, so signed differentiation computes its normal jet. A pole in a separately chosen screen must first be removed or canceled in the sum. A decomposable isotropic flux has Clifford slash of rank two, since it is a product of four independent, mutually orthogonal null generators. Its unphysical propagating diagonal therefore has rank at most two after a single vertex. This bound concerns such a decomposable flux.
+
+## Two end vertices on a pure flux bosonic chain
+
+The linearized CJS form equation gives a transverse outgoing form on *any* incoming bosonic field at an ordinary flux cubic. For an incoming metric the output is \(\iota_L(H\cdot F-\tfrac12\mathrm{tr}(H)F)\), with zero second contraction by \(L\). For an incoming form the Chern–Simons source is dual to \(F\wedge R\wedge C\); wedging by \(L=R-h\) gives zero since \(F=h\wedge A\). An incoming metric has only a form output. An incoming form may also give a metric outside de Donder if the incoming form is nonconserved. At the next flux insertion the already transverse form is a free physical field and gives conserved currents in either species. An arbitrary metric branch becomes a transverse form. Thus the composite of two ordinary flux vertices sends *every* covariant metric/form pole state into \(P\). Conversely, a residual diffeomorphism gauge at a flux vertex has only a pure form gauge as its output, and an incoming pure form gauge is annihilated. Two consecutive such vertices kill \(G\).
+
+For a chain of five form backgrounds, let each arbitrary end source propagate through the first two ordinary field vertices on its side. Project the resulting free fields to the screen and evaluate the remaining single physical cubic. This gives the exact full unprojected source pairing. The left chain is transposed with reversed internal momenta, and the inverse of the left pole numerator accounts for the already attached numerator of a bosonic field. On the metric its inverse is \((I-\eta\,\mathrm{tr}/2)/2\); on forms it is the identity. The same reasoning leaves a longer physical middle segment when more than five vertices are present.
+
+The tests use independently sheared fluxes in different frames. On each signed smoothing 139 of 231 elementary bosonic input fields produce a metric gauge-condition defect after one chosen end vertex. All 231 give zero defect after two. For dense nonconserved sources with both metric and form components the unreduced full contraction equals the central physical calculation over the rationals at both recoils. The positive-recoil common value is \(1260515362042989422926741/200741732352\) in the test's arbitrary source units. The RS replay checks the gamma-trace identity on all 352 sources at every vertex of both signed cuts, and the gauge identity on all 32 parameters. Its explicit 28-string expansion reproduces the full unprojected output vector at both signs.
+
+filtered_rarita.py has SHA-256 1a13beced8664b666053c1a63646744849905b9b3b297c72bf15759a9985d7ef. two_flux_projection.py has SHA-256 5c4109a8c866761ed73d2de2c7e6f0edf40294c0fb2026aa521f44789cf9905a. Use Python with bytecode caching disabled. The counts concern one open cut, and give no general worker-time estimate for the full calibrated detector.
+
+The one-gravitino hard-centre lift in the A12 project records has eight neutral bottom forms, one raised three-form, and one raised gravitino. This makes the location of the two exceptional slots a concrete next application of the filtration and the determinant selection rule. The hard-centre raw tensor and its lower stationary corrections must continue to be distinguished from a calibrated class value.
+

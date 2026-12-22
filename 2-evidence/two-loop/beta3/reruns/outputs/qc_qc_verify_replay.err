@@ -1,0 +1,5 @@
+In file included from /home/claude/reruns/qcfresh/I8-beta3-QC-SYNTHESIS-20261219T234552Z/r07/coverage/all.cpp:11:
+/home/claude/reruns/qcfresh/I8-beta3-QC-SYNTHESIS-20261219T234552Z/r07/coverage/../../r06/noether/higher.cpp: In function ‘int unused_verifier_main(int, char**)’:
+/home/claude/reruns/qcfresh/I8-beta3-QC-SYNTHESIS-20261219T234552Z/r07/coverage/../../r06/noether/higher.cpp:324:1: warning: control reaches end of non-void function [-Wreturn-type]
+  324 | }
+      | ^

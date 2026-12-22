@@ -1,0 +1,157 @@
+BEGIN 1 of 47 B19_sites.py --verify
+5 5 [0, 0, 0] [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+6 24 [1, 0, 0] [[1, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+7 139 [8, 4, 0] [[7, 1, 0, 0], [0, 1, 0, 1], [0, 0, 0, 0]]
+8 960 [33, 12, 3] [[29, 4, 0, 0], [0, 5, 0, 1], [0, 0, 1, 0]]
+9 7977 [120, 40, 3] [[115, 5, 0, 0], [0, 19, 0, 1], [0, 0, 1, 0]]
+PASS 1 of 47 0.322
+BEGIN 2 of 47 B19_curves.py --verify
+9 4928
+PASS 2 of 47 0.42
+BEGIN 3 of 47 B19_form_vacua.py --verify
+-44571316252873551915152007388311490561869312977534976000000000000 [1, 1, -1, -1]
+PASS 3 of 47 0.477
+BEGIN 4 of 47 B19_form_trees.py --verify
+350 10
+PASS 4 of 47 2.064
+BEGIN 5 of 47 B19_pauli_data.py --verify
+{'unique_polynomials': 110, 'entries_by_derivative': [14, 173, 2041], 'maximum_individual_coefficient': 720720, 'payload_sha256': '72cb7ce16ec1aa63d5430294279163e82dfb6044b7235401802553969dca88a5'} 0.982
+PASS 5 of 47 1.387
+BEGIN 6 of 47 B19_run_pauli.py 4 --verify
+pair 0,1 elapsed 0.357
+pair 0,2 elapsed 0.581
+pair 0,3 elapsed 1.053
+pair 1,2 elapsed 1.354
+pair 1,3 elapsed 1.742
+pair 2,3 elapsed 2.128
+polynomials 1251 charged terms 1923306 wall 2.129
+PASS 6 of 47 7.023
+BEGIN 7 of 47 B19_run_pauli.py 4 --density --verify
+pair 0,1 elapsed 0.299
+pair 0,2 elapsed 0.508
+pair 0,3 elapsed 0.837
+pair 1,2 elapsed 1.024
+pair 1,3 elapsed 1.277
+pair 2,3 elapsed 1.519
+polynomials 110 charged terms 39334 wall 1.520
+PASS 7 of 47 4.944
+BEGIN 8 of 47 B19_run_pauli.py 8 --verify
+pair 0,1 elapsed 0.425
+pair 0,2 elapsed 0.805
+pair 0,3 elapsed 1.173
+pair 1,2 elapsed 1.440
+pair 1,3 elapsed 1.836
+pair 2,3 elapsed 2.320
+polynomials 1251 charged terms 2092916 wall 2.322
+PASS 8 of 47 6.779
+BEGIN 9 of 47 B19_pauli_sew.py --verify
+[(4, 'density', 96, '-986270340232922592503275383734272/37431796545'), (4, 'full', 96, '663615045442987958674139381410223557/71869049366400'), (8, 'full', 96, '122356694143630237041853890737611699856583/985858016')] 14.3458
+PASS 9 of 47 14.751
+BEGIN 10 of 47 B19_pauli_check.py --verify
+{'directional_coefficients': [[(0, 0, 0), (0, 5, 7), '1280'], [(1, 0, 0), (1, 7, 10), '4512'], [(1, 1, 0), (0, 5, 7), '5120'], [(2, 1, 0), (0, 3, 5), '15360'], [(1, 1, 1), (5, 6, 7), '46080'], [(2, 2, 1), (3, 6, 8), '253440']], 'method': 'integer inclusion-exclusion and univariate determinant/Clifford exterior series'} 0.399
+PASS 10 of 47 0.88
+BEGIN 11 of 47 B19_upper_pairs.py --verify
+9856 52 {8, -8} 78
+PASS 11 of 47 1.575
+BEGIN 12 of 47 B19_upper_ghost.py --verify
+{1: 59904, 2: 59904, 3: 59904} {} 0 1 0.0 1.04
+PASS 12 of 47 2.207
+BEGIN 13 of 47 B19_upper_zero.py --verify
+61952 [[0, 0, 10, 2, 0, -2112], [1, 0, 10, 2, 2, 2112], [2, 0, 10, 2, 4, -2112], [3, 0, 10, 2, 5, 2112], [4, 0, 10, 2, 0, 8448], [5, 0, 10, 2, 2, -25344], [6, 0, 10, 2, 4, 8448], [7, 0, 10, 2, 5, -25344]]
+PASS 13 of 47 1.11
+BEGIN 14 of 47 B19_upper_jet.py --verify
+3/1408 ['0', '0', '0', '0', '3/1408'] ['-92441/27878400', '-172831/8499814400', '144423/17036800'] [{'axis': 0, 'charged_three_form_degrees': [[0, 4], [0, 3]], 'charged_metric_degrees': [0, 1], 'charged_momentum_degrees': [[0, 2], [0, 2]]}, {'axis': 1, 'charged_three_form_degrees': [[0, 6], [0, 2]], 'charged_metric_degrees': [0, 1], 'charged_momentum_degrees': [[0, 2], [0, 2]]}]
+PASS 14 of 47 2.381
+BEGIN 15 of 47 B19_upper_price.py --verify
+224853552 66261888 634122064004811.2 42
+PASS 15 of 47 0.621
+BEGIN 16 of 47 B19_upper_charges.py --verify
+{'all': [0, 0, 0, 0, 0, 0, 2, 2], 'CC': [0, 0, 0, 0, 0, 0, 2, 2], 'CH': [0, 1], 'HC': [0, 1]}
+PASS 16 of 47 2.567
+BEGIN 17 of 47 B19_upper_axes.py --verify
+[{'orientation': 0, 'trace_weight': '-2', 'raw_tensor_entries': 40, 'entire_polynomial_tensor_entries': 162}, {'orientation': 1, 'trace_weight': '-1/128', 'raw_tensor_entries': 34, 'entire_polynomial_tensor_entries': 198}] [127550808, 48651372] 520844129354831.4
+PASS 17 of 47 2.209
+BEGIN 18 of 47 B19_fibre_sew.py --verify
+[{'labels': 5, 'fermions': 2, 'radial_coefficient': 3, 'signed_direct_members': 1250, 'labelled_assignments': 3125, 'clifford_dimension': 2, 'coefficient': [[-7639447, 3676302], [-3983753, 1674098]]}, {'labels': 5, 'fermions': 4, 'radial_coefficient': 2, 'signed_direct_members': 1500, 'labelled_assignments': 3125, 'clifford_dimension': 4, 'coefficient': [[5155170, -3298863], [3534650, -2882618]]}, {'labels': 4, 'fermions': 0, 'radial_coefficient': 2, 'signed_direct_members': 0, 'labelled_assignments': 625, 'clifford_dimension': 1, 'coefficient': [[-840978, 697582], [-1199356, 1267500]]}] 480 {0: 6681687099710, 1: 125595622175, 2: 7963447581}
+PASS 18 of 47 3.007
+BEGIN 19 of 47 B19_background_price.py --verify
+[('preprojected', {'prime': '4.862553487E+35', 'rational': '3.800107096E+36'}, {'prime': '4.442479589E+35', 'rational': '3.471817483E+36'}), ('explicit_rational_axes', {'prime': '3.200395933E+38', 'rational': '2.501123603E+39'}, {'prime': '2.962038480E+38', 'rational': '2.314846196E+39'})]
+PASS 19 of 47 1.408
+BEGIN 20 of 47 B19_jet_sew.py --verify
+{'sparse_derivative_jet_tests': [{'space': 1, 'derivative_layouts_per_end': 10, 'sequential_block_counts': [30, 36, 30], 'literal_ordered_flavour_terms': 6400, 'result': [23521, -1737116, -2740314, -1335494]}, {'space': 2, 'derivative_layouts_per_end': 28, 'sequential_block_counts': [168, 225, 168], 'literal_ordered_flavour_terms': 50176, 'result': [577921, -2583928, -2788896, 668367]}], 'eleven_dimensional_block_counts': [46410, 76176, 46410], 'projective_test': {'maximum_degree': 10, 'projective_ray_checks': 11, 'rational_sphere_integral': '-533042/2431', 'full_affine_simplex_nodes': 184756}, 'signed_degree_tests': [{'labels': 5, 'fermions': 2, 'signs': 8, 'positive_rational_rays': 11, 'coefficient': '-7687'}, {'labels': 5, 'fermions': 4, 'signs': 2, 'positive_rational_rays': 11, 'coefficient': '-53987'}]}
+PASS 20 of 47 1.288
+BEGIN 21 of 47 B19_compact_price.py --verify
+[{'prime': '4.437301938E+33', 'rational': '3.467771126E+34'}, {'prime': '2.866098418E+36', 'rational': '2.239868613E+37'}] {'prime': '8.930905804E+23', 'rational': '6.979542458E+24'}
+PASS 21 of 47 1.442
+BEGIN 22 of 47 B19_lower_ghost.py --verify
+arc 0 44 72 seconds 0.471
+arc 1 44 72 seconds 0.401
+oriented labelled words 3628800 nonzero splits 424 digits 780 seconds 2.82
+PASS 22 of 47 4.128
+BEGIN 23 of 47 B19_ghost_uv.py --verify
+forward layer 0 0.34
+forward layer 1 0.34
+forward layer 2 0.55
+forward layer 3 1.3
+forward layer 4 2.5
+forward layer 5 5.19
+forward layer 6 7.68
+forward layer 7 9.0
+forward layer 8 9.42
+forward layer 9 9.48
+reverse/sew layer 0 9.63
+reverse/sew layer 1 9.98
+reverse/sew layer 2 11.15
+reverse/sew layer 3 13.43
+reverse/sew layer 4 18.11
+reverse/sew layer 5 22.92
+reverse/sew layer 6 26.6
+reverse/sew layer 7 28.39
+reverse/sew layer 8 28.88
+reverse/sew layer 9 28.91
+20957864370955382276547379316930761726337813615961595602104421423645763483747/33928214463536594074653414168794880154194733947180856164359911620051776569344
+PASS 23 of 47 30.321
+BEGIN 24 of 47 B19_low_tail.py --verify
+{'bell_four': 15, 'generic_unit_including_own_periods': 136.91503110694717, 'generic_low_graph_worker_seconds': 166351.76279494082, 'independent_full_background': {'False': {'largest_complete_updates': 25466591988441325153431169359341040, 'rank_four_maximum': 169752839187656804388013924884362804}, 'True': {'largest_complete_updates': 4857236207092714367777398977537019440, 'rank_four_maximum': 96320801304435055707748140034758518204}}}
+PASS 24 of 47 1.055
+BEGIN 25 of 47 B19_torus_trees.py metric 1 --verify
+cases metric 1 350 seconds 0.43
+complete metric 1 350 1.69
+PASS 25 of 47 2.254
+BEGIN 26 of 47 B19_torus_trees.py metric 2 --verify
+cases metric 2 6213 seconds 0.37
+complete metric 2 6213 2.94
+PASS 26 of 47 3.367
+BEGIN 27 of 47 B19_torus_trees.py metric 3 --verify
+cases metric 3 104693 seconds 2.97
+complete metric 3 104693 71.57
+PASS 27 of 47 72.352
+BEGIN 28 of 47 B19_torus_trees.py mixed 1 --verify
+cases mixed 1 350 seconds 0.41
+complete mixed 1 350 1.74
+PASS 28 of 47 2.249
+BEGIN 29 of 47 B19_torus_trees.py mixed 2 --verify
+Traceback (most recent call last):
+  File "loop/two-loop-B/work/B19_trace_reads.py", line 42, in <module>
+    main()
+  File "loop/two-loop-B/work/B19_trace_reads.py", line 37, in main
+    runpy.run_path(str(script),run_name='__main__')
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "loop/two-loop-B/work/B19_torus_trees.py", line 107, in <module>
+    compute(v.chart,v.tori,v.verify)
+  File "loop/two-loop-B/work/B19_torus_trees.py", line 76, in compute
+    if result.returncode:raise ValueError(result.stdout,result.stderr)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: ("error CS0016: Could not write to output file 'loop\\two-loop-B\\work\\B19TorusTrees.exe' -- 'The process cannot access the file because it is being used by another process. '\n", '')
+Traceback (most recent call last):
+  File "loop/two-loop-B/work/B19_replay.py", line 181, in <module>
+    main()
+  File "loop/two-loop-B/work/B19_replay.py", line 161, in main
+    times=batch('full',True)
+          ^^^^^^^^^^^^^^^^^^
+  File "loop/two-loop-B/work/B19_replay.py", line 141, in batch
+    assert ret==0,row
+           ^^^^^^
+AssertionError: ('B19_torus_trees.py', 'mixed', '2', '--verify')

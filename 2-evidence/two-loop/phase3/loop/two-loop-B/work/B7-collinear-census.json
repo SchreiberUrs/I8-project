@@ -1,0 +1,870 @@
+{
+ "graded_multiplicities": [
+  {
+   "type": [
+    0,
+    0
+   ],
+   "m5": [
+    6,
+    14,
+    2,
+    5,
+    1
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 1,
+   "universal_upper": 6,
+   "after_matched_exclusion": 6,
+   "dimension": 1
+  },
+  {
+   "type": [
+    1,
+    0
+   ],
+   "m5": [
+    27,
+    59,
+    19,
+    15,
+    6
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 6,
+   "universal_upper": 28,
+   "after_matched_exclusion": 28,
+   "dimension": 5
+  },
+  {
+   "type": [
+    1,
+    1
+   ],
+   "m5": [
+    50,
+    105,
+    33,
+    37,
+    12
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 70,
+   "after_matched_exclusion": 70,
+   "dimension": 10
+  },
+  {
+   "type": [
+    2,
+    0
+   ],
+   "m5": [
+    54,
+    117,
+    31,
+    39,
+    11
+   ],
+   "q4_primary_lower": 6,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 1,
+   "universal_upper": 63,
+   "after_matched_exclusion": 63,
+   "dimension": 14
+  },
+  {
+   "type": [
+    2,
+    1
+   ],
+   "m5": [
+    124,
+    261,
+    80,
+    77,
+    26
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 3,
+   "universal_upper": 154,
+   "after_matched_exclusion": 154,
+   "dimension": 35
+  },
+  {
+   "type": [
+    2,
+    2
+   ],
+   "m5": [
+    97,
+    208,
+    56,
+    61,
+    18
+   ],
+   "q4_primary_lower": 2,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 4,
+   "universal_upper": 111,
+   "after_matched_exclusion": 111,
+   "dimension": 35
+  },
+  {
+   "type": [
+    3,
+    0
+   ],
+   "m5": [
+    73,
+    154,
+    47,
+    38,
+    14
+   ],
+   "q4_primary_lower": 10,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 2,
+   "universal_upper": 73,
+   "after_matched_exclusion": 73,
+   "dimension": 30
+  },
+  {
+   "type": [
+    3,
+    1
+   ],
+   "m5": [
+    178,
+    373,
+    108,
+    113,
+    33
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 13,
+   "universal_upper": 208,
+   "after_matched_exclusion": 208,
+   "dimension": 81
+  },
+  {
+   "type": [
+    3,
+    2
+   ],
+   "m5": [
+    183,
+    384,
+    109,
+    103,
+    31
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 18,
+   "universal_upper": 194,
+   "after_matched_exclusion": 194,
+   "dimension": 105
+  },
+  {
+   "type": [
+    3,
+    3
+   ],
+   "m5": [
+    103,
+    213,
+    59,
+    60,
+    17
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 7,
+   "universal_upper": 112,
+   "after_matched_exclusion": 112,
+   "dimension": 84
+  },
+  {
+   "type": [
+    4,
+    0
+   ],
+   "m5": [
+    69,
+    151,
+    40,
+    44,
+    10
+   ],
+   "q4_primary_lower": 19,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 4,
+   "universal_upper": 61,
+   "after_matched_exclusion": 61,
+   "dimension": 55
+  },
+  {
+   "type": [
+    4,
+    1
+   ],
+   "m5": [
+    179,
+    374,
+    111,
+    94,
+    29
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 16,
+   "universal_upper": 189,
+   "after_matched_exclusion": 189,
+   "dimension": 154
+  },
+  {
+   "type": [
+    4,
+    2
+   ],
+   "m5": [
+    199,
+    421,
+    112,
+    110,
+    28
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 28,
+   "universal_upper": 194,
+   "after_matched_exclusion": 194,
+   "dimension": 220
+  },
+  {
+   "type": [
+    4,
+    3
+   ],
+   "m5": [
+    145,
+    304,
+    82,
+    72,
+    20
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 20,
+   "universal_upper": 134,
+   "after_matched_exclusion": 134,
+   "dimension": 231
+  },
+  {
+   "type": [
+    4,
+    4
+   ],
+   "m5": [
+    59,
+    128,
+    29,
+    29,
+    6
+   ],
+   "q4_primary_lower": 28,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 6,
+   "universal_upper": 24,
+   "after_matched_exclusion": 24,
+   "dimension": 165
+  },
+  {
+   "type": [
+    5,
+    0
+   ],
+   "m5": [
+    52,
+    109,
+    34,
+    21,
+    7
+   ],
+   "q4_primary_lower": 15,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 2,
+   "universal_upper": 38,
+   "after_matched_exclusion": 38,
+   "dimension": 91
+  },
+  {
+   "type": [
+    5,
+    1
+   ],
+   "m5": [
+    131,
+    278,
+    79,
+    71,
+    16
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 16,
+   "universal_upper": 134,
+   "after_matched_exclusion": 134,
+   "dimension": 260
+  },
+  {
+   "type": [
+    5,
+    2
+   ],
+   "m5": [
+    153,
+    324,
+    88,
+    70,
+    17
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 17,
+   "universal_upper": 141,
+   "after_matched_exclusion": 141,
+   "dimension": 390
+  },
+  {
+   "type": [
+    5,
+    3
+   ],
+   "m5": [
+    120,
+    256,
+    65,
+    59,
+    12
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 12,
+   "universal_upper": 112,
+   "after_matched_exclusion": 112,
+   "dimension": 455
+  },
+  {
+   "type": [
+    5,
+    4
+   ],
+   "m5": [
+    65,
+    139,
+    31,
+    27,
+    5
+   ],
+   "q4_primary_lower": 31,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 5,
+   "universal_upper": 22,
+   "after_matched_exclusion": 22,
+   "dimension": 429
+  },
+  {
+   "type": [
+    5,
+    5
+   ],
+   "m5": [
+    21,
+    44,
+    8,
+    9,
+    1
+   ],
+   "q4_primary_lower": 8,
+   "joint_lower": 16,
+   "q7_outgoing_lower": 1,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 286
+  },
+  {
+   "type": [
+    6,
+    0
+   ],
+   "m5": [
+    27,
+    59,
+    16,
+    15,
+    3
+   ],
+   "q4_primary_lower": 13,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 3,
+   "universal_upper": 15,
+   "after_matched_exclusion": 15,
+   "dimension": 140
+  },
+  {
+   "type": [
+    6,
+    1
+   ],
+   "m5": [
+    69,
+    150,
+    46,
+    27,
+    6
+   ],
+   "q4_primary_lower": 45,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 6,
+   "universal_upper": 22,
+   "after_matched_exclusion": 22,
+   "dimension": 405
+  },
+  {
+   "type": [
+    6,
+    2
+   ],
+   "m5": [
+    80,
+    179,
+    48,
+    36,
+    5
+   ],
+   "q4_primary_lower": 48,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 5,
+   "universal_upper": 31,
+   "after_matched_exclusion": 31,
+   "dimension": 625
+  },
+  {
+   "type": [
+    6,
+    3
+   ],
+   "m5": [
+    64,
+    144,
+    37,
+    24,
+    4
+   ],
+   "q4_primary_lower": 37,
+   "joint_lower": 9,
+   "q7_outgoing_lower": 4,
+   "universal_upper": 20,
+   "after_matched_exclusion": 20,
+   "dimension": 770
+  },
+  {
+   "type": [
+    6,
+    4
+   ],
+   "m5": [
+    36,
+    84,
+    16,
+    15,
+    1
+   ],
+   "q4_primary_lower": 16,
+   "joint_lower": 30,
+   "q7_outgoing_lower": 1,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 810
+  },
+  {
+   "type": [
+    6,
+    5
+   ],
+   "m5": [
+    14,
+    34,
+    5,
+    5,
+    0
+   ],
+   "q4_primary_lower": 5,
+   "joint_lower": 10,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 715
+  },
+  {
+   "type": [
+    6,
+    6
+   ],
+   "m5": [
+    2,
+    7,
+    0,
+    1,
+    0
+   ],
+   "q4_primary_lower": 0,
+   "joint_lower": 1,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 455
+  },
+  {
+   "type": [
+    7,
+    0
+   ],
+   "m5": [
+    9,
+    22,
+    8,
+    1,
+    0
+   ],
+   "q4_primary_lower": 8,
+   "joint_lower": 6,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 1,
+   "after_matched_exclusion": 1,
+   "dimension": 204
+  },
+  {
+   "type": [
+    7,
+    1
+   ],
+   "m5": [
+    24,
+    56,
+    19,
+    10,
+    1
+   ],
+   "q4_primary_lower": 18,
+   "joint_lower": 27,
+   "q7_outgoing_lower": 1,
+   "universal_upper": 1,
+   "after_matched_exclusion": 1,
+   "dimension": 595
+  },
+  {
+   "type": [
+    7,
+    2
+   ],
+   "m5": [
+    28,
+    65,
+    20,
+    8,
+    1
+   ],
+   "q4_primary_lower": 20,
+   "joint_lower": 27,
+   "q7_outgoing_lower": 1,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 935
+  },
+  {
+   "type": [
+    7,
+    3
+   ],
+   "m5": [
+    21,
+    53,
+    14,
+    8,
+    0
+   ],
+   "q4_primary_lower": 14,
+   "joint_lower": 22,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 1190
+  },
+  {
+   "type": [
+    7,
+    4
+   ],
+   "m5": [
+    12,
+    30,
+    6,
+    3,
+    0
+   ],
+   "q4_primary_lower": 6,
+   "joint_lower": 9,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 1326
+  },
+  {
+   "type": [
+    7,
+    5
+   ],
+   "m5": [
+    5,
+    12,
+    1,
+    2,
+    0
+   ],
+   "q4_primary_lower": 1,
+   "joint_lower": 3,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 1309
+  },
+  {
+   "type": [
+    8,
+    0
+   ],
+   "m5": [
+    2,
+    5,
+    3,
+    1,
+    0
+   ],
+   "q4_primary_lower": 3,
+   "joint_lower": 4,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 285
+  },
+  {
+   "type": [
+    8,
+    1
+   ],
+   "m5": [
+    4,
+    12,
+    6,
+    0,
+    0
+   ],
+   "q4_primary_lower": 5,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 1,
+   "after_matched_exclusion": 0,
+   "dimension": 836
+  },
+  {
+   "type": [
+    8,
+    2
+   ],
+   "m5": [
+    4,
+    14,
+    5,
+    1,
+    0
+   ],
+   "q4_primary_lower": 5,
+   "joint_lower": 6,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 1330
+  },
+  {
+   "type": [
+    8,
+    3
+   ],
+   "m5": [
+    3,
+    10,
+    4,
+    0,
+    0
+   ],
+   "q4_primary_lower": 4,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 1729
+  },
+  {
+   "type": [
+    8,
+    4
+   ],
+   "m5": [
+    1,
+    5,
+    1,
+    0,
+    0
+   ],
+   "q4_primary_lower": 1,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 1995
+  },
+  {
+   "type": [
+    9,
+    1
+   ],
+   "m5": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "q4_primary_lower": 1,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 1134
+  },
+  {
+   "type": [
+    9,
+    2
+   ],
+   "m5": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "q4_primary_lower": 1,
+   "joint_lower": 0,
+   "q7_outgoing_lower": 0,
+   "universal_upper": 0,
+   "after_matched_exclusion": 0,
+   "dimension": 1820
+  }
+ ],
+ "initial_dimension": 665520,
+ "universal_upper": 370980,
+ "consistent_after_matched_hook": 370144,
+ "inputs": {
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-rank-one-characters.json": "5e66f248f886d8e8c0df2bc9a6e6bd316ac49eca153f3dfb9b6599f48015567d",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-0-0.json": "07d29b003c301cab093efe7367e37011546075b0e8868ee9dac3e257db4d7a1b",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-physical-noncartan-batch/q4-0-0.json": "b680b728800a9a704a4c4968d43bfa2489ce20447ae7e78e6daccf1c9529bcdf",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-0-0.json": "937dbb8334719299cdca30e1694de3b5f709e1978bf3bfac48919d62d16e25d9",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-physical-noncartan-batch/q7-0-0.json": "31f90d5e1d6096ca53df64bde30db6309b6c78a6783e464dade4cfe5c34cdb5b",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-1-0.json": "de22cc254af8a68375f096a0be980f39d562a95dfc466ab0065193e8fc238207",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-1-0.json": "96ad83d5e35f6b2a602c5d5009a91b75f4522ecaa69e03cb0b1206623d785755",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-physical-noncartan-batch/q7-1-0.json": "a8897bc1c81c65871df735c6b127d1f45571046d0802eb115dd2c3e5c5a0cb45",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-1-1.json": "8811363d0ac484eb2c1d719b5b9c8738d66e1913e4a9df53f7c10a897a931f75",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-1-1.json": "8fe257e177e91bee03b04e0469deecd0ff9835fcd017a34202a7a3cf2b4fc475",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-2-0.json": "e37cad78630d660967b884d4257bcb40afe9fd78d66d54c84662683f7bdcf011",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-2-0.json": "e8f06e6640bc18547de22707a56ff58475f5245c842b73b8aac2e4d5b22daa16",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-2-1.json": "fb9a406520e6ce31f4362e90d72f9dae70f1f21932a52e3a83ee82700baa867b",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-2-2.json": "596aa67732da0508e713b675967220224e2b5134096b9932e2e6bb124ce9eab1",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-2-2.json": "7ff3d0d35ceada4e379ed691199426bb8341eb360924e41e7961856ccb60efcf",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-3-0.json": "d50e811767b5e853b47393192846576456ab618238e5823fe86c54f59dc01999",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-3-0.json": "a174473ca4d9bca9b30c855630e452313a9b2fd72ab4c83ed370539c456b524d",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-3-1.json": "56cddba709892f9855703fe2b1d16f9690173fca812ecf9a24448677e5d9733e",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-3-2.json": "f4942140707e4e13d4df3fcc68b27e499732ab340e1bd5090e8fffbd3b860b2a",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-3-3.json": "9bf1c44603b17e444893dc62dfb580099761cc589b1a5854f60256d915efbf5e",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-4-0.json": "504cb19068767db1590c9afb7744837f38c3fa1f7a9f05e439008d6d35dbeb28",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-4-0.json": "307b32448c07a1b44e37a40c72604d0db726be948d49f857e494b6da9f527e98",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-4-1.json": "3c37c337f5f8a664c53d56ac7a50a4e6253a4fbf0c6ca0abdf28679e1193221b",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-4-2.json": "7500addc98087196948cc4128fb8dcdf8da48e2e6b1b2c58988a4e0354b5fb8c",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-4-3.json": "2a576faf3c91c80d5c7776d95f8db97ab2c4b26bb68b66404ec18d04d6a99388",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-4-4.json": "bd659d05cbe8c09225b8d351bd851731d2ddad85582bf6954e7c2316e6eefcbd",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-4-4.json": "ddcd6c4219b5e33127c4a963c543f6149e9edb4d19594b699f7db57e73bb4896",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-5-0.json": "db8ca5a8f7b23871b8e505a3cb8273921c968b624b895db5b49f358bddac4a07",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-5-0.json": "0aee37ec43f6240dd719304265f489553e22ee527db932e6ed9af91770d07a5c",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-5-1.json": "3dbea4820120cbd574b580143ba930f6110485056f3b954724a0ca262c258cd9",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-5-2.json": "7987f9943fc29be9816d5538a17f9e9307e0b00371c61245388fe0fc9f7450fc",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-5-3.json": "31b66f4fe6735290da706950b27cf8196fa287afc73d7d5ec6be82deedd5f1c5",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-5-4.json": "1b019b65533e1dbea639debd8eadb4fcda30525fc212e1e1a59b67e76cd2087d",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-5-4.json": "c22f26da6fd234a0e3dfb53ff98edcf68c1b5eb6a1d15777849b20958abaa974",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-5-5.json": "db11149d9c2e17275cdca1c53c6d75012e00dfcd304ac95bb9984b3ecc3d756a",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-5-5.json": "cebb6d7a8bdde76ee0921db598865b1c513effd66d1f7cf52b030d0f3e9f63e8",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/5-5.json": "1c2cf83d3749663ca862b8fbd158b007bd941f22876f7751a455142c5eba044e",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-6-0.json": "d6546d5103a3935bd6cdd1f9ef5388a2631a80ed4dc1a0ff322197da0598d1b8",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-6-0.json": "25b9388b9ee00364038de216f1e9a108d21b7f53385bd73c885a9ee4c8fbb7fd",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-physical-noncartan-batch/q7-6-0.json": "d8715cb10b24f12cd9a48b1fc9ee3d33917b7b6a272c895f923b03f46e7e6e16",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-6-1.json": "305fe0a26324ac13b8e12ed454653134961f39e72551e4c8a9bbd903502643fe",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-6-1.json": "60bd4b41e8dad9d49f6d10b8a5e1629b08168ee392240ea3bc370d5f2f8e5b50",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-6-2.json": "cc5dcedda11dd0cf000efda8cf5e5f2bb8474a32af7bb025e1417648fbe191da",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-6-2.json": "730b6164b61cd5994e19d5ff4f806fda5e685970f6e7e51829475427e5d51c62",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-6-3.json": "055da9a7f292a0fedcda260fe85ff9bff405d6e7a5071df3bb28cbd1c7f84ba3",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-6-3.json": "a63773b8836f08dba66bef9ff80487ab3288e16153094ca1e453007b62ef690e",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/6-3.json": "92cf6d9f19198aea200bb6368723d2458c5a7c16c033c06e12d8520fcd6254b0",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-6-4.json": "867ff241eeac299eeebe9f4384696909ea399dd37b60cc484b252e322c741670",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-rank-one-hook-q7-6-4.json": "691f3cf78d722924deefda9f59cf0fe8154025143c3c950ff3bfb3611d70d95c",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/6-4.json": "368c8d400813eccf5026f1839a9bfdb53436041c9b81e9cd1eb3c5ccf7795f69",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-6-5.json": "060513ff9dd76210795b63d672c9409bb84ff0c0b2f4b8422c9464c5ff5e45ec",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/6-5.json": "246b2573b25720866dd53e87aed020b30e966e1169384673c61ffd9c7e45fdc3",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-collinear-tertiary-6-6.json": "e3b9e4620583c5ae028039cb571fdab265583c2d67fa3adafa279fc920574be8",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-7-0.json": "4957d755b5645b1c9538e326dc3776c0764cdffe0a4f943df251c692e35af90c",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-physical-noncartan-batch/q4-7-0.json": "3eb884b901850b1c812ee3e141d2c5796957e092bfe60c587f4a4c914a53c462",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/7-0.json": "ad6daff648f6da0137af391e5c092d5e18ff4c7569397b1f33960077f35fa00f",
+  "loop/two-loop-B/work/B7-collinear-joint-7-0.json": "498b4d008fd1a415775c1bdfd6759fa60101477ab91eb89a3caf4cde80c63887",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-7-1.json": "c77ac802ff7b8458bed783fd94692cdf8fe8f1dd9bd9be2572c0bee2b96fe8fc",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-7-1.json": "081a20922f8fae298b396b2ec7fc3d1c95ebb5f77341f4a633348706cddb4a63",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/7-1.json": "79cb41ed2d3d9d121579f9fea25941f1ba2381979b3d85ceee0ec89c724c89ea",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-7-2.json": "f37b5698f6c11a3ebcc195a2f1f25f530d67d824e3d242b81ae22ebe9b7c1060",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q7-7-2.json": "c10dd1d0c0aace7acef9104543933a3aa68b446a88d8342eb0efc3682b3d2b70",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/7-2.json": "821df6839d5ff5087f7a73b4c74e3c0ee76e58246f7d377f95a2bfb684163f86",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-7-3.json": "a390dfc233d537ae0034e6f7583cbcace0212fc016662575a7a6c573a786c145",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/7-3.json": "3ee67edb8823975e716b6135a8e20279abd364a2cf160c99beb574b3cc6be5a1",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-7-4.json": "6d53015c47f67f920089e390cc65489a1eb4e0b7165d41b5ee45897487805296",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/7-4.json": "93272995b4ae92fa8231e48dca41cc905a7974b85585d2238d67d5d910d0aa20",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-7-5.json": "4b2a67097a554fcf3a29423a4ce523cd8a3e6ea9e250ed8ebbd2324aff63719f",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/7-5.json": "2e4fbfe1918f0d1b05813e8998661b73ee95f5c9d246185c40015b867d6bb89b",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-8-0.json": "0ea69fb31779658c6cec8c042fe50a2dcb31d68670a38d88cc88ec213a2ad073",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-physical-noncartan-batch/q4-8-0.json": "f23730aeeb960ed6ca812769b1564e81eeedb177fea3c93a434b3cb4b553a819",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/8-0.json": "27a56a94ec0e0db841cb53bffa7f009e036748bdfcbd81aaf47da2d1a5865d3c",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-80-orbit-tertiary.json": "5ec1aa56cfe293a07614c10eccc35d7577f60cc9c7b7f549a1cc7d3032b1f332",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-8-1.json": "d980620eae75735ae9fddb941e7007f350eed752b4d3e23abbce2c358d46e16a",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-physical-noncartan-batch/q4-8-1.json": "dc6ad16afd57e8b823bfaacf6d067a77431a34e20a5876fb5bc17ba116a1bf83",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-exact-incoming-8-1.json": "93e8c5be7b963088c612af886e85604e412724297468d022f87790d71349de34",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-8-2.json": "1471c5e1213fdbb87cfda030919c6b198c4adf0621918b6f70f156ee39d0ff59",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-joint-batch/8-2.json": "753939dbea059bb31c2604618084547b80626eb28bfe7ffc53245862dc572d84",
+  "<private-archive>/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-hook-batch/q4-8-3.json": "dcc1b5078e1575fbf4dc108ddc7703f793a744c2f81beb7e8338027d65604988",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-rank-one-hook-q4-8-4.json": "ca7d37e8ceffe1d8c144c9443f6c636195d6e28a55f32f1d7654611460297cb7",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-rank-one-hook-q4-9-1.json": "2b0f5ded6bdc6c9aada2a82e93a868dcf5fbab50fe5096d956a99d53909cfda2",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-rank-one-hook-q4-9-2.json": "8ab1321be5e93aef3f77c85a5ad818db5ecd3d047b14d1700d8bdb0a762b1c0e"
+ }
+}

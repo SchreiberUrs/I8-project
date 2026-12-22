@@ -1,0 +1,18 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B20_replay.py
+# exit 1, 0.3 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B20_replay.py", line 193, in <module>
+    main()
+  File "<phase3>/loop/two-loop-B/work/B20_replay.py", line 188, in main
+    check()
+  File "<phase3>/loop/two-loop-B/work/B20_replay.py", line 130, in check
+    files = inventory()
+            ^^^^^^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B20_replay.py", line 77, in inventory
+    assert digest(path) == expected, name
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ../two-loop-B/work/B4-certificate.json
+

@@ -1,0 +1,17 @@
+# Six-hour handoff
+
+18 November 2026, 12:35 UTC / 16:35 Dubai. The audit began at 06:35 UTC. The final report is `AUDIT-torsion-class.md`.
+
+**Disposition.** The fixed-source fibre is a single natural class in the stated flat, local first-order category. The report opens with the verified verdict, the curvature-unit correction, and the two priority findings. The input ledger identifies the standard existence theorem separately from the hypotheses needed to establish uniqueness.
+
+## Findings since the four-hour handoff
+
+- For A1 I computed the full polynomial Smith forms of the metric, three-form and gravitino kinetic maps and their gauge and identity maps. Reversing every polynomial row and column operation recovers the input. I checked the spin lift of the null rotation on all eleven vector basis elements by quadratic interpolation in nine variables. It extends the calculation to all nonsoft charts. The respective simple null-divisor factors are 44, 84 and 128. The report also gives the perturbiner proof of the rooted supersymmetry Ward identity for a symmetry of the equations.
+- For A2 I computed an explicit projection on the entire cubic middle space. Fifteen rational coefficients give the coefficient of the 19-term class on any cycle. The certificate gives the coefficients of its incoming primitive as well. The full linear identity was checked on every middle basis vector in all three complexes.
+- On the two-flux pencil a second derivative of the lowest Bianchi source determines the primitive contribution for every representative. The factor is 112 by two elementary Clifford identities and the spinor degree six. A separate computation evaluates and differentiates an actual natural quartic primitive, obtaining the same 192xy³. Subtracting this from 576xy³ leaves 384xy³.
+- The projected smooth-orbit curvature generators preserve an explicit stable three-form with a 14-dimensional stabilizer. On the Cartan orbit both traces vanish separately for all 330 flux generators because every matrix lowers the same three-step flag. This explains why a restriction to Cartan spinors would miss the obstruction. The literature comparison now includes both the component Noether calculation of Hyakutake and the restricted Lichnerowicz operators of Coimbra and Minasian.
+- The 60 commands passed on both full runs. All 49 mathematical datasets had identical hashes across the two. A separate search, with the four extra cubic patterns withheld, rediscovered the same 31 incoming representatives after 318 candidates and reproduced the minor 12155 modulo 65537. A trace projection also recovers the bosonic seven-form from its (6,2) Bianchi on all 330 basis elements. The report identifies the live overview change, the exact definitions checked and the unavailable historical whole-file versions. The report, handoffs, receipts, input manifests and final verification are all in this directory.
+
+## Strategy reflection
+
+The decisive check was to compute the quartic primitive in two genuinely different ways. Differentiating the lowest identity fixed its possible contribution, and evaluating an actual equivariant polynomial primitive showed that the predicted value is attained. On the component side the polynomial normal forms removed an analogous ambiguity about what a generic null-fibre calculation could miss. The report distinguishes these local tests from the external standard-law existence input and from the historical claims about the source ratio.

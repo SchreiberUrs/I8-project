@@ -1,0 +1,23 @@
+$ cd work/audit-paper3-g1 && bash replay_all.sh
+# exit timeout, 170.1 s
+--- stdout ---
+== g11_counting.py
+ ],
+ "bubble_d11_coeff_of_pi^(3/2)": "1/6144"
+}
+== g12_pole_polynomial.py
+ "48*5791500": 277992000,
+ "5791500_factor": "{2: 2, 3: 4, 5: 3, 11: 1, 13: 1}"
+}
+== g12_superspace_rank.py
+100.0 -2.0 -98.0 8.15294361114502 {'X': {'metric': -40143203119488.0, 'form': -201684000000.0}, 'Y': {'metric': -8383169063571456.0, 'form': 2662228800000.0}, 'Z': {'metric': 790843695989760.0, 'form': -1008420000000.0}}
+100.0 -10.0 -90.0 8.235549926757812 {'X': {'metric': -43556982000000.0, 'form': -4252500000000.0}, 'Y': {'metric': -6552283584000000.0, 'form': 56133000000000.0}, 'Z': {'metric': 617690640000000.0, 'form': -21262500000000.0}}
+100.0 -36.0 -64.0 8.133094787597656 {'X': {'metric': -97178234560512.0, 'form': -27869184000000.0}, 'Y': {'metric': -3026363529068544.0, 'form': 367873228800000.0}, 'Z': {'metric': 282561324810240.0, 'form': -139345920000000.0}}
+== g12_superspace_fit.py
+L metric (Fraction(-11823, 2), Fraction(210, 1)) L form (Fraction(0, 1), Fraction(0, 1))
+M metric (Fraction(525, 4), Fraction(5460, 1)) M form (Fraction(0, 1), Fraction(0, 1))
+det(L,M) = -64608705/2
+== g12_superspace_exact.py
+
+--- stderr ---
+

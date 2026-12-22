@@ -1,0 +1,22 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B19_replay.py
+# exit 1, 0.1 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B19_replay.py", line 181, in <module>
+    main()
+  File "<phase3>/loop/two-loop-B/work/B19_replay.py", line 170, in main
+    count,tar=check()
+              ^^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B19_replay.py", line 81, in check
+    for name,d in manifest.items():assert digest(TRACK/name)==d,name
+                                          ^^^^^^^^^^^^^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B19_replay.py", line 33, in digest
+    with p.open('rb') as f:return file_digest(f,'sha256').hexdigest()
+         ^^^^^^^^^^^^
+  File "<python3.12>/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<phase3>/loop/two-loop-B/../../../../../Documents/Codex/I8-allorder/work/dtype-sparse-lib/scipy/__config__.py'
+

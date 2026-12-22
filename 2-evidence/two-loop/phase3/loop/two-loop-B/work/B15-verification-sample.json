@@ -1,0 +1,36 @@
+{
+  "bounded_CRT_product": "647196935103903612608573678188893664852970522269801589",
+  "coordinate_exponent_bound": 51,
+  "dimension_majorant": "1408035514705524966693129414718514860677073469440000",
+  "fresh_integral_blocks": [
+    [
+      0,
+      25,
+      "73e2cf10cc754d3e2bfd813c3f3912e42e085604f8374a40c4618d5ba2e00b21"
+    ],
+    [
+      1275,
+      1300,
+      "b743c44d5ee24424469a7ded2ab55eecc28bda88a015bc99ab3cd4bba95e8c36"
+    ],
+    [
+      2525,
+      2530,
+      "a444fcdc75ec8e677a196ab8ba2dd22a08cdb57b08c525758f0beb6c011dc264"
+    ]
+  ],
+  "integral_CRT_matching_histograms": 219,
+  "integral_blocks": 102,
+  "integral_orbits": 2530,
+  "least_ten_rank_all_marks": 57243556239180339,
+  "susy_minimum_ranks_grades_5_to_10": [
+    46865588979,
+    3751087120746,
+    182674697465702,
+    5905207409500490,
+    135941953981771830,
+    1942052825655645180
+  ],
+  "total_raw_lower_bound": 182674697465703,
+  "visible_ten_histograms": 66
+}

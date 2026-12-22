@@ -1,0 +1,59 @@
+{
+  "four_wave_Laurent_degree": 9,
+  "finite_check_rows": 82,
+  "finite_restriction_rank": 82,
+  "all_denominators_proof": "two negative exponents cannot sum to nine",
+  "five_wave_flag_twists": {
+    "0": [
+      4,
+      14
+    ],
+    "4": [
+      9,
+      9
+    ],
+    "8": [
+      14,
+      4
+    ]
+  },
+  "five_wave_symmetric_mass_Molien": [
+    1,
+    0,
+    1,
+    1,
+    2,
+    2,
+    5,
+    4,
+    8,
+    9
+  ],
+  "five_wave_angular_two_target": 7,
+  "Cayley_angular_unit": -9,
+  "strict_J4_all_monomials_cancel": true,
+  "strict_source_powers": [
+    "1",
+    "1",
+    "3/10",
+    "3/70",
+    "1/280"
+  ],
+  "strict_J4_fixture": [
+    1,
+    2,
+    3
+  ],
+  "ordered_terms": [
+    1020,
+    996,
+    780,
+    -1164,
+    -18660
+  ],
+  "p0p4_p1p3_p2square_contributions": [
+    "-63",
+    "-36/5",
+    "351/5"
+  ]
+}

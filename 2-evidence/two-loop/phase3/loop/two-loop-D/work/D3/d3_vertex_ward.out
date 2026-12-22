@@ -1,0 +1,1 @@
+{"coefficients": ["-32", "0", "-32", "0", "-4", "32", "32", "0", "-32", "4"], "exact_checks": [[true, 0], [true, 0], [true, 0]], "fit_rank": 10, "fit_residual_below_1e-6": true, "mutation_exact_checks": [[false, 4784], [false, 5648]], "mutation_fit_residual_above_1": true}

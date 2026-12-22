@@ -1,0 +1,1352 @@
+{
+  "[0, 0]": {
+    "weight": [
+      0,
+      0
+    ],
+    "dimension": 1,
+    "tests_per_character": 1,
+    "ranks_even_odd_twist": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "total_ranks": [
+      1,
+      1
+    ]
+  },
+  "[1, 0]": {
+    "weight": [
+      1,
+      0
+    ],
+    "dimension": 5,
+    "tests_per_character": 5,
+    "ranks_even_odd_twist": [
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "total_ranks": [
+      5,
+      5
+    ]
+  },
+  "[1, 1]": {
+    "weight": [
+      1,
+      1
+    ],
+    "dimension": 10,
+    "tests_per_character": 10,
+    "ranks_even_odd_twist": [
+      [
+        2,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        1,
+        2,
+        1,
+        2
+      ]
+    ],
+    "total_ranks": [
+      10,
+      10
+    ]
+  },
+  "[2, 0]": {
+    "weight": [
+      2,
+      0
+    ],
+    "dimension": 14,
+    "tests_per_character": 14,
+    "ranks_even_odd_twist": [
+      [
+        2,
+        2,
+        3,
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        2,
+        3,
+        2
+      ]
+    ],
+    "total_ranks": [
+      14,
+      14
+    ]
+  },
+  "[2, 1]": {
+    "weight": [
+      2,
+      1
+    ],
+    "dimension": 35,
+    "tests_per_character": 18,
+    "ranks_even_odd_twist": [
+      [
+        6,
+        6,
+        6,
+        5,
+        6,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        5,
+        6,
+        6
+      ]
+    ],
+    "total_ranks": [
+      35,
+      35
+    ]
+  },
+  "[2, 2]": {
+    "weight": [
+      2,
+      2
+    ],
+    "dimension": 35,
+    "tests_per_character": 18,
+    "ranks_even_odd_twist": [
+      [
+        7,
+        5,
+        6,
+        6,
+        6,
+        5
+      ],
+      [
+        7,
+        5,
+        6,
+        6,
+        6,
+        5
+      ]
+    ],
+    "total_ranks": [
+      35,
+      35
+    ]
+  },
+  "[3, 0]": {
+    "weight": [
+      3,
+      0
+    ],
+    "dimension": 30,
+    "tests_per_character": 17,
+    "ranks_even_odd_twist": [
+      [
+        6,
+        5,
+        4,
+        6,
+        4,
+        5
+      ],
+      [
+        6,
+        5,
+        4,
+        6,
+        4,
+        5
+      ]
+    ],
+    "total_ranks": [
+      30,
+      30
+    ]
+  },
+  "[3, 1]": {
+    "weight": [
+      3,
+      1
+    ],
+    "dimension": 81,
+    "tests_per_character": 26,
+    "ranks_even_odd_twist": [
+      [
+        13,
+        14,
+        13,
+        14,
+        13,
+        14
+      ],
+      [
+        13,
+        14,
+        13,
+        14,
+        13,
+        14
+      ]
+    ],
+    "total_ranks": [
+      81,
+      81
+    ]
+  },
+  "[3, 2]": {
+    "weight": [
+      3,
+      2
+    ],
+    "dimension": 105,
+    "tests_per_character": 30,
+    "ranks_even_odd_twist": [
+      [
+        16,
+        18,
+        18,
+        17,
+        18,
+        18
+      ],
+      [
+        16,
+        18,
+        18,
+        17,
+        18,
+        18
+      ]
+    ],
+    "total_ranks": [
+      105,
+      105
+    ]
+  },
+  "[3, 3]": {
+    "weight": [
+      3,
+      3
+    ],
+    "dimension": 84,
+    "tests_per_character": 26,
+    "ranks_even_odd_twist": [
+      [
+        14,
+        14,
+        13,
+        16,
+        13,
+        14
+      ],
+      [
+        14,
+        14,
+        13,
+        16,
+        13,
+        14
+      ]
+    ],
+    "total_ranks": [
+      84,
+      84
+    ]
+  },
+  "[4, 0]": {
+    "weight": [
+      4,
+      0
+    ],
+    "dimension": 55,
+    "tests_per_character": 22,
+    "ranks_even_odd_twist": [
+      [
+        9,
+        9,
+        10,
+        8,
+        10,
+        9
+      ],
+      [
+        9,
+        9,
+        10,
+        8,
+        10,
+        9
+      ]
+    ],
+    "total_ranks": [
+      55,
+      55
+    ]
+  },
+  "[4, 1]": {
+    "weight": [
+      4,
+      1
+    ],
+    "dimension": 154,
+    "tests_per_character": 38,
+    "ranks_even_odd_twist": [
+      [
+        26,
+        25,
+        26,
+        26,
+        26,
+        25
+      ],
+      [
+        26,
+        25,
+        26,
+        26,
+        26,
+        25
+      ]
+    ],
+    "total_ranks": [
+      154,
+      154
+    ]
+  },
+  "[4, 2]": {
+    "weight": [
+      4,
+      2
+    ],
+    "dimension": 220,
+    "tests_per_character": 49,
+    "ranks_even_odd_twist": [
+      [
+        38,
+        36,
+        37,
+        36,
+        37,
+        36
+      ],
+      [
+        38,
+        36,
+        37,
+        36,
+        37,
+        36
+      ]
+    ],
+    "total_ranks": [
+      220,
+      220
+    ]
+  },
+  "[4, 3]": {
+    "weight": [
+      4,
+      3
+    ],
+    "dimension": 231,
+    "tests_per_character": 51,
+    "ranks_even_odd_twist": [
+      [
+        38,
+        39,
+        39,
+        37,
+        39,
+        39
+      ],
+      [
+        38,
+        39,
+        39,
+        37,
+        39,
+        39
+      ]
+    ],
+    "total_ranks": [
+      231,
+      231
+    ]
+  },
+  "[4, 4]": {
+    "weight": [
+      4,
+      4
+    ],
+    "dimension": 165,
+    "tests_per_character": 40,
+    "ranks_even_odd_twist": [
+      [
+        29,
+        26,
+        28,
+        28,
+        28,
+        26
+      ],
+      [
+        29,
+        26,
+        28,
+        28,
+        28,
+        26
+      ]
+    ],
+    "total_ranks": [
+      165,
+      165
+    ]
+  },
+  "[5, 0]": {
+    "weight": [
+      5,
+      0
+    ],
+    "dimension": 91,
+    "tests_per_character": 28,
+    "ranks_even_odd_twist": [
+      [
+        14,
+        16,
+        15,
+        15,
+        15,
+        16
+      ],
+      [
+        14,
+        16,
+        15,
+        15,
+        15,
+        16
+      ]
+    ],
+    "total_ranks": [
+      91,
+      91
+    ]
+  },
+  "[5, 1]": {
+    "weight": [
+      5,
+      1
+    ],
+    "dimension": 260,
+    "tests_per_character": 56,
+    "ranks_even_odd_twist": [
+      [
+        42,
+        44,
+        43,
+        44,
+        43,
+        44
+      ],
+      [
+        42,
+        44,
+        43,
+        44,
+        43,
+        44
+      ]
+    ],
+    "total_ranks": [
+      260,
+      260
+    ]
+  },
+  "[5, 2]": {
+    "weight": [
+      5,
+      2
+    ],
+    "dimension": 390,
+    "tests_per_character": 77,
+    "ranks_even_odd_twist": [
+      [
+        66,
+        65,
+        64,
+        66,
+        64,
+        65
+      ],
+      [
+        66,
+        65,
+        64,
+        66,
+        64,
+        65
+      ]
+    ],
+    "total_ranks": [
+      390,
+      390
+    ]
+  },
+  "[5, 3]": {
+    "weight": [
+      5,
+      3
+    ],
+    "dimension": 455,
+    "tests_per_character": 88,
+    "ranks_even_odd_twist": [
+      [
+        75,
+        77,
+        75,
+        76,
+        75,
+        77
+      ],
+      [
+        75,
+        77,
+        75,
+        76,
+        75,
+        77
+      ]
+    ],
+    "total_ranks": [
+      455,
+      455
+    ]
+  },
+  "[5, 4]": {
+    "weight": [
+      5,
+      4
+    ],
+    "dimension": 429,
+    "tests_per_character": 84,
+    "ranks_even_odd_twist": [
+      [
+        70,
+        72,
+        72,
+        71,
+        72,
+        72
+      ],
+      [
+        70,
+        72,
+        72,
+        71,
+        72,
+        72
+      ]
+    ],
+    "total_ranks": [
+      429,
+      429
+    ]
+  },
+  "[5, 5]": {
+    "weight": [
+      5,
+      5
+    ],
+    "dimension": 286,
+    "tests_per_character": 60,
+    "ranks_even_odd_twist": [
+      [
+        48,
+        48,
+        46,
+        50,
+        46,
+        48
+      ],
+      [
+        48,
+        48,
+        46,
+        50,
+        46,
+        48
+      ]
+    ],
+    "total_ranks": [
+      286,
+      286
+    ]
+  },
+  "[6, 0]": {
+    "weight": [
+      6,
+      0
+    ],
+    "dimension": 140,
+    "tests_per_character": 36,
+    "ranks_even_odd_twist": [
+      [
+        26,
+        22,
+        23,
+        24,
+        23,
+        22
+      ],
+      [
+        26,
+        22,
+        23,
+        24,
+        23,
+        22
+      ]
+    ],
+    "total_ranks": [
+      140,
+      140
+    ]
+  },
+  "[6, 1]": {
+    "weight": [
+      6,
+      1
+    ],
+    "dimension": 405,
+    "tests_per_character": 80,
+    "ranks_even_odd_twist": [
+      [
+        68,
+        67,
+        68,
+        67,
+        68,
+        67
+      ],
+      [
+        68,
+        67,
+        68,
+        67,
+        68,
+        67
+      ]
+    ],
+    "total_ranks": [
+      405,
+      405
+    ]
+  },
+  "[6, 2]": {
+    "weight": [
+      6,
+      2
+    ],
+    "dimension": 625,
+    "tests_per_character": 117,
+    "ranks_even_odd_twist": [
+      [
+        103,
+        104,
+        106,
+        102,
+        106,
+        104
+      ],
+      [
+        103,
+        104,
+        106,
+        102,
+        106,
+        104
+      ]
+    ],
+    "total_ranks": [
+      625,
+      625
+    ]
+  },
+  "[6, 3]": {
+    "weight": [
+      6,
+      3
+    ],
+    "dimension": 770,
+    "tests_per_character": 141,
+    "ranks_even_odd_twist": [
+      [
+        130,
+        127,
+        128,
+        130,
+        128,
+        127
+      ],
+      [
+        130,
+        127,
+        128,
+        130,
+        128,
+        127
+      ]
+    ],
+    "total_ranks": [
+      770,
+      770
+    ]
+  },
+  "[6, 4]": {
+    "weight": [
+      6,
+      4
+    ],
+    "dimension": 810,
+    "tests_per_character": 147,
+    "ranks_even_odd_twist": [
+      [
+        136,
+        134,
+        136,
+        134,
+        136,
+        134
+      ],
+      [
+        136,
+        134,
+        136,
+        134,
+        136,
+        134
+      ]
+    ],
+    "total_ranks": [
+      810,
+      810
+    ]
+  },
+  "[6, 5]": {
+    "weight": [
+      6,
+      5
+    ],
+    "dimension": 715,
+    "tests_per_character": 132,
+    "ranks_even_odd_twist": [
+      [
+        118,
+        120,
+        120,
+        117,
+        120,
+        120
+      ],
+      [
+        118,
+        120,
+        120,
+        117,
+        120,
+        120
+      ]
+    ],
+    "total_ranks": [
+      715,
+      715
+    ]
+  },
+  "[6, 6]": {
+    "weight": [
+      6,
+      6
+    ],
+    "dimension": 455,
+    "tests_per_character": 88,
+    "ranks_even_odd_twist": [
+      [
+        79,
+        74,
+        76,
+        76,
+        76,
+        74
+      ],
+      [
+        79,
+        74,
+        76,
+        76,
+        76,
+        74
+      ]
+    ],
+    "total_ranks": [
+      455,
+      455
+    ]
+  },
+  "[7, 0]": {
+    "weight": [
+      7,
+      0
+    ],
+    "dimension": 204,
+    "tests_per_character": 46,
+    "ranks_even_odd_twist": [
+      [
+        32,
+        35,
+        34,
+        34,
+        34,
+        35
+      ],
+      [
+        32,
+        35,
+        34,
+        34,
+        34,
+        35
+      ]
+    ],
+    "total_ranks": [
+      204,
+      204
+    ]
+  },
+  "[7, 1]": {
+    "weight": [
+      7,
+      1
+    ],
+    "dimension": 595,
+    "tests_per_character": 112,
+    "ranks_even_odd_twist": [
+      [
+        99,
+        100,
+        98,
+        100,
+        98,
+        100
+      ],
+      [
+        99,
+        100,
+        98,
+        100,
+        98,
+        100
+      ]
+    ],
+    "total_ranks": [
+      595,
+      595
+    ]
+  },
+  "[7, 2]": {
+    "weight": [
+      7,
+      2
+    ],
+    "dimension": 935,
+    "tests_per_character": 168,
+    "ranks_even_odd_twist": [
+      [
+        156,
+        156,
+        155,
+        157,
+        155,
+        156
+      ],
+      [
+        156,
+        156,
+        155,
+        157,
+        155,
+        156
+      ]
+    ],
+    "total_ranks": [
+      935,
+      935
+    ]
+  },
+  "[7, 3]": {
+    "weight": [
+      7,
+      3
+    ],
+    "dimension": 1190,
+    "tests_per_character": 211,
+    "ranks_even_odd_twist": [
+      [
+        196,
+        200,
+        198,
+        198,
+        198,
+        200
+      ],
+      [
+        196,
+        200,
+        198,
+        198,
+        198,
+        200
+      ]
+    ],
+    "total_ranks": [
+      1190,
+      1190
+    ]
+  },
+  "[7, 4]": {
+    "weight": [
+      7,
+      4
+    ],
+    "dimension": 1326,
+    "tests_per_character": 233,
+    "ranks_even_odd_twist": [
+      [
+        222,
+        221,
+        220,
+        222,
+        220,
+        221
+      ],
+      [
+        222,
+        221,
+        220,
+        222,
+        220,
+        221
+      ]
+    ],
+    "total_ranks": [
+      1326,
+      1326
+    ]
+  },
+  "[7, 5]": {
+    "weight": [
+      7,
+      5
+    ],
+    "dimension": 1309,
+    "tests_per_character": 231,
+    "ranks_even_odd_twist": [
+      [
+        217,
+        219,
+        217,
+        220,
+        217,
+        219
+      ],
+      [
+        215,
+        218,
+        215,
+        218,
+        215,
+        218
+      ]
+    ],
+    "total_ranks": [
+      1309,
+      1299
+    ]
+  },
+  "[7, 6]": {
+    "weight": [
+      7,
+      6
+    ],
+    "dimension": 1105,
+    "tests_per_character": 197,
+    "ranks_even_odd_twist": [
+      [
+        182,
+        185,
+        185,
+        183,
+        185,
+        185
+      ],
+      [
+        182,
+        185,
+        185,
+        183,
+        185,
+        185
+      ]
+    ],
+    "total_ranks": [
+      1105,
+      1105
+    ]
+  },
+  "[7, 7]": {
+    "weight": [
+      7,
+      7
+    ],
+    "dimension": 680,
+    "tests_per_character": 126,
+    "ranks_even_odd_twist": [
+      [
+        114,
+        114,
+        111,
+        116,
+        111,
+        114
+      ],
+      [
+        114,
+        114,
+        111,
+        116,
+        111,
+        114
+      ]
+    ],
+    "total_ranks": [
+      680,
+      680
+    ]
+  },
+  "[8, 0]": {
+    "weight": [
+      8,
+      0
+    ],
+    "dimension": 285,
+    "tests_per_character": 60,
+    "ranks_even_odd_twist": [
+      [
+        47,
+        47,
+        49,
+        46,
+        49,
+        47
+      ],
+      [
+        47,
+        47,
+        49,
+        46,
+        49,
+        47
+      ]
+    ],
+    "total_ranks": [
+      285,
+      285
+    ]
+  },
+  "[8, 1]": {
+    "weight": [
+      8,
+      1
+    ],
+    "dimension": 836,
+    "tests_per_character": 152,
+    "ranks_even_odd_twist": [
+      [
+        140,
+        139,
+        140,
+        138,
+        140,
+        139
+      ],
+      [
+        140,
+        139,
+        140,
+        138,
+        140,
+        139
+      ]
+    ],
+    "total_ranks": [
+      836,
+      836
+    ]
+  },
+  "[8, 2]": {
+    "weight": [
+      8,
+      2
+    ],
+    "dimension": 1330,
+    "tests_per_character": 234,
+    "ranks_even_odd_twist": [
+      [
+        224,
+        220,
+        222,
+        222,
+        222,
+        220
+      ],
+      [
+        224,
+        220,
+        222,
+        222,
+        222,
+        220
+      ]
+    ],
+    "total_ranks": [
+      1330,
+      1330
+    ]
+  },
+  "[8, 3]": {
+    "weight": [
+      8,
+      3
+    ],
+    "dimension": 1729,
+    "tests_per_character": 301,
+    "ranks_even_odd_twist": [
+      [
+        288,
+        288,
+        289,
+        287,
+        289,
+        288
+      ],
+      [
+        288,
+        288,
+        289,
+        287,
+        289,
+        288
+      ]
+    ],
+    "total_ranks": [
+      1729,
+      1729
+    ]
+  },
+  "[8, 4]": {
+    "weight": [
+      8,
+      4
+    ],
+    "dimension": 1995,
+    "tests_per_character": 345,
+    "ranks_even_odd_twist": [
+      [
+        333,
+        332,
+        334,
+        330,
+        334,
+        332
+      ],
+      [
+        333,
+        332,
+        334,
+        330,
+        334,
+        332
+      ]
+    ],
+    "total_ranks": [
+      1995,
+      1995
+    ]
+  },
+  "[8, 5]": {
+    "weight": [
+      8,
+      5
+    ],
+    "dimension": 2090,
+    "tests_per_character": 361,
+    "ranks_even_odd_twist": [
+      [
+        350,
+        347,
+        348,
+        350,
+        348,
+        347
+      ],
+      [
+        350,
+        347,
+        348,
+        350,
+        348,
+        347
+      ]
+    ],
+    "total_ranks": [
+      2090,
+      2090
+    ]
+  },
+  "[8, 6]": {
+    "weight": [
+      8,
+      6
+    ],
+    "dimension": 1976,
+    "tests_per_character": 342,
+    "ranks_even_odd_twist": [
+      [
+        330,
+        328,
+        331,
+        328,
+        331,
+        328
+      ],
+      [
+        328,
+        325,
+        328,
+        326,
+        328,
+        325
+      ]
+    ],
+    "total_ranks": [
+      1976,
+      1960
+    ]
+  },
+  "[8, 7]": {
+    "weight": [
+      8,
+      7
+    ],
+    "dimension": 1615,
+    "tests_per_character": 282,
+    "ranks_even_odd_twist": [
+      [
+        268,
+        270,
+        270,
+        267,
+        270,
+        270
+      ],
+      [
+        268,
+        270,
+        270,
+        267,
+        270,
+        270
+      ]
+    ],
+    "total_ranks": [
+      1615,
+      1615
+    ]
+  },
+  "[8, 8]": {
+    "weight": [
+      8,
+      8
+    ],
+    "dimension": 969,
+    "tests_per_character": 174,
+    "ranks_even_odd_twist": [
+      [
+        165,
+        159,
+        162,
+        162,
+        162,
+        159
+      ],
+      [
+        165,
+        159,
+        162,
+        162,
+        162,
+        159
+      ]
+    ],
+    "total_ranks": [
+      969,
+      969
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+shape 166 sheet checks 13 full minors 9 extra sign failures 12
+shape 256 sheet checks 13 full minors 9 extra sign failures 12
+shape 346 sheet checks 13 full minors 9 extra sign failures 12
+shape 355 sheet checks 13 full minors 9 extra sign failures 12
+shape 445 sheet checks 13 full minors 9 extra sign failures 12
+anisotropic heat checks 5 unequal cut sheets 65
+function commutator monomials 14 propagator separation parities 12
+unmarked saturated subgraphs 3 full determinants 9 wick sum 0
+native multiplier stripped of pi^(-10) 1/248832
+geometric physical multiplier after stripping 1/8153726976
+conditional tree to loop ratio 9/512

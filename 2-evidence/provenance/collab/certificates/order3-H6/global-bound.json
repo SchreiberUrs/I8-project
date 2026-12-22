@@ -1,0 +1,77 @@
+{
+  "line_negative_dimensions": [
+    10203,
+    28469,
+    35181,
+    24410,
+    9968,
+    2272,
+    229
+  ],
+  "line_signed_sum": 430,
+  "geometric_negative_signed_sum": 21,
+  "positive_geometric_diagonal": [
+    [
+      -6,
+      3,
+      1,
+      1,
+      0
+    ],
+    [
+      -5,
+      4,
+      6,
+      6,
+      0
+    ],
+    [
+      -4,
+      3,
+      10,
+      7,
+      3
+    ],
+    [
+      -3,
+      4,
+      4,
+      4,
+      0
+    ],
+    [
+      -2,
+      3,
+      3,
+      1,
+      2
+    ]
+  ],
+  "edge": [
+    [
+      3,
+      14,
+      0,
+      2
+    ]
+  ],
+  "total_zero_raw": 26,
+  "outgoing_at_total_zero": 5,
+  "truncated_euler_upper": 0,
+  "global_joint_upper": 430,
+  "attainment": {
+    "relative_minor_mod31": 14,
+    "marked_matrix_minor_mod1009": 985,
+    "marked_defect_ceiling": 1383,
+    "unit_identities": [
+      1394,
+      11
+    ],
+    "relative_directions": 419,
+    "independent_unit_directions": 11
+  },
+  "source_hashes": [
+    "011bd12fbf3de8e3adace91e58d71f05b5441db46a3beb589c17657e6f585ce1",
+    "b4ea8d80d81b4e0e17f45dfeb299e3c60920f5880cedc7db275ffa2b33226e61"
+  ]
+}

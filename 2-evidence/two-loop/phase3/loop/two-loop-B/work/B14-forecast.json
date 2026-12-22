@@ -1,0 +1,15 @@
+{
+  "complete_dense_352_blocks_for_12_labels_one_8_byte_word_per_entry": 3981778944,
+  "complete_dense_583_blocks_for_12_labels_one_8_byte_word_per_entry": 10922672904,
+  "dense_read_array_bytes_one_8_byte_word_per_primary": 450358766005994223426724144,
+  "one_12_label_165_matrix_payload_CPU_days_at_observed_rate": "9259474277/675000000000",
+  "one_12_label_352_matrix_payload_CPU_days_at_observed_rate": "169594617307/1350000000000",
+  "one_12_label_583_matrix_payload_CPU_days_at_observed_rate": "208847/345600",
+  "ordinary_plus_extra_soft_reference_subset_joins_all_reads_without_sharing": 31632725834972845976609226145096,
+  "reference_all_reads_165_matrix_payload_CPU_days_at_observed_rate": "5434585334353651742502153650946123677/5400000000000",
+  "reference_all_reads_352_matrix_payload_CPU_days_at_observed_rate": "99538741879907077522259469748459532707/10800000000000",
+  "reference_all_reads_583_matrix_payload_CPU_days_at_observed_rate": "122576812610519778159360751312247/2764800",
+  "reference_lower_readings": 424353439048677214703101,
+  "reference_primary_readings": 56294845750749277928340518,
+  "scope": "engineering forecasts for an explicit no-sharing dense implementation, neither universal lower bounds nor priced sparse production budgets"
+}

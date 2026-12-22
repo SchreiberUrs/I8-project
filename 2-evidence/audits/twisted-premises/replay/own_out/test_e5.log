@@ -1,0 +1,17 @@
+Jacobi ('V', 'V', 'V') True  antisym True
+Jacobi ('V', 'V', 'F') True  antisym True
+Jacobi ('V', 'F', 'V') True  antisym True
+Jacobi ('V', 'F', 'F') True  antisym True
+Jacobi ('F', 'V', 'V') True  antisym True
+Jacobi ('F', 'V', 'F') True  antisym True
+Jacobi ('F', 'F', 'V') True  antisym True
+Jacobi ('F', 'F', 'F') True  antisym True
+div-free output ('V', 'V') True
+div-free output ('F', 'F') True
+delta^2=0 for n = 3 : 6 of 6 (delta c nonzero on 6 )
+delta^2=0 for n = 3 : 6 of 6 (delta c nonzero on 6 )
+delta^2=0 for n = 3 : 6 of 6 (delta c nonzero on 6 )
+delta^2=0 for n = 3 : 6 of 6 (delta c nonzero on 6 )
+delta^2=0 for n = 4 : 7 of 7 (delta c nonzero on 7 )
+delta^2=0 for n = 4 : 7 of 7 (delta c nonzero on 7 )
+ALL OK

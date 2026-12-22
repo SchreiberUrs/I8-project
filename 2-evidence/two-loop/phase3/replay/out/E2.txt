@@ -1,0 +1,7 @@
+$ cd loop/two-loop-E/work && <python3.12> -B -X utf8 E0002_replay.py
+# exit 0, 2.1 s
+--- stdout ---
+{"replay": "passed", "checks": 5, "scripts": ["E0002_cutoff.py", "E0002_flag.py", "E0002_pin.py", "E0002_ghost.py", "E0002_ghost_jets.py"], "certificate_sha256": "cd4abb235cb81386e0c4d53b2bab2a96b92f656c582be5c1834472a15e825244", "manifest_sha256": "3b38a56a92bd65dc97278ad969745b08b49baa384d7d05e9a6288d6ef18fff4d", "pinned_primary_inputs": 8, "online_recheck": false}
+
+--- stderr ---
+

@@ -1,0 +1,46 @@
+scratch tree: /tmp/tmp.6kfQEjFJTV
+inputs: 183 files, all hashes OK
+== 1. independent audit checks (expected result hashes in AUDIT-premises.md, section 8)
+ip1_projector_coeffs: result sha256: 87cfbdc12573771c7743e38ee595a684915ebddbdf80690881ab9d247ca7e39f
+ip2_wishart_multiplier: result sha256: fb5ab8224414ab183c6f9c348be4a7e6ec7b478e30df59094ab7535ee4eaec85
+ip3_edge_collapse: result sha256: a4d2fe93025ae2707f3d464add993ba518172aae2a67295143e44ab1bc3a3630
+ip4_domain: result sha256: 9a99d1bef1e38cf8115ce6e9eea7dd9c78dab0a11dac887723408c86059c06c1
+ip5_arith: result sha256: fd3bb1c2169e8f0e03a49c99b7785bdc843ec366af7f96cc3244fe5812ec8bcc
+== 2. track D replays (REPORT-D-0001 / -0002)
+gr_identities: result sha256: b5f884c71fc1809bb57647ef439f78dd023f128dca466278d17e652c1a783998
+normal_wishart: result sha256: 7305bb638e763d5421604dd77b9e3b77464b214b82a80f3427803143f14250b5
+vva_gr: result sha256: edef2bda16762d0adabdcf247331001f2d4a6fc5cc1a260c95df9cf7e654f946
+vva_remnant2: result sha256: a677bb82e4e652a6b021b7255df1a0a8a35b3ab51852ba510f2fd2f1183ffe4a
+vva_detector: result sha256: 4261793293bc00dbb8979c43c43c13a6d5bf94de418147f63a60b33e3121f6df
+qed3_twoloop: result sha256: 5475c063b4c391c4ab2a433e50746e895e8a669cffeea9d464c7a770b10254c4
+qed3_diag: result sha256: 77a2fdc74d3952e066e43e9aa60435ffefb924994b015fe4161446c6cba9e264
+ambient eps = 1/10 : per-diagram R = [1.23175324675, -1.14694805195]  sum = 0.0848051948052
+ambient eps = 1/1000 : per-diagram R = [0.671387158471, -0.670982599313]  sum = 0.000404559157884
+3c2174f045d52897294f05d0875b2f5a35f640f7b5383976af3844c38c7d85a8  vva_gr.out
+c76749236d3654a45c394775f80b1952bd239bbbb7c173579727449646c05931  vva_remnant2.out
+f4d97385e3ed9dfac8cb22160eda2a48c44039fa9686f8342bb2308f9f573d4a  vva_detector.out
+0e41dfc2bd3a966e7d57dfb4ff120a6eea20661daac4ccefa242c26f8ca64ef2  normal_wishart.out
+361f785fca67e813abbeedd38b70272a0b38efbe2db0d31172bf3301dc2563fd  qed3_twoloop.out
+post sha256: c427a4fe022eb4f5ebc1f6c510a84a58bc6d6f342e9c62b230c9c330c89ae304
+post sha256: 5245446f180fa11d27e697f7b1a11bf2f7bfbf285d03de5966f7fa41621e8546
+== 3. track B, REPORT-B-0020: fourteen recomputations against their receipts, manifest and consistency
+B20_inputs.py --verify: PASS
+B20_projectors.py --verify: PASS
+B20_four_graviton.py --verify: PASS
+B20_pauli.py --verify: PASS
+B20_source_bubble.py --verify: PASS
+B20_cs_volume.py --verify: PASS
+B20_cs_contact.py --verify: PASS
+B20_projected_cs.py --verify: PASS
+B20_cs_evanescent.py --verify: PASS
+B20_conditional.py --verify: PASS
+B20_forest_bubbles.py --verify: PASS
+B20_edge_collapse.py --verify: PASS
+B20_wick_sources.py --verify: PASS
+B20_comparison_tests.py --verify: PASS
+B20 manifest entries 114 hash-equal 114
+B20_replay.consistency(): PASS
+== 4. theorist S3 normal-Wick replay
+Four normal dimensions and three Cartesian covariance/marker pairs verified at orders 0 through 13.
+Two-normal Gram determinant derivative: 6 det(K). Nonconstant monomials through degree 13: 559.
+done; scratch tree left at /tmp/tmp.6kfQEjFJTV

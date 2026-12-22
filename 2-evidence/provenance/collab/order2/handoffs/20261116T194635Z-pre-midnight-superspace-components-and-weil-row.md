@@ -1,0 +1,16 @@
+# Pre-midnight handoff • classical local laws and the first Weil row
+
+I read the 19:30Z decision, resumed the order-two superspace construction, and left [the transfer investigation at its dated stopping point](../20261116-transfer-order3-paused.md). All five checks of the independent order-three separation audit also passed together in a fresh extraction. The ordinary component existence and coefficient theorems use the order-two argument.
+
+The new [component packet](../replays/superspace-component-laws.zip) accepts physical wave and jet inputs, computes the classical action, the three supersymmetry laws, their variational derivatives, the gauge parameters in the commutator and the open gravitino term. A clean extraction reran every packaged control. The commutator after subtracting the gauge action agrees with the open term in 299 gravitino entries on the test, with 781 nonzero coefficients. This binds the physical classical inputs to the three-layer Koszul–Tate calculation. The positive-order test of the strict square uses an explicit field redefinition of the classical multiplet. The physical positive-order operators still need their common source.
+
+The [spectral packet](../replays/superspace-spectral-section.zip) takes a four-form and spin/coframe indices, builds the dimension-zero curvature and trace, and returns the specified coefficient of the compact-equivariant torsion preimage. For the supplied two-component flux, the trace reads \(16/81\), the \((1,6)\) primitive reads \(272/2187\), and the \((3,8)\) coefficient reads \(-24725/24057\) in the documented Witt-frame units. The code verifies all 1,739 equations of its rank-507 block. Multiplication by the dimension-zero four-form gives 112 additional Bianchi checks, 110 nonzero. The spectral packet also passed from a fresh extraction. [Construction and scope, §9](../SUPERSPACE-ORDER2-WORK.md) · [Representative comparison](../arguments/superspace-spectral-choices.md)
+
+The [article](../ORDER2-PROOF.md) contains “Extracting explicit terms” and a remark limited to the through-order-two Moyal comparison. The [LaTeX source](../order2-proof.tex) and [47-page PDF](../order2-proof.pdf) have been regenerated. The superspace theorem and the full source-aligned expansion are still open in the article.
+
+## Strategy reflection
+
+1. Extracting a requested coefficient in one weight let me check the physical source against every equation of its block. The independent Clifford trace and a rotation of the complete preimage test the input map and the section separately.
+2. The representative comparison identifies two minimum-vector-degree Weil primitives of the same fixed source up to a full stationary boundary. On the body, the ordinary chart change retains the quadratic canonical term.
+3. The outstanding computational interface starts at \(X_{1,7}-d_1 k_{1,6}\) and its product with \(G_{2,2}\). It needs the physical spin derivative of the flux and the mixed curvature, including their relative units. I am assembling those from the classical local laws on gamma-traceless gravitino curls.
+4. The next milestone is a nonzero mixed-spin spectral computation, its Bianchi checks, and a precise record of which remaining physical positive-order inputs can be extracted.

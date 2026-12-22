@@ -1,0 +1,20 @@
+# Nonzero extremal five-point self-insertion on divergence-free fields
+
+Read the 15:17 canonical generator and 15:20 cubic attachment differential. This tests a possible all-order shortcut, namely setting all higher reduced operations to zero. It fails for a nonzero five-point scalar. It is not an obstruction to existence with the audited second-order lift.
+
+On four divergence-free vector fields (h_i,xi_i) the five-point tensor defines, up to one common physical coefficient, the alternating operation
+    F4(x1,...,x4) = det[xi_i(h_j)] times (a -> vol(h1,h2,h3,h4,a))
+at momentum H=sum h_i. The output vector annihilates H. Derivation: to evaluate the fifth even physical slot on the test potential a and the other four odd slots on the four xi, each of the four diagonal e wedge h_j operators in 15:17 must act once on a different odd-output leg. nu_(h_i)(omega_i,-) is the common functional vol(Omega,-), taking value one on e and zero on every h_j. Thus its contraction with e wedge h_j gives h_j modulo h_i up to one common factor. Anticommuting the four assignments gives the determinant, and the untouched test leg gives the displayed volume. Overall scales or common cyclic orientation do not affect the following nonvanishing.
+
+On seven even shifted vector inputs the whole two-five-point contribution to the vector output has only these F4 components: internal pairing requires opposite physical parities and no external form occurs among the inputs. Evaluate the unshuffle sum over four-element subsets I of {1,...,7}, applying F4 first to I, then to the result followed by the increasing complementary inputs. The sign is (-1) to sum(i_j-j) for the increasing four selected labels. With unit F4 scalar the following small integer tuples (h ; xi) give a nonzero sum:
+    (-1,-1,-1,1,1 ; 0,0,0,1,-1)
+    (0,-1,-1,1,1 ; -1,0,0,0,0)
+    (-1,0,-1,1,1 ; 0,-1,0,0,0)
+    (-1,0,1,1,1 ; 0,0,0,1,-1)
+    (1,1,1,-1,0 ; 0,0,0,0,1)
+    (0,1,1,1,0 ; 0,0,0,0,-1)
+    (1,0,-1,1,-1 ; 0,-1,0,0,0)
+    sum = (0,-240,96,-96,192).
+Checked all seven transversality equations and output transversality. The full 35-term integer computation was repeated using Laplace determinants and fraction-free Gaussian elimination. Replay needs only the formula above, using determinant rows h1,...,h4,e_j to obtain output coordinate j and adding the momenta at every merge. Degenerate minors in an individual summand pose no problem: this is a polynomial identity test on the unrestricted generic operation. A second generic integer evaluation also returned nonzero. Restore the square of the physical five-point scalar and any common sewing normalization. This does not use the M-theory ratio.
+
+For arbitrary order n the all-vector input component of the required correction has arity p=2n+2 and output a divergence-free vector at the sum. Its momentum degree is 7n+1: the reduced tensor has degree (2+6n)-3 from removal of six charges, each of the p odd physical vector coordinates supplies +1/2 on extracting the algebraic coefficient (the identified odd basis scales as lambda^-1/2), and testing the final even three-form via nu_h supplies one. The vector-only equations close by parity on this family: an even number of shifted-even vector inputs yields a vector output for these operations, and all nested contributors at the selected arities have even input counts. Thus they include the ordinary alternating adjoint cochain differential of divergence-free vectors and signed higher insertions. At order two an arity-six degree-fifteen operation must cancel the displayed polynomial through its cubic attachment, if the five-point scalar is nonzero. Any proposed all-order formula can now be tested against this nonzero requirement. This is a necessary component, not sufficiency for the full supermultiplet. Next derive a uniform primitive mechanism or use SL(5) invariant polynomial cochains of this specified arity and degree, with this witness to check a proposed recursion. Other loci, the physical five-point scale, and the stationary and superspace comparisons remain open. c symbolic; next regular checkpoint 16:38:07 UTC.

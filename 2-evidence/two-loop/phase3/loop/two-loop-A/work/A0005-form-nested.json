@@ -1,0 +1,10 @@
+{
+  "script_sha256": "cc737a98a754fc07f87ff0bae5e090aaf4422a6e18e897ab365782627804a604",
+  "original_numerator_monomials": 71,
+  "irreducible_five_line_terms": 0,
+  "bubble_pole_counts": {
+    "zero": 59,
+    "nonzero": 12
+  },
+  "different_edges_over_pi": "7/70459852320"
+}

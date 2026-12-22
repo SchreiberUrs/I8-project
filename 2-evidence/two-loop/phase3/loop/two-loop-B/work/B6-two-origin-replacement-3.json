@@ -1,0 +1,46 @@
+{
+ "result": [
+  {
+   "label": [
+    2,
+    1
+   ],
+   "terminal": 2,
+   "rank": 1,
+   "residual": 1,
+   "witness_rows": [
+    [
+     "60",
+     "-144"
+    ]
+   ],
+   "kernel": [
+    [
+     "-144",
+     "-60"
+    ]
+   ]
+  },
+  {
+   "label": [
+    3
+   ],
+   "terminal": 1,
+   "rank": 0,
+   "residual": 1,
+   "witness_rows": [],
+   "kernel": [
+    [
+     "1"
+    ]
+   ]
+  }
+ ],
+ "inputs": {
+  "B6-levi-square.json": "b8ee4da5eb7daeb6da153aa3eaff5c50cf28b735aa353e6f48d72a36dd46942d",
+  "B6_euler_levi.py": "126938a2abbb0b0f8eaadafa57e6c85074b80b904426a679d0d129dd9abc678d",
+  "B6_euler_sparse.py": "f9b0485e12fdfe643eeecb968e978198e96e1f91b514ad861bfddd7bcec9dc63",
+  "B5_soft_stabilizer_slots.py": "7bcea2120b501a4281b91988207dda639c239be09c892641806a8fcc8eeadecd",
+  "B6_two_origin_replacement.py": "86e61b1fc84b59874bc79d9022a3181dd9c00c640e7e4483efdf141d0a70becb"
+ }
+}

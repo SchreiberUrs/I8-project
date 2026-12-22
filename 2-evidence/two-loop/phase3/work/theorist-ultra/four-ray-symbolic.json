@@ -1,0 +1,10 @@
+{
+  "weighted_graphs": 525,
+  "active_raw_coefficients": 517,
+  "root_pair_keys": 7687,
+  "root_pair_survivors": 5930,
+  "collected_monomials": 12327,
+  "nonzero_coefficients": 0,
+  "relation_sha256": "96e72b1f6827ce0ac67589b7d9b655c517337fdebda59045452e6c085b0f7c2c",
+  "seconds": 1.0
+}

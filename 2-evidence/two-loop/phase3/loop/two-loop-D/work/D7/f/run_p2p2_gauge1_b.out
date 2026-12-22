@@ -1,0 +1,156 @@
+start p2p2 gauge1 b 06:27:54
+x|B|None fused == reference (d6_p2p2) at one Gram point: True
+x|B|None prime 1048573 evaluated 1732 points 06:34:28
+x|B|None prime 1048549 evaluated 1732 points 06:39:45
+x|B|None deg 6 points 1732 index [1, 0, 1, 1, 1] terms 535 maxbits 36 primes 2 06:40:07
+y|x|None fused == reference (d6_p2p2) at one Gram point: True
+y|x|None prime 1048573 evaluated 300 points 06:44:46
+y|x|None prime 1048549 evaluated 300 points 06:48:42
+y|x|None deg 4 points 300 index [0, 1, 1, 0, 1] terms 83 maxbits 29 primes 2 06:49:30
+y|B|None fused == reference (d6_p2p2) at one Gram point: True
+y|B|None prime 1048573 evaluated 1732 points 06:54:50
+y|B|None prime 1048549 evaluated 1732 points 07:00:12
+y|B|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 605 maxbits 37 primes 2 07:00:24
+A|A|(2, 1) fused == reference (d6_p2p2) at one Gram point: True
+A|A|(2, 1) prime 1048573 evaluated 7330 points 07:16:02
+A|A|(2, 1) prime 1048549 evaluated 7330 points 07:31:41
+A|A|(2, 1) two-prime CRT failed verification: adding a third prime
+A|A|(2, 1) prime 1048433 evaluated 7330 points 07:47:41
+A|A|(2, 1) deg 8 points 7330 index [2, 1, 1, 0, 1] terms 1348 maxbits 46 primes 3 07:48:01
+B|x|None fused == reference (d6_p2p2) at one Gram point: True
+B|x|None prime 1048573 evaluated 1732 points 07:53:48
+B|x|None prime 1048549 evaluated 1732 points 07:59:22
+B|x|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 619 maxbits 37 primes 2 07:59:34
+B|y|None fused == reference (d6_p2p2) at one Gram point: True
+start p2p2 gauge1 b 08:00:27
+x|B|None from checkpoint
+y|x|None from checkpoint
+y|B|None from checkpoint
+A|A|(2, 1) from checkpoint
+B|x|None from checkpoint
+B|y|None fused == reference (d6_p2p2) at one Gram point: True
+B|y|None prime 1048573 evaluated 1732 points 08:06:37
+B|y|None prime 1048549 evaluated 1732 points 08:12:44
+B|y|None deg 6 points 1732 index [1, 0, 1, 1, 1] terms 549 maxbits 36 primes 2 08:13:08
+exit after 1 new graph(s) (MAXG)
+start p2p2 gauge1 b 08:13:11
+x|B|None from checkpoint
+y|x|None from checkpoint
+y|B|None from checkpoint
+A|A|(2, 1) from checkpoint
+B|x|None from checkpoint
+B|y|None from checkpoint
+B|A|None fused == reference (d6_p2p2) at one Gram point: True
+B|A|None prime 1048573 evaluated 7330 points 08:28:50
+B|A|None prime 1048549 evaluated 7330 points 08:44:16
+B|A|None two-prime CRT failed verification: adding a third prime
+B|A|None prime 1048433 evaluated 7330 points 09:00:05
+B|A|None deg 8 points 7330 index [1, 1, 1, 1, 1] terms 2433 maxbits 44 primes 3 09:00:25
+exit after 1 new graph(s) (MAXG)
+start p2p2 gauge1 b 09:00:28
+x|B|None from checkpoint
+y|x|None from checkpoint
+y|B|None from checkpoint
+A|A|(2, 1) from checkpoint
+B|x|None from checkpoint
+B|y|None from checkpoint
+B|A|None from checkpoint
+B|B|(2, 1) fused == reference (d6_p2p2) at one Gram point: True
+B|B|(2, 1) prime 1048573 evaluated 7330 points 09:16:19
+B|B|(2, 1) prime 1048549 evaluated 7330 points 09:32:16
+B|B|(2, 1) two-prime CRT failed verification: adding a third prime
+B|B|(2, 1) prime 1048433 evaluated 7330 points 09:48:11
+B|B|(2, 1) deg 8 points 7330 index [1, 0, 2, 1, 1] terms 1700 maxbits 44 primes 3 09:48:31
+exit after 1 new graph(s) (MAXG)
+start p2p2 gauge1 b 09:48:34
+x|B|None from checkpoint
+y|x|None from checkpoint
+y|B|None from checkpoint
+A|A|(2, 1) from checkpoint
+B|x|None from checkpoint
+B|y|None from checkpoint
+B|A|None from checkpoint
+B|B|(2, 1) from checkpoint
+B|C|None fused == reference (d6_p2p2) at one Gram point: True
+B|C|None prime 1048573 evaluated 7330 points 10:21:51
+B|C|None prime 1048549 evaluated 7330 points 10:58:49
+B|C|None deg 8 points 7330 index [1, 1, 1, 1, 1] terms 1792 maxbits 39 primes 2 10:59:21
+exit after 1 new graph(s) (MAXG)
+start p2p2 gauge1 b 10:59:23
+x|B|None from checkpoint
+y|x|None from checkpoint
+y|B|None from checkpoint
+A|A|(2, 1) from checkpoint
+B|x|None from checkpoint
+B|y|None from checkpoint
+B|A|None from checkpoint
+B|B|(2, 1) from checkpoint
+B|C|None from checkpoint
+C|x|None fused == reference (d6_p2p2) at one Gram point: True
+C|x|None prime 1048573 evaluated 1732 points 11:24:03
+C|x|None prime 1048549 evaluated 1732 points 11:45:28
+C|x|None deg 6 points 1732 index [0, 1, 1, 1, 1] terms 350 maxbits 31 primes 2 11:46:25
+exit after 1 new graph(s) (MAXG)
+start p2p2 gauge1 b 11:46:28
+x|B|None from checkpoint
+y|x|None from checkpoint
+y|B|None from checkpoint
+A|A|(2, 1) from checkpoint
+B|x|None from checkpoint
+B|y|None from checkpoint
+B|A|None from checkpoint
+B|B|(2, 1) from checkpoint
+B|C|None from checkpoint
+C|x|None from checkpoint
+C|y|None fused == reference (d6_p2p2) at one Gram point: True
+C|y|None prime 1048573 evaluated 1732 points 12:07:40
+C|y|None prime 1048549 evaluated 1732 points 12:28:48
+C|y|None deg 6 points 1732 index [1, 0, 1, 1, 1] terms 306 maxbits 31 primes 2 12:29:46
+exit after 1 new graph(s) (MAXG)
+start p2p2 gauge1 b 12:29:49
+x|B|None from checkpoint
+y|x|None from checkpoint
+y|B|None from checkpoint
+A|A|(2, 1) from checkpoint
+B|x|None from checkpoint
+B|y|None from checkpoint
+B|A|None from checkpoint
+B|B|(2, 1) from checkpoint
+B|C|None from checkpoint
+C|x|None from checkpoint
+C|y|None from checkpoint
+C|C|(2, 1) fused == reference (d6_p2p2) at one Gram point: True
+Terminated
+run finished rc=143
+start p2p2 gauge1 b 12:34:52
+x|B|None from checkpoint
+y|x|None from checkpoint
+y|B|None from checkpoint
+A|A|(2, 1) from checkpoint
+B|x|None from checkpoint
+B|y|None from checkpoint
+B|A|None from checkpoint
+B|B|(2, 1) from checkpoint
+B|C|None from checkpoint
+C|x|None from checkpoint
+C|y|None from checkpoint
+C|C|(2, 1) fused == reference (d6_p2p2) at one Gram point: True
+C|C|(2, 1) prime 1048573 evaluated 7330 points 14:32:11
+C|C|(2, 1) prime 1048549 evaluated 7330 points 16:46:04
+C|C|(2, 1) deg 8 points 7330 index [0, 1, 1, 2, 1] terms 971 maxbits 34 primes 2 16:47:29
+exit after 1 new graph(s) (MAXG)
+start p2p2 gauge1 b 16:47:32
+x|B|None from checkpoint
+y|x|None from checkpoint
+y|B|None from checkpoint
+A|A|(2, 1) from checkpoint
+B|x|None from checkpoint
+B|y|None from checkpoint
+B|A|None from checkpoint
+B|B|(2, 1) from checkpoint
+B|C|None from checkpoint
+C|x|None from checkpoint
+C|y|None from checkpoint
+C|C|(2, 1) from checkpoint
+wrote d7_numer_p2p2_gauge1_b.json sha256: e28727b6e0ecbd3e6eff03ba554ce316905641bd34a40fbc412edead68b908ca
+run finished rc=0

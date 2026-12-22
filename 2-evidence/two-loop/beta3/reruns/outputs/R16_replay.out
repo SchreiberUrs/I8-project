@@ -1,0 +1,3 @@
+frame 0 keys 1 2 6 det 52672757760 mod 1009 381 mod 1013 373
+frame 1 keys 2 6 9 det -19110297600 mod 1009 960 mod 1013 76
+Round 15 signed checks passed on all 12 reference entries

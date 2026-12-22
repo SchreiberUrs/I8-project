@@ -1,0 +1,29 @@
+{
+  "actual_witnesses": {
+    "1009": {
+      "A0019-curvature-span-1009.npz": {
+        "determinant": 62,
+        "fresh_routed_contractions": 14,
+        "source_archive_sha256": "0e87b833e7ecf9a0254bc4807c47ce37c894903e264e6a9768a22ee0f1caaeb8"
+      },
+      "A0019-forms-extend-1009.npz": {
+        "determinant": 660,
+        "fresh_routed_contractions": 17,
+        "source_archive_sha256": "32fe2dd340b8d862fa45f09668905899e0d607d7a5307664268c1a9fb022c05b"
+      }
+    },
+    "65537": {
+      "A0019-curvature-span-65537.npz": {
+        "determinant": 64855,
+        "fresh_routed_contractions": 14,
+        "source_archive_sha256": "cf79b0b2200c96d98dfd2ed8496678b9d674a587116f9e5b74eebe6dcd61dc0a"
+      },
+      "A0019-forms-extend-65537.npz": {
+        "determinant": 22490,
+        "fresh_routed_contractions": 17,
+        "source_archive_sha256": "bd6ed905f9056a21e9ffffee45800d5b58fbd90b0dd44ef7e1a7bd7c7dcd3fee"
+      }
+    }
+  },
+  "replay_program_sha256": "3531866365c37b27847a1daf5cdc37024df9907294b7b044014777c7f9b4199c"
+}

@@ -1,0 +1,19 @@
+sectors [(0, 112), (1, 106), (2, 83), (3, 52)] [(1, 109), (2, 98), (3, 78)]
+first 21 children (21, 353, 113) 67e86f65cd3f5bf60a66afed9a6043210b0a2f29689eed2e9eb0ee6b11cf7a53
+first sum (111, 353) 68f5656b4c8dc97e34829defe549007a31ce06cfc9321e514dd9891370009799
+ordinary calibration -2846273949771362649621135360
+scalar relation checks 3096 holdout 2752 minor 917
+old color counts [(5, 1), (6, 8), (7, 6)]
+A color counts [(6, 6), (7, 12), (8, 3)]
+B color counts [(6, 6), (7, 12), (8, 3)]
+C color counts [(6, 6), (7, 12), (8, 3)]
+supported labels 176 54 18
+dyads (248, 285) d4be2b7d592d9bf3f618f77906758c147b8dc88d8834d0bc34e0f3b12e036174
+old interpolation 175 85 exception 198
+signed polarizations 64 32
+interpolation base with mixed column 230 111
+weighted second (19, 353) 06634b9b30454ed0462ff004a6b5d7327f105a5fcf887429d9bcee389ab98dc0
+class records 34 mixed gate 917
+new raw dyad border 121 633 229 602 673
+weight support (19, 248) 7b0581cf92b63560731e129f2bf16f615764786bafe7dd3b626cc351d0251f10
+ok

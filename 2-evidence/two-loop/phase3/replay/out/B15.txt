@@ -1,0 +1,28 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B15_replay.py
+# exit 1, 32.1 s
+--- stdout ---
+Verified B15_portfolio_ranks.py --replay
+Verified B15_portfolio_ranks.py --ten --replay
+Verified B15_boson_dimensions.py --verify
+Verified B15_physical_products.py --verify
+Verified B15_gram_separation.py --verify
+Verified B15_extremal_physical.py --verify
+Verified B15_low_stationary.py --verify
+Verified B15_soft_trade.py --verify
+Verified B15_multisoft.py --verify
+Verified B15_divided_upper.py --verify
+Verified B15_prices.py --verify
+Verified B15_scopes.py --verify
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B15_replay.py", line 207, in <module>
+    main()
+  File "<phase3>/loop/two-loop-B/work/B15_replay.py", line 191, in main
+    manifest = manifest_check()
+               ^^^^^^^^^^^^^^^^
+  File "<phase3>/loop/two-loop-B/work/B15_replay.py", line 163, in manifest_check
+    assert name not in names and digest((WORK / name).resolve()) == checksum, name
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ../../PROTOCOL.md
+

@@ -1,0 +1,257 @@
+[
+  {
+    "path": "<local Codex workspace>/I8-allorder\\step3-ward-analysis.md",
+    "bytes": 33678,
+    "sha256": "f08c0e71a6ea8878c12355090ec67a8158e592401799a7f4e25c83ee99cf4484"
+  },
+  {
+    "path": "<local Codex workspace>/I8-allorder\\step3_local.json",
+    "bytes": 6986,
+    "sha256": "66bc83b365f4ef422cf609371b6eeb18d7343d3f92c883455bd0ca6d382acdff"
+  },
+  {
+    "path": "<local Codex workspace>/I8-allorder\\step3_sizes.json",
+    "bytes": 3893,
+    "sha256": "331272430e0e658320ea30d91c63ab3f4e6b202680b9636aa3c6ac7083d273e0"
+  },
+  {
+    "path": "<local Codex workspace>/I8-allorder\\step4-ward-and-source.md",
+    "bytes": 29134,
+    "sha256": "a59e8056ba6ec937f9d53719e1e036004c8eb2bb4bad4067503698fd6c60acaf"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\project\\work\\continuation-until-notice-2026-11-04\\four-five-point-high-weight-ward-comparison.md",
+    "bytes": 5353,
+    "sha256": "5f0ccef676e48baf3427e9590d8f54e493ff77f209f3be982fcb56592757d0a0"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\project\\work\\continuation-until-notice-2026-11-04\\free-horizontal-degree-ten-at-higher-multiplicity.md",
+    "bytes": 2208,
+    "sha256": "241a6b8e26f1d9490c60c02034374ebc73fc293ab90c8999705014906a55024f"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\project\\work\\continuation-until-notice-2026-11-04\\sixpoint-origin-ward-comparison-at-high-weight.md",
+    "bytes": 4595,
+    "sha256": "f16780541ca8c2b039951174fe16d1232cc9159a2d61e9f6a2dc4570d8fecbf8"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-all-order-20261110-015017Z-tree-BV-elimination-identifies-first-unrepaired-Ward-defect-with-residue-computation.md",
+    "bytes": 6175,
+    "sha256": "3ffa2f76b5a229616e17304e91eecf7a19330ec0123b71a357cf62e15185be62"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-all-order-20261110-015803Z-all-maximal-charge-pairing-minors-annihilate-the-global-inhomogeneous-Ward-obstruction.md",
+    "bytes": 4698,
+    "sha256": "3dd34a9919b8d67455821e4d851aa0393fd5b165c48c955f7f937325dd9d30c8"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-all-order-20261110-020018Z-depth-on-the-total-isotropic-locus-and-exact-global-contact-gluing-group.md",
+    "bytes": 5419,
+    "sha256": "cb208518301a67b3d9d728a63d2f72943d9d09316037bbd8a0f95a34c6ff1a33"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-all-order-20261110-042039Z-a-single-signed-moment-determines-the-full-regular-lifting-test.md",
+    "bytes": 4111,
+    "sha256": "6e1825cbf97ce32dd1dbe24fc0f9ee675f4f23f67f93bf83f1027767dbf8bc98"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-all-order-20261110-043032Z-first-exterior-gradient-vanishes-as-an-obstruction-at-every-order.md",
+    "bytes": 4534,
+    "sha256": "d6560befb5c1f6dd9e475ceceed240b5151b298f6b1f7c6f8f1aa9d072542f63"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-order3-20261108-020201Z-global-sextic-certificate.md",
+    "bytes": 5156,
+    "sha256": "0ab567257cd9ebbf14a95104ab98f978acd7fe8ad6a923116ccefb3b744bc929"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-order3-20261108-041457Z-seven-field-actual-source.md",
+    "bytes": 4058,
+    "sha256": "a4273f60dc2f3958fb8c5689420606bde33bee32690d1af0cd360e3394c94c09"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-order3-20261108-163540Z-eleven-dimensional-single-gram-annihilator.md",
+    "bytes": 5509,
+    "sha256": "5a0a65c9e456aed6fef7c52a9ded0d65e4767afd8396ae66b2d584072d6a1cf6"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-order3-20261108-185110Z-nine-function-hook-certificate.md",
+    "bytes": 3340,
+    "sha256": "a2f393f7036f20acdd1ace71a4718e391032905348ce1bceea0154fdcfcb9604"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-order3-20261108-202700Z-undressed-81-exact-cokernel.md",
+    "bytes": 3896,
+    "sha256": "b24b20d3d01a64cfb50eaa45ea53e9f64b107b476410514bf9c69883ce109f30"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-order3-20261108-203537Z-portable-undressed-certificate.md",
+    "bytes": 3094,
+    "sha256": "0a64d6ff0c4562b219e1afcbe295a8ad26f8edf3cca437a9cd9411eabc0bb832"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-order3-20261109-053013Z-five-plus-two-single-physical-test.md",
+    "bytes": 3606,
+    "sha256": "ef94b8db362cf18a37dd134a424e12b6ba706d33df77cd3af89961700593d706"
+  },
+  {
+    "path": "<local Codex workspace>/I8r13\\research\\outputs\\I8-order3-undressed-81-rational-certificate.json",
+    "bytes": 6212,
+    "sha256": "714f2ee6adcda0c5f86f409d7fab836f60b86b36e3ef904fc84cdda1945c7f54"
+  },
+  {
+    "path": "I8/1-papers\\I8-order-three-paper.pdf",
+    "bytes": 482752,
+    "sha256": "d6e0f4a2301a378131438b5b00896de5fdde1645b1be49031c4c7dd9afe2c4b1"
+  },
+  {
+    "path": "I8/1-papers\\src\\order-three\\component.tex",
+    "bytes": 11268,
+    "sha256": "33c58ce20b6509769dbba2892ffc63c6aee5f5238cd16c998cb88500509df3c3"
+  },
+  {
+    "path": "I8/1-papers\\src\\order-three\\kernel.tex",
+    "bytes": 14576,
+    "sha256": "17c48b5eec0a39e1cfc90298f9dbf9ad6e2f2f41a524225b379aa601b9c8e47f"
+  },
+  {
+    "path": "I8/1-papers\\src\\order-three\\main.tex",
+    "bytes": 12785,
+    "sha256": "7a7db8e51fe8c97bb41afb4113c9d6e3143195564891b2cd9d2dce368407b747"
+  },
+  {
+    "path": "I8/1-papers\\src\\order-three\\sewing.tex",
+    "bytes": 16552,
+    "sha256": "be5d56c846497d5285112765fbbcadf1954a4bcf109b3236d1317ceac530af03"
+  },
+  {
+    "path": "I8/1-papers\\src\\order-three\\symbol.tex",
+    "bytes": 11919,
+    "sha256": "00998db07039846928b3d6c4273d7b6c3006e8d1e24a6e7e3c44fc0b40436a26"
+  },
+  {
+    "path": "I8/2-evidence\\CLAIMS.yaml",
+    "bytes": 12317,
+    "sha256": "5425eb71b75eb6e8d2fa48b17e1d333036415ea060246fd7d1727531b6ff09a5"
+  },
+  {
+    "path": "I8/2-evidence\\order-three-code\\audits.zip",
+    "bytes": 69973,
+    "sha256": "38e46f972093395375b234e9a9658337780fbcea6762a60d802a026f70b79ffe"
+  },
+  {
+    "path": "I8/2-evidence\\order-three-code\\certificates.zip",
+    "bytes": 108286429,
+    "sha256": "a66f69e48ab9fe05546e7998cf32c22e3d3c9725e9c08e6c3a89f4802d6c6edf"
+  },
+  {
+    "path": "I8/2-evidence\\order-three-code\\replay.py",
+    "bytes": 11728,
+    "sha256": "1ee78bdf2b9fa87a487320dbaa20a0d502e204bead31c5e66b3b0337df980dc1"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T115715Z-codex-handoff.md",
+    "bytes": 1398,
+    "sha256": "9139d26555aa8c16a2440f2764d92b5ccd40deebd4703d656b0f7b0d223fc71d"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T120725Z-codex-handoff.md",
+    "bytes": 726,
+    "sha256": "b173e6f2c6fdadb4988e17a7bf5c7bded33e1b37603636b1f6d5531f3f0ccfca"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T120921Z-codex-handoff.md",
+    "bytes": 5508,
+    "sha256": "78c2c59ae1ad06a2ab2c705862b05605ce6aef9c0f9c2e70d17c78034e8d4b1d"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T122424Z-codex-handoff.md",
+    "bytes": 10884,
+    "sha256": "a920e3dd426d4439fae776dffd50e807674fa3f3b6c3aade9a29dfa8dae3ab13"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T123136Z-codex-handoff.md",
+    "bytes": 7855,
+    "sha256": "b0b74af9236fc1680b96a287247077d758181056307c170d03f05ee174b6bf53"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T123818Z-codex-handoff.md",
+    "bytes": 13070,
+    "sha256": "b2ac8c65bfdf23f82d872b3a12b7655c2c3a9d4cca97a83de1c1c375c4119349"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T134010Z-codex-handoff.md",
+    "bytes": 5943,
+    "sha256": "e992321bb78e54d8a7d2457eac510ae437cff6e7554278f8b14ec1b3df056e94"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T140805Z-codex-handoff.md",
+    "bytes": 6211,
+    "sha256": "d9739f9108dae5d8f8dba692cff8da89472244f80717757ccd160f77c780e331"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T142333Z-codex-handoff.md",
+    "bytes": 5846,
+    "sha256": "ce4d05d881d730a9c300faa44918035928864650193fed2a84eab7fcf85eb4ec"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T144135Z-codex-handoff.md",
+    "bytes": 5302,
+    "sha256": "e4d37f78b1dcda5a7d68957ecde31e5977dc7b5e65ef1abd456f0c418818440c"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T153019Z-codex-handoff.md",
+    "bytes": 5374,
+    "sha256": "391e7d95b8307df9a1c939db68baae514b97e144e8f433d36965cd2f6f9f53e0"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T155246Z-codex-handoff.md",
+    "bytes": 6764,
+    "sha256": "65acdc851841e63ce040a145be9bfc0794de8b13e70b3a71d2ba8ede122a43b8"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T162152Z-codex-handoff.md",
+    "bytes": 5442,
+    "sha256": "ed3afe6887e81627242ae28b96b03d94b78c2d85c414cc58d784da9a1f51b59c"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T164533Z-codex-handoff.md",
+    "bytes": 2481,
+    "sha256": "ced452abedf50368b89fb0d6a909cf632dbec808fe8b652ef45e9c6e28d07ba7"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\handoffs\\20261115T170622Z-codex-handoff.md",
+    "bytes": 4094,
+    "sha256": "c438ce63f7c8ea9de860042ab8372ff0c6c153451e9894d2767207605d712928"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\HYPOTHESES.md",
+    "bytes": 56392,
+    "sha256": "dcdf6503182ed1cf01356f5cf40d68bdec74b8069a1220e787db6a5f3778e205"
+  },
+  {
+    "path": "I8/2-evidence\\provenance\\collab\\STATUS.md",
+    "bytes": 54653,
+    "sha256": "199edae4b4b20332f421ce264a8daba95b5509c4bbba5a31660322659262db52"
+  },
+  {
+    "path": "<workspace>/two-loop\\chi9\\BRIEF.md",
+    "bytes": 3432,
+    "sha256": "f77718164c42e943a9e7053c7c836789d61fa73dd82fa4ca9d97a769012bcef0"
+  },
+  {
+    "path": "<workspace>/two-loop\\gateA\\GATE-A.md",
+    "bytes": 24293,
+    "sha256": "6c1cc6ab49a7a3f2f2d8f17cdd138786cef0102b8ec146f872b5b35ac3c1bb6e"
+  },
+  {
+    "path": "<workspace>/two-loop\\gateA\\GATE-A2.md",
+    "bytes": 22494,
+    "sha256": "ee1ebde2261f085e1fc9115dcdabd122fc6ca09f13e2c3a12ff93c59c68df615"
+  },
+  {
+    "path": "<workspace>/two-loop\\TWO-LOOP-STAGE1.md",
+    "bytes": 57851,
+    "sha256": "72a77ed56311584420deba896a494e795dfa82f571ee13157717606ac374eb50"
+  }
+]

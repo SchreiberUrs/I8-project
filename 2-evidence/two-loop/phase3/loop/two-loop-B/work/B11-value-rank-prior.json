@@ -1,0 +1,28 @@
+{
+  "mode": "values only; no derivative rows",
+  "prime": 1009,
+  "ranks": {
+    "110": 72,
+    "220": 482,
+    "310": 112,
+    "400": 70
+  },
+  "total": 736,
+  "physical_spinor_degrees": {
+    "24": 339
+  },
+  "inputs": {
+    "B11_value_rank.py": "2ad2d6f4ee3f90c7b7397a6cae65a86a14b2c807adb102eccf52a4fdcb5ed18f",
+    "B11_hook_reference.py": "9bc5ceda7e83819e3b3d1b58dc9b0dcc39ce8adc69654f9cb382c294d83262d8",
+    "B5_fourspan_lowering.py": "9a2b19e7b635c88588498d97b97243ebd318a83e43a97af29470aa7ff99aa914",
+    "B5_fourspan_mixed.py": "3da1dcfc43a5349146a52784a4e893a91bc4c918132cec04367590b7aebae8f5",
+    "B5_fourspan_sections.py": "0a4fcf550134921f9a2375b6cca2c0eeafa1ebdb86156835ad8b2fbaf2582910",
+    "B5_fourspan_extreme.py": "5bc57cb20ea1349a87ce449be809cf58f81e891786f89ac48d108a51cfaccddf",
+    "seven-gram-leading-exact.json": "17d06eb0a090de85705b8f9bf753ae703ca2165fa3c44ba447e57daf8f64283f",
+    "seven-gram-even-fourier.json": "32c175f7d8f7775a79242499b26021fe77aed39ed9d5b2cf3762dc66156e2fb2",
+    "B5-4D-mixed-110-4.json": "9e80b9efdd1328459ab6ce48f6a13aa545a2677b2766460dafa61b7b2eb02035",
+    "B5-4D-mixed-220-12.json": "5b23a752dbb9b2ac605defa2a1d54e780769a1a87d89074f1fea34b37bed8c68",
+    "B5-4D-mixed-310-12.json": "5da0ce49a6394dbcbb045c4b79901568e4f8aee2854ca04963be7acaf2c94bc2",
+    "B5-4D-mixed-400-12.json": "302814ffac1d6ea33df29ab541daf068a045175180d251f621490bb35caa382f"
+  }
+}

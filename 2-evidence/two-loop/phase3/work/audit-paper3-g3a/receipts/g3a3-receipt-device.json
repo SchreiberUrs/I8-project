@@ -1,0 +1,90 @@
+{
+ "all_pass": true,
+ "results": {
+  "C.KK": true,
+  "C.VS tree": true,
+  "C.c1": true,
+  "C.c2": true,
+  "C.c3": true,
+  "C.ratios": true,
+  "C.table": true,
+  "C.zeta-continuation (numerical, 60 digits)": true,
+  "E.B2 from D=1": true,
+  "E.B2 second route": true,
+  "E.D(T)=0": true,
+  "E.K-independence": true,
+  "E.P from rows": {
+   "D_B3": "3/5",
+   "D_P2": "193/192",
+   "D_P3": "75/128"
+  },
+  "E.combination": true,
+  "E.descendant": true,
+  "E.normalization": {
+   "NS": "3/131072",
+   "ZZ": "3/16384"
+  },
+  "E.reads": true,
+  "E.residuals": true,
+  "F.no residue": {
+   "channels": 25,
+   "states per channel": 256
+  },
+  "F.occupations": true,
+  "G.(3.29) shape": {
+   "overall factor vs naive": "2/3"
+  },
+  "G.(3.33)": {
+   "1": "pi**2*zeta(3)/6",
+   "2": "-pi**4/135",
+   "3": "pi**6/14175"
+  },
+  "G.E1=2DE0": true,
+  "G.tree cancels": true,
+  "K.O2=6Haf": true,
+  "K.conservation": true,
+  "K.masses": true,
+  "K.three-plane": true,
+  "K.values": {
+   "15 matchings": 15,
+   "<12>": 9,
+   "A": 471342240,
+   "Haf": -47781576,
+   "O1": "525096513/2",
+   "O2": -286689456,
+   "T": 1229373936,
+   "[34]": 15,
+   "h": 332150625
+  },
+  "P.lattice": true,
+  "P.orders": true,
+  "P1.2A-T=6Haf (general kinematics)": true,
+  "P2.GW basis": true,
+  "P2.M at fixture": {
+   "M": "6118983/140"
+  },
+  "P2.hexagon moment (general kinematics)": true,
+  "P3.double-soft -> stu/2016": true,
+  "P4.three boxes = stu/2016": true,
+  "R.DZ(g)": true,
+  "R.N independent of 11d": true,
+  "R.S-row identity": true,
+  "R.XX": true,
+  "R.b_Z": {
+   "b_Z(0,1,2)": [
+    "0",
+    "3/16",
+    "-1/24"
+   ]
+  },
+  "R.dual certificate": true,
+  "R.genus-three": {
+   "b_Z(3) if m35 were 0": "-11/16",
+   "b_Z(3) required": "9/80"
+  },
+  "R.genus-two direct": true,
+  "R.invertible": true
+ },
+ "script": "g3a3_independent_check.py",
+ "sympy": "1.14.0"
+}

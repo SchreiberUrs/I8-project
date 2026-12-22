@@ -1,0 +1,45 @@
+{
+  "inputs": {
+    "B5-ranktwo-merge-minor.json": "cb95d27248ba71127adba5c088187a15ceeb1675b17a98a59745a3ab5bd8f05e",
+    "B5_eight_ranktwo_endpoint.py": "46450a651c916896694ac6330978de704c30bcb938453fb673a080609af9d80c",
+    "B5_fourspan_sections.py": "0a4fcf550134921f9a2375b6cca2c0eeafa1ebdb86156835ad8b2fbaf2582910",
+    "B5_merge_certificate.py": "3a88b8c93b140331c4013d2f9dfe1b6086bddaf9bbe2e2be063b181f332543b2",
+    "B5_pure_cut_control.py": "5b2c6f5709493f12950341ec40eb9bb7ac0e61a73a13ef3181a2bfda8cf4d0f0",
+    "B5_ranktwo_merge.py": "8940b996c4eafbedb7ec06c72aa55265f560c08ab8e67f79abb7ffc908571d76",
+    "B5_sixplane_11_sizes.py": "9b75250272791f54e9847b4162019ddfe17402b17e214c50717c5f53307b6a27"
+  },
+  "runs": [
+    {
+      "script": "B5_pure_cut_control.py",
+      "stdout": [
+        "Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.",
+        "Both strict-quadric f-predecessor rows empty; both terminal rows (N,p,q)=(6,1,6).",
+        "496 independent rational pairs, two screen representatives and three scalar mass variations each."
+      ],
+      "elapsed": 1.804153099990799
+    },
+    {
+      "script": "B5_ranktwo_merge.py",
+      "stdout": [
+        "Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.",
+        "source rank 41 attempts 146",
+        "target geometry ready",
+        "image 1 1",
+        "image 11 11",
+        "image 21 21",
+        "image 31 31",
+        "image 41 41",
+        "MERGE 41 41 778 rows [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40] cols [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]"
+      ],
+      "elapsed": 70.61089839998749
+    },
+    {
+      "script": "B5_merge_certificate.py",
+      "stdout": [
+        "Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.",
+        "verified 41 by 41 determinant 778, both permutation checks, and area Jacobi"
+      ],
+      "elapsed": 60.88619260000996
+    }
+  ]
+}

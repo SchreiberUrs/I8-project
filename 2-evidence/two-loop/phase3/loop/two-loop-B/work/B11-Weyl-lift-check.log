@@ -1,0 +1,11 @@
+Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.
+(0, 0, 0) [1, 0, 1] weight checks 1 1
+(4, 0, 0) [0, 1, 0] weight checks 21 36
+(1, 1, 0) [1, 0, 1] weight checks 4 5
+(3, 1, 0) [0, 1, 0] weight checks 19 54
+(2, 2, 0) [1, 1, 2] weight checks 15 28
+(3, 3, 0) [0, 0, 1] weight checks 34 101
+(4, 4, 0) [0, 0, 1] weight checks 69 317
+(4, 1, 1) [0, 1, 0] weight checks 39 137
+(3, 2, 1) [0, 1, 1] weight checks 31 140
+(4, 2, 2) [0, 1, 1] weight checks 58 282

@@ -1,0 +1,246 @@
+{
+  "blocks": {
+    "diffeomorphism_FP": {
+      "basis": "coefficient of k squared and all linear coefficients",
+      "fraction": [
+        "790/15367",
+        "520/15367"
+      ],
+      "masks": 127,
+      "nonzero": [
+        790,
+        5720
+      ],
+      "possible": [
+        15367,
+        169037
+      ]
+    },
+    "directed_C_spin_ghost_cubic": {
+      "basis": "pure and paired C-ghost-ghost flux coefficients",
+      "fraction": [
+        "24983/2703360",
+        "40739/1351680"
+      ],
+      "masks": 128,
+      "nonzero": [
+        399728,
+        1303648
+      ],
+      "possible": [
+        43253760,
+        43253760
+      ]
+    },
+    "four_form_Maxwell_density": {
+      "basis": "all subsets and the full seven-boson subset",
+      "fraction": [
+        "85469/13939200",
+        "97/9075"
+      ],
+      "masks": 128,
+      "nonzero": [
+        85469,
+        1164
+      ],
+      "possible": [
+        13939200,
+        108900
+      ]
+    },
+    "local_SUSY_generator_and_spinor_FP": {
+      "basis": "positive-mask zeroth-order SUSY generator and flat gamma-trace ghost",
+      "fraction": [
+        "16861/715264",
+        "1825/65024"
+      ],
+      "masks": 127,
+      "nonzero": [
+        33722,
+        3650
+      ],
+      "possible": [
+        1430528,
+        130048
+      ]
+    },
+    "paired_CH_and_CC": {
+      "basis": "same polynomial directions on a background with both odd external particles",
+      "fraction": [
+        "85441/1393920",
+        "32605/766656",
+        "5463/212960",
+        "686837/38332800"
+      ],
+      "masks": 128,
+      "nonzero": [
+        85441,
+        652100,
+        983340,
+        4121022
+      ],
+      "possible": [
+        1393920,
+        15333120,
+        38332800,
+        229996800
+      ]
+    },
+    "paired_HH_five_metric_masks": {
+      "basis": "constant, linear and symmetric quadratic coefficients on precisely the centrally admissible masks",
+      "fraction": [
+        "881/6336",
+        "9283/85184",
+        "12959/191664"
+      ],
+      "masks": 32,
+      "nonzero": [
+        19382,
+        167094,
+        622032
+      ],
+      "possible": [
+        139392,
+        1533312,
+        9199872
+      ]
+    },
+    "physical_H_C_RS_cubic": {
+      "basis": "one endpoint tensor per physical gravitino, 66 by 330 by 352; the trace direction is independently evaluated",
+      "fraction": [
+        "13582603/490659840",
+        "9401023/245329920"
+      ],
+      "masks": 128,
+      "nonzero": [
+        27165206,
+        37604092
+      ],
+      "possible": [
+        981319680,
+        981319680
+      ]
+    },
+    "pure_CH_and_CC": {
+      "basis": "CH constant and linear, CC linear and symmetric quadratic; HC is the reverse variational transpose",
+      "fraction": [
+        "2119/138303",
+        "14750/1521333",
+        "30956/3457575",
+        "138587/25355550"
+      ],
+      "masks": 127,
+      "nonzero": [
+        21190,
+        147500,
+        340516,
+        1247283
+      ],
+      "possible": [
+        1383030,
+        15213330,
+        38033325,
+        228199950
+      ]
+    },
+    "pure_HH": {
+      "basis": "constant, eleven lower momentum directions, 66 symmetric quadratic directions",
+      "fraction": [
+        "4745/184404",
+        "123737/6085332",
+        "150739/12170664"
+      ],
+      "masks": 127,
+      "nonzero": [
+        14235,
+        123737,
+        452217
+      ],
+      "possible": [
+        553212,
+        6085332,
+        36511992
+      ]
+    },
+    "pure_RS_RS": {
+      "basis": "constant, eleven linear coefficients, and a single separately evaluated reference momentum",
+      "fraction": [
+        "39009/1966976",
+        "38913/5409184",
+        "211219/3933952"
+      ],
+      "masks": 127,
+      "nonzero": [
+        312072,
+        1245216,
+        844876
+      ],
+      "possible": [
+        15735808,
+        173093888,
+        15735808
+      ]
+    },
+    "routed_pure_boson_Hessian": {
+      "basis": "one fixed routed momentum; order HH, CH, HC, CC",
+      "fraction": [
+        "11911/61468",
+        "43334/691515",
+        "175/2794",
+        "442051/3457575"
+      ],
+      "masks": 127,
+      "nonzero": [
+        107199,
+        86668,
+        86625,
+        442051
+      ],
+      "possible": [
+        553212,
+        1383030,
+        1383030,
+        3457575
+      ]
+    },
+    "single_spinor_form_RS": {
+      "basis": "one array per external gravitino, four-form slot before the exterior derivative, RS slot in Cartesian coordinates",
+      "fraction": [
+        "53827/1486848",
+        "16853/337920"
+      ],
+      "masks": 128,
+      "nonzero": [
+        538270,
+        741532
+      ],
+      "possible": [
+        14868480,
+        14868480
+      ]
+    },
+    "single_spinor_metric_RS": {
+      "basis": "constant and eleven linear coefficients for each of the two independent external gravitini",
+      "fraction": [
+        "11631/247808",
+        "407951/10903552",
+        "180409/2973696",
+        "829429/16355328"
+      ],
+      "masks": 128,
+      "nonzero": [
+        139572,
+        1223853,
+        180409,
+        1658858
+      ],
+      "possible": [
+        2973696,
+        32710656,
+        2973696,
+        32710656
+      ]
+    }
+  },
+  "convention": "Fractions count nonzero rational entries over explicitly listed independent Cartesian slots. The reference-momentum support is a separate observable and is not added to polynomial support."
+}

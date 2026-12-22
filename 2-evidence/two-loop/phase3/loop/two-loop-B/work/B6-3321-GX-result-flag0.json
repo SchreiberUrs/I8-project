@@ -1,0 +1,31 @@
+{
+ "prime": 65537,
+ "C": 7,
+ "contact": [
+  504,
+  64529
+ ],
+ "inner_poles": [
+  0,
+  0
+ ],
+ "outer_wall": [
+  112,
+  -1232
+ ],
+ "total": [
+  616,
+  63297
+ ],
+ "normalized": [
+  88,
+  65217
+ ],
+ "row_combination": 648,
+ "inputs": {
+  "B6-3321-GX-fast-flag0.json": "f271dd830dddadcc0a45f00b1bf19c7c4e30ef86e712fe91642f5ece6591d2d1",
+  "B6-3321-wall-correction.json": "f34ff7805563b121fa3bd6b9d99c468b485630c6a77b22bfbff13459ccd6d391",
+  "B6-3321-coherent.json": "7f88e8018bb682e9a0b60da76e49fcb4e217be7b1bf4359ee8130e1054696336",
+  "B6-3321-global-minor.json": "ce146409ec78841586d07475e04332f0518d94c2424733e99d2a66a0137b449b"
+ }
+}

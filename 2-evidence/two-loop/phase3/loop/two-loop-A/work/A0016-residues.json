@@ -1,0 +1,130 @@
+{
+  "rings": {
+    "cone_dimension": 23,
+    "cone_h_vector": [
+      1,
+      9,
+      34,
+      66,
+      66,
+      34,
+      9,
+      1
+    ],
+    "cone_a_invariant": -16,
+    "normal_dimension": 7,
+    "normal_h_vector": [
+      1,
+      3,
+      1
+    ],
+    "normal_a_invariant": -5,
+    "normal_degree": 5,
+    "Weyl_character_tests": 60,
+    "normal_dual_scalar_dimensions_for_m_4_through_12": [
+      0,
+      1,
+      10,
+      50,
+      175,
+      490,
+      1176,
+      2520,
+      4950
+    ]
+  },
+  "moment_map": {
+    "smooth_affine_spin_orbit_rank": 23,
+    "bracket_checks": 3025,
+    "transverse_scales": [
+      -2,
+      0,
+      3,
+      7
+    ],
+    "full_barred_T_normal_order": 3
+  },
+  "apex": {
+    "cutoff": "xi=rho^2",
+    "cutoff_powers_by_r_degree": {
+      "0": 22,
+      "1": 21,
+      "2": 20,
+      "3": 19,
+      "4": 18,
+      "5": 17,
+      "6": 16,
+      "7": 15,
+      "8": 14,
+      "9": 13,
+      "10": 12,
+      "11": 11,
+      "12": 10,
+      "13": 9,
+      "14": 8,
+      "15": 7,
+      "16": 6,
+      "17": 5,
+      "18": 4,
+      "19": 3,
+      "20": 2,
+      "21": 1,
+      "22": 0
+    },
+    "worst_horizontal_word_tip_exponent": 7,
+    "critical_primitive_r_degree": 22,
+    "critical_pre_top_bidegree": [
+      -16,
+      -22
+    ],
+    "normalized_radial_moments": {
+      "1": [
+        "1",
+        "23",
+        "552",
+        "13800",
+        "358800",
+        "9687600"
+      ],
+      "2": [
+        "1",
+        "23/2",
+        "138",
+        "1725",
+        "22425",
+        "605475/2"
+      ],
+      "7": [
+        "1",
+        "23/7",
+        "552/49",
+        "13800/343",
+        "358800/2401",
+        "9687600/16807"
+      ],
+      "31": [
+        "1",
+        "23/31",
+        "552/961",
+        "13800/29791",
+        "358800/923521",
+        "9687600/28629151"
+      ]
+    }
+  },
+  "exceptional": {
+    "discrepancy": 4,
+    "minimum_meromorphic_pole": 5,
+    "normal_fiber_dimension": 6,
+    "normal_Plucker_rank": 6,
+    "Laurent_tests": 11988,
+    "raw_two_loop_pole_bound": {
+      "4": 58,
+      "7": 85,
+      "8": 94,
+      "10": 112,
+      "11": 121
+    },
+    "raw_normal_jet_bound_at_eleven_superfields": 116
+  }
+}

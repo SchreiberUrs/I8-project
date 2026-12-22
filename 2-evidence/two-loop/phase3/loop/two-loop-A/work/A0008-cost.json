@@ -1,0 +1,272 @@
+[
+  {
+    "legs": 7,
+    "shape": [
+      3,
+      2,
+      2
+    ],
+    "degree": 4,
+    "extra_scalar_directions": 0,
+    "rows_bound": 70,
+    "contracted_rows": 70,
+    "coefficients": 55,
+    "open_terms": 4823,
+    "signature": "aa8f6b7ce788054b532be341011f50a3eb43bb5760aebce0d12c2c018e9a26ba",
+    "cpu_ns": 31250000,
+    "wall_ns": 52979000,
+    "peak_RSS_bytes": 42991616
+  },
+  {
+    "legs": 7,
+    "shape": [
+      3,
+      2,
+      2
+    ],
+    "degree": 6,
+    "extra_scalar_directions": 0,
+    "rows_bound": 210,
+    "contracted_rows": 210,
+    "coefficients": 98,
+    "open_terms": 18577,
+    "signature": "80afdf1b8ccca438b155be3faf6816b7217201ba00f20f6d1bececa5d155f79f",
+    "cpu_ns": 93750000,
+    "wall_ns": 131354600,
+    "peak_RSS_bytes": 48726016
+  },
+  {
+    "legs": 7,
+    "shape": [
+      3,
+      2,
+      2
+    ],
+    "degree": 8,
+    "extra_scalar_directions": 0,
+    "rows_bound": 495,
+    "contracted_rows": 495,
+    "coefficients": 153,
+    "open_terms": 53375,
+    "signature": "bcf11c3687a7f90618190152fd0993c0484980307f4e1e9dc445097cf59db197",
+    "cpu_ns": 296875000,
+    "wall_ns": 389967200,
+    "peak_RSS_bytes": 64028672
+  },
+  {
+    "legs": 7,
+    "shape": [
+      3,
+      2,
+      2
+    ],
+    "degree": 8,
+    "extra_scalar_directions": 1,
+    "rows_bound": 330,
+    "contracted_rows": 330,
+    "coefficients": 142,
+    "open_terms": 54322,
+    "signature": "7afaf98c60fa6b73ca4e932d1cf0383699ed7cf9cdd025d5769076067f78ad9c",
+    "cpu_ns": 421875000,
+    "wall_ns": 496899300,
+    "peak_RSS_bytes": 73809920
+  },
+  {
+    "legs": 7,
+    "shape": [
+      3,
+      2,
+      2
+    ],
+    "degree": 8,
+    "extra_scalar_directions": 2,
+    "rows_bound": 210,
+    "contracted_rows": 210,
+    "coefficients": 142,
+    "open_terms": 54322,
+    "signature": "1689ba8bd3a5e0fe93f236414b1e14e44b887069d71ae3d85917703e7e21c4b7",
+    "cpu_ns": 1406250000,
+    "wall_ns": 1476308300,
+    "peak_RSS_bytes": 83312640
+  },
+  {
+    "legs": 8,
+    "shape": [
+      3,
+      3,
+      2
+    ],
+    "degree": 4,
+    "extra_scalar_directions": 0,
+    "rows_bound": 126,
+    "contracted_rows": 126,
+    "coefficients": 55,
+    "open_terms": 6243,
+    "signature": "0a1690d32e14ea665fd8316d053927127f7ca937802fb451a745f83153169133",
+    "cpu_ns": 125000000,
+    "wall_ns": 133041400,
+    "peak_RSS_bytes": 83312640
+  },
+  {
+    "legs": 8,
+    "shape": [
+      3,
+      3,
+      2
+    ],
+    "degree": 6,
+    "extra_scalar_directions": 0,
+    "rows_bound": 462,
+    "contracted_rows": 462,
+    "coefficients": 98,
+    "open_terms": 22778,
+    "signature": "b6af350a1013ab8607fc8c84f556207e0b59409197aab1f0ec5e6678d3396ac5",
+    "cpu_ns": 390625000,
+    "wall_ns": 397171100,
+    "peak_RSS_bytes": 83312640
+  },
+  {
+    "legs": 8,
+    "shape": [
+      3,
+      3,
+      2
+    ],
+    "degree": 8,
+    "extra_scalar_directions": 0,
+    "rows_bound": 1287,
+    "contracted_rows": 1287,
+    "coefficients": 153,
+    "open_terms": 63183,
+    "signature": "573bcd5abb06a224857afe7b4e8083d3a34ef2cb8d62e343555fcff7d45620d1",
+    "cpu_ns": 1046875000,
+    "wall_ns": 1282257000,
+    "peak_RSS_bytes": 88100864
+  },
+  {
+    "legs": 8,
+    "shape": [
+      3,
+      3,
+      2
+    ],
+    "degree": 8,
+    "extra_scalar_directions": 1,
+    "rows_bound": 792,
+    "contracted_rows": 792,
+    "coefficients": 142,
+    "open_terms": 64060,
+    "signature": "ff4f204ae902c8fdf2a208a20964be4b47dabaa52e9de5f11b4c906296638f2b",
+    "cpu_ns": 2281250000,
+    "wall_ns": 2795256100,
+    "peak_RSS_bytes": 93544448
+  },
+  {
+    "legs": 8,
+    "shape": [
+      3,
+      3,
+      2
+    ],
+    "degree": 8,
+    "extra_scalar_directions": 2,
+    "rows_bound": 462,
+    "contracted_rows": 462,
+    "coefficients": 142,
+    "open_terms": 64060,
+    "signature": "70b6d8db894dde20220aae472d7f458ac584df2a96a40a619c8b665e4996cced",
+    "cpu_ns": 8250000000,
+    "wall_ns": 11299119200,
+    "peak_RSS_bytes": 111480832
+  },
+  {
+    "legs": 9,
+    "shape": [
+      3,
+      3,
+      3
+    ],
+    "degree": 4,
+    "extra_scalar_directions": 0,
+    "rows_bound": 210,
+    "contracted_rows": 210,
+    "coefficients": 55,
+    "open_terms": 6243,
+    "signature": "9807de852038fb2fa33aac2cfb1f8c4cd9e7ba8430a994a98f0767aa6f127b36",
+    "cpu_ns": 265625000,
+    "wall_ns": 268385400,
+    "peak_RSS_bytes": 111480832
+  },
+  {
+    "legs": 9,
+    "shape": [
+      3,
+      3,
+      3
+    ],
+    "degree": 6,
+    "extra_scalar_directions": 0,
+    "rows_bound": 924,
+    "contracted_rows": 924,
+    "coefficients": 98,
+    "open_terms": 22778,
+    "signature": "1b3d3967e188cb94ac28e30cc3c60349c65512f478f0bfe01c606d6acc68a200",
+    "cpu_ns": 578125000,
+    "wall_ns": 750617500,
+    "peak_RSS_bytes": 111480832
+  },
+  {
+    "legs": 9,
+    "shape": [
+      3,
+      3,
+      3
+    ],
+    "degree": 8,
+    "extra_scalar_directions": 0,
+    "rows_bound": 3003,
+    "contracted_rows": 3003,
+    "coefficients": 153,
+    "open_terms": 63183,
+    "signature": "8faf0288dcd8e8dde2d1841ee0a786d3ebadae7094d0130a474d1c838f27a7a9",
+    "cpu_ns": 2000000000,
+    "wall_ns": 2551249900,
+    "peak_RSS_bytes": 118530048
+  },
+  {
+    "legs": 9,
+    "shape": [
+      3,
+      3,
+      3
+    ],
+    "degree": 8,
+    "extra_scalar_directions": 1,
+    "rows_bound": 1716,
+    "contracted_rows": 1716,
+    "coefficients": 142,
+    "open_terms": 64060,
+    "signature": "f86de0a3c3512e0eee637e7a74c595abf9a745ebe858212ef223cc95b2f1efdb",
+    "cpu_ns": 5250000000,
+    "wall_ns": 6670850600,
+    "peak_RSS_bytes": 139964416
+  },
+  {
+    "legs": 9,
+    "shape": [
+      3,
+      3,
+      3
+    ],
+    "degree": 8,
+    "extra_scalar_directions": 2,
+    "rows_bound": 924,
+    "contracted_rows": 924,
+    "coefficients": 142,
+    "open_terms": 64060,
+    "signature": "0a55dcd96ad8d37221d35c02e1625286e3383241f3db1890359f9ea23e153bbe",
+    "cpu_ns": 19859375000,
+    "wall_ns": 24457850200,
+    "peak_RSS_bytes": 184995840
+  }
+]

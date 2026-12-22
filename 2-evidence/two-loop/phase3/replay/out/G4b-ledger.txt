@@ -1,0 +1,73 @@
+$ cd work/audit-paper3-g4b && <python3.12> -B -X utf8 scripts/ledger.py
+# exit 0, 0.0 s
+--- stdout ---
+A19 sum+1                                                                      | 1159760713675 | 1159760713675 | OK
+A19 cumulative through six (+1)                                                | 181003903 | 181003903 | OK
+A19 cumulative through seven (+1)                                              | 200801591 | 200801591 | OK
+A19 cumulative through eight (+1)                                              | 6658479691 | 6658479691 | OK
+A19 upper count 12*289*2*231*8*2                                               | 25635456 | 25635456 | OK
+A19 total                                                                      | 1159786349131 | 1159786349131 | OK
+A19 dense square bytes                                                         | 10760359303871562656045000 | 10760359303871562656045000 | OK
+A20/B18 nine-plane capacity sum                                                | 3432992 | 3432992 | OK
+A20 lower = 1+sum                                                              | 3432993 | 3432993 | OK
+A20/B18 eight-plane capacity sum                                               | 16634175 | 16634175 | OK
+A20 nine-field j=0..4 contributions                                            | 3291078 | 3291078 | OK
+A20 upper 2*12*31*231*8*2                                                      | 2749824 | 2749824 | OK
+A20 upper 33-node 2*12*33*231*8*2                                              | 2927232 | 2927232 | OK
+A20 total (31 nodes)                                                           | 6182817 | 6182817 | OK
+A20 total (33 nodes)                                                           | 6360225 | 6360225 | OK
+B18 conditional total                                                          | 6182815 | 6182815 | OK
+A20 factor vs A19 total (quoted 187,582)                                       | 187582 | 187582 | OK
+A20 lower factor vs A19 lower (quoted 337,828; rounded)                        | 337828 | 337828 | OK
+A20 forecast factor vs A19 (quoted 327,752)                                    | 327751 | 327752 | OK
+A20 constant-term forecast components sum (1.23201e19)                         | 12320056700000000000 | 12320100000000000000 | OK
+A20 worst vertex 3,432,993 x 1.17860e12 (4.0461e18)                            | 4046125549800000000 | 4046100000000000000 | OK
+A20 dense square bytes                                                         | 94283527504392 | 94283527504392 | OK
+A20 13-site trade 13*3432993+2749824                                           | 47378733 | 47378733 | OK
+A20 gap to 1e9 (quoted ~12.3 billion)                                          | 12320100000 | 12300000000 | OK
+A20 direct vs dual increase (quoted ~0.11%)                                    | 4400/41067 | 11/100 | OK
+B15 floor = arity-7 Euler rank + 1                                             | 182674697465703 | 182674697465703 | OK
+B15 ratio to A19 lower (quoted 157.51)                                         | 5892732176313/37411635925 | 15751/100 | OK
+B15 ratio to A19 total (quoted 157.5072)                                       | 182674697465703/1159786349131 | 98442/625 | OK
+B15 % of A19 direct (quoted 0.14311%)                                          | 4566867436642575/31911370893901606 | 14311/100000 | OK
+B15 fixed-upper lower bound = (d1-262+1)+(d2-262+1)                            | 1086655232795 | 1086655232795 | OK
+B15 that bound % of A19 lower (quoted 93.70%)                                  | 4346620931180/46390428547 | 937/10 | OK
+B15 screened-weight floor = arity-10 rank+2?                                   | 1942052825655645182 | 1942052825655645182 | OK
+B15 tariff ratio (quoted 1.7048203)                                            | 8604908/5047399 | 17048203/10000000 | OK
+B15 fixed screened tariff ratio (quoted 1.08342)                               | 781206/721057 | 54171/50000 | OK
+B14 graded total                                                               | 56294845750749277928340518 | 56294845750749277928340518 | OK
+B14 binary rank ceiling                                                        | 1941461 | 1941461 | OK
+B14 one library word bytes (quoted 4.50e26)                                    | 450358766005994223426724144 | 450000000000000000000000000 | OK
+B14 14.5 CPU h = 431168 joins x 121 ms                                         | 815177/56250 | 29/2 | OK
+B14 4.50 CPU h = 133694 joins x 121 ms                                         | 8088487/1800000 | 9/2 | OK
+B13 interpolation count C(31,10)                                               | 44352165 | 44352165 | OK
+A16 finite model coefficients 220*2^9                                          | 112640 | 112640 | OK
+A16 h-vector sum                                                               | 220 | 220 | OK
+A16 Macaulay degree-8 monomials in 9 vars                                      | 12870 | 12870 | OK
+A16 BV ghost-one 66+32                                                         | 98 | 98 | OK
+A16 fields 66+165+352                                                          | 583 | 583 | OK
+A16 pole order bound 9n+22-6v4 at n=11,v4=0                                    | 121 | 121 | OK
+Route-U 48*5791500                                                             | 277992000 | 277992000 | OK
+A18 canonical metric pairs C(11,2)? (spatial sym 10x10)                        | 55 | 55 | OK
+A18 spatial form pairs C(10,3)                                                 | 120 | 120 | OK
+A18 spatial gravitino comps 10*32                                              | 320 | 320 | OK
+A18 bosonic dof metric 55-11                                                   | 44 | 44 | OK
+A18 bosonic dof form 120-(45-10+1)                                             | 84 | 84 | OK
+A18 fermionic dof (320-2*32)/2                                                 | 128 | 128 | OK
+B10 protected count 165-12 (octics in 4 vars minus 2x4+4 conditions)           | 153 | 153 | OK
+B10 Bose components 6*6*3^4                                                    | 2916 | 2916 | OK
+B10 ordered components 3^8                                                     | 6561 | 6561 | OK
+B10 neutral-kernel range 231 x {26.78,46.11} s                                 | (6186.18, 10651.41) | (6.19e3, 1.07e4) | OK
+joins m=11 unrestricted (strategy audit 175,099)                               | 175099 | 175099 | OK
+joins m=11 quartic mark a=2 (161,799)                                          | 161799 | 161799 | OK
+joins m=11 five-start a=3 (paper sec:falsification 133,694; B14 second circle) | 133694 | 133694 | OK
+joins m=12 five-start a=3 (B13/B14 one-circle 431,168)                         | 431168 | 431168 | OK
+B15 8,797,195 = A20 interim 6,047,371 + 2,749,824                              | 8797195 | 8797195 | OK
+B15 ten-only 81,365,647 = 13*6,047,371 + 2,749,824                             | 81365647 | 81365647 | OK
+B15 4,529,944,561 = 13*348,245,749 + 2,749,824                                 | 4529944561 | 4529944561 | OK
+A20 fallback without special-leg proof: 4,985,902+2,749,824                    | 7735726 | 7735726 | OK
+
+65 checks, 0 mismatches
+
+--- stderr ---
+

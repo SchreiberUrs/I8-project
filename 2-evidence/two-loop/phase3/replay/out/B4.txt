@@ -1,0 +1,41 @@
+$ cd loop/two-loop-B/work && /usr/bin/python3 -B -X utf8 ../../../replay/replay_B4_portable.py
+# exit 0, 8.6 s
+--- stdout ---
+Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.
+exact Q low fibre ranks [30, 23, 30]
+{
+ "math_entries_equal": {
+  "four": true,
+  "five": true,
+  "six": true,
+  "seven_rank_two_stalk": true,
+  "seven_label_character_bound": true
+ },
+ "inputs_recorded": 54,
+ "inputs_hash_equal": 37,
+ "inputs_hash_differs": [
+  "I8-order3-20261108-000732Z-gram-divisor.md",
+  "I8-order3-20261108-011157Z-five-plane-extension.md",
+  "I8-order3-20261108-012003Z-soft-boundary-contact.md",
+  "I8-order3-20261108-013641Z-explicit-normal-freedom.md",
+  "I8-order3-20261108-015308Z-complete-five-plane-domain.md",
+  "I8-order3-20261108-020201Z-global-sextic-certificate.md",
+  "I8-order3-20261108-023058Z-seven-point-first-endpoint.md",
+  "I8-order3-20261108-032841Z-nonsoft-support-five-plane-scalars.md",
+  "B4_six_spherical.py",
+  "replay_B4.py"
+ ],
+ "inputs_not_found": [
+  "internal-general-m-physical-normal-form.md",
+  "internal-rank2-lowk-positivity.md",
+  "memo35.md",
+  "memo34.md",
+  "CHI9.md",
+  "CHI9-SEVEN.md",
+  "INSTR-B-0004.md"
+ ]
+}
+PASS B4 mathematical content: four, five, six H1 dims, six-field image 83, first jet, seven-field stalk
+
+--- stderr ---
+

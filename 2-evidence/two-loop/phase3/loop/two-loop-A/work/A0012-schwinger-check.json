@@ -1,0 +1,273 @@
+{
+ "ordinary_box": [
+  438,
+  -53,
+  "1/277992000"
+ ],
+ "ordered_scalar_checks": 27965,
+ "ordered_at_D11": 55,
+ "marked_polarized_checks": 147,
+ "contractible_source_over_pi": {
+  "split": "1/826081027200",
+  "endpoint": "1/11978174894400"
+ },
+ "actual_CJS_source_block": {
+  "open_source": "2471",
+  "kinetic_cancellation": "111195/52",
+  "regulator_remainder": "-17297/52",
+  "marked_logarithmic_source_over_pi": "353/17820",
+  "polarization_components": 120
+ },
+ "theta_words": [
+  {
+   "path": 0,
+   "family": "endpoint",
+   "left": "R2",
+   "paths": [
+    [
+     "P",
+     "G"
+    ],
+    [
+     "G"
+    ],
+    [
+     "G"
+    ]
+   ],
+   "right": "C",
+   "coefficient": "1/12"
+  },
+  {
+   "path": 0,
+   "family": "endpoint",
+   "left": "C",
+   "paths": [
+    [
+     "G",
+     "P"
+    ],
+    [
+     "G"
+    ],
+    [
+     "G"
+    ]
+   ],
+   "right": "R2",
+   "coefficient": "1/12"
+  },
+  {
+   "path": 0,
+   "family": "split",
+   "left": "C",
+   "paths": [
+    [
+     "G",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "G"
+    ],
+    [
+     "G"
+    ]
+   ],
+   "right": "C",
+   "coefficient": "-1/12"
+  },
+  {
+   "path": 0,
+   "family": "split",
+   "left": "C",
+   "paths": [
+    [
+     "G",
+     "T_transpose",
+     "P",
+     "G"
+    ],
+    [
+     "G"
+    ],
+    [
+     "G"
+    ]
+   ],
+   "right": "C",
+   "coefficient": "-1/12"
+  },
+  {
+   "path": 1,
+   "family": "endpoint",
+   "left": "R2",
+   "paths": [
+    [
+     "G"
+    ],
+    [
+     "P",
+     "G"
+    ],
+    [
+     "G"
+    ]
+   ],
+   "right": "C",
+   "coefficient": "1/12"
+  },
+  {
+   "path": 1,
+   "family": "endpoint",
+   "left": "C",
+   "paths": [
+    [
+     "G"
+    ],
+    [
+     "G",
+     "P"
+    ],
+    [
+     "G"
+    ]
+   ],
+   "right": "R2",
+   "coefficient": "1/12"
+  },
+  {
+   "path": 1,
+   "family": "split",
+   "left": "C",
+   "paths": [
+    [
+     "G"
+    ],
+    [
+     "G",
+     "P",
+     "T",
+     "G"
+    ],
+    [
+     "G"
+    ]
+   ],
+   "right": "C",
+   "coefficient": "-1/12"
+  },
+  {
+   "path": 1,
+   "family": "split",
+   "left": "C",
+   "paths": [
+    [
+     "G"
+    ],
+    [
+     "G",
+     "T_transpose",
+     "P",
+     "G"
+    ],
+    [
+     "G"
+    ]
+   ],
+   "right": "C",
+   "coefficient": "-1/12"
+  },
+  {
+   "path": 2,
+   "family": "endpoint",
+   "left": "R2",
+   "paths": [
+    [
+     "G"
+    ],
+    [
+     "G"
+    ],
+    [
+     "P",
+     "G"
+    ]
+   ],
+   "right": "C",
+   "coefficient": "1/12"
+  },
+  {
+   "path": 2,
+   "family": "endpoint",
+   "left": "C",
+   "paths": [
+    [
+     "G"
+    ],
+    [
+     "G"
+    ],
+    [
+     "G",
+     "P"
+    ]
+   ],
+   "right": "R2",
+   "coefficient": "1/12"
+  },
+  {
+   "path": 2,
+   "family": "split",
+   "left": "C",
+   "paths": [
+    [
+     "G"
+    ],
+    [
+     "G"
+    ],
+    [
+     "G",
+     "P",
+     "T",
+     "G"
+    ]
+   ],
+   "right": "C",
+   "coefficient": "-1/12"
+  },
+  {
+   "path": 2,
+   "family": "split",
+   "left": "C",
+   "paths": [
+    [
+     "G"
+    ],
+    [
+     "G"
+    ],
+    [
+     "G",
+     "T_transpose",
+     "P",
+     "G"
+    ]
+   ],
+   "right": "C",
+   "coefficient": "-1/12"
+  }
+ ],
+ "inputs": {
+  "A0012_schwinger_check.py": "ad6514ff6c6c6a44541bc9f1e83e469e5bd624bd68c7c52bf70278b1c12b894c",
+  "A0012_schwinger.py": "a022974c27d68420ca9a38f56c9497af7bb4d895820b48063f11dc5d73191e87",
+  "A0012_gaussian_boxes.py": "5f1113a74bc90ae07dd544cfe9f251be8d7f65a6c225a311d94a2ac17e1982cd",
+  "A0012-gaussian-boxes.json": "1936e16d822fb33383ee81b966337f0d4ce49f6049b9dd77bad6572b59da0bfb",
+  "A0004_tensor.py": "cedf31fb21e32308bcfd81fe3ca85dfe7b2f00f9baad12b7359f9a91637b4a86",
+  "A0004_vacuum.py": "719f6128698b1454430647854c1590bf0130d6e1ef41d19cfccb5629a87fb569",
+  "physical_gravitino_cut.py": "213c8a7958cd557666a42d9329719185aa7258dec4b39d0917481631f7940905",
+  "A0005-certificate.json": "99fafb1cb697d6dccc5c2821da62a03758c9c92cca4760bb4ac1844f09df8230"
+ }
+}

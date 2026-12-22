@@ -1,0 +1,34 @@
+{
+ "mark": 6,
+ "emitter": 0,
+ "theta": 1,
+ "direction": [
+  2,
+  3,
+  -1,
+  4
+ ],
+ "scales": [
+  "2",
+  "3",
+  "5",
+  "7"
+ ],
+ "same_plane_independent": [
+  31217,
+  2195
+ ],
+ "perpendicular_ordinary": [
+  0,
+  0
+ ],
+ "odd_derivative_of_longitudinal": [
+  0,
+  0
+ ],
+ "B1_perpendicular_with_threefold_trace": [
+  8434,
+  44231
+ ],
+ "perpendicular_sixfield_support": 336448
+}

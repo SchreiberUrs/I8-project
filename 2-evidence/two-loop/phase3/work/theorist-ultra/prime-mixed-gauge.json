@@ -1,0 +1,169 @@
+{
+  "counts": {
+    "tested": 1980,
+    "nonzero_value": 270,
+    "nonzero_derivative": 324,
+    "longitudinal_to_first_order": 1980
+  },
+  "examples": [
+    {
+      "p": [
+        1,
+        2,
+        3,
+        4,
+        2
+      ],
+      "w": [
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "blade": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "value": [
+        [
+          2,
+          7
+        ],
+        [
+          33,
+          7
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "slope": [
+        [
+          0,
+          9
+        ],
+        [
+          321,
+          9
+        ],
+        [
+          32,
+          7
+        ]
+      ],
+      "longitudinal": true
+    },
+    {
+      "p": [
+        1,
+        2,
+        3,
+        4,
+        2
+      ],
+      "w": [
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "blade": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "value": [
+        [
+          2,
+          3
+        ],
+        [
+          33,
+          3
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "slope": [
+        [
+          0,
+          7
+        ],
+        [
+          321,
+          7
+        ],
+        [
+          32,
+          3
+        ]
+      ],
+      "longitudinal": true
+    },
+    {
+      "p": [
+        1,
+        2,
+        3,
+        4,
+        2
+      ],
+      "w": [
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "blade": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "value": [
+        [
+          2,
+          10
+        ],
+        [
+          33,
+          10
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "slope": [
+        [
+          0,
+          5
+        ],
+        [
+          321,
+          5
+        ],
+        [
+          32,
+          10
+        ]
+      ],
+      "longitudinal": true
+    }
+  ],
+  "inputs": {
+    "prime_mixed_gauge.py": "5d16d0d485517ca1b48a79f23561fbfdc603dbeb07a148b3ff90cb707118bb55",
+    "prime_shell_transport.py": "fb594afe3cf589cb82fed3e1fa041e0fc26fd4a96375b1ee1f49ea8cca18bff0",
+    "hard_pauli.py": "353273c7b8c3469af1155414c693ce0c86f7626e8f252ff8a8d0aa666e04a7a3",
+    "hard_raw_line.py": "bc0e8309d7a3fca6c4d2c98c32051ae5de053f49ceb876080060fc5bade4d320"
+  }
+}

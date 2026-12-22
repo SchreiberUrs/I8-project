@@ -1,0 +1,1 @@
+{"strong_basis": [7, 11, 13, 14], "weak_basis": [97, 98, 100, 104], "strong_rank": 4, "weak_rank": 4, "hard_tensor_ranks": [[1, 0, 2], [0, 1, 2], [1, 1, 4], [1, -1, 4], [2, 3, 4], [-7, 4, 4]], "convention": "the hard-pair array includes the signed oriented weights in its two factors", "cpu_s": 0.0}

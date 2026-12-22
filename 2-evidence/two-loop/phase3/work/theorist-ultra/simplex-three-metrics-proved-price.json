@@ -1,0 +1,441 @@
+{
+  "input_sha256": {
+    "A0022-number-select.json": "5b29af1b0d7d645ad71413315368457dffe33066b372d65be9388708eb6b57b2",
+    "simplex-expanded-price.json": "a6df82af84aab24a09bcf194d44854ecfaf68d14088089f4d39e7c7b0e0cded3",
+    "simplex-mixed-price.json": "5683617492896b9ea4c44fe9f52263898430d0f94af4e182dbb9958ac0060dd8",
+    "simplex-metric-form-price.json": "1fdbfb77784d8d29b8b9300b47d02514d75ceba4796568067ab5c84d715a72bf",
+    "simplex-three-metrics-price.json": "cf3b0b3207cb32024af1b723e4484466b1f0136000da37daf5939855785cc34b",
+    "ward-three-graviton-orbits-16-all-65521.json": "e75e5b5554e5eb44da873ef4af38ef2cd97104961613a9df35f0f1a2ea47d903",
+    "ward-three-graviton-orbits-12-all-65521.json": "a16cd9cb97d13513e37664009ac3d901a7e590d9b247e07d2e63ab40f4de2d5a",
+    "ward-three-graviton-orbits-8-all-65521.json": "0a9251ee0d008db89ce44f58de2fa251014e3b27d65b7601a0ff37a3f35f1dc8",
+    "ward-three-graviton-orbits-4-all-65521.json": "afc686e7f47e07a5ec3a7bcc4c6d70cf78b10954a497d598611a17ab2a44d119",
+    "ward-three-gravitons-degree-0-65521.json": "142efc96c7c5aa62da4236de679b06cef65a2326533dc432d2d6b61784a3d945",
+    "A0022-fixed-parity.json": "1c589fee0b345e144034d1edd9592afdb3c5cccac9265b9085d566240f19e92f",
+    "five-three-merger-species.json": "4e08d308e6d2bb6fa34bcdaf338c9536ce2efddbd213d4984310e969c63b15c1",
+    "simplex_dictionary_allocation.py": "081ecd131c964558efca462dad69e251ef2625c01978586a3af7d0b938899eb0"
+  },
+  "cells": [
+    {
+      "rank": 3,
+      "weight": 10,
+      "second": 0,
+      "rows": 22,
+      "per_row": 132266980.83449265,
+      "old_cell": 132266980.83449265,
+      "offer": [
+        287294033.44320315,
+        "fixed-H",
+        0,
+        "5,4,0",
+        [
+          -4,
+          -4,
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          -2
+        ]
+      ],
+      "saving_from_memo64": 0.0
+    },
+    {
+      "rank": 3,
+      "weight": 8,
+      "second": 0,
+      "rows": 990,
+      "per_row": 481306573.96034896,
+      "old_cell": 481306573.96034896,
+      "offer": [
+        557390790.910229,
+        "fixed-H+1C",
+        2,
+        "2,5,2",
+        [
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          -2,
+          -2,
+          -3,
+          -3
+        ]
+      ],
+      "saving_from_memo64": 0.0
+    },
+    {
+      "rank": 3,
+      "weight": 6,
+      "second": 4,
+      "rows": 1612,
+      "per_row": 581073376.8496084,
+      "old_cell": 581073376.8496084,
+      "offer": [
+        767874329.8099406,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          -2,
+          0,
+          0
+        ]
+      ],
+      "saving_from_memo64": 0.0
+    },
+    {
+      "rank": 3,
+      "weight": 6,
+      "second": 0,
+      "rows": 42792,
+      "per_row": 588116050.1034067,
+      "old_cell": 588116050.1034067,
+      "offer": [
+        767874329.8099406,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          -2,
+          0,
+          0
+        ]
+      ],
+      "saving_from_memo64": 0.0
+    },
+    {
+      "rank": 3,
+      "weight": 4,
+      "second": 0,
+      "rows": 564009,
+      "per_row": 684605014.3767352,
+      "old_cell": 684605014.3767352,
+      "offer": [
+        848401336.1034932,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          0,
+          0,
+          2
+        ]
+      ],
+      "saving_from_memo64": 0.0
+    },
+    {
+      "rank": 3,
+      "weight": 2,
+      "second": 0,
+      "rows": 886438,
+      "per_row": 723691919.9218507,
+      "old_cell": 723691919.9218507,
+      "offer": [
+        894973163.197103,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "saving_from_memo64": 0.0
+    },
+    {
+      "rank": 4,
+      "weight": 4,
+      "second": 0,
+      "rows": 238762,
+      "per_row": 776802241.5002241,
+      "old_cell": 776802241.5002241,
+      "offer": [
+        948993882.3046131,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          0,
+          0,
+          2
+        ]
+      ],
+      "saving_from_memo64": 0.0
+    },
+    {
+      "rank": 4,
+      "weight": 2,
+      "second": 0,
+      "rows": 454568,
+      "per_row": 819062112.8287106,
+      "old_cell": 819062112.8287106,
+      "offer": [
+        999879361.2982798,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "saving_from_memo64": 0.0
+    },
+    {
+      "rank": 5,
+      "weight": 2,
+      "second": 0,
+      "rows": 287811,
+      "per_row": 2504558701.020901,
+      "old_cell": 2504558701.020901,
+      "offer": [
+        2636307950.29979,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "saving_from_memo64": 0.0
+    },
+    {
+      "rank": 6,
+      "weight": 8,
+      "second": 0,
+      "rows": 48,
+      "per_row": 3473685342.993162,
+      "old_cell": 3473685342.993162,
+      "offer": [
+        3473685342.993162,
+        "fixed-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          -2,
+          -2,
+          -2
+        ]
+      ],
+      "saving_from_memo64": 0.0
+    },
+    {
+      "rank": 6,
+      "weight": 6,
+      "second": 0,
+      "rows": 4164,
+      "per_row": 3795321875.226377,
+      "old_cell": 4357316495.502783,
+      "offer": [
+        3795321875.226377,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          -2,
+          0,
+          0
+        ]
+      ],
+      "saving_from_memo64": 2340145598830.9536
+    },
+    {
+      "rank": 7,
+      "weight": 6,
+      "second": 0,
+      "rows": 49,
+      "per_row": 3795321875.226377,
+      "old_cell": 4357316495.502783,
+      "offer": [
+        3795321875.226377,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          -2,
+          0,
+          0
+        ]
+      ],
+      "saving_from_memo64": 27537736393.543884
+    },
+    {
+      "rank": 6,
+      "weight": 4,
+      "second": 0,
+      "rows": 59608,
+      "per_row": 4043282351.360041,
+      "old_cell": 4720363703.199102,
+      "offer": [
+        4043282351.360041,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          -2,
+          2,
+          2
+        ]
+      ],
+      "saving_from_memo64": 40359465220422.766
+    },
+    {
+      "rank": 7,
+      "weight": 4,
+      "second": 0,
+      "rows": 1000,
+      "per_row": 4043282351.360041,
+      "old_cell": 4720363703.199102,
+      "offer": [
+        4043282351.360041,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          -2,
+          2,
+          2
+        ]
+      ],
+      "saving_from_memo64": 677081351839.0613
+    },
+    {
+      "rank": 6,
+      "weight": 2,
+      "second": 0,
+      "rows": 201435,
+      "per_row": 4191425580.9224186,
+      "old_cell": 4890243527.1712885,
+      "offer": [
+        4191425580.9224186,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "saving_from_memo64": 140766393002641.1
+    },
+    {
+      "rank": 7,
+      "weight": 2,
+      "second": 0,
+      "rows": 3434,
+      "per_row": 4191425580.9224186,
+      "old_cell": 4890243527.1712885,
+      "offer": [
+        4191425580.9224186,
+        "fixed-two-negative-H",
+        0,
+        "3,6,0",
+        [
+          -4,
+          -4,
+          4,
+          -2,
+          -2,
+          -2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "saving_from_memo64": 2399740827418.619
+    }
+  ],
+  "previous_lower": 3639319206719085.5,
+  "new_lower": 3452748842981540.0,
+  "periods": 5735420261647.422,
+  "upper": 97972710564552.16,
+  "total": 3556456973807739.5,
+  "saving_from_memo64": 186570363737545.5
+}

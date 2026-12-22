@@ -1,0 +1,74 @@
+{
+  "audit_imports": "E0006_b_audit.py has no project imports",
+  "certificate_sha256": "3ee24b511ad9832558bae7c0a05a2bbe6ef95cd3fdf8d19de9a8ef4af5f83c96",
+  "comparison_texts_at_capture": {
+    "loop/two-loop-C/outbox/REPORT-C-0005.md": "9dafab77c8d30ddb9cacf06a2fc3e4000db0e0d2709a32c878fc7e14b4945914",
+    "loop/two-loop-C/outbox/REPORT-C-0006.md": "acaebfb1e39c3321ba423bdc40727d83f09e9cc1d13c4b8d870c38fa9e2d2aea",
+    "loop/two-loop-E/inbox/INSTR-E-0006.md": "118c323b3b64fbae3ed0e5a09b9ce62ca8d5defcc9f0d476adf3d756cbb063da",
+    "loop/two-loop-E/outbox/NOTE-E-0006-1.md": "50c68cb38f7bb137d52faf4f36af9b335defc628dc0734bcf4b52e6ef398c375",
+    "loop/two-loop-E/outbox/NOTE-E-0006-2.md": "3548e47e3addb0db7717921b9528023b47f290b3cb157905ddf46e80cd70d5f3",
+    "loop/two-loop-E/outbox/NOTE-E-0006-3.md": "4742436434801f762ff6b4fb7fe4270d56360ac3ace80251b85fd344643e76ec",
+    "loop/two-loop-E/outbox/NOTE-E-0006-4.md": "290882853a39621e41e5820a23e0121bc7736ba4b550585d4a5f9f598600621e",
+    "loop/two-loop-E/outbox/REPORT-E-0005.md": "0ca77e4d7af4783bd8c404c1d7478681e132d456089a1322a8305d7f225cba5b",
+    "loop/two-loop-E/work/E0005-inputs.json": "d32b75f1f656ef841990cc00a0adcc8c4fb9ae7ce7014770fe71c6ad7d145d81",
+    "work/fable/ck-measure/fable-ck-measure/REPORT-ck-measure.md": "dfe21dd98d0015947a5d2d8cf4779fa3d104c3ebd6acc2b90c8e04f193f11918",
+    "work/paper3/src/sec-equation.tex": "586ec76af7d3b385d20f65de4698cb43dc174d4ce546725ac0a5b4844cda7a75"
+  },
+  "computational_inputs": {
+    "loop/two-loop-E/work/E0006_b_audit.py": "ff5088cab62282c8a4c1892f69520c478d45d9567f8b314703ed8977f87a56af",
+    "loop/two-loop-E/work/E0006_forests.py": "ba52772019358331a6dbe64a715a1f9dc2ad1fee928a227d973b5827d7d6cd77",
+    "loop/two-loop-E/work/E0006_full_indices.py": "d782b1c40bfd7d991575e5371d535b3657bfc60303c929f7f7441f393b538fe3",
+    "loop/two-loop-E/work/E0006_horizontal.py": "7b84bf3778468b7478a17c888759326cf73db81f1ebd5655264bcf7bbd908c70",
+    "loop/two-loop-E/work/E0006_marked.py": "a3ddbbf43fea9be3fe2c12ddaa5bf5f4c3f3384e586b0f6b29e35d9f279a7ea8",
+    "loop/two-loop-E/work/E0006_replay.py": "b45a3d43be7380c26d0a308500e0ae1c6d12372c25a5357f4732989624822ac4"
+  },
+  "runtime_at_capture": {
+    "numpy": "2.3.5",
+    "python": "3.12.14"
+  },
+  "schema": 1,
+  "versioned_primary_inputs": {
+    "pdf/1001.0112v1": {
+      "bytes": 268417,
+      "scope": "canonical BV cubic and local source",
+      "sha256": "da008f693dea7ef80c1e75e0f6c3ff9ce29e87efab7f09fb35e03934f0f05826",
+      "url": "https://arxiv.org/pdf/1001.0112v1"
+    },
+    "pdf/1212.5175v2": {
+      "bytes": 596553,
+      "scope": "CK torsion, b requirement, square caveat and double boxes",
+      "sha256": "a9b623d1e5150dc9fdf581400be157c38fe06b839c4abf2734287136d530bc06",
+      "url": "https://arxiv.org/pdf/1212.5175v2"
+    },
+    "pdf/1412.5983v3": {
+      "bytes": 397903,
+      "scope": "Karlsson first check of nilpotence and UV placement",
+      "sha256": "3a0ead046ea13736d22aeea43b322a8306aa58cc95b68847e0560ce423284343",
+      "url": "https://arxiv.org/pdf/1412.5983v3"
+    },
+    "pdf/2305.19898v1": {
+      "bytes": 222453,
+      "scope": "physical Harnad-Shnider three-form wave, (4.30)",
+      "sha256": "0c6666d26c3ad3f715bb57600963de03b308e670b841170fb67d5ee682687234",
+      "url": "https://arxiv.org/pdf/2305.19898v1"
+    },
+    "src/1001.0112v1": {
+      "bytes": 152439,
+      "scope": "canonical RMR and T identity, (3.3)-(3.6), (A.6), Appendix B",
+      "sha256": "3a336bb229123da15da64c121f7620af6f3fd4e8a76377b1cbdbd8956b1dd525",
+      "url": "https://arxiv.org/src/1001.0112v1"
+    },
+    "src/1212.5175v2": {
+      "bytes": 175954,
+      "scope": "CK b0,b1 and normalized pair alternation (2.30)-(2.31)",
+      "sha256": "ee8f84e038b5c57d27da9a95f3b0f82dce1e2de580e06ee4aaf66c085df4d5db",
+      "url": "https://arxiv.org/src/1212.5175v2"
+    },
+    "src/1412.5983v3": {
+      "bytes": 151147,
+      "scope": "independent Karlsson b0,b1 (4.4a) including both N currents",
+      "sha256": "cc7067fb505d3ac8d2545253d76242fec198d667c9f6198cf37d4c8e6dc945fc",
+      "url": "https://arxiv.org/src/1412.5983v3"
+    }
+  }
+}

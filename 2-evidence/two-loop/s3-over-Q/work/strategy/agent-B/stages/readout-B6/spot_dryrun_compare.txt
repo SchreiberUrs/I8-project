@@ -1,0 +1,9 @@
+# step 3a: the dry-run units of 22 November (stages/dryrun/, another machine) against the S3 output files, number by number
+s3_0_0000_003.npz : placements 480 ; numerators 4024320 ; non-zero sums 520 of 524 ; EQUAL: True
+s3_0_0023_013.npz : placements 0 ; numerators 0 ; non-zero sums 0 of 524 ; EQUAL: True
+s3_1_0000_000.npz : placements 480 ; numerators 4024320 ; non-zero sums 524 of 524 ; EQUAL: True
+s3_1_0073_005.npz : placements 0 ; numerators 0 ; non-zero sums 0 of 524 ; EQUAL: True
+s3_2_0061_000.npz : placements 480 ; numerators 4024320 ; non-zero sums 524 of 524 ; EQUAL: True
+s3_3_0000_000.npz : placements 372 ; numerators 3118848 ; non-zero sums 516 of 524 ; EQUAL: True
+s3_4_0000_000.npz : placements 336 ; numerators 2817024 ; non-zero sums 504 of 524 ; EQUAL: True
+all equal: True

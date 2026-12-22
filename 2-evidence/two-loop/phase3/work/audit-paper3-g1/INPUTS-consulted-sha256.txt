@@ -1,0 +1,11 @@
+# SHA-256 of files read in place (not copied) during the G1 audit, 2026-11-19T17:18Z
+72a77ed56311584420deba896a494e795dfa82f571ee13157717606ac374eb50  I8/2-evidence/two-loop/TWO-LOOP-STAGE1.md
+01d7c8962ac4d76b42d19b5c3d4e9cf20038540bf5149015b448b9db363ace93  I8/2-evidence/provenance/collab/classification/CLASSIFICATION.md
+d55b04f33869b5eb9eb149c428cfb4d02b554d7e6256218bc7531a84be0d4d53  I8/1-papers/src/order-two/main.tex
+ef1f56d9eb10d93a0a87ff0d457de473ca72c1a47e1e4676b5837d1806365e38  I8/1-papers/src/order-two/appendices/first-order.tex
+3242bdc2f9b9b14e30ce5694f1003d9fb2534645febe4b3093b88ce639890e45  I8/1-papers/src/order-three/classification.tex
+611a86ee3eea7d441842e85baf59cf720fe7bde43c79c55712a121cfc6397388  I8/1-papers/I8-order-two-paper.pdf
+f32d95aa14dde8222b1f4d00ffe1c82a2a71a7f965a7ce6cd85de3229b42c7e4  I8/1-papers/I8-order-three-paper.pdf
+33ce05e674af3264599514a2e835b4e502a64e1d5512133be67c6610c89f887c  I8-workspace/work/audit-two-loop-strategy/literature/Bern-et-al.pdf
+bce42ce3d7d98b73c12bc6bffaba3377d17798ad753f6cfb18a3866a5ca58171  I8-workspace/work/paper3/src/sec-intro.tex
+7f2f9275db40314853ec3aabb697d28d613b14b8e0c7220661adba14fc0a0d58  I8-workspace/work/paper3/CLAIMS-additions.yaml

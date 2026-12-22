@@ -1,0 +1,5 @@
+1b-gauge-plane2 | plane = 0 | ambient = 1327104*epsilon*(4*epsilon - 77)/((epsilon - 6)*(epsilon - 5)) | ambient/eps at 0 = -17031168/5
+1b-gauge-plane2 | plane = 0 | ambient = -331776*epsilon*(32*epsilon + 1339)/((epsilon - 6)*(epsilon - 5)) | ambient/eps at 0 = -74041344/5
+1b-control-nongauge-plane2 | plane = -18432*(2788*epsilon**2 - 29378*epsilon + 75339)/((epsilon - 6)*(epsilon - 5)) | ambient = 18432*(1056*epsilon**2 - 17891*epsilon - 75339)/((epsilon - 6)*(epsilon - 5)) | ambient/eps at 0 = -oo
+1c-mutation-wsign-gauge-plane1 | plane = -182919168/5 | ambient = -27648*(651*epsilon**2 - 12433*epsilon + 39696)/((epsilon - 6)*(epsilon - 5)) | ambient/eps at 0 = -oo
+post sha256: 5245446f180fa11d27e697f7b1a11bf2f7bfbf285d03de5966f7fa41621e8546

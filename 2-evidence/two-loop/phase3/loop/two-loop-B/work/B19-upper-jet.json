@@ -1,0 +1,302 @@
+{
+  "all_orientations": [
+    {
+      "axis": 0,
+      "charged_metric_degrees": [
+        0,
+        1
+      ],
+      "charged_momentum_degrees": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "charged_three_form_degrees": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "axis": 1,
+      "charged_metric_degrees": [
+        0,
+        1
+      ],
+      "charged_momentum_degrees": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "charged_three_form_degrees": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "axis": 2,
+      "charged_metric_degrees": [
+        0,
+        1
+      ],
+      "charged_momentum_degrees": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "charged_three_form_degrees": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "axis": 3,
+      "charged_metric_degrees": [
+        0,
+        1
+      ],
+      "charged_momentum_degrees": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "charged_three_form_degrees": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "axis": 4,
+      "charged_metric_degrees": [
+        0,
+        1
+      ],
+      "charged_momentum_degrees": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "charged_three_form_degrees": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "axis": 5,
+      "charged_metric_degrees": [
+        0,
+        1
+      ],
+      "charged_momentum_degrees": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "charged_three_form_degrees": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "axis": 6,
+      "charged_metric_degrees": [
+        0,
+        1
+      ],
+      "charged_momentum_degrees": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "charged_three_form_degrees": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "axis": 7,
+      "charged_metric_degrees": [
+        0,
+        1
+      ],
+      "charged_momentum_degrees": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "charged_three_form_degrees": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  "common_neutral_fields": 8,
+  "method": "polynomial first-chart boost to fixed n and exact Taylor division over Q",
+  "one_charge_unit_masses_at_zero": 254,
+  "physical_nine_field_checks": [
+    {
+      "fixture": 0,
+      "mass_coefficients": [
+        "-8/483",
+        "0",
+        "8/483"
+      ],
+      "merged": 0,
+      "numerator_over_mass_even_coefficients": [
+        "0",
+        "0",
+        "-2444/145805625",
+        "15840887/17107860000",
+        "-8809516637/547451520000"
+      ],
+      "orientation": 0,
+      "principal_read": "-92441/27878400"
+    },
+    {
+      "fixture": 0,
+      "mass_coefficients": [
+        "32/345",
+        "0",
+        "-722/345"
+      ],
+      "merged": 2,
+      "numerator_over_mass_even_coefficients": [
+        "0",
+        "0",
+        "1711/32660460000",
+        "-32473717/5748240960000",
+        "9010408721/91971855360000"
+      ],
+      "orientation": 1,
+      "principal_read": "-172831/8499814400"
+    },
+    {
+      "fixture": 0,
+      "mass_coefficients": [
+        "16/805",
+        "0",
+        "-16/805"
+      ],
+      "merged": 5,
+      "numerator_over_mass_even_coefficients": [
+        "0",
+        "0",
+        "1917/101832500",
+        "-2191029/1629320000",
+        "25658841/814660000"
+      ],
+      "orientation": 1,
+      "principal_read": "144423/17036800"
+    }
+  ],
+  "plane_normal": {
+    "4": -1,
+    "9": 1
+  },
+  "principal_top": "3/1408",
+  "required_regular_x_degrees": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "scale": "88/2503",
+  "smallest_absolute_mass": "8/2415",
+  "target": "88/2503",
+  "top_even_coefficients": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "3/1408"
+  ],
+  "universal_maximum_pole_order_in_z": 5
+}

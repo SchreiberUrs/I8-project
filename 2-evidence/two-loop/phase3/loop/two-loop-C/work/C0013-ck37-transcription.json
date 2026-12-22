@@ -1,0 +1,87 @@
+{
+ "prime": 1048573,
+ "projector": [
+  {
+   "seed": 11,
+   "SIG": 1,
+   "idempotent": true,
+   "rank": 23,
+   "ntangent": 23,
+   "identity_on_tangent": true,
+   "image_of_1mP_in_span_gfb": true,
+   "alpha_nonzero": true,
+   "beta_nonzero": true
+  },
+  {
+   "seed": 12,
+   "SIG": 1,
+   "idempotent": true,
+   "rank": 23,
+   "ntangent": 23,
+   "identity_on_tangent": true,
+   "image_of_1mP_in_span_gfb": true,
+   "alpha_nonzero": true,
+   "beta_nonzero": true
+  },
+  {
+   "seed": 11,
+   "SIG": -1,
+   "idempotent": false,
+   "rank": 32,
+   "ntangent": 23,
+   "identity_on_tangent": true,
+   "image_of_1mP_in_span_gfb": true,
+   "alpha_nonzero": true,
+   "beta_nonzero": true
+  },
+  {
+   "seed": 12,
+   "SIG": -1,
+   "idempotent": false,
+   "rank": 32,
+   "ntangent": 23,
+   "identity_on_tangent": true,
+   "image_of_1mP_in_span_gfb": true,
+   "alpha_nonzero": true,
+   "beta_nonzero": true
+  }
+ ],
+ "translation": [
+  {
+   "seed": 21,
+   "eps": 1,
+   "SIG": 1,
+   "pure": false
+  },
+  {
+   "seed": 21,
+   "eps": 3,
+   "SIG": 1,
+   "pure": false
+  },
+  {
+   "seed": 22,
+   "eps": 1,
+   "SIG": 1,
+   "pure": false
+  },
+  {
+   "seed": 22,
+   "eps": 3,
+   "SIG": 1,
+   "pure": false
+  },
+  {
+   "seed": 23,
+   "eps": 1,
+   "SIG": 1,
+   "pure": false
+  },
+  {
+   "seed": 23,
+   "eps": 3,
+   "SIG": 1,
+   "pure": false
+  }
+ ]
+}

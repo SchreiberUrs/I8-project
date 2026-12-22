@@ -1,0 +1,16 @@
+{
+ "prime": 1048573,
+ "pin": "1",
+ "m4_t5": {
+  "degN": 6,
+  "degD": 6,
+  "order_at_0": -3,
+  "leading": 957701
+ },
+ "E1_t5": {
+  "degN": 7,
+  "degD": 7,
+  "order_at_0": -4,
+  "leading": 385396
+ }
+}

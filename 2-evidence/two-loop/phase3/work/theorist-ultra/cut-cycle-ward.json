@@ -1,0 +1,65 @@
+{
+  "released": {
+    "8": {
+      "edge_circulation_checks": 26,
+      "nonzero_mismatches": 19
+    },
+    "9": {
+      "edge_circulation_checks": 26,
+      "nonzero_mismatches": 19,
+      "linear_coefficients": [
+        "-22",
+        "58",
+        "0"
+      ],
+      "binary_resultant_discriminant": "6400"
+    },
+    "7": {
+      "edge_circulation_checks": 26,
+      "nonzero_mismatches": 16
+    },
+    "10": {
+      "edge_circulation_checks": 26,
+      "nonzero_mismatches": 19
+    }
+  },
+  "seven_in_three": {
+    "8": {
+      "edge_circulation_checks": 26,
+      "nonzero_mismatches": 21
+    },
+    "9": {
+      "edge_circulation_checks": 26,
+      "nonzero_mismatches": 21,
+      "linear_coefficients": [
+        "-22",
+        "58",
+        "0"
+      ],
+      "binary_resultant_discriminant": "6400"
+    },
+    "7": {
+      "edge_circulation_checks": 26,
+      "nonzero_mismatches": 22
+    }
+  },
+  "six_in_two": {
+    "7": {
+      "edge_circulation_checks": 26,
+      "nonzero_mismatches": 20
+    },
+    "8": {
+      "edge_circulation_checks": 26,
+      "nonzero_mismatches": 20
+    },
+    "6": {
+      "edge_circulation_checks": 26,
+      "nonzero_mismatches": 20
+    }
+  },
+  "sha256": {
+    "holomorphic-cut-socle.json": "e85245a350f4a5c5f32136bd8c0caad6d65341e452773a9c0ef16afb55fd8b99",
+    "cut_cycle_ward.py": "9dbf87d6616ecb7f1f5b7d9df03f79b762974740c3b8c0de39fb083c6a99ce82",
+    "holomorphic_cut_socle.py": "da3a6b0ed9093d6842a10774b58bf4e732dcd18275f1e1f7ba21feb78aa7b05b"
+  }
+}

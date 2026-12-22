@@ -1,0 +1,97 @@
+{
+  "rank": 8,
+  "proper_inverse_masses": [
+    25,
+    133,
+    133,
+    223,
+    37,
+    37,
+    1,
+    -17,
+    37,
+    91,
+    127,
+    163,
+    -5,
+    -59,
+    -59,
+    -131
+  ],
+  "nonzero_by_subset": [
+    [
+      0,
+      66
+    ],
+    [
+      1,
+      507
+    ],
+    [
+      2,
+      503
+    ],
+    [
+      3,
+      490
+    ],
+    [
+      4,
+      488
+    ],
+    [
+      5,
+      4216
+    ],
+    [
+      6,
+      4171
+    ],
+    [
+      7,
+      4232
+    ],
+    [
+      8,
+      493
+    ],
+    [
+      9,
+      4230
+    ],
+    [
+      10,
+      4178
+    ],
+    [
+      11,
+      4233
+    ],
+    [
+      12,
+      490
+    ],
+    [
+      13,
+      4234
+    ],
+    [
+      14,
+      4226
+    ],
+    [
+      15,
+      4356
+    ]
+  ],
+  "open_transitions": 65,
+  "full_ordered_flags": 75,
+  "Liedensity_Ward_entire_symmetric_tensors": 176,
+  "nonzero_entries": 41113,
+  "free_gauge_symbol_inputs": 132,
+  "reverse_full_propagator_components": 4356,
+  "coefficient_digest": "73b0600800af6a9eacc2e30c6ea8607bab105c66bfe72dc494b8f03af665d5c5",
+  "first_direction_seconds": 0.9060914000147022,
+  "seconds": 2.1207992999989074,
+  "units": "Einstein-Hilbert Hessian of the lower-index metric, linear flat de Donder gauge, normalized positive Dyson factor 2 Pi delta(sqrt(g) G)/D. All background derivatives and determinant factors included."
+}

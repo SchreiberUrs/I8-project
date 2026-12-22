@@ -1,0 +1,31 @@
+{
+  "prime": 1048573,
+  "t": 5,
+  "vertices": [
+    1,
+    2,
+    3
+  ],
+  "kinematics_seed": 4711,
+  "eps_seed": 99,
+  "external_probe_seed": 4321,
+  "E1_shared_kernel_control": [
+    1017687,
+    1017687
+  ],
+  "rank_limit": 23,
+  "epsilon_rank": 15,
+  "E3_classes_normalized": {
+    "1": [
+      59191,
+      1042051
+    ],
+    "2": [
+      59191,
+      1042051
+    ]
+  },
+  "coordinate_constant": 52669,
+  "coordinate_order": 0,
+  "scope": "rank-one S-side, chosen orbit chart, before physical theta factor"
+}

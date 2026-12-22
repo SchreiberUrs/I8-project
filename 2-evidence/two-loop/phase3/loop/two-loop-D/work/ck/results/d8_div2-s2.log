@@ -1,0 +1,4 @@
+validations {"valid_w_kl": {"kl": [0, 9], "div": 0, "zero": true, "tangent": true}, "valid_a_lambda_w_kl": {"div": 566023, "predicted": 566023, "match": true}, "euler": {"div_S1": "16", "div_S2": "16", "tangent": true}} 43.2
+b1 {'div': 0, 'zero': True, 'tangent': True, 'seconds': 19.7}
+b2 S1 32 True 81.1
+b2 S2 agrees True 78.9

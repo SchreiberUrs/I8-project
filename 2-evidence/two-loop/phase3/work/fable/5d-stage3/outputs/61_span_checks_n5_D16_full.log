@@ -1,0 +1,6 @@
+n = 5, D0 = 16, R-charge 0
+(b) orbit reduction against the full monomial list (ghost eps_1 patterns)
+  ghost 0    (0, 0, 2, 2, 2): 3300 monomials, rank reduced = 94, rank full = 94, rank [reduced | full] = 94   same space
+  ghost 0    (0, 1, 1, 2, 2): 29098 monomials, rank reduced = 959, rank full = 959, rank [reduced | full] = 959   same space
+  ghost 0    (1, 1, 1, 1, 2): 264292 monomials, rank reduced = 570, rank full = 570, rank [reduced | full] = 570   same space
+ALL CHECKS PASSED

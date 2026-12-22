@@ -1,0 +1,24 @@
+$ cd work/audit-two-loop-strategy && /usr/bin/python3 -B -X utf8 audit_plane_contact.py
+# exit 0, 0.3 s
+--- stdout ---
+{
+  "nine_plane_regular_contact": true,
+  "samples_epsilon_bosonic_rigid_mod65537": [
+    [
+      1,
+      26608,
+      38929
+    ],
+    [
+      0,
+      43987,
+      21550
+    ]
+  ],
+  "ordinary_factorization_roots_avoiding_Gram": 501,
+  "Gram_field_degree": 9,
+  "finite_Gram_residue_sum_equals_infinity_coefficient_Q": true
+}
+
+--- stderr ---
+

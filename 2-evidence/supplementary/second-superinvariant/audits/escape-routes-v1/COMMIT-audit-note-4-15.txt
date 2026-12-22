@@ -1,0 +1,4 @@
+6408178ff3a8b9b5cfb1ee891db897b36ce55dc99ffc1d9f564323c03ac8f34f  AUDIT-note-4-15.md
+0bb2dff983d73437eb2fab2efb639ca38308ccf865991bb8c855bfe44e4b6ee1  FINDING-001-note-sources.md
+95d2386cb95a2bd5c0fa15d369d2fd91b9f674cd5f8a45beb298cc1c33b28c41  FINDING-002-note-locality.md
+baa166502fcea71cde959efc7211061f01e03a14e9b7d6185e4cd078a8adb875  FINDING-003-note-scope.md

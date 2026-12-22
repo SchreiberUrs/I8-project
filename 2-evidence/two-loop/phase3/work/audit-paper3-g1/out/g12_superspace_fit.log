@@ -1,0 +1,11 @@
+X metric a= -21/4 b= -1470 residual on check configs: [Fraction(0, 1), Fraction(0, 1)]
+X form a= 0 b= -525 residual on check configs: [Fraction(0, 1), Fraction(0, 1)]
+Y metric a= -1113 b= 19446 residual on check configs: [Fraction(0, 1), Fraction(0, 1)]
+Y form a= 0 b= 6930 residual on check configs: [Fraction(0, 1), Fraction(0, 1)]
+Z metric a= 105 b= -1890 residual on check configs: [Fraction(0, 1), Fraction(0, 1)]
+Z form a= 0 b= -2625 residual on check configs: [Fraction(0, 1), Fraction(0, 1)]
+metric ratios mine/table: [Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1)]
+form ratios mine/table: [None, Fraction(1, 1), None, Fraction(1, 1), None, Fraction(1, 1)]
+L metric (Fraction(-11823, 2), Fraction(210, 1)) L form (Fraction(0, 1), Fraction(0, 1))
+M metric (Fraction(525, 4), Fraction(5460, 1)) M form (Fraction(0, 1), Fraction(0, 1))
+det(L,M) = -64608705/2

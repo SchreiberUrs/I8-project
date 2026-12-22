@@ -1,0 +1,20 @@
+{
+  "all_physical_polarization_generators": 24,
+  "full_fibre_matrix_comparisons": [
+    144,
+    144,
+    144,
+    252
+  ],
+  "all_actual_signed_neutral_coordinates_checked": 1848,
+  "linear_span_dimension": 20,
+  "inputs": {
+    "B10_library_recheck.py": "907d883a29d5bb77f06191313f6b5dd71b761198523303abfebdab9f6a079a72",
+    "B10-neutral-library.json": "42df1ccf478149423a2996430a2d538197c52408020d6957963785cff43f8f37",
+    "B10_neutral_library.py": "6e4d7c55cb0c4f552c5365f715511c876ea4fa5368a2ba7a455b90b005450cec",
+    "D9-ordinary-ten-wave.zip": "a4d3649c7eb9e4678d8a3c737086c4b1f517c87d8d658075f2c136410dfac4be",
+    "order3-centered-separation.zip": "32f7c29126fba5b1ecacf816a117a83278af0cb06d000e59bfcbe4e9fbf88a83",
+    "D2-audit.zip": "a8e33ba712707e702e066a89f388e53eb6df6483f5c804991374a006b2b72577",
+    "A2-clifford-lab.py": "298369dc2f6f48a52cf299d0b3fc49b68a2a2e3d25faacf8fc88974d16c325ff"
+  }
+}

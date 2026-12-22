@@ -1,0 +1,1 @@
+{"prime": 1009, "raising_rank": 925, "rows": [{"shape": [2, -1, -1], "highest_support": 1764, "contraction_support": 680, "mask": 267512, "coefficient": 1005}, {"shape": [1, 1, -2], "highest_support": 1764, "contraction_support": 680, "mask": 268906, "coefficient": 1005}]}

@@ -1,0 +1,85 @@
+{
+  "finite_ambient_minus_plane": [
+    "-353/14938298575200",
+    "404011/17155142083759680",
+    "6871/171551420837596800"
+  ],
+  "finite_ambient_minus_projected": [
+    "-907/28252869044400",
+    "258299/8873349353668800",
+    "154057/102930852502558080"
+  ],
+  "finite_projected_minus_plane": [
+    "11/1298333642400",
+    "-9289/1670955397768800",
+    "-1217/835477698884400"
+  ],
+  "integer_complement_exterior_checks": [
+    [
+      0,
+      9596160,
+      14757120
+    ],
+    [
+      1,
+      16504320,
+      37578240
+    ],
+    [
+      2,
+      18525360,
+      41973120
+    ],
+    [
+      4,
+      55500480,
+      76608000
+    ],
+    [
+      0,
+      186168640,
+      417616080
+    ],
+    [
+      1,
+      263719680,
+      661853360
+    ],
+    [
+      2,
+      285207440,
+      707298480
+    ],
+    [
+      4,
+      640988320,
+      1088263120
+    ]
+  ],
+  "integer_rank_Wishart_controls": [
+    4,
+    6,
+    16,
+    4,
+    10,
+    4,
+    100,
+    4
+  ],
+  "nonzero_covariance_packets": [
+    24,
+    2453
+  ],
+  "ordinary_poles": [
+    "-49/399272496480",
+    "7/70459852320",
+    "7/598908744720"
+  ],
+  "placements": [
+    "same edge",
+    "different edges",
+    "six plus six with -1/12"
+  ],
+  "rule": "A5 bars every coordinate CS index. Maxwell carries the full field metric and the full derivative momentum. In the common frame only strict barred CS Gram factors see exactly ten directions perpendicular to p; the derivative complement has dimension -2 epsilon. Longitudinal form propagator contributions vanish by each adjacent exterior vertex.",
+  "units": "pi*(p^2)^10 times the two TT volume marks and the stripped CJS factors of A5"
+}

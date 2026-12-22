@@ -1,0 +1,68 @@
+{
+ "physical_parallel_star_coefficients": {
+  "16777023": "1/6",
+  "16777167": "1/6",
+  "16777203": "1/6",
+  "16777212": "1/6"
+ },
+ "ordinary_endpoint": [
+  {
+   "high": 16777215,
+   "coefficient": "1",
+   "words": [
+    169,
+    169,
+    169,
+    169
+   ]
+  },
+  {
+   "high": 16777023,
+   "coefficient": "1/6",
+   "words": [
+    169,
+    169,
+    169,
+    165
+   ]
+  },
+  {
+   "high": 16777167,
+   "coefficient": "1/6",
+   "words": [
+    169,
+    169,
+    165,
+    169
+   ]
+  },
+  {
+   "high": 16777203,
+   "coefficient": "1/6",
+   "words": [
+    169,
+    165,
+    169,
+    169
+   ]
+  },
+  {
+   "high": 16777212,
+   "coefficient": "1/6",
+   "words": [
+    165,
+    169,
+    169,
+    169
+   ]
+  }
+ ],
+ "physical_trace_over_seven": "7 copies of unit parallel channel when the low contour stays in the original four-plane",
+ "inputs": {
+  "A0011_3330_normal_unit.py": "ac2723eab77c42b988c02854db8e8e7095f0a617d870445094356d0157b33786",
+  "B7-3330-high.json": "07d423e165333a5cb10070c93af314bbdd0d59f36586dc32a7dfcc04d02fb793",
+  "B6_unit_3321.py": "0cdfd0e597fd78606df677f5626e5a49cb8b8a13caa596c4cc1a244e9f869df3",
+  "B7_small_velocity.py": "02dc84232040ad7c6e38c9bd2f38172093d99e37a059a1c3d64ce493153d5698",
+  "A0011-normal-metric.json": "9410876bd97e221e7e89e0bd4590eb494cf44f05d8ded1f421a0246f09f76a15"
+ }
+}

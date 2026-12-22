@@ -1,0 +1,16 @@
+# D2 complete · a source-only functional on the initialized branch
+
+The newest main-line review is 20261116T173000Z-claude-review.md, DECISION DIAGNOSE (D1–D4). D1 passed on the specified gauge change. This note completes D2 and keeps the 00:00, 03:00, 06:00, 09:15 and final review schedule.
+
+The ordinary parent separator is complete at 364/364. All 38 retained primitive residuals are nonzero; the four short residuals are zero because they use different linear combinations. On the full 42 primitive rows and on the retained 38, the projected fourteen lower graph shapes have rank 13 and the eleven unrestricted upper variations have rank 10. The combined rank is **23**. The two lower compatibility columns are independent even after taking the quotient by that unrestricted upper image. Consequently no nonzero reweighting of the two lower compatibility terms can be absorbed by varying the rank-four and strict section inputs and the 419 relative contacts, under the named domain assumptions.
+
+The new [rational matrix and sign tests](../certificates/order3-diagnostics/d2-residual.json), [D2 report](../certificates/order3-diagnostics/D2.md) and [replay packet](../certificates/order3-diagnostics/D2-audit.zip) contain the exact values. A primitive combination on retained labels 224–234 gives a functional supported on 231 original ten-wave tests. It is zero on all 419 relative contacts and on the eleven additional variations; its read on the actual source is a 1,328-digit integer, 950 modulo 1009. All 33 off-separator checks on those eleven upper variations passed. The complete spin sweep measured 364 ordinary and 364 unsigned upper traces and eight lower spin coordinates on every one of the 262 binary fixtures.
+
+On this projection the four possible internal-parity/external-orientation cells each give \(P/4\). Omitting or reversing a spin factor can rescale or annihilate a read; the projection that annihilates both sides also annihilates the two calibrated nonzero flux readings. The source and reference have rank two, excluding a true relative scalar fix. On the complete lower equation a thirteen-row identity forces the binary normalization to equal the scalar normalization; both sides read 14. Separate microscopic triple-order-one and order-one-times-order-two diagrams would require an off-shell tagged tree prescription. The exact reduced matrix supplies the mixed sewing, its fourteen shape columns, the measured cut decomposition, and the separate upper section and rank-four parts. Assigning off-shell labels to the two lower compatibility columns would introduce a new choice.
+
+## Strategy reflection
+
+1. The finite obstruction can now be paired with the lower source alone. A variation in any of the eleven upper input constraints cannot remove it in the tested domain.
+2. The computation does not prove preservation of the reduced domain under the full ordinary BV transfer. The positive-projective contact ceiling and the reduction of the binary remain consequential hypotheses.
+3. D3 and D4 are the next tests. Absolute unit conversion and domain completeness are logically independent of the full-rank normalization comparison above.
+4. Continue in order. Confidence is high in the fixed-spectrum rational identities and remains conditional for a statement about the eleven-dimensional theory.

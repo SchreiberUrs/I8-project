@@ -1,0 +1,82 @@
+{
+  "determinant_coefficients_by_beta_order": {
+    "0": {
+      "1,0,0,0": "1/4"
+    },
+    "1": {
+      "0,1,0,0": "1/8",
+      "2,0,0,0": "-1/32"
+    },
+    "2": {
+      "0,0,1,0": "1/12",
+      "1,1,0,0": "-1/32",
+      "3,0,0,0": "1/384"
+    },
+    "3": {
+      "0,0,0,1": "1/16",
+      "1,0,1,0": "-1/48",
+      "0,2,0,0": "-1/128",
+      "2,1,0,0": "1/256",
+      "4,0,0,0": "-1/6144"
+    }
+  },
+  "sixfield_ward_equals_bi": [
+    "16/3",
+    "-2",
+    "1/6"
+  ],
+  "bosonic_trace_dimensions": [
+    2,
+    3,
+    5
+  ],
+  "fourpoint_sigma2_sigma3_exponents": {
+    "1": [
+      [
+        0,
+        0
+      ]
+    ],
+    "2": [
+      [
+        1,
+        0
+      ]
+    ],
+    "3": [
+      [
+        2,
+        0
+      ]
+    ]
+  },
+  "eightpoint_mixed_trees": 56,
+  "eightpoint_three_quartic_trees": 280,
+  "eightpoint_even_state_components": 2147483648,
+  "eightpoint_ward_rows_per_generic_point_upper": 34359738368,
+  "raw_contraction_generator_bounds_by_fermion_pairs": [
+    2147145,
+    330714384,
+    175518661824,
+    178248049858560,
+    289062991006863360
+  ],
+  "raw_contraction_bound_sum": 289241414908245273,
+  "fourdimensional_SU4_Ward_function_counts": {
+    "4": [
+      1
+    ],
+    "6": [
+      1,
+      5,
+      1
+    ],
+    "8": [
+      1,
+      35,
+      105,
+      35,
+      1
+    ]
+  }
+}

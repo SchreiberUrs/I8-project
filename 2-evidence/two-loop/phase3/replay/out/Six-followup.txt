@@ -1,0 +1,19 @@
+$ cd work/six-particle-check && <python3.12> -B -X utf8 replay_followup.py
+# exit 1, 0.0 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/work/six-particle-check/replay_followup.py", line 175, in <module>
+    verify_inputs()
+  File "<phase3>/work/six-particle-check/replay_followup.py", line 17, in verify_inputs
+    data = (ROOT / name).read_bytes()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python3.12>/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "<python3.12>/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<phase3>/work/six-particle-check/followup/chiral-periods.pdf'
+

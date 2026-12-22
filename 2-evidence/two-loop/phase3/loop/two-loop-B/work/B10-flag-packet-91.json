@@ -1,0 +1,94 @@
+{
+  "row": 91,
+  "field_directions": [
+    "a",
+    "ell1",
+    "ell2",
+    "ell3",
+    "ell4"
+  ],
+  "results": {
+    "RS": {
+      "file": "B10-flags-RS-91.bin.gz",
+      "sha256": "9235e70c4d2ca6affa774baa8712dde20ab46fd3242d74c2ced97f90a7b9555c",
+      "compressed_bytes": 3216145,
+      "nonzero_flags_by_flux_degree": [
+        0,
+        8,
+        52,
+        288,
+        1288
+      ],
+      "attempted_extensions_by_flux_degree": [
+        0,
+        8,
+        56,
+        312,
+        1440
+      ],
+      "stored_sparse_matrices_by_flux_degree": [
+        0,
+        37,
+        552,
+        3300,
+        8638
+      ],
+      "stored_integer_entries_by_flux_degree": [
+        0,
+        19660,
+        99875,
+        398006,
+        425235
+      ],
+      "maximum_absolute_integer": 8463329722368
+    },
+    "boson": {
+      "file": "B10-flags-boson-91.bin.gz",
+      "sha256": "fe10b55f7998ea401e53f12b3dbb99592fc4d6872bce8cc906eaf795278ab5ab",
+      "compressed_bytes": 1103281,
+      "nonzero_flags_by_flux_degree": [
+        0,
+        8,
+        78,
+        528,
+        840
+      ],
+      "attempted_extensions_by_flux_degree": [
+        0,
+        8,
+        84,
+        636,
+        3810
+      ],
+      "stored_sparse_matrices_by_flux_degree": [
+        0,
+        37,
+        269,
+        2537,
+        1680
+      ],
+      "stored_integer_entries_by_flux_degree": [
+        0,
+        5383,
+        34446,
+        135338,
+        181612
+      ],
+      "maximum_absolute_integer": 127650816
+    }
+  },
+  "denominators": "at each accumulated block I, D_I=d+2*z*ell_I, with one free scalar denominator per block",
+  "coefficient": "after multiplying by unit^r/(b*z)^r and by all flag denominators, use z^height times the marked monomial",
+  "static_canonical_units": {
+    "boson": 18,
+    "RS": 324
+  },
+  "inputs": {
+    "B10_flag_packet.py": "75cb509009ae6f69e0d7a2553c58b88fe8814e31de3fd8910bce890fdf5cd178",
+    "B10-moving-frame.json": "f790bb89c27f5e786d0a2eb159f5f0ed8d7b55cab27d89511176b3354c017ba0",
+    "B10-canonical-inverse.json": "e199ccfc1ac3fcd73dc5be055aa23580a98c1df22e751293cbfa475b9ab3a179",
+    "D9-ordinary-ten-wave.zip": "a4d3649c7eb9e4678d8a3c737086c4b1f517c87d8d658075f2c136410dfac4be",
+    "order3-centered-separation.zip": "32f7c29126fba5b1ecacf816a117a83278af0cb06d000e59bfcbe4e9fbf88a83",
+    "D2-audit.zip": "a8e33ba712707e702e066a89f388e53eb6df6483f5c804991374a006b2b72577"
+  }
+}

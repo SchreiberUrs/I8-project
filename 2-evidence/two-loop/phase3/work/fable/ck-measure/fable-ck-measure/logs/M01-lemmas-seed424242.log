@@ -1,0 +1,33 @@
+PASS setup: Q^2 = 0
+PASS setup: acyclic (rank Q = dim/2)
+PASS setup: {Q,b} = box
+PASS setup: {Q,b'} = box
+PASS setup: [box,b] = 0
+PASS B1: b^2 != 0
+PASS B1: [Q,b^2] = 0
+PASS B2: {Q,b^3} = box b^2
+PASS B2: b^2 = {Q, b^3/box}
+PASS A: h' - h = [Q, h h']
+PASS A: b'/box - b/box = [Q, b b'/box^2]
+PASS C1: {Q, bQb/box^2} = 1
+PASS C1: (bQb)^2 = 0
+PASS C1: h^2 != 0 (b/box is not square-zero)
+PASS C2: h - ht = b^2 Q/box^2
+PASS C2: b^2 Q/box^2 = [Q, b^3 Q/box^3]
+PASS C2: h h~ = b^2/box^2 - b^3 Q/box^3
+PASS C3: P1^2 = P1, P2^2 = P2
+PASS C3: P1 + P2 = 1, P1 P2 = P2 P1 = 0
+PASS C3: b h != 0 (ker b not preserved by b/box)
+PASS C3: P1 ht = ht (ht maps into im(hQ))
+PASS C3: rank ht = rank hQ = dim/2
+PASS C3: Q ht Q = Q (ht inverts Q on im Q)
+PASS C3: ht = h Q h
+PASS D: odd closed X = [Q, hX]  (hX even: commutator)
+PASS D: even closed X = [Q, hX]  (hX odd: anticommutator)
+PASS D: same with ht as homotopy
+PASS E: vertices are Q-closed
+PASS E: {Q, K-word} = (h'-h)-word + c1 - c2 + c3  (operator identity)
+PASS E: Str({Q, K-word}) = 0 (finite dim: no boundary term)
+PASS E: A[h'] - A[h] = -(Str c1 - Str c2 + Str c3)  (telescoping)
+PASS E: the change A[h'] - A[h] is nonzero for generic vertices
+ALL PASS

@@ -1,0 +1,106 @@
+{
+  "Weyl_Galois_orbits": 3108,
+  "all_twelve_total_slots_if_undirected": 5565623372927624301913246523,
+  "by_ordinary_valence": [
+    {
+      "all_primary": 10,
+      "before_Spin10": 170915437770,
+      "diffeomorphism_and_KK": 4,
+      "local_supersymmetry": 2,
+      "ordinary_inputs": 1,
+      "three_form_and_two_form": 4
+    },
+    {
+      "all_primary": 10137,
+      "before_Spin10": 276806061436348842,
+      "diffeomorphism_and_KK": 2829,
+      "local_supersymmetry": 2534,
+      "ordinary_inputs": 2,
+      "three_form_and_two_form": 4774
+    },
+    {
+      "all_primary": 14770601,
+      "before_Spin10": 18004976781047284170858,
+      "diffeomorphism_and_KK": 3189448,
+      "local_supersymmetry": 4186578,
+      "ordinary_inputs": 3,
+      "three_form_and_two_form": 7394575
+    },
+    {
+      "all_primary": 22241846033,
+      "before_Spin10": 200770148437830192028692720,
+      "diffeomorphism_and_KK": 4102888114,
+      "local_supersymmetry": 6533380236,
+      "ordinary_inputs": 4,
+      "three_form_and_two_form": 11605577683
+    },
+    {
+      "all_primary": 25360291886933,
+      "before_Spin10": 709922092243783724626488088504,
+      "diffeomorphism_and_KK": 4326979082710,
+      "local_supersymmetry": 7315248726360,
+      "ordinary_inputs": 5,
+      "three_form_and_two_form": 13718064077863
+    },
+    {
+      "all_primary": 18343864025268809,
+      "before_Spin10": 1104747969396176423688748475475070,
+      "diffeomorphism_and_KK": 3030058426420741,
+      "local_supersymmetry": 5074406060445164,
+      "ordinary_inputs": 6,
+      "three_form_and_two_form": 10239399538402904
+    },
+    {
+      "all_primary": 8099619679978524530,
+      "before_Spin10": 922278172124287808372691009566681218,
+      "diffeomorphism_and_KK": 1324474062263150821,
+      "local_supersymmetry": 2130953876377446548,
+      "ordinary_inputs": 7,
+      "three_form_and_two_form": 4644191741337927161
+    },
+    {
+      "all_primary": 2260059179200034670834,
+      "before_Spin10": 470382983083454746656349623191859230620,
+      "diffeomorphism_and_KK": 369426552305922352619,
+      "local_supersymmetry": 564604949835393353996,
+      "ordinary_inputs": 8,
+      "three_form_and_two_form": 1326027677058718964219
+    },
+    {
+      "all_primary": 422085261880550627725214,
+      "before_Spin10": 160447735093942743278013134058712595210342,
+      "diffeomorphism_and_KK": 69225441020368919746646,
+      "local_supersymmetry": 100232977251718774324280,
+      "ordinary_inputs": 9,
+      "three_form_and_two_form": 252626843608462933654288
+    },
+    {
+      "all_primary": 55870492311700600713637417,
+      "before_Spin10": 39095040947527924428884128820904377142061448,
+      "diffeomorphism_and_KK": 9204370830078940802146136,
+      "local_supersymmetry": 12638195682341970296862308,
+      "ordinary_inputs": 10,
+      "three_form_and_two_form": 34027925799279689614628973
+    },
+    {
+      "all_primary": 5509328527176875023984906005,
+      "before_Spin10": 7151374840938789377199724199288305306176948060,
+      "diffeomorphism_and_KK": 911727276494951411533326671,
+      "local_supersymmetry": 1189958363935138694407148532,
+      "ordinary_inputs": 11,
+      "three_form_and_two_form": 3407642886746784918044430802
+    }
+  ],
+  "coordinate_exponent_bound": 52,
+  "exact_packing_bits": 192,
+  "independent_control_multiplicities": [
+    1,
+    2,
+    2,
+    1
+  ],
+  "primary_all_through_eleven_total_slots": 56294845750749277928340518,
+  "primary_lower_through_ten_total_slots": 424353439048677214703101,
+  "torus_order": 53,
+  "total_CPU_seconds": 1631.985
+}

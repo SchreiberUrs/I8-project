@@ -1,0 +1,20 @@
+{
+  "verified_hashes": 22,
+  "fixtures": 5,
+  "independent_charge_ranks": "two-dimensional Clifford blocks over Q",
+  "invariant_Cech_replay": {
+    "weight": 20,
+    "K4_weight": 8,
+    "mandelstam_degree": 6,
+    "overlap_rows": 79,
+    "restriction_rank": 79,
+    "kernel_dimension": 7,
+    "invariant_Cech_H1": 0,
+    "physical_anomaly_group": 0
+  },
+  "conditional_remaining_family_coefficients": [
+    "23717/39371740087680",
+    "141289411/5659687637604000"
+  ],
+  "full_loop_measurements": 0
+}

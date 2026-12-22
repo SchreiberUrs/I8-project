@@ -1,0 +1,422 @@
+{
+  "commands": [
+    {
+      "command": [
+        "B19_sites.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 0.508,
+      "group": "geometry"
+    },
+    {
+      "command": [
+        "B19_curves.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 0.423,
+      "group": "geometry"
+    },
+    {
+      "command": [
+        "B19_form_vacua.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 0.507,
+      "group": "geometry"
+    },
+    {
+      "command": [
+        "B19_form_trees.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 2.064,
+      "group": "geometry"
+    },
+    {
+      "command": [
+        "B19_pauli_data.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 1.333,
+      "group": "pauli"
+    },
+    {
+      "command": [
+        "B19_run_pauli.py",
+        "4",
+        "--verify"
+      ],
+      "elapsed_seconds": 6.359,
+      "group": "pauli"
+    },
+    {
+      "command": [
+        "B19_run_pauli.py",
+        "4",
+        "--density",
+        "--verify"
+      ],
+      "elapsed_seconds": 5.648,
+      "group": "pauli"
+    },
+    {
+      "command": [
+        "B19_run_pauli.py",
+        "8",
+        "--verify"
+      ],
+      "elapsed_seconds": 7.412,
+      "group": "pauli"
+    },
+    {
+      "command": [
+        "B19_pauli_sew.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 16.059,
+      "group": "pauli"
+    },
+    {
+      "command": [
+        "B19_pauli_check.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 0.826,
+      "group": "pauli"
+    },
+    {
+      "command": [
+        "B19_upper_pairs.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 2.021,
+      "group": "upper"
+    },
+    {
+      "command": [
+        "B19_upper_ghost.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 2.356,
+      "group": "upper"
+    },
+    {
+      "command": [
+        "B19_upper_zero.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 1.902,
+      "group": "upper"
+    },
+    {
+      "command": [
+        "B19_upper_jet.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 3.829,
+      "group": "upper"
+    },
+    {
+      "command": [
+        "B19_upper_price.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 0.519,
+      "group": "upper"
+    },
+    {
+      "command": [
+        "B19_upper_charges.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 2.274,
+      "group": "upper"
+    },
+    {
+      "command": [
+        "B19_upper_axes.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 2.086,
+      "group": "upper"
+    },
+    {
+      "command": [
+        "B19_fibre_sew.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 5.32,
+      "group": "background"
+    },
+    {
+      "command": [
+        "B19_background_price.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 1.215,
+      "group": "background"
+    },
+    {
+      "command": [
+        "B19_jet_sew.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 1.294,
+      "group": "background"
+    },
+    {
+      "command": [
+        "B19_compact_price.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 1.371,
+      "group": "background"
+    },
+    {
+      "command": [
+        "B19_lower_ghost.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 6.554,
+      "group": "background"
+    },
+    {
+      "command": [
+        "B19_ghost_uv.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 52.981,
+      "group": "background"
+    },
+    {
+      "command": [
+        "B19_low_tail.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 1.106,
+      "group": "background"
+    },
+    {
+      "command": [
+        "B19_torus_trees.py",
+        "metric",
+        "1",
+        "--verify"
+      ],
+      "elapsed_seconds": 3.202,
+      "group": "trees"
+    },
+    {
+      "command": [
+        "B19_torus_trees.py",
+        "metric",
+        "2",
+        "--verify"
+      ],
+      "elapsed_seconds": 5.591,
+      "group": "trees"
+    },
+    {
+      "command": [
+        "B19_torus_trees.py",
+        "metric",
+        "3",
+        "--verify"
+      ],
+      "elapsed_seconds": 85.262,
+      "group": "trees"
+    },
+    {
+      "command": [
+        "B19_torus_trees.py",
+        "mixed",
+        "1",
+        "--verify"
+      ],
+      "elapsed_seconds": 2.772,
+      "group": "trees"
+    },
+    {
+      "command": [
+        "B19_torus_trees.py",
+        "mixed",
+        "2",
+        "--verify"
+      ],
+      "elapsed_seconds": 6.812,
+      "group": "trees"
+    },
+    {
+      "command": [
+        "B19_torus_trees.py",
+        "mixed",
+        "3",
+        "--verify"
+      ],
+      "elapsed_seconds": 66.984,
+      "group": "trees"
+    },
+    {
+      "command": [
+        "B19_torus_trees.py",
+        "form",
+        "1",
+        "--verify"
+      ],
+      "elapsed_seconds": 3.211,
+      "group": "trees"
+    },
+    {
+      "command": [
+        "B19_torus_trees.py",
+        "form",
+        "2",
+        "--verify"
+      ],
+      "elapsed_seconds": 5.864,
+      "group": "trees"
+    },
+    {
+      "command": [
+        "B19_torus_trees.py",
+        "form",
+        "3",
+        "--verify"
+      ],
+      "elapsed_seconds": 66.31,
+      "group": "trees"
+    },
+    {
+      "command": [
+        "B19_flux_flow.py",
+        "0,9,0",
+        "--comparison",
+        "--verify"
+      ],
+      "elapsed_seconds": 4.143,
+      "group": "flow"
+    },
+    {
+      "command": [
+        "B19_hard_flow.py",
+        "form",
+        "0,9,0",
+        "--comparison",
+        "--verify"
+      ],
+      "elapsed_seconds": 3.173,
+      "group": "flow"
+    },
+    {
+      "command": [
+        "B19_hard_flow.py",
+        "mixed",
+        "3,2,4",
+        "2,7,0",
+        "--comparison",
+        "--verify"
+      ],
+      "elapsed_seconds": 783.689,
+      "group": "flow"
+    },
+    {
+      "command": [
+        "B19_price.py",
+        "metric",
+        "--verify"
+      ],
+      "elapsed_seconds": 1.654,
+      "group": "price"
+    },
+    {
+      "command": [
+        "B19_price.py",
+        "form",
+        "--verify"
+      ],
+      "elapsed_seconds": 2.464,
+      "group": "price"
+    },
+    {
+      "command": [
+        "B19_torus_price.py",
+        "metric,mixed,form",
+        "--verify"
+      ],
+      "elapsed_seconds": 63.455,
+      "group": "price"
+    },
+    {
+      "command": [
+        "B19_torus_price.py",
+        "metric,mixed,form",
+        "--final",
+        "--verify"
+      ],
+      "elapsed_seconds": 62.392,
+      "group": "price"
+    },
+    {
+      "command": [
+        "B19_graph_forecast.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 59.105,
+      "group": "price"
+    },
+    {
+      "command": [
+        "B19_audit.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 0.452,
+      "group": "price"
+    },
+    {
+      "command": [
+        "B19_a22_inputs.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 0.504,
+      "group": "price"
+    },
+    {
+      "command": [
+        "B19_frontier.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 49.25,
+      "group": "price"
+    },
+    {
+      "command": [
+        "B19_dressed_price.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 515.974,
+      "group": "price"
+    },
+    {
+      "command": [
+        "B19_delivery.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 0.777,
+      "group": "price"
+    },
+    {
+      "command": [
+        "B19_transfer.py",
+        "--verify"
+      ],
+      "elapsed_seconds": 0.353,
+      "group": "price"
+    }
+  ],
+  "distinct_authenticated_prior_files": 476,
+  "manifest_sha256": "88e2b7c237e4be8efd9912437b092f9040080cb0021af7bbb187ea30c227837d",
+  "passed_commands": 47,
+  "pinned_input_and_artifact_files": 319,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "sequential_child_wall_seconds": 1919.36
+}

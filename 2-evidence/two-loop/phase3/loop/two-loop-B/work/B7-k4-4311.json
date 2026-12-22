@@ -1,0 +1,14 @@
+{
+ "k": "4311",
+ "degree": 4,
+ "middle": 85,
+ "outgoing": 69,
+ "norm": 16,
+ "H1": 0,
+ "inputs": {
+  "B7_k4_mixed.py": "b15c138e82ee609c64976b1b30a8071c29faa67e4510eb36b430cdb7c619be5d",
+  "B7_k4_module.py": "62eedc8f34b41f713362fe42dc21233e072ead6b66249343a7f04e8c6ccd8a55",
+  "B7-k4-characters.json": "52b93e8f1284b555d227ad7c953bffa8d650615b28aa4c20ea6be9c09673bd55",
+  "B5_soft_mixed_exact.py": "88f1f79c9d65595dfcec8fd1a0ba71222d258d2a84bf616f6cd5b72d86eba3f4"
+ }
+}

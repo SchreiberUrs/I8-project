@@ -1,0 +1,28 @@
+setup 49s
+x|y|None deg 4 index [1, 0, 0, 1, 1] terms 98 maxbits 24 primes 2 80s
+x|A|None deg 6 index [1, 1, 0, 1, 1] terms 523 maxbits 30 primes 2 134s
+x|B|None deg 6 index [1, 0, 1, 1, 1] terms 499 maxbits 31 primes 2 186s
+x|C|None deg 6 index [1, 0, 1, 1, 1] terms 312 maxbits 23 primes 2 291s
+y|x|None deg 4 index [0, 1, 1, 0, 1] terms 82 maxbits 24 primes 2 317s
+y|A|None deg 6 index [1, 1, 1, 0, 1] terms 367 maxbits 30 primes 2 369s
+y|B|None deg 6 index [0, 1, 1, 1, 1] terms 597 maxbits 31 primes 2 420s
+y|C|None deg 6 index [0, 1, 1, 1, 1] terms 360 maxbits 24 primes 2 540s
+A|x|None deg 6 index [1, 1, 1, 0, 1] terms 368 maxbits 30 primes 2 598s
+A|y|None deg 6 index [1, 1, 0, 1, 1] terms 522 maxbits 30 primes 2 656s
+A|A|(1, 2) deg 8 index [1, 2, 0, 1, 1] terms 1509 maxbits 39 primes 2 805s
+A|A|(2, 1) deg 8 index [2, 1, 1, 0, 1] terms 1078 maxbits 38 primes 2 950s
+A|B|None deg 8 index [1, 1, 1, 1, 1] terms 1979 maxbits 38 primes 2 988s
+A|C|None deg 8 index [1, 1, 1, 1, 1] terms 1395 maxbits 31 primes 2 1112s
+B|x|None deg 6 index [0, 1, 1, 1, 1] terms 599 maxbits 31 primes 2 1171s
+B|y|None deg 6 index [1, 0, 1, 1, 1] terms 501 maxbits 31 primes 2 1226s
+B|A|None deg 8 index [1, 1, 1, 1, 1] terms 1979 maxbits 38 primes 2 1263s
+B|B|(1, 2) deg 8 index [0, 1, 1, 2, 1] terms 1686 maxbits 38 primes 2 1427s
+B|B|(2, 1) deg 8 index [1, 0, 2, 1, 1] terms 1420 maxbits 38 primes 2 1607s
+B|C|None deg 8 index [1, 1, 1, 1, 1] terms 1395 maxbits 31 primes 2 1804s
+C|x|None deg 6 index [0, 1, 1, 1, 1] terms 340 maxbits 24 primes 2 1891s
+C|y|None deg 6 index [1, 0, 1, 1, 1] terms 293 maxbits 23 primes 2 1987s
+C|A|None deg 8 index [1, 1, 1, 1, 1] terms 1288 maxbits 31 primes 2 2074s
+C|B|None deg 8 index [1, 1, 1, 1, 1] terms 1288 maxbits 31 primes 2 2163s
+C|C|(1, 2) deg 8 index [1, 0, 2, 1, 1] terms 672 maxbits 25 primes 2 2654s
+C|C|(2, 1) deg 8 index [0, 1, 1, 2, 1] terms 917 maxbits 26 primes 2 3147s
+result sha256: 4fc6c603f9e711db2750b61d1e05d9e4ae20e5510584aaf98e42275e0c71d627

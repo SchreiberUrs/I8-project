@@ -1,0 +1,90 @@
+{
+ "prime": 1048573,
+ "t": 5,
+ "checks": [
+  {
+   "term": 0,
+   "has_pair": false,
+   "factorized": 826626,
+   "engine": 826626,
+   "agree": true
+  },
+  {
+   "term": 37,
+   "has_pair": false,
+   "factorized": 964964,
+   "engine": 964964,
+   "agree": true
+  },
+  {
+   "term": 200,
+   "has_pair": true,
+   "factorized": 181034,
+   "engine": 181034,
+   "agree": true
+  },
+  {
+   "term": 298,
+   "has_pair": true,
+   "factorized": 640486,
+   "engine": 640486,
+   "agree": true
+  },
+  {
+   "term": 84,
+   "has_pair": false,
+   "factorized": 78457,
+   "engine": 78457,
+   "agree": true
+  },
+  {
+   "term": 236,
+   "has_pair": true,
+   "factorized": 719095,
+   "engine": 719095,
+   "agree": true
+  },
+  {
+   "term": 249,
+   "has_pair": true,
+   "factorized": 865577,
+   "engine": 865577,
+   "agree": true
+  },
+  {
+   "term": 263,
+   "has_pair": true,
+   "factorized": 182996,
+   "engine": 182996,
+   "agree": true
+  },
+  {
+   "term": 329,
+   "has_pair": true,
+   "factorized": 362068,
+   "engine": 362068,
+   "agree": true
+  },
+  {
+   "term": 804,
+   "has_pair": true,
+   "factorized": 423075,
+   "engine": 423075,
+   "agree": true
+  },
+  {
+   "term": 1245,
+   "has_pair": true,
+   "factorized": 661989,
+   "engine": 661989,
+   "agree": true
+  },
+  {
+   "term": 1279,
+   "has_pair": true,
+   "factorized": 744102,
+   "engine": 744102,
+   "agree": true
+  }
+ ]
+}

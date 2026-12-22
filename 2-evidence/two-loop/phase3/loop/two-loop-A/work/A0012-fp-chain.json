@@ -1,0 +1,59 @@
+{
+  "external_weights": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    9,
+    -2,
+    -3,
+    -8,
+    -16
+  ],
+  "partial_shifts": [
+    0,
+    1,
+    4,
+    8,
+    13,
+    20,
+    29,
+    27,
+    24,
+    16,
+    0
+  ],
+  "long_lines": 11,
+  "normal_projective_residue": "4190403148428506842897748760461312/7521018379875",
+  "alpha_beta": [
+    1536,
+    -5376
+  ],
+  "normal_projective_basis": [
+    "-1964420968367586095509/13184672220720000",
+    "-9268811946378921207390023/8187681449067120000"
+  ],
+  "strict_basis": [
+    "0",
+    "-41445704368386938537/34936343442000"
+  ],
+  "strict_reduced_bubble": "-41445704368386938537/34936343442000",
+  "dirichlet_moments": 325,
+  "projective_keys": 450,
+  "long_clifford_terms": [
+    129,
+    189
+  ],
+  "num_pair_moment_records": [
+    55,
+    45
+  ],
+  "beta_contributions": [
+    360,
+    360
+  ],
+  "direct_gamma_trace": "214060255140009643868160",
+  "seconds": 0.08115449998877011,
+  "scope": "one ordered commuting-SUSY FP cycle ten flux vertices on the long path, two flux endpoints, bare form and ghost short lines; external off-shell tangent collinear C waves; common action factors, automorphisms and loop signs stripped"
+}

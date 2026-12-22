@@ -1,0 +1,36 @@
+{
+ "prime": 1048573,
+ "Aprime": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "jxs": [
+  1,
+  0
+ ],
+ "shift": 30,
+ "npts": 56,
+ "fits_verified": true,
+ "nterms": 13200,
+ "term_order_hist": {
+  "-2": 8592,
+  "None": 4608
+ },
+ "total_order_jx1": -2,
+ "pattern_sum_orders_jx1": {
+  "-2": 55
+ },
+ "class_i_order_jx1": -2,
+ "class_ii_order_jx1": -2,
+ "total_order_jx0": -2,
+ "pattern_sum_orders_jx0": {
+  "-2": 55
+ },
+ "class_i_order_jx0": -2,
+ "class_ii_order_jx0": -2,
+ "total_order": -2,
+ "seconds": 505.5
+}

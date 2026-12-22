@@ -1,0 +1,77 @@
+{
+ "result": [
+  {
+   "label": [
+    3,
+    3
+   ],
+   "terminal": 1,
+   "rank": 1,
+   "residual": 0,
+   "witness_rows": [
+    [
+     "144"
+    ]
+   ],
+   "kernel": []
+  },
+  {
+   "label": [
+    4,
+    2
+   ],
+   "terminal": 4,
+   "rank": 4,
+   "residual": 0,
+   "witness_rows": [
+    [
+     "0",
+     "0",
+     "0",
+     "-360"
+    ],
+    [
+     "60",
+     "-96",
+     "0",
+     "252"
+    ],
+    [
+     "-60",
+     "-48",
+     "0",
+     "36"
+    ],
+    [
+     "120",
+     "96",
+     "288",
+     "-216"
+    ]
+   ],
+   "kernel": []
+  },
+  {
+   "label": [
+    5,
+    1
+   ],
+   "terminal": 1,
+   "rank": 1,
+   "residual": 0,
+   "witness_rows": [
+    [
+     "-144"
+    ]
+   ],
+   "kernel": []
+  }
+ ],
+ "inputs": {
+  "B6-levi-square.json": "b8ee4da5eb7daeb6da153aa3eaff5c50cf28b735aa353e6f48d72a36dd46942d",
+  "B6_euler_levi.py": "126938a2abbb0b0f8eaadafa57e6c85074b80b904426a679d0d129dd9abc678d",
+  "B6_euler_sparse.py": "f9b0485e12fdfe643eeecb968e978198e96e1f91b514ad861bfddd7bcec9dc63",
+  "B5_soft_stabilizer_slots.py": "7bcea2120b501a4281b91988207dda639c239be09c892641806a8fcc8eeadecd",
+  "B6_two_origin_replacement.py": "86e61b1fc84b59874bc79d9022a3181dd9c00c640e7e4483efdf141d0a70becb"
+ }
+}

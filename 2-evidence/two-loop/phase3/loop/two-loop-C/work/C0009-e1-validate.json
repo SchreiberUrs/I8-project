@@ -1,0 +1,53 @@
+{
+ "prime": 1048573,
+ "checks": [
+  {
+   "jx": 3,
+   "factorized": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "jx": 0,
+   "factorized": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "jx": 2,
+   "factorized": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "jx": 4,
+   "factorized": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "jx": 3,
+   "factorized": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "jx": 1,
+   "factorized": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "jx": 1,
+   "factorized": 0,
+   "engine": 0,
+   "agree": true
+  },
+  {
+   "jx": 0,
+   "factorized": 0,
+   "engine": 0,
+   "agree": true
+  }
+ ]
+}

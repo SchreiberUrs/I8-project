@@ -1,0 +1,4 @@
+fitted coefficients (T: zq, zk, k_mu z_nu, z_mu k_nu, lam.Gamma | Tbar: same): ['-32', '0', '-32', '0', '-4', '32', '32', '0', '-32', '4'] float residual 9.5e-12 rank 10
+exact identity on fresh configurations: [(True, 0), (True, 0), (True, 0)]
+mutation (w -> -w): best-fit residual 1.160e+03; identity with the unmutated coefficients: [(False, 4784), (False, 5648)]
+result sha256: 6daab5a01a8be17b9673d1b951b56c9bf8d68567b46c4d88891aa4ece8efd1a0

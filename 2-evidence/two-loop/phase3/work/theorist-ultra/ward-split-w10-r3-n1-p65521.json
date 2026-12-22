@@ -1,0 +1,47 @@
+{
+  "weight": 10,
+  "pricing_rank": 3,
+  "prime": 65521,
+  "dimension_floor": 132266980.83449265,
+  "tariff": 132266980.83449265,
+  "input_sha256": {
+    "ward_split_histograms.py": "066b8f8cac78e693d8188afefd0fccacb32959e95beee42bd01323a5c9c64b5c",
+    "ward_histogram_orbits.py": "ab254652e987684807078e353a9d418fcd3ae70b9c2b8376e9137c51c717af89",
+    "ward_histogram_capacity.py": "e95259316c125434a1477039fefc38de7f7c85a605351947a1f4cc214e43d7c5",
+    "ward_three_graviton_orbits.py": "1fb9facaebfde13c120b40c965ded907dbdf046bc363f990f32bebfa2261c033",
+    "ward_simplex_six_group.py": "8f87d7413fbddab3a57c32bf22ed57150591fdb76a4ef05e12244b4cf8350eae",
+    "ward_three_gravitons.py": "c226fab32d2d20bd07689ce6d067b026264b6aa30d8bee6ddc5656da91790dc5",
+    "ward_simplex_representations.py": "c7c232fbce943227102084689c7cc1dd7df27b6a3667edd06392746bd503f9a2",
+    "simplex-triplet-image-price.json": "89211f108396cd270781a698845ea01db22eab2ad0cfbc4087b0176a170550b7"
+  },
+  "spatial_six_and_seventh": [
+    [
+      [
+        0,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      132266980.83449265
+    ]
+  ],
+  "results": {
+    "0,0,0,0,0": {
+      "dimension": 1,
+      "total_rank": 1,
+      "seed": 0,
+      "mix": 6,
+      "extra": 5,
+      "blocks": {
+        "(6,)": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  }
+}

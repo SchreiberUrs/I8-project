@@ -1,0 +1,35 @@
+{
+ "prime": 1048573,
+ "epos": 0,
+ "bprime": "K",
+ "m": 5,
+ "pin": "0",
+ "mode": "t",
+ "s1": {
+  "s": 1,
+  "nterms": 5400,
+  "verified": {
+   "S": true,
+   "B": true
+  },
+  "S_order": -3,
+  "S_degree_shifted": 35,
+  "detB_order": 7,
+  "normalized_order": -10,
+  "F": 465162
+ },
+ "s2": {
+  "s": 2,
+  "nterms": 5400,
+  "verified": {
+   "S": true,
+   "B": true
+  },
+  "S_order": -3,
+  "S_degree_shifted": 35,
+  "detB_order": 7,
+  "normalized_order": -10,
+  "F": 48743
+ },
+ "seconds": 384.2
+}

@@ -1,0 +1,6 @@
+lower-set sizes: {4: 300, 6: 1732, 8: 7330}
+x|y|None deg 4 points 300 Gram interpolation == stored D5 polynomial (mod p): True 5s
+x|A|None deg 6 points 1732 Gram interpolation == stored D5 polynomial (mod p): True 9s
+A|B|None deg 8 points 7330 Gram interpolation == stored D5 polynomial (mod p): True 6s
+C|C|(2, 1) deg 8 points 7330 Gram interpolation == stored D5 polynomial (mod p): True 85s
+ALL AGREE

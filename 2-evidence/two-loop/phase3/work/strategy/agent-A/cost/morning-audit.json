@@ -1,0 +1,97 @@
+{
+  "upper": {
+    "centers": 3,
+    "mass_checks_per_center": [
+      284,
+      284,
+      284
+    ],
+    "strict_products": 52,
+    "hard_factors": 208,
+    "distinct_rules": 24,
+    "basis_tests": 292,
+    "largest_node_bits": 165,
+    "integer_occurrences": 5144,
+    "ordinary_occurrences": 4728,
+    "primes": [
+      1009,
+      10007,
+      65521
+    ]
+  },
+  "before_period_revision": {
+    "88": {
+      "paid_intervals": 39,
+      "priced_offers": 19,
+      "lower_graphs_by_cell": 1767079996256731.0,
+      "lower_periods": 3306654384506.567,
+      "lower_capacity": 2200867,
+      "original": 2367303399172610.5,
+      "small_wave": 1800980205927769.0,
+      "mixed_wave": 1778560418341614.2,
+      "small_saving_vs_cycle8": 53647431915838.75,
+      "small_saving_percent": 23.922712798147273,
+      "mixed_saving_percent": 24.869772967705206,
+      "lower_fraction_small": 0.983012830909615,
+      "best_support_ceiling": 2205595
+    },
+    "92": {
+      "paid_intervals": 46,
+      "priced_offers": 19,
+      "lower_graphs_by_cell": 1102882471628779.2,
+      "lower_periods": 3306654384506.567,
+      "lower_capacity": 1884284,
+      "original": 1505260997049267.8,
+      "small_wave": 1136782681299817.2,
+      "mixed_wave": 1114362893713662.8,
+      "small_saving_vs_cycle8": 25243059851069.5,
+      "small_saving_percent": 24.479363809450383,
+      "mixed_saving_percent": 25.968792395596154,
+      "lower_fraction_small": 0.9730875955538396,
+      "best_support_ceiling": 1889012
+    }
+  },
+  "final_offers": {
+    "88": {
+      "original_four": {
+        "periods": 3236996767040.621,
+        "small": 1800910548310303.0,
+        "alternative": 1778490760724148.5,
+        "smallest_support": 1780720495387212.0
+      },
+      "standalone_sites": {
+        "periods": 940780477855.264,
+        "small": 1798614332021117.8,
+        "alternative": 1776194544434963.0,
+        "smallest_support": 1778424279098026.5
+      },
+      "shared_sites": {
+        "periods": 663533312491.5518,
+        "small": 1798337084855754.0,
+        "alternative": 1775917297269599.5,
+        "smallest_support": 1778147031932663.0
+      }
+    },
+    "92": {
+      "original_four": {
+        "periods": 3236996767040.621,
+        "small": 1136713023682351.2,
+        "alternative": 1114293236096196.8,
+        "smallest_support": 1116522970759260.2
+      },
+      "standalone_sites": {
+        "periods": 940780477855.264,
+        "small": 1134416807393166.0,
+        "alternative": 1111997019807011.4,
+        "smallest_support": 1114226754470074.9
+      },
+      "shared_sites": {
+        "periods": 663533312491.5518,
+        "small": 1134139560227802.2,
+        "alternative": 1111719772641647.6,
+        "smallest_support": 1113949507304711.1
+      }
+    }
+  },
+  "cpu_s": 0.046875
+}

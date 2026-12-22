@@ -1,0 +1,55 @@
+{
+ "quintic_symmetry": {
+  "1": {
+   "permutation_coordinates": 3072,
+   "gauge_coordinates": 1024
+  },
+  "3": {
+   "permutation_coordinates": 3072,
+   "gauge_coordinates": 3072
+  },
+  "5": {
+   "permutation_coordinates": 4096,
+   "gauge_coordinates": 5120
+  }
+ },
+ "ward": [
+  {
+   "forms": 0,
+   "axes": 10,
+   "separate_nonzero": [
+    0,
+    0
+   ]
+  },
+  {
+   "forms": 2,
+   "axes": 10,
+   "separate_nonzero": [
+    10,
+    10
+   ]
+  },
+  {
+   "forms": 4,
+   "axes": 10,
+   "separate_nonzero": [
+    10,
+    10
+   ]
+  },
+  {
+   "forms": 6,
+   "axes": 10,
+   "separate_nonzero": [
+    9,
+    9
+   ]
+  }
+ ],
+ "rooted": {
+  "delta": "59507504944384",
+  "source": "-59507504944384"
+ },
+ "cpu_seconds": 8.616178878
+}

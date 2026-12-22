@@ -1,0 +1,70 @@
+{
+  "scope": "Exact normalization in the explicit Gate A2 charge-volume convention; detector descent remains conditional on the truncated BV obstruction",
+  "clifford_checks": 3872,
+  "top_charge_checks": 80,
+  "exterior_basis_checks": 144,
+  "archive_unit_checks": {
+    "cubic_all_form": "-1",
+    "quintic_four_odd": "-1",
+    "source_sha256": "d9528f8324cbb377e3ce8ca6c1100147eef5aed9980122f321bc87f9abb1b41c"
+  },
+  "quintic_metric_read": "-2",
+  "quintic_project_oriented_metric_read": "2",
+  "characteristic_trace": [
+    "8",
+    "0",
+    "-1",
+    "-1/2"
+  ],
+  "cubic_metric_read": "4",
+  "einstein_cubic": "-1/2",
+  "cubic_cs_read": "-8",
+  "cs_action_read": "1",
+  "cubic_hcc_read": "8",
+  "hcc_action_read": "-1",
+  "fourpoint_pole": {
+    "s": "2",
+    "t8": "64",
+    "K4": "32",
+    "cubic_current_test": "-2",
+    "einstein_residue": "-8",
+    "reference_residue": "-8",
+    "t0": "1"
+  },
+  "lambda0": "1/2",
+  "t0": "1",
+  "k_over_kappa": "1/4",
+  "sigma": "1/2",
+  "g0": "-1/8",
+  "edge_read": "-8",
+  "reverse_edge_read": "-8",
+  "slope_conversion": "-1/4",
+  "xi": "2",
+  "mu": "-2",
+  "cancellation_ell11_18_coefficient": "1/28311552",
+  "cancellation_pi6_lp18_coefficient": "1/442368",
+  "cancellation_hbar2_kappa4_over_pi10_coefficient": "1/7247757312",
+  "source_sha256": "c406634df10698e96a124fabbbd43597836eec2ec05fb922325782b814a839b1",
+  "source_mod1009": 950,
+  "toy_bv": {
+    "scope": "Counterexample to the inference from reduced feasibility, NOT a CJS anomaly",
+    "S0": "y^2/2",
+    "S1": "x^4",
+    "S2": "x* c x^3",
+    "source": "4 c x^6",
+    "arity": 7,
+    "relative_weight": 18,
+    "cutoff": 10,
+    "source_space_dimension": 4,
+    "primitive_space_dimension": 7,
+    "differential_rank": 3,
+    "augmented_rank": 4,
+    "exact_dual": "coefficient of c x^6; kills y d/d(y*) B for every polynomial B",
+    "dual_source": 4
+  },
+  "hashes": {
+    "A2-clifford-lab.py": "298369dc2f6f48a52cf299d0b3fc49b68a2a2e3d25faacf8fc88974d16c325ff",
+    "REPLAY-GATE-A2.audit-copy.py": "6086733f43d98c28fec8af53b0cff60d6347f81ab0f3c168aa62cc086c3cce3b",
+    "certificates.zip": "a66f69e48ab9fe05546e7998cf32c22e3d3c9725e9c08e6c3a89f4802d6c6edf"
+  }
+}

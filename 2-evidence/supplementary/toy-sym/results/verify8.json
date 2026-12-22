@@ -1,0 +1,38 @@
+{
+  "MHV_contact_rank": 3,
+  "fourpoint_normalization_checks": 168,
+  "Plucker_control": {
+    "dimension": 105,
+    "plane_rank_mod_1009": 105,
+    "independent_determinant_checks": 15
+  },
+  "physical_regenerated": false,
+  "scope": "finite bosonic Ward image; not full 10D local contact completion",
+  "NMHV": {
+    "zero_reduced_rows": 105,
+    "rows": 105,
+    "Ward_image_rank": 35,
+    "joint_rank": 35,
+    "BI_augmented_rank": 35,
+    "coefficient_constraints": {}
+  },
+  "N2MHV": {
+    "zero_reduced_rows": 0,
+    "rows": 150,
+    "Ward_image_rank": 105,
+    "joint_rank": 107,
+    "BI_augmented_rank": 105,
+    "coefficient_constraints": {
+      "0": [
+        "1",
+        "0",
+        "2"
+      ],
+      "1": [
+        "0",
+        "1",
+        "-1/12"
+      ]
+    }
+  }
+}

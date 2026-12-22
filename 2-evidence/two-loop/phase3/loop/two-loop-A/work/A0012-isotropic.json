@@ -1,0 +1,312 @@
+{
+  "census": {
+    "ordinary0": {
+      "cap": 3,
+      "minimum_E_on_top": 11,
+      "top": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          1
+        ],
+        [
+          13,
+          0,
+          2
+        ],
+        [
+          14,
+          0,
+          3
+        ]
+      ],
+      "cases": [
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          4
+        ]
+      ]
+    },
+    "endpoint0": {
+      "cap": 2,
+      "minimum_E_on_top": 12,
+      "top": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          1
+        ],
+        [
+          14,
+          0,
+          2
+        ]
+      ],
+      "cases": [
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          3
+        ]
+      ]
+    },
+    "endpoint1": {
+      "cap": 1,
+      "minimum_E_on_top": 12,
+      "top": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          1
+        ]
+      ],
+      "cases": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          2
+        ]
+      ]
+    },
+    "split0": {
+      "cap": 3,
+      "minimum_E_on_top": 12,
+      "top": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          1
+        ],
+        [
+          14,
+          0,
+          2
+        ],
+        [
+          15,
+          0,
+          3
+        ]
+      ],
+      "cases": [
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          4
+        ]
+      ]
+    },
+    "split1": {
+      "cap": 2,
+      "minimum_E_on_top": 12,
+      "top": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          1
+        ],
+        [
+          14,
+          0,
+          2
+        ]
+      ],
+      "cases": [
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          3
+        ]
+      ]
+    }
+  },
+  "homogeneity_checks": 2002,
+  "independent_routed_U_F1": [
+    1524,
+    -552144
+  ],
+  "exact_scalar_log_examples": 55,
+  "rigid_ghost_consumed_meaning": "one external slot resides in R or T; omit for arbitrary ghost routings",
+  "scope": "Laurent constant on a regular ordinary hard ray; each classical tree edge has one simple physical denominator; extra derivative observations add their own order."
+}

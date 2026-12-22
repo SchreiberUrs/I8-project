@@ -1,0 +1,59 @@
+{
+  "volume": -1,
+  "opposite_irrep_trace": -16307453952,
+  "reference_plus_minus": [
+    "16307453952",
+    "16307453952"
+  ],
+  "state_dimension": 128,
+  "corner_Ward_lines": [
+    {
+      "single": [
+        16,
+        16,
+        16
+      ],
+      "diagonal": 24,
+      "dimension": 1
+    },
+    {
+      "single": [
+        16,
+        16,
+        16
+      ],
+      "diagonal": 24,
+      "dimension": 1
+    },
+    {
+      "single": [
+        16,
+        16,
+        16
+      ],
+      "diagonal": 24,
+      "dimension": 1
+    },
+    {
+      "single": [
+        16,
+        16,
+        16
+      ],
+      "diagonal": 24,
+      "dimension": 1
+    },
+    {
+      "single": [
+        16,
+        16,
+        16
+      ],
+      "diagonal": 24,
+      "dimension": 1
+    }
+  ],
+  "independent_torsion_component_matrix_equalities": 5,
+  "convention": "4!, common Pauli and closed Majorana factors stripped, as in A3",
+  "scope": "Factorized on-shell pure-spinor cohomology cut; shared-operator CK trace tested separately."
+}

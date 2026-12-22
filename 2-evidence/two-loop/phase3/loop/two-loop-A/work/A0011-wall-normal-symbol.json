@@ -1,0 +1,47 @@
+{
+ "side": [
+  0,
+  3,
+  6
+ ],
+ "fixture": "B6 physical finite wall, raised-low scale 2, normal z6=-tau",
+ "ordinary_spinor_channels": [
+  4,
+  5,
+  6
+ ],
+ "transverse_trace": [
+  "18628346734151617405942626816/22037234375",
+  "-193834852042759701109824466944/22037234375",
+  "-16193750320165428345170440192/22037234375"
+ ],
+ "independent_extreme": [
+  [
+   0,
+   "-159694204864591162893120/108491",
+   "0"
+  ],
+  [
+   1,
+   "-9305609737364573405184/8475859375",
+   "0"
+  ],
+  [
+   2,
+   "-1564749945700062760378810944/8475859375",
+   "0"
+  ],
+  [
+   3,
+   "-8176343289067067540127744/8475859375",
+   "0"
+  ]
+ ],
+ "inputs": {
+  "A0011_wall_normal_symbol.py": "6ddc419d818efce7cda9e8184da055fb04c2a84df88179d7d2df6fbe25351719",
+  "A0011_transverse_rows.py": "17efafe1287ef1806dda8d47d8dc1121d15b2ffde7a940ccd8f156c614768ee7",
+  "B6_gx_absolute.py": "add3ef3b95022f45147125ed8efc2b6d24967162f2f0be0ce0fcc1ffa009b6e5",
+  "B7-small-velocity.json": "cc3c2a35a40fa21b619eebf3f00d64eef89c819dd173ee1616ca3aa3f312dffa",
+  "seven_six_dimensional_triple_map.py": "bed436b5c30c3c483fc232f940db67efbd5574346087a15c81e138ebeac0baef"
+ }
+}

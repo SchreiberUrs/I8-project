@@ -1,0 +1,54 @@
+{
+  "census": {
+    "C,12": {
+      "long_axis_fixed": {
+        "CC": 38021760,
+        "HC": 38021760,
+        "CH": 38021760,
+        "SS": 38021760,
+        "ww": 38021760
+      },
+      "physical_all_axes": 456261120,
+      "FP_all_roles": 228130560,
+      "labelled_block_orders_per_long_axis": 16329600
+    },
+    "C,13": {
+      "long_axis_fixed": {
+        "CC": 196761600,
+        "HC": 196761600,
+        "CH": 196761600,
+        "SS": 196761600,
+        "ww": 196761600
+      },
+      "physical_all_axes": 2361139200,
+      "FP_all_roles": 1180569600,
+      "labelled_block_orders_per_long_axis": 3628800
+    },
+    "H,12": {
+      "long_axis_fixed": {
+        "CC": 48867840,
+        "HC": 48867840,
+        "CH": 48867840,
+        "SS": 48867840,
+        "ww": 48867840
+      },
+      "physical_all_axes": 586414080,
+      "FP_all_roles": 293207040,
+      "labelled_block_orders_per_long_axis": 16329600
+    },
+    "H,13": {
+      "long_axis_fixed": {
+        "CC": 121685760,
+        "HC": 121685760,
+        "CH": 121685760,
+        "SS": 121685760,
+        "ww": 121685760
+      },
+      "physical_all_axes": 1460229120,
+      "FP_all_roles": 730114560,
+      "labelled_block_orders_per_long_axis": 3628800
+    }
+  },
+  "seconds": 0.22218959999736398,
+  "scope": "exact decrement of the current boost-screened numerator-word census for the zero completed bare C short bubble. Shapes have exactly one long background-carrying path, its end field is C at both bare vertices, and all screened external fields are bosons."
+}

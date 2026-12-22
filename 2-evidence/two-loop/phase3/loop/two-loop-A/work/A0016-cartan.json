@@ -1,0 +1,105 @@
+{
+  "graded_duality": {
+    "cartan_h_vector": [
+      1,
+      16,
+      70,
+      112,
+      70,
+      16,
+      1
+    ],
+    "Weyl_Hilbert_tests": 32,
+    "homogeneous_Cartan_degree_six_dimension": 674817,
+    "rings": {
+      "Cartan": {
+        "codimension": 16,
+        "a_invariant": -10,
+        "last_free_shift": 22,
+        "top_theta": 16,
+        "top_lambda": 6
+      },
+      "eleven_dimensional": {
+        "codimension": 9,
+        "a_invariant": -16,
+        "last_free_shift": 16,
+        "top_theta": 9,
+        "top_lambda": 7
+      }
+    },
+    "relative_cohomological_degree": 7,
+    "relative_module_shift": 6,
+    "supported_socle_trace": {
+      "phase_weight": 0,
+      "intrinsic_r": 7,
+      "internal_ghost": 7,
+      "theta": 16,
+      "effective_Koszul_degree": 9,
+      "effective_internal_shift": 16
+    },
+    "dual_of_unit_on_top_Tor": 1
+  },
+  "Koszul_singlets": [
+    {
+      "theta": 17,
+      "lambda_degree": 5,
+      "multiplicity": 0,
+      "exterior_subsets_above_weight_cut": 6591,
+      "distinct_weights_above_cut": 536
+    },
+    {
+      "theta": 16,
+      "lambda_degree": 6,
+      "multiplicity": 1,
+      "exterior_subsets_above_weight_cut": 1,
+      "distinct_weights_above_cut": 1
+    },
+    {
+      "theta": 15,
+      "lambda_degree": 7,
+      "multiplicity": 0,
+      "exterior_subsets_above_weight_cut": 0,
+      "distinct_weights_above_cut": 0
+    }
+  ],
+  "Cartan_chart": {
+    "tangent_spin_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      16,
+      17,
+      18,
+      20,
+      24
+    ],
+    "conormal_spin_indices": [
+      7,
+      11,
+      13,
+      14,
+      15,
+      19,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "normal_theta_degree": 16,
+    "residual_spin_coordinate_degree": 6
+  }
+}

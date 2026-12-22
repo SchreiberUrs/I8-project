@@ -1,0 +1,2 @@
+centered parents [37, 142, 160, 161, 196, 250, 271, 277, 295, 325, 335, 360]
+Ward variation on unrestricted conserved fixture (-51960996044840, 580)

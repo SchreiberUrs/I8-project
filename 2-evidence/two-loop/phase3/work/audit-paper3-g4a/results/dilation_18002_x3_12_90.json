@@ -1,0 +1,16 @@
+{
+ "frame": 18002,
+ "factor": 3,
+ "columns": [
+  12,
+  90
+ ],
+ "matches_published": true,
+ "nonzero": 78,
+ "ratios": [
+  "22876792454961"
+ ],
+ "is_factor_pow28": true,
+ "factor_pow24": "282429536481",
+ "seconds": 14.950966358184814
+}

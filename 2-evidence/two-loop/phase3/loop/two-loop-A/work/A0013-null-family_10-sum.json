@@ -1,0 +1,78 @@
+{
+  "fields": 10,
+  "rank": 3,
+  "signature": [
+    1,
+    1,
+    -1
+  ],
+  "ordinary": "physical transverse three-form on each strictly null tangent momentum",
+  "momenta": [
+    [
+      -42979637986285,
+      0,
+      -42979637986285
+    ],
+    [
+      0,
+      82726831323136,
+      82726831323136
+    ],
+    [
+      0,
+      -51821464780800,
+      51821464780800
+    ],
+    [
+      67995788567850,
+      -90661051423800,
+      -113326314279750
+    ],
+    [
+      23236641553125,
+      30982188737500,
+      -38727735921875
+    ],
+    [
+      -45760000000000,
+      34320000000000,
+      57200000000000
+    ],
+    [
+      -9948343680990,
+      -5305783296528,
+      11274789505122
+    ],
+    [
+      5274697038065,
+      -1808467555908,
+      -5576108297383
+    ],
+    [
+      3163591311360,
+      1318163046400,
+      -3427223920640
+    ],
+    [
+      -982736803125,
+      249583950000,
+      1013934796875
+    ]
+  ],
+  "nontrivial_channels": 1002,
+  "minimum_absolute_squared_mass": "37613706337530373050000",
+  "labelled_long_orders": 3628800,
+  "complete_short_channels": 4,
+  "period_minus_two": "-38138201367762039845744931928244449866626027865364808839245359069336700429130123850315000025384121520463415030639529944081928719219398167234568229079089125202745013465331473658226841854746368054746248543049432135149928082388837869881292057909760779878400000000000000000000000000/493",
+  "transfer_counts": {
+    "subset_rows": 41289,
+    "label_joins": 15360,
+    "tensor_joins": 434874,
+    "polynomial_terms_at_full": 2970
+  },
+  "transfer_seconds": 1954.6208749999932,
+  "independent_word_controls": [],
+  "independent_seconds": 0.0017669000080786645,
+  "seconds": 1954.6226426999783,
+  "units": "Same complete bare C bubble action weights and projective convention as NOTE-3. The common C has two fixed tangent axes and one axis rotated for the boost-minus-two coefficient. Only this graph family at this physical test is evaluated."
+}

@@ -1,0 +1,14 @@
+{
+  "same_q_residue": "-41/13127595717600",
+  "distinct_q_residue": "4219/16601750403638400",
+  "q_pole_with_symmetry": "59063/41172341001023232",
+  "finite_over_pi": "-59063/20586170500511616",
+  "schwinger_monomials": [
+    728,
+    9416
+  ],
+  "radial_records": [
+    90,
+    176
+  ]
+}

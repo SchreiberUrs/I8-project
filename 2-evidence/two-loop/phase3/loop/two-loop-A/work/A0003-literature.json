@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://arxiv.org/pdf/hep-th/0404053v2",
+    "sha256": "9ff48805c60023805b33055f120fc9c06dce34de8337e80fe02a62d7e43a89c0"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1804.00949v3",
+    "sha256": "fc8659fbfafaf47438287c66227b36d3aeb724dd27b486e9148d5c2c0f91b6a2"
+  },
+  {
+    "url": "https://arxiv.org/pdf/gr-qc/0103074v1",
+    "sha256": "c36b20716eaa85dc2518e41d877460e3a567debc60f6df47840b17b88d4ff33f"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1501.07014v2",
+    "sha256": "3c76f77bca7f5c72e6f9dbafcbab05573f1f3a87085370ea7217612ac19fd261"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1702.03163",
+    "sha256": "75d39f66fbcad540c36f58fc627e455df098d2e2f2103d421e9ed23563931639"
+  }
+]

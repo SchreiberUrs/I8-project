@@ -1,0 +1,97 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}
+Let \(S_0\) be the Cremmer--Julia--Scherk (CJS) action of eleven-dimensional supergravity \cite{CJS} in the component BV formulation \cite{Michishita}, and let \(\beta S_1\) be the local supersymmetric lift of \(C\wedge I_8\) together with the \(R^4\) supervertex. The two companion papers prove the following about the classical master equation on flat space, in a stated local category \cite{I8OrderTwo,I8OrderThree}. There is a local \(S_2\) with \(\{S,S\}=0\bmod\beta^3\), and it forces the \(D^6R^4\) coefficient to be \(3/10\) of the square of the \(R^4\) coefficient. There is no local \(S_3\): the class of
+\[
+ O=(S_1,S_2)
+\]
+in ghost-number-one local BV cohomology of the undeformed theory at relative weight eighteen is nonzero (Theorem~I of \cite{I8OrderThree}). The project overview \cite{I8Overview} explains the background and the methods.
+
+With \(\beta\propto\lP^6\), the obstruction appears at \(\lP^{18}\). Eleven-dimensional Newton's constant has length dimension nine, so this is precisely the weight of two-loop effects of pure supergravity. With Wilson coefficients held fixed, \(\hbar\) grades the Ward identity independently of the length, and a two-loop term cannot cancel a coefficient of \(\hbar^0\). If instead the characteristic coupling is matched to the Planck scale, \(\beta=b(\hbar\kappa_{11}^2)^{2/3}\), the classical cubic order and the two-loop order meet. This paper studies the resulting question:
+
+\begin{quote}
+\emph{After matching all lower-order data in an admissible renormalization scheme, can a two-loop supersymmetry anomaly of pure eleven-dimensional supergravity lie in the class \(-b^3[O]\), and thereby cancel the classical order-three obstruction?}
+\end{quote}
+
+The question is local and perturbative. It concerns flat space, a contractible chart and the CJS field content. Global flux quantization, boundaries, extra light states and genuinely new nonlocal terms are separate physical inputs and lie outside it (\S\ref{sec:mtheory}).
+
+\subsection{What this paper does}
+We do not answer the question. We report what a supervised two-track investigation, a theorist memo, an independent audit and two independent checks obtained in the course of trying to answer it, and we state precisely what remains. In outline:
+\begin{enumerate}
+\item \emph{The equation} (\S\ref{sec:equation}). The \(\hbar\)-counting at fixed matched branch leaves exactly two sectors at the required order: the classical cubic and the pure two-loop breaking, which includes the one-loop self-bracket. Cancellation is the class equation \([\A]=-b^3[O]\). This necessity statement is scheme independent after mass-independent matching. A regularization preserving the full Ward identities would give \([\A]=0\) and so exclude cancellation.
+\item \emph{Finite tests} (\S\S\ref{sec:equation},~\ref{sec:classical}). Exactness of a class through a finite valence is decided by finite relative linear algebra on fixed momentum planes. The complete test stops at sixteen total BV slots on a ten-plane. A guaranteed detector exists at eleven slots on a nine-plane, with required quantum value \(-b^3\). Both rest on the released tree theorem.
+\item \emph{The classical side} (\S\ref{sec:classical}). Besides \([O]\ne0\) we record the finite-jet refinement, the normalization of the scalar form of the condition (conditional on an undecided classical condition \(\chi_9=0\)), the separation of \(O\) on a ten-plane from brackets of homogeneous lower interactions, and the state of the absolute nine-plane question.
+\item \emph{The anomaly side} (\S\ref{sec:anomaly}). The two-loop pole counterterm completes in full superspace. Dimensional reduction has an intrinsic odd-dimensional trace obstruction. The breaking reduces to overall two-loop poles with closed-form vacuum residues, calibrated on the known four-graviton divergence. No characteristic-class formula exists. A strict eleven-dimensional Schwinger identity reduces the breaking further.
+\item \emph{Lowest valence} (\S\ref{sec:seven}). No candidate anomaly exists at four, five or six physical fields. At seven, every completely computed read of the obstruction lies in the image of lower-order changes.
+\item \emph{Cost} (\S\ref{sec:tests}). The guaranteed eleven-dimensional measurement was specified exactly and priced. With the specified methods it is out of reach. A bounded search for structural shortcuts lowered the forecast for the quantum graphs by a factor of about 250 but left it out of reach. The affordable four-particle test checks consistency and cannot decide cancellation.
+\item \emph{Conditional predictions} (\S\ref{sec:conditional}). Under listed hypotheses, M-theory consistency would imply \([\A]=-b^3[O]\). Two-torus and circle compactification arguments give further, sharper predictions on fixed planes. The independent audit judged the circle/IIA chain a gap for the actual class, because it imports part of the M-theory/IIA dictionary. One cheap falsification test of that chain has been passed.
+\end{enumerate}
+
+\subsection{Status of the results}\label{sec:statusTable}
+The status vocabulary is the following.
+\begin{itemize}
+\item \stR: proved, released in the I8 archive with an independent audit report \cite{I8OrderThree,I8Overview}.
+\item \stAud{\dots}: rechecked by an independent AI auditor agent, who did not produce the result; the audit is named. Unless stated otherwise this is the audit of the two-loop strategy memo, \ev{work/audit-two-loop-strategy/AUDIT-two-loop-strategy.md}, cited below as \emph{the strategy audit} (Appendix~\ref{app:audits}). It is to be released in \ev{2-evidence/audits/} together with this paper.
+\item \stLA{\dots}: a result of one loop track, rechecked by the other track. This is a worker-to-worker check, not an audit.
+\item \stL: produced by one agent (a loop worker, the theorist or a separate agent), with replay files but no independent check.
+\item \stD: in the released archive, labelled \emph{derived} in \ev{2-evidence/CLAIMS.yaml}.
+\item \stC: an implication whose hypotheses include physical premises that are not established. It is a prediction, never evidence.
+\end{itemize}
+We reserve the word \emph{Theorem} for released or independently audited statements; single-agent results appear as Propositions, Lemmas or Computations, and conditional implications as Conditional predictions (or, for the audited torus implication, as a Theorem whose hypotheses include the physical premises). Every result except those labelled \stR{} needs an independent audit before release (see \emph{Provenance and status} at the end). The table lists the main results. Paths in the last column are relative to the private workspace \ev{I8-workspace/} unless they start with \ev{I8/}.
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{5mm}>{\raggedright\arraybackslash}p{57mm}>{\raggedright\arraybackslash}p{8mm}>{\raggedright\arraybackslash}p{32mm}>{\raggedright\arraybackslash}p{35mm}@{}}
+\toprule
+& Result & \S & Status & Main evidence\\\midrule\endhead
+\bottomrule\endfoot
+1 & \([O]\ne0\) at weight 18 (order-three Theorem I) & \ref{sec:Onotzero} & released, audited & \ev{I8/2-evidence/audits/AUDIT-order3-theorem.md}\\
+2 & \(\hbar\)-counting; class equation \(sB_{18}+\A+b^3O=0\); matched scheme independence of \([\A]=-b^3[O]\) & \ref{sec:equation} & single agent (Stage 1, A1, A3), restated by the theorist; unaudited & \ev{loop/two-loop-A/outbox/REPORT-A-0001.md}, \ev{-0003.md}\\
+3 & A fully Ward-preserving regularization excludes cancellation & \ref{rem:wardPreserving} & strategy audit, P7 & audit P7; overview \S3.6\\
+4 & Finite-jet lemma \(\pi_{11}[O]\ne0\) & \ref{sec:finitejet} & single agent (A2); implied by item 9 & \ev{REPORT-A-0002.md}\\
+5 & Scalar condition \(q_2=\pi^6\lP^{18}\Lambda(P_{\rm unit})/442368\), \(\mu=-2\), \(Q=160875\,\Lambda\), given \(\chi_9=0\) & \ref{sec:normalization} & released as derived; normalization recomputed by track B (B2) & \ev{I8/2-evidence/two-loop/gateA/GATE-A2.md}; \ev{REPORT-B-0002.md}\\
+6 & \(\chi_9\) undecided & \ref{sec:chi9} & open (released) & \ev{I8/2-evidence/two-loop/chi9*/}\\
+7 & Ten-plane separation of \(O\) from brackets of homogeneous lower interactions & \ref{sec:tenplane} & strategy audit, P3 & \ev{work/two-loop-strategy/}\\
+8 & Complete relative criterion through 16 total BV slots on a ten-plane & \ref{sec:criterion} & strategy audit, P1 & idem\\
+9 & Guaranteed relative nine-plane detector at 11 slots; explicit functionals & \ref{sec:detector} & existence: strategy audit, P2; B8 and A12 rows: audit G3b, verified with corrections (A12 lower-design completeness single agent) & \ev{REPORT-B-0008.md}, \ev{REPORT-A-0012.md}\\
+10 & The released 262-observation separator does not survive on the absolute nine-plane & \ref{sec:absolute} & single agent (B9), independently reproduced in the strategy audit & \ev{NOTE-B-0009-4..5}; \ev{audit_plane_span.py}\\
+11 & Absolute nine-plane class of \(O\) & \ref{sec:absolute} & open; B-0009 running (placeholder) & \ev{loop/two-loop-B/}\\
+11a & Normalized zero-recoil eight-plane component \((fs_9R)D_0\) of the detector; relative nonzero of \(r_8O\) & \ref{sec:absolute} & single agent (B9.3); audit G3b, verified with corrections (reflection-invariant cochains) & \ev{REPORT-B-0009.md} \S B9.3; \ev{NOTE-B-0009-31}, \ev{-34}, \ev{-38}\\
+12 & Two-loop \(\partial^{12}R^4\) pole completes in full superspace (quartic in \(W\)) & \ref{sec:pole} & single agent (B1), replayed by the controller & \ev{REPORT-B-0001.md}\\
+13 & Odd-dimensional trace obstruction; projected-prescription breaking; literal prescription inadmissible & \ref{sec:trace} & single agent (B3, A3) & \ev{REPORT-B-0003.md}, \ev{REPORT-A-0003.md}\\
+14 & Route U: breaking from overall two-loop poles; vacuum residues; \(438,-53\) calibration & \ref{sec:routeU} & single agent (A4, A5); pole independently reproduced in the strategy audit and in A12 & \ev{REPORT-A-0004.md}, \ev{-0005.md}\\
+15 & No degree-13 characteristic parent (no Green--Schwarz descent formula) & \ref{sec:routeG} & single agent (A4) & \ev{REPORT-A-0004.md}\\
+16 & Strict Schwinger Ward identity; two theta source families; no new scalar masters & \ref{sec:schwinger} & strategy audit, P4 (in the stated prescription); agreement with Route U: single agent (A12) & audit P4; \ev{REPORT-A-0012.md}\\
+17 & Zero invariant Ward cohomology at 4, 5, 6 physical fields & \ref{sec:456} & single agent (B4) & \ev{REPORT-B-0004.md}\\
+18 & Nonsoft seven-field pilot is blind & \ref{sec:blind} & track B, checked by track A (A8) & \ev{NOTE-B-0005-13}, \ev{REPORT-A-0008.md}\\
+19 & \(5\le\dim H^1_{\rm rigid}(7)\le1472\) & \ref{sec:sevenbounds} & lower bound: strategy audit, P7, under the stationary transfer; upper bound: single agent (B5) & \ev{REPORT-B-0005.md}; audit P7\\
+20 & One rational lower change fills all nine minimal and the first higher seven-field read: \(v_{**}=v_*+h_0/189\) & \ref{sec:fill} & strategy audit, P7 (verified with corrections) & \ev{REPORT-A-0011.md}; audit P7\\
+21 & Completeness of the local seven-field tests is open (\(\ge189\) local classes at the next order) & \ref{sec:completeness} & single agent (B7) & \ev{REPORT-B-0007.md}\\
+22 & Cost model; direct measurement out of reach with the priced methods (lower graphs \(\approx2\times10^{32}\) worker-seconds, extrapolated) & \ref{sec:price} & single agent (A6--A9, A12); structure and arithmetic: audit G3b & \ev{REPORT-A-0012.md}\\
+23 & Structural shortcut attempt: verdict (b), graph forecast \(7.7\times10^{29}\) worker-seconds with supplied classical duals, still out of reach; the four-particle test is a consistency check only & \ref{sec:shortcut} & single agent (A13--A15); audit G3b: structure verified with corrections, four-particle argument verified & \ev{REPORT-A-0013.md}, \ev{-0015.md}\\
+24 & M-theory consistency \(\Rightarrow[\A]=-b^3[O]\) & \ref{sec:mtheory} & conditional & \ev{REPORT-A-0003.md}\\
+25 & Two-torus nine-plane zero of the pure class & \ref{sec:torus} & conditional; implication audited (P5) & audit P5\\
+26 & Circle/IIA: nonzero protected ten-plane component; full ten-plane equality; classical nine-plane zero & \ref{sec:circle} & conditional; audit P6: \emph{gap for the actual class} & audit P6\\
+27 & Six-particle falsification test of two lower identifications passed; normalization \(3/16384\) & \ref{sec:sixparticle} & single fresh agent, replayed on the device; unaudited & \ev{work/six-particle-check/}\\
+\end{longtable}
+}
+
+\subsection{What is not claimed}
+We make no claim about full cancellation or its exclusion. No value of the pure two-loop anomaly, or of any of its projections, has been computed. The decisive eleven-dimensional measurement was specified exactly and, with the methods priced, is out of reach (\S\S\ref{sec:price},~\ref{sec:shortcut}); we claim neither a lower bound on the cost of measuring this row nor that it cannot be measured in principle. Following the strategy audit we also withhold: absolute classical nine-plane nonvanishing inferred from the released row; global seven-field membership inferred from ten reads; any claim that \(\chi_9=0\); and an end-to-end measured cost for the full-source adjoint. The cost figures in \S\ref{sec:price} are extrapolations of specified implementations, not lower bounds. A four-graviton ultraviolet pole, or a finite counterterm fixed by duality, cannot supply the missing ghost-one observable.
+
+The M-theory argument of \S\ref{sec:mtheory} and the compactification arguments of \S\ref{sec:torus}--\ref{sec:circle} are conditional predictions. They state what certain physical hypotheses would imply. They are not evidence that cancellation occurs, and agreement with them on a single test would not establish equality of the full classes.
+
+\subsection{Logical map}
+For orientation, here is how the main statements fit together. Write \(X=\A+b^3O\).
+\begin{itemize}
+\item Cancellation \(\iff\) \(X\) is exact in the local complex (Proposition~\ref{prop:classeq}) \(\iff\) one common ambient primitive solves the relative equations on a ten-plane through sixteen slots (Theorem~\ref{thm:criterion}).
+\item Cancellation \(\Rightarrow\) \(f(r_9\pi_{11}\A)=-b^3\) on the guaranteed detector (Theorem~\ref{thm:detector}) \(\Rightarrow\) \(\pi_{11}[\A]\ne0\) (Lemma~\ref{lem:finitejet}) \(\Rightarrow\) an admissible matched scheme for pure CJS cannot preserve the full local Ward identities exactly (Remark~\ref{rem:wardPreserving}).
+\item Under the two-torus premises: cancellation \(\Rightarrow\) \(r_9[O]=0\) absolutely (Corollary~\ref{cor:torusexclusion}).
+\item Under the circle/IIA premises, a protected ten-plane component of \(\A\) is predicted to have the value cancellation requires (Prediction~\ref{pred:circle}). That is necessary, not sufficient.
+\item None of the computations reported here evaluates \(\A\) or any projection of it on a discriminating row.
+\end{itemize}
+
+\subsection{Relation to the literature}
+That M-theory has a low-energy expansion in which eleven-dimensional supergravity receives a tower of higher-curvature corrections, beginning with \(R^4\) and \(C\wedge I_8\), is routinely taken for granted, typically without addressing whether the tower exists order by order; see for instance \cite{VafaWitten1995,DuffLiuMinasian1995,GreenGutperleVanhove1997,RussoTseytlin1997,GreenKwonVanhove1999,Tseytlin2000,GreenVanhove2005,ChesterPufuYin2018,BinderChesterPufu2018,BobevCharlesHristovReys2020,BGGPS2026,BGPS2026}. The two-loop four-graviton divergence of eleven-dimensional supergravity is a simple pole in dimensional regularization with a linearized \(\partial^{12}R^4\) counterterm \cite{Bern,DS}. Its residue fixes four-point counterterm data only. The quantum-action-principle and supersymmetric-regulator literature relevant here is \cite{Siegel1980,Stockinger2005,ChakrabortyMoch2026}; manifestly supersymmetric loop constructions include unitarity methods \cite{Bern} and pure spinors \cite{CederwallKarlsson2012}. We use string amplitudes only as inputs to the conditional arguments of \S\ref{sec:conditional} \cite{GreenGutperleVanhove1997,RussoTseytlin1997,GreenKwonVanhove1999,DHokerGutperlePhong2005,DGPR2015,GomezMafra2013,GreenWen2019,Sen2016}.
+
+\subsection{Organization}
+Section~\ref{sec:setting} fixes the setting. Section~\ref{sec:equation} derives the cancellation equation and its finite reduction. Sections~\ref{sec:classical}--\ref{sec:seven} report the classical side, the anomaly side and the lowest-valence analysis. Section~\ref{sec:tests} describes the decisive tests and their cost. Section~\ref{sec:conditional} records the conditional predictions and the falsification tests. Section~\ref{sec:remains} lists what remains. Appendix~\ref{app:evidence} maps results to evidence files, Appendix~\ref{app:conventions} collects normalizations, and Appendix~\ref{app:audits} summarizes the audit and the independent checks.

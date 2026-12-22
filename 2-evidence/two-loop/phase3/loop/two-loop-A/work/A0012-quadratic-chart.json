@@ -1,0 +1,68 @@
+{
+  "raw_action_dimension": 11,
+  "local_chart_rank": 4,
+  "selected_rows": [
+    [
+      6606028800000000000,
+      11534336000000000000,
+      9070182400000000000,
+      23068672000000000000,
+      11534336000000000000,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1751121920000000000,
+      -1751121920000000000,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      41943040000000000,
+      -41943040000000000,
+      41943040000000000,
+      -83886080000000000
+    ],
+    [
+      7135008768,
+      8465264640,
+      7800136704,
+      16930529280,
+      8465264640,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "pivot_action_columns": [
+    0,
+    1,
+    5,
+    7
+  ],
+  "determinant": "1937233795354787762448943074508800000000000000000000000000000000",
+  "stationary_holdouts": 42,
+  "all_reconstructed_entries": 462,
+  "measure": "actual free Ward variation between two pure gauge waves on H9; a null physical leg vanishes by the positive powers of p\u00b2 in this homogeneous two-field block. Random generic gauge labels and unconstrained field independence checks use the fixed seed."
+}

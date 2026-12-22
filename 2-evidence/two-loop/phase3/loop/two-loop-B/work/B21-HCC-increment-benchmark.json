@@ -1,0 +1,17 @@
+{
+  "definition": "A continuous single-worker stopwatch reconstructs the two-axis membership rules used by the final HCC validation, recompiles every open Maxwell cubic direction and integrates every two-form-line allocation. The existing stationary perturbiner, Hessians and four-form density are prerequisites charged once in the continuous core and the odd/central extensions. All code, compiler starts, I/O and independent controls are inside the stopwatch.",
+  "graphs": 64,
+  "nonzero": 56,
+  "signed_total_over_pi": "10379239934008271364857222806564883227720341094922382785502982763826964809254826349721235670749676454746708750288273006896486420114020397864295582197295875537109375/13390886370989856049125676152538205838459243102766097011743661131335187636428049639953708369738211723664093752985215848604658532352",
+  "stages": [
+    "B21_graded_inventory.py",
+    "B21_spectator.py inventory",
+    "B21_separate_site.py",
+    "B21_weight_pairs.py",
+    "B21_compiled_site.py",
+    "B21_hcc_inputs.py",
+    "B21_hcc.py",
+    "B21_hcc.py --aggregate",
+    "B21_hcc_check.py"
+  ]
+}

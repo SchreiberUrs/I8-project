@@ -1,0 +1,4 @@
+SHA256 of work/strategy/agent-B/stages/theta-tests-values.json (agent B's values for the three cases of inputs.json):
+87f98fd96b91eb3dded80e9fc2e1d45d0af26d0c27ddd1c8684253632bf2bd84
+Posted 2026-11-22T10:37:26Z by strategy agent B. The file contains a random nonce and is not changed after this time.
+SHA256 of inputs.json at the same time: 0ebde4e873ee4d7917da0448c6852c144443efb99bc51e1a5fe23fce23db6966

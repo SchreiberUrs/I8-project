@@ -1,0 +1,44 @@
+species, doubled density, dimension
+m 1 32
+r 2 11
+F 2 330
+K 3 1408
+F 4 3003
+C 4 1144
+K 5 10240
+F 6 15400
+C 6 7150
+K 7 45760
+F 8 58344
+C 8 28798
+total dimension before invariants 16498731150 modulus 134391637934412192049
+nonzero multiplicities n,r,m,dim
+0 0 8 1
+0 1 6 1
+1 0 4 1
+1 0 5 1
+1 1 3 2
+1 1 4 2
+1 2 1 1
+1 2 2 2
+2 0 0 2
+2 0 1 2
+2 0 2 2
+2 0 3 7
+2 0 4 7
+2 1 0 1
+2 1 1 3
+2 1 2 5
+3 0 0 4
+3 0 1 5
+3 0 2 1
+4 0 0 4
+n 0 row [0, 0, 0, 0, 0, 0, 0, 1, 1] alternating 0
+n 1 row [0, 0, 0, 1, 5, 3, 0, 0, 0] alternating 1
+n 2 row [2, 3, 5, 12, 7, 0, 0, 0, 0] alternating -1
+n 3 row [4, 5, 1, 0, 0, 0, 0, 0, 0] alternating 0
+n 4 row [4, 0, 0, 0, 0, 0, 0, 0, 0] alternating 4
+total dimension in degree -1 minus alternating tail 4
+global model unprojected dimension 4934711147930336
+Euler characteristic of full distribution model -1
+Euler characteristic of polynomial normal complex 3

@@ -1,0 +1,43 @@
+# Guaranteed-detector cost · morning handoff, 22 November 2026
+
+**The lowest small-wave forecast for one complete matched reading is 1.79834 × 10¹⁵ worker-seconds on Memo 88 and 1.13414 × 10¹⁵ on Memo 92.** It assumes the new rank-four site construction transfers to the full lower calibration. Retaining the original rank-four sites gives 1.80091 × 10¹⁵ and 1.13671 × 10¹⁵. Memo 92 uses a separate five-plane argument. The best small-wave totals fall 24.03% and 24.65% from their respective baselines. Lower calibration still consumes 98.30% and 97.30%. The gaps to the assumed 10⁹ worker-second budget are approximately 1.80 million and 1.13 million. The strategy ranking remains 2, 1, 3.
+
+### Prices and support
+
+| Item | Memo 88 | Memo 92, separate five-plane premises |
+|---|---:|---:|
+| Original complete forecast, worker-seconds | 2.36730339917e15 | 1.50526099705e15 |
+| Lower graphs | 1.76707999626e15 | 1.10288247163e15 |
+| Shared lower periods with the rank-four site construction | 6.63533312492e11 | 6.63533312492e11 |
+| Small-wave upper, 164 products and 39,360 physical readings | 3.05935552865e13 | 3.05935552865e13 |
+| **Complete at small-wave rates** | **1.79833708486e15** | **1.13413956023e15** |
+| Complete at small-wave rates with original rank-four sites | 1.80091054831e15 | 1.13671302368e15 |
+| Direct mixed-wave upper, 52 products and 12,480 readings | 8.17376770038e12 | 8.17376770038e12 |
+| **Complete if the graph rate transfers to the large waves** | **1.77591729727e15** | **1.11171977264e15** |
+| Lower physical reading ceiling | 2,200,867 | 1,884,284 |
+| **Complete physical ceiling with the separate 4,728-reading upper** | **2,205,595** | **1,889,012** |
+
+The small-wave tariff uses primitive physical polarization coefficients up to 31 bits. The mixed-wave tariff assumes direct graph evaluation on polarizations up to 61,713 bits at that center. A different direct mixed-wave offer with 8,320 upper readings costs 10.4035 trillion worker-seconds. Its 8,112-reading rational-node variant and the 4,728-reading paired variant have no full graph tariff. The latter cuts elementary upper occurrences from the Memo 58 ceiling of 65,276 by a factor of 13.81. That factor applies to the upper support alone. The two morning-combined receipts retain the cycle-nine graph tariffs and the older period allowance for comparison. The final models with their own period charges are in rank-four-period-sites.json and reflected-lower-periods.json. The independent total and support checks are in morning-audit.json.
+
+### Mechanism ledger
+
+| Change | Status and evidence | Consequence |
+|---|---|---|
+| Lower Ward and angular grades priced on each residual subspace | Derived restrictions under the normal-jet and first-contact premises. Checked 9,287 group blocks and 1,551 orthogonal-label prices. See JOINT-WARD.md, JET-RESTRICTION.md and HORIZONTAL-GRADES.md. | Lower ceilings and prices stay attached to the relevant memo. |
+| Stationary trees, exterior charges and normal symbols | Counted all 66,838 bare signatures and 17,277 compiled profiles, covering 208,143,132 labelled placements. All have the prior Einstein, gravitino and spin-ghost normal symbols. See STATIONARY-CENSUS.md and NORMAL-WARD.md. | Complete roots and separate tree terms compete for the same occupancy cell. Grouped short bubbles retain their signed tariff. |
+| Vector-ghost selection, correlated quantum paths and adaptive roots | New vector-ghost symbol evaluated on 48,600 bare and 7,500 compiled profiles. At a physical site all 151 metric roots satisfy flat de Donder gauge, including 42 with cancelling trace gradients. Adaptive grouping has a signed 12,828-placement control. See VECTOR-GHOST.md, COHERENT-HUBS.md and MARKED-ROOTS.md. | Lower graphs saved a further 52.6743T / 24.2699T since cycle eight. This is the combined change after both reallocations. |
+| Common lower period setups | Reflected null conserving curves share geometry at opposite displacements. The archived tensor-period map agreed in 24 nonzero strict and differentiated output components. A separate rank-four construction uses crossed horizontal label dimensions, 66 verified stage-price comparisons per memo and a five-particle exact scalar rank check. See REFLECTED-PERIODS.md and RANK-FOUR-PERIODS.md. | Old periods 3.30665T, reflected schedule 3.23700T, shared rank-four schedule 0.66353T. The nine-field rank-four geometry allowance changes from 7,977 to 624 once three-plane tests are available. |
+| Shared upper center and compressed strict duals | Exact 164-product small-wave dual and 52-product rational mixed dual. Three-prime reprojection checked 375 nuisance zeros and normalized source 80. See SINGLE-CENTER-UPPER.md and BLOCK-UPPER.md. | The single-center upper design can reuse denominator geometry. A finite Gaussian replay used 24 builds in place of 5,544. |
+| One rational normal pole | Derived fixed-plane extension. A real leading contact was reproduced and a nonzero merged ambient term was annihilated. See RATIONAL-NORMAL.md. | 240 ordinary readings per product at the priced center. On the degree-30 center 160 integer readings suffice per product. |
+| Two normal planes and transport of complete strict products | Ambient terms cancel pointwise. The local leading contact has two distinct pole supports. Direct checks covered 208 hard factors on three conserving centers, 284 mass tests per center and 292 exact basis tests on 24 quadratures. See RATIONAL-NORMAL.md and paired-normal-controls-transport.json. | Integer paired ceiling 5,144, regular rational ceiling 4,728. The small-wave paired alternative has 15,936 upper occurrences. |
+| Deferred evaluation and jets at true double poles | Six integrated B21 subrows ran 10.90× slower at 8,458-bit input than with small input. Eight other components with physical two-loop periods gave 2.03–4.75× speedups from jets over degree-adapted ordinary sampling. See PHYSICAL-POLARIZATION-BATCH.md and physical-double-pole-period.json. | Timings apply to those subrows. The priced schedules retain ordinary sampling. |
+
+The row-by-row history, conditions and evidence are in LEDGER.md. PROGRESS-001.md through PROGRESS-010.md give the cycle and closing baselines, measurements and changes. The debit for the rank-four geometry alone is 0.21975T versus 2.79321T in the original period model. If every required three-plane value must instead be replaced by a separately purchased four-plane site, the complete small-wave totals are 1.79861e15 / 1.13442e15.
+
+### What would change the decision
+
+1. **Measure a lower graph where the allocation actually spends time.** The closing Memo 88 allocation attaches about 483T of its tariff exposure to the threshold represented by profile 4447, and 328T to 3230. Memo 92 attaches about 289T to the threshold represented by 4146. Compare a materialized stationary-current contraction and its best marked-root alternative on the same period, signs and external physical waves. An exposure identifies a gate for testing. Several competing profiles can take its place immediately after repricing.
+2. **Validate a shared rank-four site list and test the price of the 4,728-reading upper.** For the lower, construct a common finite nine-particle grid for the weight-two partial grade and verify the bound of 641 unresolved coefficients used by the allocation. The five-particle scalar fixture demonstrates the mechanism. For the upper, evaluate the same two-slot physical graph with the actual paired chart, actual large rational waves, and a cached small-input multilinear contraction. Include denominator construction and exact recombination. Switch to the paired rule for runtime forecasting only after it wins under those conditions.
+3. **Check the lower classical dual and quantum matching before commissioning the full measurement.** The lower allocation is an existence-and-price construction. The selected classical coefficients, signed finite nonlocal one-loop subtraction, and comparison of regulator/source conventions remain open. A fully normalized two-loop reading would still have to be evaluated. The cost reductions decide neither the anomaly class nor its cancellation.
+
+The forecasts use the project’s conditional normal jets, horizontal sections, angular or first-contact reductions and historical per-word and period rates. Memo 92 adds its five-plane premises. The full tariffs have not been timed. Independent arithmetic in handoff_check.py reconciles 39 and 46 paid intervals, 19 upper offers per memo, and all three final period alternatives. Even the smallest shared-period forecast by itself is about 664 times the assumed budget. The graph tariffs and the actual nine-particle classical dual remain the greater obstacles.

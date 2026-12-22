@@ -1,0 +1,33 @@
+{
+  "parent_products": 227,
+  "labelled_nonzero_pairs": 2815,
+  "per_parent": {
+    "11": 45,
+    "15": 17,
+    "12": 84,
+    "10": 12,
+    "13": 29,
+    "14": 40
+  },
+  "distinct_before_weight_cancellation": 1144,
+  "distinct_after_exact_weight_cancellation": 1144,
+  "active_merged_momenta": 14,
+  "frequency_pair_counts": {
+    "(0, 3)": 234,
+    "(0, 4)": 236,
+    "(0, 5)": 236,
+    "(1, 4)": 268,
+    "(1, 5)": 268,
+    "(2, 3)": 93,
+    "(0, 2)": 228,
+    "(1, 2)": 272,
+    "(3, 4)": 133,
+    "(3, 5)": 133,
+    "(0, 1)": 456,
+    "(1, 3)": 76,
+    "(2, 4)": 91,
+    "(2, 5)": 91
+  },
+  "parent_sha256": "84f166f3a485061aaeaac60e8a09eb605f1eaeafa705102458d58d346237326d",
+  "scope": "Pure-neutral quadratic Killing-ghost return only, on the strict plane. Canonical six-form-index polarization tuples for each of six spectators. Scalar 2 and common denominator omitted in support counts."
+}

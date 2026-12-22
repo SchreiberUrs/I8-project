@@ -1,0 +1,14 @@
+$ cd loop/two-loop-A/work && <python3.12> -B -X utf8 A0022_verify.py check
+# exit 1, 0.1 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-A/work/A0022_verify.py", line 102, in <module>
+    switches();mode=sys.argv[1];q=replay(SETS[mode]) if mode in SETS else manifest() if mode=='manifest' else check() if mode=='check' else None
+                                                                                                              ^^^^^^^
+  File "<phase3>/loop/two-loop-A/work/A0022_verify.py", line 59, in check
+    for p,h in d.items():assert digest(TRACK/p)==h,p
+                                ^^^^^^^^^^^^^^^^^^
+AssertionError: ../PROTOCOL.md
+

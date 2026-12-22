@@ -1,0 +1,117 @@
+{
+ "collinear_edge": [
+  {
+   "type": [
+    1,
+    1
+   ],
+   "dim": 10,
+   "m6": 33,
+   "m7": 37,
+   "incoming_lower": 0,
+   "outgoing_lower": 0,
+   "consistent_upper": 69
+  },
+  {
+   "type": [
+    2,
+    1
+   ],
+   "dim": 35,
+   "m6": 80,
+   "m7": 77,
+   "incoming_lower": 0,
+   "outgoing_lower": 3,
+   "consistent_upper": 153
+  },
+  {
+   "type": [
+    3,
+    1
+   ],
+   "dim": 81,
+   "m6": 108,
+   "m7": 113,
+   "incoming_lower": 0,
+   "outgoing_lower": 13,
+   "consistent_upper": 207
+  },
+  {
+   "type": [
+    4,
+    1
+   ],
+   "dim": 154,
+   "m6": 111,
+   "m7": 94,
+   "incoming_lower": 0,
+   "outgoing_lower": 16,
+   "consistent_upper": 188
+  },
+  {
+   "type": [
+    5,
+    1
+   ],
+   "dim": 260,
+   "m6": 79,
+   "m7": 71,
+   "incoming_lower": 0,
+   "outgoing_lower": 16,
+   "consistent_upper": 133
+  },
+  {
+   "type": [
+    6,
+    1
+   ],
+   "dim": 405,
+   "m6": 46,
+   "m7": 27,
+   "incoming_lower": 45,
+   "outgoing_lower": 6,
+   "consistent_upper": 21
+  },
+  {
+   "type": [
+    7,
+    1
+   ],
+   "dim": 595,
+   "m6": 19,
+   "m7": 10,
+   "incoming_lower": 27,
+   "outgoing_lower": 1,
+   "consistent_upper": 0
+  },
+  {
+   "type": [
+    8,
+    1
+   ],
+   "dim": 836,
+   "m6": 6,
+   "m7": 0,
+   "incoming_lower": 5,
+   "outgoing_lower": 0,
+   "consistent_upper": 0
+  }
+ ],
+ "universal_extra_zero": [
+  7,
+  0
+ ],
+ "inputs": {
+  "loop/two-loop-B/work/B7-collinear-census.json": "39e5d7448ee7d038572548545744ef9e160a0d118886c445c3e83a5e43b5fa12",
+  "loop/two-loop-B/work/B7-collinear-edge-1-1.json": "ab861c02b365f2ffc881fb1402fcd5cc0213b4b393060d811d4a10e2d8902963",
+  "loop/two-loop-B/work/B7-collinear-edge-2-1.json": "1a02a5d12bed4abb71250314189510ed2dd21b19f80775130b04419153d78bec",
+  "loop/two-loop-B/work/B7-collinear-edge-3-1.json": "d7349d66e1c9863c94d82e502d83b056e3dabc6ca7cf98012a559ad8db3ec8da",
+  "loop/two-loop-B/work/B7-collinear-edge-4-1.json": "4d1f4f1d85553c7530bf727db15741f807cb5cfaad4498963a7ead710512b951",
+  "loop/two-loop-B/work/B7-collinear-edge-5-1.json": "d1a5140b928bc04a7295adbdd3f7a7347bb85801bb8042311ec47c47209d5c5e",
+  "loop/two-loop-B/work/B7-collinear-edge-6-1.json": "aa14aed7c8e5f9753973125f1c64fe9329e5efdbad3b316b2240749bae3d436b",
+  "loop/two-loop-B/work/B7-collinear-edge-7-1.json": "25f3d45f26e2f0b737160bf4981e16739972ad3612f407846e14efa9962ea063",
+  "loop/two-loop-B/work/B7-collinear-joint-7-1.json": "71e82fc116743c7ad77cdb4f483ea17f078666c9b455fd8965ad6b03816f6804",
+  "vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-exact-81-functional.json": "55b26b54d1a323b564a775ab3240e740d241c905265350562fa7b83089545166",
+  "loop/two-loop-B/work/B7-collinear-joint-7-0.json": "dffb5a099f0d9531664e4c94bb5c7ef4536987343ed8d43d77f0e78887fc29ef"
+ }
+}

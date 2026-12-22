@@ -1,0 +1,19 @@
+independent complete contractions of n Weyl tensors in D dimensions (rank over F_p; half / all contractions):
+   D :       3       4       5       6       7       8       9
+  n=2:    0/0     1/1     1/1     1/1     1/1     1/1     1/1 
+  n=3:    0/0     1/1     1/1     2/2     2/2     2/2     2/2 
+  n=4:    0/0     2/2     4/4     6/6     6/6     7/7      -  
+
+evanescent combinations (generic rank minus rank in D):
+  n=3:       2       1       1       0       0       0       0
+  n=4:       7       5       3       1       1       0     -  
+
+ranks stable under doubling the number of contractions: PASS
+generic values 1, 2, 7 reproduced at D = 8, and Weyl = 0 in D = 3: PASS
+
+Reading for D = 5 (weights refer to the 5D counting, curvature^n has 2n derivatives, weight 2n-2):
+   weight 2 (n=2): 1 scalar, none evanescent           [the Weyl^2 term of the deformation]
+   weight 4 (n=3): 1 scalar(s), 1 evanescent          [order beta^2]
+   weight 6 (n=4): 4 scalars,   3 evanescent          [order beta^3 and two loops]
+so the purely gravitational part of the 5D weight-6 sector already contains operators that vanish identically
+in five dimensions but not in d dimensions.

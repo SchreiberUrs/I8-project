@@ -1,0 +1,3 @@
+Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.
+Both strict-quadric f-predecessor rows empty; both terminal rows (N,p,q)=(6,1,6).
+496 independent rational pairs, two screen representatives and three scalar mass variations each.

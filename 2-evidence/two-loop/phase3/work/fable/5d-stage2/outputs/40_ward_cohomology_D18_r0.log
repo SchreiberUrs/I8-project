@@ -1,0 +1,17 @@
+n = 4, D0 = 18 (momentum degree 9, relative weight 7), R-charge sector 0, seed 5
+    C^0 pattern (0, 0, 2, 2): 212 monomials, dimension 6   [0s]
+    C^0 pattern (0, 1, 1, 2): 2104 monomials, dimension 73   [3s]
+    C^0 pattern (1, 1, 1, 1): 21136 monomials, dimension 12   [23s]
+    C^1 (ghost eps_1) pattern (0, 1, 2, 2): 5934 monomials, dimension 162   [27s]
+    C^1 (ghost eps_1) pattern (1, 1, 1, 2): 64276 monomials, dimension 189   [47s]
+    C^1 (ghost eps_2) pattern (0, 0, 1, 2): 5934 monomials, dimension 162   [51s]
+    C^1 (ghost eps_2) pattern (0, 1, 1, 1): 64276 monomials, dimension 189   [67s]
+    8 points: rank E1 = 702, rank Q|C0 = 91, rank Q|C1 = 496, rank [E1, Q C0] = 702   [77s]
+    16 points: rank E1 = 702, rank Q|C0 = 91, rank Q|C1 = 611, rank [E1, Q C0] = 702   [95s]
+    32 points: rank E1 = 702, rank Q|C0 = 91, rank Q|C1 = 611, rank [E1, Q C0] = 702   [133s]
+  dim C^0 = 91, dim C^1 = 702;  rank Q|C^0 = 91, rank Q|C^1 = 611
+  Q^2 = 0 on the bases: True;  Q(C^0) inside the enumerated C^1: True
+  H^0 = 0   (supersymmetric four-point contacts of this degree)
+  H^1 = 0   (candidate space with one supersymmetry ghost and four fields)
+  CHECKS PASSED   [133 s]
+ALL CHECKS PASSED

@@ -1,0 +1,29 @@
+{
+  "two_rank_three": "('-1/74264684345280', '1/135026698809600')",
+  "rank_four_singles": {
+    "(0, 1)": "-1/247548947817600",
+    "(2, 3)": "1/495097895635200",
+    "(0, 2)": "1/495097895635200",
+    "(1, 3)": "1/495097895635200",
+    "(0, 3)": "1/495097895635200",
+    "(1, 2)": "1/495097895635200"
+  },
+  "rank_four_doubles": [
+    "-1/4950978956352000",
+    "1/9901957912704000",
+    "1/9901957912704000"
+  ],
+  "CJS": {
+    "masks": 128,
+    "nonzero": 108,
+    "shards": 67,
+    "sum_sha256": "5a2d01f09501572e5937973096842fe954ba83b24af867ec1b00160efeecc13f"
+  },
+  "inputs": {
+    "three_particle_plane.py": "7238096da2c454e5c859af37d933eb51d962d93062b3827bc2061e1c28c03dcc",
+    "ward_single_cut.py": "beb4f90633e9e4f34e4943b20a307e134d679a9389e92b21259ebdeeb0a43e0e",
+    "B21-site.json": "9691f3b2c83069862be8abf47de6a3f2267569e47f4dc41f62be099dab513f1a",
+    "B21-physical-cubic-pair.json": "6e9b32dbd9eafb56df65625991d2ccd2eeebd41be90de3eb3128f6b6ca94afee",
+    "B21-fp-cubic-periods.json": "b83eb34f89488282897011fe4ad94906dc55e9259f390dc495ce9e0e381de3c9"
+  }
+}

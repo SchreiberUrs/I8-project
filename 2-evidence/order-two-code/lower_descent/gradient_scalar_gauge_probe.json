@@ -1,0 +1,1624 @@
+{
+  "status": "PARTIAL_SEARCH",
+  "domain_dimension_bound": 110,
+  "target_dimension_bound": 88,
+  "domain_rank": 110,
+  "image_rank": 67,
+  "patterns": [
+    {
+      "family": [
+        2,
+        1
+      ],
+      "blocks": [
+        "ab",
+        "c",
+        "de",
+        "cdfg",
+        "f",
+        "abeg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "acd",
+        "ce",
+        "bfgh",
+        "d",
+        "efgh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "abch",
+        "h",
+        "defg"
+      ]
+    },
+    {
+      "family": [
+        5,
+        0
+      ],
+      "blocks": [
+        "abcde",
+        "",
+        "ab",
+        "cfgh",
+        "f",
+        "degh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        1
+      ],
+      "blocks": [
+        "ab",
+        "c",
+        "de",
+        "abfg",
+        "d",
+        "cefg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "acd",
+        "ce",
+        "efgh",
+        "f",
+        "bdgh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        1
+      ],
+      "blocks": [
+        "ab",
+        "c",
+        "de",
+        "acfg",
+        "f",
+        "bdeg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        1
+      ],
+      "blocks": [
+        "ab",
+        "c",
+        "de",
+        "cdfg",
+        "a",
+        "befg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "ac",
+        "bfgh",
+        "f",
+        "degh"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "abg",
+        "cg",
+        "dhij",
+        "e",
+        "fhij"
+      ]
+    },
+    {
+      "family": [
+        2,
+        1
+      ],
+      "blocks": [
+        "ab",
+        "c",
+        "de",
+        "abfg",
+        "f",
+        "cdeg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "cf",
+        "adgh",
+        "g",
+        "befh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "fh",
+        "abci",
+        "i",
+        "degh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "af",
+        "gh",
+        "bcdi",
+        "g",
+        "efhi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "abcf",
+        "dg",
+        "fhij",
+        "e",
+        "ghij"
+      ]
+    },
+    {
+      "family": [
+        5,
+        0
+      ],
+      "blocks": [
+        "abcde",
+        "",
+        "fg",
+        "afgh",
+        "b",
+        "cdeh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "hi",
+        "abch",
+        "f",
+        "degi"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "ab",
+        "cfgh",
+        "d",
+        "efgh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        0
+      ],
+      "blocks": [
+        "abcde",
+        "",
+        "fg",
+        "abch",
+        "d",
+        "efgh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "cf",
+        "adgh",
+        "e",
+        "bfgh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        5
+      ],
+      "blocks": [
+        "ab",
+        "abcde",
+        "cd",
+        "fghi",
+        "f",
+        "eghi"
+      ]
+    },
+    {
+      "family": [
+        2,
+        1
+      ],
+      "blocks": [
+        "ab",
+        "c",
+        "de",
+        "defg",
+        "f",
+        "abcg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "cdfh",
+        "h",
+        "abeg"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "ah",
+        "bcdi",
+        "f",
+        "eghi"
+      ]
+    },
+    {
+      "family": [
+        2,
+        1
+      ],
+      "blocks": [
+        "ab",
+        "c",
+        "de",
+        "defg",
+        "a",
+        "bcfg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        1
+      ],
+      "blocks": [
+        "ab",
+        "c",
+        "de",
+        "adfg",
+        "c",
+        "befg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "cfgh",
+        "a",
+        "bdeh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "ah",
+        "bcdi",
+        "e",
+        "fghi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "hi",
+        "abcf",
+        "h",
+        "degi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "ah",
+        "bcdi",
+        "h",
+        "efgi"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "cf",
+        "adgh",
+        "b",
+        "efgh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "abch",
+        "f",
+        "degh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "acd",
+        "ce",
+        "efgh",
+        "b",
+        "dfgh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "hi",
+        "abcf",
+        "g",
+        "dehi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "hi",
+        "afgh",
+        "b",
+        "cdei"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "hi",
+        "abcd",
+        "f",
+        "eghi"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "cfgh",
+        "h",
+        "abde"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "ah",
+        "fghi",
+        "i",
+        "bcde"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "hi",
+        "afhi",
+        "b",
+        "cdeg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "cdfh",
+        "a",
+        "begh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "cdfh",
+        "e",
+        "abgh"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "g",
+        "hi",
+        "abcd",
+        "g",
+        "efhi"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "cdeh",
+        "f",
+        "abgh"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "abfh",
+        "h",
+        "cdeg"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "abfh",
+        "c",
+        "degh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "hi",
+        "abcd",
+        "h",
+        "efgi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "agh",
+        "ij",
+        "bcde",
+        "g",
+        "fhij"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "hi",
+        "abch",
+        "i",
+        "defg"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "g",
+        "hi",
+        "abcd",
+        "e",
+        "fghi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "ghi",
+        "aj",
+        "bcde",
+        "g",
+        "fhij"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "af",
+        "gh",
+        "bcdi",
+        "i",
+        "efgh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "af",
+        "gh",
+        "bcdi",
+        "f",
+        "eghi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "agh",
+        "ij",
+        "bcde",
+        "i",
+        "fghj"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "cdeh",
+        "h",
+        "abfg"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "afgh",
+        "ij",
+        "fgij",
+        "h",
+        "bcde"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "ghi",
+        "aj",
+        "bcde",
+        "j",
+        "fghi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "fghi",
+        "aj",
+        "fghi",
+        "b",
+        "cdej"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "hi",
+        "abfh",
+        "g",
+        "cdei"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "g",
+        "ah",
+        "bcdi",
+        "i",
+        "efgh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        0
+      ],
+      "blocks": [
+        "abcde",
+        "",
+        "af",
+        "bcgh",
+        "g",
+        "defh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "ah",
+        "bchi",
+        "f",
+        "degi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "g",
+        "hi",
+        "abch",
+        "d",
+        "efgi"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "fg",
+        "acfh",
+        "h",
+        "bdeg"
+      ]
+    },
+    {
+      "family": [
+        5,
+        0
+      ],
+      "blocks": [
+        "abcde",
+        "",
+        "af",
+        "bfgh",
+        "g",
+        "cdeh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "af",
+        "bg",
+        "cdhi",
+        "h",
+        "efgi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "g",
+        "ah",
+        "bcdi",
+        "e",
+        "fghi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        0
+      ],
+      "blocks": [
+        "abcde",
+        "",
+        "fg",
+        "abfh",
+        "h",
+        "cdeg"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "af",
+        "gh",
+        "bcgi",
+        "d",
+        "efhi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "agh",
+        "ij",
+        "bghi",
+        "c",
+        "defj"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "fghi",
+        "aj",
+        "bfgh",
+        "j",
+        "cdei"
+      ]
+    },
+    {
+      "family": [
+        5,
+        0
+      ],
+      "blocks": [
+        "abcde",
+        "",
+        "af",
+        "bcgh",
+        "d",
+        "efgh"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "a",
+        "bg",
+        "cdhi",
+        "h",
+        "efgi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "abfg",
+        "fh",
+        "cdij",
+        "g",
+        "ehij"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "abg",
+        "gh",
+        "chij",
+        "d",
+        "efij"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "afgh",
+        "bf",
+        "cgij",
+        "h",
+        "deij"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "g",
+        "hi",
+        "abgh",
+        "c",
+        "defi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "af",
+        "gh",
+        "bfgi",
+        "c",
+        "dehi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "a",
+        "bg",
+        "cdhi",
+        "g",
+        "efhi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "agh",
+        "bg",
+        "cdij",
+        "i",
+        "efhj"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "fghi",
+        "fg",
+        "abhj",
+        "c",
+        "deij"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "af",
+        "bg",
+        "cghi",
+        "h",
+        "defi"
+      ]
+    },
+    {
+      "family": [
+        2,
+        3
+      ],
+      "blocks": [
+        "ab",
+        "cde",
+        "af",
+        "cfgh",
+        "d",
+        "begh"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "g",
+        "ah",
+        "bghi",
+        "c",
+        "defi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "fghi",
+        "ab",
+        "fghj",
+        "c",
+        "deij"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "ah",
+        "bfgi",
+        "c",
+        "dehi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "g",
+        "ab",
+        "cghi",
+        "d",
+        "efhi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "agh",
+        "bi",
+        "cdej",
+        "i",
+        "fghj"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "afgh",
+        "bi",
+        "fghj",
+        "i",
+        "cdej"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "ah",
+        "bcfi",
+        "h",
+        "degi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "afgh",
+        "bf",
+        "cgij",
+        "d",
+        "ehij"
+      ]
+    },
+    {
+      "family": [
+        6,
+        1
+      ],
+      "blocks": [
+        "abcdef",
+        "g",
+        "ab",
+        "cdhi",
+        "e",
+        "fghi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "agh",
+        "bi",
+        "cdej",
+        "j",
+        "fghi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "af",
+        "bg",
+        "cfhi",
+        "d",
+        "eghi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "fghi",
+        "af",
+        "bcgj",
+        "h",
+        "deij"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "af",
+        "gh",
+        "bghi",
+        "i",
+        "cdef"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "agh",
+        "bi",
+        "ghij",
+        "c",
+        "defj"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "ghi",
+        "aj",
+        "bcdj",
+        "g",
+        "efhi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "ah",
+        "bfhi",
+        "c",
+        "degi"
+      ]
+    },
+    {
+      "family": [
+        2,
+        5
+      ],
+      "blocks": [
+        "ab",
+        "cdefg",
+        "hi",
+        "cdef",
+        "a",
+        "bghi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        3
+      ],
+      "blocks": [
+        "abcdef",
+        "ghi",
+        "ab",
+        "cdej",
+        "g",
+        "fhij"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "af",
+        "gh",
+        "bghi",
+        "c",
+        "defi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        2
+      ],
+      "blocks": [
+        "abcde",
+        "fg",
+        "ah",
+        "bfhi",
+        "i",
+        "cdeg"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "fghi",
+        "fj",
+        "abgj",
+        "c",
+        "dehi"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "fghi",
+        "ab",
+        "fghj",
+        "i",
+        "cdej"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "afgh",
+        "ij",
+        "bfij",
+        "c",
+        "degh"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "fghi",
+        "ab",
+        "cfgj",
+        "j",
+        "dehi"
+      ]
+    },
+    {
+      "family": [
+        6,
+        5
+      ],
+      "blocks": [
+        "abcdef",
+        "aghij",
+        "gk",
+        "bchi",
+        "d",
+        "efjk"
+      ]
+    },
+    {
+      "family": [
+        5,
+        4
+      ],
+      "blocks": [
+        "abcde",
+        "fghi",
+        "aj",
+        "bfgj",
+        "h",
+        "cdei"
+      ]
+    },
+    {
+      "family": [
+        6,
+        5
+      ],
+      "blocks": [
+        "abcdef",
+        "abghi",
+        "jk",
+        "ghjk",
+        "i",
+        "cdef"
+      ]
+    },
+    {
+      "family": [
+        6,
+        5
+      ],
+      "blocks": [
+        "abcdef",
+        "aghij",
+        "gk",
+        "bhik",
+        "c",
+        "defj"
+      ]
+    }
+  ],
+  "prime": 2147483629,
+  "image_pivot_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+  ],
+  "seconds": 485.4077732563019,
+  "trial": 50,
+  "maximum_bound": 6732633600,
+  "normalization": "Images are 12Q1; multiplying by12 does not change rank over Q.",
+  "scope": "Finite test of Q1: F*(partial F)*rho -> F*(partial F)^2.\n\nIndependent character bounds are 110 in the domain and 88 in the target.\nA rank-88 image would prove surjectivity. Smaller sampled ranks do not\nprove the rank is smaller. The stored image is 12Q1 to clear denominators.\n"
+}

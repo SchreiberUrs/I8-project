@@ -1,0 +1,91 @@
+{
+  "conditional_factorization": "Every subtracted one-loop tensor factor is finite at epsilon zero. Consequently this multiplier produces zero finite discrepancy in the two-loop Slavnov product; a remaining 1/epsilon in either proper factor would prevent that conclusion.",
+  "directions": [
+    "same unit normal",
+    "orthogonal unit normals"
+  ],
+  "formula": "C(d,p)=1/2 Gamma(1-d/2) Gamma(d/2)^2 / Gamma(d) (p^2)^(d/2-1); this is the Gaussian covariance part at d=11.",
+  "one_tensor_bubble_covariance_over_pi_to_three_halves": "-1/245760",
+  "product_power": "(p^2 q^2)^(9/2)",
+  "rational_angle_and_projector_controls": [
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "9/25",
+      "0"
+    ],
+    [
+      "1/10",
+      "0",
+      "-9/200"
+    ],
+    [
+      "1/10",
+      "1",
+      "9/200"
+    ],
+    [
+      "1/10",
+      "9/25",
+      "-63/5000"
+    ],
+    [
+      "1/3",
+      "0",
+      "-1/9"
+    ],
+    [
+      "1/3",
+      "1",
+      "1/9"
+    ],
+    [
+      "1/3",
+      "9/25",
+      "-7/225"
+    ],
+    [
+      "-1/5",
+      "0",
+      "3/25"
+    ],
+    [
+      "-1/5",
+      "1",
+      "-3/25"
+    ],
+    [
+      "-1/5",
+      "9/25",
+      "21/625"
+    ],
+    [
+      "1/7",
+      "0",
+      "-3/49"
+    ],
+    [
+      "1/7",
+      "1",
+      "3/49"
+    ],
+    [
+      "1/7",
+      "9/25",
+      "-3/175"
+    ]
+  ],
+  "signed_joint_minus_product_linear_over_pi_cubed": [
+    "1/120795955200",
+    "-1/120795955200"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "inputs_pinned": 67,
+  "primary_PDFs_refetched": 15,
+  "exact_replays": [
+    "loop_measure",
+    "theta_jet",
+    "cyclic_extension",
+    "physical_cut",
+    "component_budget",
+    "independent_shifts",
+    "horizontal_shifts",
+    "source_filtration",
+    "primary_budget",
+    "cut_sewing",
+    "hamiltonian_pilot"
+  ],
+  "replay_wall_seconds": {
+    "loop_measure": 0.198,
+    "theta_jet": 1.774,
+    "cyclic_extension": 0.306,
+    "physical_cut": 2.004,
+    "component_budget": 0.136,
+    "independent_shifts": 0.137,
+    "horizontal_shifts": 0.143,
+    "source_filtration": 1.229,
+    "primary_budget": 0.124,
+    "cut_sewing": 1.443,
+    "hamiltonian_pilot": 0.152
+  },
+  "full_two_loop_measurements": 0
+}

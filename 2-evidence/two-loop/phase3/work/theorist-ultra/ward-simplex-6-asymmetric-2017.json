@@ -1,0 +1,102 @@
+[
+  {
+    "a": 6,
+    "b": 6,
+    "mask_size": 0,
+    "flavours": 6,
+    "prime": 2017,
+    "dimension": 455,
+    "total_ranks": [
+      440,
+      431
+    ],
+    "nonuniform_weights": [
+      13,
+      -5,
+      31,
+      49,
+      -23,
+      -41
+    ]
+  },
+  {
+    "a": 6,
+    "b": 6,
+    "mask_size": 1,
+    "flavours": 6,
+    "prime": 2017,
+    "dimension": 455,
+    "total_ranks": [
+      451,
+      431
+    ],
+    "nonuniform_weights": [
+      13,
+      -5,
+      31,
+      49,
+      -23,
+      -41
+    ]
+  },
+  {
+    "a": 5,
+    "b": 3,
+    "mask_size": 2,
+    "flavours": 6,
+    "prime": 2017,
+    "dimension": 455,
+    "total_ranks": [
+      455,
+      455
+    ],
+    "nonuniform_weights": [
+      13,
+      -5,
+      31,
+      49,
+      -23,
+      -41
+    ]
+  },
+  {
+    "a": 6,
+    "b": 6,
+    "mask_size": 2,
+    "flavours": 6,
+    "prime": 2017,
+    "dimension": 455,
+    "total_ranks": [
+      451,
+      445
+    ],
+    "nonuniform_weights": [
+      13,
+      -5,
+      31,
+      49,
+      -23,
+      -41
+    ]
+  },
+  {
+    "a": 6,
+    "b": 6,
+    "mask_size": 3,
+    "flavours": 6,
+    "prime": 2017,
+    "dimension": 455,
+    "total_ranks": [
+      445,
+      445
+    ],
+    "nonuniform_weights": [
+      13,
+      -5,
+      31,
+      49,
+      -23,
+      -41
+    ]
+  }
+]

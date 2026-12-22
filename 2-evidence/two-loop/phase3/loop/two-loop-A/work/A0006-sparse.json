@@ -1,0 +1,57 @@
+{
+  "units": {
+    "proper_sums": 126,
+    "disjoint_block_determinants": 903,
+    "minimum_determinant": 8,
+    "plus_covector": [
+      1,
+      1
+    ],
+    "all_vertex_partitions": 813,
+    "minimum_tau": "338/77959"
+  },
+  "lower": {
+    "double": {
+      "central_cubic": 105,
+      "central_quintic": 105
+    },
+    "single_pair": 21,
+    "single_triple": 35
+  },
+  "terminal": {
+    "full_terms": 138,
+    "terminal_row_permutation_reads": 24,
+    "orbit_sizes": {
+      "6": 22,
+      "3": 2
+    },
+    "all_submonomials": 2845
+  },
+  "routing": {
+    "propagating_transverse": [
+      815,
+      75,
+      75
+    ],
+    "ghost_charge_counts": {
+      "-1": {
+        "ordered_gh_patterns": 6,
+        "nominal_cubic_components": 150716250
+      },
+      "0": {
+        "ordered_gh_patterns": 7,
+        "nominal_cubic_components": 568849625
+      },
+      "1": {
+        "ordered_gh_patterns": 6,
+        "nominal_cubic_components": 150716250
+      }
+    },
+    "formal_trace_component_slots": 965,
+    "one_route_reuse": 26244,
+    "separate_routes": 38854,
+    "single_all_positions": 5040,
+    "mixed_322_ordered_mod_graph_symmetry": 1260,
+    "mixed_322_unordered_assignments": 105
+  }
+}

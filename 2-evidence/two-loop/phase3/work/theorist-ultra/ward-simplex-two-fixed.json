@@ -1,0 +1,22 @@
+{
+  "one_flavour_compression_checks": 384,
+  "highest_weights": 45,
+  "determinant_extensions": 2,
+  "full_rank_cases": 90,
+  "largest_irrep": 2090,
+  "rank_receipt_sha256": "3f2a1bc10a167cb2efeb237eec352ed0deaa5160fb59d89de50fefb836277e24",
+  "cross_prime_receipt_sha256": "07026db9abf90341dd2769f2ad6f71e57f01e23d21c9ea165866a5b8f2e01f64",
+  "simplex_weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    -6
+  ],
+  "hard_spinor_square_coefficients": [
+    -7,
+    -42
+  ]
+}

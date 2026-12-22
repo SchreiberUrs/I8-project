@@ -1,0 +1,20 @@
+{
+  "BRIEF-six-particle-check.md": "a44adca3ad0629adf3c3a4cf4ce9105ce5e19cdd832ebeb9974e97c8a09fcaf3",
+  "six_check.py": "573323e7e4736fdd0b23651235f4d6fae9d6300f5bb3669072171f8551530fd7",
+  "controls.py": "d64dad8c4a4a6e50f51695a46774e5947cf3010c8f4775787723f94b41f64854",
+  "normal_forms.py": "2b73852f252c49fa1fa46da515835618feba57e3116afe5757fe642608046395",
+  "ward_read.py": "b99619b9ee594e79fb108458231dd3db0ac8defa68c933f6c1cf2d03b7b4e80b",
+  "tree_projection.py": "09ae7092ebef5ccf3fde865e0fd3de94c0d1efd3dd45f52b126408582282cb5e",
+  "lower_soft.py": "69c414c921e0874a99c22ef57d918cdbe483b6f75e04ab70efb77fe7d6062051",
+  "classical_calibration.py": "b7dc1586c80ca66402b113a4079fb52cda65d56ab7ad22620f8a682423156e7f",
+  "pin_sources.py": "2ff9e4fbe48eee0094055ccd97d36700cbd19acfd2d398d5ef91f7423ced5a31",
+  "replay.py": "dc03e42429cc60536f19feb377cea777feb3d2bcde8015545a0a9d3cf87021d3",
+  "source-hashes.json": "375e1d6338bd36d4d0163601255ecd6a27e38b3fed50faa99c8b2908beb4b6eb",
+  "../two-loop-strategy/TWO-LOOP-STRATEGY.md": "e22568244746587de96d0ce5537a6403b39b12419d4e1f49fc3bfbdb9f48a4f9",
+  "../two-loop-strategy/TWO-LOOP-PROOFS.md": "2c391439af2d3dbf538657d4b4d916542035e412bd54de8e266a4d4df3ca7e7b",
+  "../two-loop-strategy/verify_six_wave_lift.py": "07b66f41d3bd0d6ccf6de989daa9c755a371b1a474e1a87e0572a3481279b900",
+  "../audit-two-loop-strategy/AUDIT-two-loop-strategy.md": "db26777ce894cec1e53ef21a377fcc315fab5e976a661cc917c1986300272aaa",
+  "../audit-two-loop-strategy/audit_kinematics.py": "6910465df9e3585db7e530b020f94cd12c31b7f2d8f225faf674c4f062fa14f2",
+  "../../../I8/1-papers/src/order-two/appendices/superspace-theorem.tex": "4970b5894264ef065fe6d9b4a072f49f76a506dd8f6b33960ab45e6bb39faa17",
+  "../../../I8/2-evidence/order-two-code/replays/phase2-batch3.zip": "487edaae33e5a56d296abb121a11cef3d0180741905a05b9e5565dca07897c29"
+}

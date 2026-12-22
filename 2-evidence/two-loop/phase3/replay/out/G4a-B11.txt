@@ -1,0 +1,17 @@
+$ cd work/audit-paper3-g4a && <python3.12> -B -X utf8 scripts/g4a_b11_checks.py ../.. results/b11_checks.json
+# exit 1, 0.8 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/work/audit-paper3-g4a/scripts/g4a_b11_checks.py", line 92, in <module>
+    L = json.loads((CHI / 'work/symmetric-contact-block' / fl['source']).read_bytes())['L']
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python3.12>/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "<python3.12>/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../../work/two-loop/chi9-seven/work/symmetric-contact-block/frame-18001.json'
+

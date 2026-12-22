@@ -1,0 +1,21 @@
+{
+  "metric": {
+    "bosonic total": 54,
+    "bosonic composite": 49,
+    "bosonic traceful": 20,
+    "bosonic trace_compensation": 20,
+    "two-spin total": 97,
+    "two-spin composite": 97,
+    "two-spin traceful": 22,
+    "two-spin trace_compensation": 22
+  },
+  "nonzero_metric_conditions": {},
+  "first_nonzero_examples": [],
+  "forms": {
+    "bosonic total": 56,
+    "bosonic violations": 0,
+    "two-spin total": 69,
+    "two-spin violations": 0
+  },
+  "cpu_s": 0.0625
+}

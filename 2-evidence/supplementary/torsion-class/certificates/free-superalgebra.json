@@ -1,0 +1,39 @@
+{
+  "status": "PASS_FULL_SPINOR_COEFFICIENTS",
+  "factor_12_Q_squared": "-12",
+  "D_equals_12Q_translation_factor": -144,
+  "input_modules": {
+    "DF": 3003,
+    "W": 1144,
+    "Drho": 10240,
+    "DW": 7150,
+    "D2F": 15400
+  },
+  "promotion": "All symmetric spinor coefficients checked on a nonzero admissible vector of each irreducible input module. The kernel of each equivariant linear difference is an invariant submodule.",
+  "fixture": {
+    "n": 1,
+    "seed": 24101,
+    "momenta": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "input_hashes": {
+      "full_cubic_input.json": "1580e36e309c4f9b1de8b2561dde4ce81e673516d5a142b8c2e86fec8850401c",
+      "full_weyl_input.json": "e640d3b38e8c666965dc4ac62c87c22e67939af5a5a83a9accfc8b1e717ae289",
+      "full_gradient_input.json": "26747dab8e795e4efd0b4d2bdf51c728cc1d21071a7f68a8ee6294e846fe195b"
+    },
+    "checks": "All gamma traces and Weyl symmetries; pure-spinor Q^2 F and Q^2 rho with relative units."
+  },
+  "seconds": 26.420799255371094
+}

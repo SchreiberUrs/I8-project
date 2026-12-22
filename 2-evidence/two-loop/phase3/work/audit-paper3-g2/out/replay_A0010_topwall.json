@@ -1,0 +1,36 @@
+[
+  {
+    "flag": 0,
+    "hard_factor": "-6",
+    "nine_stripped": [
+      "-108",
+      "-108",
+      "-108",
+      "4",
+      "4",
+      "4",
+      "32",
+      "32",
+      "32"
+    ],
+    "normalized_stripped": "36",
+    "normalized_oriented_mod_65537": 65501
+  },
+  {
+    "flag": 1,
+    "hard_factor": "12",
+    "nine_stripped": [
+      "-108",
+      "-108",
+      "-108",
+      "-4",
+      "-4",
+      "-4",
+      "256",
+      "256",
+      "256"
+    ],
+    "normalized_stripped": "36",
+    "normalized_oriented_mod_65537": 65501
+  }
+]

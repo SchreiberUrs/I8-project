@@ -1,0 +1,110 @@
+{
+  "valence": 4,
+  "rank": 3,
+  "families": {
+    "physical": {
+      "seconds": 0.19947079999838024,
+      "period": {
+        "rank": 3,
+        "momenta": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "metric": [
+          1,
+          1,
+          -1
+        ],
+        "strict": "-11652198/350091625",
+        "normal_residue": "-3566352453897/91923557976250",
+        "C_norm2": 1,
+        "trace_polynomial_terms": [
+          21,
+          22
+        ],
+        "gaussian_pairs": [
+          155,
+          66,
+          73
+        ],
+        "counts": {
+          "dirichlet_recurrence_states": 10080,
+          "dirichlet_queries": 889,
+          "projective_keys": 219
+        },
+        "hodge_seconds": 0.010359200008679181,
+        "Gaussian_seconds": 0.003758100006962195,
+        "projective_and_check_seconds": 0.1853044999879785
+      }
+    },
+    "FP": {
+      "seconds": 0.47769590001553297,
+      "period": {
+        "rank": 3,
+        "weights": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "metric": [
+          1,
+          1,
+          -1
+        ],
+        "strict": "-13392091/103977212625",
+        "normal_residue": "218349614242/234542958176401875",
+        "C_norm2": 1,
+        "long_terms": [
+          292,
+          109
+        ],
+        "gaussian_pairs": [
+          176,
+          79
+        ],
+        "counts": {
+          "dirichlet_recurrence_states": 10080,
+          "dirichlet_queries": 1005,
+          "projective_keys": 344
+        },
+        "numerator_and_Gaussian_seconds": 0.004161999997450039,
+        "projective_and_check_seconds": 0.4732942999980878
+      }
+    }
+  }
+}

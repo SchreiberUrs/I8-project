@@ -1,0 +1,19 @@
+{
+  "k": "4110",
+  "dims": [
+    9,
+    31,
+    74
+  ],
+  "ranks": [
+    7,
+    24
+  ],
+  "H1": 0,
+  "inputs": {
+    "B7_k4_module.py": "62eedc8f34b41f713362fe42dc21233e072ead6b66249343a7f04e8c6ccd8a55",
+    "B7_k4_tate.py": "7a796c489246adb2b3d8f0b098d38892eb35a488c37c7ee2f6594edc61aedef2",
+    "B5_soft_tate_weights.py": "ae41e6643fa6ec4e3d10146418ee90d58b1fafe4b89b48fc78699e65e96f60eb",
+    "B5_soft_tate_rational.py": "ff91dea283b713a4d7d2d4efddbbd0bd3d6448a0cdf5f90220d00664032eb499"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "source_sha256": "da3cd93d9842a8134cb48a281bca176f28fa7501668e6f605aaae2ffcaa7776e",
+  "prime_for_unit_checks": 1000003,
+  "common_horizontal_SL4": [
+    [
+      -1,
+      0,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      -2,
+      1,
+      0
+    ],
+    [
+      -2,
+      0,
+      -1,
+      1
+    ]
+  ],
+  "counts": {
+    "10": 2539,
+    "9": 12250
+  },
+  "regular_proper_subset_masses": 4285539,
+  "attempts": {
+    "[9, 0]": 12246,
+    "[9, 1]": 4,
+    "[10, 0]": 2538,
+    "[10, 1]": 1
+  },
+  "exceptional_attempts": [
+    [
+      17,
+      6,
+      0,
+      1
+    ],
+    [
+      18,
+      6,
+      0,
+      1
+    ],
+    [
+      119,
+      2,
+      7,
+      1
+    ],
+    [
+      190,
+      0,
+      -1,
+      1
+    ],
+    [
+      210,
+      15,
+      1,
+      1
+    ]
+  ],
+  "first_nine_rational_min_abs_mass": "416913/8",
+  "center": "Seven or eight neutral strict momenta, upper e4 and -e4-total; apply common SL4 to all horizontals. Normals f4-e0/21 and e4+H/2. Rational pivot indices and nonzero pivots selected by the prime in design().",
+  "external_normal_z": {
+    "(10, 0)": [
+      2139,
+      -78,
+      880,
+      2302,
+      674,
+      -460,
+      -1491,
+      -2867,
+      -176,
+      -923
+    ],
+    "(9, 0)": [
+      -18,
+      -2719,
+      1660,
+      1207,
+      -2340,
+      -2102,
+      -2976,
+      677,
+      6611
+    ],
+    "(9, 1)": [
+      3046,
+      -1353,
+      1328,
+      1765,
+      2110,
+      117,
+      -309,
+      2314,
+      -9018
+    ],
+    "(10, 1)": [
+      1483,
+      -684,
+      -1258,
+      -1893,
+      2892,
+      -25,
+      -1587,
+      2050,
+      2149,
+      -3127
+    ]
+  },
+  "all_masses_nonzero_mod_prime": true
+}

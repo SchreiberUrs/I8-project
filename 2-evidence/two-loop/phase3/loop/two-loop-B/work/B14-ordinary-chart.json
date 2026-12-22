@@ -1,0 +1,22 @@
+{
+  "circle_charges": {
+    "classical_sphere": "-5/2",
+    "hard_KK": "3/2",
+    "restriction_O": "3/2",
+    "s_phi_flux_and_RR_source_charge_checks": 6,
+    "twenty_fourth_charges": {
+      "B2": 12,
+      "RR1_and_internal_diffeomorphism": -18,
+      "RR3": -6,
+      "coordinate_psi_mu": -1,
+      "coordinate_psi_y": 17,
+      "epsilon": -1,
+      "normal_coframe": 16,
+      "tangent_coframe": -2
+    }
+  },
+  "two_RR_gauge_charts": {
+    "gauge_and_cotangent_directional_read": -479,
+    "nonzero_transformed_components": 8
+  }
+}

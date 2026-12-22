@@ -1,0 +1,158 @@
+{
+  "valence": 6,
+  "rank": 5,
+  "families": {
+    "physical": {
+      "seconds": 3.990593499998795,
+      "period": {
+        "rank": 5,
+        "momenta": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "metric": [
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "strict": "140621365329/35469809375",
+        "normal_residue": "1603529716526909/494973004487500",
+        "C_norm2": 1,
+        "trace_polynomial_terms": [
+          150,
+          151
+        ],
+        "gaussian_pairs": [
+          1935,
+          644,
+          652
+        ],
+        "counts": {
+          "dirichlet_recurrence_states": 87192,
+          "dirichlet_queries": 6764,
+          "projective_keys": 255
+        },
+        "hodge_seconds": 0.010592999984510243,
+        "Gaussian_seconds": 0.0669157000083942,
+        "projective_and_check_seconds": 3.9122764999920037
+      }
+    },
+    "FP": {
+      "seconds": 4.623222000023816,
+      "period": {
+        "rank": 5,
+        "weights": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "metric": [
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "strict": "25251871/592462750",
+        "normal_residue": "1460166839555819/234542958176401875",
+        "C_norm2": 1,
+        "long_terms": [
+          2713,
+          800
+        ],
+        "gaussian_pairs": [
+          1894,
+          640
+        ],
+        "counts": {
+          "dirichlet_recurrence_states": 87192,
+          "dirichlet_queries": 6606,
+          "projective_keys": 372
+        },
+        "numerator_and_Gaussian_seconds": 0.1605081000016071,
+        "projective_and_check_seconds": 4.461326399992686
+      }
+    }
+  }
+}

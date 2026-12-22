@@ -1,0 +1,73 @@
+$ cd work/audit-paper3-g4a && <python3.12> -B -X utf8 scripts/g4a_b9_checks.py ../.. results/b9_checks.json
+# exit 0, 0.5 s
+--- stdout ---
+{
+ "plane_span": {
+  "shape": [
+   262,
+   262
+  ],
+  "det_mod_65537": 13632
+ },
+ "radius_filter": {
+  "n_weights": 16,
+  "constant_moment": "1",
+  "other_moments_zero": true,
+  "radii_match_stored": true,
+  "weights_match_stored": true,
+  "stored_powers": [
+   -54,
+   -52,
+   -50,
+   -34,
+   -32,
+   -30,
+   -6,
+   -4,
+   -2,
+   0,
+   6,
+   8,
+   14,
+   26,
+   28,
+   34
+  ]
+ },
+ "ns_reflection": {
+  "0": "1",
+  "-2": "0",
+  "-4": "0",
+  "-6": "0"
+ },
+ "zeta3_ratio": "2/189",
+ "power_union": {
+  "union": [
+   -54,
+   -52,
+   -50,
+   -34,
+   -32,
+   -30,
+   -6,
+   -4,
+   -2,
+   6,
+   8,
+   14,
+   26,
+   28,
+   34
+  ],
+  "equals_list": true
+ },
+ "six_state_products": {
+  "g2_over_pi4": "132255669432375/8192",
+  "g3_over_pi6": "-8817044628825/57344",
+  "B_g2": "1219454416688625/64",
+  "B_g3": "9032995679175/224"
+ }
+}
+
+--- stderr ---
+

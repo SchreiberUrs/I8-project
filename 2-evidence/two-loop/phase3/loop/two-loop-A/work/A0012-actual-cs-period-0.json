@@ -1,0 +1,31 @@
+{
+  "fixture": 0,
+  "orientation": 0,
+  "axis": 0,
+  "path": [
+    7,
+    4,
+    1,
+    2,
+    8,
+    6,
+    3,
+    0,
+    5,
+    9
+  ],
+  "normal_residue": "1068153764477/950423443200000",
+  "ordinary_strict": "0 (entire boost -2 trace is zero)",
+  "fraction_from_actual_input": "1/33792",
+  "trace_terms": 388,
+  "degree": 9,
+  "polynomial_seconds": 0.3155886000022292,
+  "integration_and_checks_seconds": 0.16776949999621138,
+  "counts": {
+    "long_moments": 2191,
+    "dirichlet_states": 22050,
+    "projective_keys": 38
+  },
+  "normal_Wishart_checks": 7,
+  "scope": "actual B10 one-point screened 10C tester, one labeled physical CS-long, Pauli-endpoint, RS-short word, before row/graph/action weights"
+}

@@ -1,0 +1,1 @@
+{"label":"batcha","requested":5000,"completed":5000,"capped":false,"native_cpu_s":21.53125,"py_cpu_s":0.65625,"by_arity":{"7":2101,"8":2899},"remaining_before":{"6":4333,"7":13670,"8":22942,"5":979,"4":190,"3":27,"2":1},"source_sha256":"7120308d690791361d0d93f663971ed5e22e42b6caea1e5a838d4068ced0e74d"}

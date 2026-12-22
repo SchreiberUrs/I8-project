@@ -1,0 +1,230 @@
+{
+  "memo": "92",
+  "original": 1505260997049267.8,
+  "lower_source": "cycle6-finalhub-portfolio-92.json",
+  "lower_graphs": 1105977451702074.4,
+  "lower_shared_periods": 3306654384506.567,
+  "lower_ceiling": 1884284,
+  "small": {
+    "name": "single rational normal pole / hybrid / old4",
+    "upper": 30593555286531.68,
+    "upper_nodes": 39360,
+    "strict_products": 164,
+    "kind": "small",
+    "source": "linear-upper-hybrid-old4.json",
+    "total": 1139877661373112.8,
+    "ceiling": 1923644
+  },
+  "alternative": {
+    "name": "single rational normal pole / pencil / old4",
+    "upper": 8173767700377.089,
+    "upper_nodes": 12480,
+    "strict_products": 52,
+    "kind": "large",
+    "source": "linear-upper-pencil-old4.json",
+    "total": 1117457873786958.1,
+    "ceiling": 1896764
+  },
+  "smallest_support": {
+    "name": "single rational normal pole / pencil / minimum0",
+    "upper": 10403502363440.59,
+    "upper_nodes": 8320,
+    "strict_products": 52,
+    "kind": "large",
+    "source": "linear-upper-pencil-minimum0.json",
+    "total": 1119687608450021.6,
+    "ceiling": 1892604
+  },
+  "offers": [
+    {
+      "name": "sixteen centered wave pairs",
+      "upper": 36943883710013.664,
+      "upper_nodes": 67852,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "passive-ghost-pure.json",
+      "total": 1146227989796594.8,
+      "ceiling": 1952136
+    },
+    {
+      "name": "sixteen centers with mixed singletons",
+      "upper": 25057145974380.53,
+      "upper_nodes": 44584,
+      "strict_products": 152,
+      "kind": "large",
+      "source": "passive-ghost-mixed.json",
+      "total": 1134341252060961.5,
+      "ceiling": 1928868
+    },
+    {
+      "name": "one center / single-site-rule-0-cheap",
+      "upper": 33763546603521.113,
+      "upper_nodes": 64680,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "single-site-rule-0-cheap.json",
+      "total": 1143047652690102.0,
+      "ceiling": 1948964
+    },
+    {
+      "name": "cost-ordered mix / single-site-rule-0-cheap",
+      "upper": 33784973552710.71,
+      "upper_nodes": 64704,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "single-site-rule-0-cheap.json",
+      "total": 1143069079639291.8,
+      "ceiling": 1948988
+    },
+    {
+      "name": "one mixed singleton / ternary-upper-lines-0-cheap",
+      "upper": 16105067967579.922,
+      "upper_nodes": 29960,
+      "strict_products": 107,
+      "kind": "large",
+      "source": "ternary-upper-lines-0-cheap.json",
+      "total": 1125389174054160.9,
+      "ceiling": 1914244
+    },
+    {
+      "name": "ray incidence / few disjoint pairs",
+      "upper": 31946977292762.5,
+      "upper_nodes": 45640,
+      "strict_products": 163,
+      "kind": "small",
+      "source": "ray-exact-upper-4-0-ray-sparse-1009-0.json",
+      "total": 1141231083379343.5,
+      "ceiling": 1929924
+    },
+    {
+      "name": "ray incidence / tariff",
+      "upper": 31946348777372.176,
+      "upper_nodes": 45640,
+      "strict_products": 163,
+      "kind": "small",
+      "source": "ray-exact-upper-4-0-ray-sparse-1009-0.json",
+      "total": 1141230454863953.2,
+      "ceiling": 1929924
+    },
+    {
+      "name": "ray incidence / few disjoint pairs",
+      "upper": 37004210350126.13,
+      "upper_nodes": 52920,
+      "strict_products": 189,
+      "kind": "small",
+      "source": "ray-exact-upper-4-1-ray-incidence-screen-1009.json",
+      "total": 1146288316436707.2,
+      "ceiling": 1937204
+    },
+    {
+      "name": "ray incidence / tariff",
+      "upper": 37002839858597.86,
+      "upper_nodes": 52920,
+      "strict_products": 189,
+      "kind": "small",
+      "source": "ray-exact-upper-4-1-ray-incidence-screen-1009.json",
+      "total": 1146286945945178.8,
+      "ceiling": 1937204
+    },
+    {
+      "name": "normalized block / line exact factors",
+      "upper": 11800263333709.982,
+      "upper_nodes": 21560,
+      "strict_products": 77,
+      "kind": "large",
+      "source": "block-priced-upper-line-0.json",
+      "total": 1121084369420291.0,
+      "ceiling": 1905844
+    },
+    {
+      "name": "normalized block / line fixed scalar axes",
+      "upper": 33843934867928.918,
+      "upper_nodes": 64680,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "block-priced-upper-line-0.json",
+      "total": 1143128040954510.0,
+      "ceiling": 1948964
+    },
+    {
+      "name": "normalized block / pencil exact factors",
+      "upper": 8405225947348.065,
+      "upper_nodes": 14560,
+      "strict_products": 52,
+      "kind": "large",
+      "source": "block-priced-upper-pencil-0.json",
+      "total": 1117689332033929.1,
+      "ceiling": 1898844
+    },
+    {
+      "name": "normalized block / pencil fixed scalar axes",
+      "upper": 33922574251338.496,
+      "upper_nodes": 64680,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "block-priced-upper-pencil-0.json",
+      "total": 1143206680337919.5,
+      "ceiling": 1948964
+    },
+    {
+      "name": "ray-kernel hybrid ray-sparse-1009-0",
+      "upper": 31566704928759.64,
+      "upper_nodes": 45920,
+      "strict_products": 164,
+      "kind": "small",
+      "source": "hybrid-upper-ray-sparse-1009-0.json",
+      "total": 1140850811015340.8,
+      "ceiling": 1930204
+    },
+    {
+      "name": "least-degree pencil / pencil / geometry-upper-pencil-fewest",
+      "upper": 11010971407656.592,
+      "upper_nodes": 10400,
+      "strict_products": 52,
+      "kind": "large",
+      "source": "geometry-upper-pencil-fewest.json",
+      "total": 1120295077494237.6,
+      "ceiling": 1894684
+    },
+    {
+      "name": "least-degree pencil / pencil / geometry-upper-pencil",
+      "upper": 10857607611025.545,
+      "upper_nodes": 10816,
+      "strict_products": 52,
+      "kind": "large",
+      "source": "geometry-upper-pencil.json",
+      "total": 1120141713697606.5,
+      "ceiling": 1895100
+    },
+    {
+      "name": "single rational normal pole / hybrid / old4",
+      "upper": 30593555286531.68,
+      "upper_nodes": 39360,
+      "strict_products": 164,
+      "kind": "small",
+      "source": "linear-upper-hybrid-old4.json",
+      "total": 1139877661373112.8,
+      "ceiling": 1923644
+    },
+    {
+      "name": "single rational normal pole / pencil / minimum0",
+      "upper": 10403502363440.59,
+      "upper_nodes": 8320,
+      "strict_products": 52,
+      "kind": "large",
+      "source": "linear-upper-pencil-minimum0.json",
+      "total": 1119687608450021.6,
+      "ceiling": 1892604
+    },
+    {
+      "name": "single rational normal pole / pencil / old4",
+      "upper": 8173767700377.089,
+      "upper_nodes": 12480,
+      "strict_products": 52,
+      "kind": "large",
+      "source": "linear-upper-pencil-old4.json",
+      "total": 1117457873786958.1,
+      "ceiling": 1896764
+    }
+  ]
+}

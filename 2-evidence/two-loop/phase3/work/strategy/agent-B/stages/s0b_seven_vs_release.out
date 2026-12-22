@@ -1,0 +1,9 @@
+   7 forms: 1200 of 1500 frames   (170 s)
+   7 forms: 1500 of 1500 frames   (223 s)
+block with 7 forms: 1500 frames compared; both zero 740; only mine zero 0; only stored zero 0; distinct ratios 1
+   most frequent ratios mine/stored modulo P: [(2147483628, 760, (-1, 1))]
+   5 forms: 3000 of 3000 frames   (389 s)
+block with 5 forms: 3000 frames compared; both zero 623; only mine zero 0; only stored zero 0; distinct ratios 1
+   most frequent ratios mine/stored modulo P: [(1, 2377, (1, 1))]
+RESULT: one constant on each block: True; the same constant on both blocks: False; value ({7: 2147483628, 5: 1}, [(-1, 1), (1, 1)])
+seconds: 389

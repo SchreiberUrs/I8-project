@@ -1,0 +1,37 @@
+{
+ "prime": 1048573,
+ "checks": [
+  {
+   "s": 3,
+   "t0": 5,
+   "jx": 1,
+   "omega_theta": 586360,
+   "chain": 586360,
+   "relation": "equal"
+  },
+  {
+   "s": 4,
+   "t0": 7,
+   "jx": 1,
+   "omega_theta": 149438,
+   "chain": 149438,
+   "relation": "equal"
+  },
+  {
+   "s": 5,
+   "t0": 5,
+   "jx": 2,
+   "omega_theta": 644472,
+   "chain": 644472,
+   "relation": "equal"
+  },
+  {
+   "s": 2,
+   "t0": 6,
+   "jx": 4,
+   "omega_theta": 397153,
+   "chain": 397153,
+   "relation": "equal"
+  }
+ ]
+}

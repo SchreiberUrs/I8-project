@@ -1,0 +1,89 @@
+{
+ "AS3456": {
+  "cfg": {
+   "ASET": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "info": {},
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   880876
+  ],
+  "withB_leading": [
+   -4,
+   967444
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 64.2
+ },
+ "AS1256": {
+  "cfg": {
+   "ASET": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  "info": {},
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   851268
+  ],
+  "withB_leading": [
+   -4,
+   523704
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 62.5
+ },
+ "AS1346": {
+  "cfg": {
+   "ASET": [
+    1,
+    3,
+    4,
+    6
+   ]
+  },
+  "info": {},
+  "verified": {
+   "S": true,
+   "I": true,
+   "B": true
+  },
+  "S_order": -1,
+  "I_order": 4,
+  "detB_order": 7,
+  "Omega_loc_leading": [
+   3,
+   636730
+  ],
+  "withB_leading": [
+   -4,
+   561202
+  ],
+  "withB_tminus5_or_worse": {},
+  "seconds": 60.2
+ }
+}

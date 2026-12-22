@@ -1,0 +1,68 @@
+{
+ "prime": 1048573,
+ "line": "lambda(t) = e0 + t e7, lbar(s) = e31 + s e24, s = 2",
+ "11": {
+  "eta_over_t": "64",
+  "V": {
+   "t_order": -1,
+   "fit_ok": true
+  },
+  "A": {
+   "t_order": -2,
+   "fit_ok": true
+  },
+  "u": {
+   "t_order": -1,
+   "fit_ok": true
+  },
+  "W": {
+   "t_order": -2,
+   "fit_ok": true
+  },
+  "VW": {
+   "t_order": -3,
+   "fit_ok": true
+  },
+  "VgW": {
+   "t_order": null,
+   "fit_ok": true
+  },
+  "kappaW_zero_all_t": true,
+  "kappaV_over_ksq": [
+   "-1/2"
+  ],
+  "seconds": 4.6
+ },
+ "12": {
+  "eta_over_t": "64",
+  "V": {
+   "t_order": -1,
+   "fit_ok": true
+  },
+  "A": {
+   "t_order": -2,
+   "fit_ok": true
+  },
+  "u": {
+   "t_order": -1,
+   "fit_ok": true
+  },
+  "W": {
+   "t_order": -2,
+   "fit_ok": true
+  },
+  "VW": {
+   "t_order": -3,
+   "fit_ok": true
+  },
+  "VgW": {
+   "t_order": null,
+   "fit_ok": true
+  },
+  "kappaW_zero_all_t": true,
+  "kappaV_over_ksq": [
+   "-1/2"
+  ],
+  "seconds": 4.2
+ }
+}

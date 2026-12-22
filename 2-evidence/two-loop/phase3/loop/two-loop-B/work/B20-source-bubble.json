@@ -1,0 +1,48 @@
+{
+  "bubble_terms": [
+    [
+      3,
+      2,
+      "1/2048"
+    ],
+    [
+      3,
+      1,
+      "49/55296"
+    ],
+    [
+      2,
+      2,
+      "5/2304"
+    ],
+    [
+      2,
+      1,
+      "5/4608"
+    ],
+    [
+      1,
+      2,
+      "25/18432"
+    ],
+    [
+      1,
+      1,
+      "41/73728"
+    ]
+  ],
+  "common_finite_over_pi_to_three_halves": "1447/221184",
+  "external_invariant_power": "13/2",
+  "external_slots": "metric antifield K_h=p tensor p, external diffeomorphism ghost c=p, p nonexceptional off shell",
+  "internal_lines": "complete transverse sharp metric 2(Isym,T-T*T/9)/k^2 and vector ghost (I-qq/(2q^2))/q^2",
+  "normalization": "Real Fourier symbols; strips the common action, Grassmann-order and Fourier-phase factor of the oriented graph. Loop measure d^11k/pi^(11/2).",
+  "numerator_monomials": 28,
+  "scope": "One graph of the full source-dependent G1 functional. All one-loop scalar ultraviolet Gamma arguments are half-integral in eleven dimensions; external p^2>0 permits infrared-safe continuation. Equality concerns the finite source form factor.",
+  "strict_minus_plane_at_epsilon_zero": "0",
+  "uncontracted_index_controls": [
+    "74456/1701",
+    "3537904/77175",
+    "48589372/87723"
+  ],
+  "vertices": "K_h times the nonlinear Lie derivative of h, and the canonical sharp-gauge shift of that vertex by the symmetrized derivative of the vector antighost"
+}

@@ -1,0 +1,50 @@
+{
+ "hard_rays": [
+  [
+   4,
+   -3
+  ],
+  [
+   4,
+   -4
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   -1,
+   2
+  ]
+ ],
+ "source": "y channel, unraised shifted k0, positive-helicity graviton, low-first",
+ "minimal_h0_h1": [
+  "0",
+  "127008"
+ ],
+ "one_higher_scale_without_velocity": [
+  "-46176",
+  "332352"
+ ],
+ "first_higher_y_h0_h1": [
+  "15984",
+  "97840"
+ ],
+ "GX_and_h2_to_h7": 0,
+ "reference_legs": [
+  2,
+  5
+ ],
+ "old_minimal_replayed": [
+  "0",
+  "9072"
+ ],
+ "sha256": {
+  "A0011_3330_low_y.py": "733a2d9b05109750daab21b4683b866ffee875777cec6087a3bf6180c9bb8a57",
+  "A0011_source_frame.py": "58597d558aacfafee5c7c1bb31235509223a38540bb62028242ac400a096cfc2",
+  "A0010-3330-reference-0.json": "65f81672c26e351bcb35db3dfbf413feb8663b75f0997000c425f6f2a924a38b",
+  "A0010-graviton-lower.json": "6074175e8b1e8af2fc44cf619cc8bf2e25080a3b944c6e80cb0597481ca53b2c",
+  "B7-3330-high.json": "07d423e165333a5cb10070c93af314bbdd0d59f36586dc32a7dfcc04d02fb793",
+  "B7-hard-flags.json": "0903fb44f7a7395e129f9d95d3d3579515bd2042256d261fd87d4617ca6587d9"
+ }
+}

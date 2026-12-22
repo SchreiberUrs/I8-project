@@ -1,0 +1,90 @@
+{
+ "prime": 1048573,
+ "line": "lambda(t) = e0 + t e7, lbar = e31 + e24",
+ "results": [
+  {
+   "op": "eta",
+   "m": 0,
+   "degree_bound": 3,
+   "order_at_0": 1,
+   "pole": -1
+  },
+  {
+   "op": "B",
+   "m": 0,
+   "degree_bound": 3,
+   "order_at_0": 1,
+   "pole": -1
+  },
+  {
+   "op": "b0",
+   "m": 1,
+   "degree_bound": 6,
+   "order_at_0": 0,
+   "pole": 1
+  },
+  {
+   "op": "R0",
+   "m": 1,
+   "degree_bound": 4,
+   "order_at_0": 0,
+   "pole": 1
+  },
+  {
+   "op": "R1",
+   "m": 2,
+   "degree_bound": 8,
+   "order_at_0": 0,
+   "pole": 2
+  },
+  {
+   "op": "b1a",
+   "m": 2,
+   "degree_bound": 9,
+   "order_at_0": 0,
+   "pole": 2
+  },
+  {
+   "op": "b1b",
+   "m": 2,
+   "degree_bound": 9,
+   "order_at_0": 1,
+   "pole": 1
+  },
+  {
+   "op": "b1c1",
+   "m": 2,
+   "degree_bound": 9,
+   "order_at_0": 1,
+   "pole": 1
+  },
+  {
+   "op": "b1c2",
+   "m": 2,
+   "degree_bound": 9,
+   "order_at_0": 1,
+   "pole": 1
+  },
+  {
+   "op": "R2",
+   "m": 3,
+   "degree_bound": 11,
+   "order_at_0": 1,
+   "pole": 2
+  },
+  {
+   "op": "b2",
+   "m": 3,
+   "degree_bound": 12,
+   "order_at_0": 1,
+   "pole": 2
+  },
+  {
+   "op": "T",
+   "m": 3,
+   "degree_bound": 6,
+   "order_at_0": 0,
+   "pole": 3
+  }
+ ]
+}

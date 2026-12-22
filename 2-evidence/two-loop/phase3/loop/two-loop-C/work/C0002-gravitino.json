@@ -1,0 +1,22 @@
+{
+ "clifford_identity_3S1_plus_S2_minus_S3_is_zero": {
+  "smooth_A": true,
+  "cartan_e0": true,
+  "smooth_U1": true,
+  "smooth_U2": true
+ },
+ "rank_Q0_S1_352": 49,
+ "rank_Q0_S2_352": 49,
+ "sample_ratios_Q0S2_over_Q0S1": [
+  "-3",
+  "-3/2",
+  "-6",
+  "0",
+  "3"
+ ],
+ "no_closed_nonzero_combination": true,
+ "gamma_traceless_dim": 320,
+ "S2_equals_minus3_S1_on_gamma_traceless": true,
+ "rank_Q0_S1_gamma_traceless": 49,
+ "conclusion": "no Q0-closed theta^4 gravitino representative of the form Y^3 x (theta...psi)"
+}

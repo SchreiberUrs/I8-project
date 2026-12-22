@@ -1,0 +1,14 @@
+# First shear homotopy for the ambient charge, including its normal correction
+
+At a pivot split L=U⊕W and B=b+w with b a nondegenerate two-form in Λ²U (normalize its scale in the chart) and w∈Λ²W. Use 20:45:02 for the chart lift R=Ωρ and 20:58:46 for the positive primitive Γ_S. Here w=Σ w_j a_j in the same basis used in Ω. All identities below are in conserved positive jets. This calculation extends the infinitesimal complement variation to rank-four points, in all normal degrees.
+
+Take S:W→U a pure shear. Write M_j=S a_j, so [S,q_aj]=q_Mj. Choose the opposite shear L_M:U→W, zero on W, determined uniquely by L_M b=−M. This is the signed linear isomorphism Hom(U,W)→U∧W induced by the rank-two plane volume; it gives [q_b,L_M]=q_M. Set L=Σ w_j L_Mj=L_(Sw). Then T=S+L satisfies
+    T B = S w + L b = 0,     [L,Ω]=0.
+T precisely varies W by S while varying the matched U by its compulsory compensating motion L, preserving B to first order. In particular T is a trace-free ambient change of frame fixing the actual charge B. Use the Γ_S of the preceding note,
+    Γ_S=−Ω Hρ + Σ_j (−1)^k_j Ω_hat_j L_Mj ρ.
+Left multiplication by q_w kills the first term. On the jth summand only w_j q_aj survives; commuting it past the omitted factor's 2−k_j predecessors gives (−1)^(2−k_j). This cancels the stored sign. Therefore
+    q_w Γ_S = Ω Lρ,
+    q_B Γ_S = S R + Ω Lρ = T R.
+This is the full ambient infinitesimal first-overlap equation in directions changing W. It uses actual polynomial positive jets and is linear in the infinitesimal frame parameter. The normal remainder is generally nonzero by itself; it supplies exactly the opposite-plane motion required by fixed B. At arbitrary pivot scale one uses L_M b=−M and rescales F so [b,F]=X. The construction is algebraic on that pivot. This verifies the identity by conserved exterior-charge signs and the two-block action on B, without restricting to the decomposable orbit. The six dimensional family of W-variations is covered since S is arbitrary. Changes inside the blocks are governed separately by the known volume equivariance and choice of normalized splitting.
+
+Next compute the second descent (curvature of Γ under two W-variations, including their frame bracket). An infinitesimal primitive alone does not prove coherent rational finite-overlap primitives on the whole ambient intersection or the vanishing of their third obstruction. The flag residue and soft coefficient tests of 20:52–56 still apply after constructing the appropriate cocycle. Projective d5,d6, stationary d7, compatible lower vertices and superspace lift also remain open. All n≥2 for this contact construction, c symbolic, 3/10 independent. Next regular checkpoint due 2026-11-10 00:38:07 UTC. Copy after the 20:58:46 reduced calculation when updating the portable bundle.

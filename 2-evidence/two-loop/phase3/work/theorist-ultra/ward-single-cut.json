@@ -1,0 +1,13 @@
+{
+  "triples": 5786,
+  "soft_power_divergent": 2145,
+  "rank_one_checks": 729,
+  "line_over_pi": "1/826081027200",
+  "endpoint_over_pi": "1/11978174894400",
+  "contact_over_pi": "1/22680",
+  "inputs": {
+    "ward_single_cut.py": "beb4f90633e9e4f34e4943b20a307e134d679a9389e92b21259ebdeeb0a43e0e",
+    "verify_schwinger_ward.py": "0ba638367cfe22b880c889fecc095646690d4023032f0664a5983997c33385c0",
+    "evanescent_cut_kernel.py": "fd621fdcfb6f95dc4b19695b3b1d2d9554bee933444df319956845c1319a046e"
+  }
+}

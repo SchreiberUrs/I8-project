@@ -1,0 +1,105 @@
+{
+ "prime": 1048571,
+ "seeds": [
+  1,
+  2
+ ],
+ "columns": [
+  "b1",
+  "T1",
+  "T2",
+  "T3",
+  "T4",
+  "T5",
+  "U1",
+  "U2"
+ ],
+ "printed_relative_weights": {
+  "T1": "1",
+  "T2": "2/7",
+  "T3": "9/7",
+  "T4": "1/3",
+  "T5": "-3",
+  "U1": "1",
+  "U2": "-9"
+ },
+ "r2": {
+  "rank": 5,
+  "null_space": [
+   {
+    "b1": "1",
+    "T1": "1/6",
+    "T2": "1/21",
+    "T3": "-3/14",
+    "T4": "1/18",
+    "T5": "1/2"
+   },
+   {
+    "U1": "1"
+   },
+   {
+    "U2": "1"
+   }
+  ]
+ },
+ "r2_r3": {
+  "rank": 7,
+  "null_space": [
+   {
+    "b1": "1",
+    "T1": "1/6",
+    "T2": "1/21",
+    "T3": "-3/14",
+    "T4": "1/18",
+    "T5": "1/2",
+    "U1": "-1/18",
+    "U2": "-1/2"
+   }
+  ]
+ },
+ "tangency_defects": {
+  "1": {
+   "T1_tan": 352,
+   "T2_tan": 330,
+   "T3_tan": 330,
+   "T4_tan": 352,
+   "T5_tan": 330,
+   "U1_tan": 330,
+   "U2_tan": 330
+  },
+  "2": {
+   "T1_tan": 320,
+   "T2_tan": 280,
+   "T3_tan": 252,
+   "T4_tan": 320,
+   "T5_tan": 252,
+   "U1_tan": 168,
+   "U2_tan": 168
+  }
+ },
+ "seconds": 13.5,
+ "solved_checks": {
+  "1": {
+   "b2_tangency_defect": 0,
+   "b2_nonzero": 1020,
+   "b3_tangency_defect": 0,
+   "b3_nonzero": 1020,
+   "r4_U1_nonzero": 0,
+   "r4_U2_nonzero": 0,
+   "r4_combination_nonzero": 0,
+   "r4_seconds": 78.8,
+   "r4_rank_of_U_columns": 0
+  },
+  "2": {
+   "b2_tangency_defect": 0,
+   "b2_nonzero": 1023,
+   "b3_tangency_defect": 0,
+   "b3_nonzero": 960,
+   "r4_U1_nonzero": 0,
+   "r4_U2_nonzero": 0,
+   "r4_combination_nonzero": 0,
+   "r4_seconds": 109.3,
+   "r4_rank_of_U_columns": 0
+  }
+ }
+}

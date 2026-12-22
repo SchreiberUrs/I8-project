@@ -1,0 +1,50 @@
+{
+  "prime": [
+    {
+      "n": 128,
+      "timing_repetitions": 512,
+      "median_single_thread_seconds": 0.0004656271484577701,
+      "seconds_per_cubic_unit": 2.220283262528277e-10,
+      "entry00": "31047"
+    },
+    {
+      "n": 256,
+      "timing_repetitions": 64,
+      "median_single_thread_seconds": 0.0073914062500080036,
+      "seconds_per_cubic_unit": 4.4056214392232916e-10,
+      "entry00": "26789"
+    },
+    {
+      "n": 384,
+      "timing_repetitions": 8,
+      "median_single_thread_seconds": 0.019959375000325963,
+      "seconds_per_cubic_unit": 3.524952464691085e-10,
+      "entry00": "5224"
+    }
+  ],
+  "rational": [
+    {
+      "n": 32,
+      "timing_repetitions": 1024,
+      "median_single_thread_seconds": 0.0002854510742054117,
+      "seconds_per_cubic_unit": 8.711275457928824e-09,
+      "entry00": "-5813957/2310"
+    },
+    {
+      "n": 64,
+      "timing_repetitions": 256,
+      "median_single_thread_seconds": 0.0009772144530870719,
+      "seconds_per_cubic_unit": 3.727777302120483e-09,
+      "entry00": "-78590357/59400"
+    },
+    {
+      "n": 96,
+      "timing_repetitions": 64,
+      "median_single_thread_seconds": 0.0024372406251131906,
+      "seconds_per_cubic_unit": 2.754765969863542e-09,
+      "entry00": "468769531/332640"
+    }
+  ],
+  "units": "one host process, single FLINT thread; small coefficients; cubic work proxy, excluding data transfer",
+  "script_sha256": "6016177556791f3813eeb2aa63c8d90d062de6c1ca115abf26df99af76d75189"
+}

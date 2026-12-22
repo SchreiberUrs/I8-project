@@ -1,0 +1,15 @@
+# Restart the all-order I8 proof here
+
+Extract the complete companion archive into a subfolder of the original I8 folder. All outputs/ references are relative to the extracted folder. Start with the original START-HERE-I8-order-3-first-obstruction.md for conventions and the original all-order strategy (v5). Keep c symbolic and reserve 3/10 for an independent check. Use the archived 20:50 restart guide for historical context and WORK-OMISSIONS.txt for computational cache exclusions. Its open-projective-lift instruction is superseded.
+
+## Uniform results since the previous bundle
+
+In outputs/, match notes by the UTC time in each filename for 2026-11-09. The 21:08:22 and 21:09:22 notes remove the remaining projective obstructions and give the untwisted positive conserved joint lift of the prescribed paired Moyal contact for every n≥3. The 21:12:02 and 21:13:51 notes construct the corrected binary comparison and identify the exact residual on a compatible lower branch. At n≥5 the contact ambiguity is the positive ten-charge image (21:17:06). At n≥7 the physical sewn residual belongs to that image (21:20:26); 21:20:58 computes the binary map on its preimages.
+
+The 21:29:18, 21:33:05 and 21:37:20 notes identify the independent higher-pole detector and give coherent lifting for binary-closed classes begun at pole ≥2 within the stable window 2n>21+2q+5k. The 21:38:42 through 21:43:37 notes identify the first normal defect and its relative Hamiltonian cohomology target. The rooted sewing and low-form calculations at 21:48:24 and 21:50:59 yield the binary-compatible splitting at 21:51:52. Read that last certificate first for the present frontier. For all n≥13 a closed balanced volume source of the indicated degree admits the first stationary normal correction. On a compatible lower branch this applies to the physical residual. The specific degree-eight class is zero for n≥14. No vanishing of the whole cohomology group is assumed.
+
+## Next calculation
+
+Starting from the normalized ten-charge preimage and its first correction, determine the choice-independent obstruction to the next stationary correction at pole one. Compute the binary differential of the first correction modulo the normal boundaries and changes of lower choices. Compare with the independent Grassmannian model at pole one, retaining its possible internal transgression to the degree-one polynomial row. The existing stable-window argument starts at pole two. The binary primitive, remaining pole range, original global stationary d7, and natural superspace lift remain open. Formal all-order existence has yet to be proved.
+
+Retain the regular four-hour cadence anchored at 2026-11-07 20:38:07 UTC (next 2026-11-10 00:38:07 UTC), with additional verified timestamped handoffs after major certificates and before stopping. Re-establish the app goal in a new chat. This snapshot preserves the derivations and evidence for resuming; packaging did not independently validate every proof.

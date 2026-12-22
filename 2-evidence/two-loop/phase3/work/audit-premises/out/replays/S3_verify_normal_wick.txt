@@ -1,0 +1,5 @@
+Rotation log moments and Jacobi orthogonality at codimensions 2 through 5, j=0 through 13.
+Eight-plane even angular weights through degree 26, first four: ['-2', '2/3', '-4/15', '16/105']
+Four normal dimensions and three Cartesian covariance/marker pairs verified at orders 0 through 13.
+Two-normal Gram determinant derivative: 6 det(K). Nonconstant monomials through degree 13: 559.
+exit 0

@@ -1,0 +1,24 @@
+{
+ "T": 2231,
+ "T_parts": [
+  184,
+  941,
+  1106
+ ],
+ "H": 403,
+ "H_parts": [
+  184,
+  200,
+  19
+ ],
+ "raw_jets": [
+  4,
+  3,
+  0
+ ],
+ "inputs": {
+  "archive/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-gram-leading-exact.json": "17d06eb0a090de85705b8f9bf753ae703ca2165fa3c44ba447e57daf8f64283f",
+  "archive/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven-gram-even-fourier.json": "32c175f7d8f7775a79242499b26021fe77aed39ed9d5b2cf3762dc66156e2fb2",
+  "work/two-loop/chi9-seven/work/source/seven-gram-obstruction-types.json": "98e5b353a899ff9de921b564f5926aad27007ceb689548d7bff7a792d1d9d03f"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "finite_matches": [
+  {
+   "scale": 1,
+   "root": 14295
+  },
+  {
+   "scale": 2,
+   "root": 28646
+  },
+  {
+   "scale": -1,
+   "root": 9052
+  }
+ ],
+ "entry_minimal_valuation": -2,
+ "nonzero_generators": 35,
+ "sha256": {
+  "A0011_normal_symbol.py": "97894d12e962277d717f3b175561c93dfdc281e14a3037716d412cf1ddfb5cff",
+  "A0011-global-normal.json": "a5c1f82e32fce79b4cf9f381a3ec5e05827dc148e06f99033837d6320a4dc5fc",
+  "A0011-normal-root-map.json": "4020fbbd595cbfedae1e67097cb119ad1bba1de67a16e072da8c72d26baa1fe4"
+ }
+}

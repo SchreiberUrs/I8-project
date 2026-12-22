@@ -1,0 +1,66 @@
+{
+  "input_sha256": {
+    "clebsch-colored-word-index.json": "ca4e9a0c8031c594ccdc31858926e084fac4e3eb01c5f769f7670f669fd60946",
+    "A0021-price-pooled.json": "ef0de4ece9817df5337381d7ec9865d0c795b0a1382ee27283c2c965902e21cc",
+    "A0012-price.json": "7a70d5d269bc0e8f7129c47abd6ad6b5d0e572e73292833d91085864ba30991a",
+    "A0012-grouped-price.json": "4bd67d17034870b1421c8a19c54eeb9765bfe718c733f0fab92fae3434d01cb9",
+    "A0021-ranktwo-flow.json": "c9f063748b21166ee4e54cc481ab76adddb88801c652b05b1add34cad659f35f",
+    "clebsch-regular-detector.json": "da3cd93d9842a8134cb48a281bca176f28fa7501668e6f605aaae2ffcaa7776e",
+    "clebsch-pure-form-exact.json": "ef113b9e1df39ed107fef115022b22ee16a83ddba6f1ddf51cc4d21a43542900",
+    "clebsch-principal-pencil.json": "90654b0214f9dd5ac3eb35daa8945fabbbb76bfa2d75eaeb7f1846795f5a6d39"
+  },
+  "standalone_pure_upper_range": [
+    657083887.2235272,
+    37239902453.38197
+  ],
+  "standalone_pure_upper_occurrence_weighted_mean": 11876296191.501144,
+  "redesigned_upper_seconds_by_mergers": {
+    "0": 36526520722106.66,
+    "1": 139216194921505.95,
+    "2": 25454343608361.2,
+    "3": 17955395550443.09,
+    "4": 657755268879.4835,
+    "5": 89390641616.35771,
+    "6": 1211611138.0011086
+  },
+  "redesigned_upper_seconds": 219900812324050.75,
+  "direct_recompute_each_upper_separately_seconds": 8388751629809125.0,
+  "colored_graph_orbit_evaluation_occurrences": [
+    164994021641572,
+    56069951000268,
+    2243836853296,
+    3880100705320
+  ],
+  "upper_direct_support": 637048,
+  "amortized_upper_price": 345187195.19416237,
+  "lower_support": 2746742,
+  "complete_product_ceiling": 3383790,
+  "lower_graph_seconds": 3648820000000000.0,
+  "lower_period_seconds": 5735420000000.0,
+  "complete_forecast_seconds": 3874456232324051.0,
+  "raw_normalized_upper_unshifted": 110784763355151.45,
+  "raw_split_upper": 130720057758621.84,
+  "bare_ten_case": {
+    "neutral_multiplicities": [
+      3,
+      2,
+      1,
+      1,
+      1
+    ],
+    "physical_FP_grouped_geometry_E12_E13": [
+      [
+        479874108,
+        83071920,
+        2149200,
+        10124880
+      ],
+      [
+        543779400,
+        79873920,
+        4485600,
+        1745880
+      ]
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "prime": 67108859,
+  "normalization": "The (2*pi*i)^(-10) holomorphic factor and the common coupling/loop factors are removed. Positive radial orientation on the total-collapse face. Unit mixed propagator, fully polarized labelled vertices, no symmetry factor.",
+  "determinants": "The independently integrated holomorphic current Jacobian uses the integer cycle basis Z. The shared README prescribes D=243 D_Z. integral_I is the scalar moment in this cycle basis, weight_W_Z its independently normalized signed weight. weight_W is sigma*chart*D*integral_I as defined by the README. To divide the independent weight by the larger D, use integral_with_D_stripped.",
+  "cases": [
+    {
+      "name": "case-166",
+      "shape": [
+        1,
+        6,
+        6
+      ],
+      "numerator_check": 42536453,
+      "integral_I": 43890264,
+      "jacobian_D_Z": 616,
+      "jacobian_D": 149688,
+      "wick_sign_sigma": 1,
+      "chart_sign": -1,
+      "weight_W_Z": 8467553,
+      "weight_W": 44349609,
+      "integral_with_D_stripped": 47405371,
+      "scalar_integral_numerator_1": 60379014,
+      "scalar_integral_exact": "1/633600"
+    },
+    {
+      "name": "case-346",
+      "shape": [
+        3,
+        4,
+        6
+      ],
+      "numerator_check": 50568654,
+      "integral_I": 33074155,
+      "jacobian_D_Z": 67108571,
+      "jacobian_D": 67038875,
+      "wick_sign_sigma": -1,
+      "chart_sign": -1,
+      "weight_W_Z": 4101338,
+      "weight_W": 57101108,
+      "integral_with_D_stripped": 52608055,
+      "scalar_integral_numerator_1": 57512851,
+      "scalar_integral_exact": "1/1330560"
+    },
+    {
+      "name": "case-445",
+      "shape": [
+        4,
+        4,
+        5
+      ],
+      "numerator_check": 7163683,
+      "integral_I": 1595425,
+      "jacobian_D_Z": 6072,
+      "jacobian_D": 1475496,
+      "wick_sign_sigma": -1,
+      "chart_sign": -1,
+      "weight_W_Z": 23744904,
+      "weight_W": 65758657,
+      "integral_with_D_stripped": 8567778,
+      "scalar_integral_numerator_1": 41540570,
+      "scalar_integral_exact": "1/3991680"
+    }
+  ]
+}

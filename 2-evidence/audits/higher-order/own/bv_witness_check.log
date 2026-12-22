@@ -1,0 +1,62 @@
+ghost-0 monomials (deg<=4, parity = gh mod 2): 47
+PASS A0 graded symmetry (S0,S1)=(S1,S0) on gh0
+PASS A0 graded symmetry (S1,S2)=(S2,S1) on gh0
+PASS A0 graded antisymmetry (S2,O)=-(O,S2) [gh0,gh1]
+PASS A0 ghost(O)=1, ghost(C)=1
+PASS A0 (P,(P,P)) = 0 coefficientwise in b (orders 0..6)
+PASS A0 (S0,O) = (r1,S2) - (S1,r2)
+PASS A0 (S1,O) + (S0,C) = (r2,S2)
+PASS A0 (S1,C) + (S2,O) = 0
+PASS A0 (S2,C) = 0
+PASS A0 control: (S1,O) - (S0,C) - (r2,S2) != 0 (wrong sign detected)
+PASS A0 convention: (C,S0) = -(S0,C)
+   sizes: |O|=32 |C|=18 |sC|=48
+PASS A1 graded symmetry (S0,S1)=(S1,S0) on gh0
+PASS A1 graded symmetry (S1,S2)=(S2,S1) on gh0
+PASS A1 graded antisymmetry (S2,O)=-(O,S2) [gh0,gh1]
+PASS A1 ghost(O)=1, ghost(C)=1
+PASS A1 (P,(P,P)) = 0 coefficientwise in b (orders 0..6)
+PASS A1 (S0,O) = (r1,S2) - (S1,r2)
+PASS A1 (S1,O) + (S0,C) = (r2,S2)
+PASS A1 (S1,C) + (S2,O) = 0
+PASS A1 (S2,C) = 0
+PASS A1 control: (S1,O) - (S0,C) - (r2,S2) != 0 (wrong sign detected)
+PASS A1 convention: (C,S0) = -(S0,C)
+   sizes: |O|=36 |C|=26 |sC|=99
+PASS A2 graded symmetry (S0,S1)=(S1,S0) on gh0
+PASS A2 graded symmetry (S1,S2)=(S2,S1) on gh0
+PASS A2 graded antisymmetry (S2,O)=-(O,S2) [gh0,gh1]
+PASS A2 ghost(O)=1, ghost(C)=1
+PASS A2 (P,(P,P)) = 0 coefficientwise in b (orders 0..6)
+PASS A2 (S0,O) = (r1,S2) - (S1,r2)
+PASS A2 (S1,O) + (S0,C) = (r2,S2)
+PASS A2 (S1,C) + (S2,O) = 0
+PASS A2 (S2,C) = 0
+PASS A2 control: (S1,O) - (S0,C) - (r2,S2) != 0 (wrong sign detected)
+PASS A2 convention: (C,S0) = -(S0,C)
+   sizes: |O|=35 |C|=20 |sC|=37
+PASS B (S1,S1) = 0
+   B: O = (-5)x*y*c + (3)c*xi*psi* + (2/3)y^2*c + (-1)x*y^2*c
+   B: C = (7)x*y*c*xi*psi* + (-10)x*y*xi^2*y* + (-10/3)x^2*y^2*c + (10)x*y*c + (-3)c*xi^2*psi*^2 + (6)xi^3*y**psi* + ...
+PASS B O != 0 and C != 0
+PASS B (S1,O) = 0 (= -sC with s=0)
+PASS B (S1,C) = -(S2,O)
+PASS B (S2,C) = 0
+PASS C (S0,S0) = 0
+   C: dim span = 21  dim closed = 14
+PASS C found S1,S2 with sS1=0, sS2=-1/2(S1,S1), O!=0, C!=0
+   C: S1 = (2)xi*psi* + (-1)c*y* + (-2)c*xi*xi* + (2)psi*xi*x* + (-2)y + (2)y*xi*psi* + ...
+   C: S2 = (-4)xi^2*c* + (-1)xi^2*psi*^2 + (1)c*y* + (-1)c*xi*x**psi* + (1)c*xi^2*psi**xi* + (1)psi*xi*y* + ...
+   C: O = (-10)psi*c*xi*y* + (2)psi*c*xi^2*y**psi* + (10)y^2*psi*c*xi*y* + (-12)x*y*psi*c*xi*y* + (6)x^2*psi*c*xi*y* + (-7)psi*c*xi*x* + ...
+   C: C = (-2)c*xi*psi* + (1)psi*xi + (-8)psi*xi^2*psi* + (11)psi*c*xi*y* + (-2)y*xi^2*y* + (1)y*c + ...
+PASS C relation sS1 = 0
+PASS C relation sS2 + 1/2(S1,S1) = 0
+PASS C sO = 0
+PASS C (S1,O) = -sC
+PASS C (S1,O) != 0 (identity non-vacuous)
+PASS C (S1,C) = -(S2,O)
+PASS C (S2,C) = 0
+PASS C 1/2(P,P) + q M2 = 0 at every order beta^0..beta^6 (b=3/2)
+PASS C (P, M2) = 0 at every order beta^0..beta^4
+
+SUMMARY: 49/49 checks passed

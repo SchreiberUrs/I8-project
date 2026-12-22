@@ -1,0 +1,44 @@
+$ cd work/audit-paper3-g1 && /usr/bin/python3 -B -X utf8 scripts/g13_clifford.py
+# exit 0, 10.8 s
+--- stdout ---
+{
+ "irrep_dim": 32,
+ "V_is_scalar": 1.0,
+ "trV_irrep": 32.0,
+ "blade_identity_n11": true,
+ "tr_11blade_in_n11": 32.0,
+ "blade_identity_n13": true,
+ "tr_11blade_in_n13 (must be 0: (2n-22)trA=0)": 0.0,
+ "cyclic_constraint": "(2n-22) tr(Gamma^{[11]})=0 => tr=0 for n != 11",
+ "B3_relation": "g_c V g^c = -tr(t) V (each complementary gamma anticommutes with V); cyclicity gives tr(t)trV=-tr(t)trV",
+ "tr_V64": 0.0,
+ "sigma=1: trP, tr(PV)": [
+  32.0,
+  32.0
+ ],
+ "sigma=-1: trP, tr(PV)": [
+  32.0,
+  -32.0
+ ],
+ "(d)_12 linear coeff": -79833600,
+ "witness_poly": "N(N-1)/8 at N=2eps = (4eps^2-2eps)/8 = -eps/4 + eps^2/2",
+ "C32_antisymmetric": true,
+ "M2_Fierz_max_abs": 9.450218385609332e-13,
+ "witness_u!=v equals -4*cross (strict Fierz)": true,
+ "witness_nonzero_for_random_xy": true,
+ "valence3_kinetic_commutator": {
+  "sigma=1": {
+   "coef_vs_P.Gamma^{12345u}.Pm": "(-0.166666666667+0j)",
+   "residual": 1.6547544168281651e-15,
+   "as_rational": "-1/6"
+  },
+  "sigma=-1": {
+   "coef_vs_P.Gamma^{12345u}.Pm": "(-0.166666666667+0j)",
+   "residual": 1.6547544168281651e-15,
+   "as_rational": "-1/6"
+  }
+ }
+}
+
+--- stderr ---
+

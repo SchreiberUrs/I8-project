@@ -1,0 +1,16 @@
+$ cd work/audit-C-contour && <python3.12> -B -X utf8 replay/run_replays.py
+# exit 0, 113.1 s
+--- stdout ---
+Starting C0008_susyward
+C0008_susyward return 0 seconds 3.0 log sha256 dfcd38512c4a3261bcd4845ff845669c5ff8442a7193c8a3bda876dd93bc6299
+Starting C0009_parity
+C0009_parity return 0 seconds 1.0 log sha256 86a9336c8a8be4b0d91fb9581130d78fa51fa2438b460e76b9bfb664ac9834be
+Starting C0009_cartan_legs
+C0009_cartan_legs return 0 seconds 14.01 log sha256 f3e7a389e15c1acd236c45e6cfb76fd23aee3986cc8153656ba07408cb77b73b
+Starting C0011_jacobian
+C0011_jacobian return 0 seconds 1.0 log sha256 78d8f0310a2b1fc3781f904ada43b6c1ccf82037e8d5b7546ad199551cea5cde
+Starting C0011_sorders
+C0011_sorders return 0 seconds 94.04 log sha256 0ad5d2106c4bb2940c08d22a6d9939d1ab3d9d9c4d0d527af9a78e37a5e0264c
+
+--- stderr ---
+

@@ -1,0 +1,79 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,array,calc}
+\usepackage[margin=26mm]{geometry}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks,unicode,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={The C wedge I8 deformation of eleven-dimensional supergravity does not extend to third order},pdfauthor={The I8 project (nLab Materials)},pdfsubject={Local classical deformations, Ward identities and GSS superspace}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\newtheorem{theorem}{Theorem}
+\renewcommand{\thetheorem}{\Roman{theorem}}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\title{The \(C\wedge I_8\) deformation of eleven-dimensional supergravity does not extend to third order}
+\author{The I8 project (nLab Materials)}
+\date{17 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The eight-derivative correction of eleven-dimensional supergravity has a local classical completion through second order on its calibrated branch. We exhibit a ten-particle Ward identity that prevents a third-order completion about flat space with the same massless multiplet. At complex isotropic momenta, a residue of the identity compares a known five-by-seven sewing with the attachment of the classical cubic to an unknown nine-particle tensor. The latter ranges over a space of dimension 430. An integer functional vanishes identically on its image and has value \(950\bmod 1009\) on the former in unit normalization. We give the hypotheses for this conclusion in the classical master equation, in resolved equations without an action, and in a coefficientwise expansion in the eleven-dimensional Planck length. For homogeneous covariant superspace constitutive laws we deduce failure of flatness through third order, conditional on a classical isomorphism of differential jet algebras. Code and data accompany the finite steps.
+\end{abstract}
+
+\section{The deformation problem}\label{sec:intro}
+Let \(C\) be the three-form gauge potential of Cremmer--Julia--Scherk (CJS) supergravity \cite{CJS}. On a contractible body chart its bosonic field strength is \(G_4=dC\). The coframe and Majorana gravitino complete the field content. We use the magnetic sign convention of Giotopoulos, Sati and Schreiber (GSS) \cite{GSS},
+\[
+ dG_4=0,\qquad dG_7=\tfrac12G_4\wedge G_4+\beta I_8(R).
+\]
+Here \(R\) is Lorentz curvature and \(I_8\) is proportional to
+\(X_8=\operatorname{tr}R^4-\tfrac14(\operatorname{tr}R^2)^2\), with exterior products understood and trace in the vector representation. The Pontryagin convention \(I_8=(p_2-p_1^2/4)/48\) fixes a nonzero overall factor that can be absorbed into \(\beta\). The CJS supergeometry constrains the components of the superforms and relates their body fluxes by Hodge duality. Classically those constraints and Bianchi identities imply the component equations of motion. The proposed order-by-order version (Theorem A of the deformation problem) asks for compatible corrections of the constraints for which the corrected Bianchi identities hold if and only if the body fields satisfy the corrected Einstein, Rarita--Schwinger and flux equations, and each such body solution reconstructs the normalized superfields. Exterior differentiation alone gives \(dI_8=0\) at every order.
+
+In the ordinary component description the first coefficient includes both \(C\wedge I_8\) and the four-graviton \(R^4\) supervertex \cite{HT,Soueres}. Fix its full local supersymmetric lift. The order-two companion paper \cite{I8OrderTwo} constructs a solution of the classical master equation modulo \(\beta^3\). In common kinematic units the classical, first- and second-order four-point terms are \(t_0{\cal K}_4/(stu)\), \(\lambda{\cal K}_4\), and \(c\,stu{\cal K}_4\). Here \(s,t,u\) are Mandelstam variables and \({\cal K}_4\) is the degree-eight four-wave tensor. The condition \(10c t_0=3\lambda^2\) fixes the \(D^6R^4\) coefficient. The two coefficients in the Einstein-normalized M-theory amplitude are \(1/384\) and \(1/491520\) in the corresponding Planck units. Their ratio \(384^2/491520=3/10\) agrees with the local order-two result. These amplitude coefficients are tabulated by Chester, Pufu and Yin \cite{CPY}. Our obstruction probes ten legs. Even a candidate satisfying the second-order equations by hypothesis has its required seven-leg projection fixed by the eight-leg identity below.
+
+\subsection{Standing assumptions and mathematical inputs}\label{sec:scope}
+\begin{enumerate}
+\item Work formally near the flat vacuum on an invertible-frame, contractible eleven-dimensional chart over a characteristic-zero field \(K\). Coefficients are translation- and Lorentz-covariant local expressions with finite jet order at each field arity, using only CJS fields and invariant background tensors. Tensor identities can be tested after complexification. This is a classical problem modulo local changes of variables and horizontal divergences. Boundary observables, nonlocal kernels and global flux sectors lie outside it.
+\item Fix the free gauge and identity complexes, the 32 asymptotic supercharges and the opposite-momentum kinetic residues. The physical little-group representations have dimensions \(44,84,128\) for the graviton, three-form and gravitino. A normalized fermion end counts as half a momentum degree. The interacting theory at order zero has the CJS gravitational cubic with the same nonzero coupling \(g_0\) to each species. Extra poles or modes would change the state sum.
+\item Use complete amputated trees with regular numerators on regular wave charts, simple proper channel poles, free kinetic factorization, external gauge decoupling and rigid supersymmetry. For equations without an action, require a proper flat local deformation of the resolved equations, symmetries, reducibilities and differential identities, to the arities used below, including the unprojected Einstein identity at one more leg. A physical transverse projection alone loses that identity. In a BV theory the classical master equation supplies its variational counterpart.
+\item The net five-leg coefficient in the extremal polarization sector is \(kU_1\), with \(k\ne0\), in common cubic and edge units. Extremal means the highest allowed boost weight after imposing the Ward operators, and \(U_1\) denotes its unit-normalized generator. The specified characteristic lift supplies this condition. An uncalibrated forcing or a four-point coefficient alone cannot specify the branch. No absolute conversion from \(\beta\) to the four-graviton unit is required.
+\item For an independent coupling of relative weight six, normalized momentum degree at order \(j\) is \(2+6j\). In a one-length expansion every coefficient of \(\ell_{11}^{r}\) has degree \(2+r\), including exchange trees with total weight \(r\). Transport higher coefficients under every lower canonical change. This excludes independent dimensionful spurions.
+\item In the one-length problem without an action impose the fixed free data, resolved identities, regular tree realization and branch calibration coefficientwise, also at intermediate weights. Only those projections that can enter the eight- and ten-point identities need to be classified in this case.
+\item The mathematical inputs are the initialized lower-order lift and, for the full low-weight BV classification, the ordinary kinetic and Euler comparison, the stationary coefficient comparison, massless cubic uniqueness, the translation cohomology bound and six-point degree-fourteen vanishing on polynomial physical Ward tensors. Their uses are identified in Section~\ref{sec:length}. The positive-symbol comparison, finite kernel bound and physical sewing needed at third order are presented below. A nonzero minor over a prime field gives a lower rank bound in characteristic zero. Every annihilation used to exclude an extension is established over the rationals.
+\item To infer a superspace obstruction one must obtain a regular component system with the same unprojected identities, free poles, homogeneous grading and nonzero calibrated quintic. Section~\ref{sec:super} proves this implication for intrinsic covariant local constitutive laws with \(w(\beta)=-6\) and weight-zero constants. The laws use the original fields and jets and admit neither inverse momenta nor frame-dependent Chern--Simons primitives. The remaining classical input is a differential-algebra isomorphism. That isomorphism identifies generated ideals on all coefficient superalgebras, including nilpotents. The superspace implication uses it as a hypothesis. Its verification on this chart is included in the fifth independent audit.
+\end{enumerate}
+
+\subsection{Four forms of the obstruction}
+\begin{theorem}[Lagrangian]\label{th:I}
+For the initialized CJS deformation in assumptions 1--5 and 7 there is no local classical BV functional \(S=S_0+\beta S_1+\beta^2 S_2+\beta^3 S_3\) of ghost number zero with \(\{S,S\}=0\bmod\beta^4\). Here \(\{-,-\}\) is the odd Batalin--Vilkovisky antibracket on fields and antifields. Equivalence transports the asymptotic and lower data.
+\end{theorem}
+\begin{theorem}[On-shell equations]\label{th:II}
+Under assumptions 1--5 and the component inputs of 7, a proper local resolved CJS system on the calibrated branch admits no extension through \(\beta^3\), even allowing distinguished outputs and arbitrary nonvariational higher interactions.
+\end{theorem}
+\begin{theorem}[One length]\label{th:III}
+Under assumptions 1--5 and 7, with the coefficientwise grading and the nonzero net weight-six branch, no ordinary local classical BV solution exists through \(\ell_{11}^{18}\). With assumption 6 the same exclusion holds for the resolved component equations. Both spacetime parities are allowed.
+\end{theorem}
+\begin{theorem}[GSS superspace]\label{th:IV}
+Assume the classical scheme-level comparison of assumption 8, independently audited in the specified chart. In the homogeneous local category of Section~\ref{sec:super}, with unit characteristic forcing, no choice of the constitutive coefficients yields a flat constrained differential algebra over \(D_4=K[\beta]/(\beta^4)\). For an extension of a system flat over \(D_3\), the new constraint first appears in the \(\beta^3\) layer. With arbitrary lower laws failure may occur earlier.
+\end{theorem}
+
+\subsection{How the ten-leg test works}
+Choose a maximal isotropic five-plane in the complexified momentum representation. Every channel mass vanishes on that plane. We first separate the poles in two transverse parameters and remove their slopes in the Ward identity. Only then do we specialize the resulting polynomials. The coefficient of interest sees two types of cut. One joins already fixed five- and seven-leg tensors and gives a column \(P\). The other joins the classical cubic to a nine-leg tensor \(T\) that the putative solution is free to choose. Its contribution is a linear map \(DT\). A local ten-leg contact has zero residue. Evaluating on 262 polarizations gives \(P=DT\) as a necessary equation. To refute it one needs both a linear functional and a bound on \emph{all} possible \(T\). Using nine-leg tensors that satisfy only the Ward relations on the selected polarizations gives the wrong answer. In that larger space the equation is solvable.
+\input{component}
+\input{onshell}
+\input{length}
+\input{superspace}
+\input{evidence}
+\clearpage
+\appendix
+\input{symbol}
+\input{sewing}
+\input{kernel}
+\input{classification}
+\section*{Provenance and status}
+Under the direction of the human author, AI agents using OpenAI Codex/GPT and Anthropic Claude models developed the results, proofs and computations in this paper. Independent AI auditor agents rechecked every claim on which the theorems depend. Their numbered reports are included in the archive, together with the code and data needed to replay every finite step. The results have not yet been reviewed by human experts. Section~4 of \emph{The I8-Project}, entitled \emph{Nature of the proof}, describes how the results were obtained and how they relate to the literature \cite{I8Overview}.
+\clearpage
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

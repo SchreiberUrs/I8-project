@@ -1,0 +1,16 @@
+{
+  "prime": 67108777,
+  "release_rows_exact": 262,
+  "release_rows_mod_prime": 262,
+  "rank_Q": 230,
+  "rank_mod_p": 230,
+  "left_kernel_dimension": 32,
+  "shipped_arrays_equal": null,
+  "synthetic_passes": 20,
+  "random_false_positives": 0,
+  "build_process_cpu_seconds": 84.125,
+  "synthetic_child_cpu_seconds": 4.977564,
+  "detector_sha256": "045c17f67679ae88b9b6533cd7e6bc3665f0cf7187cc9b894335c77427c0e120",
+  "rebuilt_sha256": "045c17f67679ae88b9b6533cd7e6bc3665f0cf7187cc9b894335c77427c0e120",
+  "utc": "2026-11-26T11:43:24Z"
+}

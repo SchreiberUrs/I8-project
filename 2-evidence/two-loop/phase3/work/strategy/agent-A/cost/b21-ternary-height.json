@@ -1,0 +1,89 @@
+{
+  "inputs": [
+    {
+      "physical_bits": 5,
+      "coefficient_bits": 1,
+      "wall_s": 0.428986,
+      "cpu_s": 0.375,
+      "deferred_application_s": 0.00047220000124070793,
+      "exact_nonzero": 6
+    },
+    {
+      "physical_bits": 5,
+      "coefficient_bits": 1,
+      "wall_s": 0.4352202,
+      "cpu_s": 0.34375,
+      "deferred_application_s": 0.00023439999858965166,
+      "exact_nonzero": 6
+    },
+    {
+      "physical_bits": 5,
+      "coefficient_bits": 1,
+      "wall_s": 0.511074,
+      "cpu_s": 0.375,
+      "deferred_application_s": 0.00023069999951985665,
+      "exact_nonzero": 6
+    },
+    {
+      "physical_bits": 7,
+      "coefficient_bits": 3,
+      "wall_s": 0.5017686,
+      "cpu_s": 0.453125,
+      "deferred_application_s": 0.00029510000240406953,
+      "exact_nonzero": 6
+    },
+    {
+      "physical_bits": 8462,
+      "coefficient_bits": 8458,
+      "wall_s": 5.4667271,
+      "cpu_s": 4.609375,
+      "deferred_application_s": 0.0009276000018871855,
+      "exact_nonzero": 6
+    }
+  ],
+  "physical_subrows": [
+    [
+      40,
+      0,
+      1,
+      0
+    ],
+    [
+      44,
+      0,
+      1,
+      0
+    ],
+    [
+      60,
+      0,
+      1,
+      0
+    ],
+    [
+      74,
+      0,
+      1,
+      0
+    ],
+    [
+      105,
+      0,
+      1,
+      0
+    ],
+    [
+      123,
+      0,
+      1,
+      0
+    ]
+  ],
+  "three_basis_transposition_wall_s": 1.1061021,
+  "three_basis_transposition_cpu_s": 0.953125,
+  "preparation_s": 1.665724,
+  "five_waves_s": 0.1218512,
+  "archive_checks": 30,
+  "native_cpu_s": 9.078125,
+  "python_cpu_s": 0.125
+}

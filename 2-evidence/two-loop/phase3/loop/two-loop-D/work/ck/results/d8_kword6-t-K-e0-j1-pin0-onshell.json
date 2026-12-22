@@ -1,0 +1,23 @@
+{
+ "prime": 1048573,
+ "epos": 0,
+ "ejx": 1,
+ "bprime": "K",
+ "m": 6,
+ "pin": "0",
+ "mode": "t",
+ "s1": {
+  "s": 1,
+  "nterms": 32400,
+  "verified": {
+   "S": true,
+   "B": true
+  },
+  "S_order": -4,
+  "S_degree_shifted": 35,
+  "detB_order": 7,
+  "normalized_order": -11,
+  "F": 720795
+ },
+ "seconds": 950.9
+}

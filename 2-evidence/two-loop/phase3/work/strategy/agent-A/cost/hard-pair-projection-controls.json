@@ -1,0 +1,8 @@
+{
+  "counts": {
+    "zero or rank-one reference paths checked": 840,
+    "nonzero tensor with mixed test": 272,
+    "both hard columns active": 224
+  },
+  "cpu_s": 4.796875
+}

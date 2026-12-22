@@ -1,0 +1,38 @@
+{
+  "clifford_checks": 3200,
+  "tangent_dimension": 11,
+  "threeform_support": {
+    "(0, 1, 2)": {
+      "24": "1"
+    },
+    "(0, 1, 3)": {
+      "20": "-1"
+    },
+    "(0, 1, 4)": {
+      "12": "1"
+    },
+    "(0, 2, 3)": {
+      "18": "1"
+    },
+    "(0, 2, 4)": {
+      "10": "-1"
+    },
+    "(0, 3, 4)": {
+      "6": "1"
+    },
+    "(1, 2, 3)": {
+      "17": "-1"
+    },
+    "(1, 2, 4)": {
+      "9": "1"
+    },
+    "(1, 3, 4)": {
+      "5": "-1"
+    },
+    "(2, 3, 4)": {
+      "3": "1"
+    }
+  },
+  "sixform_coefficients_zero": 11550,
+  "scope": "canonical nonzero pure spinor; covariance extends to entire pure-spinor cone; imports the BV bracket-to-sixform reduction of Cederwall-Karlsson eq 5.6"
+}

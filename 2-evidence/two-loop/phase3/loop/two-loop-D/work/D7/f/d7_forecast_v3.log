@@ -1,0 +1,9 @@
+A|B|None     (x6) deg 8 points  7330  0.112 s/pt  -> 9936 s
+A|C|None     (x2) deg 8 points  7330  0.605 s/pt  -> 17802 s
+C|A|None     (x2) deg 8 points  7330  0.302 s/pt  -> 8879 s
+C|C|(1, 2)   (x2) deg 8 points  7330  2.803 s/pt  -> 82544 s
+x|A|None     (x8) deg 6 points  1732  0.391 s/pt  -> 11046 s
+x|C|None     (x2) deg 6 points  1732  2.840 s/pt  -> 20038 s
+C|x|None     (x2) deg 6 points  1732  2.465 s/pt  -> 17391 s
+x|y|None     (x2) deg 4 points   300  1.859 s/pt  -> 2469 s
+gauge1 forecast (two primes + verification): 170107 s = 1.97 CPU-days

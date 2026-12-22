@@ -1,0 +1,4 @@
+quadrature validated (GM degree 9 on the 5-simplex: 210 nodes; scalar moment 1/633600 reproduced)
+one labelled term, shape (1,6,6), brute force, one prime: 46.0 s for 2425500 numerator evaluations (18.97 microseconds each)
+value modulo 67108859 (no physical meaning): 22751266  -> nonzero: True
+setup and validation: 0.4 s; total 46.4 s

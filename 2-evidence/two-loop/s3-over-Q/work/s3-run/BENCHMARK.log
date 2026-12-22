@@ -1,0 +1,47 @@
+Benchmark started UTC: 2026-11-22T14:03:11.6230771Z
+AC at start: Online
+Power plan: Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+AC sleep timeout in seconds: 0
+AC lid action index: 1
+WSL logical threads: 12
+Windows CPU baseline: 59.0% total across three samples (34%, 83%, 60%)
+Other sustained heavy processes: none sustained in the samples
+Worker selection: Capped the benchmark at 9 workers to leave 2 threads free and honor the package memory limit.
+Command: python3 run_all.py --benchmark --workers 9
+
+threads: 12; free memory: 6.9 GB; workers: 9 (0.6 GB asked for per worker)
+18:03:14  work units done: 0 of 6720; placements done: 0 of 967680 (0.0%)
+18:03:44    0.5 min; placements per second: 6.30 over the last 0 min, 6.30 since start; done 0.0%; left 42.7 hours; peak memory per worker 0.11 GB
+18:04:14    1.0 min; placements per second: 6.30 over the last 1 min, 6.30 since start; done 0.0%; left 42.7 hours; peak memory per worker 0.11 GB
+18:04:44    1.5 min; placements per second: 6.15 over the last 1 min, 6.20 since start; done 0.1%; left 43.7 hours; peak memory per worker 0.12 GB
+18:05:14    2.0 min; placements per second: 5.68 over the last 2 min, 5.83 since start; done 0.1%; left 47.3 hours; peak memory per worker 0.13 GB
+18:05:44    2.5 min; placements per second: 4.95 over the last 2 min, 5.22 since start; done 0.1%; left 54.3 hours; peak memory per worker 0.13 GB
+18:06:14    3.0 min; placements per second: 4.54 over the last 3 min, 4.83 since start; done 0.1%; left 59.2 hours; peak memory per worker 0.13 GB
+18:06:44    3.5 min; placements per second: 4.19 over the last 3 min, 4.49 since start; done 0.1%; left 64.0 hours; peak memory per worker 0.13 GB
+18:07:14    4.0 min; placements per second: 4.01 over the last 4 min, 4.30 since start; done 0.1%; left 67.0 hours; peak memory per worker 0.13 GB
+18:07:44    4.5 min; placements per second: 3.91 over the last 4 min, 4.17 since start; done 0.1%; left 68.7 hours; peak memory per worker 0.13 GB
+18:08:14    5.0 min; placements per second: 3.85 over the last 5 min, 4.10 since start; done 0.1%; left 69.6 hours; peak memory per worker 0.13 GB
+18:08:44    5.5 min; placements per second: 3.81 over the last 5 min, 4.03 since start; done 0.1%; left 70.5 hours; peak memory per worker 0.14 GB
+18:09:14    6.0 min; placements per second: 3.84 over the last 6 min, 4.04 since start; done 0.2%; left 70.0 hours; peak memory per worker 0.14 GB
+18:09:44    6.5 min; placements per second: 3.69 over the last 6 min, 4.09 since start; done 0.2%; left 72.7 hours; peak memory per worker 0.14 GB
+18:10:14    7.0 min; placements per second: 3.59 over the last 6 min, 4.15 since start; done 0.2%; left 74.8 hours; peak memory per worker 0.14 GB
+18:10:44    7.5 min; placements per second: 3.62 over the last 6 min, 4.21 since start; done 0.2%; left 74.1 hours; peak memory per worker 0.14 GB
+18:11:14    8.0 min; placements per second: 3.85 over the last 6 min, 4.28 since start; done 0.2%; left 69.6 hours; peak memory per worker 0.14 GB
+18:11:44    8.5 min; placements per second: 3.92 over the last 6 min, 4.24 since start; done 0.2%; left 68.4 hours; peak memory per worker 0.14 GB
+18:12:14    9.0 min; placements per second: 3.94 over the last 6 min, 4.16 since start; done 0.2%; left 68.0 hours; peak memory per worker 0.14 GB
+18:12:44    9.5 min; placements per second: 3.92 over the last 6 min, 4.08 since start; done 0.2%; left 68.4 hours; peak memory per worker 0.14 GB
+18:13:14   10.0 min; placements per second: 3.84 over the last 6 min, 3.99 since start; done 0.2%; left 69.9 hours; peak memory per worker 0.14 GB
+18:13:44   10.5 min; placements per second: 4.18 over the last 6 min, 4.14 since start; done 0.3%; left 64.1 hours; peak memory per worker 0.15 GB
+18:14:14   11.0 min; placements per second: 4.56 over the last 6 min, 4.30 since start; done 0.3%; left 58.8 hours; peak memory per worker 0.15 GB
+18:14:44   11.5 min; placements per second: 4.54 over the last 6 min, 4.28 since start; done 0.3%; left 59.0 hours; peak memory per worker 0.15 GB
+18:15:14   12.0 min; placements per second: 4.43 over the last 6 min, 4.25 since start; done 0.3%; left 60.5 hours; peak memory per worker 0.15 GB
+
+BENCHMARK, 9 workers, 12 minutes:
+   placements per second: 4.43 over the last 6 minutes (use this one: it includes the slowing of a warm machine), 4.25 over the whole time
+   FORECAST for the full S3 (967,680 placements): 61 hours of wall time with this setting
+   peak memory per worker: 0.15 GB
+
+Benchmark ended UTC: 2026-11-22T14:15:15.3629765Z
+AC at end: Online
+Power plan at end: Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+Benchmark exit code: 0

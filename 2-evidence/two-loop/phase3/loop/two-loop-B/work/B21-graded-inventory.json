@@ -1,0 +1,96 @@
+{
+  "A22_source_sha256": "a6eab67e32081299832fa7a6b5fc11c1d8eee080c3b28f9b2a79a3cf1b1ae213",
+  "exact_prequotient_digit_upper_bound": 933553315929988980,
+  "physical_FP_grouped_counts_by_number_of_Hessian_marks": [
+    [
+      784,
+      58973,
+      1368069,
+      13697010,
+      71827892,
+      215976164,
+      385098088,
+      401898000,
+      226558080,
+      53232480
+    ],
+    [
+      656,
+      55417,
+      1125606,
+      9415174,
+      39754564,
+      93770558,
+      129791744,
+      105683364,
+      47247072,
+      8995680
+    ],
+    [
+      0,
+      1,
+      311,
+      12957,
+      151232,
+      753970,
+      1893420,
+      2517900,
+      1693440,
+      453600
+    ]
+  ],
+  "polynomial_radix": 18446744073709551616,
+  "purpose": "The A22 path recurrence is graded by inserting X for each nonempty Hessian mark; every cubic-end subset continues to have weight one. Its single-mark fixed words and bare subtraction receive the same grading. Polynomial counts are packed into exact BigIntegers. The ungraded original totals and the independent exhaustive one-, two- and three-mark grouped census are reproduced.",
+  "secondary_spectator_counts_by_marks": [
+    [
+      752,
+      55284,
+      1274051,
+      12809614,
+      67884112,
+      206722403,
+      373265548,
+      394089072,
+      224473200,
+      53232480
+    ],
+    [
+      616,
+      51035,
+      1025748,
+      8563513,
+      36585304,
+      87930262,
+      124054244,
+      102749916,
+      46628112,
+      8995680
+    ],
+    [
+      0,
+      1,
+      295,
+      11844,
+      138729,
+      702614,
+      1797660,
+      2435220,
+      1666560,
+      453600
+    ]
+  ],
+  "secondary_spectator_totals": [
+    1333806516,
+    416584430,
+    7206523
+  ],
+  "total_inventories": [
+    1369715540,
+    435839835,
+    7476831
+  ],
+  "unmeasured_ungrouped_zero_mark_counts": [
+    656,
+    608
+  ]
+}

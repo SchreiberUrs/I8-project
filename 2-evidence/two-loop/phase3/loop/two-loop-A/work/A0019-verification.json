@@ -1,0 +1,12 @@
+{
+  "pinned_files": 186,
+  "replayed_outputs": 42,
+  "recalculated_array_archives": 10,
+  "total_child_cpu_seconds": 1065.031,
+  "primitive_lower": 1159760713675,
+  "primitive_upper": 25635456,
+  "strict_ghost_one_lower_at_least": 2,
+  "normalized_upper_benchmark": "3/1408",
+  "matched_quantum_value": null,
+  "manifest_sha256": "e3329aec5398d6683877cd07cd96bfa50a175e8282a9bb8f355f41cfe93aed54"
+}

@@ -1,0 +1,3 @@
+**Verdict — parking handoff delivered.** Urs confirmed the controller's direction to park Track E and end inbox polling. The handoff records the accepted E1–E7 results, their scope, the outstanding CK comparison tests, the locations of the replay scripts and certificates, and the deferred proposal verbatim. Its SHA-256 is `f82830abdcfa0550f975a06b1159110ca85dce134f2979fba65ca566f16db398`. [Final parking handoff](../handoffs/2026-11-21T161659Z-parked.md)
+
+**Proved handoff check.** The deferred proposal equals the text in REPORT-E-0007. All fourteen relative links and all twenty-one named driver, certificate and input-manifest files resolve. The CK-to-component comparison and the value of the anomaly class remain open.

@@ -1,0 +1,459 @@
+{
+ "conventions": {
+  "C_antisymmetric": true,
+  "C_squared_minus_one": true,
+  "CG_symmetric": true,
+  "their_clifford_with_eta_minus_S": true,
+  "k_line1_lower": [
+   -9,
+   -5,
+   3,
+   0,
+   0,
+   -3,
+   9,
+   -5,
+   0,
+   0,
+   0
+  ],
+  "k_null": true,
+  "sQ": -1
+ },
+ "line1_states": {
+  "gamma_traceless": true,
+  "dirac": true,
+  "transverse": true
+ },
+ "sampler_genericity": [
+  [
+   23,
+   23
+  ],
+  [
+   23,
+   23
+  ],
+  [
+   23,
+   23
+  ],
+  [
+   23,
+   23
+  ],
+  [
+   23,
+   23
+  ]
+ ],
+ "solution_space_dims": {
+  "graviton": 54,
+  "threeform": 120
+ },
+ "printed_expansions_exact": {
+  "4.30_graviton": {
+   "engine": "218796",
+   "printed": "218796",
+   "equal": true,
+   "nonzero": true
+  },
+  "4.30_threeform": {
+   "engine": "-3394947",
+   "printed": "-3394947",
+   "equal": true,
+   "nonzero": true
+  },
+  "4.31_gravitino": {
+   "engine": "426068192/5",
+   "printed": "426068192/5",
+   "equal": true,
+   "nonzero": true
+  },
+  "4.32_graviton_eps_terms": {
+   "engine": "83329405642",
+   "printed": "83329405642",
+   "equal": true,
+   "nonzero": true
+  }
+ },
+ "closure_exact_rationals": {
+  "graviton": [
+   {
+    "n": 1,
+    "defect": "0",
+    "Q0_part": "0"
+   },
+   {
+    "n": 2,
+    "defect": "0",
+    "Q0_part": "0"
+   },
+   {
+    "n": 3,
+    "defect": "0",
+    "Q0_part": "0"
+   },
+   {
+    "n": 4,
+    "defect": "0",
+    "Q0_part": "-2218011609068865/4"
+   }
+  ],
+  "threeform": [
+   {
+    "n": 1,
+    "defect": "0",
+    "Q0_part": "0"
+   },
+   {
+    "n": 2,
+    "defect": "0",
+    "Q0_part": "0"
+   },
+   {
+    "n": 3,
+    "defect": "0",
+    "Q0_part": "0"
+   },
+   {
+    "n": 4,
+    "defect": "0",
+    "Q0_part": "1167422932208247/4"
+   }
+  ],
+  "gravitino": [
+   {
+    "n": 1,
+    "defect": "0",
+    "Q0_part": "0"
+   },
+   {
+    "n": 2,
+    "defect": "0",
+    "Q0_part": "0"
+   },
+   {
+    "n": 3,
+    "defect": "0",
+    "Q0_part": "0"
+   },
+   {
+    "n": 4,
+    "defect": "0",
+    "Q0_part": "0"
+   },
+   {
+    "n": 5,
+    "defect": "0",
+    "Q0_part": "411191522635487472/5"
+   }
+  ]
+ },
+ "closure_mod_p": {
+  "16777213": [
+   {
+    "n": 1,
+    "defect_zero": true,
+    "Q0_part_nonzero": 0
+   },
+   {
+    "n": 2,
+    "defect_zero": true,
+    "Q0_part_nonzero": 0
+   },
+   {
+    "n": 3,
+    "defect_zero": true,
+    "Q0_part_nonzero": 0
+   },
+   {
+    "n": 4,
+    "defect_zero": true,
+    "Q0_part_nonzero": 2
+   },
+   {
+    "n": 5,
+    "defect_zero": true,
+    "Q0_part_nonzero": 3
+   },
+   {
+    "n": 6,
+    "defect_zero": true,
+    "Q0_part_nonzero": 2
+   },
+   {
+    "n": 7,
+    "defect_zero": true,
+    "Q0_part_nonzero": 3
+   },
+   {
+    "n": 8,
+    "defect_zero": true,
+    "Q0_part_nonzero": 2
+   },
+   {
+    "n": 9,
+    "defect_zero": true,
+    "Q0_part_nonzero": 3
+   },
+   {
+    "n": 10,
+    "defect_zero": true,
+    "Q0_part_nonzero": 2
+   },
+   {
+    "n": 11,
+    "defect_zero": true,
+    "Q0_part_nonzero": 3
+   }
+  ],
+  "sQ_plus_fails_at_n4": true,
+  "16777199": [
+   {
+    "n": 1,
+    "defect_zero": true,
+    "Q0_part_nonzero": 0
+   },
+   {
+    "n": 2,
+    "defect_zero": true,
+    "Q0_part_nonzero": 0
+   },
+   {
+    "n": 3,
+    "defect_zero": true,
+    "Q0_part_nonzero": 0
+   },
+   {
+    "n": 4,
+    "defect_zero": true,
+    "Q0_part_nonzero": 2
+   },
+   {
+    "n": 5,
+    "defect_zero": true,
+    "Q0_part_nonzero": 3
+   },
+   {
+    "n": 6,
+    "defect_zero": true,
+    "Q0_part_nonzero": 2
+   },
+   {
+    "n": 7,
+    "defect_zero": true,
+    "Q0_part_nonzero": 3
+   },
+   {
+    "n": 8,
+    "defect_zero": true,
+    "Q0_part_nonzero": 2
+   },
+   {
+    "n": 9,
+    "defect_zero": true,
+    "Q0_part_nonzero": 3
+   },
+   {
+    "n": 10,
+    "defect_zero": true,
+    "Q0_part_nonzero": 2
+   },
+   {
+    "n": 11,
+    "defect_zero": true,
+    "Q0_part_nonzero": 3
+   }
+  ]
+ },
+ "T_R_bracket_fit": {
+  "rank": 4,
+  "solution_mod_P": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "equals_bracket_reading": true,
+  "meaning": "coefficients of (delta g3, g5) in 288*T and (delta delta g2, g6) in 144*R relative to T=(1/36)[delta g3+(1/8)g5], R=(1/6)[delta delta g2+(1/24)g6]; unique solution = 1,1,1,1"
+ },
+ "line1_rank_psi_to_U4": {
+  "samples": 150,
+  "rank": 128,
+  "states": 128
+ },
+ "flux_externals_and_gauge_parameter": [
+  {
+   "external": 0,
+   "momentum": [
+    -8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -8,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pol": [
+    2,
+    8,
+    9
+   ],
+   "transverse": true,
+   "closure_mod_p_n1_to": 7,
+   "closure": true,
+   "pure_gauge_U_orders_1to5": [
+    "0",
+    "0",
+    "-15367229487944",
+    "0",
+    "0"
+   ],
+   "QLambda_theta1": "0",
+   "QLambda_theta3": "-15367229487944",
+   "U3_equals_QLambda3": true
+  },
+  {
+   "external": 1,
+   "momentum": [
+    10,
+    0,
+    0,
+    0,
+    0,
+    -6,
+    8,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pol": [
+    4,
+    8,
+    9
+   ],
+   "transverse": true,
+   "closure_mod_p_n1_to": 7,
+   "closure": true,
+   "pure_gauge_U_orders_1to5": [
+    "0",
+    "0",
+    "4319093855",
+    "0",
+    "0"
+   ],
+   "QLambda_theta1": "0",
+   "QLambda_theta3": "4319093855",
+   "U3_equals_QLambda3": true
+  },
+  {
+   "external": 2,
+   "momentum": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pol": [
+    2,
+    4,
+    10
+   ],
+   "transverse": true,
+   "closure_mod_p_n1_to": 7,
+   "closure": true,
+   "pure_gauge_U_orders_1to5": [
+    "0",
+    "0",
+    "-1241146066872",
+    "0",
+    "0"
+   ],
+   "QLambda_theta1": "0",
+   "QLambda_theta3": "-1241146066872",
+   "U3_equals_QLambda3": true
+  },
+  {
+   "external": 3,
+   "momentum": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pol": [
+    2,
+    7,
+    8
+   ],
+   "transverse": true,
+   "closure_mod_p_n1_to": 7,
+   "closure": true,
+   "pure_gauge_U_orders_1to5": [
+    "0",
+    "0",
+    "145510288",
+    "0",
+    "0"
+   ],
+   "QLambda_theta1": "0",
+   "QLambda_theta3": "145510288",
+   "U3_equals_QLambda3": true
+  },
+  {
+   "external": 4,
+   "momentum": [
+    -6,
+    -2,
+    0,
+    0,
+    0,
+    6,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pol": [
+    3,
+    4,
+    9
+   ],
+   "transverse": true,
+   "closure_mod_p_n1_to": 7,
+   "closure": true,
+   "pure_gauge_U_orders_1to5": [
+    "0",
+    "0",
+    "12700913",
+    "0",
+    "0"
+   ],
+   "QLambda_theta1": "0",
+   "QLambda_theta3": "12700913",
+   "U3_equals_QLambda3": true
+  }
+ ],
+ "runtime_s": 294.3
+}

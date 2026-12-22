@@ -1,0 +1,12 @@
+[
+  {
+    "source": "https://arxiv.org/pdf/hep-th/0508204",
+    "copy": "inputs/hep-th-0508204.pdf",
+    "sha256": "99bee8e774cd3e17ef4f04857632ec7927b93e89ff932c4cb6150e90502242b1"
+  },
+  {
+    "source": "https://arxiv.org/pdf/hep-th/0601092",
+    "copy": "inputs/hep-th-0601092.pdf",
+    "sha256": "a69de8c3e18cb12db29022c352656adb3cccd595a0aba0b0db01abe3603ae113"
+  }
+]

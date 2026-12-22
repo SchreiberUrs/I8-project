@@ -1,0 +1,278 @@
+{
+  "four_point": "metric K4: 219/2, 1261; stripped K4: 219/32, 1261/16",
+  "four_point_rank": {
+    "physical_modes": 84,
+    "orbits": 90,
+    "even_tuples": 217560,
+    "fixtures": [
+      {
+        "masses": [
+          -100,
+          20,
+          80
+        ],
+        "orbits": 90,
+        "projections": [
+          [
+            -62525568000000,
+            -13440000000000
+          ],
+          [
+            -4779618816000000,
+            177408000000000
+          ],
+          [
+            449487360000000,
+            -67200000000000
+          ]
+        ]
+      },
+      {
+        "masses": [
+          -400,
+          40,
+          360
+        ],
+        "orbits": 90,
+        "projections": [
+          [
+            -178409398272000000,
+            -17418240000000000
+          ],
+          [
+            -26838153560064000000,
+            229920768000000000
+          ],
+          [
+            2530060861440000000,
+            -87091200000000000
+          ]
+        ]
+      },
+      {
+        "masses": [
+          -1156,
+          68,
+          1088
+        ],
+        "orbits": 90,
+        "projections": [
+          [
+            -95239638623390048256,
+            -3840171213088358400
+          ],
+          [
+            -17769037814336647888896,
+            50690260012766330880
+          ],
+          [
+            1675918568167734804480,
+            -19200856065441792000
+          ]
+        ]
+      },
+      {
+        "masses": [
+          -2704,
+          104,
+          2600
+        ],
+        "orbits": 90,
+        "projections": [
+          [
+            -15447826839220539359232,
+            -280663574790144000000
+          ],
+          [
+            -3097941613109097931997184,
+            3704759187229900800000
+          ],
+          [
+            292228987726918204784640,
+            -1403317873950720000000
+          ]
+        ]
+      },
+      {
+        "masses": [
+          -5476,
+          148,
+          5328
+        ],
+        "orbits": 90,
+        "projections": [
+          [
+            -1072875464949102055858176,
+            -9788993619754387046400
+          ],
+          [
+            -221276267632847729194991616,
+            129214715780757909012480
+          ],
+          [
+            20874085279244679649198080,
+            -48944968098771935232000
+          ]
+        ]
+      },
+      {
+        "masses": [
+          -10000,
+          200,
+          9800
+        ],
+        "orbits": 90,
+        "projections": [
+          [
+            -40143203119488000000000000,
+            -201684000000000000000000
+          ],
+          [
+            -8383169063571456000000000000,
+            2662228800000000000000000
+          ],
+          [
+            790843695989760000000000000,
+            -1008420000000000000000000
+          ]
+        ]
+      },
+      {
+        "masses": [
+          -16900,
+          260,
+          16640
+        ],
+        "orbits": 90,
+        "projections": [
+          [
+            -942580711509487220352000000,
+            -2806635747901440000000000
+          ],
+          [
+            -198057134071954726593024000000,
+            37047591872299008000000000
+          ],
+          [
+            18684338739614818583040000000,
+            -14033178739507200000000000
+          ]
+        ]
+      }
+    ],
+    "exchange_coordinates": [
+      [
+        [
+          "-21/4",
+          "-1470"
+        ],
+        [
+          "0",
+          "-525"
+        ]
+      ],
+      [
+        [
+          "-1113",
+          "19446"
+        ],
+        [
+          "0",
+          "6930"
+        ]
+      ],
+      [
+        [
+          "105",
+          "-1890"
+        ],
+        [
+          "0",
+          "-2625"
+        ]
+      ]
+    ],
+    "bottom_mixtures": [
+      [
+        66,
+        5,
+        0
+      ],
+      [
+        -5,
+        0,
+        1
+      ]
+    ],
+    "metric_rows": [
+      [
+        "-11823/2",
+        "210"
+      ],
+      [
+        "525/4",
+        "5460"
+      ]
+    ],
+    "determinant": "-64608705/2",
+    "inverse": [
+      [
+        "-104/615321",
+        "4/615321"
+      ],
+      [
+        "5/1230642",
+        "563/3076605"
+      ]
+    ]
+  },
+  "gram_component_checks": 1620,
+  "ten_point": {
+    "assignments": {
+      "balanced": 45,
+      "negative_degree": 465,
+      "parity": 492
+    },
+    "lower_cuts": [],
+    "lower_rows": 262,
+    "basis_reads": [
+      0,
+      0
+    ],
+    "annihilated": [
+      419,
+      11
+    ],
+    "positive_control_sha256": "c406634df10698e96a124fabbbd43597836eec2ec05fb922325782b814a839b1"
+  },
+  "external_sha256": {
+    "https://arxiv.org/pdf/hep-th/9802162": "33ce05e674af3264599514a2e835b4e502a64e1d5512133be67c6610c89f887c",
+    "https://arxiv.org/pdf/hep-th/0002241": "c492b7c3c0b7b730803dfa27fb88f766d3eef22e5e50666b4184883f6de98eec",
+    "https://arxiv.org/pdf/1105.6087": "c85c3c15c9ded4d0eea2fcf8b67bbddf07c3b0ceeaa592e3f1e4d06e8ee5777f"
+  },
+  "release_sha256": {
+    "1-papers/src/order-two/main.tex": "425d6ad68d09c3737d9a3c97564840eacaeb995202b8785b86181008a73e7a15",
+    "1-papers/src/order-two/appendices/first-order.tex": "ef1f56d9eb10d93a0a87ff0d457de473ca72c1a47e1e4676b5837d1806365e38",
+    "1-papers/src/order-two/appendices/classical.tex": "9d935a3e42a35c15d8f2cec83d1eda5c12e6bd2004416d9d3a1cce343bb87810",
+    "1-papers/src/order-three/main.tex": "d7f92a5b7bce028b97903277b498b7f604246df90e963971a550c555083e0eff",
+    "1-papers/src/order-three/component.tex": "33c58ce20b6509769dbba2892ffc63c6aee5f5238cd16c998cb88500509df3c3",
+    "1-papers/src/order-three/length.tex": "21d90ec84f91f7dacb5d058d3365077a73d7532423fa47fbafe55f635ff49b35",
+    "1-papers/src/order-three/sewing.tex": "be5d56c846497d5285112765fbbcadf1954a4bcf109b3236d1317ceac530af03",
+    "1-papers/src/order-three/symbol.tex": "00998db07039846928b3d6c4273d7b6c3006e8d1e24a6e7e3c44fc0b40436a26",
+    "1-papers/src/order-three/superspace.tex": "a3b18bb97154188f16fe66d4a936d46eb257a4190658508e6b93e132eb420e46",
+    "2-evidence/order-three-code/certificates.zip": "a66f69e48ab9fe05546e7998cf32c22e3d3c9725e9c08e6c3a89f4802d6c6edf",
+    "2-evidence/two-loop/chi9-seven/CHI9-SEVEN.md": "1e036f7318545a71ad208b4edf2acc4b5f0fd430ce98da8ed834f02b2e318f54",
+    "2-evidence/two-loop/gateA/GATE-A2.md": "153863c887aa50c03bd82c681118575511e5ffdaae2a194bf10d68ee5c428584",
+    "2-evidence/two-loop/LIT-PHASE2.md": "a8b383949ed4a6bd6f767a7d309fa7899ee4e080fa157a045c70c9a5008f188c",
+    "2-evidence/supplementary/first-order/FIRST-ORDER.md": "14a5ca8feb711e9e6ee5f9d4f9204326fd8ccac6ca30be6cb5f20f5b4c5a0b11",
+    "2-evidence/CLAIMS.yaml": "2cf1afa902263cef3541b28fa3fab9c9ca3f49899fc35364197f5f56fe5ec648"
+  },
+  "instruction_sha256": "37b7e6a01d91516916786af74b638fee11fe3110fc45bca15e3701c0ed822c33",
+  "script_sha256": {
+    "four_point.py": "7b2cdc4c41d90c6460dcbe215ab677e34587fa75520b42f737829d558ff76394",
+    "gram_check.py": "a37cd4105a42976ebfb682e113a2df5976507dc64cdff0824e06f0cd7fcfb6e5",
+    "superspace_rank.py": "abf61139aa0f6aff0f612a95915969b2fb4707b6985c98cfbe4462be1a6bb3ab",
+    "ten_point.py": "79af24b9cce169ce8fcf941b7bdd4ab24ebceefbe72ab1f772e4f259ab3a2183",
+    "replay_B1.py": "dce3c533042d61936b9d4dda98b61d88cd172a2a386cd23886dc02dcfd4def42"
+  }
+}

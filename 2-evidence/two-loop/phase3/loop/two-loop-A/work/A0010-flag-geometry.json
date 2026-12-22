@@ -1,0 +1,22 @@
+{
+  "exceptional_external_mass": "3 epsilon at all five angular roots",
+  "Gram_determinant": "3 det(B,D)^2",
+  "necessary_collision": "B proportional to D",
+  "differences": [
+    "I1-I3 = 3 Q(A,D) det(B,D)^2",
+    "I2-I3 = 3 Q(B,D) det(A,D) det(B,D)"
+  ],
+  "regular_away_from_three_hard_directions": "d e (d-e) nonzero",
+  "A_direction": [
+    "d(2e-d)",
+    "e(2d-e)"
+  ],
+  "Q_AD": "(d+e)(2d-e)(2e-d)",
+  "selected_evaluation": [
+    -3920,
+    -3920,
+    -3920,
+    0
+  ],
+  "minimal_external_collisions": 1
+}

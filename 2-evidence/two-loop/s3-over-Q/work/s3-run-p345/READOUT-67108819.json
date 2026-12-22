@@ -1,0 +1,20 @@
+{
+ "what": "I8 readout",
+ "prime": 67108819,
+ "orientations": [
+  2
+ ],
+ "complete": true,
+ "passing_hypotheses": 1,
+ "orientation_relation": null,
+ "eps": -1,
+ "signs": {
+  "166": 1,
+  "256": 1,
+  "346": 1,
+  "355": 1,
+  "445": 1
+ },
+ "c": 26869742,
+ "package_version": "1.1"
+}

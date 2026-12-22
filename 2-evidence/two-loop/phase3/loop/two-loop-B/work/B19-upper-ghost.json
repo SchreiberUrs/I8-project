@@ -1,0 +1,202 @@
+{
+  "after_signed_zeros": {
+    "1": 59904,
+    "2": 59904,
+    "3": 59904
+  },
+  "all_oriented_before_saturation": 39916800,
+  "compact_normal": [
+    -1,
+    -2,
+    -3,
+    -5,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "distinct_nonzero_denominators": 0,
+  "example": null,
+  "external_momenta_22x": [
+    [
+      22,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      22,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      22,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      22,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      22,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      22,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      22,
+      22,
+      22,
+      22,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      22,
+      -22,
+      0,
+      22,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      22,
+      -5,
+      6,
+      -5,
+      6,
+      0,
+      0
+    ],
+    [
+      -88,
+      -44,
+      -44,
+      -66,
+      -22,
+      5,
+      -6,
+      5,
+      -6,
+      0,
+      0
+    ]
+  ],
+  "inverse_metric_source": [
+    "1/8",
+    "1/3"
+  ],
+  "nonzero_orderings_by_first_arc_pair_count": {},
+  "normalization": "one oriented labelled spinor-ghost cycle, two FP-flux endpoints and free C exchange; all 12 flux factors 1/12, Wick-source free denominators, no common graph factor or loop measure",
+  "per_orientation_in_scaled_units": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "routings_in_scaled_units": [
+    [
+      2,
+      -1,
+      3,
+      2,
+      1,
+      1,
+      2,
+      3,
+      4,
+      1,
+      5
+    ],
+    [
+      3,
+      4,
+      2,
+      -5,
+      2,
+      1,
+      1,
+      2,
+      -2,
+      5,
+      0
+    ]
+  ],
+  "saturated_orderings_before_signed_zeros": 241920,
+  "signed_sum_at_k_over_22_l_over_22": "0",
+  "signed_sum_in_scaled_units": "0"
+}

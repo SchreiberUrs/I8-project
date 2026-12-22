@@ -1,0 +1,85 @@
+{
+  "stats": [
+    {
+      "neutrals": 0,
+      "subsets": 1,
+      "nonzero": 1,
+      "max_components": 169,
+      "updates": {
+        "Pauli charged": 1
+      },
+      "seconds": 0.27631499999552034
+    },
+    {
+      "neutrals": 1,
+      "subsets": 8,
+      "nonzero": 8,
+      "max_components": 176,
+      "updates": {
+        "Pauli neutral": 8,
+        "Pauli charged": 16,
+        "metric RS": 8
+      },
+      "seconds": 1.7289996999897994
+    },
+    {
+      "neutrals": 2,
+      "subsets": 28,
+      "nonzero": 28,
+      "max_components": 171,
+      "updates": {
+        "Pauli neutral": 56,
+        "Pauli charged": 84,
+        "metric RS": 84,
+        "metric Pauli": 56
+      },
+      "seconds": 9.086869799997658
+    },
+    {
+      "neutrals": 3,
+      "subsets": 56,
+      "nonzero": 56,
+      "max_components": 150,
+      "updates": {
+        "Pauli neutral": 168,
+        "Pauli charged": 224,
+        "metric RS": 224,
+        "metric Pauli": 504
+      },
+      "seconds": 23.781271999992896
+    }
+  ],
+  "examples": {
+    "0": [
+      [],
+      0,
+      "-6098085/60465571"
+    ],
+    "1": [
+      [
+        0
+      ],
+      1,
+      "-1498469106288388699710000/39000186216290886820537482191"
+    ],
+    "2": [
+      [
+        0,
+        1
+      ],
+      3,
+      "-4034641399071768659376661186014372466166375965407875225733/14376708686473847926032478094207495289649072930562231286458950115"
+    ],
+    "3": [
+      [
+        0,
+        1,
+        2
+      ],
+      7,
+      "-251903914488103613315353471469440774211309901004652700827162228657070869911116321451050864245284262808007034313056775509400/8145974683198567246317565949281312041174540400474009961476521587275166789093389475983659972351892925901837633189572288446607329207"
+    ]
+  },
+  "seconds": 39.790597700019134,
+  "units": "K=Gamma[a,p,b]; CJS Pauli=-D(F)/4 in this Clifford frame; CS=+star(FF) in the equation; Einstein G=T/2"
+}

@@ -1,0 +1,39 @@
+{
+ "prime": 1048573,
+ "probe": {
+  "npoints": 30,
+  "degN": 9,
+  "degD": 9,
+  "order": -6
+ },
+ "npoints": 14,
+ "s_values": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "with_probe_denominator": {
+  "degree": 9,
+  "order_at_0": 0,
+  "verified_on": 4,
+  "flat_order_of_G": -6,
+  "coordinate_order_of_G": 0
+ },
+ "plain_ratfit": {
+  "degN": null,
+  "degD": null,
+  "order_at_0": null,
+  "fit": null
+ }
+}

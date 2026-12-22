@@ -1,0 +1,21 @@
+{
+  "prime": 1009,
+  "full_CJS_squared_J_ratio": 1,
+  "physical_Pauli_changed": 6,
+  "residual_source_cross_entries": 3,
+  "control_a_and_squared_J_ratio": [
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      673
+    ],
+    [
+      7,
+      865
+    ]
+  ],
+  "cpu_seconds": 4.859375
+}

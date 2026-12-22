@@ -1,0 +1,28 @@
+{
+  "id": 0,
+  "label": 1,
+  "path": [
+    3,
+    8,
+    6,
+    0,
+    5,
+    2,
+    4,
+    7,
+    9
+  ],
+  "cnf": [
+    0,
+    0,
+    0
+  ],
+  "grid": 6188,
+  "cols": 145,
+  "rows": 249,
+  "coefficient_sha256": "1f59cf4a4576f9a17e2657908da2d983cf4e75da717364edd0f03c9aff73ebb3",
+  "nonzero_monomials": 319,
+  "maximum_degree": 9,
+  "sample_pass_seconds": 3984.7582533000095,
+  "total_seconds": 3993.1663037999824
+}

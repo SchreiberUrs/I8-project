@@ -1,0 +1,111 @@
+{
+  "instruction": "INSTR-B-0003",
+  "checks": {
+    "quasi_space": {
+      "rank12_trace_constant": 0,
+      "rank12_trace_linear": -79833600,
+      "trace_volume": 0,
+      "trace_identity": 64,
+      "trace_projected_identity": 32,
+      "trace_projected_volume": [
+        -32,
+        32
+      ],
+      "projected_cubic_spin_magnitude": "1/6"
+    },
+    "cubic_and_M2": {
+      "flux_identity": 18150,
+      "curvature_basis": 1210,
+      "M2_fierz_polarizations": 575960
+    },
+    "Fierz_completeness": {
+      "completeness_matrix_entries": 1048576,
+      "A11_spinor_components": 52360,
+      "A12_spinor_components": 191488,
+      "A13_spinor_components": 382976
+    },
+    "literal_flux": {
+      "tensor_orbit_tests": 260,
+      "spin_volume_choices": 2,
+      "example": "{(1, 2, 3, 4, 5, 6, 7, 11, 12): Fraction(1, 4)}"
+    },
+    "projected": {
+      "cubic_over_i": "{(1, 2, 3, 4, 5, 11): Fraction(1, 6)}",
+      "quartic_over_i": "{(1, 2, 3, 4, 5, 6, 7, 11, 12): Fraction(1, 6)}"
+    },
+    "four_gravitational_spinor_slots": {
+      "vector_orbits": 15,
+      "momentum_basis": 3,
+      "spin_dimension": 32,
+      "strict_component_checks": 47185920,
+      "expanded_bilinear_terms": 792,
+      "constant_parameter_terms_over_16": [
+        2,
+        1,
+        -1,
+        -3,
+        1,
+        0,
+        0
+      ]
+    },
+    "CS_rotation": {
+      "physical_CS_terms": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "mixed_CS_terms": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mixed_rotation_read": 1,
+      "hat_minus_physical_trace_epsilon_coefficient": -2
+    },
+    "constant_ghost": {
+      "open_Fierz_read": 8,
+      "summed_polynomial": "8*N*(N-1)",
+      "N_equals_2eps_linear_coefficient": -16,
+      "strict_A10_read": 0,
+      "BV_open_read": "1/8",
+      "BV_linear_epsilon": "-1/4"
+    }
+  },
+  "script_sha256": {
+    "B3_dimension.py": "e1a343c3f5972e1c7c2b753b37e74952828178fd12c4fe52d5dd41374a1fc7f8",
+    "B3_fermion_basis.py": "71feb2f7804919b8a1c1d9b709c332565fc0a8142d8dc9878f7f6c305ed099a6",
+    "B3_fierz.py": "f9867434e49681720c7216836092c011fa971976d8be8238daecb613c960204f",
+    "B3_flux_sector.py": "6c8b13cae8f2f01ee7f76bbecc88215a8945b6ae2141215f7048fea6e067e985",
+    "B3_open_fierz.py": "b6f669edf3a46842aede122fda8f915664e5f9b64824b75647c87ddddf91d0ee",
+    "B3_projected.py": "547a20069c9010a1630d68c956a1e5aeaa4b5a8f187974a2b810d309429cb5a3",
+    "B3_rotation.py": "b7befb6740f62006580392e8ccef29f6545a989e98b8bdb30196e3d783ca3d32",
+    "B3_three_gravitini.py": "f5e4014b06d1d153b11fa5730683dc0218834f87a1de6f07e5b518d3b192f758",
+    "B3_ward_basis.py": "1e40ffbeed7023729fd9287bfb1d42e5ab4399b4c6375e62123d50c90db5eef3",
+    "B2_charge_bridge.py": "0221af69eba0ed2b64ecc3dfc39dfdc0eb1e2985ec8926cf7a476a807414da7c",
+    "replay_B3.py": "051f64904e9a8c49f1312cd2bed9aa15d112539cc2b76835c0ffeeaa956fe3b8"
+  },
+  "local_inputs_sha256": {
+    "inbox/INSTR-B-0003.md": "7f7f393e7f94f5f379c0a842a814707dced66c628f31f796d5e7176f06d6dce5",
+    "outbox/REPORT-B-0002.md": "af55b3192219c7518701091668236b5a2682a893607460d1683e195485655700"
+  },
+  "notes_sha256": {
+    "NOTE-B-0003-1.md": "1a5a23a86a8486cb49e81ad3c52d8bff59e4188b3bfd3248008ef42c65b46fb8",
+    "NOTE-B-0003-2.md": "1f53544d336b7bcd540e49b657db246ed088ba32ad67c076bb7f64ba11e30f71",
+    "NOTE-B-0003-3.md": "b1620bd2fe5ca4289ba21680e6c32b4db6af900ae5e4c147e88339c1554de902",
+    "NOTE-B-0003-4.md": "2c1b1f2070ded5deb792bfab8de78a82070456bc3765f6e4aca8b7a8d692b6d8",
+    "NOTE-B-0003-5.md": "b46bd0b3a699696ce7cef382ba7d24260247549c249a1752520cac6cd5d8e45b"
+  },
+  "paper_sha256": {
+    "https://arxiv.org/pdf/hep-ph/0503129": "d9ece0ebe6f58c1b977bc9cfb6d92951b0e73f2e1e5ba54aa4967e743a322415",
+    "https://arxiv.org/pdf/hep-th/0404053": "9ff48805c60023805b33055f120fc9c06dce34de8337e80fe02a62d7e43a89c0",
+    "https://arxiv.org/pdf/1606.08171v2": "966b5b5b0be92a69d51e44cefa18876c2ce56adb7e3242aef42f213756e9ef16",
+    "https://arxiv.org/pdf/0901.4860": "50610a992883dfacd8994c38e8fc84b7d5bd3bf7dea13add6818903d9dba6411"
+  }
+}

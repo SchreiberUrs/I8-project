@@ -1,0 +1,20 @@
+{
+  "singular_multiplicities": {
+    "2": 48,
+    "9": 8
+  },
+  "diagonal_numerator_counts": {
+    "0": 32,
+    "42": 24
+  },
+  "denominator": 18,
+  "rank_each": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ]
+}

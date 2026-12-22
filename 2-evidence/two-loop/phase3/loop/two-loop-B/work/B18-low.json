@@ -1,0 +1,223 @@
+{
+  "B1_actual_quartic_determinant": "-64608705/2",
+  "ambient_quartic_kernel_refinement_lower": 3432991,
+  "ambient_quartic_kernel_refinement_total": 6182815,
+  "cubic_momentum_slots_at_most": [
+    11,
+    9
+  ],
+  "off_axis_Euler_tests_by_p": [
+    {
+      "C": 165,
+      "H": 66,
+      "p": [
+        2,
+        -1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        -1,
+        1,
+        0,
+        1
+      ],
+      "psi": 352,
+      "q": -1
+    },
+    {
+      "C": 165,
+      "H": 66,
+      "p": [
+        -1,
+        2,
+        0,
+        1,
+        0,
+        2,
+        -1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "psi": 352,
+      "q": -7
+    },
+    {
+      "C": 165,
+      "H": 66,
+      "p": [
+        1,
+        0,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1,
+        -1,
+        0,
+        2
+      ],
+      "psi": 352,
+      "q": 8
+    }
+  ],
+  "quadratic_q_powers_at_least": [
+    7,
+    8
+  ],
+  "quartic": {
+    "eight_flavour_joint_kernel": 1,
+    "generic_conserved_chiral_spinors": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          -4,
+          -7
+        ],
+        [
+          -7,
+          -12
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    ],
+    "one_flavour_joint_kernel": 1,
+    "symmetric_quartic_mass_sextic_exponents": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        0
+      ]
+    ]
+  },
+  "quintic": {
+    "alternating_mass_ring_through_6": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      2
+    ],
+    "symmetric_mass_ring_through_6": [
+      1,
+      0,
+      1,
+      1,
+      2,
+      2,
+      5
+    ]
+  },
+  "quintic_return": {
+    "ambient_upper": 2,
+    "extreme_Koszul_singlets": [
+      3,
+      2,
+      0
+    ],
+    "middle_angular_coefficient": "-9",
+    "rank_four_restriction_minor": "42464178525257352514816635430753796190410649099671961600",
+    "three_span_fixtures": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        1,
+        1
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        2,
+        1
+      ],
+      [
+        [
+          0,
+          1,
+          3,
+          5,
+          8
+        ],
+        3,
+        -2
+      ],
+      [
+        [
+          -2,
+          1,
+          2,
+          3,
+          7
+        ],
+        1,
+        3
+      ]
+    ]
+  },
+  "stationary_depth_dependent_partialzero_origin": {
+    "11,3": [
+      7,
+      6,
+      10
+    ],
+    "11,4": [
+      5,
+      7,
+      17
+    ],
+    "9,3": [
+      5,
+      4,
+      6
+    ],
+    "9,4": [
+      3,
+      5,
+      11
+    ]
+  },
+  "worst_combined_q_denominator": 4
+}

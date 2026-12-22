@@ -1,0 +1,12 @@
+ab8aa0d20260f607a696fa2914768c78d1896f30f016df39fe6b9e075b123487  2-evidence/CLAIMS.yaml
+aa89b942eddc6fb817d7bb18c4d13e01df23ed9ea634be526fcec8bc59ddb9e2  1-papers/src/overview/main.tex
+d55b04f33869b5eb9eb149c428cfb4d02b554d7e6256218bc7531a84be0d4d53  1-papers/src/order-two/main.tex
+ef1f56d9eb10d93a0a87ff0d457de473ca72c1a47e1e4676b5837d1806365e38  1-papers/src/order-two/appendices/first-order.tex
+2016ea275c62c559e9802169a53c979f8f9bae99448bd53491cbd80f1be40cd7  1-papers/src/order-two/appendices/conservation.tex
+9d935a3e42a35c15d8f2cec83d1eda5c12e6bd2004416d9d3a1cce343bb87810  1-papers/src/order-two/appendices/classical.tex
+d7f92a5b7bce028b97903277b498b7f604246df90e963971a550c555083e0eff  1-papers/src/order-three/main.tex
+3242bdc2f9b9b14e30ce5694f1003d9fb2534645febe4b3093b88ce639890e45  1-papers/src/order-three/classification.tex
+21d90ec84f91f7dacb5d058d3365077a73d7532423fa47fbafe55f635ff49b35  1-papers/src/order-three/length.tex
+a3b18bb97154188f16fe66d4a936d46eb257a4190658508e6b93e132eb420e46  1-papers/src/order-three/superspace.tex
+04fcb727bd6ab4772efeb114fe71b55833b7b0018a9ef0650a1a49ad092ef816  2-evidence/supplementary/torsion-class/TORSION-CLASS.md
+722b8a5e6e8f86bedc5ebd22514b0c13fd3bb28e3fa00d0b9ecf29b9eccf69ab  2-evidence/audits/AUDIT-torsion-class.md

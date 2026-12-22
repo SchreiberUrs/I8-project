@@ -1,0 +1,95 @@
+{
+  "primitive_rows": [
+    [
+      1,
+      4,
+      16,
+      0
+    ],
+    [
+      15,
+      28,
+      48,
+      32
+    ],
+    [
+      -1,
+      -4,
+      -16,
+      0
+    ],
+    [
+      -60183,
+      4802,
+      12936,
+      -328424
+    ],
+    [
+      1,
+      4,
+      16,
+      0
+    ],
+    [
+      15,
+      28,
+      48,
+      32
+    ],
+    [
+      -1,
+      -4,
+      -16,
+      0
+    ],
+    [
+      -333,
+      368,
+      1152,
+      -2320
+    ]
+  ],
+  "selected_rows": [
+    [
+      1,
+      4,
+      16,
+      0
+    ],
+    [
+      15,
+      28,
+      48,
+      32
+    ],
+    [
+      -60183,
+      4802,
+      12936,
+      -328424
+    ]
+  ],
+  "selected_determinant": "15914880",
+  "independent_matrix_contact_checks": 24,
+  "independent_offshell_current_checks": 60,
+  "extra_frames": [
+    [
+      3,
+      "mhv",
+      "0"
+    ],
+    [
+      4,
+      "scalar4",
+      "0"
+    ],
+    [
+      7,
+      "plus",
+      "0"
+    ]
+  ],
+  "permutation_and_gauge_checks": "passed",
+  "wrong_order2_x_plus_one_residual": "-47183472",
+  "K4_MHV_normalization": "16"
+}

@@ -1,0 +1,8 @@
+PASS Page differential equals the magnetic Euler form
+PASS 4.13, derivative of Z
+PASS 4.14, derivative of K
+PASS 4.15, full local identity with both Euler remainders
+PASS 4.15, closed superform in the Bianchi algebra
+PASS 4.7, anomaly Weil primitive
+PASS 4.31, full Bianchi transgression
+PASS 4.32, primitive in the full Bianchi algebra

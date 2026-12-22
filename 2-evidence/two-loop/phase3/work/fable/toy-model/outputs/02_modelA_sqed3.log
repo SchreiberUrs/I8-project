@@ -1,0 +1,59 @@
+====================================================================================================
+Model A: N=1 SQED_3, Higgs flat direction, R_xi gauge with xi = a^2, M = e v
+====================================================================================================
+
+One loop:  V_1 = [ (D_s-1)/2 - 1 ] J(M) + [1/2 + 1/2 - 1] J(aM) = (D_s-3)/2 * J(M),
+           J(M) = int_p ln(p^2+M^2) = -M^3/(6 pi) + O(eps)   (no pole in odd dimension)
+   DRED: V_1 = 0 identically.   CDR: V_1 = (d-3)/2 * J(M) -> 0 as eps -> 0.
+
+Two loops: reduced diagrams (exact in d, D_s and a):
+
+  [a: h-A-A sunset]
+     -M**2*a**4*I(0, M*a, M*a) - M**2*(D_s - 1)*I(0, M, M) + M**2*(a - 1)**2*(a + 1)**2*I(0, M, M*a)/2 - a**2*A(M*a)**2/2 + (a**2 + 1)*A(M)*A(M*a)/2 - A(M)**2/2  * e^2
+
+  [b: A-h-G sunset]
+     M**2*a**4*I(0, M*a, M*a)/2 - M**2*(a - 1)**2*(a + 1)**2*I(0, M, M*a)/2 - (a**2 + 1)*A(M)*A(M*a)/2  * e^2
+
+  [c: A-chi1-chi2 sunset]
+     M**2*(a - 1)*(a + 1)*I(0, M, M*a)/2 - (D_s - 3)*A(M)**2/2 - A(M)*A(M*a)/2  * e^2
+
+  [d: h-lambda-chi1 sunset]
+     2*M**2*I(0, M, M) + A(M)**2/2  * e^2
+
+  [e: G-lambda-chi2 sunset]
+     -M**2*(a - 1)*(a + 1)*I(0, M, M*a)/2 - A(M)*A(M*a)/2  * e^2
+
+  [f: h-ghost-ghost sunset]
+     M**2*a**4*I(0, M*a, M*a)/2  * e^2
+
+  [h: figure-eight]
+     a**2*A(M*a)**2/2 + (D_s - 1)*A(M)*A(M*a)/2  * e^2
+
+Sum of all diagrams, V_2(D_s) =
+     -M**2*(D_s - 3)*I(0, M, M) - (D_s - 3)*A(M)**2/2 + (D_s - 3)*A(M)*A(M*a)/2  * e^2
+
+Check against the 3D abelian Higgs model (D_s = 3):
+   sum of sunset coefficients, bosonic diagrams a+b+f+h : -2*M**2*e**2   fermionic c+d+e : 2*M**2*e**2
+   bosonic pole of V_2 = (-2*M**2*e**2)/(64 pi^2 eps) = -4 e^4 (phibar phi)/(64 pi^2 eps)   [M^2 = e^2 v^2 = 2 e^2 phibar phi]
+   = + f_2m (phibar phi)/(64 pi^2 eps) with f_2m = -4 e^4: the known two-loop mass counterterm coefficient
+   of the 3D U(1)+Higgs theory at lambda = 0 (hep-lat/9711048 eq. (B.36); hep-lat/9504001 eq. (3)).   PASS
+
+----------------------------------------------------------------------------------------------------
+DRED (D_s = 3)
+   exact reduced V_2 =  0  * e^2
+   sum of sunset coefficients (pole numerator, exact in d): 0
+   16 pi^2 V_2 = (0)/eps + (0) + O(eps)
+              = (0)  [in terms of v]
+
+----------------------------------------------------------------------------------------------------
+CDR  (D_s = d)
+   exact reduced V_2 =  -M**2*(d - 3)*I(0, M, M) - (d - 3)*A(M)**2/2 + (d - 3)*A(M)*A(M*a)/2  * e^2
+   sum of sunset coefficients (pole numerator, exact in d): -M**2*e**2*(d - 3)
+   16 pi^2 V_2 = (0)/eps + (M**2*e**2/2) + O(eps)
+              = (e**4*v**2/2)  [in terms of v]
+
+----------------------------------------------------------------------------------------------------
+dV_2/dD_s = U =  -M**2*I(0, M, M) - A(M)**2/2 + A(M)*A(M*a)/2  * e^2   (V_2 is linear in D_s)
+   V_2[CDR] - V_2[DRED] = (d-3) * U ;  only the sunset pole survives eps -> 0:
+   (d-3) U -> (-2 eps) * (-M**2*e**2) /(64 pi^2 eps) = M**2*e**2/(32*pi**2)
+   i.e.  V_2[CDR] = e^4 v^2/(32 pi^2) = e^4 |phi|^2/(16 pi^2),  independent of xi;   V_2[DRED] = 0.

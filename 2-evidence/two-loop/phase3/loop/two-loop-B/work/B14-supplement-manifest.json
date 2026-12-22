@@ -1,0 +1,134 @@
+{
+  "base_manifest_SHA256": "ff2c12d8773f2b79305f499c4932fea4a988a62ab09c19fad89ae24a324550f8",
+  "default": "python -B B14_supplement_replay.py",
+  "full": "python -B B14_supplement_replay.py --all-character-orbits",
+  "project_inputs": {
+    "loop/two-loop-A/outbox/NOTE-A-0019-14.md": [
+      5134,
+      "6fc0062578aead733e7c3a8a5dfcafe1c3d99e6e10d98324f9208501aee8972e"
+    ],
+    "loop/two-loop-A/outbox/NOTE-A-0019-15.md": [
+      1963,
+      "893c15dc9ab79f4f17d4d55fcf28310c574600ca8346ff6ac4a5236000e53bf1"
+    ],
+    "loop/two-loop-A/outbox/NOTE-A-0019-16.md": [
+      2557,
+      "5b852c724d393188364d18ff38832488a90b08cf36fa91b6e8a9be07facabc8e"
+    ],
+    "loop/two-loop-A/outbox/NOTE-A-0019-17.md": [
+      2996,
+      "cb0bc1188b57ce6e62a530ac9c4b9e12f323a10696f64c867f763d8c4902baed"
+    ],
+    "loop/two-loop-A/work/A0019-symmetric-vacuum.json": [
+      28345,
+      "08ddbd9824feea687b59eea13b328e07d5513c9174920d385b48860247094844"
+    ],
+    "loop/two-loop-A/work/A0019_symmetric_vacuum.py": [
+      2941,
+      "8ba62dce11dad13d44b9563032c7d68ec19e922c35cf80a2d44121a818e6df21"
+    ],
+    "loop/two-loop-B/work/B14-manifest.json": [
+      31618,
+      "ff2c12d8773f2b79305f499c4932fea4a988a62ab09c19fad89ae24a324550f8"
+    ],
+    "loop/two-loop-B/work/B14-price.json": [
+      3504,
+      "6bb7cb8835c8fa78c8de10e8e34a9d143d41797c7b94a989144cbea500f8f367"
+    ],
+    "loop/two-loop-B/work/B14_four_vacua.py": [
+      2530,
+      "2cd1f734bb3680d59f0efe6d05604f54c292bc999b238a250036fe76a062516f"
+    ],
+    "loop/two-loop-B/work/B14_price.py": [
+      6608,
+      "d0761f9d6701961e2c9c1ceb8f994ffb1fe57f89c1d82d57367346e0de4c4594"
+    ],
+    "loop/two-loop-B/work/B14_primary_spin.py": [
+      9724,
+      "50c77ae180b43f3fdaff66998f61edcf779c391dcb2d1c454f9c64dfdbc88880"
+    ],
+    "loop/two-loop-B/work/B14_replay.py": [
+      6199,
+      "14f377c8d9d6a6cacaf584b360fe01ecfa7b3e469ea95aacd353742d8bffacb3"
+    ],
+    "loop/two-loop-B/work/B14_ward_blocks.py": [
+      5948,
+      "02d5243d7158922bd51e0de9cb0841b0773cee1a04737135eb8877875d90c1de"
+    ],
+    "work/two-loop-strategy/TWO-LOOP-PROOFS.md": [
+      347876,
+      "2c391439af2d3dbf538657d4b4d916542035e412bd54de8e266a4d4df3ca7e7b"
+    ]
+  },
+  "track_files": {
+    "outbox/NOTE-B-0014-10.md": [
+      2384,
+      "7226847a9447f29eeac90dec40d3c3a1a636903f4e8aee90809c42ee46c3287f"
+    ],
+    "outbox/NOTE-B-0014-7.md": [
+      1847,
+      "0c91f04a34a29ad1c390f8001170109dc6a41b8cebfca2133c8ea4c42245cb2a"
+    ],
+    "outbox/NOTE-B-0014-8.md": [
+      3513,
+      "ff2beb80fae8c5c7b43230fb204c4110e28ffbd3b186a6c3f1f86e8733a708f7"
+    ],
+    "outbox/NOTE-B-0014-9.md": [
+      2998,
+      "83a5d12bc7ed865508d27a2b6af7d3dc5f76a7d26426179ad32de452ed98a5e9"
+    ],
+    "work/B14-binary-parents.json": [
+      512,
+      "0bb31badcc2d9b8cff4e6b43e2914d6c9b4569229a6bb790f8347c42d78166b2"
+    ],
+    "work/B14-binary-parents.md": [
+      11291,
+      "a54ac2f4902e557f6ec133d37bea0daf00c6241954865e3a64524bc9bc37ddd9"
+    ],
+    "work/B14-second-circle.json": [
+      3127,
+      "9f89a1ba8e415cd67c6caf5d70da36422c60ace0c189f9d26028777ad7f97b6c"
+    ],
+    "work/B14-second-circle.md": [
+      14450,
+      "400dacb1b33cf3ad14bf89b5bba65ca3774137190aca0fbc16b48efcfa7ceb3f"
+    ],
+    "work/B14-second-moments.json": [
+      785,
+      "a13aa902459af5e7b04ee6e561401988944732f693861411db88cb3e585a6945"
+    ],
+    "work/B14-second-price.json": [
+      1228,
+      "68211e128023f6e6f246706ba91880eda290d414685cab3118ea98ce4d31e3bf"
+    ],
+    "work/B14-symmetric-parents.json": [
+      1243,
+      "83a1152e30d6447f45b5e86d4ac113003f2a5714da5a7ddd5fa7955cbf3c5b51"
+    ],
+    "work/B14_binary_parents.py": [
+      3969,
+      "cfc3bba6319e8aa3c0cdacd6b7ef2fc067e26e111ef323196526da5826310db6"
+    ],
+    "work/B14_second_circle.py": [
+      6870,
+      "a50bcbf801c5bb29382e5d4aa3e5e1f4281c80719fcae982fd2fbe5f1d0420fe"
+    ],
+    "work/B14_second_moments.py": [
+      3646,
+      "9f30cb20152a9e8de107328ed7ff94b2c5d82033285fcdd1b276c73b81c626c0"
+    ],
+    "work/B14_second_price.py": [
+      3896,
+      "2a91a3737e32dd466fe95dfdedc266a190f97a6d3de441d0b8e3ec9fccb299b4"
+    ],
+    "work/B14_supplement_replay.py": [
+      3240,
+      "4e37e311643d662485189735cf45445ad8427086471bb4873cbb4758bc1bdbb7"
+    ],
+    "work/B14_symmetric_parents.py": [
+      10947,
+      "6c4110aa705ffb86ea958bb7a0e3446e0eda7f7f4b29077d53e90eccd1c062c9"
+    ]
+  },
+  "verified_document_links": 36
+}

@@ -1,0 +1,5 @@
+gauge1 ('x', 'y', None) D5 generator == D4 (expanded): True
+gauge1 ('x', 'A', None) D5 generator == D4 (expanded): True
+consistency with D4: True
+gaugeH ('x', 'y', None) terms 107 ambient {(0, 1, 0, 0, 3, 0, -1): 'S(5677056, -4264960, 903168, -57344)'}
+gaugeH ('A', 'B', None) terms 3679 ambient {(0, 1, 0, 0, 3, 0, -1): 'S(-1734656, -63285981184/104895, 3089583837915136/8557858575, -15694546755150848/527734612125)', (0, 0, 2, 0, 4, -2, 0): 'S(0, 3520/63, 1502408/3969, -92977721/250047)'}

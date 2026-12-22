@@ -1,0 +1,36 @@
+{
+  "status": "PASS_EXACT_K07_REPLAY",
+  "cubic_odd_kernel": [
+    8,
+    0,
+    1
+  ],
+  "cubic_Weyl_on_kernel": -57344,
+  "cubic_injective_minor_rows": [
+    0,
+    1,
+    12
+  ],
+  "cubic_injective_minor": [
+    [
+      16384,
+      577536,
+      -131072
+    ],
+    [
+      20992,
+      153600,
+      -167936
+    ],
+    [
+      -3072,
+      0,
+      -32768
+    ]
+  ],
+  "cubic_injective_minor_determinant": "550906865123328",
+  "quadratic_nonzero_2Q_value": 4096,
+  "factorized_integer_cases_each": 12,
+  "conclusion": "Within the stated local polynomial engineering-dimension ansatz, k07 vanishes on the cone and can be removed off the cone by a six-form gauge term.",
+  "seconds": 1.0441205501556396
+}

@@ -1,0 +1,1 @@
+{"kind": "bare", "total": 16200, "expected": 66838, "new": 14496, "strictly_improved": 13638, "native_cpu_s": 160.84375, "controller_cpu_s": 7.28125, "elapsed_s": 270.4468396000011, "source": "9f0db0a9545ee48d888f2c9b08a5c7536f0bcd2eba66061af48e69246de72b89"}

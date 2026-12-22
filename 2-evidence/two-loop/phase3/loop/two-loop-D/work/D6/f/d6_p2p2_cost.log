@@ -1,0 +1,27 @@
+x|y|None     deg 4 points   300 term pairs  60  est. 10800 s per prime
+x|A|None     deg 6 points  1732 term pairs  10  est. 10392 s per prime
+x|B|None     deg 6 points  1732 term pairs  10  est. 10392 s per prime
+x|C|None     deg 6 points  1732 term pairs  60  est. 62352 s per prime
+y|x|None     deg 4 points   300 term pairs  60  est. 10800 s per prime
+y|A|None     deg 6 points  1732 term pairs  10  est. 10392 s per prime
+y|B|None     deg 6 points  1732 term pairs  10  est. 10392 s per prime
+y|C|None     deg 6 points  1732 term pairs  60  est. 62352 s per prime
+A|x|None     deg 6 points  1732 term pairs  12  est. 12470 s per prime
+A|y|None     deg 6 points  1732 term pairs  12  est. 12470 s per prime
+A|A|(1, 2)   deg 8 points  7330 term pairs   2  est. 8796 s per prime
+A|A|(2, 1)   deg 8 points  7330 term pairs   2  est. 8796 s per prime
+A|B|None     deg 8 points  7330 term pairs   2  est. 8796 s per prime
+A|C|None     deg 8 points  7330 term pairs  12  est. 52776 s per prime
+B|x|None     deg 6 points  1732 term pairs  12  est. 12470 s per prime
+B|y|None     deg 6 points  1732 term pairs  12  est. 12470 s per prime
+B|A|None     deg 8 points  7330 term pairs   2  est. 8796 s per prime
+B|B|(1, 2)   deg 8 points  7330 term pairs   2  est. 8796 s per prime
+B|B|(2, 1)   deg 8 points  7330 term pairs   2  est. 8796 s per prime
+B|C|None     deg 8 points  7330 term pairs  12  est. 52776 s per prime
+C|x|None     deg 6 points  1732 term pairs  48  est. 49882 s per prime
+C|y|None     deg 6 points  1732 term pairs  48  est. 49882 s per prime
+C|A|None     deg 8 points  7330 term pairs   8  est. 35184 s per prime
+C|B|None     deg 8 points  7330 term pairs   8  est. 35184 s per prime
+C|C|(1, 2)   deg 8 points  7330 term pairs  48  est. 211104 s per prime
+C|C|(2, 1)   deg 8 points  7330 term pairs  48  est. 211104 s per prime
+total per prime: 988421 s = 274.6 CPU-h;  two primes + verification: 23.1 CPU-days

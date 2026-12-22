@@ -1,0 +1,46 @@
+====================================================================================================
+Model B: N=1 abelian Chern-Simons-matter, W = 0, flat direction, M = v^2/kappa, zeta = b^2
+====================================================================================================
+
+One loop (DRED): V_1 = 1/2 J(M) [A] + 1/2 J(bM) [A long.] + 1/2 J(bM) [G] - J(bM) [ghost] - 1/2 J(M) [chi1,lambda] = 0
+
+--- DRED, per diagram, general sigma (sigma^2 = 1 used) ---
+  [a: h-A-A sunset]  -M**2*b**4*I(0, M*b, M*b) + M**2*(b - 1)**2*(b + 1)**2*I(0, M, M*b)/2 - 4*M**2*I(0, M, M) - b**2*A(M*b)**2/2 + (b**2 + 1)*A(M)*A(M*b)/2 - 3*A(M)**2/2  * M/kappa
+  [b: A-h-G sunset]  M**2*b**4*I(0, M*b, M*b)/2 - M**2*(b - 1)**2*(b + 1)**2*I(0, M, M*b)/2 - (b**2 + 1)*A(M)*A(M*b)/2  * M/kappa
+  [c: A-chi1-chi2 sunset]  M**2*(b - 1)*(b + 1)*I(0, M, M*b)/2 - sigma*A(M)**2 - A(M)*A(M*b)/2  * M/kappa
+  [d: h-lambda-chi1 sunset]  4*M**2*I(0, M, M) + A(M)**2  * M/kappa
+  [e: G-lambda-chi2 sunset]  -M**2*(b - 1)*(b + 1)*I(0, M, M*b)/2 - A(M)*A(M*b)/2  * M/kappa
+  [f: h-ghost-ghost sunset]  M**2*b**4*I(0, M*b, M*b)/2  * M/kappa
+  [h: figure-eight]  b**2*A(M*b)**2/2 + A(M)*A(M*b)  * M/kappa
+
+  V_2[DRED](sigma) =  -(2*sigma + 1)*A(M)**2/2  * M/kappa     (exact in d: every sunset master cancels)
+
+--- one-loop mass of the modulino chi2 (finite one-loop datum; fixes the one-loop superpotential) ---
+  DRED                         m_chi = (d*sigma - d - 3*sigma)*A(M)/kappa   ->   3*M/(4*pi*kappa) at d=3
+  N1 (delta trace continued)   m_chi = d*(d*sigma - 3*sigma - 2)*A(M)/(2*kappa)   ->   3*M/(4*pi*kappa) at d=3
+  N2 (det rule)                m_chi = -(d - 1)*(sigma - 1)*A(M/sqrt(d - 2))/(kappa*(d - 3)) - (d**2 - 3*d - 2*sigma + 2)*A(M)/(kappa*(d - 3))   ->   3*M/(4*pi*kappa) at d=3
+  CYC (odd traces dropped)     m_chi = sigma*(d - 3)*A(M)/kappa   ->   0 at d=3
+  => in DRED (and N1, N2 as eps->0): m_chi = 3M/(4 pi kappa) for either sigma and any gauge parameter;
+     W_1 = w (Phibar Phi)^2/kappa^2 with W_1'' = 3 w M/kappa = m_chi  =>  w = 1/(4 pi).
+     In the cyclic continuation (odd traces dropped) m_chi = 0: the one-loop data are NOT matched.
+
+--- two-loop Ward identity on the flat direction:  V_2 = (1/2) (W_1')^2 = m_chi^2 kappa M/18 ---
+  DRED                         sigma=-1 : 16pi^2 V_2 = (0)/eps + (M**3/(2*kappa)) ;  16pi^2 (1/2)(W_1')^2 = M**3/(2*kappa) ;  defect = 0
+  DRED                         sigma=+1 : 16pi^2 V_2 = (0)/eps + (-3*M**3/(2*kappa)) ;  16pi^2 (1/2)(W_1')^2 = M**3/(2*kappa) ;  defect = -2*M**3/kappa
+  N1 (delta trace continued)   sigma=-1 : 16pi^2 V_2 = (0)/eps + (M**3/kappa) ;  16pi^2 (1/2)(W_1')^2 = M**3/(2*kappa) ;  defect = M**3/(2*kappa)
+                                          sunset-coefficient sum (exact in d): -M**3*(d - 3)/kappa
+  N1 (delta trace continued)   sigma=+1 : 16pi^2 V_2 = (0)/eps + (-M**3/kappa) ;  16pi^2 (1/2)(W_1')^2 = M**3/(2*kappa) ;  defect = -3*M**3/(2*kappa)
+  N2 (det rule)                sigma=-1 : 16pi^2 V_2 = (0)/eps + (-7*M**3/(2*kappa)) ;  16pi^2 (1/2)(W_1')^2 = M**3/(2*kappa) ;  defect = -4*M**3/kappa
+                                          sunset-coefficient sum (exact in d): M**3*(d - 3)*(d**2 + 7*d - 14)/(2*kappa*(d - 2)**2)
+  N2 (det rule)                sigma=+1 : 16pi^2 V_2 = (0)/eps + (-9*M**3/(2*kappa)) ;  16pi^2 (1/2)(W_1')^2 = M**3/(2*kappa) ;  defect = -5*M**3/kappa
+  CYC (odd traces dropped)     sigma=-1 : 16pi^2 V_2 = (0)/eps + (-M**3/(2*kappa)) ;  16pi^2 (1/2)(W_1')^2 = 0 ;  defect = -M**3/(2*kappa)
+                                          sunset-coefficient sum (exact in d): 0
+  CYC (odd traces dropped)     sigma=+1 : 16pi^2 V_2 = (0)/eps + (-M**3/(2*kappa)) ;  16pi^2 (1/2)(W_1')^2 = 0 ;  defect = -M**3/(2*kappa)
+
+Reading of the table
+  * DRED, sigma = -1: defect = 0.  The two-loop Ward identity holds, with a NONZERO one-loop self-bracket term
+    (1/2)(W_1')^2 = M^3/(32 pi^2 kappa) = v^6/(32 pi^2 kappa^4).   sigma = +1 gives V_2 < 0: not supersymmetric.
+  * N1, N2 (continued Kronecker trace / determinant rule), sigma = -1: one-loop data matched, pole and logarithm
+    cancel, defect = finite rational multiple of M^3/kappa: 'evanescent numerator x overall two-loop pole'.
+    Removable by the finite local counterterm  - defect * |phi|^6-type term;  N1 and N2 differ from each other.
+  * CYC: m_chi = 0, one-loop data not matched: inadmissible (toy analogue of the unprojected prescription).

@@ -1,0 +1,1601 @@
+{
+ "2": {
+  "D": 16,
+  "R": [
+   2,
+   2,
+   1,
+   0
+  ],
+  "dimension": 637280,
+  "branches": [
+   {
+    "highest": [
+     0,
+     0
+    ],
+    "multiplicity": 6
+   },
+   {
+    "highest": [
+     1,
+     0
+    ],
+    "multiplicity": 27
+   },
+   {
+    "highest": [
+     1,
+     1
+    ],
+    "multiplicity": 50
+   },
+   {
+    "highest": [
+     2,
+     0
+    ],
+    "multiplicity": 54
+   },
+   {
+    "highest": [
+     2,
+     1
+    ],
+    "multiplicity": 124
+   },
+   {
+    "highest": [
+     2,
+     2
+    ],
+    "multiplicity": 97
+   },
+   {
+    "highest": [
+     3,
+     0
+    ],
+    "multiplicity": 73
+   },
+   {
+    "highest": [
+     3,
+     1
+    ],
+    "multiplicity": 178
+   },
+   {
+    "highest": [
+     3,
+     2
+    ],
+    "multiplicity": 183
+   },
+   {
+    "highest": [
+     3,
+     3
+    ],
+    "multiplicity": 103
+   },
+   {
+    "highest": [
+     4,
+     0
+    ],
+    "multiplicity": 69
+   },
+   {
+    "highest": [
+     4,
+     1
+    ],
+    "multiplicity": 179
+   },
+   {
+    "highest": [
+     4,
+     2
+    ],
+    "multiplicity": 199
+   },
+   {
+    "highest": [
+     4,
+     3
+    ],
+    "multiplicity": 145
+   },
+   {
+    "highest": [
+     4,
+     4
+    ],
+    "multiplicity": 59
+   },
+   {
+    "highest": [
+     5,
+     0
+    ],
+    "multiplicity": 52
+   },
+   {
+    "highest": [
+     5,
+     1
+    ],
+    "multiplicity": 131
+   },
+   {
+    "highest": [
+     5,
+     2
+    ],
+    "multiplicity": 153
+   },
+   {
+    "highest": [
+     5,
+     3
+    ],
+    "multiplicity": 120
+   },
+   {
+    "highest": [
+     5,
+     4
+    ],
+    "multiplicity": 65
+   },
+   {
+    "highest": [
+     5,
+     5
+    ],
+    "multiplicity": 21
+   },
+   {
+    "highest": [
+     6,
+     0
+    ],
+    "multiplicity": 27
+   },
+   {
+    "highest": [
+     6,
+     1
+    ],
+    "multiplicity": 69
+   },
+   {
+    "highest": [
+     6,
+     2
+    ],
+    "multiplicity": 80
+   },
+   {
+    "highest": [
+     6,
+     3
+    ],
+    "multiplicity": 64
+   },
+   {
+    "highest": [
+     6,
+     4
+    ],
+    "multiplicity": 36
+   },
+   {
+    "highest": [
+     6,
+     5
+    ],
+    "multiplicity": 14
+   },
+   {
+    "highest": [
+     6,
+     6
+    ],
+    "multiplicity": 2
+   },
+   {
+    "highest": [
+     7,
+     0
+    ],
+    "multiplicity": 9
+   },
+   {
+    "highest": [
+     7,
+     1
+    ],
+    "multiplicity": 24
+   },
+   {
+    "highest": [
+     7,
+     2
+    ],
+    "multiplicity": 28
+   },
+   {
+    "highest": [
+     7,
+     3
+    ],
+    "multiplicity": 21
+   },
+   {
+    "highest": [
+     7,
+     4
+    ],
+    "multiplicity": 12
+   },
+   {
+    "highest": [
+     7,
+     5
+    ],
+    "multiplicity": 5
+   },
+   {
+    "highest": [
+     7,
+     6
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     8,
+     0
+    ],
+    "multiplicity": 2
+   },
+   {
+    "highest": [
+     8,
+     1
+    ],
+    "multiplicity": 4
+   },
+   {
+    "highest": [
+     8,
+     2
+    ],
+    "multiplicity": 4
+   },
+   {
+    "highest": [
+     8,
+     3
+    ],
+    "multiplicity": 3
+   },
+   {
+    "highest": [
+     8,
+     4
+    ],
+    "multiplicity": 1
+   }
+  ],
+  "free_rows": [
+   {
+    "r": 0,
+    "dimension": 5659430
+   },
+   {
+    "r": 1,
+    "dimension": 14772850
+   },
+   {
+    "r": 2,
+    "dimension": 21027090
+   },
+   {
+    "r": 3,
+    "dimension": 19853700
+   },
+   {
+    "r": 4,
+    "dimension": 12787215
+   },
+   {
+    "r": 5,
+    "dimension": 5444125
+   },
+   {
+    "r": 6,
+    "dimension": 1422550
+   },
+   {
+    "r": 7,
+    "dimension": 200030
+   },
+   {
+    "r": 8,
+    "dimension": 11875
+   },
+   {
+    "r": 9,
+    "dimension": 175
+   },
+   {
+    "r": 10,
+    "dimension": 0
+   },
+   {
+    "r": 11,
+    "dimension": 0
+   },
+   {
+    "r": 12,
+    "dimension": 0
+   }
+  ]
+ },
+ "4": {
+  "D": 15,
+  "R": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "dimension": 1431808,
+  "branches": [
+   {
+    "highest": [
+     0,
+     0
+    ],
+    "multiplicity": 14
+   },
+   {
+    "highest": [
+     1,
+     0
+    ],
+    "multiplicity": 59
+   },
+   {
+    "highest": [
+     1,
+     1
+    ],
+    "multiplicity": 105
+   },
+   {
+    "highest": [
+     2,
+     0
+    ],
+    "multiplicity": 117
+   },
+   {
+    "highest": [
+     2,
+     1
+    ],
+    "multiplicity": 261
+   },
+   {
+    "highest": [
+     2,
+     2
+    ],
+    "multiplicity": 208
+   },
+   {
+    "highest": [
+     3,
+     0
+    ],
+    "multiplicity": 154
+   },
+   {
+    "highest": [
+     3,
+     1
+    ],
+    "multiplicity": 373
+   },
+   {
+    "highest": [
+     3,
+     2
+    ],
+    "multiplicity": 384
+   },
+   {
+    "highest": [
+     3,
+     3
+    ],
+    "multiplicity": 213
+   },
+   {
+    "highest": [
+     4,
+     0
+    ],
+    "multiplicity": 151
+   },
+   {
+    "highest": [
+     4,
+     1
+    ],
+    "multiplicity": 374
+   },
+   {
+    "highest": [
+     4,
+     2
+    ],
+    "multiplicity": 421
+   },
+   {
+    "highest": [
+     4,
+     3
+    ],
+    "multiplicity": 304
+   },
+   {
+    "highest": [
+     4,
+     4
+    ],
+    "multiplicity": 128
+   },
+   {
+    "highest": [
+     5,
+     0
+    ],
+    "multiplicity": 109
+   },
+   {
+    "highest": [
+     5,
+     1
+    ],
+    "multiplicity": 278
+   },
+   {
+    "highest": [
+     5,
+     2
+    ],
+    "multiplicity": 324
+   },
+   {
+    "highest": [
+     5,
+     3
+    ],
+    "multiplicity": 256
+   },
+   {
+    "highest": [
+     5,
+     4
+    ],
+    "multiplicity": 139
+   },
+   {
+    "highest": [
+     5,
+     5
+    ],
+    "multiplicity": 44
+   },
+   {
+    "highest": [
+     6,
+     0
+    ],
+    "multiplicity": 59
+   },
+   {
+    "highest": [
+     6,
+     1
+    ],
+    "multiplicity": 150
+   },
+   {
+    "highest": [
+     6,
+     2
+    ],
+    "multiplicity": 179
+   },
+   {
+    "highest": [
+     6,
+     3
+    ],
+    "multiplicity": 144
+   },
+   {
+    "highest": [
+     6,
+     4
+    ],
+    "multiplicity": 84
+   },
+   {
+    "highest": [
+     6,
+     5
+    ],
+    "multiplicity": 34
+   },
+   {
+    "highest": [
+     6,
+     6
+    ],
+    "multiplicity": 7
+   },
+   {
+    "highest": [
+     7,
+     0
+    ],
+    "multiplicity": 22
+   },
+   {
+    "highest": [
+     7,
+     1
+    ],
+    "multiplicity": 56
+   },
+   {
+    "highest": [
+     7,
+     2
+    ],
+    "multiplicity": 65
+   },
+   {
+    "highest": [
+     7,
+     3
+    ],
+    "multiplicity": 53
+   },
+   {
+    "highest": [
+     7,
+     4
+    ],
+    "multiplicity": 30
+   },
+   {
+    "highest": [
+     7,
+     5
+    ],
+    "multiplicity": 12
+   },
+   {
+    "highest": [
+     7,
+     6
+    ],
+    "multiplicity": 3
+   },
+   {
+    "highest": [
+     8,
+     0
+    ],
+    "multiplicity": 5
+   },
+   {
+    "highest": [
+     8,
+     1
+    ],
+    "multiplicity": 12
+   },
+   {
+    "highest": [
+     8,
+     2
+    ],
+    "multiplicity": 14
+   },
+   {
+    "highest": [
+     8,
+     3
+    ],
+    "multiplicity": 10
+   },
+   {
+    "highest": [
+     8,
+     4
+    ],
+    "multiplicity": 5
+   },
+   {
+    "highest": [
+     8,
+     5
+    ],
+    "multiplicity": 2
+   },
+   {
+    "highest": [
+     9,
+     1
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     9,
+     2
+    ],
+    "multiplicity": 1
+   }
+  ],
+  "free_rows": [
+   {
+    "r": 0,
+    "dimension": 11218000
+   },
+   {
+    "r": 1,
+    "dimension": 26171558
+   },
+   {
+    "r": 2,
+    "dimension": 31917550
+   },
+   {
+    "r": 3,
+    "dimension": 24695205
+   },
+   {
+    "r": 4,
+    "dimension": 12462325
+   },
+   {
+    "r": 5,
+    "dimension": 3964510
+   },
+   {
+    "r": 6,
+    "dimension": 727606
+   },
+   {
+    "r": 7,
+    "dimension": 64175
+   },
+   {
+    "r": 8,
+    "dimension": 1775
+   },
+   {
+    "r": 9,
+    "dimension": 0
+   },
+   {
+    "r": 10,
+    "dimension": 0
+   },
+   {
+    "r": 11,
+    "dimension": 0
+   }
+  ]
+ },
+ "6": {
+  "D": 14,
+  "R": [
+   3,
+   0,
+   0,
+   0
+  ],
+  "dimension": 380800,
+  "branches": [
+   {
+    "highest": [
+     0,
+     0
+    ],
+    "multiplicity": 2
+   },
+   {
+    "highest": [
+     1,
+     0
+    ],
+    "multiplicity": 19
+   },
+   {
+    "highest": [
+     1,
+     1
+    ],
+    "multiplicity": 33
+   },
+   {
+    "highest": [
+     2,
+     0
+    ],
+    "multiplicity": 31
+   },
+   {
+    "highest": [
+     2,
+     1
+    ],
+    "multiplicity": 80
+   },
+   {
+    "highest": [
+     2,
+     2
+    ],
+    "multiplicity": 56
+   },
+   {
+    "highest": [
+     3,
+     0
+    ],
+    "multiplicity": 47
+   },
+   {
+    "highest": [
+     3,
+     1
+    ],
+    "multiplicity": 108
+   },
+   {
+    "highest": [
+     3,
+     2
+    ],
+    "multiplicity": 109
+   },
+   {
+    "highest": [
+     3,
+     3
+    ],
+    "multiplicity": 59
+   },
+   {
+    "highest": [
+     4,
+     0
+    ],
+    "multiplicity": 40
+   },
+   {
+    "highest": [
+     4,
+     1
+    ],
+    "multiplicity": 111
+   },
+   {
+    "highest": [
+     4,
+     2
+    ],
+    "multiplicity": 112
+   },
+   {
+    "highest": [
+     4,
+     3
+    ],
+    "multiplicity": 82
+   },
+   {
+    "highest": [
+     4,
+     4
+    ],
+    "multiplicity": 29
+   },
+   {
+    "highest": [
+     5,
+     0
+    ],
+    "multiplicity": 34
+   },
+   {
+    "highest": [
+     5,
+     1
+    ],
+    "multiplicity": 79
+   },
+   {
+    "highest": [
+     5,
+     2
+    ],
+    "multiplicity": 88
+   },
+   {
+    "highest": [
+     5,
+     3
+    ],
+    "multiplicity": 65
+   },
+   {
+    "highest": [
+     5,
+     4
+    ],
+    "multiplicity": 31
+   },
+   {
+    "highest": [
+     5,
+     5
+    ],
+    "multiplicity": 8
+   },
+   {
+    "highest": [
+     6,
+     0
+    ],
+    "multiplicity": 16
+   },
+   {
+    "highest": [
+     6,
+     1
+    ],
+    "multiplicity": 46
+   },
+   {
+    "highest": [
+     6,
+     2
+    ],
+    "multiplicity": 48
+   },
+   {
+    "highest": [
+     6,
+     3
+    ],
+    "multiplicity": 37
+   },
+   {
+    "highest": [
+     6,
+     4
+    ],
+    "multiplicity": 16
+   },
+   {
+    "highest": [
+     6,
+     5
+    ],
+    "multiplicity": 5
+   },
+   {
+    "highest": [
+     7,
+     0
+    ],
+    "multiplicity": 8
+   },
+   {
+    "highest": [
+     7,
+     1
+    ],
+    "multiplicity": 19
+   },
+   {
+    "highest": [
+     7,
+     2
+    ],
+    "multiplicity": 20
+   },
+   {
+    "highest": [
+     7,
+     3
+    ],
+    "multiplicity": 14
+   },
+   {
+    "highest": [
+     7,
+     4
+    ],
+    "multiplicity": 6
+   },
+   {
+    "highest": [
+     7,
+     5
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     8,
+     0
+    ],
+    "multiplicity": 3
+   },
+   {
+    "highest": [
+     8,
+     1
+    ],
+    "multiplicity": 6
+   },
+   {
+    "highest": [
+     8,
+     2
+    ],
+    "multiplicity": 5
+   },
+   {
+    "highest": [
+     8,
+     3
+    ],
+    "multiplicity": 4
+   },
+   {
+    "highest": [
+     8,
+     4
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     9,
+     1
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     9,
+     2
+    ],
+    "multiplicity": 1
+   }
+  ],
+  "free_rows": [
+   {
+    "r": 0,
+    "dimension": 2921625
+   },
+   {
+    "r": 1,
+    "dimension": 6534275
+   },
+   {
+    "r": 2,
+    "dimension": 7191110
+   },
+   {
+    "r": 3,
+    "dimension": 4518150
+   },
+   {
+    "r": 4,
+    "dimension": 1572710
+   },
+   {
+    "r": 5,
+    "dimension": 266655
+   },
+   {
+    "r": 6,
+    "dimension": 15800
+   },
+   {
+    "r": 7,
+    "dimension": 0
+   },
+   {
+    "r": 8,
+    "dimension": 0
+   },
+   {
+    "r": 9,
+    "dimension": 0
+   },
+   {
+    "r": 10,
+    "dimension": 0
+   }
+  ]
+ },
+ "7": {
+  "D": 13,
+  "R": [
+   2,
+   2,
+   0,
+   0
+  ],
+  "dimension": 284720,
+  "branches": [
+   {
+    "highest": [
+     0,
+     0
+    ],
+    "multiplicity": 5
+   },
+   {
+    "highest": [
+     1,
+     0
+    ],
+    "multiplicity": 15
+   },
+   {
+    "highest": [
+     1,
+     1
+    ],
+    "multiplicity": 37
+   },
+   {
+    "highest": [
+     2,
+     0
+    ],
+    "multiplicity": 39
+   },
+   {
+    "highest": [
+     2,
+     1
+    ],
+    "multiplicity": 77
+   },
+   {
+    "highest": [
+     2,
+     2
+    ],
+    "multiplicity": 61
+   },
+   {
+    "highest": [
+     3,
+     0
+    ],
+    "multiplicity": 38
+   },
+   {
+    "highest": [
+     3,
+     1
+    ],
+    "multiplicity": 113
+   },
+   {
+    "highest": [
+     3,
+     2
+    ],
+    "multiplicity": 103
+   },
+   {
+    "highest": [
+     3,
+     3
+    ],
+    "multiplicity": 60
+   },
+   {
+    "highest": [
+     4,
+     0
+    ],
+    "multiplicity": 44
+   },
+   {
+    "highest": [
+     4,
+     1
+    ],
+    "multiplicity": 94
+   },
+   {
+    "highest": [
+     4,
+     2
+    ],
+    "multiplicity": 110
+   },
+   {
+    "highest": [
+     4,
+     3
+    ],
+    "multiplicity": 72
+   },
+   {
+    "highest": [
+     4,
+     4
+    ],
+    "multiplicity": 29
+   },
+   {
+    "highest": [
+     5,
+     0
+    ],
+    "multiplicity": 21
+   },
+   {
+    "highest": [
+     5,
+     1
+    ],
+    "multiplicity": 71
+   },
+   {
+    "highest": [
+     5,
+     2
+    ],
+    "multiplicity": 70
+   },
+   {
+    "highest": [
+     5,
+     3
+    ],
+    "multiplicity": 59
+   },
+   {
+    "highest": [
+     5,
+     4
+    ],
+    "multiplicity": 27
+   },
+   {
+    "highest": [
+     5,
+     5
+    ],
+    "multiplicity": 9
+   },
+   {
+    "highest": [
+     6,
+     0
+    ],
+    "multiplicity": 15
+   },
+   {
+    "highest": [
+     6,
+     1
+    ],
+    "multiplicity": 27
+   },
+   {
+    "highest": [
+     6,
+     2
+    ],
+    "multiplicity": 36
+   },
+   {
+    "highest": [
+     6,
+     3
+    ],
+    "multiplicity": 24
+   },
+   {
+    "highest": [
+     6,
+     4
+    ],
+    "multiplicity": 15
+   },
+   {
+    "highest": [
+     6,
+     5
+    ],
+    "multiplicity": 5
+   },
+   {
+    "highest": [
+     6,
+     6
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     7,
+     0
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     7,
+     1
+    ],
+    "multiplicity": 10
+   },
+   {
+    "highest": [
+     7,
+     2
+    ],
+    "multiplicity": 8
+   },
+   {
+    "highest": [
+     7,
+     3
+    ],
+    "multiplicity": 8
+   },
+   {
+    "highest": [
+     7,
+     4
+    ],
+    "multiplicity": 3
+   },
+   {
+    "highest": [
+     7,
+     5
+    ],
+    "multiplicity": 2
+   },
+   {
+    "highest": [
+     8,
+     0
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     8,
+     2
+    ],
+    "multiplicity": 1
+   }
+  ],
+  "free_rows": [
+   {
+    "r": 0,
+    "dimension": 1921100
+   },
+   {
+    "r": 1,
+    "dimension": 3852090
+   },
+   {
+    "r": 2,
+    "dimension": 3732125
+   },
+   {
+    "r": 3,
+    "dimension": 2074625
+   },
+   {
+    "r": 4,
+    "dimension": 661650
+   },
+   {
+    "r": 5,
+    "dimension": 111350
+   },
+   {
+    "r": 6,
+    "dimension": 8060
+   },
+   {
+    "r": 7,
+    "dimension": 150
+   },
+   {
+    "r": 8,
+    "dimension": 0
+   },
+   {
+    "r": 9,
+    "dimension": 0
+   }
+  ]
+ },
+ "9": {
+  "D": 12,
+  "R": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "dimension": 57120,
+  "branches": [
+   {
+    "highest": [
+     0,
+     0
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     1,
+     0
+    ],
+    "multiplicity": 6
+   },
+   {
+    "highest": [
+     1,
+     1
+    ],
+    "multiplicity": 12
+   },
+   {
+    "highest": [
+     2,
+     0
+    ],
+    "multiplicity": 11
+   },
+   {
+    "highest": [
+     2,
+     1
+    ],
+    "multiplicity": 26
+   },
+   {
+    "highest": [
+     2,
+     2
+    ],
+    "multiplicity": 18
+   },
+   {
+    "highest": [
+     3,
+     0
+    ],
+    "multiplicity": 14
+   },
+   {
+    "highest": [
+     3,
+     1
+    ],
+    "multiplicity": 33
+   },
+   {
+    "highest": [
+     3,
+     2
+    ],
+    "multiplicity": 31
+   },
+   {
+    "highest": [
+     3,
+     3
+    ],
+    "multiplicity": 17
+   },
+   {
+    "highest": [
+     4,
+     0
+    ],
+    "multiplicity": 10
+   },
+   {
+    "highest": [
+     4,
+     1
+    ],
+    "multiplicity": 29
+   },
+   {
+    "highest": [
+     4,
+     2
+    ],
+    "multiplicity": 28
+   },
+   {
+    "highest": [
+     4,
+     3
+    ],
+    "multiplicity": 20
+   },
+   {
+    "highest": [
+     4,
+     4
+    ],
+    "multiplicity": 6
+   },
+   {
+    "highest": [
+     5,
+     0
+    ],
+    "multiplicity": 7
+   },
+   {
+    "highest": [
+     5,
+     1
+    ],
+    "multiplicity": 16
+   },
+   {
+    "highest": [
+     5,
+     2
+    ],
+    "multiplicity": 17
+   },
+   {
+    "highest": [
+     5,
+     3
+    ],
+    "multiplicity": 12
+   },
+   {
+    "highest": [
+     5,
+     4
+    ],
+    "multiplicity": 5
+   },
+   {
+    "highest": [
+     5,
+     5
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     6,
+     0
+    ],
+    "multiplicity": 3
+   },
+   {
+    "highest": [
+     6,
+     1
+    ],
+    "multiplicity": 6
+   },
+   {
+    "highest": [
+     6,
+     2
+    ],
+    "multiplicity": 5
+   },
+   {
+    "highest": [
+     6,
+     3
+    ],
+    "multiplicity": 4
+   },
+   {
+    "highest": [
+     6,
+     4
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     7,
+     1
+    ],
+    "multiplicity": 1
+   },
+   {
+    "highest": [
+     7,
+     2
+    ],
+    "multiplicity": 1
+   }
+  ],
+  "free_rows": [
+   {
+    "r": 0,
+    "dimension": 412770
+   },
+   {
+    "r": 1,
+    "dimension": 863760
+   },
+   {
+    "r": 2,
+    "dimension": 845230
+   },
+   {
+    "r": 3,
+    "dimension": 434380
+   },
+   {
+    "r": 4,
+    "dimension": 108325
+   },
+   {
+    "r": 5,
+    "dimension": 10600
+   },
+   {
+    "r": 6,
+    "dimension": 250
+   },
+   {
+    "r": 7,
+    "dimension": 0
+   },
+   {
+    "r": 8,
+    "dimension": 0
+   }
+  ]
+ }
+}

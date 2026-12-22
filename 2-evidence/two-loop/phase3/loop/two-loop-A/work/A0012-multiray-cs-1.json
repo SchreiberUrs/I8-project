@@ -1,0 +1,58 @@
+{
+  "rank": 1,
+  "momenta": [
+    [
+      1
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      7
+    ],
+    [
+      9
+    ],
+    [
+      -2
+    ],
+    [
+      -3
+    ],
+    [
+      -8
+    ],
+    [
+      -16
+    ]
+  ],
+  "metric": [
+    1
+  ],
+  "strict": "-1188935388852791218458624/1077205",
+  "normal_residue": "-71187456723913939360872517632/23876248825",
+  "C_norm2": 1,
+  "trace_polynomial_terms": [
+    1,
+    1
+  ],
+  "gaussian_pairs": [
+    3,
+    2,
+    2
+  ],
+  "counts": {
+    "dirichlet_recurrence_states": 360,
+    "dirichlet_queries": 15,
+    "projective_keys": 41
+  },
+  "hodge_seconds": 0.003951999999117106,
+  "Gaussian_seconds": 0.00041890001739375293,
+  "projective_and_check_seconds": 0.02269799998612143
+}

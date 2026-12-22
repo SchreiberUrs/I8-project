@@ -1,0 +1,40 @@
+{
+  "shapes": 1260,
+  "cpu_count": 12,
+  "scalar_simplex_nodes": 165,
+  "pair_masses": 10,
+  "upper_line_nodes": 40,
+  "price_cpu_ns": 163140625000,
+  "price_loaded_wall_ns": 310934460100,
+  "routing_cpu_ns": [
+    18375000000,
+    21703125000,
+    24656250000
+  ],
+  "hard_source_observations_before_sharing": 504,
+  "raw_stencil_nonzero": 862493,
+  "raw_stencil_scalar_monomials": 135,
+  "day_estimates": {
+    "optimistic_one_family": "803957/98304",
+    "ideal_12_one_family": "803957/24576",
+    "upper_one_family": "892381900487/24000000",
+    "optimistic_44_ideal_at_nominal_cost": "803957/92160",
+    "single_geometry_12": "73087/368640",
+    "break_even_geometry_count": "368640/10441"
+  },
+  "conditional_full_pass_intervals_days": {
+    "1": [
+      "803957/98304",
+      "892381900487/24000000"
+    ],
+    "8": [
+      "803957/12288",
+      "892381900487/3000000"
+    ],
+    "32": [
+      "803957/3072",
+      "892381900487/750000"
+    ]
+  },
+  "qualifiers": "Ideal linear CPU scaling for optimistic and nominal. Fourfold speedup/slowdown sensitivity. Scalar geometry shared across polarisations. High case prices 10 Gram channels independently in both bidegrees. Full source duration also includes unmeasured tensor contraction, physical transfer and matching."
+}

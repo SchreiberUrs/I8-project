@@ -1,0 +1,200 @@
+{
+  "memo": "88",
+  "original": 2367303399172610.5,
+  "lower_source": "cycle6-laterhub-portfolio-88.json",
+  "lower_graphs": 1779480748705744.2,
+  "lower_shared_periods": 3306654384506.567,
+  "lower_ceiling": 2200867,
+  "small": {
+    "name": "ray-kernel hybrid ray-sparse-1009-0",
+    "upper": 31566704928759.64,
+    "upper_nodes": 45920,
+    "strict_products": 164,
+    "kind": "small",
+    "source": "hybrid-upper-ray-sparse-1009-0.json",
+    "total": 1814354108019010.5,
+    "ceiling": 2246787
+  },
+  "alternative": {
+    "name": "normalized block / pencil exact factors",
+    "upper": 8405225947348.065,
+    "upper_nodes": 14560,
+    "strict_products": 52,
+    "kind": "large",
+    "source": "block-priced-upper-pencil-0.json",
+    "total": 1791192629037598.8,
+    "ceiling": 2215427
+  },
+  "smallest_support": {
+    "name": "least-degree pencil / pencil / geometry-upper-pencil-fewest",
+    "upper": 11010971407656.592,
+    "upper_nodes": 10400,
+    "strict_products": 52,
+    "kind": "large",
+    "source": "geometry-upper-pencil-fewest.json",
+    "total": 1793798374497907.2,
+    "ceiling": 2211267
+  },
+  "offers": [
+    {
+      "name": "sixteen centered wave pairs",
+      "upper": 36943883710013.664,
+      "upper_nodes": 67852,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "passive-ghost-pure.json",
+      "total": 1819731286800264.5,
+      "ceiling": 2268719
+    },
+    {
+      "name": "sixteen centers with mixed singletons",
+      "upper": 25057145974380.53,
+      "upper_nodes": 44584,
+      "strict_products": 152,
+      "kind": "large",
+      "source": "passive-ghost-mixed.json",
+      "total": 1807844549064631.2,
+      "ceiling": 2245451
+    },
+    {
+      "name": "one center / single-site-rule-0-cheap",
+      "upper": 33763546603521.113,
+      "upper_nodes": 64680,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "single-site-rule-0-cheap.json",
+      "total": 1816550949693771.8,
+      "ceiling": 2265547
+    },
+    {
+      "name": "cost-ordered mix / single-site-rule-0-cheap",
+      "upper": 33784973552710.71,
+      "upper_nodes": 64704,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "single-site-rule-0-cheap.json",
+      "total": 1816572376642961.5,
+      "ceiling": 2265571
+    },
+    {
+      "name": "one mixed singleton / ternary-upper-lines-0-cheap",
+      "upper": 16105067967579.922,
+      "upper_nodes": 29960,
+      "strict_products": 107,
+      "kind": "large",
+      "source": "ternary-upper-lines-0-cheap.json",
+      "total": 1798892471057830.8,
+      "ceiling": 2230827
+    },
+    {
+      "name": "ray incidence / few disjoint pairs",
+      "upper": 31946977292762.5,
+      "upper_nodes": 45640,
+      "strict_products": 163,
+      "kind": "small",
+      "source": "ray-exact-upper-4-0-ray-sparse-1009-0.json",
+      "total": 1814734380383013.2,
+      "ceiling": 2246507
+    },
+    {
+      "name": "ray incidence / tariff",
+      "upper": 31946348777372.176,
+      "upper_nodes": 45640,
+      "strict_products": 163,
+      "kind": "small",
+      "source": "ray-exact-upper-4-0-ray-sparse-1009-0.json",
+      "total": 1814733751867623.0,
+      "ceiling": 2246507
+    },
+    {
+      "name": "ray incidence / few disjoint pairs",
+      "upper": 37004210350126.13,
+      "upper_nodes": 52920,
+      "strict_products": 189,
+      "kind": "small",
+      "source": "ray-exact-upper-4-1-ray-incidence-screen-1009.json",
+      "total": 1819791613440377.0,
+      "ceiling": 2253787
+    },
+    {
+      "name": "ray incidence / tariff",
+      "upper": 37002839858597.86,
+      "upper_nodes": 52920,
+      "strict_products": 189,
+      "kind": "small",
+      "source": "ray-exact-upper-4-1-ray-incidence-screen-1009.json",
+      "total": 1819790242948848.5,
+      "ceiling": 2253787
+    },
+    {
+      "name": "normalized block / line exact factors",
+      "upper": 11800263333709.982,
+      "upper_nodes": 21560,
+      "strict_products": 77,
+      "kind": "large",
+      "source": "block-priced-upper-line-0.json",
+      "total": 1794587666423960.8,
+      "ceiling": 2222427
+    },
+    {
+      "name": "normalized block / line fixed scalar axes",
+      "upper": 33843934867928.918,
+      "upper_nodes": 64680,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "block-priced-upper-line-0.json",
+      "total": 1816631337958179.8,
+      "ceiling": 2265547
+    },
+    {
+      "name": "normalized block / pencil exact factors",
+      "upper": 8405225947348.065,
+      "upper_nodes": 14560,
+      "strict_products": 52,
+      "kind": "large",
+      "source": "block-priced-upper-pencil-0.json",
+      "total": 1791192629037598.8,
+      "ceiling": 2215427
+    },
+    {
+      "name": "normalized block / pencil fixed scalar axes",
+      "upper": 33922574251338.496,
+      "upper_nodes": 64680,
+      "strict_products": 231,
+      "kind": "small",
+      "source": "block-priced-upper-pencil-0.json",
+      "total": 1816709977341589.2,
+      "ceiling": 2265547
+    },
+    {
+      "name": "ray-kernel hybrid ray-sparse-1009-0",
+      "upper": 31566704928759.64,
+      "upper_nodes": 45920,
+      "strict_products": 164,
+      "kind": "small",
+      "source": "hybrid-upper-ray-sparse-1009-0.json",
+      "total": 1814354108019010.5,
+      "ceiling": 2246787
+    },
+    {
+      "name": "least-degree pencil / pencil / geometry-upper-pencil-fewest",
+      "upper": 11010971407656.592,
+      "upper_nodes": 10400,
+      "strict_products": 52,
+      "kind": "large",
+      "source": "geometry-upper-pencil-fewest.json",
+      "total": 1793798374497907.2,
+      "ceiling": 2211267
+    },
+    {
+      "name": "least-degree pencil / pencil / geometry-upper-pencil",
+      "upper": 10857607611025.545,
+      "upper_nodes": 10816,
+      "strict_products": 52,
+      "kind": "large",
+      "source": "geometry-upper-pencil.json",
+      "total": 1793645010701276.2,
+      "ceiling": 2211683
+    }
+  ]
+}

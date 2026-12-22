@@ -1,0 +1,47 @@
+    static bool Local(int a,int b,int c,int m,out int code){
+        int[] ceilings={-1,-1,-1,-1};int raw=Hist(m);
+        if(!dressed)Classify(a,b,c,m,raw,raw,ceilings);
+        else foreach(var v in profiles[m])Classify(a,b,c,m,v,raw,ceilings);
+        code=0;for(int j=3;j>=0;j--)code=4*code+ceilings[j]+1;return code!=0;
+    }
+    static void Classify(int a,int b,int c,int m,int v,int raw,int[] ceilings){
+        int d,h=v/100,nc=v/10%10,ns=v%10;
+        if(!Profile(a,b,c,m,h,nc,ns,v==raw,out d))return;
+        int category=0;
+        if(a<3){
+            int allC=nc+(a==1?1:0)+(b==1?1:0)+(c==1?1:0);
+            int allS=ns+(a==2?1:0)+(b==2?1:0)+(c==2?1:0);
+            if(allC==3)category=2;
+            else if(allC>0)category=1;
+            // In the RS kinetic term a derivative on a vector-spinor
+            // enters through its antisymmetrized coordinate derivative.
+            // A virtual metric can also carry a spin-connection derivative.
+            else if(allS==2 && a!=0 && b!=0 && c!=0)category=3;
+        }
+        ceilings[category]=Math.Max(ceilings[category],d);
+    }
+    static void Limit(int weight,int cap,ref int lo,ref int hi){
+        lo+=Math.Max(-2,-cap-weight);hi+=Math.Min(2,cap-weight);
+    }
+    static bool VertexBudget(int a,int b,int c,int m,int x,int y,int z,int code){
+        if(k!=1)throw new Exception("single-axis exterior test");
+        int total=q[m,0]+x+y+z,dg=code%4-1,df=(code/4)%4-1,dc=(code/16)%4-1,ds=(code/64)%4-1;
+        if(dg>=0 && Fits(total,0,0,dg))return true;
+        int lo=0,hi=0;
+        if(df>=0||dc>=0){
+            if(a==1)Limit(x,2,ref lo,ref hi);if(b==1)Limit(y,2,ref lo,ref hi);if(c==1)Limit(z,2,ref lo,ref hi);
+            if(lo<=-total && -total<=hi){
+                if(df>=0 && Fits(total,0,0,df))return true;
+                if(dc>=0 && Fits(total,0,0,dc)){
+                    // Three CS input potentials, including an external root if present.
+                    int ext=c<0?q[m,0]:0;
+                    int plus=(x>0?1:0)+(y>0?1:0)+(z>0?1:0)+(ext>0?1:0);
+                    int minus=(x<0?1:0)+(y<0?1:0)+(z<0?1:0)+(ext<0?1:0);
+                    if(plus<=1 && minus<=1)return true;
+                }
+            }
+        }
+        if(ds<0 || !Fits(total,0,0,ds))return false;
+        lo=0;hi=0;if(a==2)Limit(x,3,ref lo,ref hi);if(b==2)Limit(y,3,ref lo,ref hi);if(c==2)Limit(z,3,ref lo,ref hi);
+        return lo<=-total && -total<=hi;
+    }

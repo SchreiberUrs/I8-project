@@ -1,0 +1,115 @@
+{
+  "additional_join_counts": {
+    "eleven_minimum_two_mark_slots": 161799,
+    "fourteen_unrestricted": 4766585,
+    "twelve_unrestricted": 527345
+  },
+  "classical_dense_fourteen_point_KLT": {
+    "basis": 39916800,
+    "entries": 1593350922240000,
+    "one_8_byte_word_per_entry": 12746807377920000
+  },
+  "rational_rank_controls": [
+    {
+      "family": "curvature-span",
+      "input_SHA256": "0e87b833e7ecf9a0254bc4807c47ce37c894903e264e6a9768a22ee0f1caaeb8",
+      "minor": 62,
+      "prime": 1009,
+      "rational_rank_lower_bound": 262
+    },
+    {
+      "family": "forms-extend",
+      "input_SHA256": "32fe2dd340b8d862fa45f09668905899e0d607d7a5307664268c1a9fb022c05b",
+      "minor": 660,
+      "prime": 1009,
+      "rational_rank_lower_bound": 262
+    },
+    {
+      "family": "curvature-span",
+      "input_SHA256": "cf79b0b2200c96d98dfd2ed8496678b9d674a587116f9e5b74eebe6dcd61dc0a",
+      "minor": 64855,
+      "prime": 65537,
+      "rational_rank_lower_bound": 262
+    },
+    {
+      "family": "forms-extend",
+      "input_SHA256": "bd6ed905f9056a21e9ffffee45800d5b58fbd90b0dd44ef7e1a7bd7c7dcd3fee",
+      "minor": 22490,
+      "prime": 65537,
+      "rational_rank_lower_bound": 262
+    }
+  ],
+  "subset_kernels": [
+    {
+      "CPU_ns": 15625000,
+      "m": 11,
+      "marked_terminal_contractions": 1981,
+      "minimum_mark_labels": 3,
+      "unmarked_subset_joins": 133694,
+      "verified_integer_terminal": 21555072000
+    },
+    {
+      "CPU_ns": 62500000,
+      "m": 12,
+      "marked_terminal_contractions": 4017,
+      "minimum_mark_labels": 3,
+      "unmarked_subset_joins": 431168,
+      "verified_integer_terminal": -342486144000
+    },
+    {
+      "CPU_ns": 437500000,
+      "m": 14,
+      "marked_terminal_contractions": 16384,
+      "minimum_mark_labels": 0,
+      "unmarked_subset_joins": 4766585,
+      "verified_integer_terminal": 0
+    }
+  ],
+  "tensor_payload_benchmarks": [
+    {
+      "CPU_ns_per_product": 13427,
+      "CPU_ns_total": 343750000,
+      "backend": "FLINT exact fmpz_mat",
+      "dimension": 32,
+      "output_SHA256": "f182df9a230daf9063dc80b924eebf264f517872de106658c043bde170b2a603",
+      "products": 25600,
+      "stride_contiguous_output_bytes_as_int64": 8192
+    },
+    {
+      "CPU_ns_per_product": 129229,
+      "CPU_ns_total": 343750000,
+      "backend": "FLINT exact fmpz_mat",
+      "dimension": 66,
+      "output_SHA256": "c19623ab4789cfd76e48241fd1d451c464cc7f7f05cb2f50a3f2c357df00d226",
+      "products": 2660,
+      "stride_contiguous_output_bytes_as_int64": 34848
+    },
+    {
+      "CPU_ns_per_product": 2748842,
+      "CPU_ns_total": 296875000,
+      "backend": "FLINT exact fmpz_mat",
+      "dimension": 165,
+      "output_SHA256": "e37461db57f7a5c977b7b933f5988cfa067f8302241f240eedb75583a2f5151e",
+      "products": 108,
+      "stride_contiguous_output_bytes_as_int64": 217800
+    },
+    {
+      "CPU_ns_per_product": 25173611,
+      "CPU_ns_total": 453125000,
+      "backend": "FLINT exact fmpz_mat",
+      "dimension": 352,
+      "output_SHA256": "a977712e3508e67266d1ef9dd2cf4abdc04949c7b6146918cd2ff7895b031a66",
+      "products": 18,
+      "stride_contiguous_output_bytes_as_int64": 991232
+    },
+    {
+      "CPU_ns_per_product": 121093750,
+      "CPU_ns_total": 484375000,
+      "backend": "FLINT exact fmpz_mat",
+      "dimension": 583,
+      "output_SHA256": "f99b7704aaea2c64843f1959eae55f7aa405712c3141137d00e748ae1e5fc0a3",
+      "products": 4,
+      "stride_contiguous_output_bytes_as_int64": 2719112
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+$ cd work/fable/5d-sugra && bash run_all.sh
+# exit 0, 94.3 s
+--- stdout ---
+== 00_counting
+    antisymmetrizer at the rank threshold: D+1 slots: 12 (D=11), 6 (D=5);  gamma-matrix basis: 2^5 = 32 x 32 = 1024 (D=11), 4 x 4 = 16 (D=5)
+== 01_theta_residues
+ALL CHECKS PASSED
+== 02_gram_threshold
+ALL CHECKS PASSED
+== 03_evanescent_counts
+in five dimensions but not in d dimensions.
+== 04_bv_auxiliary_toy
+ALL CHECKS PASSED
+== 05_spin_plane_seed
+ALL CHECKS PASSED
+== summary
+../outputs/00_counting.log:0
+../outputs/01_theta_residues.log:0
+../outputs/02_gram_threshold.log:0
+../outputs/03_evanescent_counts.log:0
+../outputs/04_bv_auxiliary_toy.log:0
+../outputs/05_spin_plane_seed.log:0
+
+--- stderr ---
+

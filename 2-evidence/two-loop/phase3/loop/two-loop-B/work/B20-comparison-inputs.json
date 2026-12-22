@@ -1,0 +1,24 @@
+{
+  "archive_sha256": "03f8c6ec4730a73fc263443042d55e596cb6d7c3cedf5d72ed32b014a338baad",
+  "project_texts": {
+    "loop/PROTOCOL.md": "a2f872bd6cf216f9be4abdc56a468673c4bbba2664169f5a4db932816881186f",
+    "loop/two-loop-A/outbox/REPORT-A-0005.md": "75e28c9b604bd811c9bc453fd121dfac6df4ce658ce18dcac6578f74944ded20",
+    "loop/two-loop-A/work/A0005-rules.md": "471aff003ddc5c4dfed56dfaa875cb7afa9560a956cb3a91a3a310cdef6d54e7",
+    "loop/two-loop-B/inbox/INSTR-B-0020.md": "300929b278a7424affbb4f496fc00eab6f61637977ba8025a241d143e647b011",
+    "loop/two-loop-B/outbox/REPORT-B-0003.md": "d196f79030dbd6a6e76a8b27cc4a5a5a4bd18b08e33752c858e4f3988d9bae7b",
+    "loop/two-loop-B/outbox/REPORT-B-0010.md": "38c7e58a602ae763ab905c0a68ad88cad70a318334b8c639d3d92d7f2ce40181",
+    "loop/two-loop-B/outbox/REPORT-B-0019.md": "cf61d28bb9c8f7a080b31663347bbc823755265c9681675e82876b272c8603e6",
+    "loop/two-loop-D/outbox/NOTE-D-0002-1.md": "89aac575b048a7d8818e29e59db53f288f535bc91e588df0bf03c720a7f172c0",
+    "loop/two-loop-D/outbox/REPORT-D-0001.md": "933f95ce6b3b543248572195f81018c443b36c7adfc73877a51cdb63c056ff5f",
+    "loop/two-loop-D/work/THEORY-D1.md": "61b337f77addb9b7d92bc3e0724d0ca608a355c7c7ca214b4c8c7c056709454e",
+    "loop/two-loop-D/work/gr_identities.py": "2147cfe5cef2f1f95257bc634e83941de9d04c9112fa8d9ff376e0ff7422c27e",
+    "loop/two-loop-D/work/normal_wishart.py": "11d5760032874d0bf87969b64f4722c7177f6278ea7bfd32a370b92131d96ddb",
+    "loop/two-loop-D/work/qed3_twoloop.py": "979abc6c4edbd548712e02b22703da8ad1070a988cd14120d6b96da6592c73ed",
+    "work/audit-paper3-g1/AUDIT-paper3-g1.md": "b9d7b543fcc0f6a13eb7d15f707e385ad1893180273e0241eaeaba49f55f503f",
+    "work/audit-paper3-g3b/AUDIT-paper3-g3b.md": "8d8c0aa60b027d9eefb23e4ce5c530f79850b62d606e9ba510325f4e36dc402f",
+    "work/paper3/src/sec-equation.tex": "586ec76af7d3b385d20f65de4698cb43dc174d4ce546725ac0a5b4844cda7a75",
+    "work/paper3/src/sec-setting.tex": "9103a3495301a9a5ad1ebd4f39d0588559802257b930289a3967863c586b0bb0",
+    "work/two-loop-strategy/TWO-LOOP-PROOFS.md": "2c391439af2d3dbf538657d4b4d916542035e412bd54de8e266a4d4df3ca7e7b",
+    "work/two-loop/gateA/handoffs/G1-category.md": "1fe69be4bb077313acc93659ddd60f3733c3453937862f07dad33c0cb678ff45"
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "single_pattern": {
+  "degN": 7,
+  "degD": 7,
+  "order_at_0": -4
+ },
+ "D_single": [
+  0,
+  0,
+  0,
+  0,
+  1,
+  651391,
+  127862,
+  251570
+ ],
+ "D_full": [
+  0,
+  0,
+  0,
+  0,
+  1,
+  651391,
+  127862,
+  251570
+ ],
+ "denominators_equal": true,
+ "full_on_13_points": {
+  "degree": 7,
+  "order_at_0": 0,
+  "verified_on": 5
+ },
+ "flat_order_from_13": -4,
+ "flat_order_known": -4
+}

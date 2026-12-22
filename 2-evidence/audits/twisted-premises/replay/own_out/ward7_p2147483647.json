@@ -1,0 +1,21 @@
+{
+ "prime": 2147483647,
+ "dims": [
+  67,
+  585,
+  497,
+  31
+ ],
+ "unknowns": 1180,
+ "equations": 1800,
+ "rank": 1179,
+ "solutions": 1,
+ "rank_blocks_135_k024": 1148,
+ "solution_nonzero_by_block": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "seconds": 461.4
+}

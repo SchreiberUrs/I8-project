@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Bott: Homogeneous Vector Bundles",
+    "citation_url": "https://doi.org/10.2307/1969996",
+    "checked_url": "https://api.crossref.org/works/10.2307/1969996",
+    "representation": "Crossref bibliographic record",
+    "bytes": 1447,
+    "sha256": "34eb1eedcb25559d72bbd100a905fe20f3df0bef44bb2ada7a2cd56e9d9c58d5"
+  },
+  {
+    "title": "Akin, Buchsbaum, Weyman: Schur Functors and Schur Complexes",
+    "citation_url": "https://doi.org/10.1016/0001-8708(82)90039-1",
+    "checked_url": "https://cdn.prod.website-files.com/69c19dc391eb37d617c813ce/69cc3be3405f5e9e171b7db4_JW%231_Schur.pdf",
+    "representation": "author PDF",
+    "bytes": 3812885,
+    "sha256": "9a4fedd2c22c1ab62f5a584ba08d4773aaac41a43451b0324e88574b5ad1987f"
+  },
+  {
+    "title": "Fuchs, Ray, Schellekens, Schweigert: Twining characters and orbit Lie algebras",
+    "citation_url": "https://arxiv.org/abs/hep-th/9612060",
+    "checked_url": "https://arxiv.org/pdf/hep-th/9612060",
+    "representation": "arXiv PDF",
+    "bytes": 109954,
+    "sha256": "01d1167891ee4dd3b279ba7387f3a36c4b2c72920aed5095f9cbdabcfb6cdf6e"
+  }
+]

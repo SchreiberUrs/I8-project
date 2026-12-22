@@ -1,0 +1,55 @@
+{
+  "static_time_mode": 10,
+  "neutral_wave_tests": 1848,
+  "upper_records": 1848,
+  "current_tensor_reassemblies": 379742,
+  "actual_single_charge_masses": 508,
+  "single_fixture_form_and_metric_Legendre_tests": 214,
+  "normal_condition_ranks": [
+    5,
+    10,
+    10,
+    11
+  ],
+  "residual_common_axis_before_spin": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "dressed_current_components": {
+    "C/0/spatial": 1848,
+    "C/1/multiplier": 12746,
+    "C/2/spatial": 44120,
+    "C/3/multiplier": 73906,
+    "C/4/spatial": 60754,
+    "H/1/both": 5204,
+    "H/1/spatial": 8528,
+    "H/2/multiplier": 30184,
+    "H/3/both": 49070,
+    "H/3/spatial": 26996,
+    "H/4/multiplier": 58458,
+    "S/0/both": 462,
+    "S/0/spatial": 1386,
+    "S/1/spatial": 6080
+  },
+  "rigid_placements_by_required_bare_neutral_C": {
+    "3": 188438,
+    "4": 422196,
+    "5": 328048,
+    "6": 150532,
+    "7": 32558,
+    "8": 1848
+  },
+  "minimum_rigid_bare_neutral_C": 3,
+  "uncontracted_bare_time_gravitini": 462,
+  "canonical_phase_support": "All nine bare C waves spatial. The reference lapse and the time gravitino both enter the charge insertion.",
+  "raw_payload_sha256": "e559c18a5e4e28003bd73b27c5a1b8d2be68716661eba2ff30e893fbd0fae018"
+}

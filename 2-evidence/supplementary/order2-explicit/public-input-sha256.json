@@ -1,0 +1,334 @@
+{
+ "1-papers/src/order-two/appendices/leading-terms.tex": [
+  "3c327c3bea03626f346a58d2258a5348446b83bcf1478d454c87e8abff818593",
+  19216
+ ],
+ "2-evidence/order-two-code/lower_descent/actual_bosonic_torsion_source.py": [
+  "0d21d2f0c01ddd22661422fa96fc2b0608f556d85729fb89502c15de09a17b58",
+  2369
+ ],
+ "2-evidence/order-two-code/lower_descent/actual_bosonic_torsion_source_83001_mixed.json": [
+  "c5f77006ab48da7919c5139827c03e3460bc1035a9a1e5b98f0c7236bd940593",
+  245264
+ ],
+ "2-evidence/order-two-code/lower_descent/actual_bosonic_torsion_source_83001_mixed_solution.json": [
+  "531d6970e8649e26385494c129e5facf3eb17c75d7a4268894229187998efa11",
+  26239
+ ],
+ "2-evidence/order-two-code/lower_descent/actual_cubic_first_lift.py": [
+  "be3677f38c6d07899e277e365096f122fe42798fffae2fb303faad75d97f1f18",
+  11277
+ ],
+ "2-evidence/order-two-code/lower_descent/actual_cubic_spinor_descent.py": [
+  "872580ecedba74d0c535d80233c604a5143e1e10563bbb5b43bbfd5cc407b63e",
+  11704
+ ],
+ "2-evidence/order-two-code/lower_descent/actual_irreducible_torsion_83001.json": [
+  "d8c38cd9c20c4c76f3fa0c9cca7fd0d9e9b81eb11cb03b247d3514a6f390914b",
+  22190
+ ],
+ "2-evidence/order-two-code/lower_descent/affine_source_solver.py": [
+  "1bd764a3fe249af26ba2698006b9253103b6ed4f5d7c39db8e76e1c444c034a7",
+  2142
+ ],
+ "2-evidence/order-two-code/lower_descent/algebraic_cubic_complex_certificate.json": [
+  "64d91d77c2802af561350a9124e6aff692244324764b4a84e279742ddce19b51",
+  132901
+ ],
+ "2-evidence/order-two-code/lower_descent/algebraic_cubic_complex_certificate.npz": [
+  "80451fceafe9eb734c8b702df5d30c4f5730292b08f1e652d071f5aff707ba37",
+  53180
+ ],
+ "2-evidence/order-two-code/lower_descent/b5_character_audit.json": [
+  "a7b2a1e5341483d127469f0d6f82c4c89937c912a0c88b769841e34aaeb806db",
+  5620
+ ],
+ "2-evidence/order-two-code/lower_descent/b5_character_audit.py": [
+  "650a8aab3fadb851e490e564df869aa1feb2f97a234caec33a9f49c0ffc4be13",
+  6982
+ ],
+ "2-evidence/order-two-code/lower_descent/b5_character_weights.npz": [
+  "a768111b1f5397e6807adc43464ab6d5fe3ba8dd93f1d56acd0ba931bfca98b8",
+  15911
+ ],
+ "2-evidence/order-two-code/lower_descent/b5_extension_dimensions.json": [
+  "7d76fbe6207bcf7b783f74ab51dea7b5b8a6eb2a6775220a51867617c5a7719e",
+  1503
+ ],
+ "2-evidence/order-two-code/lower_descent/b5_extension_dimensions.py": [
+  "1e5b7c1bc5be664168447f64953be2256ed637bdc0e0dafd20a50ef120d1d22d",
+  3092
+ ],
+ "2-evidence/order-two-code/lower_descent/b5_irrep_character.py": [
+  "ce138fd5ef886665ad5ee88415ebb79abfbd290d7a74104e329b20a8fa928c66",
+  2178
+ ],
+ "2-evidence/order-two-code/lower_descent/certify_k07_injectivity.py": [
+  "3c389cdd019dee3abbcfb60bd3baee9a89b0b03487671773e92f93359240f671",
+  5759
+ ],
+ "2-evidence/order-two-code/lower_descent/certify_sevenform_cycle_complex.py": [
+  "81dc6cccb094c125038c756b106a62ee13f3b5645b33fbf0c3417138cd19049a",
+  4965
+ ],
+ "2-evidence/order-two-code/lower_descent/certify_spencer_geometry.py": [
+  "0cbb9af9568dcc0a65b154a14262c83ae8a34349c4de857381fad72253c85835",
+  4651
+ ],
+ "2-evidence/order-two-code/lower_descent/check_generator_gradient_defect.py": [
+  "679de1b6828dddc68515e4eebd27406c1261cb443ed6dcd39bcf940c8e8a3a57",
+  2567
+ ],
+ "2-evidence/order-two-code/lower_descent/confirm_signed_witness.py": [
+  "7d096ff51806b3007c718ed5424d2148d12ffede0905004d02048f206a2bd8c1",
+  882
+ ],
+ "2-evidence/order-two-code/lower_descent/contraction_graphs.py": [
+  "896dc1a83d6426b5e4bd2795ed54454444ea46385e4df66647f3de44fda30185",
+  1617
+ ],
+ "2-evidence/order-two-code/lower_descent/cubic19.json": [
+  "8812ed9a4c7e94b64c26eefc6685ac693779c6cbe10e7ea33418ef27c833587b",
+  5653
+ ],
+ "2-evidence/order-two-code/lower_descent/cubic_descent_engine.py": [
+  "aee4af79e75dbd4d4659f63df255054d06faa42d55e60699ed418fad0ce0c83d",
+  7000
+ ],
+ "2-evidence/order-two-code/lower_descent/cubic_descent_fit_inputs.npz": [
+  "c2086591630ed0a6d4676a636d4b75f1953ac8088fe5908bed1c4f89684e0a19",
+  156464
+ ],
+ "2-evidence/order-two-code/lower_descent/dimension_half_geometric_factorization.json": [
+  "7161650929ca63024fdda4e55607470031b64d3a5b24c0439a27b7080e762d3f",
+  61583
+ ],
+ "2-evidence/order-two-code/lower_descent/dimension_half_geometric_factorization.py": [
+  "a0b4627ba077704e72cd8951495fb67fdaf6f414180d7c1a9bd122759d05247b",
+  4492
+ ],
+ "2-evidence/order-two-code/lower_descent/dimension_one_spencer.py": [
+  "66a74f58de9dc3c76ba6da82c11ba0b1086e637a1d1681b265cdc9c200e6d258",
+  6772
+ ],
+ "2-evidence/order-two-code/lower_descent/exact_contraction.py": [
+  "0b41a1cee3e3a73c7e4bcc67df14f2de3ba53f34fff38f7897a34754c7722aa4",
+  2121
+ ],
+ "2-evidence/order-two-code/lower_descent/extended_cycle_patterns.py": [
+  "3ed228074856b17bce13115866c3810dfce9d1ccfe53beb75bd3be1da3f29110",
+  1826
+ ],
+ "2-evidence/order-two-code/lower_descent/fourform_koszul_homotopies.json": [
+  "2b0049e7a59b3d27ea7b0b64a1f05b73c3e219bbe8d52279e43788ea5b98a739",
+  12125
+ ],
+ "2-evidence/order-two-code/lower_descent/fourform_koszul_homotopies.py": [
+  "a1020aeee73008a0ab965cd81458e841d4c5ce5c056410ae76a9fd4eb6b86376",
+  4879
+ ],
+ "2-evidence/order-two-code/lower_descent/full_cubic_input.json": [
+  "1580e36e309c4f9b1de8b2561dde4ce81e673516d5a142b8c2e86fec8850401c",
+  2498812
+ ],
+ "2-evidence/order-two-code/lower_descent/full_deformation_probe.py": [
+  "5f4adfc0611d97ac7811d2eff017598143998e69a38b36a06383870f46f5991e",
+  4434
+ ],
+ "2-evidence/order-two-code/lower_descent/full_gradient_input.json": [
+  "26747dab8e795e4efd0b4d2bdf51c728cc1d21071a7f68a8ee6294e846fe195b",
+  4028521
+ ],
+ "2-evidence/order-two-code/lower_descent/full_weyl_input.json": [
+  "e640d3b38e8c666965dc4ac62c87c22e67939af5a5a83a9accfc8b1e717ae289",
+  1132357
+ ],
+ "2-evidence/order-two-code/lower_descent/g04_fw2_basis.json": [
+  "9f248228ebb2b307bace12a50439ccc91c4a4521026eb3f254295961efd096f4",
+  2299
+ ],
+ "2-evidence/order-two-code/lower_descent/g04_fw2_basis.npz": [
+  "c3490d72e8d3b2c3cda98b225c85cf486281e2ca28495114363ab52c01c9e260",
+  711
+ ],
+ "2-evidence/order-two-code/lower_descent/g04_fw2_basis.py": [
+  "5b6c24daf589c6d3028e5eb687eb0747e1ede424ea93fb36b31058a62b808bfe",
+  2615
+ ],
+ "2-evidence/order-two-code/lower_descent/g04_fw2_gauge_image.npz": [
+  "ba4c9b59bb12ae60f72bed63db8b0f3c2771c27d80dd6a7e42c14a74a5f9786b",
+  858
+ ],
+ "2-evidence/order-two-code/lower_descent/g04_rho2w_basis.json": [
+  "e87572194324fa1ecc08e556306dde807da7b24311338add86ea327a87d90b3f",
+  7597
+ ],
+ "2-evidence/order-two-code/lower_descent/g04_rho2w_basis.npz": [
+  "ee22191908a42199e7f898acf2e61a39d339957727a57df561503227b6964f18",
+  8358
+ ],
+ "2-evidence/order-two-code/lower_descent/g04_rho2w_basis.py": [
+  "baf4e4a6c2c74a7d9093b0f29aa1de07bb67b25b47856fcc9f53c3e2c4c75809",
+  3375
+ ],
+ "2-evidence/order-two-code/lower_descent/g04_rho2w_inputs.npz": [
+  "3a6401d7d092a6362e9d10d0a554d34bfadb99b1d48089cbd2e472362779818b",
+  1020865
+ ],
+ "2-evidence/order-two-code/lower_descent/gradient_scalar_gauge_inputs.npz": [
+  "c4d3e528452f6da7a8180797c2b33fb780a0680eb055bb18ab522fa60683af05",
+  8739136
+ ],
+ "2-evidence/order-two-code/lower_descent/gradient_scalar_gauge_probe.json": [
+  "3b22fc5570dd1eec9bc5626109b4558912fb8f59108d235b4128f7d6ca333cf9",
+  22161
+ ],
+ "2-evidence/order-two-code/lower_descent/gradient_scalar_gauge_probe.npz": [
+  "65aa9ba540a957bacf9fc429340eed18f003ee471e2a014fde1d45f178c76788",
+  75704
+ ],
+ "2-evidence/order-two-code/lower_descent/gradient_scalar_gauge_probe.py": [
+  "ac7492c532f58038753ccf2b7d28a0e909971ca0c0a1cfc4fda2d492bd8794f9",
+  7881
+ ],
+ "2-evidence/order-two-code/lower_descent/gradient_scalar_gauge_replay.json": [
+  "db4f49abfaa417ae4162ba028f3fd26816923792dcca39a90002cc21c74bda32",
+  251
+ ],
+ "2-evidence/order-two-code/lower_descent/gradient_scalar_graph_audit.json": [
+  "0b1b44675125f204cc20cff341b2980a38508a02b1e8d16e28a95820f1617dc9",
+  2322
+ ],
+ "2-evidence/order-two-code/lower_descent/k07_character_bounds.json": [
+  "e83f881de4c38462c10525b885adbd62b49573a275194512f3f583c22ee3fbb1",
+  2708
+ ],
+ "2-evidence/order-two-code/lower_descent/k07_character_bounds.py": [
+  "789f3155de3f2ca39e1cf2f5ad72017168412264893428e45c5f2de224918717",
+  2009
+ ],
+ "2-evidence/order-two-code/lower_descent/k07_exact_inputs.npz": [
+  "7f8846c87220c644240a4c4df0f95f1ac62a9638f70829d5503358c0e284ac21",
+  228686
+ ],
+ "2-evidence/order-two-code/lower_descent/k07_exact_replay.json": [
+  "3028f15077f033ea7ce1e632352aad91c91baff05cd40ffe265ec6e1dce64518",
+  741
+ ],
+ "2-evidence/order-two-code/lower_descent/k07_F2rho_certificate.npz": [
+  "9ea84f8c7b0f8f4deee943ef853ff4849e8f6ef221a52fcc57a995635f181233",
+  677
+ ],
+ "2-evidence/order-two-code/lower_descent/k07_injectivity_certificate.json": [
+  "f385de990ba0374da5517f7c430e7d8004bdb1589ab7493d579fb7b6d45abacf",
+  4905
+ ],
+ "2-evidence/order-two-code/lower_descent/k07_Wrho_certificate.npz": [
+  "228291446fecc8b2fb33cbbc93332c0476f17457c2c96943e70713f9ecaac250",
+  470
+ ],
+ "2-evidence/order-two-code/lower_descent/k25_chart_reconstruction.py": [
+  "d34bc7df8726edbfc014aa96dc5b3bbdd8943e8c8920a6e898a43a443dd3d775",
+  2697
+ ],
+ "2-evidence/order-two-code/lower_descent/linearized_derivative_jet_probe.py": [
+  "8509e0646c1a587497241c8867102d724798504d36d90688b52ae484dbcca3ea",
+  3189
+ ],
+ "2-evidence/order-two-code/lower_descent/linearized_susy_fullspin.py": [
+  "d652bc15ad2a466396644f5be20ae03fe3fe773ad0d4cef6a248c2688c4773a2",
+  5580
+ ],
+ "2-evidence/order-two-code/lower_descent/normalization-history.txt": [
+  "84c82e840fff47fa17cda8eb796767d716b547857e3f130ad41bbaecb5ff0250",
+  3023
+ ],
+ "2-evidence/order-two-code/lower_descent/one_derivative_candidate.json": [
+  "06e4883e99f865501a7a2160c5af0871ac83ab477f7220491d2e0d9aeb0b0cf4",
+  43408
+ ],
+ "2-evidence/order-two-code/lower_descent/polynomial_koszul_lift.py": [
+  "5e70cb7e56510765b2dde3eea260c7a4d3c7f08b58cf90393a3fb626a9055ef0",
+  5731
+ ],
+ "2-evidence/order-two-code/lower_descent/project_actual_torsion.py": [
+  "6d57073fae9c0d70cc152587700178c1de8c4aea5117cf3196e46ffb7810273b",
+  5251
+ ],
+ "2-evidence/order-two-code/lower_descent/replay_cubic_certificate.py": [
+  "1109be326580f904518ac6ea42146d2d020b8a61ec5d8f2c441aefaf37e0be28",
+  2778
+ ],
+ "2-evidence/order-two-code/lower_descent/replay_k07_exact.py": [
+  "965e3583bbbc0a5ce1dbf41553fb44eb33b770c0c8d7abe179ae70973ceccd9a",
+  4007
+ ],
+ "2-evidence/order-two-code/lower_descent/secondary-exact-chart-certificate.json": [
+  "519cfbe986d865ca76103c26523e7e8342b918255c5dcad25255d5e514095185",
+  50907
+ ],
+ "2-evidence/order-two-code/lower_descent/secondary_exact.py": [
+  "b9edeb12f7fb15604cc7ff6df1f050535d8eaf11333fdcf37536f29815c590fd",
+  10730
+ ],
+ "2-evidence/order-two-code/lower_descent/secondary_witness_independent.json": [
+  "603191f1b2ab1e98758c56828f3513e3efc3f8895d3084d3d0cce7bd814bfc91",
+  3492
+ ],
+ "2-evidence/order-two-code/lower_descent/seven_cubic.py": [
+  "f8e28d94933dcbda629f788507f41d8aba195ecbdc2aa2fabf8197eb25807570",
+  3399
+ ],
+ "2-evidence/order-two-code/lower_descent/sixform_cubic_gauge_probe.py": [
+  "beba873bcdc961e3fa24843033b4b03d34fe2a6b4ae4c790e8b58dd0156cbd7a",
+  6351
+ ],
+ "2-evidence/order-two-code/lower_descent/solve_actual_torsion_source.py": [
+  "7b04c9fe3443bb7c1cb83509adea5f52b2bdb4a257174283cfbaae857932d6bd",
+  3460
+ ],
+ "2-evidence/order-two-code/lower_descent/source_jet.py": [
+  "772c7b14d627ee3acade79dddda106ba76bcffdb310e4184e23df9140f5613b0",
+  4321
+ ],
+ "2-evidence/order-two-code/lower_descent/spencer_d2_p2.json": [
+  "d4e9f059af2fa0540e75d028b18f79aad492b9a9a35b48e03ab8f2fe72b59369",
+  374249
+ ],
+ "2-evidence/order-two-code/lower_descent/spencer_flux_derivative.json": [
+  "f523660abdf6c58c07eab30c4198200c3bc6fc98d71583248035376584c742c4",
+  114489
+ ],
+ "2-evidence/order-two-code/lower_descent/spencer_general.py": [
+  "50f2bbd5dc12070388d1f926f0d77f32d1aacd7c2440d87d21f72da8c6531ea9",
+  5071
+ ],
+ "2-evidence/order-two-code/lower_descent/spencer_geometry_certificate.json": [
+  "cf1d2a76566407d1d8cb62fc668dbbfddf1e5dd28da1e5c272af06b8bed6542e",
+  3256
+ ],
+ "2-evidence/order-two-code/lower_descent/spinor_quartic_harmonic_projector.json": [
+  "5e97e1a103abad05fd3aba05edbb2bd5967241f121ae9de9e2d2d2090a7c237e",
+  4450
+ ],
+ "2-evidence/order-two-code/lower_descent/spinor_quartic_harmonic_projector.py": [
+  "1580f61d2d7ec779234c9f5f5e2e1baaf00cecfc5d80c09a57416be39067e1fb",
+  4356
+ ],
+ "2-evidence/order-two-code/lower_descent/spinor_quintic_homotopy.json": [
+  "feab7fc16b98ea6eacb8b620bf8aaa62371a11631b9c89e351e0e5a29c86c202",
+  4734
+ ],
+ "2-evidence/order-two-code/lower_descent/tensor_path_plan.py": [
+  "bfbd19a763d5b42a0e138e5d7e8ccdb02ed89cbb3aad08dc79379d0383f898e9",
+  1754
+ ],
+ "2-evidence/order-two-code/lower_descent/test_extended_cycles.py": [
+  "c7182900ab8a552b6a515baf396a6bf14965b8ca775ca9c745aacdba03069e5f",
+  4974
+ ],
+ "2-evidence/order-two-code/lower_descent/torsion_units.py": [
+  "f9aa7606e5a08478af10248010c8ae0ecb3a313a667807ccfeb5506537fbdb94",
+  4162
+ ]
+}

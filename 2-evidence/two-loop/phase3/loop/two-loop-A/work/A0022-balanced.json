@@ -1,0 +1,237 @@
+{
+  "rows": [
+    {
+      "rank": 3,
+      "valence": 6,
+      "physical_final_products": 14,
+      "complete_source_sizes": [
+        750,
+        317,
+        317,
+        998,
+        458
+      ],
+      "polynomial_digest": "f632b2e9da45111a89fc89fe6e875a925a9424fdb97d745716a8e5078e3cf35a",
+      "serial_physical_seconds": 0.0024211000418290496,
+      "serial_ghost_seconds": 0.0011192999663762748,
+      "balanced_physical_seconds": 0.0008560999995097518,
+      "balanced_ghost_seconds": 0.0007735000108368695,
+      "signed_pole_pair": [
+        "-27457217777053174303/13101128790750",
+        "-192324340817428693046/94764831586425"
+      ]
+    },
+    {
+      "rank": 3,
+      "valence": 8,
+      "physical_final_products": 25,
+      "complete_source_sizes": [
+        1711,
+        794,
+        794,
+        2037,
+        1051
+      ],
+      "polynomial_digest": "547d490af7a9bcafaa9959498ac829755f2142327f34b661e1913ac4bbd6074c",
+      "serial_physical_seconds": 0.0027046999894082546,
+      "serial_ghost_seconds": 0.0024743000394664705,
+      "balanced_physical_seconds": 0.0018657000036910176,
+      "balanced_ghost_seconds": 0.0014714999706484377,
+      "signed_pole_pair": [
+        "241198947211527297400699/4623927808500",
+        "97027891638157018479866026901/703628874529205625"
+      ]
+    },
+    {
+      "rank": 3,
+      "valence": 10,
+      "physical_final_products": 15,
+      "complete_source_sizes": [
+        3090,
+        1507,
+        1507,
+        3753,
+        2086
+      ],
+      "polynomial_digest": "1daabc935e599ceebf5d5073ca6b00c7f5f25a0d1cd2978bc02a7e1d5eb6e12d",
+      "serial_physical_seconds": 0.004340299987234175,
+      "serial_ghost_seconds": 0.004639699996914715,
+      "balanced_physical_seconds": 0.0027837000088766217,
+      "balanced_ghost_seconds": 0.002251699974294752,
+      "signed_pole_pair": [
+        "-293501152868088617363/26202257581500",
+        "-18330770626447284740231657/938171832705607500"
+      ]
+    },
+    {
+      "rank": 4,
+      "valence": 6,
+      "physical_final_products": 28,
+      "complete_source_sizes": [
+        2108,
+        787,
+        790,
+        2423,
+        953
+      ],
+      "polynomial_digest": "59558cc6cbcb813c2b4bc2b2569b8ef51396b36b82720b1eae23fd4a636f0df0",
+      "serial_physical_seconds": 0.0026462000096216798,
+      "serial_ghost_seconds": 0.0021353999618440866,
+      "balanced_physical_seconds": 0.0021230000420473516,
+      "balanced_ghost_seconds": 0.002078099991194904,
+      "signed_pole_pair": [
+        "-7464777352813/510433589250",
+        "39391477110045708103/7036288745292056250"
+      ]
+    },
+    {
+      "rank": 4,
+      "valence": 8,
+      "physical_final_products": 61,
+      "complete_source_sizes": [
+        5740,
+        2412,
+        2413,
+        6455,
+        2957
+      ],
+      "polynomial_digest": "97476108e623c3974fa53f1baf21e41992f82b18c4acc04460b9a71eb4feb9eb",
+      "serial_physical_seconds": 0.00806890003150329,
+      "serial_ghost_seconds": 0.009872399969026446,
+      "balanced_physical_seconds": 0.005995500017888844,
+      "balanced_ghost_seconds": 0.0035566999576985836,
+      "signed_pole_pair": [
+        "-2717342317310836543/1213067480625",
+        "-16193236890557392521453358/3518144372646028125"
+      ]
+    },
+    {
+      "rank": 4,
+      "valence": 10,
+      "physical_final_products": 82,
+      "complete_source_sizes": [
+        11686,
+        5264,
+        5264,
+        13133,
+        6571
+      ],
+      "polynomial_digest": "447d4f80d7a08047ac00ad5459ad5f6eb070f5fe758b1fde17b33133bee55019",
+      "serial_physical_seconds": 0.02001659997040406,
+      "serial_ghost_seconds": 0.020101700036320835,
+      "balanced_physical_seconds": 0.017665799998212606,
+      "balanced_ghost_seconds": 0.009477000043261796,
+      "signed_pole_pair": [
+        "26477193660025454631812333/196516931861250",
+        "60061040769162394413836160817/287195458991512500"
+      ]
+    },
+    {
+      "rank": 5,
+      "valence": 6,
+      "physical_final_products": 67,
+      "complete_source_sizes": [
+        2591,
+        753,
+        763,
+        2713,
+        800
+      ],
+      "polynomial_digest": "cce209ba4bdfc10cddaf99d9cb4d5a5c27f85f264cdd380b33708ceb998cd7f8",
+      "serial_physical_seconds": 0.004268800024874508,
+      "serial_ghost_seconds": 0.003232099988963455,
+      "balanced_physical_seconds": 0.0030149000231176615,
+      "balanced_ghost_seconds": 0.0010614999919198453,
+      "signed_pole_pair": [
+        "5263184673367/269570551250",
+        "797671918527260719/49377464879242500"
+      ]
+    },
+    {
+      "rank": 5,
+      "valence": 8,
+      "physical_final_products": 93,
+      "complete_source_sizes": [
+        15119,
+        5626,
+        5665,
+        16974,
+        6797
+      ],
+      "polynomial_digest": "ad567b2b5f9a5a042c40851a4fb87a5837e186cab664096bb91c5230c220620d",
+      "serial_physical_seconds": 0.10881369997514412,
+      "serial_ghost_seconds": 0.09670669998740777,
+      "balanced_physical_seconds": 0.05715430004056543,
+      "balanced_ghost_seconds": 0.012450699985492975,
+      "signed_pole_pair": [
+        "-10794891867265861836863/112295389635000",
+        "-1014926199318188762568331/143597729495756250"
+      ]
+    },
+    {
+      "rank": 5,
+      "valence": 10,
+      "physical_final_products": 169,
+      "complete_source_sizes": [
+        37334,
+        15437,
+        15431,
+        41095,
+        18623
+      ],
+      "polynomial_digest": "29dea4327045538afbd0fe0b1d8bb85bcd76dc0a0602de156553a6de3e3a198a",
+      "serial_physical_seconds": 0.47685869998531416,
+      "serial_ghost_seconds": 0.24024210002971813,
+      "balanced_physical_seconds": 0.1627349000191316,
+      "balanced_ghost_seconds": 0.05291550001129508,
+      "signed_pole_pair": [
+        "-368228648531205276443/3023337413250",
+        "-267909525380948225430526223/1407257749058411250"
+      ]
+    },
+    {
+      "rank": 6,
+      "valence": 8,
+      "physical_final_products": 207,
+      "complete_source_sizes": [
+        19461,
+        5867,
+        5484,
+        25116,
+        8234
+      ],
+      "polynomial_digest": "cc3cfc0e94e5eb86162f2c12e1c5c8d9bd01a54a680972b1cbde023929daf24e",
+      "serial_physical_seconds": 0.09898539999267086,
+      "serial_ghost_seconds": 0.09556940000038594,
+      "balanced_physical_seconds": 0.05242309998720884,
+      "balanced_ghost_seconds": 0.016958000021986663,
+      "signed_pole_pair": [
+        "13144711489967311/20685992827500",
+        "13299891128986572954143/4690859163528037500"
+      ]
+    },
+    {
+      "rank": 6,
+      "valence": 10,
+      "physical_final_products": 252,
+      "complete_source_sizes": [
+        90223,
+        33429,
+        31942,
+        111313,
+        45204
+      ],
+      "polynomial_digest": "d3e96ef09d674d2a6819a7660b1341678fef268a3b8fc1969e97cda20a550c59",
+      "serial_physical_seconds": 1.2383511000080034,
+      "serial_ghost_seconds": 0.6677506000269204,
+      "balanced_physical_seconds": 0.41967339999973774,
+      "balanced_ghost_seconds": 0.1134143999661319,
+      "signed_pole_pair": [
+        "223328220571633869889/168443084452500",
+        "332197092699139657674929/11124567186232500"
+      ]
+    }
+  ],
+  "seconds": 4.965945000003558,
+  "scope": "Equality of full source polynomials before the unchanged Gaussian and projective functional, with timing on the same input and same process. Splits any trace into two open arcs, using the transposed right path for an exterior Hodge chain and the diagonal Clifford scalar pairing for an FP chain."
+}

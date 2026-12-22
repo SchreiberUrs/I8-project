@@ -1,0 +1,22 @@
+{
+ "block_5_forms": {
+  "frames": 600,
+  "both_zero": 123,
+  "only_mine_zero": 0,
+  "only_stored_zero": 0,
+  "distinct_ratios": 1,
+  "ratio": [
+   "1/1"
+  ]
+ },
+ "block_7_forms": {
+  "frames": 300,
+  "both_zero": 165,
+  "only_mine_zero": 0,
+  "only_stored_zero": 0,
+  "distinct_ratios": 1,
+  "ratio": [
+   "1/1"
+  ]
+ }
+}

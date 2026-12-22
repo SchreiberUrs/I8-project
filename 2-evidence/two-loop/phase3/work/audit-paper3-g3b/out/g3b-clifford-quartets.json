@@ -1,0 +1,277 @@
+{
+ "gamma_words": [
+  "IIIIE",
+  "IIIIX",
+  "IIIXZ",
+  "IIIZZ",
+  "IIEEZ",
+  "IEXEZ",
+  "XEZEZ",
+  "ZEZEZ",
+  "EIZEZ",
+  "EXXEZ",
+  "EZXEZ"
+ ],
+ "clifford_relations": true,
+ "C_gamma_symmetric": true,
+ "spin3_preserves_C": true,
+ "quartets": {
+  "fixture0": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 6,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 32,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 3,
+   "lagrangian": true
+  },
+  "fixture0_lorentz_rotated": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 6,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 32,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 8,
+   "lagrangian": true
+  },
+  "fixture1": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 6,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 32,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 3,
+   "lagrangian": true
+  },
+  "fixture1_lorentz_rotated": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 6,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 32,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 8,
+   "lagrangian": true
+  },
+  "fixture2": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 6,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 32,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 3,
+   "lagrangian": true
+  },
+  "fixture2_lorentz_rotated": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 6,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 32,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 8,
+   "lagrangian": true
+  },
+  "fixture3": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 6,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 32,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 3,
+   "lagrangian": true
+  },
+  "fixture3_lorentz_rotated": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 6,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 32,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 8,
+   "lagrangian": true
+  },
+  "fixture4": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 6,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 32,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 3,
+   "lagrangian": true
+  },
+  "fixture4_lorentz_rotated": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 6,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 32,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 8,
+   "lagrangian": true
+  },
+  "collinear_control": {
+   "null": true,
+   "conserved": true,
+   "pair_products_nonzero": 0,
+   "pairing_symmetric": true,
+   "one_leg_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "pairing_ranks": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "diagonal_rank": 16,
+   "isotropic": true,
+   "spin3_commutes": true,
+   "tangent_directions_used": 2,
+   "lagrangian": false
+  }
+ },
+ "fock_joint_kernel_dims": null,
+ "fock_nonmaximal_isotropic_dims": null,
+ "all_fixtures_lagrangian": true,
+ "collinear_control_fails": true
+}

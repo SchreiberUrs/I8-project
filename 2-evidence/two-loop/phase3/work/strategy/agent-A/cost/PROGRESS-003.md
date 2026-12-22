@@ -1,0 +1,29 @@
+# Cost study, cycle 3 · 21:40–22:37 UTC, 21 November
+
+**Conditional forecast.** The complete Memo 88 estimate is **2.0553541562 × 10¹⁵ worker-seconds**, a reduction of 4.8141021324 × 10¹³ this cycle and 13.18% from its original price. Memo 92's separate five-plane model gives **1.3172634627 × 10¹⁵**, a reduction of 1.6322595217 × 10¹³ this cycle and 12.49% from its own original price. The formulas assume both the historical tariff transfer and the rank-restricted first-contact and horizontal-section argument in JET-RESTRICTION.md. The conservative cycle-two totals without that extension are 2.1034951775 × 10¹⁵ and 1.3335860579 × 10¹⁵. Neither calculation changes the strategy ranking.
+
+| Independent model | Lower support ceiling | Lower graphs | Upper graphs | Shared periods |
+|---|---:|---:|---:|---:|
+| Memo 88 | 2,200,867 | 1.95957241996e15 | 9.24750818417e13 | 3.30665438451e12 |
+| Memo 92 | 1,884,284 | 1.22148172647e15 | 9.24750818417e13 | 3.30665438451e12 |
+
+**New support for cheaper readings.** Forty-eight thousand two hundred and fifty-six of the final 140,428 Memo 88 lower readings now carry the rank-six weight-two tariff 3.3682668248e9; the remaining 92,172 carry 3.7997243532e9. The additional simplex comparison at the end of the cycle adds 364 readings to the cheap allocation. All new offers use physical pure measurements. Full classical reconstruction and the normalized quantum reading remain open. HORIZONTAL-GRADES.md gives the label tests, their combination and the exact rank receipts.
+
+**Measured signed contractions.** The two same-sample comparisons below improve the ten archived kernel times by factors of 4.22 and 4.48 against their respective original traversal. These real timings include neither unmeasured graph families nor the complete two-loop product. They receive no whole-portfolio credit. The older B21 29.43-fold comparison concerned a different baseline and a whole historical subrow.
+
+**Next cycle.** Test whether a second transverse rotation permits cheaper physical fermion products at ranks up to five. Compare each graph count with both the one-axis census and fully specified two-axis examples. Continue the orthogonal-label tests where incomplete grade ranks leave substantial residuals. The simultaneous one-axis two-hub screen already has an exact whole-word treatment in Memo 69; its measured inventory saving on the leading bare product was small.
+
+All computational runs stayed within fifteen minutes individually. The conservative CPU reserve is **1,350 seconds** for this cycle and **4,350 seconds** cumulatively, against the overnight allowance of about 14,400. The next cycle starts at approximately 22:37 UTC. 
+
+## Earlier 22:30 checkpoint
+
+
+**Conditional forecast.** The Memo 88 complete forecast is **2.0555112067 × 10¹⁵ worker-seconds**, down from 2.1034951775 × 10¹⁵ at the end of cycle two. The separate Memo 92 forecast is **1.3172634627 × 10¹⁵**, down from 1.3335860579 × 10¹⁵. These figures use the rank-restricted first-contact lemma, the historical horizontal-section hypotheses, and the original per-orbit graph tariffs. The matched detector and its classical dual remain unmeasured.
+
+At nine fields, 47,892 of Memo 88's final 140,428 rank-six products can use the thirteen-histogram test at **3.3682668248 × 10⁹** per product. The remaining 92,536 retain the complete profile at 3.7997243532 × 10⁹. This one new rank-six offer saves 2.0663363951 × 10¹³ seconds in Memo 88. Memo 92 already has a smaller high-rank residual and gains nothing from this particular offer. The two lower graph estimates at this checkpoint are 1.9597294705 × 10¹⁵ and 1.2214817265 × 10¹⁵. Each separately retains 9.2475081842 × 10¹³ upper graph and 3.3066543845 × 10¹² shared-period seconds.
+
+**Measured.** Ten nonzero archived B21 subrows sharing the same right switch reproduce signed numerators and denominators exactly. Cold graph traversal, cold right precontraction, and right precontraction shared across the ten rows took 4.583, 1.389 and 1.086 seconds in one sequential kernel comparison. The fastest whole-sample order in a separate scalar-first benchmark took 0.900 seconds against 4.030 seconds direct. That implementation contracts the period with the right pair, sums over the inner switch, and then multiplies the outer term. Every scalar value also agrees with an independent signed linear functional. Both tests include cache warmup in their kernel totals and exclude common input loading; neither changes the portfolio price. All 2,025 projected period coefficients were nonzero on each of six earlier tested rows, and the right-endpoint support tests on the nine theta pilots produced no uniformly chargeable saving.
+
+**Checked mathematics and remaining work.** The rank chart, horizontal label projections, finite-field operator and independent small controls are in JET-RESTRICTION.md and HORIZONTAL-GRADES.md. Two distinct field primes and ordinary massless configurations agree on the new six-dimensional mixed-jet tests. The symplectic decomposition verifies 1,870 archived angular multiplicities. Eight counted stationary profiles improve five rank-five and 43 rank-six prices after classical closure, including the price of the thirteen histograms. A further check of individual permutation blocks on the rooted simplex is running. A more optimistic high-fermion costing was excluded. The cycles and the forecast still use the historically allowed physical product families and do not assume a homogeneous Ward identity for a matched quantum subrow.
+
+**Next run forecast.** The permutation-block replay will use one worker, with an estimated one to five minutes per historical allocation. If the additional event list makes either replay long, it will be stopped at twelve wall minutes. All other probes launched in this cycle have individual limits below fifteen minutes. A final cycle verdict and CPU reserve will be entered at the boundary.

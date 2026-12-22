@@ -1,0 +1,6 @@
+PASS: cubic i/6; projected quartic i/6; literal quartic i/4; CS affine 1; ghost trace -eps/4+eps^2/2.
+PASS: strict local xi psi^3, 47185920 entries; strict complete Fierz swap, 1048576 entries.
+
+real	0m6.917s
+user	0m6.529s
+sys	0m0.023s

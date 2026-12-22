@@ -1,0 +1,14 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B9_verify.py --replay
+# exit 1, 0.1 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B9_verify.py", line 157, in <module>
+    main()
+  File "<phase3>/loop/two-loop-B/work/B9_verify.py", line 145, in main
+    verify()
+  File "<phase3>/loop/two-loop-B/work/B9_verify.py", line 144, in verify
+    raise ValueError("Hash mismatch on " + relative)
+ValueError: Hash mismatch on ../../../work/audit-two-loop-strategy/audit-receipt.json
+

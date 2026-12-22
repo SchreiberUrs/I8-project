@@ -1,0 +1,2223 @@
+{
+  "patterns": [
+    {
+      "kind": "FFW",
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adij",
+        "efij",
+        "gh",
+        "bc"
+      ]
+    },
+    {
+      "kind": "FFW",
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adij",
+        "efgi",
+        "hj",
+        "bc"
+      ]
+    },
+    {
+      "kind": "FFW",
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adij",
+        "efgh",
+        "ij",
+        "bc"
+      ]
+    },
+    {
+      "kind": "FFW",
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adei",
+        "fgij",
+        "hj",
+        "bc"
+      ]
+    },
+    {
+      "kind": "FFW",
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adij",
+        "befg",
+        "ij",
+        "ch"
+      ]
+    },
+    {
+      "kind": "FFW",
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adei",
+        "bfij",
+        "gj",
+        "ch"
+      ]
+    },
+    {
+      "kind": "FFW",
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adei",
+        "bfgj",
+        "ij",
+        "ch"
+      ]
+    },
+    {
+      "kind": "FFW",
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "adei",
+        "bfgj",
+        "hj",
+        "ci"
+      ]
+    },
+    {
+      "kind": "FFW",
+      "ranks": [
+        2,
+        5
+      ],
+      "labels": [
+        "bc",
+        "defgh",
+        "abij",
+        "defi",
+        "gj",
+        "ch"
+      ]
+    },
+    {
+      "kind": "FFW",
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "ghijkl",
+        "aghi",
+        "bcdj",
+        "kl",
+        "ef"
+      ]
+    },
+    {
+      "kind": "FFW",
+      "ranks": [
+        5,
+        6
+      ],
+      "labels": [
+        "bcdef",
+        "ghijkl",
+        "abcd",
+        "ghij",
+        "kl",
+        "ef"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        2,
+        2
+      ],
+      "labels": [
+        "bc",
+        "de",
+        "afgh",
+        "dfgi",
+        "e",
+        "bchi"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        2,
+        2
+      ],
+      "labels": [
+        "bc",
+        "de",
+        "afgh",
+        "defi",
+        "i",
+        "bcgh"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        2,
+        2
+      ],
+      "labels": [
+        "bc",
+        "de",
+        "afgh",
+        "defi",
+        "g",
+        "bchi"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        2,
+        2
+      ],
+      "labels": [
+        "bc",
+        "de",
+        "adfg",
+        "fghi",
+        "e",
+        "bchi"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        2,
+        2
+      ],
+      "labels": [
+        "bc",
+        "de",
+        "adfg",
+        "bfhi",
+        "e",
+        "cghi"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        2,
+        2
+      ],
+      "labels": [
+        "bc",
+        "de",
+        "adfg",
+        "behi",
+        "h",
+        "cfgi"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "aghl",
+        "bijl",
+        "k",
+        "cdef"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "aghl",
+        "bijk",
+        "l",
+        "cdef"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "aghi",
+        "bjkl",
+        "l",
+        "cdef"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "aghl",
+        "bcdl",
+        "i",
+        "efjk"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "aghl",
+        "bcdi",
+        "l",
+        "efjk"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "aghl",
+        "bcdi",
+        "j",
+        "efkl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "aghi",
+        "bcdl",
+        "l",
+        "efjk"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "aghi",
+        "bcdl",
+        "j",
+        "efkl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "aghl",
+        "bcde",
+        "i",
+        "fjkl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "abgl",
+        "hijl",
+        "k",
+        "cdef"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "abgh",
+        "cdel",
+        "i",
+        "fjkl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "bghij",
+        "agkl",
+        "hikl",
+        "j",
+        "cdef"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "bghij",
+        "agkl",
+        "hijk",
+        "l",
+        "cdef"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "bghij",
+        "agkl",
+        "chij",
+        "k",
+        "defl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "bghij",
+        "agkl",
+        "cdeh",
+        "k",
+        "fijl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "bghij",
+        "agkl",
+        "cdeh",
+        "i",
+        "fjkl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "bghij",
+        "aghk",
+        "cdel",
+        "i",
+        "fjkl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "ghil",
+        "bcjl",
+        "a",
+        "defk"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "ghil",
+        "bcjk",
+        "a",
+        "defl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "ghij",
+        "bckl",
+        "a",
+        "defl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "ghijk",
+        "bghl",
+        "cijk",
+        "a",
+        "defl"
+      ]
+    },
+    {
+      "kind": "FFDF",
+      "ranks": [
+        5,
+        5
+      ],
+      "labels": [
+        "bcdef",
+        "bghij",
+        "ghik",
+        "cjkl",
+        "a",
+        "defl"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "d",
+        "ef",
+        "",
+        "bc"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "d",
+        "be",
+        "",
+        "cf"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "d",
+        "bc",
+        "",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "f",
+        "de",
+        "",
+        "cf"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "d",
+        "ef",
+        "",
+        "cf"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "f",
+        "cd",
+        "",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "d",
+        "cf",
+        "",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "labels": [
+        "bc",
+        "bdef",
+        "d",
+        "ae",
+        "",
+        "cf"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        0,
+        0
+      ],
+      "labels": [
+        "bcdef",
+        "abcg",
+        "",
+        "dg",
+        "",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        0,
+        0
+      ],
+      "labels": [
+        "bcdef",
+        "abcd",
+        "",
+        "eg",
+        "",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        0,
+        0
+      ],
+      "labels": [
+        "bcdef",
+        "bcdg",
+        "",
+        "ag",
+        "",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "dg",
+        "ef",
+        "g",
+        "bc"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "de",
+        "fg",
+        "g",
+        "bc"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "dg",
+        "be",
+        "g",
+        "cf"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "dg",
+        "be",
+        "f",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "de",
+        "bg",
+        "g",
+        "cf"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "de",
+        "bg",
+        "f",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "dg",
+        "bc",
+        "g",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "dg",
+        "bc",
+        "e",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "df",
+        "eg",
+        "g",
+        "cf"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "df",
+        "eg",
+        "f",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "de",
+        "fg",
+        "f",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "fg",
+        "cd",
+        "f",
+        "eg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "fg",
+        "cd",
+        "e",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "df",
+        "cg",
+        "g",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "df",
+        "cg",
+        "e",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "defg",
+        "de",
+        "af",
+        "g",
+        "bc"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "defg",
+        "de",
+        "ab",
+        "f",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "bdef",
+        "dg",
+        "ae",
+        "f",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "bdef",
+        "de",
+        "ag",
+        "g",
+        "cf"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "labels": [
+        "bc",
+        "bdef",
+        "de",
+        "ag",
+        "f",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        3,
+        0
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "deg",
+        "bf",
+        "",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        3,
+        0
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "def",
+        "bg",
+        "",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        3,
+        0
+      ],
+      "labels": [
+        "bc",
+        "adef",
+        "deg",
+        "bc",
+        "",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        3,
+        0
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "dfg",
+        "ce",
+        "",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        3,
+        0
+      ],
+      "labels": [
+        "bc",
+        "abde",
+        "def",
+        "cg",
+        "",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        3,
+        0
+      ],
+      "labels": [
+        "bc",
+        "defg",
+        "def",
+        "ag",
+        "",
+        "bc"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        3,
+        0
+      ],
+      "labels": [
+        "bc",
+        "defg",
+        "def",
+        "ab",
+        "",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        3,
+        0
+      ],
+      "labels": [
+        "bc",
+        "bdef",
+        "deg",
+        "af",
+        "",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        2,
+        3,
+        0
+      ],
+      "labels": [
+        "bc",
+        "bdef",
+        "def",
+        "ag",
+        "",
+        "cg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        1,
+        1
+      ],
+      "labels": [
+        "bcdef",
+        "abgh",
+        "g",
+        "cd",
+        "h",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        1,
+        1
+      ],
+      "labels": [
+        "bcdef",
+        "abcg",
+        "h",
+        "dg",
+        "h",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        1,
+        1
+      ],
+      "labels": [
+        "bcdef",
+        "abcg",
+        "g",
+        "dh",
+        "h",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        1,
+        1
+      ],
+      "labels": [
+        "bcdef",
+        "abcd",
+        "g",
+        "eh",
+        "h",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        1,
+        1
+      ],
+      "labels": [
+        "bcdef",
+        "abcd",
+        "g",
+        "eh",
+        "g",
+        "fh"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        1,
+        1
+      ],
+      "labels": [
+        "bcdef",
+        "bcdg",
+        "h",
+        "ag",
+        "h",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        1,
+        1
+      ],
+      "labels": [
+        "bcdef",
+        "bcdg",
+        "g",
+        "ah",
+        "h",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        2,
+        0
+      ],
+      "labels": [
+        "bcdef",
+        "abgh",
+        "gh",
+        "cd",
+        "",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        2,
+        0
+      ],
+      "labels": [
+        "bcdef",
+        "abcg",
+        "gh",
+        "de",
+        "",
+        "fh"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        2,
+        0
+      ],
+      "labels": [
+        "bcdef",
+        "abcd",
+        "gh",
+        "ef",
+        "",
+        "gh"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        2,
+        0
+      ],
+      "labels": [
+        "bcdef",
+        "bcgh",
+        "gh",
+        "ad",
+        "",
+        "ef"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        2,
+        0
+      ],
+      "labels": [
+        "bcdef",
+        "bcdg",
+        "gh",
+        "ae",
+        "",
+        "fh"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        6,
+        2,
+        1
+      ],
+      "labels": [
+        "bcdefg",
+        "abhi",
+        "hi",
+        "cd",
+        "e",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        6,
+        2,
+        1
+      ],
+      "labels": [
+        "bcdefg",
+        "abhi",
+        "ch",
+        "di",
+        "e",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        6,
+        2,
+        1
+      ],
+      "labels": [
+        "bcdefg",
+        "abcd",
+        "hi",
+        "ef",
+        "h",
+        "gi"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        6,
+        2,
+        1
+      ],
+      "labels": [
+        "bcdefg",
+        "abcd",
+        "hi",
+        "ef",
+        "g",
+        "hi"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        6,
+        2,
+        1
+      ],
+      "labels": [
+        "bcdefg",
+        "abcd",
+        "eh",
+        "fi",
+        "i",
+        "gh"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        6,
+        2,
+        1
+      ],
+      "labels": [
+        "bcdefg",
+        "bchi",
+        "hi",
+        "ad",
+        "e",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        6,
+        2,
+        1
+      ],
+      "labels": [
+        "bcdefg",
+        "bchi",
+        "dh",
+        "ai",
+        "e",
+        "fg"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        6,
+        2,
+        1
+      ],
+      "labels": [
+        "bcdefg",
+        "bcde",
+        "hi",
+        "af",
+        "h",
+        "gi"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        6,
+        2,
+        1
+      ],
+      "labels": [
+        "bcdefg",
+        "bcde",
+        "fh",
+        "ai",
+        "i",
+        "gh"
+      ]
+    },
+    {
+      "kind": "Frr",
+      "ranks": [
+        5,
+        2,
+        2
+      ],
+      "labels": [
+        "bcdef",
+        "abgh",
+        "gi",
+        "cd",
+        "hi",
+        "ef"
+      ]
+    }
+  ],
+  "fixture": {
+    "n": 40,
+    "seed": 185071,
+    "momenta": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        3,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        4,
+        -2,
+        -2,
+        0,
+        0,
+        -4,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        -2,
+        0
+      ],
+      [
+        -3,
+        5,
+        0,
+        0,
+        0,
+        0,
+        -4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        -2,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -3,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -2,
+        4,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        -2,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        -2
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        -2,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -3,
+        5,
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        -2,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        4,
+        -2,
+        0,
+        0,
+        0,
+        4,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        0,
+        0,
+        -2,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -5,
+        3,
+        0,
+        0,
+        -4,
+        0,
+        2,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        -2,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        -4,
+        -4,
+        -2
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -3,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        0,
+        2,
+        -2,
+        0,
+        -2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        -2,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "input_hashes": {
+      "full_cubic_input.json": "1580e36e309c4f9b1de8b2561dde4ce81e673516d5a142b8c2e86fec8850401c",
+      "full_weyl_input.json": "e640d3b38e8c666965dc4ac62c87c22e67939af5a5a83a9accfc8b1e717ae289",
+      "full_gradient_input.json": "26747dab8e795e4efd0b4d2bdf51c728cc1d21071a7f68a8ee6294e846fe195b"
+    },
+    "checks": "All gamma traces and Weyl symmetries; pure-spinor Q^2 F and Q^2 rho with relative units."
+  },
+  "sector_rows": [
+    [
+      6,
+      8,
+      17,
+      19,
+      28,
+      30,
+      39,
+      41,
+      50,
+      52,
+      61
+    ],
+    [
+      6,
+      8,
+      17,
+      19,
+      28,
+      30,
+      39,
+      41,
+      50,
+      52,
+      61,
+      63,
+      72,
+      74,
+      83,
+      85,
+      94,
+      96,
+      105,
+      107,
+      116,
+      118,
+      127,
+      129,
+      138,
+      140,
+      149,
+      151
+    ],
+    [
+      6,
+      8,
+      17,
+      19,
+      28,
+      30,
+      39,
+      41,
+      50,
+      52,
+      61,
+      63,
+      72,
+      74,
+      83,
+      85,
+      94,
+      96,
+      105,
+      107,
+      116,
+      118,
+      127,
+      129,
+      138,
+      140,
+      149,
+      151,
+      160,
+      162,
+      171,
+      173,
+      182,
+      184,
+      193,
+      195,
+      204,
+      206,
+      215,
+      217,
+      226,
+      228,
+      237,
+      239,
+      248,
+      250,
+      259,
+      261,
+      270,
+      272,
+      281,
+      283,
+      292,
+      294,
+      303,
+      305,
+      314,
+      316,
+      325,
+      327,
+      336,
+      338
+    ]
+  ],
+  "complete": true
+}

@@ -1,0 +1,18 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B5_overlap_replay.py
+# exit 1, 0.2 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-B/work/B5_overlap_replay.py", line 2, in <module>
+    from B5_overlap_hook import ARCH,main
+  File "<phase3>/loop/two-loop-B/work/B5_overlap_hook.py", line 11, in <module>
+    import seven_noncartan_hooks as H
+  File "<phase3>/vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven_noncartan_hooks.py", line 5, in <module>
+    import seven_rank_one_batch as B
+  File "<phase3>/vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven_rank_one_batch.py", line 5, in <module>
+    import seven_rank_one_extreme_hooks as A
+  File "<phase3>/vendor/Codex/2026-11-08/continue-the-i8-deformation-proof-project/work/seven_rank_one_extreme_hooks.py", line 9, in <module>
+    import internal_rank_one_m5_hook_characters as C
+ModuleNotFoundError: No module named 'internal_rank_one_m5_hook_characters'
+

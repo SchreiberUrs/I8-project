@@ -1,0 +1,41 @@
+{
+  "scope": "Read-only inputs; previous TOYSYM-NA used for conventions only. No previous code or pure-spinor result is imported.",
+  "inputs": [
+    {
+      "path": "I8/1-papers/src/order-three/main.tex",
+      "sha256": "d7f92a5b7bce028b97903277b498b7f604246df90e963971a550c555083e0eff"
+    },
+    {
+      "path": "I8/1-papers/src/order-three/symbol.tex",
+      "sha256": "00998db07039846928b3d6c4273d7b6c3006e8d1e24a6e7e3c44fc0b40436a26"
+    },
+    {
+      "path": "I8/1-papers/src/order-three/component.tex",
+      "sha256": "33c58ce20b6509769dbba2892ffc63c6aee5f5238cd16c998cb88500509df3c3"
+    },
+    {
+      "path": "I8/1-papers/src/order-three/sewing.tex",
+      "sha256": "be5d56c846497d5285112765fbbcadf1954a4bcf109b3236d1317ceac530af03"
+    },
+    {
+      "path": "I8/1-papers/src/order-three/onshell.tex",
+      "sha256": "9edbe4eeef6cc5b785246120e6a099cbc82ec2fd1746f0ac831d56c2c1e2b8a9"
+    },
+    {
+      "path": "I8/1-papers/src/order-three/kernel.tex",
+      "sha256": "17c48b5eec0a39e1cfc90298f9dbf9ad6e2f2f41a524225b379aa601b9c8e47f"
+    },
+    {
+      "path": "I8/1-papers/src/order-three/evidence.tex",
+      "sha256": "eb102d4cb79972096fc6d51e4fe6a258c6c35de431e1fae5eb0546b66b0c8972"
+    },
+    {
+      "path": "I8/2-evidence/CLAIMS.yaml",
+      "sha256": "01e7415bd09d8e73b0cc4b30bed7ee804f96af94f12fb0f3ac3f0388cc4e04ca"
+    },
+    {
+      "path": "I8-workspace/work/toy-sym-na/TOYSYM-NA.md",
+      "sha256": "2a2874dcd1d14bd354cbb3cec0a1f933d6b4453d3826dc56ab0c492fd6b9ead3"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "tag": "H",
+  "E": 12,
+  "seconds": 3.062576700001955,
+  "counts": {
+    "generic": [
+      916433280,
+      222203520,
+      609275520,
+      916433280
+    ],
+    "one_fixed_pair": [
+      8519040,
+      1028160,
+      3084480,
+      8519040
+    ],
+    "actual": [
+      233367840,
+      56064960,
+      153861120,
+      233367840
+    ],
+    "duplicate_labels": [
+      2499840,
+      0,
+      2419200,
+      2499840
+    ],
+    "symbolic_routes": 46035,
+    "transfer_cache": 44664
+  },
+  "columns": [
+    "physical",
+    "FP directed fixed role",
+    "FP any role",
+    "union"
+  ]
+}

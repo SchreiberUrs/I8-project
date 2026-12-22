@@ -1,0 +1,66 @@
+{
+  "routes": {
+    "fixed_A12,ordinary,given_duals": {
+      "whole_other_physical_seconds": 2.2266569509513877e+30,
+      "whole_oriented_FP_seconds": 1.3775217898296524e+30,
+      "whole_grouped_bubble_seconds": 1.960556318088631e+27,
+      "counts": [
+        82850901628029490175579326200,
+        46488606631291711414417887876,
+        163600965064864403137858152
+      ],
+      "placements": {
+        "ordinary": 4503343899111054812,
+        "direct": 3413323118344389470
+      }
+    },
+    "fixed_A12,B9.3,given_duals": {
+      "whole_other_physical_seconds": 2.2250349944348314e+30,
+      "whole_oriented_FP_seconds": 1.3764586679439782e+30,
+      "whole_grouped_bubble_seconds": 1.9588838239162837e+27,
+      "counts": [
+        82723844720815132883376866399,
+        46411883447697219703070635644,
+        163301713761358177547780535
+      ],
+      "placements": {
+        "B9.3": 4405974921224346470,
+        "direct": 3413323118344389470
+      }
+    },
+    "graded_Ward,ordinary,given_duals": {
+      "whole_other_physical_seconds": 4.817775864771758e+29,
+      "whole_oriented_FP_seconds": 2.905484073337526e+29,
+      "whole_grouped_bubble_seconds": 4.380136350387985e+26,
+      "counts": [
+        20408779699373446415207866709,
+        11270158827354039164625545556,
+        42539840098475571992939097
+      ],
+      "placements": {
+        "ordinary": 4503343899111054812,
+        "direct": 654185737943967908
+      }
+    },
+    "graded_Ward,B9.3,given_duals": {
+      "whole_other_physical_seconds": 4.801556299606206e+29,
+      "whole_oriented_FP_seconds": 2.894852854480786e+29,
+      "whole_grouped_bubble_seconds": 4.3634114086645245e+26,
+      "counts": [
+        20281722792159089123005406908,
+        11193435643759547453278293324,
+        42240588794969346402861480
+      ],
+      "placements": {
+        "B9.3": 4405974921224346470,
+        "direct": 654185737943967908
+      }
+    }
+  },
+  "through_eight_pole_rank_lower": 4405974921163766208,
+  "all_graphs_at_one_microsecond_ideal_1000_core_days": 50995.08010606211,
+  "all_graphs_at_one_nanosecond_ideal_1000_core_days": 50.99508010606211,
+  "per_pole_coordinate_budget_seconds": "900000/22947786047727949",
+  "per_pole_coordinate_budget_picoseconds": 39.21946971826106,
+  "meaning": "For the complete lower-through-eight tomography specified in the least-graph-cost route. Giving all FP and grouped C bubbles for free exceeds what the named identities establish. No timing or lower bound on an unknown sparse normalized support is inferred."
+}

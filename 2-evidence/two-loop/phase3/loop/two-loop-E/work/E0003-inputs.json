@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "certificate_sha256": "66008b6f255d2f010b166ab0a2fff124707200602e3ea78c412a431d6fac3410",
+  "computational_inputs": {
+    "loop/two-loop-E/work/E0003_inputs/A0016_geometry.py": "efdad027b966a8953a94f17b93a26c373b8153bb57f8ad3169444a8b9b4de90d",
+    "loop/two-loop-E/work/E0003_inputs/physical_gravitino_cut.py": "213c8a7958cd557666a42d9329719185aa7258dec4b39d0917481631f7940905",
+    "loop/two-loop-E/work/E0003_inputs/C0003_superfields.py": "8428039b471496dc8dd9f09598267ad9de375da55022c096c8d41499fffecd00",
+    "loop/two-loop-E/work/E0003_inputs/C0004_Tcheck.py": "00b37ebf8293d0f23b5c3503eb3b214970e4157dfc71f34d6f879c8e009dd8bc",
+    "loop/two-loop-E/work/E0003_inputs/C0006-phi-rational.json": "5dc36edd24519817ed9d47443ff7d22dc1c7e6064bd29e78b34e3b8931bb1bc3",
+    "loop/two-loop-E/work/E0003_inputs/C0011_contour.py": "65e8479e994225284fd38a241264747ffe739a7b755092995fb641819586c97b",
+    "loop/two-loop-E/work/E0003_contact.py": "7d2171fc1b1aa279f97ed889b71cbce0c966878d0ca96312930c4157ff3276d5",
+    "loop/two-loop-E/work/E0003_sources.py": "4386b19f065cb5512f021bfdc009e2003efc978765b2b68b820456ca5dbf5713",
+    "loop/two-loop-E/work/E0003_engine.py": "fe82398c5f9f689c99d2f15bfffa8fccfeb6636d4a954eb6de7dfc62225aea67",
+    "loop/two-loop-E/work/E0003_jacobi.py": "2e2fd3808ad324b53fbc8dd07b3aa6a07267963554038f57a36d166d8ca1ee24",
+    "loop/two-loop-E/work/E0003_sewn.py": "f0aed5bf586a27f6bf2da6eaad417c38f2943da09e52242b5b8662a2ed9d79e6",
+    "loop/two-loop-E/work/E0003_r3.py": "18a9c54e0da24b3d883925a0da36f69ec7e9c9a60225668dd44a5c9b2c50047f",
+    "loop/two-loop-E/work/E0003_replay.py": "cc57ac15517512e0ba7ba354e47992b5a0762005de26dd35b28c5fb093cc1aa6",
+    "loop/two-loop-E/work/E0001_replay.py": "ebdcb35b7763256fcac34e4b676f678c6aafb779d4fb0e67a7094de3ae588743",
+    "loop/two-loop-E/work/E0002_replay.py": "ec2f0acdbd91ddb99514180aafc309d09eec17c745cc28f5d51ddfa1419c8ca1"
+  },
+  "original_copy_sources_at_capture": {
+    "loop/two-loop-A/work/A0016_geometry.py": "efdad027b966a8953a94f17b93a26c373b8153bb57f8ad3169444a8b9b4de90d",
+    "loop/two-loop-A/work/physical_gravitino_cut.py": "213c8a7958cd557666a42d9329719185aa7258dec4b39d0917481631f7940905",
+    "loop/two-loop-C/work/C0003_superfields.py": "8428039b471496dc8dd9f09598267ad9de375da55022c096c8d41499fffecd00",
+    "loop/two-loop-C/work/C0004_Tcheck.py": "00b37ebf8293d0f23b5c3503eb3b214970e4157dfc71f34d6f879c8e009dd8bc",
+    "loop/two-loop-C/work/C0006-phi-rational.json": "5dc36edd24519817ed9d47443ff7d22dc1c7e6064bd29e78b34e3b8931bb1bc3",
+    "loop/two-loop-C/work/C0011_contour.py": "65e8479e994225284fd38a241264747ffe739a7b755092995fb641819586c97b"
+  },
+  "context_at_capture": {
+    "loop/two-loop-E/inbox/INSTR-E-0003.md": "bae76153f12bb0b5436917c349ec51bc0c080b4f9aef86f047f2f98ee5d0b369",
+    "loop/two-loop-E/outbox/REPORT-E-0002.md": "3d175b61f8ff7cfcfa66d7ebbf3f3fa22133ae3702d4273fbf636763f4719be6",
+    "loop/two-loop-C/outbox/REPORT-C-0003.md": "f136072e0b06fd9db5d598396201fdc6a0718c1c8bafed4893ca1ace79f8a82d",
+    "loop/two-loop-C/outbox/REPORT-C-0004.md": "c295c6fdfbf30790e01142495116b4f401a1bed874e965ed9158fed8e3d975c8",
+    "loop/two-loop-C/outbox/REPORT-C-0011.md": "39e766b3db84c41a60a819586f2126053c6325931392e9273e067c7e247b95da",
+    "work/audit-C-contour/ALERT.md": "705529d3654febedcc1f1bc11a17fb10d78b3731052a61c599b344b2dd73c32c",
+    "loop/two-loop-E/outbox/NOTE-E-0003-1.md": "548752a9bc513b94bd55f2393327e3e95029cf4c1e1d44df3eeeda9e8938ce72",
+    "loop/two-loop-E/outbox/NOTE-E-0003-2.md": "6408986549bde6bce061e5e05537c730d689e8b3c9e3639f7822ac78ae56568c",
+    "loop/two-loop-E/outbox/NOTE-E-0003-3.md": "d207a6448178fbb8977bfc77154d1a67a00bb79cfc9a9777fc7ebed9858d722d",
+    "loop/two-loop-E/outbox/NOTE-E-0003-4.md": "0e08103267a867e79637a2d19c3fc9e9140f3bf66ec726799f04186b89cc001a"
+  },
+  "primary_sources": {
+    "pdf/1001.0112v1": {
+      "url": "https://arxiv.org/pdf/1001.0112v1",
+      "sha256": "da008f693dea7ef80c1e75e0f6c3ff9ce29e87efab7f09fb35e03934f0f05826",
+      "bytes": 268417,
+      "scope": "canonical cubic and quartic, (2.1), (3.5)-(3.11), Appendices A and B"
+    },
+    "src/1001.0112v1": {
+      "url": "https://arxiv.org/src/1001.0112v1",
+      "sha256": "3a336bb229123da15da64c121f7620af6f3fd4e8a76377b1cbdbd8956b1dd525",
+      "bytes": 152439,
+      "scope": "versioned source of A.6 and B.1-B.6"
+    },
+    "pdf/1212.5175v2": {
+      "url": "https://arxiv.org/pdf/1212.5175v2",
+      "sha256": "a9b623d1e5150dc9fdf581400be157c38fe06b839c4abf2734287136d530bc06",
+      "bytes": 596553,
+      "scope": "CK regulator, propagator, wave/loop sewing and source-complete comparison"
+    },
+    "pdf/1606.08171v2": {
+      "url": "https://arxiv.org/pdf/1606.08171v2",
+      "sha256": "966b5b5b0be92a69d51e44cefa18876c2ce56adb7e3242aef42f213756e9ef16",
+      "bytes": 274183,
+      "scope": "component kinetic, Pauli, Chern-Simons, gauge transformations (2.1)-(2.9) and BV sources"
+    },
+    "pdf/2305.19898v1": {
+      "url": "https://arxiv.org/pdf/2305.19898v1",
+      "sha256": "0c6666d26c3ad3f715bb57600963de03b308e670b841170fb67d5ee682687234",
+      "bytes": 222453,
+      "scope": "Ben-Shahar and Guillen Harnad-Shnider wave coefficients, especially (4.31)"
+    },
+    "pdf/0912.1814v2": {
+      "url": "https://arxiv.org/pdf/0912.1814v2",
+      "sha256": "49014aad218ef2a7a661ef6b6569907f499fb4a665429ef102b6ed0e556abafe",
+      "bytes": 308690,
+      "scope": "Cederwall singular Killing-vector primitive and regular representative, section 3.5"
+    },
+    "pdf/1412.5983v3": {
+      "url": "https://arxiv.org/pdf/1412.5983v3",
+      "sha256": "3a0ead046ea13736d22aeea43b322a8306aa58cc95b68847e0560ce423284343",
+      "bytes": 397903,
+      "scope": "N-current forms in (4.4), compared with C0004 engine conventions"
+    }
+  }
+}

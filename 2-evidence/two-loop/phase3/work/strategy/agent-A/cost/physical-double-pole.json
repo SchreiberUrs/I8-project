@@ -1,0 +1,301 @@
+{
+  "rows": [
+    {
+      "center": 0,
+      "recoil": 0,
+      "hard_axis": 0,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          2,
+          2
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "pole": "-3365/6053",
+      "double": "-74150467908202244075/6525928589760004096",
+      "single": "149298551857554909643075/38782026545139769737216",
+      "raw_target": "-550898381/33718272",
+      "real_principal_at_target": "-2314576537982303584975711/77564053090279539474432",
+      "regular_degree": 1,
+      "regular_wall_s": 0.5231067999993684,
+      "jet_plus_target_wall_s": 0.09059130000241566,
+      "regular_cpu_s": 0.484375,
+      "jet_plus_target_cpu_s": 0.078125
+    },
+    {
+      "center": 0,
+      "recoil": 0,
+      "hard_axis": 1,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          0,
+          2
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "pole": "-3365/6053",
+      "double": "-744156706155257124125/274089000769920172032",
+      "single": "1498325252938535768069125/1628845114895870328963072",
+      "raw_target": "-5528686955/1416167424",
+      "real_principal_at_target": "-23228547320584381697620105/3257690229791740657926144",
+      "regular_degree": 1,
+      "regular_wall_s": 0.29838269999891054,
+      "jet_plus_target_wall_s": 0.0680449999999837,
+      "regular_cpu_s": 0.28125,
+      "jet_plus_target_cpu_s": 0.046875
+    },
+    {
+      "center": 0,
+      "recoil": 1,
+      "hard_axis": 0,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pole": "-6053/3365",
+      "double": "2753647892422823/4627438431723520",
+      "single": "1849151472768769081/16488956864430174208",
+      "raw_target": "-77260679903/525253965824",
+      "real_principal_at_target": "297537017145717606073366605/1208271482330192093287276544",
+      "regular_degree": 1,
+      "regular_wall_s": 0.42896810000092955,
+      "jet_plus_target_wall_s": 0.06397339999966789,
+      "regular_cpu_s": 0.34375,
+      "jet_plus_target_cpu_s": 0.0625
+    },
+    {
+      "center": 0,
+      "recoil": 1,
+      "hard_axis": 1,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          2,
+          2
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "pole": "-6053/3365",
+      "double": "-4437255897907670431/155481931305910272",
+      "single": "-14898706369187401705285/2770144753224269266944",
+      "raw_target": "16989995/2408448",
+      "real_principal_at_target": "-21809940235090471233275/1846763168816179511296",
+      "regular_degree": 1,
+      "regular_wall_s": 0.20703510000021197,
+      "jet_plus_target_wall_s": 0.046980999999505,
+      "regular_cpu_s": 0.140625,
+      "jet_plus_target_cpu_s": 0.03125
+    },
+    {
+      "center": 1,
+      "recoil": 0,
+      "hard_axis": 0,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          0,
+          9
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pole": "-1",
+      "double": "-61965/175616",
+      "single": "17901/100352",
+      "raw_target": "-153/3584",
+      "real_principal_at_target": "-122553/702464",
+      "regular_degree": 2,
+      "regular_wall_s": 0.30769059999875026,
+      "jet_plus_target_wall_s": 0.06517319999693427,
+      "regular_cpu_s": 0.265625,
+      "jet_plus_target_cpu_s": 0.0625
+    },
+    {
+      "center": 1,
+      "recoil": 0,
+      "hard_axis": 1,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          0,
+          9
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pole": "-1",
+      "double": "81243/1404928",
+      "single": "-7803/802816",
+      "raw_target": "3145/200704",
+      "real_principal_at_target": "270351/5619712",
+      "regular_degree": 2,
+      "regular_wall_s": 0.3045076999987941,
+      "jet_plus_target_wall_s": 0.06613129999459488,
+      "regular_cpu_s": 0.203125,
+      "jet_plus_target_cpu_s": 0.046875
+    },
+    {
+      "center": 1,
+      "recoil": 1,
+      "hard_axis": 0,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        2,
+        2
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pole": "-1",
+      "double": "-507195/25088",
+      "single": "101439/12544",
+      "raw_target": "101439/6272",
+      "real_principal_at_target": "-304317/25088",
+      "regular_degree": 1,
+      "regular_wall_s": 0.19889889999467414,
+      "jet_plus_target_wall_s": 0.04216200000519166,
+      "regular_cpu_s": 0.171875,
+      "jet_plus_target_cpu_s": 0.046875
+    },
+    {
+      "center": 1,
+      "recoil": 1,
+      "hard_axis": 1,
+      "neutral": [
+        0,
+        0
+      ],
+      "destinations": [
+        1,
+        1
+      ],
+      "branches": [
+        "metric",
+        "metric"
+      ],
+      "open_components": [
+        [
+          0,
+          9
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pole": "-1",
+      "double": "765/12544",
+      "single": "-289/50176",
+      "raw_target": "-799/12544",
+      "real_principal_at_target": "2771/50176",
+      "regular_degree": 2,
+      "regular_wall_s": 0.19880550000380026,
+      "jet_plus_target_wall_s": 0.04731300000275951,
+      "regular_cpu_s": 0.1875,
+      "jet_plus_target_cpu_s": 0.03125
+    }
+  ],
+  "cpu_s": 3.640625
+}

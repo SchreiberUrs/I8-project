@@ -1,0 +1,122 @@
+\section{The classical side}\label{sec:classical}
+
+\subsection{The obstruction is a nonzero class}\label{sec:Onotzero}
+\begin{theorem}[{\cite[Theorem I]{I8OrderThree}}]\label{thm:Onotzero}
+\stR\ Under the standing assumptions of the order-three paper there is no local classical BV functional \(S_0+\beta S_1+\beta^2S_2+\beta^3S_3\) with \(\{S,S\}=0\bmod\beta^4\). Equivalently \([O]\ne0\) in local ghost-number-one cohomology at weight eighteen.
+\end{theorem}
+We recall the mechanism, since every detector below is built from it. On a maximal isotropic five-plane of complexified momenta, a residue of the ten-particle Ward identity compares a known five-by-seven sewing \(P\) with the attachment \(DT\) of the classical cubic to an unknown nine-particle tensor \(T\). The tensor ranges over a space of dimension 430 (419 relative generators and 11 lifts). An integer functional \(a\) on 262 polarization tests vanishes on the image of \(D\) and has \(aP\equiv950\bmod1009\). The lower contraction \(\Lambda(P_{\rm unit})\) is a negative 1328-digit integer, with signed-decimal SHA-256 \texttt{c406634d\ldots a839b1}; the full digest is in Appendix~\ref{app:conventions}. In this paper \(\Lambda(P_{\rm unit})\) is used only through this integer and its residues.
+
+\begin{remark}[parity]
+\stL\ The ten-wave functional is even under physical parity, i.e.\ spatial reflection combined with \(C\mapsto-C\). The exact pair of physical parity projections is \((\Lambda,0)\), and two distinct daughter channels each contribute \(\Lambda/2\). The characteristic quintic fixes the scale of this mixed read, so regulator effects involving the eleven-dimensional volume form cannot be dropped on parity grounds (A1, \S A1.2).
+\end{remark}
+
+\subsection{The finite-jet refinement}\label{sec:finitejet}
+\begin{lemma}[finite-jet lemma]\label{lem:finitejet}
+\stL\ In the release's local, fixed-free-data BV category, \(\pi_{11}[O]\ne0\): no local ghost-zero \(B\) makes \(O+sB\) vanish through total BV valence eleven, modulo divergences. Consequently \(\pi_{11}[\A]=0\) would exclude cancellation, for either value of \(\chi_9\).
+\end{lemma}
+\begin{proof}[Sketch]
+Suppose \(E=O+sB\) starts at valence twelve. Then \(S_0+\beta S_1+\beta^2S_2+\beta^3B\) has defect \(\beta^3E\) through order three. Tree transfer with the generic-momentum free BV contraction preserves the lower valence bound: a tree with marked valence \(v_E\) and other valences \(v_j\) has \(v_E+\sum_j(v_j-2)\) external slots, and no tadpole or source background can lower this. The coefficient of one supersymmetry ghost and at most ten physical fields therefore annihilates the transferred defect. All arities used by the released ten-wave contradiction (nine-wave trees and their soft limits, five- and seven-wave tensors, the ten-wave residue with a ghost) lie within this window, so the contradiction applies and \(B\) cannot exist. A2, \S``Proof of the finite-jet lemma''.
+\end{proof}
+The guaranteed detector of \S\ref{sec:detector} implies a stronger, relative version of this lemma on a fixed nine-plane; that version is covered by the strategy audit.
+
+\subsection{Normalization of the scalar condition}\label{sec:normalization}
+The released ten-point functional gives a scalar form of the class equation, under a classical restoration condition.
+
+\begin{proposition}[{Gate A2}]\label{prop:gateA2}
+\stD\ In the explicit Clifford, cubic and edge conventions of Gate A2,
+\[
+ t_0=1,\quad \lambda/\kappa=\tfrac12,\quad \sigma=\tfrac12,\quad g_0=-\tfrac18,\quad \xi=2,\qquad \mu=-2 .
+\]
+Conditional on \(\chi_9=0\) (\S\ref{sec:chi9}), cancellation requires the restored ten-point read of the anomaly to equal
+\[
+ q_2=\Lambda\circ\Re(\A)=\frac{\pi^6\lP^{18}}{442368}\,\Lambda(P_{\rm unit}),\qquad 442368=\tfrac12\cdot96^3 .
+\]
+In units of the finite Einstein-relative two-loop residue prefactor \(h_2=\pi^6\lP^{18}/71165952000\) the target is \(Q=q_2/h_2=160875\,\Lambda(P_{\rm unit})\).
+\end{proposition}
+Track B recomputed the normalization independently (B2): \(-2\) for the restored unit quintic, \(-1/8\) for the physical cubic coefficient and \(+2\) for the edge conversion, with independent coupling routes through \cite{ChesterPufuYin2018} and a second published normalization. The strategy audit (P6) rederived \(-\mu/96^3=1/442368\) from \(\mu=-2\) and the four-graviton coupling \(\pi^2\lP^6/96\), and the residues of \(160875\,\Lambda(P_{\rm unit})\), namely \(38,454,50582\) modulo \(1009,1013,65537\). We rechecked \(160875\cdot442368=71165952000\) and the residue \(160875\cdot950\equiv38\bmod1009\). The target is negative.
+
+\begin{remark}
+The raw number applies only after the specified lower restoration, for which \(\chi_9=0\) suffices, or with the resolved-domain correction of CHI9 used consistently (strategy audit, P6). Existence of the detector of \S\ref{sec:detector} does not by itself turn this raw row into an anomaly measurement.
+\end{remark}
+
+\subsection{The classical restoration condition \texorpdfstring{\(\chi_9\)}{chi9}}\label{sec:chi9}
+\(\chi_9=\pi_{10}[O]\) is the class of \(O\) in the truncation through total BV valence ten. Gate A2 gave the arity descent of the ten-point scalar conditional on \(\chi_9=0\), and exhibited a filtered countermodel showing that \(\chi_9=0\) does not follow from the reduced data. Two subsequent analyses (CHI9, CHI9-SEVEN) reduced the question to explicit polynomial Ward/BV lifting problems. The first global fallback, the seven-field system \(J_7u+U_7h=a_7\), has at most 2,234 coordinates and at most 1,472 conditions; it remains undecided because the archived regular Ward primitive was not serialized. \stOpen\ \(\chi_9\) matters only for the scalar comparison of Proposition~\ref{prop:gateA2}; neither the class equation nor the detector of \S\ref{sec:detector} depends on it. The seven-field results of \S\ref{sec:seven} bear on the same lifting problem but do not decide it.
+
+\subsection{Separation on a ten-plane}\label{sec:tenplane}
+Fix the nondegenerate ten-plane \(H_{10}=L_5\oplus L_5^*\), where \(L_5\) is the isotropic five-plane of the released proof. It contains every longitudinal momentum, dual displacement and shear of the released classical contradiction. Let \(\Dcal\) be the span of brackets \((A_1,A_2)\) of separately closed local deformations of positive even weights \(w_1+w_2=18\).
+
+\begin{theorem}[ten-plane separation]\label{thm:tenplane}
+\stAud{P3, verdict (a)} \(r_{10}\pi_{11}O\notin\operatorname{im}(\pi_{11}s_{H})+\pi_{11}\Dcal\). Hence there is a finite row \(\Phi\) with \(\Phi(s_HB)=\Phi(\Dcal)=0\) and \(\Phi(O_H)=1\).
+\end{theorem}
+\begin{proof}[Sketch]
+First, the eight-wave calibration and soft extension still constrain every ten-dimensional counterterm to the positive nine-leg upper space, so the released separator gives \([\pi_{11}O_H]\ne0\) modulo all ten-dimensional counterterms. For the brackets, adjoin to \(\mathbb Q[t]/(t^4)\) generators \(u_i,v_i\) with \(u_iv_i=c_it^3\) and all other new products zero; this algebra is associative. A relation removing \(O_H\) would solve the top master equation over this finite algebra, so its extra cuts obey the released ceiling and positivity. On a balanced cut the daughter arities sum to twelve, each must saturate its ceiling and have odd arity, and the polynomial degrees \([w-3(m-3)]/2\) sum to zero. The only positive pair is \((w,m)=(6,5),(12,7)\). A separately closed weight-twelve deformation has its septic strip on the calibrated positive line; its linear eight-wave equation has a nonzero cubic--septic attachment, which forces the strip to vanish. The original inhomogeneous \(S_2\) keeps its square. TWO-LOOP-PROOFS, \S``Separation from homogeneous binary brackets''; strategy audit, P3.
+\end{proof}
+The strategy audit independently formed the released 262-component covector from its 42 constituent rows. It has 231 nonzero entries, kills all 419 relative and the 11 primitive upper columns over \(\Q\), and its physical read is a negative integer congruent to \(950\bmod1009\).
+
+\subsection{A complete finite criterion}\label{sec:criterion}
+\begin{theorem}[sixteen-slot criterion]\label{thm:criterion}
+\stAud{P1, verdict (a)} In the covariant, translation-relative local complex, \(X\) is exact if and only if
+\[
+ r_{10}\,\pi_{16}X\ \in\ r_{10}\,\pi_{16}\,s\,(C^0_{\amb}),
+\]
+that is, if and only if one common eleven-dimensional local primitive solves the relative equations on a fixed nondegenerate ten-plane through sixteen total BV slots. No normal-momentum derivatives are required.
+\end{theorem}
+\begin{proof}[Sketch]
+\emph{Plane-invisible coefficients.} At valence \(m\) eliminate the last momentum by conservation. For \(m\ge12\), the coefficients invisible on all rotated ten-planes form the ideal \(I_m\) of \(11\times11\) minors of the momentum matrix. Resolving \(I_m\) by Eagon--Northcott and total momentum by a Koszul complex, a weight count at density weight twenty with the depth bounds of the released conservation appendix gives \(H^1(I_mC_{\rm free})_{20}=0\), including the all-rigid-ghost term. A plane-invisible discrepancy is therefore removed by a plane-invisible primitive, one slot at a time.
+
+\emph{Return to BV.} The ordinary one-leg resolutions give the physical module at ghost zero, affine Killing vectors and constant supersymmetry at ghost one, and the final scalar ghost of the three-form at ghost three. For \(m>g+3\) the free BV comparison at ghost degree \(g\) reduces to underived conserved products, and Lorentz perfectness removes the rotation row. The first interacting action on the physical slot is the relative super-Poincar\'e differential.
+
+\emph{Stopping.} The translation Koszul degree is at most two and the physical weight bound is \(9+(12+p)/2\), so seventeen physical waves are impossible and at sixteen only sixteen undifferentiated four-form strengths survive. On the pure-spinor cone, at the smooth dense orbit point \(\lambda=1+e_{123}\), the required centre weight of the sixteen-wave row is \(-8\), whereas invariance bounds it by \(-16\) \cite{Movshev2011,HahnerSaberi2023}. The strategy audit computed the relevant map on all 330 four-form testers over \(\Q\) (kernel dimensions \(14,14,1,0,0\) at centre weights \(-2,\dots,2\)). This removes the sixteenth physical row; the last required equation has sixteen total slots including the parameter. Lemma~\ref{lem:stabilization} passes to the formal completion. TWO-LOOP-PROOFS, \S\S``Ten-plane values suffice'', ``From the full ordinary BV complex to the rigid lifting step''.
+\end{proof}
+Without the extremal-row argument the bound is seventeen slots; the free weight estimate alone gives twenty-two. The size of the matrices in Theorem~\ref{thm:criterion} has not been priced.
+
+\begin{remark}[remaining finite ambiguity]\label{rem:ambiguity}
+Even if a ten-plane equality \(r_{10}[\A]=-b^3r_{10}[O]\) were established in absolute ten-plane cohomology, cancellation would still require a liftable primitive. The relevant obstruction space is
+\[
+ \bigl(r_{10}Z^1_{\amb}\cap s_HC^0_H\bigr)\big/\bigl(r_{10}\,s\,C^0_{\amb}\bigr)
+\]
+in the matched truncation. If it vanishes, Theorem~\ref{thm:criterion} turns the absolute ten-plane equality into exactness of \(X\). If it is positive dimensional, the coordinates of the actual \(X\) in it must be measured (strategy audit, ``Judgment for a paper''). Its dimension is itself a finite classical rank problem, not yet computed.
+\end{remark}
+
+\subsection{A guaranteed detector on a nine-plane}\label{sec:detector}
+\begin{theorem}[relative nine-plane detector]\label{thm:detector}
+\stAud{P2, verdict (a)} Let \(H_9\) be a fixed nondegenerate nine-plane, \(o=r_9\pi_{11}O\) and \(M=r_9\pi_{11}s_{\amb}\) the restricted image of ambient counterterms. Then \(o\notin\operatorname{im}M\). For independent realified columns \(B\) spanning \(\operatorname{im}M\) and \(P=1-B(B^tB)^{-1}B^t\) with respect to a positive definite rational inner product, the row
+\[
+ f(z)=\frac{o^tPz}{o^tPo}\qquad\text{satisfies}\qquad fM=0,\quad f(o)=1 .
+\]
+Cancellation therefore requires \(f\bigl(r_9\pi_{11}\A\bigr)=-b^3\). A signed disagreement on this row would exclude cancellation.
+\end{theorem}
+\begin{proof}[Sketch]
+Through ten total slots at most nine independent ambient momenta enter, so every generic tuple fits on \(H_9\). At slot eleven, after restoration below, the decisive physical read has a constant supersymmetry ghost and ten conserved waves, again with at most nine independent momenta. Density and covariance reconstruct this read with all its testers. A putative common ambient fill on \(H_9\) would therefore reproduce the released tree contradiction. The affine laws and the outgoing Ward identity are as in Theorem~\ref{thm:criterion}. TWO-LOOP-PROOFS, \S``A plane read with eleven-dimensional counterterm columns''.
+\end{proof}
+
+The detector is valid without any decision on \(\chi_9\). It is compatible with an absolute nine-plane zero (\S\ref{sec:absolute}), because it allows only ambient primitives. Two alternative constructions avoid the projector. Different normalized rows agree on \(O\) and on all ambient boundaries but may take different values on an arbitrary cochain; the necessary value \(-b^3\) on \(\A\) holds for each of them.
+\begin{enumerate}
+\item \emph{Transposed tree system.} With CHI9's resolved lower observation map \(E\), a transported raw upper read \(R\) with calibrated value \(c\ne0\), \(U=E\pi_{10}s\) and \(v=E\pi_{10}O\), the system \(y[\,U\mid v\,]=[\,Rs\mid RO-c\,]\) is consistent, and \((R-yE\pi_{10})/c\) is a normalized row. Consistency follows from the homogeneous and inhomogeneous tree implications of CHI9 \S3 by testing the kernel of the left matrix \stAud{P2}. This uses the hypotheses of CHI9 \S3 on the resolved extraction and the attachments; no sparse solution \(y\) has been supplied.
+\item \emph{One null degeneration.} Let \(N_9\) collect the regular Taylor coefficients of a family of nine-planes approaching corank one, at every slot. A stabilizer-invariant local plane coefficient has an ambient lift exactly when these rows vanish. A calibrated separator \(a_R\) on stabilizer-invariant degenerate boundaries exists, and the transposed equation \(zN_9=a_RE_0s_9\), with \(E_0\) the constant Laurent term, is consistent \stAud{P2}. The audit notes that this proves existence of a transpose solution with no promise about its support.
+\end{enumerate}
+
+\begin{computation}[explicit relative functionals]\label{comp:B8A12}
+\stL\ (i) Track B constructed an explicit pivot-free rational functional on one fixed \(H_9\), with value one on \(O\) and zero on every admissible ambient boundary through eleven total slots, using the characteristic polynomial of \(M^tM\) and a complete simplex of observation points up to momentum degree 21 (B8). The formula needs no pivot choice; its full matrix of raw BV source and boundary entries has not been assembled or priced. It was replayed on the 42-coordinate upper sector, where both normalized pairings are exactly one, and an alternative 231-polarization upper row that kills all 430 upper columns, with source value \(445\bmod1009\), was found. (ii) Track A constructed a finite determinantal row \(f(Z)=\bigl(RZ-t_J(D_{IJ})^{-1}L_IZ\bigr)/c\) at a single rational rank-five momentum point of a fixed \(H_9\), with \(D=[L(sB)\mid LO]\), \(t=[R(sB)\mid RO-c]\). Its upper part is reduced to eight negative three-forms, one positive three-form, one vector-spinor and a rigid supersymmetry ghost, with a numerical 1,848-product payload; its lower rational coefficients are specified by minors and were not expanded. A kernel argument gives \(\ker D\subseteq\ker t\), hence \(f(O)=1\) and \(f(sB)=0\) for all ambient counterterms (A12, \S A12.2). The full matrix \(D\) and its minor were not materialized; the numerical checks have the smaller scope stated in A12.
+\end{computation}
+
+\subsection{The absolute nine-plane class}\label{sec:absolute}
+The question whether \(r_9[O]\) vanishes \emph{absolutely} (Definition~\ref{def:absrel}) is a purely classical one with two uses. Under the two-torus premises of \S\ref{sec:torus}, an absolute nonzero would exclude cancellation. The one-circle string argument of \S\ref{sec:circle} predicts an absolute zero. An absolute zero would also give a plane primitive \(C_O\) whose degeneration rows \(N_9C_O\) are the cheapest classical input for the detector.
+
+The following has been obtained. Each item is \stL\ unless stated otherwise.
+\begin{itemize}
+\item The \emph{contact-discarding step} of the released ten-wave proof does not transfer to the absolute nine-plane complex. A regular plane-only ten-field counterterm (five undifferentiated normal metric traces, three Hessians of the trace and two six-times differentiated three-form strengths with one internal index) has vanishing ordinary proper-cut residues but a nonzero constant rigid Ward read (NOTE-B-0009-1). The strategy audit reevaluated both fixtures independently. This is a boundary, so it supplies no nonzero value of \(r_9[O]\).
+\item \emph{The released 262-observation separator does not survive absolutely.} Regular weight-twenty plane counterterms with no eleven-dimensional lift change all 262 reads independently: their \(262\times262\) matrix has rational rank 262. No linear combination of the released observations is an absolute detector on the transported centred chart (NOTE-B-0009-4,5); the same plane primitive need not work at other momenta or in the remaining BV slots. The strategy audit assembled the matrix independently (determinant \(13632\bmod65537\)) and confirmed the conclusion.
+\item On a first-normal chart, a single rational nine-leg first-height polynomial with 463 coefficients reproduces 352 physical ten-wave reads over \(\Q\) and satisfies the affine hard and shear equations; a common rational upper passes 381 observations, leaving at most 20 undetected coefficients in a 3,653-dimensional parent space (NOTE-B-0009-14..18). These observations admit a common plane fit. They are consistent with an absolute zero; they do not prove it.
+\item A conditional existence argument for \(C_O\) through eleven slots uses standard perturbative type~II circle amplitudes at sixteen finite radii, their Ward identities and factorization, and Ap\'ery's theorem (NOTE-B-0009-30). It is a construction within those physical inputs, independent of the quantum CJS matching of \S\ref{sec:circle}, and is \stC.
+\end{itemize}
+
+\paragraph{Interim notes since the strategy audit.} \stL\ (interim, as of 19 Nov 16:00Z; to be superseded by REPORT-B-0009)
+\begin{itemize}
+\item The note reports that a calibrated detector of a plane primitive \(C_O\) is guaranteed using only the simple pole at external boost weight \(-2\) and zero transverse momentum; every observation is then an ordinary ghost-zero value with all momenta on a fixed nondegenerate eight-plane. The note argues that the relative ghost-one class is nonzero already on an eight-plane (NOTE-B-0009-34). The number of polarized configurations needed is unpriced.
+\item Conditional on the existence argument of NOTE-B-0009-30, every ordinary primitive coefficient and every degeneration coordinate has an explicit finite determinantal representation modulo one common closed nine-plane adjustment; the full determinants have not been evaluated (NOTE-B-0009-38).
+\item After matching the six-field value on four-plane momenta, at most three rational coefficients of the six-field homogeneous difference remain, and any nonzero member of that three-dimensional space has nonambient angular dependence (NOTE-B-0009-36,37).
+\end{itemize}
+
+\subsubsection*{Placeholder: outcome of B-0009.}
+\noindent\fbox{\parbox{0.95\linewidth}{\small \textbf{[To be completed when REPORT-B-0009 is filed.]} Track B is deciding \(r_9[O]\) in the absolute nine-plane complex through eleven total slots (instruction INSTR-B-0009, issued 19 Nov 08:20Z; latest note NOTE-B-0009-35 at 15:31Z). State here: (a) the precise complex used (B9.1); (b) the verdict, either an exact absolute witness annihilating all plane boundaries, or an explicit plane primitive \(C_O\) with \(s_9C_O=r_9\pi_{11}O\), or undecided; (c) if zero, the degeneration rows \(N_9C_O\) modulo \(N_9\ker s_9\); (d) status (single agent until audited). If the verdict is a nonzero absolute witness, revise \S\ref{sec:torus} and the abstract: cancellation would then be excluded \emph{under the two-torus premises only}.}}

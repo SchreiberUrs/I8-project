@@ -1,0 +1,31 @@
+{
+  "exact_checks": 168,
+  "dimensions": [
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+  ],
+  "eleven_dimensional_over_pi": {
+    "hub_rank0": "-1/77100895872",
+    "middle_rank0": "-16/3011753745",
+    "hub_rank2": "1/7434729244800",
+    "middle_rank2": "256/2032933777875",
+    "hub_rank4": "-1/165032631878400",
+    "middle_rank4": "-256/22563055139625",
+    "hub_rank6": "1/2835560675001600",
+    "middle_rank6": "1024/852883484277825",
+    "hub_rank8": "-1/39568223819165184",
+    "middle_rank8": "-1024/7032633530359437",
+    "hub_rank10": "137/64591461660359462400",
+    "middle_rank10": "1122304/57400615342702256625",
+    "hub_rank12": "-49/243513264548414016000",
+    "middle_rank12": "-114688/40427006809795295625"
+  },
+  "inputs": {
+    "rooted_compact_cuts.py": "f99d2f073b9f57c2cc38c237fbf2c9e9127f9e1d40a659b4fab231d01ddd653f",
+    "ward_single_cut.py": "beb4f90633e9e4f34e4943b20a307e134d679a9389e92b21259ebdeeb0a43e0e"
+  }
+}

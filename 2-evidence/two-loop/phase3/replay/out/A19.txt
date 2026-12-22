@@ -1,0 +1,14 @@
+$ cd loop/two-loop-A/work && <python3.12> -B -X utf8 A0019_verify.py
+# exit 1, 0.4 s
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<phase3>/loop/two-loop-A/work/A0019_verify.py", line 239, in <module>
+    result=check()
+           ^^^^^^^
+  File "<phase3>/loop/two-loop-A/work/A0019_verify.py", line 193, in check
+    assert files==data('manifest'),'input or receipt hash mismatch'
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: input or receipt hash mismatch
+

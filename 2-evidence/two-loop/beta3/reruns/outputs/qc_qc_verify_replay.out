@@ -1,0 +1,44 @@
+MANIFEST.sha256 155 file digests OK
+seals/r01.sha256 17 file digests OK
+seals/r02.sha256 13 file digests OK
+seals/r03.sha256 15 file digests OK
+seals/r04.sha256 20 file digests OK
+seals/r05.sha256 28 file digests OK
+seals/r06.sha256 24 file digests OK
+seals/r07.sha256 21 file digests OK
+PASS r01/measure/checks.py
+PASS r01/normalization/ce.py
+PASS r01/normalization/singular.py
+PASS r01/transport/cycle.py
+PASS r02/physical-review/ce_check.py
+PASS r02/physical-review/contact.py
+PASS r02/ward-review/quartet.py
+PASS r03/chart/source.py
+PASS r03/lorentz/check.py
+PASS r03/units/real.py
+PASS r04/common/checks.py
+PASS r04/fiber-review/check.py
+PASS r04/rereality/phase.py
+PASS r04/source-check/degrees.py
+PASS r04/source-check/full.py
+PASS r05/classical/check.py
+PASS r05/controller/physical.py
+PASS r05/ct-review/check.py
+PASS r05/direct-review/source.py
+PASS r05/real-frame/check.py
+PASS r05/real-scattering/scattering.py
+PASS r05/real-scattering/ward.py
+PASS r05/test-review/check.py
+PASS r06/controller/orbits.py
+PASS r06/noether/check.py
+PASS r06/noether/counts.py
+PASS r06/noether/higher.cpp
+PASS r06/noether-review/signed.py
+PASS r06/source/check.py
+PASS r07/controller/anchors.py
+PASS r07/coverage/all.cpp
+PASS r07/coverage/count.py
+PASS r07/fermions/independent.cpp
+PASS r07/quintic/rank.py
+PASS r07/quintic/real.py
+Replayed 35 checks.

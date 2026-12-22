@@ -1,0 +1,27 @@
+{
+  "CPU_seconds": 6.8125,
+  "Weyl_Galois_orbits": 678,
+  "cyclic_order": 53,
+  "finite_weight12_parent_ceiling": 185165840,
+  "finite_weight6_parent_ceiling": 50,
+  "four_point_weight6_component_ceiling": 5,
+  "parent_jet_cutoff": 13,
+  "rank_ceiling_for_binary_nuisance_modulo_ambient_boundaries": 9258292000,
+  "weight12_arity_4_5_6_counts_scalar_control_BB_FF": [
+    [
+      8,
+      8,
+      0
+    ],
+    [
+      330,
+      8520,
+      0
+    ],
+    [
+      6435,
+      11095095,
+      12041040
+    ]
+  ]
+}

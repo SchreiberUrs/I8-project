@@ -1,0 +1,12 @@
+{
+  "from_shared_mixed_Hessians_seconds": 8.48814220004715,
+  "from_shared_spinor_trees_seconds": 40.215791499998886,
+  "stages_seconds": {
+    "both_cartesian_normal_traces": 6.778610900044441,
+    "complete_two_mixed_Hessians": 22.85996879998129,
+    "frame_and_flat_Pauli_input": 8.867680499970447,
+    "shared_periods_and_signed_sum": 1.709531300002709,
+    "stationary_curved_spinor_currents": 20.334216599992942
+  },
+  "wall_seconds": 60.56029019999551
+}

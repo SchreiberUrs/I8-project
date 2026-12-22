@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "complete_signed_assignments": 96,
+      "finite_ambient_minus_plane_over_pi": {
+        "fixed": "0",
+        "one": "663615045442987958674139381410223557/71869049366400",
+        "three_halves": "663615045442987958674139381410223557/31941799718400",
+        "two": "663615045442987958674139381410223557/17967262341600"
+      },
+      "momentum_rank": 4,
+      "virtual_indices": [
+        66,
+        66,
+        165
+      ]
+    },
+    {
+      "complete_signed_assignments": 96,
+      "finite_ambient_minus_plane_over_pi": {
+        "fixed": "0",
+        "one": "122356694143630237041853890737611699856583/985858016",
+        "three_halves": "1101210247292672133376685016638505298709247/3943432064",
+        "two": "122356694143630237041853890737611699856583/246464504"
+      },
+      "momentum_rank": 8,
+      "virtual_indices": [
+        66,
+        66,
+        165
+      ]
+    }
+  ],
+  "metric_pole_factor_over_pi": "-1/23956349788800",
+  "normal_dimension": 2,
+  "normalization": "Strips the common Pauli action, identical-line factor and measure as in B19. The finite differences are in units of pi.",
+  "scheme": "Common scalar determinant and common strict pole. Plane Gaussian second moment is K*(g-2*epsilon*h/N) plus unchanged mean product.",
+  "scope": "Every diagram of this CJS Pauli pair with H,H,C free internal lines and all five external metrics assigned to the vertices."
+}

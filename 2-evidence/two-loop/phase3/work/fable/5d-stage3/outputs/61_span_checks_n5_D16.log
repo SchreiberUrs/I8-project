@@ -1,0 +1,12 @@
+n = 5, D0 = 16, R-charge 0
+(a) convention independence
+  ghost None (0, 0, 1, 2, 2): monomials 708 / 708, rank A = 81, rank B = 81, rank [A | B] = 81   same space
+  ghost None (0, 1, 1, 1, 2): monomials 6407 / 6407, rank A = 186, rank B = 186, rank [A | B] = 186   same space
+  ghost None (1, 1, 1, 1, 1): monomials 58960 / 58960, rank A = 43, rank B = 43, rank [A | B] = 43   same space
+  ghost 0    (0, 0, 2, 2, 2): monomials 3300 / 3300, rank A = 94, rank B = 94, rank [A | B] = 94   same space
+  ghost 0    (0, 1, 1, 2, 2): monomials 29098 / 29098, rank A = 959, rank B = 959, rank [A | B] = 959   same space
+  ghost 0    (1, 1, 1, 1, 2): monomials 264292 / 264292, rank A = 570, rank B = 570, rank [A | B] = 570   same space
+  ghost 1    (0, 0, 0, 2, 2): monomials 3300 / 3300, rank A = 94, rank B = 94, rank [A | B] = 94   same space
+  ghost 1    (0, 0, 1, 1, 2): monomials 29098 / 29098, rank A = 959, rank B = 959, rank [A | B] = 959   same space
+  ghost 1    (0, 1, 1, 1, 1): monomials 264292 / 264292, rank A = 570, rank B = 570, rank [A | B] = 570   same space
+ALL CHECKS PASSED

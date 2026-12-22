@@ -1,0 +1,53 @@
+\section{Decisive tests and their cost}\label{sec:tests}
+
+\subsection{What a measurement has to deliver}
+A quantum read decides something only if it is taken on a row that annihilates all admissible boundaries, including those of lower-order changes, and has a known nonzero value on \(O\). For any such row \(f\) a complete report consists of the signed classical value \(f(O)\), the lower annihilator, the inventory of contracted kernels, and a single-worker benchmark. The cost of a row is \(\sum_gm_gt_g\) plus assembly, lower transport and pole lift, where \(m_g\) counts distinct topology--numerator--moment combinations in family \(g\) and \(t_g\) is its benchmark. For a finite catalog of kernels with response columns \(Q\), a paid subset \(S\) suffices precisely when \(o\notin\operatorname{im}[M\mid Q_{S^c}]\) \stL\ (TWO-LOOP-PROOFS, \S``What a quantum read costs'').
+
+\subsection{The seven-field pilot}\label{sec:pilot}
+\stL\ Before Proposition~\ref{prop:blind} was known, track A specified and priced the seven-field pilot (A5, A6). One sparse single-Gram component of a mixed seven-Hessian CJS graph in the compulsory lower normal block took 163.14 CPU-seconds. With ideal sharing and twelve logical processors one routing family needed 32.7 days, and the full source plausibly at least 65 days. An interval/Horner master reduced the isolated kernel by a factor of 435 (0.375 versus 163.14 CPU-seconds, same exact value), and a full degree-eight polynomial (165 Hermite conditions, exact, with an off-grid check) took 255 CPU-seconds, about a factor 105 at polynomial level against an extrapolated old schedule (A7). Completing-square terms are material: 78 of 91 placements are nonzero. Soft insertions are about 7.4 times cheaper than nonsoft ones on a matched product; the raw coordinate count, about \(6.7\times10^4\) per labelled numerator family, drives the cost (A9). Since the pilot is blind (Proposition~\ref{prop:blind}), no cluster time was requested for it.
+
+\subsection{Measuring the guaranteed detector}\label{sec:measure}
+Two prescriptions were proposed for the quantum read on the detector of Theorem~\ref{thm:detector}.
+\begin{enumerate}
+\item \emph{Strict eleven-dimensional proper time} (Theorem~\ref{thm:schwinger}): two theta source-tensor families, existing scalar residues.
+\item \emph{Unmarked normal-Wick prescription} \stL: compute the same strict ordinary ghost-zero graphs in two subtractions, an ambient one and one continuing the two normal loop vectors to \(\nu=2-2\epsilon\) after averaging their directions. Their difference is a specific plane primitive \(\mathcal B_\perp\), whose numerator is the residue of \(2\partial_\nu\mathcal W_\nu|_{\nu=2}\). Under the source, measure and subtraction comparison stated in the memo (S3), the required equation is
+\[
+ (f\,s_9)\,\mathcal B_\perp=-b^3 .
+\]
+For the seven- through ten-wave tests this uses at most 35, 41, 48 and 55 nonconstant normal-tensor multipliers and reuses the Route~U scalar residues. This prescription still requires an ordinary CJS source audit.
+\end{enumerate}
+Track A built the second route on the explicit row of Computation~\ref{comp:B8A12} (A12, \S A12.3). Euler blindness permits ordinary external fields throughout; virtual physical fields and the directed Faddeev--Popov cycle both enter. The complete table of 2,415 unordered dimension-shifted residues \(R_D\) through \(D=55\), covering 801,735 ordered vacuum covariance kernels and 48 nonconstant normal multipliers, was evaluated exactly. A complete short-bubble cancellation, with four anisotropic coefficients summing to \(584/9-8/9-20-44=0\), removes 7,296,065,280 oriented words at the top before any period integration.
+
+\subsection{The price}\label{sec:price}
+\begin{computation}[cost forecast for the direct measurement]\label{comp:price}
+\stL\ For the explicit row of Computation~\ref{comp:B8A12} at its fixed rank-five momentum point, the direct algorithm has the following single-worker costs (A12, \S A12.3).
+
+{\small
+\begin{center}
+\begin{tabular}{@{}lrr@{}}\toprule
+Stage & One worker, s & Kind\\\midrule
+Classical fixed upper payload & \(1.36\times10^3\) & measured\\
+Complete ordered vacuum table & \(4.55\times10^2\) & measured\\
+Lower classical tree currents and inverse & \(6.37\times10^{22}\) & extrapolated\\
+Lower primary variations & \(6.47\times10^{21}\) & extrapolated\\
+Remaining ten-field upper quantum words & \(8.02\times10^{13}\) & extrapolated\\
+Subleading upper quantum words & \(3.78\times10^{17}\) & extrapolated\\
+Lower quantum words, \(\sum_gm_gt_g\) & \(1.97\times10^{32}\) & extrapolated\\
+Lower sampling and classical/boundary matrix entries & \(6.92\times10^{36}\) & extrapolated\\
+Pole or degeneration lift & 0 & ---\\
+Total, including dense first-prime algebra & \(7.61\times10^{48}\) & extrapolated\\\bottomrule
+\end{tabular}
+\end{center}}
+
+The lower family has \(2.553\times10^{24}\) placements and, before pruning, about \(9.30\times10^{30}\) physical and \(5.15\times10^{30}\) directed Faddeev--Popov kernel occurrences. The interpolation dimensions sum to about \(9.46\times10^{19}\) local-primary and \(1.92\times10^{16}\) rigid rows; the complete lower calibration matrix has certified rank between \(1.1006088\times10^{19}\) and \(1.1006708\times10^{19}\). A single dense eight-byte square at the lower endpoint would occupy about \(9.7\times10^{38}\) bytes.
+\end{computation}
+
+\begin{remark}[how to read these numbers]
+The large entries are extrapolations of the specified implementations from measured kernels (for example 223.6 seconds for the complete 1,848-product physical word on the actual upper, 5.97 seconds for one rank-eight twelve-edge numerator at one loop point). They are not lower bounds on the cost of measuring this row: adjoint zeros, reuse between probes and the minimal support of this particular target are undetermined, and the rank bound applies to the complete calibration matrix, not to the target. Following the strategy audit, we do not quote an end-to-end measured cost. The bottleneck is the correction for lower-order data, not the top two-loop graphs. The conclusion is limited to the methods priced: the measurement cannot be carried out by this route on a single machine or on a \(10^3\)-core cluster.
+\end{remark}
+
+\subsection{A bounded attempt at a structural shortcut}\label{sec:shortcut}
+After the price above, one bounded attempt was authorized to change the cost by many orders of magnitude (INSTR-A-0013, issued 19 Nov 15:20Z, hard budget eight hours). Its two candidate mechanisms are a target-specific sparse lower calibration, obtained by moving the row \(f\) down through the classical recursion, and identities that sum whole graph families (background-field or heat-kernel evaluation of the local breaking on the needed lower jets, the strict Schwinger identity on generating functions, the plane primitive \(\mathcal B_\perp\), or the degeneration rows of a classical plane primitive from B-0009). A supporting result is already available: converting the calibrated row to simple-pole rows needs no additional full-size BV or counterterm solve, and splits into reusable rational blocks of rank at most 3,019 per representation for the A12 field support (NOTE-B-0009-35, \stL).
+
+\subsubsection*{Placeholder: outcome of A-0013.}
+\noindent\fbox{\parbox{0.95\linewidth}{\small \textbf{[To be completed when REPORT-A-0013 is filed.]} Record the verdict in the three-way form of the instruction: (a) feasible within one to two CPU-days or within days on a \(10^3\)-core cluster, with the plan (no full run has been authorized); (b) improved but still infeasible, with the new bound; (c) no shortcut found, with the precise obstruction. Give the certified support bound or exact zeros for whole lower families (A13.1), the status of any family-summing identity (A13.2), and the measured benchmark and forecast (A13.3). Status: single agent until audited. If the verdict is (a), \S\ref{sec:remains} and the abstract must be revised; if (b) or (c), add the negative result to \S\ref{sec:price}.}}

@@ -1,0 +1,8 @@
+Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.
+projected quotient kernels d=0,1,2,3: 0,0,7,0; other small-leg generic rank 7
+Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.
+extra slots 0 dims [40, 184, 410] Q ranks [34, 149] H 1
+Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.
+extra slots 1 dims [40, 188, 436] Q ranks [34, 153] H 1
+Pfaffian closure and decomposability checked. All 324 nonzero one-flavour sewn coefficients matched with fixed sign.
+extra slots 2 dims [40, 192, 462] Q ranks [34, 157] H 1

@@ -1,0 +1,17 @@
+# Seven-wave (2,2) pair representative has a genuine double volume pole
+
+**Result.** In the fixed-six-plane seven-field order-three (2,2) component, the 09:24 pair representative has pole order exactly two along the generic oriented-volume divisor V=0. The cleared value and its first derivative have now been evaluated on three transverse spin-frame families. This measures the chosen representative. A global homogeneous weight-32 contact could still cancel its two normal coefficients. This calculation imposes no condition on the physical seed c.
+
+**Construction and checks.** Use seven conserved simple bivectors u_i wedge (v_i+z w_i), enforcing the common five-plane equation only at z=0. For each leg the right spinors are a common covector annihilating u_i,v_i,w_i and a second covector linear in z, obtained from the dual bivector. Both chiralities satisfy conservation and the legwise duality identity. Choose the left coisotropic four-flag and right isotropic two-flag by symplectic elimination with unit pivots. Evaluate V^2 times the sum of all 21 pair terms using the undivided adjugate for both cubic insertions and fraction-free determinants. Each physical denominator is a unit. The polynomial triple lift contributes zero to both cleared coefficients. Calculations at z=0 and z=1009 modulo 1009 squared determine the directional derivative modulo 1009. The linear constraints on v have the exact single dependence given by conservation paired with the five-plane normal. Unit pivots and free variables lift these families and flag choices locally to characteristic zero. The nonzero evaluations certify failure of divisibility by V for the cleared numerator. The determinant construction gave the upper bound of two.
+
+| Frame seed | dV/dz | Cleared value | d(cleared)/dz | d(cleared)/dV along this family |
+|---|---:|---:|---:|---:|
+|761|141|683|315|496|
+|762|400|364|900|759|
+|763|826|691|763|266|
+
+All entries are modulo 1009. The last column includes motion of momenta and detectors along that specified family. It is not a trivialization-independent derivative. These are sample restrictions of the jet, not a reconstruction of the contact.
+
+**Evidence.** Replay work/seven_square_volume_jets.py with the project Python. work/seven-square-volume-jets.json stores all 63 individual leading channel values and the three summed jets. work/seven_square_gram_chart.py implements both the rational chart and its denominator-cleared form. The 09:24, 09:15 and 09:05 handoffs give the full construction, physical pair reads and globally regular triple part. The 02:02 handoff covers the first global six-field obstruction; the full seven-field lift and all-order induction remain open.
+
+**Next.** Factor the adjugate reference at a smooth rank-five point into its common normal and its scalar dependence on the leg. Compute the scalar mass factor in each diagonal endpoint. Use the factorization to produce a polynomial expression for the leading symbol and seek its lift to a six-plane weight-32 homogeneous contact. Its first normal coefficient must then be checked. In parallel mathematical routes, the (2,1,1) marked chart and the central sector remain open. Read 00-RESUME-I8-ON-THIS-COMPUTER.md for paths. Next fixed checkpoint 12:38:07 UTC.

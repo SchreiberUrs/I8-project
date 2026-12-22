@@ -1,0 +1,143 @@
+$ cd work/two-loop-strategy && <python3.12> -B -X utf8 verify_strategy.py
+# exit 0, 0.1 s
+--- stdout ---
+{
+  "lower_image": {
+    "3321_first": [
+      0,
+      4704,
+      0,
+      0
+    ],
+    "3210_first": [
+      0,
+      0,
+      12712,
+      0
+    ],
+    "det_mod_65537": 27504,
+    "receipts_sha256": [
+      "d099e69c5fcc7e7cea3cde1b20369dd57f608d054d16117a565ce359b8151aa3",
+      "0b2779a38570f99344ccf60c8a20d7ae7ed794f8d652fe083528cfcf1e2cb203"
+    ]
+  },
+  "seven_rows": {
+    "field": 65537,
+    "four_minor": 12604,
+    "all_B_minor": 27190,
+    "full_reference_with_two_3111_labels": [
+      88,
+      65217,
+      37587,
+      42988,
+      3900,
+      11021,
+      65501,
+      6018,
+      19679
+    ],
+    "seven_row_fill_mod_p": [
+      0,
+      57735,
+      44664,
+      26304,
+      41908,
+      0,
+      0,
+      0
+    ],
+    "all_minimal_fill_mod_p": {
+      "numerator": [
+        0,
+        12,
+        2,
+        8,
+        0,
+        -5,
+        0,
+        -8
+      ],
+      "denominator": 504
+    },
+    "rational_3330_pieces": [
+      0,
+      0,
+      -36
+    ]
+  },
+  "nine_rational": {
+    "rational_minimal_ranks": [
+      4,
+      4
+    ],
+    "free_sextic_coordinates": [
+      0,
+      5,
+      6,
+      7
+    ],
+    "nullspace": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "219/64",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-337/224",
+        "2/7",
+        "2/7",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-337/448",
+        "8/7",
+        "-6/7",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "partial_raised_mark_h0_adjustment": "41/364"
+  },
+  "classical": {
+    "samples": 262,
+    "nonzero_coordinates": 231,
+    "residue_mod_1009": 950,
+    "conditional_loop_unit_targets": {
+      "1009": 38,
+      "1013": 454,
+      "65537": 50582
+    },
+    "signed_sha256": "c406634df10698e96a124fabbbd43597836eec2ec05fb922325782b814a839b1"
+  },
+  "Gram": {
+    "rank_one_lift_max_degree": 12,
+    "two_by_two_gram": "11",
+    "normalized_first_order_factor": "-1/2",
+    "toy_defect_over_pi": "1/2993760"
+  }
+}
+
+--- stderr ---
+

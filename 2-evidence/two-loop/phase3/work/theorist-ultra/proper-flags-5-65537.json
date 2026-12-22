@@ -1,0 +1,174 @@
+{
+  "inputs": {
+    "proper_cut_flags.py": "88039b12af5739fb2647ff261486ea58198f907fcde5b2b7b1bd5efab5dccc14",
+    "proper_cut_coverage.py": "334943349985365329b0ea5f46c5dfba9d804760597cd8eeddd791e1a7269b34"
+  },
+  "prime": 65537,
+  "n": 5,
+  "collisions": [
+    {
+      "skeleton": [
+        0,
+        0,
+        [
+          [],
+          [
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      "kind": "three",
+      "details": {
+        "candidates": 3,
+        "rank": 3,
+        "components": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "skeleton": [
+        0,
+        0,
+        [
+          [],
+          [
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      ],
+      "kind": "three",
+      "details": {
+        "candidates": 3,
+        "rank": 3,
+        "components": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "skeleton": [
+        0,
+        0,
+        [
+          [],
+          [
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ]
+      ],
+      "kind": "three",
+      "details": {
+        "candidates": 3,
+        "rank": 3,
+        "components": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "skeleton": [
+        0,
+        0,
+        [
+          [],
+          [
+            1
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "kind": "three",
+      "details": {
+        "candidates": 3,
+        "rank": 3,
+        "components": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "skeleton": [
+        0,
+        0,
+        [
+          [],
+          [
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      ],
+      "kind": "three",
+      "details": {
+        "candidates": 3,
+        "rank": 3,
+        "components": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            4
+          ]
+        ]
+      }
+    }
+  ]
+}

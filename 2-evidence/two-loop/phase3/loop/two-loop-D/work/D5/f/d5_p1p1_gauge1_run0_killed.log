@@ -1,0 +1,12 @@
+setup 36s
+x|y|None deg 4 index [1, 0, 0, 1, 1] terms 98 maxbits 24 62s
+x|A|None deg 6 index [1, 1, 0, 1, 1] terms 523 maxbits 30 136s
+x|B|None deg 6 index [1, 0, 1, 1, 1] terms 499 maxbits 31 215s
+x|C|None deg 6 index [1, 0, 1, 1, 1] terms 312 maxbits 23 373s
+y|x|None deg 4 index [0, 1, 1, 0, 1] terms 82 maxbits 24 410s
+y|A|None deg 6 index [1, 1, 1, 0, 1] terms 367 maxbits 30 515s
+y|B|None deg 6 index [0, 1, 1, 1, 1] terms 597 maxbits 31 637s
+y|C|None deg 6 index [0, 1, 1, 1, 1] terms 360 maxbits 24 814s
+A|x|None deg 6 index [1, 1, 1, 0, 1] terms 368 maxbits 30 878s
+A|y|None deg 6 index [1, 1, 0, 1, 1] terms 522 maxbits 30 959s
+A|A|(1, 2) deg 8 index [1, 2, 0, 1, 1] terms 1509 maxbits 39 1165s

@@ -1,0 +1,43 @@
+{
+  "script_sha256": "c31e416b0a2727211181bc4dc21f273b7ef09f269faba316f824cbceb9221bec",
+  "checks": [
+    {
+      "p": [
+        1,
+        -1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        -1
+      ],
+      "q": 12,
+      "order": 392,
+      "inverse_denominator": 144,
+      "two_sided": true
+    },
+    {
+      "p": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": 1,
+      "order": 392,
+      "inverse_denominator": 1,
+      "two_sided": true
+    }
+  ]
+}

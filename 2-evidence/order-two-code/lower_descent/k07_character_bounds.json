@@ -1,0 +1,167 @@
+{
+  "status": "PASS_EXACT_CHARACTER_COUNTS",
+  "spaces": {
+    "k07_D2rho": {
+      "dimension": 0,
+      "split": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "k07_Wrho": {
+      "dimension": 1,
+      "split": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "k07_DFrho": {
+      "dimension": 0,
+      "split": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "k07_FDrho": {
+      "dimension": 0,
+      "split": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "k07_F2rho": {
+      "dimension": 3,
+      "split": [
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    "m06_F3": {
+      "dimension": 0,
+      "split": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "m15_F2rho": {
+      "dimension": 103,
+      "split": [
+        2,
+        47,
+        54
+      ]
+    },
+    "k16_Frho2": {
+      "dimension": 156,
+      "split": [
+        0,
+        24,
+        106,
+        26
+      ]
+    },
+    "k16_F2W": {
+      "dimension": 30,
+      "split": [
+        0,
+        3,
+        24,
+        3
+      ]
+    },
+    "k16_F2DF": {
+      "dimension": 66,
+      "split": [
+        0,
+        14,
+        40,
+        12
+      ]
+    },
+    "equation_rho3": {
+      "dimension": 65,
+      "split": [
+        0,
+        0,
+        28,
+        37
+      ]
+    },
+    "equation_FW_rho": {
+      "dimension": 87,
+      "split": [
+        0,
+        0,
+        35,
+        52
+      ]
+    },
+    "equation_FDF_rho": {
+      "dimension": 166,
+      "split": [
+        0,
+        5,
+        78,
+        83
+      ]
+    },
+    "equation_F2Drho": {
+      "dimension": 66,
+      "split": [
+        0,
+        2,
+        29,
+        35
+      ]
+    },
+    "closure_Frho2": {
+      "dimension": 3,
+      "split": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    "closure_F2DF": {
+      "dimension": 0,
+      "split": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "closure_F2W": {
+      "dimension": 2,
+      "split": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  "engineering_dimension": "7/2 for k07; dim F=1, rho=3/2, W=2, D=1",
+  "jet_assumption": "Classical independent on-shell irreducible symmetrized jets; nonlinear commutators reduce into higher field degree.",
+  "cubic_k16_dimension": 252,
+  "cubic_m15_dimension": 103,
+  "cubic_equation_dimension": 384,
+  "caution": "Counts alone do not determine any differential or prove cohomology vanishing.",
+  "seconds": 0.8656301498413086
+}

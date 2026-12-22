@@ -1,0 +1,38 @@
+{
+  "missing_coordinate": 3,
+  "canonical_gradient_F": [
+    0,
+    0,
+    1
+  ],
+  "canonical_hessian_F": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "possible_degree_profiles": 17,
+  "unisolvent_sites": 2162,
+  "support_blocks": 1992,
+  "methods": {
+    "0": 1298,
+    "4": 480,
+    "3": 288,
+    "5": 80,
+    "7": 16
+  },
+  "full_raw_integer_row_stream": "76ccd768ae338f3c98bbcccad8e0e071e382577ba1a30d16710d3daf99b82c42",
+  "shared_relation_sha256": "bb6600c579e372bc4dd60ed187ac60175d591f7c9dc0fb7b5650be0fa2a4c91f",
+  "seconds": 129.7
+}

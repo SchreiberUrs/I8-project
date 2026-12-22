@@ -1,0 +1,1045 @@
+{
+ "scaling": "S'': lambda,lambdabar->s, r->s^2, theta,x fixed; w,wbar->1/s, d/dr->1/s^2",
+ "factor_table": {
+  "b0: eta^-1 (lb g lb)(l g g D) d": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "b1a: eta^-2 L1 (l g D)(l g D)": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "b1b: eta^-2 L1 (l g5 l) N d": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "b1c: eta^-2 L1 (l g5 l) N d (trace part)": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "b2a: eta^-3 L2 (l g5 l)(l g3 D) N": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "b2b: eta^-3 L2 [(l g5 l) eta_..](l g D) N": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "b3: eta^-4 L3 (l g5 l)[(l g5 l)eta_..]{N,N}": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "R0: eta^-1 (lb g lb) d": {
+   "D": -2,
+   "ghost": -2,
+   "beta_plus_rho": 0
+  },
+  "R1: eta^-2 L1 (l g3 D)": {
+   "D": -2,
+   "ghost": -2,
+   "beta_plus_rho": 0
+  },
+  "R2: eta^-3 L2 [(l g5 l) eta](N)": {
+   "D": -2,
+   "ghost": -2,
+   "beta_plus_rho": 0
+  },
+  "T: eta^-3 (lb g lb)(lb r)(r r) N": {
+   "D": -3,
+   "ghost": -3,
+   "beta_plus_rho": 0
+  },
+  "B = (l g_ab l)": {
+   "D": 2,
+   "ghost": 2,
+   "beta_plus_rho": 0
+  },
+  "V3 = B R R": {
+   "D": -2,
+   "ghost": -2,
+   "beta_plus_rho": 0
+  },
+  "V4 = B T R R": {
+   "D": -5,
+   "ghost": -5,
+   "beta_plus_rho": 0
+  },
+  "Q rho = rho'(xi) (lambda r)": {
+   "D": 1,
+   "ghost": 1,
+   "beta_plus_rho": 0
+  },
+  "J = [Q,E_0]: r d/dlbar": {
+   "D": 1,
+   "ghost": 1,
+   "beta_plus_rho": 0
+  },
+  "nonminimal regulator xi = l lb": {
+   "D": 2,
+   "ghost": 0,
+   "beta_plus_rho": 1
+  },
+  "nonminimal regulator r theta": {
+   "D": 2,
+   "ghost": 0,
+   "beta_plus_rho": 1
+  },
+  "CK loop regulator (l D) S": {
+   "D": 0,
+   "ghost": 0,
+   "beta_plus_rho": 0
+  },
+  "CK loop regulator N (r s)": {
+   "D": 0,
+   "ghost": 0,
+   "beta_plus_rho": 0
+  },
+  "CK loop regulator N Nbar": {
+   "D": 0,
+   "ghost": 0,
+   "beta_plus_rho": 0
+  },
+  "CK loop measure lambda^7 d^9 D^I (eq. 3.13)": {
+   "D": 7,
+   "ghost": 7,
+   "beta_plus_rho": 0
+  },
+  "external physical (lambda^3)": {
+   "D": 3,
+   "ghost": 3,
+   "beta_plus_rho": 0
+  },
+  "external gauge parameter (lambda^2)": {
+   "D": 2,
+   "ghost": 2,
+   "beta_plus_rho": 0
+  },
+  "h_0": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_1": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_2": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_3": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_4": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_5": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_6": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_7": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_8": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_9": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_10": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_11": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_12": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_13": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_14": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_15": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_16": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_17": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_18": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_19": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_20": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_21": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  },
+  "h_22": {
+   "D": -1,
+   "ghost": -1,
+   "beta_plus_rho": 0
+  }
+ },
+ "kernels_and_Ward_objects_with_D_equal_ghost": {
+  "checked": 45,
+  "violations": []
+ },
+ "measure_weight_total": -7,
+ "calibrations": {
+  "10D_BN_pole_bound": {
+   "W": -3,
+   "exponents": [
+    [
+     9,
+     4
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     -2
+    ]
+   ],
+   "largest_convergent_k": 10
+  },
+  "11D_xi_bound": {
+   "W": -7,
+   "exponents": [
+    [
+     21,
+     4
+    ],
+    [
+     22,
+     2
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     24,
+     -2
+    ]
+   ],
+   "largest_convergent_k": 22
+  },
+  "CK_amplitude_apex_exponent_vs_operator_r": [
+   [
+    0,
+    46
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    22,
+    2
+   ],
+   [
+    23,
+    0
+   ]
+  ]
+ },
+ "shell_m18_k6": {
+  "rows": [
+   {
+    "m": 0,
+    "n": 15,
+    "theta_total": 32,
+    "exponent": 0,
+    "ghost_total": 0
+   },
+   {
+    "m": 1,
+    "n": 14,
+    "theta_total": 32,
+    "exponent": 2,
+    "ghost_total": 0
+   },
+   {
+    "m": 2,
+    "n": 13,
+    "theta_total": 32,
+    "exponent": 4,
+    "ghost_total": 0
+   },
+   {
+    "m": 3,
+    "n": 12,
+    "theta_total": 32,
+    "exponent": 6,
+    "ghost_total": 0
+   },
+   {
+    "m": 4,
+    "n": 11,
+    "theta_total": 32,
+    "exponent": 8,
+    "ghost_total": 0
+   },
+   {
+    "m": 5,
+    "n": 10,
+    "theta_total": 32,
+    "exponent": 10,
+    "ghost_total": 0
+   },
+   {
+    "m": 6,
+    "n": 9,
+    "theta_total": 32,
+    "exponent": 12,
+    "ghost_total": 0
+   },
+   {
+    "m": 7,
+    "n": 8,
+    "theta_total": 32,
+    "exponent": 14,
+    "ghost_total": 0
+   },
+   {
+    "m": 8,
+    "n": 7,
+    "theta_total": 32,
+    "exponent": 16,
+    "ghost_total": 0
+   },
+   {
+    "m": 9,
+    "n": 6,
+    "theta_total": 32,
+    "exponent": 18,
+    "ghost_total": 0
+   },
+   {
+    "m": 10,
+    "n": 5,
+    "theta_total": 32,
+    "exponent": 20,
+    "ghost_total": 0
+   },
+   {
+    "m": 11,
+    "n": 4,
+    "theta_total": 32,
+    "exponent": 22,
+    "ghost_total": 0
+   },
+   {
+    "m": 12,
+    "n": 3,
+    "theta_total": 32,
+    "exponent": 24,
+    "ghost_total": 0
+   },
+   {
+    "m": 13,
+    "n": 2,
+    "theta_total": 32,
+    "exponent": 26,
+    "ghost_total": 0
+   },
+   {
+    "m": 14,
+    "n": 1,
+    "theta_total": 32,
+    "exponent": 28,
+    "ghost_total": 0
+   },
+   {
+    "m": 15,
+    "n": 0,
+    "theta_total": 32,
+    "exponent": 30,
+    "ghost_total": 0
+   }
+  ],
+  "critical": [
+   {
+    "m": 0,
+    "n": 15,
+    "theta_total": 32,
+    "exponent": 0,
+    "ghost_total": 0
+   }
+  ]
+ },
+ "shell_min_exponent_by_word_r_degree": {
+  "0": 0,
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0,
+  "6": 0,
+  "7": 0,
+  "8": 0,
+  "9": 0,
+  "10": 0,
+  "11": 0,
+  "12": 0,
+  "13": 0,
+  "14": 0,
+  "15": 0,
+  "16": 0,
+  "17": 0,
+  "18": 0,
+  "19": 0,
+  "20": 0,
+  "21": 0
+ },
+ "shell_min_exponent_with_CK_loop_regulator_factors": 0,
+ "graph_ghost_counts": [
+  {
+   "n": 4,
+   "L": 0,
+   "quartic": 0,
+   "cubic": 2,
+   "propagators": 1,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 4,
+   "L": 0,
+   "quartic": 0,
+   "cubic": 2,
+   "propagators": 1,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 4,
+   "L": 0,
+   "quartic": 1,
+   "cubic": 0,
+   "propagators": 0,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 4,
+   "L": 0,
+   "quartic": 1,
+   "cubic": 0,
+   "propagators": 0,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 4,
+   "L": 1,
+   "quartic": 0,
+   "cubic": 4,
+   "propagators": 4,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 4,
+   "L": 1,
+   "quartic": 0,
+   "cubic": 4,
+   "propagators": 4,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 4,
+   "L": 1,
+   "quartic": 1,
+   "cubic": 2,
+   "propagators": 3,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 4,
+   "L": 1,
+   "quartic": 1,
+   "cubic": 2,
+   "propagators": 3,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 4,
+   "L": 2,
+   "quartic": 0,
+   "cubic": 6,
+   "propagators": 7,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 4,
+   "L": 2,
+   "quartic": 0,
+   "cubic": 6,
+   "propagators": 7,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 4,
+   "L": 2,
+   "quartic": 1,
+   "cubic": 4,
+   "propagators": 6,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 4,
+   "L": 2,
+   "quartic": 1,
+   "cubic": 4,
+   "propagators": 6,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 4,
+   "L": 3,
+   "quartic": 0,
+   "cubic": 8,
+   "propagators": 10,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 4,
+   "L": 3,
+   "quartic": 0,
+   "cubic": 8,
+   "propagators": 10,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 4,
+   "L": 3,
+   "quartic": 1,
+   "cubic": 6,
+   "propagators": 9,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 4,
+   "L": 3,
+   "quartic": 1,
+   "cubic": 6,
+   "propagators": 9,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 5,
+   "L": 0,
+   "quartic": 0,
+   "cubic": 3,
+   "propagators": 2,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 5,
+   "L": 0,
+   "quartic": 0,
+   "cubic": 3,
+   "propagators": 2,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 5,
+   "L": 0,
+   "quartic": 1,
+   "cubic": 1,
+   "propagators": 1,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 5,
+   "L": 0,
+   "quartic": 1,
+   "cubic": 1,
+   "propagators": 1,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 5,
+   "L": 1,
+   "quartic": 0,
+   "cubic": 5,
+   "propagators": 5,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 5,
+   "L": 1,
+   "quartic": 0,
+   "cubic": 5,
+   "propagators": 5,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 5,
+   "L": 1,
+   "quartic": 1,
+   "cubic": 3,
+   "propagators": 4,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 5,
+   "L": 1,
+   "quartic": 1,
+   "cubic": 3,
+   "propagators": 4,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 5,
+   "L": 2,
+   "quartic": 0,
+   "cubic": 7,
+   "propagators": 8,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 5,
+   "L": 2,
+   "quartic": 0,
+   "cubic": 7,
+   "propagators": 8,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 5,
+   "L": 2,
+   "quartic": 1,
+   "cubic": 5,
+   "propagators": 7,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 5,
+   "L": 2,
+   "quartic": 1,
+   "cubic": 5,
+   "propagators": 7,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 5,
+   "L": 3,
+   "quartic": 0,
+   "cubic": 9,
+   "propagators": 11,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 5,
+   "L": 3,
+   "quartic": 0,
+   "cubic": 9,
+   "propagators": 11,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 5,
+   "L": 3,
+   "quartic": 1,
+   "cubic": 7,
+   "propagators": 10,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 5,
+   "L": 3,
+   "quartic": 1,
+   "cubic": 7,
+   "propagators": 10,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 10,
+   "L": 0,
+   "quartic": 0,
+   "cubic": 8,
+   "propagators": 7,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 10,
+   "L": 0,
+   "quartic": 0,
+   "cubic": 8,
+   "propagators": 7,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 10,
+   "L": 0,
+   "quartic": 1,
+   "cubic": 6,
+   "propagators": 6,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 10,
+   "L": 0,
+   "quartic": 1,
+   "cubic": 6,
+   "propagators": 6,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 10,
+   "L": 1,
+   "quartic": 0,
+   "cubic": 10,
+   "propagators": 10,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 10,
+   "L": 1,
+   "quartic": 0,
+   "cubic": 10,
+   "propagators": 10,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 10,
+   "L": 1,
+   "quartic": 1,
+   "cubic": 8,
+   "propagators": 9,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 10,
+   "L": 1,
+   "quartic": 1,
+   "cubic": 8,
+   "propagators": 9,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 10,
+   "L": 2,
+   "quartic": 0,
+   "cubic": 12,
+   "propagators": 13,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 10,
+   "L": 2,
+   "quartic": 0,
+   "cubic": 12,
+   "propagators": 13,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 10,
+   "L": 2,
+   "quartic": 1,
+   "cubic": 10,
+   "propagators": 12,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 10,
+   "L": 2,
+   "quartic": 1,
+   "cubic": 10,
+   "propagators": 12,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 10,
+   "L": 3,
+   "quartic": 0,
+   "cubic": 14,
+   "propagators": 16,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 10,
+   "L": 3,
+   "quartic": 0,
+   "cubic": 14,
+   "propagators": 16,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 10,
+   "L": 3,
+   "quartic": 1,
+   "cubic": 12,
+   "propagators": 15,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 10,
+   "L": 3,
+   "quartic": 1,
+   "cubic": 12,
+   "propagators": 15,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 11,
+   "L": 0,
+   "quartic": 0,
+   "cubic": 9,
+   "propagators": 8,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 11,
+   "L": 0,
+   "quartic": 0,
+   "cubic": 9,
+   "propagators": 8,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 11,
+   "L": 0,
+   "quartic": 1,
+   "cubic": 7,
+   "propagators": 7,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 11,
+   "L": 0,
+   "quartic": 1,
+   "cubic": 7,
+   "propagators": 7,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 11,
+   "L": 1,
+   "quartic": 0,
+   "cubic": 11,
+   "propagators": 11,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 11,
+   "L": 1,
+   "quartic": 0,
+   "cubic": 11,
+   "propagators": 11,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 11,
+   "L": 1,
+   "quartic": 1,
+   "cubic": 9,
+   "propagators": 10,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 11,
+   "L": 1,
+   "quartic": 1,
+   "cubic": 9,
+   "propagators": 10,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 11,
+   "L": 2,
+   "quartic": 0,
+   "cubic": 13,
+   "propagators": 14,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 11,
+   "L": 2,
+   "quartic": 0,
+   "cubic": 13,
+   "propagators": 14,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 11,
+   "L": 2,
+   "quartic": 1,
+   "cubic": 11,
+   "propagators": 13,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 11,
+   "L": 2,
+   "quartic": 1,
+   "cubic": 11,
+   "propagators": 13,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 11,
+   "L": 3,
+   "quartic": 0,
+   "cubic": 15,
+   "propagators": 17,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 11,
+   "L": 3,
+   "quartic": 0,
+   "cubic": 15,
+   "propagators": 17,
+   "ghost": 6,
+   "D": 6
+  },
+  {
+   "n": 11,
+   "L": 3,
+   "quartic": 1,
+   "cubic": 13,
+   "propagators": 16,
+   "ghost": 7,
+   "D": 7
+  },
+  {
+   "n": 11,
+   "L": 3,
+   "quartic": 1,
+   "cubic": 13,
+   "propagators": 16,
+   "ghost": 6,
+   "D": 6
+  }
+ ],
+ "integrand_ghost_by_number_of_gauge_parameters": {
+  "0": [
+   7
+  ],
+  "1": [
+   6
+  ]
+ }
+}

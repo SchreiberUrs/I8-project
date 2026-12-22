@@ -1,0 +1,86 @@
+{
+  "tested_pairs": 91,
+  "nonzero_per_sector": [
+    21,
+    63,
+    78
+  ],
+  "nonzero_combined_pairs": 78,
+  "sectors": [
+    {
+      "section": "explicit",
+      "value": "-18246527775444296118133444165430400864675006201229088365789589249771424711604121728/22412130937036419754079891199199578840373125",
+      "rows": 314,
+      "beta": 8,
+      "ordered_terms": 36,
+      "cpu_ns": 1468750000,
+      "wall_ns": 1916096800,
+      "peak_RSS_bytes": 127356928,
+      "stage": {
+        "prepare_ns": 18763400,
+        "contractions_ns": 1267685800,
+        "integration_ns": 515722300,
+        "open_polynomial_terms": 170103,
+        "universal_rows": 495,
+        "active_indices": 3
+      }
+    },
+    {
+      "section": "cross",
+      "value": "-62931849817058250602696530762191144555114716677450916005913498029219512839069548295936/987814671049880200661071204604721437389445484375",
+      "rows": 349,
+      "beta": 24,
+      "ordered_terms": 267,
+      "cpu_ns": 4500000000,
+      "wall_ns": 8411401600,
+      "peak_RSS_bytes": 160268288,
+      "stage": {
+        "prepare_ns": 229439300,
+        "contractions_ns": 7604448800,
+        "integration_ns": 549073100,
+        "open_polynomial_terms": 214770,
+        "universal_rows": 495,
+        "active_indices": 3
+      }
+    },
+    {
+      "section": "square",
+      "value": "37321149075776169603501435726038463631797525993609232875675243733098889802687824291257856/186696972828427357924942457670292351666605196546875",
+      "rows": 349,
+      "beta": 54,
+      "ordered_terms": 1033,
+      "cpu_ns": 9796875000,
+      "wall_ns": 20091064200,
+      "peak_RSS_bytes": 184082432,
+      "stage": {
+        "prepare_ns": 521181400,
+        "contractions_ns": 18840169800,
+        "integration_ns": 713138200,
+        "open_polynomial_terms": 241907,
+        "universal_rows": 495,
+        "active_indices": 3
+      }
+    },
+    {
+      "section": "combined",
+      "value": "-126569740051459529176280471838779852212013275240752511426933699023138275970883185052216448/186696972828427357924942457670292351666605196546875",
+      "rows": 349,
+      "beta": 54,
+      "ordered_terms": 1017,
+      "cpu_ns": 11312500000,
+      "wall_ns": 23009800000,
+      "peak_RSS_bytes": 201867264,
+      "stage": {
+        "prepare_ns": 153885700,
+        "contractions_ns": 21930558700,
+        "integration_ns": 893692100,
+        "open_polynomial_terms": 236904,
+        "universal_rows": 495,
+        "active_indices": 3
+      }
+    }
+  ],
+  "cpu_ns": 27234375000,
+  "wall_ns": 53623324000,
+  "peak_RSS_bytes": 201867264
+}

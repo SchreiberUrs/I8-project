@@ -1,0 +1,1012 @@
+{
+  "coupled_upper_scalar_jet_multiplications": 326,
+  "coupled_upper_single_metric": {
+    "angular_sites": 1646492110120,
+    "charged_updates": 1809403911205953364044834379217646080,
+    "common_updates": 1169100488344274691159569401800,
+    "even_signs": 1024,
+    "f": 0,
+    "finite_array_entries": 364476671082,
+    "h": 8,
+    "m": 10,
+    "ordinary_label_values": 21,
+    "ordinary_radial_values": 251,
+    "projective_quadratic_extension": true,
+    "sparse_left_right_jet_schedules": [
+      46410,
+      76176,
+      46410
+    ],
+    "stages": {
+      "charged_inverse_and_Riesz": 3517404936427720066517567438400,
+      "exact_sphere_weights": 4676037592740800,
+      "five_factor_tensor_sews": 1807739054690486873785887748007116800,
+      "packed_polynomial_evaluations": 1465917385509836633097827859824640,
+      "sign_packing": 192553195150875559194788930519040,
+      "terminal_path_arrays": 2868529869350341911459260006400
+    },
+    "t": 0
+  },
+  "models": {
+    "explicit_rational_axes": {
+      "lower": {
+        "prime": "5.283030953E+35",
+        "rational": "4.128712098E+36"
+      },
+      "lower_updates": 1498752396172193699137522952148928465465916460,
+      "maximum_lower_units_and_histogram": [
+        [
+          96320801304435055707748140034758518204,
+          "9,4,2"
+        ],
+        [
+          1518449716735275472376883244214026302908,
+          "9,4,1"
+        ],
+        [
+          1518449716735275472376883244214026302908,
+          "9,4,1"
+        ],
+        [
+          69236520908345448183771723733429522645808,
+          "9,4,0"
+        ]
+      ],
+      "price": {
+        "prime": "2.866098418E+36",
+        "rational": "2.239868613E+37"
+      },
+      "shared_lower_updates": 11470773575422363256713477834961137812,
+      "total_updates": 8130885301746943364364848676976846813645812900,
+      "upper": {
+        "prime": "2.337795323E+36",
+        "rational": "1.826997404E+37"
+      },
+      "upper_updates": 6632132905574749665227325724827918348179896440
+    },
+    "preprojected": {
+      "lower": {
+        "prime": "9.310652441E+32",
+        "rational": "7.276316138E+33"
+      },
+      "lower_updates": 2641355460727399622211861552497141514088500,
+      "maximum_lower_units_and_histogram": [
+        [
+          169752839187656804388013924884362804,
+          "9,4,2"
+        ],
+        [
+          2676069416873068802095146312500717108,
+          "9,4,1"
+        ],
+        [
+          2676069416873068802095146312500717108,
+          "9,4,1"
+        ],
+        [
+          122020330401113844551456072024088645008,
+          "9,4,0"
+        ]
+      ],
+      "price": {
+        "prime": "4.437301938E+33",
+        "rational": "3.467771126E+34"
+      },
+      "shared_lower_updates": 20398200887726875898863893434444652,
+      "total_updates": 12588260358863054411552867406100536402776940,
+      "upper": {
+        "prime": "3.506236694E+33",
+        "rational": "2.740139512E+34"
+      },
+      "upper_updates": 9946904898135654789341005853603394888688440
+    }
+  },
+  "one_reading": {
+    "5,0,0": {
+      "angular_sites": 418094152866,
+      "charged_updates": 1003493720653638301859266871521236,
+      "common_updates": 1368803107312986075163360200,
+      "even_signs": 32,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 5,
+      "ordinary_label_values": 11,
+      "ordinary_radial_values": 201,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1369322889283136220266106000,
+        "exact_sphere_weights": 469101639515652,
+        "five_factor_tensor_sews": 1002870088549468976434379840435520,
+        "packed_polynomial_evaluations": 611609827488195003862585890816,
+        "sign_packing": 6397755562448270227928567808,
+        "terminal_path_arrays": 4255198229398545474611005440
+      },
+      "t": 0
+    },
+    "5,0,1": {
+      "angular_sites": 12565671261,
+      "charged_updates": 30166193664701960984260592887476,
+      "common_updates": 1368803107312986075163360200,
+      "even_signs": 32,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 5,
+      "ordinary_label_values": 11,
+      "ordinary_radial_values": 201,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1369322889283136220266106000,
+        "exact_sphere_weights": 469101639515652,
+        "five_factor_tensor_sews": 30140904300667100384639831269920,
+        "packed_polynomial_evaluations": 18381716126694385361990286336,
+        "sign_packing": 192282271002543640730093568,
+        "terminal_path_arrays": 5346042747880065296135616000
+      },
+      "t": 1
+    },
+    "5,0,2": {
+      "angular_sites": 1028781351,
+      "charged_updates": 2471325296477180968495000650996,
+      "common_updates": 1368803107312986075163360200,
+      "even_signs": 32,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 5,
+      "ordinary_label_values": 11,
+      "ordinary_radial_values": 201,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1369322889283136220266106000,
+        "exact_sphere_weights": 469101639515652,
+        "five_factor_tensor_sews": 2467707423083922244188844314720,
+        "packed_polynomial_evaluations": 1504954757905562315253298176,
+        "sign_packing": 15742606218683009293375488,
+        "terminal_path_arrays": 727853139850873659704040960
+      },
+      "t": 2
+    },
+    "6,0,0": {
+      "angular_sites": 895068996640,
+      "charged_updates": 5330682361439174684273094452552320,
+      "common_updates": 3369892315184151652387837800,
+      "even_signs": 64,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 6,
+      "ordinary_label_values": 13,
+      "ordinary_radial_values": 211,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 10115965457917191603203054400,
+        "exact_sphere_weights": 1083033485934400,
+        "five_factor_tensor_sews": 5327140601010811307977761362380800,
+        "packed_polynomial_evaluations": 3453860098343756199196220129280,
+        "sign_packing": 57458548884333694386473533440,
+        "terminal_path_arrays": 20325815677368127113707520000
+      },
+      "t": 0
+    },
+    "6,0,1": {
+      "angular_sites": 23667689815,
+      "charged_updates": 140989081220158869121466249542720,
+      "common_updates": 3369892315184151652387837800,
+      "even_signs": 64,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 6,
+      "ordinary_label_values": 13,
+      "ordinary_radial_values": 211,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 10115965457917191603203054400,
+        "exact_sphere_weights": 1083033485934400,
+        "five_factor_tensor_sews": 140861890892112799009027343716800,
+        "packed_polynomial_evaluations": 91328031446589707190284666880,
+        "sign_packing": 1519336629153054418873098240,
+        "terminal_path_arrays": 24226994512409076193059072000
+      },
+      "t": 1
+    },
+    "6,0,2": {
+      "angular_sites": 1806201577,
+      "charged_updates": 10770177578143654263430925523136,
+      "common_updates": 3369892315184151652387837800,
+      "even_signs": 64,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 6,
+      "ordinary_label_values": 13,
+      "ordinary_radial_values": 211,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 10115965457917191603203054400,
+        "exact_sphere_weights": 1083033485934400,
+        "five_factor_tensor_sews": 10749886087626844894578031525440,
+        "packed_polynomial_evaluations": 6969705776631833908419016704,
+        "sign_packing": 115948292250766556944392192,
+        "terminal_path_arrays": 3089870990008493750841600000
+      },
+      "t": 2
+    },
+    "6,2,0": {
+      "angular_sites": 895068996640,
+      "charged_updates": 10657794233175543825403662578166400,
+      "common_updates": 3369892315184151652387837800,
+      "even_signs": 16,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 6,
+      "ordinary_label_values": 13,
+      "ordinary_radial_values": 211,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 10115965457917191603203054400,
+        "exact_sphere_weights": 1083033485934400,
+        "five_factor_tensor_sews": 10654281202021622615955522724761600,
+        "packed_polynomial_evaluations": 3453860098343756199196220129280,
+        "sign_packing": 28729274442166847193236766720,
+        "terminal_path_arrays": 20325815677368127113707520000
+      },
+      "t": 0
+    },
+    "6,2,1": {
+      "angular_sites": 23667689815,
+      "charged_updates": 281850212443957091603284156710400,
+      "common_updates": 3369892315184151652387837800,
+      "even_signs": 16,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 6,
+      "ordinary_label_values": 13,
+      "ordinary_radial_values": 211,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 10115965457917191603203054400,
+        "exact_sphere_weights": 1083033485934400,
+        "five_factor_tensor_sews": 281723781784225598018054687433600,
+        "packed_polynomial_evaluations": 91328031446589707190284666880,
+        "sign_packing": 759668314576527209436549120,
+        "terminal_path_arrays": 24226994512409076193059072000
+      },
+      "t": 1
+    },
+    "6,2,2": {
+      "angular_sites": 1806201577,
+      "charged_updates": 21520005691624373774730484852480,
+      "common_updates": 3369892315184151652387837800,
+      "even_signs": 16,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 6,
+      "ordinary_label_values": 13,
+      "ordinary_radial_values": 211,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 10115965457917191603203054400,
+        "exact_sphere_weights": 1083033485934400,
+        "five_factor_tensor_sews": 21499772175253689789156063050880,
+        "packed_polynomial_evaluations": 6969705776631833908419016704,
+        "sign_packing": 57974146125383278472196096,
+        "terminal_path_arrays": 3089870990008493750841600000
+      },
+      "t": 2
+    },
+    "7,0,0": {
+      "angular_sites": 290752384208,
+      "charged_updates": 25113572474518246814647732693140904,
+      "common_updates": 7815290366606028484678187940,
+      "even_signs": 128,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 7,
+      "ordinary_label_values": 15,
+      "ordinary_radial_values": 221,
+      "projective_quadratic_extension": true,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 54761363313107083516513531944,
+        "exact_sphere_weights": 686175626730880,
+        "five_factor_tensor_sews": 25095733914652282601292328548249600,
+        "packed_polynomial_evaluations": 17267034123338945541595822817280,
+        "sign_packing": 468788256742233815608936366080,
+        "terminal_path_arrays": 47976122569926228507245445120
+      },
+      "t": 0
+    },
+    "7,0,1": {
+      "angular_sites": 42757703560,
+      "charged_updates": 615685061406591492720013351357320,
+      "common_updates": 7815290366606028484678187940,
+      "even_signs": 128,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 7,
+      "ordinary_label_values": 15,
+      "ordinary_radial_values": 221,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 54761363313107083516513531944,
+        "exact_sphere_weights": 2367305912221536,
+        "five_factor_tensor_sews": 615091517515987318659125699712000,
+        "packed_polynomial_evaluations": 423211620670072194646956441600,
+        "sign_packing": 11489908253486122931591577600,
+        "terminal_path_arrays": 104080998367506292486677872640
+      },
+      "t": 1
+    },
+    "7,0,2": {
+      "angular_sites": 3055662808,
+      "charged_updates": 44055590594440327506560476861320,
+      "common_updates": 7815290366606028484678187940,
+      "even_signs": 128,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 7,
+      "ordinary_label_values": 15,
+      "ordinary_radial_values": 221,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 54761363313107083516513531944,
+        "exact_sphere_weights": 2367305912221536,
+        "five_factor_tensor_sews": 43957278270392756215327828761600,
+        "packed_polynomial_evaluations": 30244655384269277249688698880,
+        "sign_packing": 821121865636269970579783680,
+        "terminal_path_arrays": 12485183484556293189953863680
+      },
+      "t": 2
+    },
+    "7,2,0": {
+      "angular_sites": 290752384208,
+      "charged_updates": 50209071995042158299032256773207464,
+      "common_updates": 7815290366606028484678187940,
+      "even_signs": 32,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 7,
+      "ordinary_label_values": 15,
+      "ordinary_radial_values": 221,
+      "projective_quadratic_extension": true,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 54761363313107083516513531944,
+        "exact_sphere_weights": 686175626730880,
+        "five_factor_tensor_sews": 50191467829304565202584657096499200,
+        "packed_polynomial_evaluations": 17267034123338945541595822817280,
+        "sign_packing": 234394128371116907804468183040,
+        "terminal_path_arrays": 47976122569926228507245445120
+      },
+      "t": 0
+    },
+    "7,2,1": {
+      "angular_sites": 42757703560,
+      "charged_updates": 1230770833968452068317673255280520,
+      "common_updates": 7815290366606028484678187940,
+      "even_signs": 32,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 7,
+      "ordinary_label_values": 15,
+      "ordinary_radial_values": 221,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 54761363313107083516513531944,
+        "exact_sphere_weights": 2367305912221536,
+        "five_factor_tensor_sews": 1230183035031974637318251399424000,
+        "packed_polynomial_evaluations": 423211620670072194646956441600,
+        "sign_packing": 5744954126743061465795788800,
+        "terminal_path_arrays": 104080998367506292486677872640
+      },
+      "t": 1
+    },
+    "7,2,2": {
+      "angular_sites": 3055662808,
+      "charged_updates": 88012458303900265586903015731080,
+      "common_updates": 7815290366606028484678187940,
+      "even_signs": 32,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 7,
+      "ordinary_label_values": 15,
+      "ordinary_radial_values": 221,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 54761363313107083516513531944,
+        "exact_sphere_weights": 2367305912221536,
+        "five_factor_tensor_sews": 87914556540785512430655657523200,
+        "packed_polynomial_evaluations": 30244655384269277249688698880,
+        "sign_packing": 410560932818134985289891840,
+        "terminal_path_arrays": 12485183484556293189953863680
+      },
+      "t": 2
+    },
+    "8,0,0": {
+      "angular_sites": 536211932256,
+      "charged_updates": 109736933727446324139301917145567488,
+      "common_updates": 17202612383442022487131524096,
+      "even_signs": 256,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 8,
+      "ordinary_label_values": 17,
+      "ordinary_radial_values": 231,
+      "projective_quadratic_extension": true,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 258439577794753658978344550400,
+        "exact_sphere_weights": 1351254069285120,
+        "five_factor_tensor_sews": 109652983961894260947232084507115520,
+        "packed_polynomial_evaluations": 79884382881293312639914941087744,
+        "sign_packing": 3611896099490895328596442742784,
+        "terminal_path_arrays": 195046993484229091088840785920
+      },
+      "t": 0
+    },
+    "8,0,1": {
+      "angular_sites": 74473879480,
+      "charged_updates": 2540881444074028585647871910914368,
+      "common_updates": 17202612383442022487131524096,
+      "even_signs": 256,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 8,
+      "ordinary_label_values": 17,
+      "ordinary_radial_values": 231,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 258439577794753658978344550400,
+        "exact_sphere_weights": 4932077352890688,
+        "five_factor_tensor_sews": 2538263517636441225630372326553600,
+        "packed_polynomial_evaluations": 1849175529659567422220253265920,
+        "sign_packing": 83608706006733688161954693120,
+        "terminal_path_arrays": 426702624126300316061678960640
+      },
+      "t": 1
+    },
+    "8,0,2": {
+      "angular_sites": 5004208264,
+      "charged_updates": 170993059747129739771471872031040,
+      "common_updates": 17202612383442022487131524096,
+      "even_signs": 256,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 8,
+      "ordinary_label_values": 17,
+      "ordinary_radial_values": 231,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 258439577794753658978344550400,
+        "exact_sphere_weights": 4932077352890688,
+        "five_factor_tensor_sews": 170556433475136978708790608660480,
+        "packed_polynomial_evaluations": 124253758924886672238385299456,
+        "sign_packing": 5618015074044900043486396416,
+        "terminal_path_arrays": 48314920199070899343694233600
+      },
+      "t": 2
+    },
+    "8,2,0": {
+      "angular_sites": 536211932256,
+      "charged_updates": 219388111741290839638869703431311616,
+      "common_updates": 17202612383442022487131524096,
+      "even_signs": 64,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 8,
+      "ordinary_label_values": 17,
+      "ordinary_radial_values": 231,
+      "projective_quadratic_extension": true,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 258439577794753658978344550400,
+        "exact_sphere_weights": 1351254069285120,
+        "five_factor_tensor_sews": 219305967923788521894464169014231040,
+        "packed_polynomial_evaluations": 79884382881293312639914941087744,
+        "sign_packing": 1805948049745447664298221371392,
+        "terminal_path_arrays": 195046993484229091088840785920
+      },
+      "t": 0
+    },
+    "8,2,1": {
+      "angular_sites": 74473879480,
+      "charged_updates": 5079103157357466444434163260121408,
+      "common_updates": 17202612383442022487131524096,
+      "even_signs": 64,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 8,
+      "ordinary_label_values": 17,
+      "ordinary_radial_values": 231,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 258439577794753658978344550400,
+        "exact_sphere_weights": 4932077352890688,
+        "five_factor_tensor_sews": 5076527035272882451260744653107200,
+        "packed_polynomial_evaluations": 1849175529659567422220253265920,
+        "sign_packing": 41804353003366844080977346560,
+        "terminal_path_arrays": 426702624126300316061678960640
+      },
+      "t": 1
+    },
+    "8,2,2": {
+      "angular_sites": 5004208264,
+      "charged_updates": 341546684214729696030240737493312,
+      "common_updates": 17202612383442022487131524096,
+      "even_signs": 64,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 8,
+      "ordinary_label_values": 17,
+      "ordinary_radial_values": 231,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 258439577794753658978344550400,
+        "exact_sphere_weights": 4932077352890688,
+        "five_factor_tensor_sews": 341112866950273957417581217320960,
+        "packed_polynomial_evaluations": 124253758924886672238385299456,
+        "sign_packing": 2809007537022450021743198208,
+        "terminal_path_arrays": 48314920199070899343694233600
+      },
+      "t": 2
+    },
+    "8,4,0": {
+      "angular_sites": 536211932256,
+      "charged_updates": 438693176691054488809501723334856960,
+      "common_updates": 17202612383442022487131524096,
+      "even_signs": 16,
+      "f": 4,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 8,
+      "ordinary_label_values": 17,
+      "ordinary_radial_values": 231,
+      "projective_quadratic_extension": true,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 258439577794753658978344550400,
+        "exact_sphere_weights": 1351254069285120,
+        "five_factor_tensor_sews": 438611935847577043788928338028462080,
+        "packed_polynomial_evaluations": 79884382881293312639914941087744,
+        "sign_packing": 902974024872723832149110685696,
+        "terminal_path_arrays": 195046993484229091088840785920
+      },
+      "t": 0
+    },
+    "8,4,1": {
+      "angular_sites": 74473879480,
+      "charged_updates": 10155609290453847212272867424555328,
+      "common_updates": 17202612383442022487131524096,
+      "even_signs": 16,
+      "f": 4,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 8,
+      "ordinary_label_values": 17,
+      "ordinary_radial_values": 231,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 258439577794753658978344550400,
+        "exact_sphere_weights": 4932077352890688,
+        "five_factor_tensor_sews": 10153054070545764902521489306214400,
+        "packed_polynomial_evaluations": 1849175529659567422220253265920,
+        "sign_packing": 20902176501683422040488673280,
+        "terminal_path_arrays": 426702624126300316061678960640
+      },
+      "t": 1
+    },
+    "8,4,2": {
+      "angular_sites": 5004208264,
+      "charged_updates": 682658146661235142222811083215168,
+      "common_updates": 17202612383442022487131524096,
+      "even_signs": 16,
+      "f": 4,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 8,
+      "ordinary_label_values": 17,
+      "ordinary_radial_values": 231,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 258439577794753658978344550400,
+        "exact_sphere_weights": 4932077352890688,
+        "five_factor_tensor_sews": 682225733900547914835162434641920,
+        "packed_polynomial_evaluations": 124253758924886672238385299456,
+        "sign_packing": 1404503768511225010871599104,
+        "terminal_path_arrays": 48314920199070899343694233600
+      },
+      "t": 2
+    },
+    "9,0,0": {
+      "angular_sites": 954526728530,
+      "charged_updates": 455589013298249140333226364054192944,
+      "common_updates": 36161446856857268976484142688,
+      "even_signs": 512,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 9,
+      "ordinary_label_values": 19,
+      "ordinary_radial_values": 241,
+      "projective_quadratic_extension": true,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1123675562850689394856731605184,
+        "exact_sphere_weights": 2558131632460400,
+        "five_factor_tensor_sews": 455210019215769372197668435106150400,
+        "packed_polynomial_evaluations": 350295849902296024859118211891200,
+        "sign_packing": 26812979870480847790046246338560,
+        "terminal_path_arrays": 761577144140570955776125747200
+      },
+      "t": 0
+    },
+    "9,0,1": {
+      "angular_sites": 125595622175,
+      "charged_updates": 9993748003168625695996584910177724,
+      "common_updates": 36161446856857268976484142688,
+      "even_signs": 512,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 9,
+      "ordinary_label_values": 19,
+      "ordinary_radial_values": 241,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1123675562850689394856731605184,
+        "exact_sphere_weights": 9848806784972540,
+        "five_factor_tensor_sews": 9982675859994942372755886734784000,
+        "packed_polynomial_evaluations": 7681926532945088264454346752000,
+        "sign_packing": 588003944528088767325575577600,
+        "terminal_path_arrays": 1678537133359446965254736486400
+      },
+      "t": 1
+    },
+    "9,0,2": {
+      "angular_sites": 7963447581,
+      "charged_updates": 634784109799601762103065192149436,
+      "common_updates": 36161446856857268976484142688,
+      "even_signs": 512,
+      "f": 0,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 9,
+      "ordinary_label_values": 19,
+      "ordinary_radial_values": 241,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1123675562850689394856731605184,
+        "exact_sphere_weights": 9848806784972540,
+        "five_factor_tensor_sews": 632956105893695084205726747271680,
+        "packed_polynomial_evaluations": 487076047769905320311778263040,
+        "sign_packing": 37282657696031805821277437952,
+        "terminal_path_arrays": 179969637590041527541872599040
+      },
+      "t": 2
+    },
+    "9,2,0": {
+      "angular_sites": 954526728530,
+      "charged_updates": 910785626024083272106999776037174064,
+      "common_updates": 36161446856857268976484142688,
+      "even_signs": 128,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 9,
+      "ordinary_label_values": 19,
+      "ordinary_radial_values": 241,
+      "projective_quadratic_extension": true,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1123675562850689394856731605184,
+        "exact_sphere_weights": 2558131632460400,
+        "five_factor_tensor_sews": 910420038431538744395336870212300800,
+        "packed_polynomial_evaluations": 350295849902296024859118211891200,
+        "sign_packing": 13406489935240423895023123169280,
+        "terminal_path_arrays": 761577144140570955776125747200
+      },
+      "t": 0
+    },
+    "9,2,1": {
+      "angular_sites": 125595622175,
+      "charged_updates": 19976129861191304024368808857172924,
+      "common_updates": 36161446856857268976484142688,
+      "even_signs": 128,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 9,
+      "ordinary_label_values": 19,
+      "ordinary_radial_values": 241,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1123675562850689394856731605184,
+        "exact_sphere_weights": 9848806784972540,
+        "five_factor_tensor_sews": 19965351719989884745511773469568000,
+        "packed_polynomial_evaluations": 7681926532945088264454346752000,
+        "sign_packing": 294001972264044383662787788800,
+        "terminal_path_arrays": 1678537133359446965254736486400
+      },
+      "t": 1
+    },
+    "9,2,2": {
+      "angular_sites": 7963447581,
+      "charged_updates": 1267721574364448830405881300702140,
+      "common_updates": 36161446856857268976484142688,
+      "even_signs": 128,
+      "f": 2,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 9,
+      "ordinary_label_values": 19,
+      "ordinary_radial_values": 241,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1123675562850689394856731605184,
+        "exact_sphere_weights": 9848806784972540,
+        "five_factor_tensor_sews": 1265912211787390168411453494543360,
+        "packed_polynomial_evaluations": 487076047769905320311778263040,
+        "sign_packing": 18641328848015902910638718976,
+        "terminal_path_arrays": 179969637590041527541872599040
+      },
+      "t": 2
+    },
+    "9,4,0": {
+      "angular_sites": 954526728530,
+      "charged_updates": 1821198961210654396290389134687890224,
+      "common_updates": 36161446856857268976484142688,
+      "even_signs": 32,
+      "f": 4,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 9,
+      "ordinary_label_values": 19,
+      "ordinary_radial_values": 241,
+      "projective_quadratic_extension": true,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1123675562850689394856731605184,
+        "exact_sphere_weights": 2558131632460400,
+        "five_factor_tensor_sews": 1820840076863077488790673740424601600,
+        "packed_polynomial_evaluations": 350295849902296024859118211891200,
+        "sign_packing": 6703244967620211947511561584640,
+        "terminal_path_arrays": 761577144140570955776125747200
+      },
+      "t": 0
+    },
+    "9,4,1": {
+      "angular_sites": 125595622175,
+      "charged_updates": 39941334580195056747688750932846524,
+      "common_updates": 36161446856857268976484142688,
+      "even_signs": 32,
+      "f": 4,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 9,
+      "ordinary_label_values": 19,
+      "ordinary_radial_values": 241,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1123675562850689394856731605184,
+        "exact_sphere_weights": 9848806784972540,
+        "five_factor_tensor_sews": 39930703439979769491023546939136000,
+        "packed_polynomial_evaluations": 7681926532945088264454346752000,
+        "sign_packing": 147000986132022191831393894400,
+        "terminal_path_arrays": 1678537133359446965254736486400
+      },
+      "t": 1
+    },
+    "9,4,2": {
+      "angular_sites": 7963447581,
+      "charged_updates": 2533624465487414990865879475886012,
+      "common_updates": 36161446856857268976484142688,
+      "even_signs": 32,
+      "f": 4,
+      "finite_array_entries": 364476671082,
+      "h": 4,
+      "m": 9,
+      "ordinary_label_values": 19,
+      "ordinary_radial_values": 241,
+      "projective_quadratic_extension": false,
+      "sparse_left_right_jet_schedules": [
+        46410,
+        76176,
+        46410
+      ],
+      "stages": {
+        "charged_inverse_and_Riesz": 1123675562850689394856731605184,
+        "exact_sphere_weights": 9848806784972540,
+        "five_factor_tensor_sews": 2531824423574780336822906989086720,
+        "packed_polynomial_evaluations": 487076047769905320311778263040,
+        "sign_packing": 9320664424007951455319359488,
+        "terminal_path_arrays": 179969637590041527541872599040
+      },
+      "t": 2
+    }
+  },
+  "rank_budgets": [
+    2825099,
+    328615,
+    274796,
+    4483
+  ],
+  "rates": {
+    "prime": "3.524952464691085E-10",
+    "rational": "2.754765969863542E-9"
+  },
+  "target_nine_per_metric": {
+    "prime": "8.930905804E+23",
+    "rational": "6.979542458E+24"
+  },
+  "terminal_nine_footprint_from_prior": 302544302950733747904
+}

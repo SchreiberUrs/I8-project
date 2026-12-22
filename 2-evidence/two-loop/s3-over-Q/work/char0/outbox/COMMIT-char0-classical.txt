@@ -1,0 +1,1 @@
+ec23eacd588f15d7e4365ffaa043263afc5a946c1e1948d8cea24b29bbe7bad7  REPORT-char0-classical.md

@@ -1,0 +1,30 @@
+{
+  "method": "Expand the remaining massless propagator around infinity and average each Cartesian rank with the 11D sphere. An independent beta integral with alpha=-7/2 and a unit shifted propagator gives the same four projected moments. The insertion of the full (k+p)^2 annihilates the scaleless graph. The four-index projector has one charged normal covariance and a second covariance eta-h0/2.",
+  "reduced_moments": [
+    [
+      1,
+      0,
+      "1/958253991552000"
+    ],
+    [
+      1,
+      1,
+      "-1/1485293686905600"
+    ],
+    [
+      1,
+      2,
+      "1/2227940530358400"
+    ],
+    [
+      2,
+      0,
+      "-1/89117621214336000"
+    ]
+  ],
+  "shifted_propagator_pinch": "0",
+  "two_switch_crosscheck": [
+    "1/2700533976192000",
+    "-1/1485293686905600"
+  ]
+}

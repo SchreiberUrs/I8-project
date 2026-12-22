@@ -1,0 +1,86 @@
+{
+ "prime": 1009,
+ "additional": [
+  {
+   "seed": 1,
+   "values": [
+    442,
+    469,
+    572,
+    0,
+    778,
+    748,
+    999
+   ]
+  },
+  {
+   "seed": 2,
+   "values": [
+    146,
+    748,
+    700,
+    650,
+    252,
+    643,
+    229
+   ]
+  }
+ ],
+ "higher_only_rank_lower_bound": 5,
+ "higher_only_rows": [
+  [
+   442,
+   469,
+   572,
+   0,
+   778,
+   748,
+   999
+  ],
+  [
+   146,
+   748,
+   700,
+   650,
+   252,
+   643,
+   229
+  ],
+  [
+   4,
+   246,
+   5,
+   104,
+   668,
+   169,
+   300
+  ],
+  [
+   250,
+   544,
+   780,
+   394,
+   303,
+   109,
+   348
+  ],
+  [
+   840,
+   988,
+   502,
+   335,
+   159,
+   226,
+   841
+  ]
+ ],
+ "augmented_rank_lower_bound": 6,
+ "minor": null,
+ "inputs": {
+  "B5-one-soft-hook.json": "ffbb989e57a92545f7daadaf9e7ed070bd3952467fcbd8ab5980c58218edb1ac",
+  "B6-one-origin-exact-orders.json": "881d3d97af169af53ac21bcb660f2dc6229789253b1b0c3aef0e36287f8c3814",
+  "B6-one-origin-complete.json": "f94ae2f073749a577dcfe0323904533b5a45e9aef5fbdadc95b99bd27fdcca38",
+  "B6_one_origin_higher.py": "b48365f0dfe4999359ea0311c7a94db37c030def69c91556d1abd746d2804fbc",
+  "B6_higher_localizer.py": "e0524b4ff1552e6bee6a868730540b8bf1cde03d726b9694b440780aad9896c6"
+ }
+}

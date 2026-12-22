@@ -1,0 +1,6 @@
+Windows affinity mask=1, IDLE priority, FLINT threads=1
+rank over Q of D(J) on the 262 tests: 230; detector dimension 32
+P = G.c equals physical_rows of d9-mixed-result.json on all 262 tests: True
+released row kills D(J): True; its value on P modulo p: 19236014
+source: certificates.zip, SHA256 a66f69e48ab9fe05546e7998cf32c22e3d3c9725e9c08e6c3a89f4802d6c6edf   (163 s)
+build_process_cpu_seconds=84.125000

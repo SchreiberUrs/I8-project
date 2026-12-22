@@ -1,0 +1,82 @@
+{
+  "prime": 1000003,
+  "fixture": 0,
+  "orientation_axis": 1,
+  "slope_site": 1,
+  "ordinary_node": 1,
+  "benchmark": {
+    "merged_forms": [
+      0,
+      2
+    ],
+    "inner_pair": [
+      1,
+      4
+    ],
+    "six_triples": [
+      [
+        3,
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        5,
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        6,
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        7,
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        8,
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        9,
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    ],
+    "eight_field_redefinition_degree": 18,
+    "actual_channel_mass": 110302,
+    "scalar": 3936,
+    "bare_Einstein_tail": [
+      511514,
+      29036
+    ],
+    "linear_Euler_on_propagated_nine_field_vertex": [
+      488489,
+      970967
+    ],
+    "bare_difference": 482478,
+    "endpoint_difference": 517525,
+    "component_Einstein_checks": 121
+  },
+  "seconds": 0.1012670999916736
+}

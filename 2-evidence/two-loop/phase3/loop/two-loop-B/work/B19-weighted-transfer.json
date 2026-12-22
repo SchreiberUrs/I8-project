@@ -1,0 +1,393 @@
+{
+  "archive_sha256": "2ec12588d5457098ef5d15040780a86af0168eb72a7c57590b052bfda3a2a675",
+  "assumptions": "A22 NOTE 3 cumulative support ceilings and original covariant high-weight stages. Prefix maxima cover every selected and unselected intermediate threshold at the same or smaller momentum rank.",
+  "frozen_A22_input_sha256": {
+    "A0022-boost-price.json": "def582a91a3f5c8fa1c6c81091db3de228c49ebb094a63e342d95a4b02e09c10",
+    "A0022-schedule.json": "ae717a5029263db7d93c158c5e411da5e96c8429a8538b2fa1bf4e373c932a84"
+  },
+  "models": {
+    "angular,boost": {
+      "lower": 5559316149694251.0,
+      "old_seconds": 6198493815965653.0,
+      "seconds": 6087239586849726.0,
+      "shared_periods": 5735420261647.422,
+      "steps": [
+        {
+          "original_tariff": 354192001.9804238,
+          "rank": 3,
+          "rows": 22,
+          "tariff": 354192001.9804238,
+          "threshold_price": 354192001.9804238,
+          "weight": 10,
+          "whole_cell": 7792224043.569324
+        },
+        {
+          "original_tariff": 723802197.8444624,
+          "rank": 3,
+          "rows": 990,
+          "tariff": 723802197.8444624,
+          "threshold_price": 723802197.8444624,
+          "weight": 8,
+          "whole_cell": 716564175866.0178
+        },
+        {
+          "original_tariff": 986856396.0650845,
+          "rank": 3,
+          "rows": 44404,
+          "tariff": 986856396.0650845,
+          "threshold_price": 986856396.0650845,
+          "weight": 6,
+          "whole_cell": 43820371410874.01
+        },
+        {
+          "original_tariff": 1160863665.5891192,
+          "rank": 3,
+          "rows": 564009,
+          "tariff": 1160863665.5891192,
+          "threshold_price": 1160863665.5891192,
+          "weight": 4,
+          "whole_cell": 654737555165253.5
+        },
+        {
+          "original_tariff": 1274957592.1707163,
+          "rank": 3,
+          "rows": 1125200,
+          "tariff": 1246592358.305587,
+          "threshold_price": 1232129278.4385939,
+          "weight": 2,
+          "whole_cell": 1402665721565446.5
+        },
+        {
+          "original_tariff": 1363323623.4898515,
+          "rank": 4,
+          "rows": 454568,
+          "tariff": 1320463955.1943228,
+          "threshold_price": 1320463955.1943228,
+          "weight": 2,
+          "whole_cell": 600240659184773.0
+        },
+        {
+          "original_tariff": 4074936096.384495,
+          "rank": 5,
+          "rows": 287811,
+          "tariff": 3893512967.79998,
+          "threshold_price": 3893512967.79998,
+          "weight": 2,
+          "whole_cell": 1120595860775480.1
+        },
+        {
+          "original_tariff": 4749169290.324643,
+          "rank": 6,
+          "rows": 48,
+          "tariff": 4749169290.324643,
+          "threshold_price": 4749169290.324643,
+          "weight": 8,
+          "whole_cell": 227960125935.5829
+        },
+        {
+          "original_tariff": 5320468949.85426,
+          "rank": 6,
+          "rows": 4164,
+          "tariff": 5320468949.85426,
+          "threshold_price": 5320468949.85426,
+          "weight": 6,
+          "whole_cell": 22154432707193.14
+        },
+        {
+          "original_tariff": 5332264406.374313,
+          "rank": 7,
+          "rows": 49,
+          "tariff": 5332264406.374313,
+          "threshold_price": 5332264406.374313,
+          "weight": 6,
+          "whole_cell": 261280955912.34137
+        },
+        {
+          "original_tariff": 6045303346.926888,
+          "rank": 6,
+          "rows": 59608,
+          "tariff": 6045303346.926888,
+          "threshold_price": 6045303346.926888,
+          "weight": 4,
+          "whole_cell": 360348441903617.94
+        },
+        {
+          "original_tariff": 6499958642.051387,
+          "rank": 7,
+          "rows": 1000,
+          "tariff": 6499958642.051387,
+          "threshold_price": 6499958642.051387,
+          "weight": 4,
+          "whole_cell": 6499958642051.387
+        },
+        {
+          "original_tariff": 6607511349.41846,
+          "rank": 6,
+          "rows": 201435,
+          "tariff": 6570217231.779548,
+          "threshold_price": 6570217231.779548,
+          "weight": 2,
+          "whole_cell": 1323471708083513.2
+        },
+        {
+          "original_tariff": 6900106115.2533455,
+          "rank": 7,
+          "rows": 3434,
+          "tariff": 6863087587.155125,
+          "threshold_price": 6863087587.155125,
+          "weight": 2,
+          "whole_cell": 23567842774290.7
+        }
+      ],
+      "tomography": 1415077883823.0425,
+      "upper": 520772939010004.9
+    },
+    "angular,ordinary": {
+      "lower": 5652762603836514.0,
+      "old_seconds": 6336741057843404.0,
+      "seconds": 6180686040991989.0,
+      "shared_periods": 5735420261647.422,
+      "steps": [
+        {
+          "original_tariff": 1274957592.1707163,
+          "rank": 3,
+          "rows": 1495863,
+          "tariff": 1232129278.4385939,
+          "threshold_price": 1232129278.4385939,
+          "weight": 2,
+          "whole_cell": 1843096598832990.2
+        },
+        {
+          "original_tariff": 1363323623.4898515,
+          "rank": 4,
+          "rows": 693330,
+          "tariff": 1320463955.1943228,
+          "threshold_price": 1320463955.1943228,
+          "weight": 2,
+          "whole_cell": 915517274054879.9
+        },
+        {
+          "original_tariff": 4074936096.384495,
+          "rank": 5,
+          "rows": 287810,
+          "tariff": 3893512967.79998,
+          "threshold_price": 3893512967.79998,
+          "weight": 2,
+          "whole_cell": 1120591967262512.2
+        },
+        {
+          "original_tariff": 6607511349.41846,
+          "rank": 6,
+          "rows": 265256,
+          "tariff": 6570217231.779548,
+          "threshold_price": 6570217231.779548,
+          "weight": 2,
+          "whole_cell": 1742789542032915.8
+        },
+        {
+          "original_tariff": 6900106115.2533455,
+          "rank": 7,
+          "rows": 4483,
+          "tariff": 6863087587.155125,
+          "threshold_price": 6863087587.155125,
+          "weight": 2,
+          "whole_cell": 30767221653216.426
+        }
+      ],
+      "tomography": 1415077883823.0425,
+      "upper": 520772939010004.9
+    },
+    "direct,boost": {
+      "lower": 5568402786687863.0,
+      "old_seconds": 6366070193240656.0,
+      "seconds": 6094982336304341.0,
+      "shared_periods": 5735420261647.422,
+      "steps": [
+        {
+          "original_tariff": 354192001.9804238,
+          "rank": 3,
+          "rows": 22,
+          "tariff": 354192001.9804238,
+          "threshold_price": 354192001.9804238,
+          "weight": 10,
+          "whole_cell": 7792224043.569324
+        },
+        {
+          "original_tariff": 723802197.8444624,
+          "rank": 3,
+          "rows": 990,
+          "tariff": 723802197.8444624,
+          "threshold_price": 723802197.8444624,
+          "weight": 8,
+          "whole_cell": 716564175866.0178
+        },
+        {
+          "original_tariff": 986867124.2295698,
+          "rank": 3,
+          "rows": 44404,
+          "tariff": 986867124.2295698,
+          "threshold_price": 986867124.2295698,
+          "weight": 6,
+          "whole_cell": 43820847784289.82
+        },
+        {
+          "original_tariff": 1160996151.644318,
+          "rank": 3,
+          "rows": 564009,
+          "tariff": 1160996151.644318,
+          "threshold_price": 1160996151.644318,
+          "weight": 4,
+          "whole_cell": 654812278492760.2
+        },
+        {
+          "original_tariff": 1326985221.0039563,
+          "rank": 3,
+          "rows": 1125200,
+          "tariff": 1246724844.3607862,
+          "threshold_price": 1236604908.4394686,
+          "weight": 2,
+          "whole_cell": 1402814794874756.8
+        },
+        {
+          "original_tariff": 1415403625.4820714,
+          "rank": 4,
+          "rows": 454568,
+          "tariff": 1324939585.1951976,
+          "threshold_price": 1324939585.1951976,
+          "weight": 2,
+          "whole_cell": 602275137363010.6
+        },
+        {
+          "original_tariff": 4280570190.148181,
+          "rank": 5,
+          "rows": 287811,
+          "tariff": 3900368253.114092,
+          "threshold_price": 3900368253.114092,
+          "weight": 2,
+          "whole_cell": 1122568887297019.9
+        },
+        {
+          "original_tariff": 4749169290.324643,
+          "rank": 6,
+          "rows": 48,
+          "tariff": 4749169290.324643,
+          "threshold_price": 4749169290.324643,
+          "weight": 8,
+          "whole_cell": 227960125935.5829
+        },
+        {
+          "original_tariff": 5320575096.381203,
+          "rank": 6,
+          "rows": 4164,
+          "tariff": 5320575096.381203,
+          "threshold_price": 5320575096.381203,
+          "weight": 6,
+          "whole_cell": 22154874701331.33
+        },
+        {
+          "original_tariff": 5332384586.542087,
+          "rank": 7,
+          "rows": 49,
+          "tariff": 5332384586.542087,
+          "threshold_price": 5332384586.542087,
+          "weight": 6,
+          "whole_cell": 261286844740.56226
+        },
+        {
+          "original_tariff": 6052901663.873025,
+          "rank": 6,
+          "rows": 59608,
+          "tariff": 6052901663.873025,
+          "threshold_price": 6052901663.873025,
+          "weight": 4,
+          "whole_cell": 360801362380143.25
+        },
+        {
+          "original_tariff": 6513585920.296483,
+          "rank": 7,
+          "rows": 1000,
+          "tariff": 6513585920.296483,
+          "threshold_price": 6513585920.296483,
+          "weight": 4,
+          "whole_cell": 6513585920296.483
+        },
+        {
+          "original_tariff": 6737891074.6645775,
+          "rank": 6,
+          "rows": 201435,
+          "tariff": 6591514340.496104,
+          "threshold_price": 6591514340.496104,
+          "weight": 2,
+          "whole_cell": 1327761691177832.8
+        },
+        {
+          "original_tariff": 7108575844.841736,
+          "rank": 7,
+          "rows": 3434,
+          "tariff": 6891590951.029591,
+          "threshold_price": 6891590951.029591,
+          "weight": 2,
+          "whole_cell": 23665723325835.613
+        }
+      ],
+      "tomography": 0,
+      "upper": 520844129354831.4
+    },
+    "direct,ordinary": {
+      "lower": 5670310607821243.0,
+      "old_seconds": 6544034125758804.0,
+      "seconds": 6196890157437721.0,
+      "shared_periods": 5735420261647.422,
+      "steps": [
+        {
+          "original_tariff": 1326985221.0039563,
+          "rank": 3,
+          "rows": 1495863,
+          "tariff": 1236604908.4394686,
+          "threshold_price": 1236604908.4394686,
+          "weight": 2,
+          "whole_cell": 1849791528152988.8
+        },
+        {
+          "original_tariff": 1415403625.4820714,
+          "rank": 4,
+          "rows": 693330,
+          "tariff": 1324939585.1951976,
+          "threshold_price": 1324939585.1951976,
+          "weight": 2,
+          "whole_cell": 918620362603386.4
+        },
+        {
+          "original_tariff": 4280570190.148181,
+          "rank": 5,
+          "rows": 287810,
+          "tariff": 3900368253.114092,
+          "threshold_price": 3900368253.114092,
+          "weight": 2,
+          "whole_cell": 1122564986928766.8
+        },
+        {
+          "original_tariff": 6737891074.6645775,
+          "rank": 6,
+          "rows": 265256,
+          "tariff": 6591514340.496104,
+          "threshold_price": 6591514340.496104,
+          "weight": 2,
+          "whole_cell": 1748438727902634.8
+        },
+        {
+          "original_tariff": 7108575844.841736,
+          "rank": 7,
+          "rows": 4483,
+          "tariff": 6891590951.029591,
+          "threshold_price": 6891590951.029591,
+          "weight": 2,
+          "whole_cell": 30895002233465.656
+        }
+      ],
+      "tomography": 0,
+      "upper": 520844129354831.4
+    }
+  },
+  "support": 2746742
+}

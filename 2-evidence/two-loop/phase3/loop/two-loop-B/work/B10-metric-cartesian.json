@@ -1,0 +1,17 @@
+{
+  "tests": 617,
+  "nonzero": 225,
+  "by_table": {
+    "2": 15,
+    "4": 28,
+    "6": 43,
+    "8": 98,
+    "10": 123,
+    "12": 148,
+    "13": 162
+  },
+  "inputs": {
+    "B10-metric-samples.json": "35ae16f05024b333f31f8b8cd2bf124ec575677849f7d8e7a5c242a433608211",
+    "B10_metric_cartesian.py": "dc1006db5318b346a4ea04dda9ea3227dbd54ad74ec7a1d8159a217f7ee27ae9"
+  }
+}

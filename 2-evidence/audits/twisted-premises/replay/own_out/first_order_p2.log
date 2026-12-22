@@ -1,0 +1,54 @@
+  block F1V3 m=7 pos=False: monomials 10, generators 21 -> dim = 0 (evaluation points 40)
+  block F3V1 m=8 pos=False: monomials 18, generators 150 -> dim = 0 (evaluation points 40)
+  block F1V4 m=8 pos=False: monomials 238, generators 489 -> dim = 6 (evaluation points 40)
+  block F3V2 m=9 pos=False: monomials 731, generators 4760 -> dim = 5 (evaluation points 40)
+  block F5V0 m=10 pos=False: monomials 1166, generators 33562 -> dim = 1 (evaluation points 40)
+{'prime': 1000000007, 'gauge_dims': [0, 0], 'dims': [6, 5, 1], 'rank_delta': 11, 'delta_on_even_formcounts_zero': True, 'kernel_dim': 1}
+{
+ "prime": 1000000007,
+ "gauge_dims": [
+  0,
+  0
+ ],
+ "dims": [
+  6,
+  5,
+  1
+ ],
+ "rank_delta": 11,
+ "delta_on_even_formcounts_zero": true,
+ "kernel_dim": 1,
+ "rank_deltaV_block1": 4,
+ "candidates": {
+  "c4": {
+   "in_one_form_space": true,
+   "proportional_to_class": true
+  },
+  "c2^2": {
+   "in_one_form_space": true,
+   "proportional_to_class": false
+  },
+  "p1^2": {
+   "in_one_form_space": true,
+   "proportional_to_class": false
+  },
+  "p2": {
+   "in_one_form_space": true,
+   "proportional_to_class": false
+  },
+  "p1^2-3p2": {
+   "in_one_form_space": true,
+   "proportional_to_class": false
+  },
+  "p1^2-4p2": {
+   "in_one_form_space": true,
+   "proportional_to_class": true
+  }
+ },
+ "deltaV_cocycle": {
+  "c4": true,
+  "c2^2": true
+ },
+ "distinct_ratios_class_over_c4": 1,
+ "seconds": 4.4
+}

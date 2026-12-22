@@ -1,0 +1,97 @@
+{
+  "momentum_rank": 8,
+  "normal_weight_each": "-1/2",
+  "null_reference_coordinate_axes": [
+    8,
+    1,
+    0,
+    3
+  ],
+  "gauge_fixed_basis_dimensions_and_heights": [
+    [
+      56,
+      32
+    ],
+    [
+      56,
+      32
+    ],
+    [
+      56,
+      32
+    ],
+    [
+      56,
+      1076206
+    ]
+  ],
+  "physical_cartesian_products": 9834496,
+  "Pauli_endpoint_matrices": 6,
+  "full_open_kernel_sha256": "6dfb0b825a31800801bf88981af9444d61e8352ea51bcf9022a4848f4f16f62a",
+  "pairings": {
+    "0,1,2,3": {
+      "retained_form_components": 84,
+      "left_nonzero": 43185,
+      "right_nonzero": 45978,
+      "dense_signed_sum": "41451215688348",
+      "individual_samples": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "max_gather_bound": 8337151836160
+    },
+    "0,2,1,3": {
+      "retained_form_components": 84,
+      "left_nonzero": 50137,
+      "right_nonzero": 42898,
+      "dense_signed_sum": "-22725443357448",
+      "individual_samples": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "max_gather_bound": 9559463079936
+    },
+    "0,3,1,2": {
+      "retained_form_components": 84,
+      "left_nonzero": 49206,
+      "right_nonzero": 44381,
+      "dense_signed_sum": "-135098376116096",
+      "individual_samples": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "max_gather_bound": 269746176
+    }
+  },
+  "arbitrary_dense_dual": "((17a+13b+23c+31d+(a+1)(b+2)(c+3)(d+5)) mod 29)-14 on the four exact physical basis indices.",
+  "nonseparable_signed_residues": {
+    "bare": "11192285170168269608861769981798160368888/8107385",
+    "both_H": "413689762064288109046655898155476470096444879/16713374177500",
+    "H_and_C": "45153501216849362517076186046916825590527091/87965127250",
+    "all_three": "99728216963355008102984659843815625616653859/12130674806250",
+    "(4, 0, 2)": "0",
+    "(4, 1, 3)": "0",
+    "(4, 2, 2)": "0",
+    "(4, 2, 3)": "0",
+    "(5, 1, 3)": "-24298705836448266734793578905826214332506291528313849/2618036413960968000000",
+    "(5, 2, 3)": "-1028615152579051790907501324124668256281580222282307/218169701163414000000"
+  },
+  "complete_dense_dual_reverse_contractions": 3,
+  "independent_basis_tuple_checks": 12,
+  "separable_direct_checks": {
+    "(0, 1, 2, 3)": "76699588418272",
+    "(0, 2, 1, 3)": "-138249493985768",
+    "(0, 3, 1, 2)": "-116291686244104"
+  },
+  "basis_seconds": 0.18017420000978746,
+  "open_endpoint_seconds": 0.7522603999823332,
+  "dense_dual_seconds": 4.909980900003575,
+  "seconds": 5.861260900011985,
+  "scope": "All 9,834,496 physical products belong to the same integral momentum tuple. Contractions cover the archived determinant-Pauli and stated principal kinetic buckets with their separate stripped prefactors."
+}

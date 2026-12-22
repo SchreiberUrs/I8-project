@@ -1,0 +1,122 @@
+{
+  "measured_full_packet_seconds": {
+    "0": "3847/100",
+    "164": "1339/50",
+    "91": "4611/100"
+  },
+  "compressed_packet_bytes": {
+    "0": 2736269,
+    "164": 815934,
+    "91": 4319426
+  },
+  "individual_integer_entries": {
+    "0": 935879,
+    "164": 304004,
+    "91": 1299555
+  },
+  "unshared_231_fixture_time_transfer": {
+    "0": "888657/100",
+    "164": "309309/50",
+    "91": "1065141/100"
+  },
+  "unshared_231_fixture_byte_transfer": {
+    "0": 632078139,
+    "164": 188480754,
+    "91": 997787406
+  },
+  "distinct_neutral_segment_keys_one_ray": 71808,
+  "bare_charged_resolvent_allocations": {
+    "(3, 2)": {
+      "differentiated_terms": 4,
+      "distinct_label_allocations": 227010
+    },
+    "(4, 3)": {
+      "differentiated_terms": 15,
+      "distinct_label_allocations": 4145820
+    },
+    "(5, 4)": {
+      "differentiated_terms": 12,
+      "distinct_label_allocations": 34475420
+    }
+  },
+  "total_bare_neutral_label_allocations": 476800380,
+  "exact_sign_filter": {
+    "(4, 4, 4, 2, 2)": {
+      "ordinary_sews": 1280,
+      "trace": -3419673381,
+      "maximum_abs_entry": "1997929772",
+      "exact_reconstructed_matrix": [
+        [
+          "-818086887",
+          "-1401754531",
+          "201898517"
+        ],
+        [
+          "-396476962",
+          "-603656722",
+          "-915852330"
+        ],
+        [
+          "-717670871",
+          "-646571677",
+          "-1997929772"
+        ]
+      ]
+    },
+    "(8, 4, 4, 2, 2)": {
+      "ordinary_sews": 1792,
+      "trace": -3620955253,
+      "maximum_abs_entry": "2125936862",
+      "exact_reconstructed_matrix": [
+        [
+          "-821132809",
+          "-1362199787",
+          "246150413"
+        ],
+        [
+          "-407966615",
+          "-673885582",
+          "-904476360"
+        ],
+        [
+          "-734482493",
+          "-544194787",
+          "-2125936862"
+        ]
+      ]
+    },
+    "(8, 8, 4, 2, 2)": {
+      "ordinary_sews": 2304,
+      "trace": -3777477812,
+      "maximum_abs_entry": "2264840814",
+      "exact_reconstructed_matrix": [
+        [
+          "-802297345",
+          "-1387525968",
+          "386103485"
+        ],
+        [
+          "-439918682",
+          "-710339653",
+          "-1002633294"
+        ],
+        [
+          "-763520171",
+          "-507205958",
+          "-2264840814"
+        ]
+      ]
+    }
+  },
+  "fully_dressed_five_factors_maximum_sew_nodes": 4352,
+  "inputs": {
+    "B10_upper_price.py": "cf20e78c4be9baae18df640248d37280fe8a36afefed0f75c9587889aed3677d",
+    "B10-upper-branches.json": "f4bc0bd07568a7e2974975c367e58736ca5c9b43900f0d0c6eae825353e5adc7",
+    "B10-library-recheck.json": "a0fef0dad3ea65943bdc7064e4220a31e7badc52b564993e4c608ed69eb6d4c8",
+    "B10-moving-recheck.json": "bdc12828707ada2a500b62d13a38f5d1b0b8432399df3e639a0ed74c91d0645b",
+    "B10-flag-recheck.json": "73389f6997eece9b8940d01e9cd4c9933692091827546fd0412d434c4266c6e1",
+    "B10-flag-packet-0.json": "50b7d514067e969fce02117bdeadac7681035a0bc3e416bdf1da6b6945157f72",
+    "B10-flag-packet-164.json": "d09f33ddd56cbc4604ca288856e0d02e0f4560db92c7df735eedcc630b272ae6",
+    "B10-flag-packet-91.json": "9ca5f9b653aea809e86cd5f136e3f45aa83962dff9a6f4285561d7bf02aa404a"
+  }
+}

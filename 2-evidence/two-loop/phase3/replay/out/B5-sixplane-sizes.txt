@@ -1,0 +1,7 @@
+$ cd loop/two-loop-B/work && <python3.12> -B -X utf8 B5_sixplane_11_sizes.py
+# exit 0, 3.4 s
+--- stdout ---
+{'mid': [1273, 213], 'last': 222, 'relation': 599}
+
+--- stderr ---
+
