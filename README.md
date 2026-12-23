@@ -1,7 +1,7 @@
 # The I8 project: curvature corrections to eleven-dimensional supergravity
 *Steps in computational M-theory*
 
-Landing page: <https://ncatlab.org/schreiber/show/The+I8+Project>. This repository is a copy of the public I8 folder. Files too large for GitHub are listed in [LARGE-FILES.md](LARGE-FILES.md); to contribute, see [CONTRIBUTING.md](CONTRIBUTING.md).
+Landing page: <https://ncatlab.org/schreiber/show/The+I8+Project>. This repository is a copy of the public I8 folder. Files too large for GitHub are listed in [LARGE-FILES.md](LARGE-FILES.md).
 
 This folder is the public record of a research project on the leading higher-curvature correction of eleven-dimensional supergravity: the C∧I_8 term together with its R^4 partner, as expected in M-theory. The question is how far this correction can be consistently completed, order by order, in the superspace formulation of Giotopoulos–Sati–Schreiber. In that formulation, supergravity is characterized by Bianchi identities for super-flux densities, dG_4 = 0 and dG_7 = ½G_4G_4 + βI_8.
 
@@ -39,9 +39,7 @@ This folder is the public record of a research project on the leading higher-cur
 
 Start with **1-papers/I8-project-overview.pdf**. Its §2.2 states the problem and the outcome (Theorem 2.7), and its §3, "Nature of the proof", explains how the results came about, how they relate to the literature, and how far they can be trusted. For the current state of the third-order question, read the abstract and §1 of **1-papers/I8-beta3-paper.pdf**. For the quantum comparison see **1-papers/I8-quantum-twisting-paper.pdf**, especially §§7–11, and its [evidence guide](2-evidence/two-loop/quantum-comparison/README.md). If you want an AI agent to examine the evidence, point it to **2-evidence/README-for-agents.md**. SHA256SUMS.txt lists checksums for the archives.
 
-## Contributing
-
-The project is meant to develop openly, in the manner of an nLab wiki page. Anyone may contribute checks, corrections, extensions or simplifications, provided the contribution is announced and opened to scrutiny. Each claim in 2-evidence/CLAIMS.yaml has an id; please refer to it, and include the exact commands and outputs of any computation. The open problems are listed under `open:` in CLAIMS.yaml and at the end of the overview. To contribute or report problems, use the project page below.
+The open problems are listed under `open:` in CLAIMS.yaml and at the end of the overview.
 
 ## Licence
 
