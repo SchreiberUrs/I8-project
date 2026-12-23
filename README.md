@@ -3,6 +3,8 @@
 
 Landing page: <https://ncatlab.org/schreiber/show/The+I8+Project>. This repository is a copy of the public I8 folder. Files too large for GitHub are listed in [LARGE-FILES.md](LARGE-FILES.md).
 
+On Windows, clone with `git clone -c core.longpaths=true https://github.com/SchreiberUrs/I8-project`, as some file paths are very long.
+
 This folder is the public record of a research project on the leading higher-curvature correction of eleven-dimensional supergravity: the C∧I_8 term together with its R^4 partner, as expected in M-theory. The question is how far this correction can be consistently completed, order by order, in the superspace formulation of Giotopoulos–Sati–Schreiber. In that formulation, supergravity is characterized by Bianchi identities for super-flux densities, dG_4 = 0 and dG_7 = ½G_4G_4 + βI_8.
 
 ## Results (status of 22 December 2026)
